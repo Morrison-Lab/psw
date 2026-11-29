@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 00:04:16 (PST)
+Last modified: 2026-11-29 00:16:10 (PST)
 
 > **NOTE:**
 >
@@ -146,6 +146,14 @@ For example, *hypothesis* means a statistical hypothesis: a claim about a [popul
 
 The definition of the prediction function family can then say that machine-learning texts call it a *hypothesis class* or *hypothesis space*.
 
+Likewise, call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix), not the *precision matrix* (Ezra, 2026-11-28). In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric: the fraction of a classifier’s positive predictions that are correct. A reader who meets “precision matrix” beside that metric must stop and work out which precision the sentence means.
+
+> ❌ The graphical lasso estimates a sparse precision matrix.
+>
+> ✅ The graphical lasso estimates a sparse concentration matrix.
+
+The pds definition of the concentration matrix then lists *precision matrix* as a labeled alias, because many sources use that name.
+
 # 6 Call the distribution Gaussian
 
 The word *normal* names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means *typical*. When the subject is the distribution, *Gaussian* has no such competing meaning in the same context, so use it.
@@ -163,17 +171,7 @@ Use the same word in every phrase built on the distribution:
 
 Keep *normal* where it names a different concept, as in the *normal equations*. Keep *normal* in a quoted title or a cited name, such as `rnorm` in R, where you report what the source calls it.
 
-# 7 Call the inverse covariance matrix the concentration matrix
-
-Call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix), not the *precision matrix* (Ezra, 2026-11-28). In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric: the fraction of a classifier’s positive predictions that are correct. A reader who meets “precision matrix” beside a confusion matrix must stop and work out which precision the sentence means.
-
-> ❌ The graphical lasso estimates a sparse precision matrix.
->
-> ✅ The graphical lasso estimates a sparse concentration matrix.
-
-Keep *precision matrix* as a labeled alias in the definition of the concentration matrix, because many sources use it, and write the matrix with the shared macro `\concmat`.
-
-# 8 Call the exponentiated coefficient an odds multiplier
+# 7 Call the exponentiated coefficient an odds multiplier
 
 In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model, a change $\diff \vpredvar$ in the predictors multiplies the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) by $\e{\dprod{\vcoef}{\diff \vpredvar}}$, and a one-unit increase in predictor $j$ multiplies them by $\e{\coef{j}}$. Call that number the *odds multiplier* of the change, not the *odds factor* (Ezra, 2026-11-12). *Multiplier* says what the number does to the odds, while *factor* already has other meanings in these notes:
 
@@ -187,7 +185,7 @@ In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference
 
 The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
 
-# 9 Name the model and the fitting method separately
+# 8 Name the model and the fitting method separately
 
 A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:
 
@@ -212,7 +210,7 @@ Rewording around the paradigm word does not fix a sentence that still credits th
 >
 > ✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.
 
-# 10 Name a quantity for what it is
+# 9 Name a quantity for what it is
 
 A name should say what kind of thing the quantity is. Each kind of quantity has its own name:
 
@@ -230,7 +228,7 @@ For example, the variance of the outcome given the inputs is the *residual varia
 
 Mention the common name once, as an alias in the definition, and use the accurate [term](../chapters/defining-terms.llms.md#def-term) everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.
 
-# 11 Write the full phrase
+# 10 Write the full phrase
 
 Do not leave out words the phrase needs to be complete. A clipped phrase such as “the true mean function” asks the reader to supply the missing words, and the reader may supply different ones than you meant. Readers who are learning English, and readers who read literally, cannot always recover them. Name what the object is a function of, and what it is conditional on.
 
@@ -266,7 +264,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 >
 > > ✅ The cost of the initial parameter vector is 4.2, and each step lowers it. (A value of the cost function at a specific input, so “function” is not needed.)
 
-# 12 Choose each preposition on purpose
+# 11 Choose each preposition on purpose
 
 A preposition states a relationship between two things. Small words such as *of*, *for*, *with* and *using* are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.
 
@@ -290,7 +288,7 @@ For each preposition, ask what relationship it states. If you cannot answer in o
 
 Keep a plain preposition when it states the relationship exactly, such as *in* for location and *by* for the agent of a passive verb.
 
-# 13 Refer to a place in the document by its label
+# 12 Refer to a place in the document by its label
 
 Do not use “above” or “below” for a position in a document. The same source renders as a web page, a slide deck and a handout, and each format orders and breaks the content differently, so “above” can point at nothing, or at the wrong thing. Style guides advise “earlier” or “preceding” and “later” or “following” for a position in a document ([Google, n.d.](#ref-google2025style), entry “above”; [Google, n.d.](#ref-google2025style), entry “below”). Prefer the label of the result, figure, table or section, because a label tells the reader what to find and survives a reordering.
 
@@ -304,13 +302,13 @@ Do not use “above” or “below” for a position in a document. The same sou
 >
 > The rewrite needs a label on the table, so labeling it is part of the fix. Quarto renders `@tbl-fits` as “Table 2”, and the number follows the table when the page changes. A comparison, such as “a value above the threshold”, does not refer to a position in the document and is fine.
 
-# 14 Leave out words that judge difficulty or add nothing
+# 13 Leave out words that judge difficulty or add nothing
 
 “Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
 
 Keep the word when it carries meaning. “Just before the loop ends” states a position in time, and deleting “just” changes it.
 
-# 15 Give a date or a version instead of a time-relative word
+# 14 Give a date or a version instead of a time-relative word
 
 Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” ([Google, n.d.](#ref-google2025style), “Timeless documentation”) and says of “currently”: “Avoid because this word is implied” ([Google, n.d.](#ref-google2025style), entry “currently”). Say which date, version or release the statement holds for.
 
@@ -324,7 +322,7 @@ The guide does not list “recently”, but it fails the same way. In course not
 > >
 > > ✅ A missing *that* is a common cause of garden-path sentences, as [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences) shows.
 
-# 16 Keep “this” and “also” out of consecutive sentences
+# 15 Keep “this” and “also” out of consecutive sentences
 
 The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). So avoid using “this” or “also” in two sentences in a row.
 
@@ -340,7 +338,7 @@ The Stanford course notes on mathematical writing say to “avoid words like ‘
 
 The same point of the notes says to “use parallelism when parallel concepts are being discussed” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). A word repeated to make two statements parallel is repeated on purpose, so keep it, as [Repeat the wording of parallel results, then point out the difference](../chapters/mathematical-writing.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
 
-# 17 Minimize unnecessary jargon
+# 16 Minimize unnecessary jargon
 
 Jargon is vocabulary specific to a field. Some jargon is necessary: a precise technical [term](../chapters/defining-terms.llms.md#def-term) can replace a long explanation, and readers in the field expect it. But jargon becomes a barrier when a normal word would work just as well, or when you use a common word with a special, field-specific meaning without defining it.
 
