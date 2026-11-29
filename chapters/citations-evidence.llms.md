@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 00:32:16 (PST)
+Last modified: 2026-11-29 01:23:56 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
