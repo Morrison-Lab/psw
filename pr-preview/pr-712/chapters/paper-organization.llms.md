@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-28 19:39:33 (PST)
+Last modified: 2026-11-28 20:07:06 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 

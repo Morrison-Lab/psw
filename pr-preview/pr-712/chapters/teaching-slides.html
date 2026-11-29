@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-11-28 19:39:33 (PST)</p>
+  <p class="date">Last modified: 2026-11-28 20:07:06 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1116,21 +1116,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not cross-reference an interactive figure from prose, because the PDF format renders no figure for it, so the reference has no target there (observed when rendering lecture notes to PDF).</li>
 </ul>
 </section>
-<section id="put-separate-topics-on-separate-pages" class="slide level2" data-number="35">
-<h2><span class="header-section-number">35</span> Put separate topics on separate pages</h2>
-</section>
-<section class="slide level2">
-
-<p>Give each topic its own page, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.</p>
-<ul>
-<li>Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.</li>
-<li>Split along the headings that already divide the topics, as the <a href="#/split-a-page-before-it-grows-too-long">Split a page before it grows too long</a> section describes.</li>
-<li>Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.</li>
-<li>When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.</li>
-</ul>
-</section>
-<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="36">
-<h2><span class="header-section-number">36</span> Split a page before it grows too long</h2>
+<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="35">
+<h2><span class="header-section-number">35</span> Split a page before it grows too long</h2>
 </section>
 <section class="slide level2">
 
@@ -1143,9 +1130,15 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not delete anything to shorten a page: move it to the page where it belongs.</li>
 </ul>
 <p>The <code>check-page-length</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1377">gha#1377</a>) warns when a pull request adds to a page that, with its includes expanded, has more than 600 math expressions or 5000 source lines. Those limits are proxies, since the check does not run a browser. It warns only on pages a pull request touches, so split a long page when you next edit it, and do not sweep the others.</p>
+<p>Put separate topics on separate pages too, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.</p>
+<ul>
+<li>Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.</li>
+<li>Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.</li>
+<li>When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.</li>
+</ul>
 </section>
-<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="37">
-<h2><span class="header-section-number">37</span> Keep sibling headings to about five</h2>
+<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="36">
+<h2><span class="header-section-number">36</span> Keep sibling headings to about five</h2>
 </section>
 <section class="slide level2">
 
@@ -1159,8 +1152,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The <code>check-heading-siblings</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1390">gha#1390</a>) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.</p>
 </section>
-<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="38">
-<h2><span class="header-section-number">38</span> Fold a one-paragraph section into its neighbor</h2>
+<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="37">
+<h2><span class="header-section-number">37</span> Fold a one-paragraph section into its neighbor</h2>
 </section>
 <section class="slide level2">
 
@@ -1173,8 +1166,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not delete the content: move it to the section it belongs to.</li>
 </ul>
 </section>
-<section id="structure-slides-for-the-reader" class="slide level2" data-number="39">
-<h2><span class="header-section-number">39</span> Structure slides for the reader</h2>
+<section id="structure-slides-for-the-reader" class="slide level2" data-number="38">
+<h2><span class="header-section-number">38</span> Structure slides for the reader</h2>
 </section>
 <section class="slide level2">
 
@@ -1189,8 +1182,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.</li>
 </ul>
 </section>
-<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="40">
-<h2><span class="header-section-number">40</span> Give each concept in a note sheet its own row</h2>
+<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="39">
+<h2><span class="header-section-number">39</span> Give each concept in a note sheet its own row</h2>
 </section>
 <section class="slide level2">
 
@@ -1211,8 +1204,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.</p>
 </div>
 </section>
-<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="41">
-<h2><span class="header-section-number">41</span> Order a note sheet from complex sections to atomic rows</h2>
+<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="40">
+<h2><span class="header-section-number">40</span> Order a note sheet from complex sections to atomic rows</h2>
 </section>
 <section class="slide level2">
 
@@ -1234,8 +1227,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.</p>
 </div>
 </section>
-<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="42">
-<h2><span class="header-section-number">42</span> Talk about the ideas, not the notes</h2>
+<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="41">
+<h2><span class="header-section-number">41</span> Talk about the ideas, not the notes</h2>
 </section>
 <section class="slide level2">
 
@@ -1271,8 +1264,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>where to get a copy of the data.</li>
 </ul>
 </section>
-<section id="refute-common-misconceptions" class="slide level2" data-number="43">
-<h2><span class="header-section-number">43</span> Refute common misconceptions</h2>
+<section id="refute-common-misconceptions" class="slide level2" data-number="42">
+<h2><span class="header-section-number">42</span> Refute common misconceptions</h2>
 </section>
 <section class="slide level2">
 
@@ -1292,8 +1285,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.</p>
 </div>
 </section>
-<section id="revisit-earlier-units-in-later-exercises" class="slide level2" data-number="44">
-<h2><span class="header-section-number">44</span> Revisit earlier units in later exercises</h2>
+<section id="revisit-earlier-units-in-later-exercises" class="slide level2" data-number="43">
+<h2><span class="header-section-number">43</span> Revisit earlier units in later exercises</h2>
 </section>
 <section class="slide level2">
 
@@ -1304,8 +1297,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>In a review sheet or a quiz, mix questions from several units instead of grouping them by unit.</li>
 </ul>
 </section>
-<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="45">
-<h2><span class="header-section-number">45</span> Write grading rubrics as checklists</h2>
+<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="44">
+<h2><span class="header-section-number">44</span> Write grading rubrics as checklists</h2>
 </section>
 <section class="slide level2">
 
@@ -1335,8 +1328,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>
 </section>
-<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="46">
-<h2><span class="header-section-number">46</span> Credit other courses without summarizing them</h2>
+<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="45">
+<h2><span class="header-section-number">45</span> Credit other courses without summarizing them</h2>
 </section>
 <section class="slide level2">
 
@@ -1347,8 +1340,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.</li>
 </ul>
 </section>
-<section id="finish-each-unit-completely" class="slide level2" data-number="47">
-<h2><span class="header-section-number">47</span> Finish each unit completely</h2>
+<section id="finish-each-unit-completely" class="slide level2" data-number="46">
+<h2><span class="header-section-number">46</span> Finish each unit completely</h2>
 </section>
 <section class="slide level2">
 
@@ -1362,8 +1355,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.</p>
 </section>
-<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="48">
-<h2><span class="header-section-number">48</span> Rules that apply to all writing</h2>
+<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="47">
+<h2><span class="header-section-number">47</span> Rules that apply to all writing</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
