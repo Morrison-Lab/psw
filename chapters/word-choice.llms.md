@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-28 22:43:05 (PST)
+Last modified: 2026-11-29 00:32:16 (PST)
 
 > **NOTE:**
 >
@@ -145,6 +145,14 @@ For example, *hypothesis* means a statistical hypothesis: a claim about a [popul
 > ✅ The learner picks one function from the prediction function family.
 
 The definition of the prediction function family can then say that machine-learning texts call it a *hypothesis class* or *hypothesis space*.
+
+Likewise, call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix), not the *precision matrix* (Ezra, 2026-11-28). In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric: the fraction of a classifier’s positive predictions that are correct. A reader who meets “precision matrix” beside that metric must stop and work out which precision the sentence means.
+
+> ❌ The graphical lasso estimates a sparse precision matrix.
+>
+> ✅ The graphical lasso estimates a sparse concentration matrix.
+
+The pds definition of the concentration matrix then lists *precision matrix* as a labeled alias, because many sources use that name.
 
 # 6 Call the distribution Gaussian
 

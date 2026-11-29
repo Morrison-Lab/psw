@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-28 22:43:05 (PST)
+Last modified: 2026-11-29 00:32:16 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -116,7 +116,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Define a term directly, not as a modification of another term:** State what the term is, in its own words and symbols. Do not make the reader recall a different term and then apply a list of changes to it. For example, define the expected prediction error as the population mean of the squared prediction error over training sets and new observations, rather than as “the sample mean squared error of predictions, with the average over observations replaced by an expectation”. The second wording makes the reader build a term that the definition then discards. Link a related term when it helps, and relate the two in an example or a remark after the definition.
 
-- **Define a concept from its primary objects, and state relationships to other concepts as results:** A concept has primary objects, the parts it is made of, and a definition says what the concept is in those objects. A relationship to another concept is a fact about the concept, and it belongs in a result. For example, the precision matrix of a random vector is the matrix whose diagonal entries are the precisions of its elements and whose off-diagonal entries are their coprecisions. That it is the inverse of the covariance matrix is a theorem. Defining it as that inverse makes the reader define the covariance matrix first, and hides what its entries are. The definition div then holds the definition and nothing else:
+- **Define a concept from its primary objects, and state relationships to other concepts as results:** A concept has primary objects, the parts it is made of, and a definition says what the concept is in those objects. A relationship to another concept is a fact about the concept, and it belongs in a result. For example, the [concentration matrix](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix) of a random vector is the matrix whose diagonal entries are the [precisions](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of its elements and whose off-diagonal entries are their coprecisions. Many sources call it the precision matrix. That it is the inverse of the covariance matrix is a theorem. Defining it as that inverse makes the reader define the covariance matrix first, and hides what its entries are. The definition div then holds the definition and nothing else:
 
   - **Commentary:** a sentence that says how the concept extends or resembles another concept goes in a remark after the definition.
   - **A result:** a relationship that can be proved goes in a theorem after the definition.
