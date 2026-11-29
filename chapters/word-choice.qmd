@@ -323,6 +323,20 @@ In machine learning, *hypothesis* also names a candidate prediction [function](h
 The definition of the prediction function family can then say
 that machine-learning texts call it a *hypothesis class* or *hypothesis space*.
 
+Likewise, call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix),
+not the *precision matrix* (Ezra, 2026-11-28). <!-- check-term-links: allow: names the discouraged term, and the next line links precision -->
+In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric:
+the fraction of a classifier's positive predictions that are correct.
+A reader who meets "precision matrix" beside that metric
+must stop and work out which precision the sentence means.
+
+> ❌ The graphical lasso estimates a sparse precision matrix.
+>
+> ✅ The graphical lasso estimates a sparse concentration matrix.
+
+The pds definition of the concentration matrix then lists *precision matrix* as a labeled alias,
+because many sources use that name.
+
 # Call the distribution Gaussian
 
 The word *normal* names several unrelated concepts in mathematics and statistics.
@@ -348,23 +362,6 @@ as in the *normal equations*.
 Keep *normal* in a quoted title or a cited name,
 such as `rnorm` in R,
 where you report what the source calls it.
-
-# Call the inverse covariance matrix the concentration matrix
-
-Call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix),
-not the *precision matrix* (Ezra, 2026-11-28). <!-- check-term-links: allow: names the discouraged term; the next line links precision -->
-In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric:
-the fraction of a classifier's positive predictions that are correct.
-A reader who meets "precision matrix" beside a confusion matrix
-must stop and work out which precision the sentence means.
-
-> ❌ The graphical lasso estimates a sparse precision matrix.
->
-> ✅ The graphical lasso estimates a sparse concentration matrix.
-
-Keep *precision matrix* as a labeled alias in the definition of the concentration matrix,
-because many sources use it,
-and write the matrix with the shared macro `\concmat`.
 
 # Call the exponentiated coefficient an odds multiplier
 
