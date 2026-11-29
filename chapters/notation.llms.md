@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 01:23:56 (PST)
+Last modified: 2026-11-29 02:16:59 (PST)
 
 > **NOTE:**
 >
@@ -955,6 +955,7 @@ The international standard for mathematical notation, ISO 80000-2:2019 ([Interna
 Scripts:
 
 - A subscript says which one. It is an index, as in $x_i$, or it names the random variable or variable that a quantity belongs to, as in $\mu_X$ and $\precision_X$. Drop it when only one is in play.
+- When a quantity belongs to one observation and is a function of a model, the observation’s index is the subscript and the model is the argument: the error of observation $i$ under a fitted model $h$ is $e_i(h)$, not $e_h(i)$, just as the loss of observation $i$ at a parameter $\theta$ is $\obsloss{i}\paren{\theta}$.
 - A superscript is a power, as in $x^2$. Wrap an iteration or sample index in parentheses, as in $\vx^{(t)}$, so that it is not mistaken for an exponent.
 - Write a transpose with the macro `\tp{}` and an inverse with the macro `\inv{}`. Never type a $\top$ or a $-1$ as a superscript.
 - Do not put a subscript on a subscript, or a superscript on a superscript. Name the sub-expression with a macro instead.

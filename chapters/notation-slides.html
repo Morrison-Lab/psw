@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-11-29 01:23:56 (PST)</p>
+  <p class="date">Last modified: 2026-11-29 02:16:59 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1183,6 +1183,7 @@ f(x) - f(2)
 <p>Scripts:</p>
 <ul>
 <li>A subscript says which one. It is an index, as in <span class="math inline">\(x_i\)</span>, or it names the random variable or variable that a quantity belongs to, as in <span class="math inline">\(\mu_X\)</span> and <span class="math inline">\(\precision_X\)</span>. Drop it when only one is in play.</li>
+<li>When a quantity belongs to one observation and is a function of a model, the observation’s index is the subscript and the model is the argument: the error of observation <span class="math inline">\(i\)</span> under a fitted model <span class="math inline">\(h\)</span> is <span class="math inline">\(e_i(h)\)</span>, not <span class="math inline">\(e_h(i)\)</span>, just as the loss of observation <span class="math inline">\(i\)</span> at a parameter <span class="math inline">\(\theta\)</span> is <span class="math inline">\(\obsloss{i}\paren{\theta}\)</span>.</li>
 <li>A superscript is a power, as in <span class="math inline">\(x^2\)</span>. Wrap an iteration or sample index in parentheses, as in <span class="math inline">\(\vx^{(t)}\)</span>, so that it is not mistaken for an exponent.</li>
 <li>Write a transpose with the macro <code>\tp{}</code> and an inverse with the macro <code>\inv{}</code>. Never type a <span class="math inline">\(\top\)</span> or a <span class="math inline">\(-1\)</span> as a superscript.</li>
 <li>Do not put a subscript on a subscript, or a superscript on a superscript. Name the sub-expression with a macro instead.</li>
