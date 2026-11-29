@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 03:16:15 (PST)
+Last modified: 2026-11-29 11:00:32 (PST)
 
 > **NOTE:**
 >
@@ -956,6 +956,7 @@ Scripts:
 
 - A subscript says which one. It is an index, as in $x_i$, or it names the random variable or variable that a quantity belongs to, as in $\mu_X$ and $\precision_X$. Drop it when only one is in play.
 - When a quantity belongs to one observation and is a function of a model, the observation’s index is the subscript and the model is the argument: the error of observation $i$ under a fitted model $h$ is $e_i(h)$, not $e_h(i)$, just as the loss of observation $i$ at a parameter $\theta$ is $\obsloss{i}\paren{\theta}$.
+- Write an observation index bare in its subscript, as in $\outvari$. Parentheses there change the symbol: `y_{(i)}` prints the $i$th [order statistic](https://morrison-lab.github.io/sds/nonparametric-models.html#def-order-statistics), and `y(i)` reads as $y$ applied to the number $i$. gha’s [`check-index-parens` workflow](https://morrison-lab.github.io/gha/reference/check-index-parens.html) fails a pull request that adds either form.
 - A superscript is a power, as in $x^2$. Wrap an iteration or sample index in parentheses, as in $\vx^{(t)}$, so that it is not mistaken for an exponent.
 - Write a transpose with the macro `\tp{}` and an inverse with the macro `\inv{}`. Never type a $\top$ or a $-1$ as a superscript.
 - Do not put a subscript on a subscript, or a superscript on a superscript. Name the sub-expression with a macro instead.
