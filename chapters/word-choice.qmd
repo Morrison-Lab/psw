@@ -349,6 +349,23 @@ Keep *normal* in a quoted title or a cited name,
 such as `rnorm` in R,
 where you report what the source calls it.
 
+# Call the inverse covariance matrix the concentration matrix
+
+Call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix),
+not the *precision matrix* (Ezra, 2026-11-28). <!-- check-term-links: allow: names the discouraged term; the next line links precision -->
+In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric:
+the fraction of a classifier's positive predictions that are correct.
+A reader who meets "precision matrix" beside a confusion matrix
+must stop and work out which precision the sentence means.
+
+> ❌ The graphical lasso estimates a sparse precision matrix.
+>
+> ✅ The graphical lasso estimates a sparse concentration matrix.
+
+Keep *precision matrix* as a labeled alias in the definition of the concentration matrix,
+because many sources use it,
+and write the matrix with the shared macro `\concmat`.
+
 # Call the exponentiated coefficient an odds multiplier
 
 In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model,
