@@ -1258,7 +1258,7 @@ where it can only list two.
   "Measuring Error and Feature Expansion" joins a family of metrics to a modeling technique,
   so it is two pages.
 - Split along the headings that already divide the topics,
-  as in [Split a page before it grows too long](#split-a-page-before-it-grows-too-long).
+  as the [Split a page before it grows too long](#split-a-page-before-it-grows-too-long) section describes.
 - Keep closely related material together:
   a definition, its examples, and the exercises that apply it are one topic.
 - When two pages already cover the same topic,
