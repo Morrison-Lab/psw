@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-27 23:37:43 (PST)
+Last modified: 2026-11-28 22:43:05 (PST)
 
 > **NOTE:**
 >
@@ -658,6 +658,12 @@ A page should load and finish rendering its math in under 5 seconds, and its scr
 - Do not delete anything to shorten a page: move it to the page where it belongs.
 
 The `check-page-length` check in [`gha`](https://github.com/Morrison-Lab/gha) ([gha#1377](https://github.com/Morrison-Lab/gha/pull/1377)) warns when a pull request adds to a page that, with its includes expanded, has more than 600 math expressions or 5000 source lines. Those limits are proxies, since the check does not run a browser. It warns only on pages a pull request touches, so split a long page when you next edit it, and do not sweep the others.
+
+Put separate topics on separate pages too, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.
+
+- Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.
+- Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.
+- When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.
 
 # 36 Keep sibling headings to about five
 
