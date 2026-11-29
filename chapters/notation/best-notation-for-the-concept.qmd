@@ -3,10 +3,25 @@ Choose the symbol, the macro and the name by asking what the object is,
 not by asking what is quicker to type or what the nearby text used.
 A symbol that fits a different concept sends the reader to the wrong idea.
 
+Two tests settle most choices:
+
+- **Be as specific as possible.**
+  When a more specific symbol names the object,
+  write that symbol rather than a generic one.
+  A mean function is $\truemean$, through `\truemeanf{x}`, not a generic function $f$.
+  A predicted value is $\hy$, through `\predvalf{x}`, which prints $\predvalf{x}$.
+- **Be as consistent as feasible.**
+  Write one object with one symbol on every page,
+  and on every site of a course sequence.
+  When a page's symbol differs from the one an earlier site uses for the same object,
+  change the page to match the earlier site,
+  unless the change would break an established convention of the field.
+
 The rules that follow are cases of this principle:
 
 - The predictor matrix and the design matrix are different objects, so they get different symbols.
 - The mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is a mean, so it is $\truemean$, not $\predfn$.
+- A predicted value is an estimated outcome, so it is $\hy$, not a value of a generic function.
 - The fitted prediction function is a prediction function, so it is named as one, not as a fitted mean function.
 - A reference formula is a general statement, so it is written in its general form, not for one example.
 
