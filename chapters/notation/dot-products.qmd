@@ -8,7 +8,7 @@ and to work out that the result is a single number.
 
 ::: {#exm-dot-product}
 
-## Writing a dot product
+### Writing a dot product
 
 > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 >

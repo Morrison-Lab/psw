@@ -14,7 +14,7 @@ and write the macro everywhere the chunk appears.
 
 ::: {#exm-concise-expression}
 
-## Naming a repeated chunk
+### Naming a repeated chunk
 
 > ❌ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 >

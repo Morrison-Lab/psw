@@ -12,7 +12,7 @@ or keep the placeholder and name the substitution:
 
 ::: {#exm-function-evaluated-at}
 
-## Saying where a function is evaluated
+### Saying where a function is evaluated
 
 > ❌ Each outcome is centered on the value of a mean function $\mu(x)$ <!-- check-term-links: allow -->
 > at its own covariate values.
@@ -50,7 +50,7 @@ Use the notation to match:
 
 ::: {#def-fitted-value}
 
-## Fitted value
+### Fitted value
 
 The **fitted value** of observation $i$ is the value that a fitted model predicts
 at that observation's input.

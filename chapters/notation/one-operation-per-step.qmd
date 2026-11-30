@@ -16,7 +16,7 @@ this section applies that advice to the layout of a displayed derivation.
 
 ::: {#exm-one-operation-per-step}
 
-## Splitting a combined step
+### Splitting a combined step
 
 Suppose a derivation has reached
 $-2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)$.
@@ -81,7 +81,7 @@ Common ways to combine steps without noticing:
 - writing "setting this to zero and dividing by $-2n$ gives",
   which hides two operations in a sentence.
 
-### Name a step by its standard rule
+#### Name a step by its standard rule
 
 Justify a line with the standard name of the rule it applies,
 not an informal description of what it does to the symbols.
@@ -90,7 +90,7 @@ and "factor the constant out of the sum" rather than "pull out the constant".
 A standard name tells the reader which rule to check the line against;
 an informal one only describes the change.
 
-### Applying a definition is a step
+#### Applying a definition is a step
 
 Replacing a named quantity with its definition
 is one of the most important steps in a derivation.
@@ -102,7 +102,7 @@ substitute it on its own line, and cite the part.
 
 ::: {#exm-apply-definition-step}
 
-## Applying the definition of a vector before differentiating it
+### Applying the definition of a vector before differentiating it
 
 Suppose the prediction error vector is defined as
 $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$,
@@ -136,7 +136,7 @@ The ✅ version shows the definition on its own line.
 
 :::
 
-### Using a fact the reader has not seen
+#### Using a fact the reader has not seen
 
 When a step relies on a fact the document has not yet shown,
 such as deviations from a mean summing to zero,
@@ -144,7 +144,7 @@ prove that fact first, in its own short derivation or exercise,
 and cite that proof at the step that uses the fact.
 Don't leave the fact as an unexplained justification.
 
-### Long derivations
+#### Long derivations
 
 Splitting every step makes derivations longer.
 Keep them readable by breaking them into stages:
@@ -154,7 +154,7 @@ Naming a part of an expression that recurs in every line,
 such as letting $d_i$ denote $(y_i - \bar{y}) - \beta_x (x_i - \bar{x})$,
 can also keep each line short.
 
-#### Show why you need a result before you derive it
+##### Show why you need a result before you derive it
 
 Derive an intermediate result only after the main derivation
 has shown that it needs that result.
@@ -169,7 +169,7 @@ For example, to differentiate a composite [function](https://morrison-lab.github
 A reader who encounters the inner derivative first
 does not yet know what it is for.
 
-#### Color where a result is used
+##### Color where a result is used
 
 Give each intermediate result a text color,
 and use the same color wherever that result appears:
@@ -185,7 +185,7 @@ Use `\textcolor{name}{...}`, which renders in HTML (MathJax) and in PDF.
 
 ::: {#exm-color-plug-in}
 
-## Coloring the two factors of a chain rule
+### Coloring the two factors of a chain rule
 
 Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$,
 with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$,

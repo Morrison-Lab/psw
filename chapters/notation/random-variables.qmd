@@ -19,7 +19,7 @@ unless the meaning changes from "before the data" to "after the data".
 
 ::: {#exm-random-variable-vs-value}
 
-## Writing a random variable and its value
+### Writing a random variable and its value
 
 > ❌ The probability that $y_i$ exceeds 3 is $0.2$.
 >
@@ -66,7 +66,7 @@ or "take the observed value $\outvar$ as given".
 
 ::: {#exm-variable-vs-value-in-words}
 
-## Naming a variable and its value in the words
+### Naming a variable and its value in the words
 
 > ❌ Fix an input $\predvar$, and let $\Outvar = \truemeanf{\predvar} + \noise$.
 >

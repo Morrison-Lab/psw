@@ -17,7 +17,7 @@ and list only the other inputs as what specifies the function.
 
 ::: {#exm-function-types}
 
-## Typing a procedure's inputs and output
+### Typing a procedure's inputs and output
 
 > ❌ A fitting procedure is a rule that takes data
 > and produces a prediction.

@@ -14,7 +14,7 @@ and the count changes when a covariate is added or dropped.
 
 ::: {#exm-covariate-symbols}
 
-## Coefficients named by their covariates
+### Coefficients named by their covariates
 
 Consider the birthweight data of @dobson4e [Example 2.2.2]:
 the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital.
