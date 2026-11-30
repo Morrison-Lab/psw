@@ -72,6 +72,10 @@ that make quantitative writing easier to read.
 
 {{< include notation/abstract-unused-subexpressions.qmd >}}
 
+## Color-coding recurring terms
+
+{{< include notation/color-recurring-terms.qmd >}}
+
 ## Using the notation that best represents the concept
 
 {{< include notation/best-notation-for-the-concept.qmd >}}
