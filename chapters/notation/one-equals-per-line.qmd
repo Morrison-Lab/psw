@@ -16,7 +16,7 @@ as [One operation per step](notation.qmd#one-operation-per-step) asks.
 
 ::: {#exm-one-equals-per-line}
 
-## Splitting a chain into rows
+### Splitting a chain into rows
 
 > ❌
 > $$

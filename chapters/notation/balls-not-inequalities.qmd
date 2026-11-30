@@ -24,7 +24,7 @@ Ball notation is easier to read for three reasons:
 
 ::: {#exm-ball-neighborhood}
 
-## Rewriting a neighborhood condition
+### Rewriting a neighborhood condition
 
 <!-- check-ball-neighborhoods: allow: the counter-example shows the inequality form on purpose -->
 > ❌ $f(\vx^*) \ge f(\vx)$ for every $\vx$ with $\norm{\vx - \vx^*} < \tolin$.

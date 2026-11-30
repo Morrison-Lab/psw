@@ -13,7 +13,7 @@ The rule holds for any quantity that later steps use:
 
 ::: {#exm-symbol-on-the-left}
 
-## Writing the gradient with its symbol
+### Writing the gradient with its symbol
 
 > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 >

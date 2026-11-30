@@ -18,7 +18,7 @@ as in `\matr{U}_{1:L,\,:}`.
 
 ::: {#exm-matrix-elements}
 
-## Writing a matrix element
+### Writing a matrix element
 
 > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 >

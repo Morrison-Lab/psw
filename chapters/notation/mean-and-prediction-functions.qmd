@@ -13,7 +13,7 @@ estimating the mean function $\truemean$ itself.
 
 ::: {#exm-mean-vs-prediction-function}
 
-## Mean function and fitted prediction function
+### Mean function and fitted prediction function
 
 > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$. <!-- check-term-links: allow -->
 >

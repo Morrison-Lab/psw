@@ -1,6 +1,6 @@
 ::: {#def-double-inequality}
 
-## Double inequality (chained inequality)
+### Double inequality (chained inequality)
 
 A **double inequality** (or **chained inequality**)
 places one quantity between two others,
@@ -25,7 +25,7 @@ Interval notation is easier to read for three reasons:
 
 ::: {#exm-double-inequality}
 
-## Rewriting a double inequality
+### Rewriting a double inequality
 
 > ❌ Suppose $0 \le p \le 1$ and $0 < \sigma < \infty$.
 >
@@ -41,7 +41,7 @@ The same guidance applies to prose:
 write "for $x \in (0, 1)$" rather than
 "for $x$ between 0 and 1, exclusive".
 
-### When the middle term is not a single symbol
+## Constraining a complicated middle term
 
 Interval notation works best
 when the quantity being constrained is a single expression.
@@ -50,7 +50,7 @@ naming it first keeps the constraint short.
 
 ::: {#exm-naming-the-middle-term}
 
-## Naming the middle term
+### Naming the middle term
 
 > ❌ $0 < \frac{\hat{\theta} - \theta}{\text{se}(\hat{\theta})} < 1.96$
 >

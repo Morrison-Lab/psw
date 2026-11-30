@@ -12,7 +12,7 @@ so the next document finds it.
 
 ::: {#exm-use-shared-macro}
 
-## Using a shared macro
+### Using a shared macro
 
 This example compares the source you type,
 so both versions appear as code.
@@ -52,7 +52,7 @@ and the rule for Latin letters below says when that applies.
 
 ::: {#exm-semantic-macro-name}
 
-## Naming a macro for its meaning
+### Naming a macro for its meaning
 
 > ❌ Source: `The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.`
 >
@@ -81,7 +81,7 @@ existing hats are converted in separate sweeps.
 
 ::: {#exm-semantic-decorator}
 
-## Naming a decorator for its meaning
+### Naming a decorator for its meaning
 
 > ❌ Source: `The estimate $\hat{\mean}$ is close to $\mean$.`
 >
@@ -109,7 +109,7 @@ may write the font command directly.
 
 ::: {#exm-semantic-font}
 
-## Naming a set for its meaning
+### Naming a set for its meaning
 
 > ❌ Source: `The function maps $\mathbb{R}$ to $\mathbb{R}$.`
 >
@@ -173,7 +173,7 @@ such as `\Outvar`, `\voutvar` and `\vresid`.
 
 ::: {#exm-semantic-latin-letter}
 
-## Naming a variable for its role
+### Naming a variable for its role
 
 > ❌ Source: `The residual is $e_i = y_i - \hat{y}_i$.`
 >
@@ -193,7 +193,7 @@ and a reader sees which quantity it is about.
 
 ::: {#exm-named-quantity}
 
-## Writing a named quantity by its name
+### Writing a named quantity by its name
 
 > ❌ Source: `The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.`
 >
@@ -217,7 +217,7 @@ Arrows such as `\leftarrow` are not delimiters.
 
 ::: {#exm-semantic-delimiter}
 
-## Letting the macro size the bracket
+### Letting the macro size the bracket
 
 > ❌ Source: `The mean is $\E{\left( X - \mu \right)^2}$.`
 >
@@ -239,7 +239,7 @@ with its meaning.
 
 ::: {#exm-describe-symbol-not-macro}
 
-## Describing the symbol, not the macro
+### Describing the symbol, not the macro
 
 > ❌ Source: `The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.`
 >

@@ -42,7 +42,7 @@ because the assumptions use the names it introduces.
 
 ::: {#exm-assumptions-first}
 
-## Stating the restriction on $x$ before using it
+### Stating the restriction on $x$ before using it
 
 To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$,
 we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
@@ -78,7 +78,7 @@ and the justification says exactly where the condition is used.
 
 ::: {#exm-assumptions-bullet-list}
 
-## Writing several assumptions as one list
+### Writing several assumptions as one list
 
 > ❌ Assume the sample size $n$ is larger than $30$.
 > Assume the observations are independent.
@@ -97,7 +97,7 @@ and the bullets show that the three assumptions are parallel and separate.
 
 ::: {#exm-notation-bullet-list}
 
-## Writing several names as one list
+### Writing several names as one list
 
 > ❌ Let $n$ be the sample size.
 > Let $\bar{y}$ be the sample mean. <!-- check-term-links: allow -->
@@ -118,7 +118,7 @@ a separate assumptions list after this one would state it.
 
 ::: {#exm-parametrization-is-notation}
 
-## Defining the noise is a parametrization, not an assumption
+### Defining the noise is a parametrization, not an assumption
 
 > ❌ Assume:
 >

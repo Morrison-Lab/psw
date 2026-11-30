@@ -21,7 +21,7 @@ the design matrix equals the predictor matrix, but say so rather than reuse one 
 
 ::: {#exm-predictor-vs-design-matrix}
 
-## Predictor matrix and design matrix
+### Predictor matrix and design matrix
 
 > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 >

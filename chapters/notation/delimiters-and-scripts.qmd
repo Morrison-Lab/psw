@@ -41,7 +41,7 @@ A letter followed by a parenthesis, such as $\precision(X)$, reads as a [functio
 
 ::: {#exm-delimiters-and-scripts}
 
-## A characteristic with its own symbol
+### A characteristic with its own symbol
 
 > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 >
