@@ -17,8 +17,8 @@ Follow these guidelines:
   and stay distinct for most color-blind readers,
   as the macros' [notes on recurring-term colors](https://morrison-lab.github.io/macros/notation-choices.html#sec-recurring-term-colors) explain.
   Raw `\textcolor{blue}{...}` and the named-color macros, such as `\blue`, nearly vanish on a dark page.
-- **Keep each term's color across the passage.**
-  A term printed in vermillion in one display stays vermillion in the next display.
+- **Keep each color's meaning across the passage.**
+  A symbol printed in vermillion in one display stays vermillion in the next display.
 - **State the color key in words before the display**,
   so the expression still reads without color:
   in grayscale print, in Word output, and for readers who do not see the difference.
