@@ -1,4 +1,4 @@
-When a long expression or derivation repeats a few terms many times,
+When a long expression or derivation repeats a few terms many times, <!-- check-term-links: allow: a term of an expression, not a technical word -->
 give each of those terms a color,
 and keep that color for it everywhere it appears.
 The reader can then follow each term from line to line,
@@ -8,7 +8,7 @@ such as which parts cancel and which factor out.
 Follow these guidelines:
 
 - **Color only the recurring terms.**
-  Leave the operators, and the terms that appear once, in the text color.
+  Leave the [operators](https://morrison-lab.github.io/mcs/functions.html#def-operator), and the terms that appear once, in the text color.
 - **Use at most three colors in one display.**
   Past three, the colors are harder to tell apart than the structure they are meant to show.
 - **Use the shared macros, in order.**
@@ -33,7 +33,8 @@ see the [Color where a result is used](#color-where-a-result-is-used) section.
 
 ## Coloring a matrix and two vectors that recur
 
-A sum of four bilinear and quadratic forms repeats the matrix $\inv{\covmat}$ four times
+A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of four [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form)
+repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times
 and each of the vectors $\vm_1$ and $\vm_0$ twice.
 
 > ❌
@@ -50,6 +51,6 @@ and each of the vectors $\vm_1$ and $\vm_0$ twice.
 > $$ {#eq-color-recurring-terms-colored}
 
 In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once,
-and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
+and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector. <!-- check-term-links: allow: a term of an expression, not a technical word -->
 
 :::
