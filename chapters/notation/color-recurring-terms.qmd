@@ -31,7 +31,7 @@ see the [Color where a result is used](#color-where-a-result-is-used) section.
 
 ::: {#exm-color-recurring-terms}
 
-## Coloring a matrix and two vectors that recur
+### Coloring a matrix and two vectors that recur
 
 A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form)
 repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times
