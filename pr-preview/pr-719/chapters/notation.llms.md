@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 22:31:23 (PST)
+Last modified: 2026-11-29 22:47:00 (PST)
 
 > **NOTE:**
 >
@@ -12,7 +12,9 @@ Last modified: 2026-11-29 22:31:23 (PST)
 
 Notation is part of your prose, and readers parse it the same way they parse a sentence. This chapter collects notational habits that make quantitative writing easier to read.
 
-# 1 Avoiding double inequalities
+# 1 Writing relations and derivation steps
+
+## 1.1 Avoiding double inequalities
 
 > **NOTE:**
 >
@@ -38,7 +40,7 @@ Interval notation is easier to read for three reasons:
 
 The same guidance applies to prose: write “for $x \in (0, 1)$” rather than “for $x$ between 0 and 1, exclusive”.
 
-### 1.0.1 When the middle term is not a single symbol
+## 1.2 Constraining a complicated middle term
 
 Interval notation works best when the quantity being constrained is a single expression. When the middle term is complicated, naming it first keeps the constraint short.
 
@@ -52,7 +54,7 @@ Interval notation works best when the quantity being constrained is a single exp
 
 Finally, a chain that compares three *different* quantities — for example $\hat{\theta}_1 < \hat{\theta}_2 < \hat{\theta}_3$ — is not a constraint on a single quantity, so interval notation does not apply. Write such comparisons as separate statements ($\hat{\theta}_1 < \hat{\theta}_2$ and $\hat{\theta}_2 < \hat{\theta}_3$) unless the ordering of all three is the point you are making.
 
-# 2 Writing a neighborhood as a ball, not an inequality
+## 1.3 Writing a neighborhood as a ball, not an inequality
 
 When a condition says that one point lies near another, write it as membership in a [ball](https://morrison-lab.github.io/mds/vector-calculus.html#def-ball): $\vx \in \ball{\vx^*}{\tolin}$, read “$\vx$ is in the ball of radius $\tolin$ around $\vx^*$”. Do not write it as an inequality on the distance between the two points.
 
@@ -83,7 +85,7 @@ Keep the inequality when the distance itself is the point, as in these cases:
 - a bound on how far an estimate lies from its target;
 - a stopping rule for an algorithm.
 
-# 3 Parenthesizing to show precedence
+## 1.4 Parenthesizing to show precedence
 
 > **NOTE:**
 >
@@ -120,7 +122,7 @@ A separator already ends an operand, so it needs no parentheses of its own. The 
 
 The `check-precedence-parens` check, which [gha#2118](https://github.com/Morrison-Lab/gha/pull/2118) adds to gha, fails a pull request that adds math breaking either rule. Mark a line that shows an ungrouped form on purpose, such as an exercise that asks which grouping is meant, with `<!-- check-precedence-parens: allow -->`.
 
-# 4 One operation per step
+## 1.5 One operation per step
 
 Write a derivation so that each displayed line does exactly one thing to the line before it: apply one rule, substitute one result, or simplify one piece. Give each line its own justification.
 
@@ -162,11 +164,11 @@ Common ways to combine steps without noticing:
 - canceling $n$ in $n \cdot \frac{b}{n}$ rewrites the division as multiplication by a reciprocal ($n \cdot (b \cdot \frac{1}{n})$), removes the parentheses ($n \cdot b \cdot \frac{1}{n}$), reorders the factors ($b \cdot n \cdot \frac{1}{n}$), groups the two that cancel ($b \cdot (n \cdot \frac{1}{n})$), replaces $n \cdot \frac{1}{n}$ with $1$ ($b \cdot 1$), and drops the $\cdot 1$;
 - writing “setting this to zero and dividing by $-2n$ gives”, which hides two operations in a sentence.
 
-### 4.0.1 Name a step by its standard rule
+#### Name a step by its standard rule
 
 Justify a line with the standard name of the rule it applies, not an informal description of what it does to the symbols. Write “distribute the sum over the terms” rather than “split the sum”, and “factor the constant out of the sum” rather than “pull out the constant”. A standard name tells the reader which rule to check the line against; an informal one only describes the change.
 
-### 4.0.2 Applying a definition is a step
+#### Applying a definition is a step
 
 Replacing a named quantity with its definition is one of the most important steps in a derivation. This replacement applies the general rules to the specific problem, so never skip it or merge it into the next step. Give it its own line, justified as “definition of …”. The same holds for a result from an earlier part of the same problem: substitute it on its own line, and cite the part.
 
@@ -192,15 +194,15 @@ Replacing a named quantity with its definition is one of the most important step
 >
 > The ❌ version applies the definition of $\tilde{e}$ and the rule for a difference in one line, and its justification names only the rule. The ✅ version shows the definition on its own line.
 
-### 4.0.3 Using a fact the reader has not seen
+#### Using a fact the reader has not seen
 
 When a step relies on a fact the document has not yet shown, such as deviations from a mean summing to zero, prove that fact first, in its own short derivation or exercise, and cite that proof at the step that uses the fact. Don’t leave the fact as an unexplained justification.
 
-### 4.0.4 Long derivations
+#### Long derivations
 
 Splitting every step makes derivations longer. Keep them readable by breaking them into stages: derive an intermediate result in its own block, then plug that result back into the main derivation. Naming a part of an expression that recurs in every line, such as letting $d_i$ denote $(y_i - \bar{y}) - \beta_x (x_i - \bar{x})$, can also keep each line short.
 
-#### Show why you need a result before you derive it
+##### Show why you need a result before you derive it
 
 Derive an intermediate result only after the main derivation has shown that it needs that result. For example, to differentiate a composite [function](https://morrison-lab.github.io/mcs/functions.html#def-function):
 
@@ -211,7 +213,7 @@ Derive an intermediate result only after the main derivation has shown that it n
 
 A reader who encounters the inner derivative first does not yet know what it is for.
 
-#### Color where a result is used
+##### Color where a result is used
 
 Give each intermediate result a text color, and use the same color wherever that result appears:
 
@@ -231,7 +233,7 @@ State the color key in words at the start of the derivation, so the derivation i
 >
 > Separate blocks then find $\textcolor{blue}{\frac{\partial}{\partial \tilde{\beta}} \tilde{e}} = \textcolor{blue}{\Phi^\top}$ and $\textcolor{red}{\frac{\partial}{\partial \tilde{e}} \frac{1}{n} \tilde{e} \cdot \tilde{e}} = \textcolor{red}{\frac{2}{n} \tilde{e}}$, and the main derivation resumes with $\textcolor{blue}{\Phi^\top} \textcolor{red}{\left(\frac{2}{n} \tilde{e}\right)}$. The colors show at a glance which block each factor came from.
 
-# 5 One equals sign per line
+## 1.6 One equals sign per line
 
 Put at most one equals sign on each line of math. When a result takes two or more equalities, write them as an aligned display, with one equality per row, each row starting with `&=`.
 
@@ -259,7 +261,9 @@ The rule applies wherever an equals sign appears:
 
 Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one equals sign, so they are not chains. They still read more easily as separate rows, or as separate statements in the text.
 
-# 6 Functions and their values
+# 2 Writing functions, variables, and their names
+
+## 2.1 Functions and their values
 
 A [function](https://morrison-lab.github.io/mcs/functions.html#def-function) and its value at a point are different objects. In $\mu_i = \mu(x_i)$, $\mu$ is a function, and $\mu(x_i)$ is a number: the value of $\mu$ at $x_i$. Written with its placeholder argument, $\mu(x)$ already denotes a value, so “the value of $\mu(x)$ at $x_i$” names a value of a value. Either drop the placeholder and write “the value of $\mu$ at $x_i$”, or keep the placeholder and name the substitution: “$\mu(x)$ evaluated at $x_i$”.
 
@@ -295,7 +299,7 @@ Define the [fitted value](#def-fitted-value) once, then print $\hat{y}_i$, not $
 
 In the source, a document that uses the shared macros writes the fitted value with the macro for a predicted outcome, `\eoutvar` (see [Using shared macros](#using-shared-macros)), and a document without them may write `\hat{y}`.
 
-# 7 Types of functions and procedures
+## 2.2 Types of functions and procedures
 
 Name the type of every [function](https://morrison-lab.github.io/mcs/functions.html#def-function) and procedure when you define it:
 
@@ -327,7 +331,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 Check each use against the stated types: a function applied to something outside its domain, or a value described with the wrong type, is an error even when the notation looks right.
 
-# 8 Random variables and their values
+## 2.3 Random variables and their values
 
 A random variable and a value that it takes are different objects. Before the data are collected, the outcome is a random variable; after, it is a number. Statements about the two have different meanings. Write them with different symbols.
 
@@ -375,7 +379,7 @@ Name the kind of object in the words, too, not only in the symbol. Call a random
 
 Some fields reserve capital letters for matrices, or use the same letter for a random variable and its value. In that case, say so where you introduce the symbols. Add a word that tells the reader which meaning applies, such as “the random variable $Y_i$” or “the observed value $y_i$”.
 
-# 9 Matching names and notation
+## 2.4 Matching names and notation
 
 A name and its notation must describe the same object. When you name a quantity in words and also show it in symbols, use the symbols that go with that name. A reader who sees the name “dot product” expects to see the notation for a dot product. If the symbols look like a different operation, the reader has to work out whether the name or the symbols is wrong.
 
@@ -401,7 +405,7 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 
 Before you release a document that reuses a quantity from another one, search both for its name and its symbols, and make them agree.
 
-### 9.0.1 Label every inline symbol
+## 2.5 Label every inline symbol
 
 In prose, write a text label next to every inline math symbol. The label tells the reader what the symbol stands for without making them search for its definition. Put the label before the symbol, as in “the population noise variance, $\sigma^2$”.
 
@@ -415,7 +419,9 @@ In prose, write a text label next to every inline math symbol. The label tells t
 >
 > In the ❌ version, the reader sees $\sigma^2$ with no word for it. In the ✅ version, each quantity has a label, and the symbol that follows the label confirms which quantity is meant.
 
-# 10 Using shared macros
+# 3 Keeping expressions readable
+
+## 3.1 Using shared macros
 
 Write each symbol through a shared macro file, and write the macro everywhere the symbol appears. A group that writes the same quantity in raw LaTeX in one document and with a macro in another ends up with two notations for one quantity. Changing a convention then means editing every document by hand.
 
@@ -545,7 +551,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 >
 > The ✅ version tells the reader what the symbol means. The reader never sees the macro name, and the symbol has its own row in the notation table.
 
-# 11 Making expressions concise
+## 3.2 Making expressions concise
 
 Make each expression as concise as possible. The less clutter an expression has, the easier it is to read. This is one case of [building every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units).
 
@@ -567,7 +573,7 @@ Search the shared macros for the chunk before you write it by hand. A macro ofte
 
 Add the macro to the shared macro file before you use it, never as a local macro in one document (see [Using shared macros](#using-shared-macros)), and record its meaning in that file’s `interpretations.tsv`.
 
-# 12 Abstracting sub-expressions you are not manipulating
+## 3.3 Abstracting sub-expressions you are not manipulating
 
 Replace each sub-expression that you are not manipulating with a symbol that stands for it. Keep a sub-expression written out only on the line where you are about to apply its definition, a rule or a theorem to it. Every other line shows the symbol.
 
@@ -599,7 +605,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 >
 > In the ❌ version, $\E{X}$ is a constant that no step manipulates until the last one, yet it clutters every line. In the ✅ version, only the line that uses the definition of $\mu$ needs to know what $\mu$ stands for.
 
-# 13 Color-coding recurring terms
+## 3.4 Color-coding recurring terms
 
 When a long expression or derivation repeats a few terms many times, give each of those terms a color, and keep that color for it everywhere it appears. The reader can then follow each term from line to line, and can see the structure around it, such as which parts cancel and which factor out.
 
@@ -628,7 +634,28 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 >
 > In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once, and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
 
-# 14 Writing dot products
+## 3.5 Using the notation that best represents the concept
+
+Use the notation that best represents the concept being depicted. Choose the symbol, the macro and the name by asking what the object is, not by asking what is quicker to type or what the nearby text used. A symbol that fits a different concept sends the reader to the wrong idea.
+
+Two tests settle most choices:
+
+- **Be as specific as possible.** When a more specific symbol names the object, write that symbol rather than a generic one. A mean function is $\truemean$, through `\truemeanf{x}`, not a generic function $f$. A predicted value is $\predval$, through `\predval`, not a generic $f$, and the predicted value at an input $x$ is $\predvalf{x}$, through `\predvalf{x}`, not $f(x)$.
+- **Be as consistent as feasible.** Write one object with one symbol on every page, and on every site of a course sequence. When a page’s symbol differs from the one an earlier site uses for the same object, change the page to match the earlier site, unless the change would break an established convention of the field.
+
+The rules that follow are cases of this principle:
+
+- The predictor matrix and the design matrix are different objects, so they get different symbols.
+- The mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is a mean, so it is $\truemean$, not $\predfn$.
+- A predicted value is an estimated outcome, so it is $\predval$, not a value of a generic function.
+- The fitted prediction function is a prediction function, so it is named as one, not as a fitted mean function.
+- A reference formula is a general statement, so it is written in its general form, not for one example.
+
+When no rule covers a case, ask the same question: which symbol, name and form best represents the concept here? Then record the answer as a rule, with this principle as its reason.
+
+# 4 Writing vectors, matrices, and model formulas
+
+## 4.1 Writing dot products
 
 When two vectors multiply to give a number, write the product as a dot product, $\tilde{x} \cdot \tilde{\beta}$. Do not write it as a transpose product, $\tilde{x}' \tilde{\beta}$, or with inner-product brackets, $\langle \tilde{x}, \tilde{\beta} \rangle$. The dot shows one operation on two vectors. A transpose product asks the reader to picture a row vector times a column vector and to work out that the result is a single number.
 
@@ -650,26 +677,7 @@ Keep the transpose where the product is not a dot product of two vectors:
 
 Keep the inner-product brackets where the text means any inner product, such as a definition of an inner product space.
 
-# 15 Using the notation that best represents the concept
-
-Use the notation that best represents the concept being depicted. Choose the symbol, the macro and the name by asking what the object is, not by asking what is quicker to type or what the nearby text used. A symbol that fits a different concept sends the reader to the wrong idea.
-
-Two tests settle most choices:
-
-- **Be as specific as possible.** When a more specific symbol names the object, write that symbol rather than a generic one. A mean function is $\truemean$, through `\truemeanf{x}`, not a generic function $f$. A predicted value is $\predval$, through `\predval`, not a generic $f$, and the predicted value at an input $x$ is $\predvalf{x}$, through `\predvalf{x}`, not $f(x)$.
-- **Be as consistent as feasible.** Write one object with one symbol on every page, and on every site of a course sequence. When a page’s symbol differs from the one an earlier site uses for the same object, change the page to match the earlier site, unless the change would break an established convention of the field.
-
-The rules that follow are cases of this principle:
-
-- The predictor matrix and the design matrix are different objects, so they get different symbols.
-- The mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is a mean, so it is $\truemean$, not $\predfn$.
-- A predicted value is an estimated outcome, so it is $\predval$, not a value of a generic function.
-- The fitted prediction function is a prediction function, so it is named as one, not as a fitted mean function.
-- A reference formula is a general statement, so it is written in its general form, not for one example.
-
-When no rule covers a case, ask the same question: which symbol, name and form best represents the concept here? Then record the answer as a rule, with this principle as its reason.
-
-# 16 Writing the predictor and design matrices
+## 4.2 Writing the predictor and design matrices
 
 Write a matrix in matrix styling, not in the plain italic of a scalar. This holds for the predictor matrix $\mX$ in every file you edit: notes, assignments, solutions, slides and note sheets. A plain italic $X$ suggests a random variable or a single number. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the predictor matrix with the matrix macro `\mX`.
 
@@ -690,7 +698,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 >
 > The ✅ version shows which matrix holds the raw inputs and which holds the columns the model uses.
 
-# 17 Writing matrix elements
+## 4.3 Writing matrix elements
 
 Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: $\matr{W}_{ij}$, not $W_{ij}$. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.
 
@@ -708,7 +716,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 >
 > The ✅ version uses the same bold letter as the weight matrix $\matr{W}$, so the element is visibly a part of that matrix.
 
-# 18 Stating formulas in their general form
+## 4.4 Stating formulas in their general form
 
 On a reference sheet, a formula sheet or a summary, state each formula in its general form. Do not state it only for a specific example. A reader looks a formula up to apply it to a new case, and an example shows only one case.
 
@@ -724,7 +732,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 Put a specific case on the sheet only as a labeled example next to the general formula.
 
-# 19 Writing the mean function and the prediction function
+## 4.5 Writing the mean function and the prediction function
 
 Write the mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) as $\truemean$, not as $\predfn$. The mean function is the [population](../chapters/defining-terms.llms.md#def-population) mean of the outcome given the inputs, $\truemeanf{x}$. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\truemeanf{x}`.
 
@@ -740,7 +748,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 >
 > The ✅ version names the fitted prediction function where the concept is a prediction, and keeps $\truemean$ for the mean it is compared with.
 
-# 20 Naming covariates and their coefficients
+## 4.6 Naming covariates and their coefficients
 
 Give each named [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) a letter that suggests what it measures, and subscript its regression coefficient with that same letter. A reader then knows which covariate a coefficient multiplies without looking it up. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the coefficient of a covariate $A$ as `\coef{A}`, which prints $\coef{A}$.
 
@@ -756,7 +764,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 >
 > In the ✅ version, the coefficient $\coef{A}$ multiplies the gestational age $a$, so a reader sees at once that $\coef{A}$ is the difference in mean birthweight per week of gestational age, holding sex fixed.
 
-# 21 Writing the log-odds
+## 4.7 Writing the log-odds
 
 Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
 
@@ -770,7 +778,9 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 >
 > The ✅ version uses the lab’s symbol for the log-odds, so a reader who has seen $\logodds$ elsewhere recognizes it here.
 
-# 22 Writing out notational shorthands
+# 5 Introducing notation and stating assumptions
+
+## 5.1 Writing out notational shorthands
 
 A notational shorthand drops part of an expression that the writer expects the reader to fill in. The commonest case is leaving the limits off a sum, product, or integral, as in $\sum_x f(x)$. In permanent writing (notes, papers, and published slides), write the full form instead: $\sum_{x \in \mathcal{R}(X)} f(x)$, where $\mathcal{R}(X)$ is the set of values that $X$ can take.
 
@@ -794,7 +804,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 >
 > Each full form tells the reader the set the operator runs over: the values $X$ can take, and the indices of the $n$ observations.
 
-# 23 Stating assumptions before using them
+## 5.2 Stating assumptions before using them
 
 State each assumption before the step that uses it. A reader processes a derivation line by line, and a condition that arrives after the line it governs forces them to go back and reread that line with the condition in mind. A first-time reader may not realize the line was incomplete, and may conclude that the step is wrong or unjustified.
 
@@ -883,7 +893,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 >
 > In the ❌ version, the reader is told that the decomposition and the zero mean are conditions on the data. They are not. Defining $\noise = \Outvar - \truemeanf{\predvar}$ makes both statements true for every distribution of $\Outvar$ that has a finite population mean. The ✅ version puts the definitions under “Let:” and derives the zero mean. A real assumption, such as the noise variable being independent of the input value, can fail, so it belongs under “Assume:”.
 
-# 24 Choosing the verb for each step: let, suppose, by, and denote
+## 5.3 Choosing the verb for each step: let, suppose, by, and denote
 
 Each verb that opens a mathematical statement tells the reader what kind of statement follows. Use each verb only for its own job:
 
@@ -918,7 +928,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 The [`check-avoided-words` workflow](https://morrison-lab.github.io/gha/reference/check-avoided-words.html) in Morrison-Lab/gha flags “write $X$ for”, “writing $X$ for”, and “is written $X$” on the lines that a pull request adds. No check can tell a consequence from an assumption, because the answer depends on what the text has already defined, so a reviewer reads for the “let” and “suppose” rules.
 
-# 25 Separating the framing from the conclusions
+## 5.4 Separating the framing from the conclusions
 
 Put the framing in one paragraph and the conclusions drawn from it in the next. The framing is the setup that the conclusions rest on:
 
@@ -945,7 +955,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 >
 > In the ❌ version, one sentence defines $f$, computes its gradient, locates its zero, and concludes. In the ✅ version, the first paragraph holds the framing, which is $f$ and its gradient, and the second holds the conclusion.
 
-# 26 Writing a quantity’s symbol on the left
+## 5.5 Writing a quantity’s symbol on the left
 
 When you state the value of a quantity, write the quantity’s symbol as the left-hand side of the expression. A sentence such as “its value is” followed by an expression gives the expression a name in words only, so the reader has no symbol to cite in the steps that follow. Writing the symbol, an equals sign, and the expression names the quantity and gives its value together. Give the equation its own display when later steps refer to it.
 
@@ -968,7 +978,7 @@ The rule holds for any quantity that later steps use:
 >
 > The ✅ version supplies $\gradf{f}(\vx)$, which a later line can set equal to $\vzero_{2 \times 1}$.
 
-# 27 Choosing delimiters and scripts
+## 5.6 Choosing delimiters and scripts
 
 Choose each delimiter and each script by what it says, so a reader can tell the argument of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from a group of [term](../chapters/defining-terms.llms.md#def-term)s, and an index from a power.
 
