@@ -41,7 +41,7 @@ The same guidance applies to prose:
 write "for $x \in (0, 1)$" rather than
 "for $x$ between 0 and 1, exclusive".
 
-## When the middle term is not a single symbol
+## Constraining a complicated middle term
 
 Interval notation works best
 when the quantity being constrained is a single expression.
