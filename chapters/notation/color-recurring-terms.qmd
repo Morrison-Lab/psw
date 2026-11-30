@@ -21,8 +21,7 @@ Follow these guidelines:
   A term printed in vermillion in one display stays vermillion in the next display. <!-- check-term-links: allow: a term of an expression, not a technical word -->
 - **State the color key in words before the display**,
   so the [expression](https://morrison-lab.github.io/mcs/expressions-algorithms.html#def-expression) still reads without color:
-  in grayscale print, in Word output, and for readers who do not see the difference. <!-- check-term-links: allow: Word output is a document format, not a function's value -->
-
+  in grayscale print, in Word output, and for readers who do not see the difference.
 
 Coloring does not replace [abstracting sub-expressions you are not manipulating](#abstract-unused-subexpressions).
 Abstract a long sub-expression into a symbol first,
