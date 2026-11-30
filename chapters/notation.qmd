@@ -66,6 +66,10 @@ that make quantitative writing easier to read.
 
 {{< include notation/abstract-unused-subexpressions.qmd >}}
 
+# Color-coding recurring terms
+
+{{< include notation/color-recurring-terms.qmd >}}
+
 # Writing dot products
 
 {{< include notation/dot-products.qmd >}}
