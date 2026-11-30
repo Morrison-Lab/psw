@@ -33,21 +33,21 @@ see the [Color where a result is used](#color-where-a-result-is-used) section.
 
 ## Coloring a matrix and two vectors that recur
 
-The expression below repeats the matrix $\inv{\covmat}$ four times
+A sum of four bilinear and quadratic forms repeats the matrix $\inv{\covmat}$ four times
 and each of the vectors $\vm_1$ and $\vm_0$ twice.
 
 > ❌
 > $$
 > \bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
-> $$
+> $$ {#eq-color-recurring-terms-uncolored}
 >
 > ✅ Write $\inv{\covmat}$ in vermillion, $\vm_1$ in blue, and $\vm_0$ in violet:
 > $$
 > \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
 > - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
 > - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
-> $$
+> $$ {#eq-color-recurring-terms-colored}
 
 In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once,
 and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
