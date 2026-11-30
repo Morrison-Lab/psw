@@ -1,6 +1,6 @@
 ::: {#def-operator-precedence}
 
-## Operator precedence
+### Operator precedence
 
 **Operator precedence** is the convention that decides
 which operator in an unparenthesized expression applies first,
@@ -33,7 +33,7 @@ Two cases come up most often:
 
 ::: {#exm-precedence-parentheses-relations}
 
-## Parenthesizing relations beside a connective
+### Parenthesizing relations beside a connective
 
 > ❌ $\set{x : x \in A \lor x \in B}$ <!-- check-precedence-parens: allow -->
 >
@@ -47,7 +47,7 @@ Two cases come up most often:
 
 ::: {#exm-precedence-parentheses-connectives}
 
-## Parenthesizing two kinds of connective
+### Parenthesizing two kinds of connective
 
 > ❌ $P \land Q \lor R$ <!-- check-precedence-parens: allow -->
 >

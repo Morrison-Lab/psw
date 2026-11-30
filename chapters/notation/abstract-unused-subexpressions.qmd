@@ -15,7 +15,7 @@ before the first line that uses the symbol.
 
 ::: {#exm-abstract-unused-subexpressions}
 
-## Abstracting the population mean
+### Abstracting the population mean
 
 Suppose a derivation expands the [variance](defining-terms.qmd#def-variance-expression-and-prose) of a random variable $X$.
 

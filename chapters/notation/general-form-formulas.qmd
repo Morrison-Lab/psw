@@ -6,7 +6,7 @@ and an example shows only one case.
 
 ::: {#exm-general-form-formula}
 
-## Stating the chain rule
+### Stating the chain rule
 
 > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 >

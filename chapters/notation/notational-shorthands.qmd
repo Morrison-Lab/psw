@@ -26,7 +26,7 @@ catalogs common shorthands and their full forms.
 
 ::: {#exm-notational-shorthand}
 
-## Writing out the limits of a sum and the range of an index
+### Writing out the limits of a sum and the range of an index
 
 For a discrete random variable $X$:
 

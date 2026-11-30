@@ -17,7 +17,7 @@ and use only the chosen name afterward
 
 ::: {#exm-name-matches-notation}
 
-## Matching a name to its notation
+### Matching a name to its notation
 
 > ❌ Compute the dot product $\tilde{a}' \tilde{b}$.
 >
@@ -47,7 +47,7 @@ Before you release a document that reuses a quantity from another one,
 search both for its name and its symbols,
 and make them agree.
 
-### Label every inline symbol
+## Label every inline symbol
 
 In prose, write a text label next to every inline math symbol.
 The label tells the reader what the symbol stands for
@@ -56,7 +56,7 @@ Put the label before the symbol, as in "the population noise variance, $\sigma^2
 
 ::: {#exm-label-inline-symbol}
 
-## Labeling a symbol in a list of quantities
+### Labeling a symbol in a list of quantities
 
 > ❌ Which of the three quantities
 > (squared bias, variance of $\hat{y}$, $\sigma^2$) <!-- check-term-links: allow -->
