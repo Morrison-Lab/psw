@@ -16,10 +16,16 @@ local MACROS_FILE = "_math-macros.tex"
 -- prints such math as raw source. Simpler Word-only forms of those:
 -- - the tilde-under vector, drawn with \smash, \raise and \hbox;
 -- - \textcolor, which Word math has no counterpart for, so the text stays
---   and the color goes.
+--   and the color goes;
+-- - the recurring-term colors (\colorterma, \colortermb, \colortermc), whose
+--   \color[RGB]{...} form texmath cannot read, so the term stays and the
+--   color goes. The color key stated in words still reads.
 local DOCX_OVERRIDES = [[
 \newcommand{\vecf}[1]{\underset{\sim}{#1}}
 \providecommand{\textcolor}[2]{#2}
+\providecommand{\colorterma}[1]{{#1}}
+\providecommand{\colortermb}[1]{{#1}}
+\providecommand{\colortermc}[1]{{#1}}
 ]]
 
 -- The tilde-under vector as the reader expands it:

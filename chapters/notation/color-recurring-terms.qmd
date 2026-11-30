@@ -33,7 +33,7 @@ see the [Color where a result is used](#color-where-a-result-is-used) section.
 
 ## Coloring a matrix and two vectors that recur
 
-A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of four [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form)
+A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form)
 repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times
 and each of the vectors $\vm_1$ and $\vm_0$ twice.
 
