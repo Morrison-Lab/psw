@@ -1,24 +1,24 @@
 When a long expression or derivation repeats a few terms many times, <!-- check-term-links: allow: a term of an expression, not a technical word -->
 give each of those terms a color, <!-- check-term-links: allow: a term of an expression, not a technical word -->
 and keep that color for it everywhere it appears.
-The reader can then follow each term from line to line,
+The reader can then follow each term from line to line, <!-- check-term-links: allow: a term of an expression, not a technical word -->
 and can see the structure around it,
 such as which parts cancel and which factor out.
 
 Follow these guidelines:
 
-- **Color only the recurring terms.**
-  Leave the [operators](https://morrison-lab.github.io/mcs/functions.html#def-operator), and the terms that appear once, in the text color.
+- **Color only the recurring terms.** <!-- check-term-links: allow: a term of an expression, not a technical word -->
+  Leave the [operators](https://morrison-lab.github.io/mcs/functions.html#def-operator), and the terms that appear once, in the text color. <!-- check-term-links: allow: a term of an expression, not a technical word -->
 - **Use at most three colors in one display.**
   Past three, the colors are harder to tell apart than the structure they are meant to show.
 - **Use the shared macros, in order.**
-  Write the first recurring term as `\colorterma{...}`, the second as `\colortermb{...}`, and the third as `\colortermc{...}`.
+  Write the first recurring term as `\colorterma{...}`, the second as `\colortermb{...}`, and the third as `\colortermc{...}`. <!-- check-term-links: allow: a term of an expression, not a technical word -->
   Their colors stay legible on light and dark pages,
   and stay distinct for most color-blind readers,
   as the macros' [notes on recurring-term colors](https://morrison-lab.github.io/macros/notation-choices.html#sec-recurring-term-colors) explain.
   Raw `\textcolor{blue}{...}` and the named-color macros, such as `\blue`, nearly vanish on a dark page.
-- **Keep each color's meaning across the passage.**
-  A symbol printed in vermillion in one display stays vermillion in the next display.
+- **Keep each term's color across the passage.** <!-- check-term-links: allow: a term of an expression, not a technical word -->
+  A term printed in vermillion in one display stays vermillion in the next display. <!-- check-term-links: allow: a term of an expression, not a technical word -->
 - **State the color key in words before the display**,
   so the expression still reads without color:
   in grayscale print, in Word output, and for readers who do not see the difference.
