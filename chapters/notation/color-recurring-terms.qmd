@@ -1,5 +1,5 @@
 When a long expression or derivation repeats a few terms many times, <!-- check-term-links: allow: a term of an expression, not a technical word -->
-give each of those terms a color,
+give each of those terms a color, <!-- check-term-links: allow: a term of an expression, not a technical word -->
 and keep that color for it everywhere it appears.
 The reader can then follow each term from line to line,
 and can see the structure around it,
