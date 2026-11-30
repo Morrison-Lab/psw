@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-11-29 23:07:55 (PST)
+Last modified: 2026-11-29 23:13:52 (PST)
 
 > **NOTE:**
 >
@@ -605,7 +605,36 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 >
 > In the ❌ version, $\E{X}$ is a constant that no step manipulates until the last one, yet it clutters every line. In the ✅ version, only the line that uses the definition of $\mu$ needs to know what $\mu$ stands for.
 
-## 3.4 Using the notation that best represents the concept
+## 3.4 Color-coding recurring terms
+
+When a long expression or derivation repeats a few terms many times, give each of those terms a color, and keep that color for it everywhere it appears. The reader can then follow each term from line to line, and can see the structure around it, such as which parts cancel and which factor out.
+
+Follow these guidelines:
+
+- **Color only the recurring terms.** Leave the [operators](https://morrison-lab.github.io/mcs/functions.html#def-operator), and the terms that appear once, in the text color.
+- **Use at most three colors in one display.** Past three, the colors are harder to tell apart than the structure they are meant to show.
+- **Use the shared macros, in order.** Write the first recurring term as `\colorterma{...}`, the second as `\colortermb{...}`, and the third as `\colortermc{...}`. Their colors stay legible on light and dark pages, and stay distinct for most color-blind readers, as the macros’ [notes on recurring-term colors](https://morrison-lab.github.io/macros/notation-choices.html#sec-recurring-term-colors) explain. Raw `\textcolor{blue}{...}` and the named-color macros, such as `\blue`, nearly vanish on a dark page.
+- **Keep each term’s color across the passage.** A term printed in vermillion in one display stays vermillion in the next display.
+- **State the color key in words before the display**, so the [expression](https://morrison-lab.github.io/mcs/expressions-algorithms.html#def-expression) still reads without color: in grayscale print, in Word output, and for readers who do not see the difference.
+
+Coloring does not replace [abstracting sub-expressions you are not manipulating](#abstract-unused-subexpressions). Abstract a long sub-expression into a symbol first, then color the symbol if it still recurs. To color an intermediate [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) where a [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation) uses it, see the [Color where a result is used](#color-where-a-result-is-used) section.
+
+> **NOTE:**
+>
+> **Example 26 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+>
+> > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
+> > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
+> > \tag{1}$$
+> >
+> > ✅ Write $\inv{\covmat}$ in vermillion, $\vm_1$ in blue, and $\vm_0$ in violet: $$\bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
+> > - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
+> > - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
+> > \tag{2}$$
+>
+> In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once, and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
+
+## 3.5 Using the notation that best represents the concept
 
 Use the notation that best represents the concept being depicted. Choose the symbol, the macro and the name by asking what the object is, not by asking what is quicker to type or what the nearby text used. A symbol that fits a different concept sends the reader to the wrong idea.
 
@@ -632,7 +661,7 @@ When two vectors multiply to give a number, write the product as a dot product, 
 
 > **NOTE:**
 >
-> **Example 26 (Writing a dot product)**  
+> **Example 27 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -661,7 +690,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 27 (Predictor matrix and design matrix)**  
+> **Example 28 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -679,7 +708,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 28 (Writing a matrix element)**  
+> **Example 29 (Writing a matrix element)**  
 >
 > > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 > >
@@ -693,7 +722,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 > **NOTE:**
 >
-> **Example 29 (Stating the chain rule)**  
+> **Example 30 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -711,7 +740,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 30 (Mean function and fitted prediction function)**  
+> **Example 31 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -727,7 +756,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 31 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 32 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -741,7 +770,7 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 > **NOTE:**
 >
-> **Example 32 (Argument of the logistic function)**  
+> **Example 33 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -761,7 +790,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 33 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 34 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
@@ -799,7 +828,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 34 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 35 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -820,7 +849,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 35 (Writing several assumptions as one list)**  
+> **Example 36 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -834,7 +863,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 36 (Writing several names as one list)**  
+> **Example 37 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -848,7 +877,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 37 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 38 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -877,7 +906,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 38 (Stating a consequence with “by”)**  
+> **Example 39 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -889,7 +918,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 39 (Naming notation with “denote”)**  
+> **Example 40 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -914,7 +943,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 40 (Separating the function and its gradient from the stationary point)**  
+> **Example 41 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -939,7 +968,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 41 (Writing the gradient with its symbol)**  
+> **Example 42 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -975,7 +1004,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 42 (A characteristic with its own symbol)**  
+> **Example 43 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
