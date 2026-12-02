@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 23:41:20 (PST)
+Last modified: 2026-12-02 00:04:22 (PST)
 
 Software projects depend on short documents:
 
@@ -26,7 +26,9 @@ Readers of these documents often arrive without context on the change, so the ru
 - [Scan for clichés](../chapters/avoid-cliches.llms.md) before you post non-trivial prose. Skip the scan for code, terse status lines, and short replies, which are too short to contain a cluster of tells.
 - [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
 
-# 2 Say what changed and why
+# 2 Report changes and findings
+
+## 2.1 Say what changed and why
 
 - Open a pull request description with the behavior a reader would see before and after the change.
 - Explain the reason for the change in the commit message, not only the content of the diff.
@@ -37,7 +39,7 @@ Readers of these documents often arrive without context on the change, so the ru
 >
 > ✅ Label the y-axis in original units, so the figure no longer shows log-odds.
 
-# 3 Settle each question you raise
+## 2.2 Settle each question you raise
 
 Answer each question that a review, a reply, or a status note raises. When you can check the answer, check it and state it. When you cannot, say what you did not check, why, and who will check it. A sentence that only reports that a question is open leaves the reader to find out who owns it, and nobody may own it.
 
@@ -49,19 +51,19 @@ A review that follows an earlier review settles each earlier finding by name: fi
 >
 > ✅ I did not re-read the earlier findings, because this review covers only the new commit; the next full review checks them.
 
-“State what you checked and what you did not”, in the [Say what changed and why](#say-what-changed-and-why) section, asks for the second ✅ form only when the first is out of reach. The ❌ sentence also breaks the rules of two sections of Conciseness: the [Write in the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) section and the [Make the actor the subject, not a clause](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) section.
+“State what you checked and what you did not”, in the [Say what changed and why](#say-what-changed-and-why) section, asks for the second ✅ form only when the first is out of reach. The ❌ sentence also breaks the rules of two sections of Conciseness: the [Write in the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) section and the rule to [make the actor the subject, not a clause](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) in the [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject) section.
 
-# 4 Decide writing style here, not by imitation
+# 3 Decide writing style here, not by imitation
 
 The repo maintainers make each writing-style decision explicitly and record it in this book. Take a writing-style choice from this book, not from the prose around your edit. A neighboring page shows what someone wrote once, not what the maintainers decided. When this book does not say how to write something, raise the question as an [issue on psw](https://github.com/Morrison-Lab/psw/issues), with your recommendation, instead of copying a nearby page. Code style follows the same rule in [psc](https://morrison-lab.github.io/psc/).
 
-# 5 Comment code sparingly
+# 4 Comment code sparingly
 
 - Write a comment that says why the code does what it does, and let the code say what it does.
 - Keep each comment as short as it can be while still giving the reason.
 - Update or delete a comment when the code changes.
 
-# 6 Check CRAN before you name an R package
+# 5 Check CRAN before you name an R package
 
 Before you propose a name for an R package, check that nobody already uses it. Search these places, and report the result with the name:
 
@@ -71,12 +73,12 @@ Before you propose a name for an R package, check that nobody already uses it. S
 
 A name that CRAN has used is usually unavailable for a new package and confuses users, so pick a different name.
 
-# 7 Write release notes for the user
+# 6 Write release notes for the user
 
 - Describe each change by its effect on the user, not by the file that changed.
 - Put breaking changes first, because the user must act on them.
 
-# 8 Nest document source files by heading level
+# 7 Nest document source files by heading level
 
 Split a long Quarto document into files that follow its headings:
 
