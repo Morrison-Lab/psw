@@ -48,6 +48,29 @@ Use the notation to match:
   and say "evaluated at" when you substitute a point into it.
 - Denote a value by $\mu(x_i)$, or call it "the value of $\mu$ at $x_i$".
 
+Show the argument on both sides of an equation between values
+(Ezra, 2026-12-02, reviewing lds#3538).
+When one side of an equation depends on an input $\predvar$,
+write every value on the other side that also depends on $\predvar$ with its argument,
+so the reader sees that the two sides are about the same input.
+The same holds in each line of a proof of that equation,
+and in a sentence that says which input a value is at, such as "the prediction at $\predvar$".
+A value whose input nothing in the equation or sentence names may drop its argument.
+
+::: {#exm-argument-both-sides}
+
+### Showing the input on both sides
+
+> ❌ $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$
+>
+> ✅ $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$
+
+The right side of the ❌ equation depends on $\predvar$,
+and the left side does not say which input its prediction is at,
+so the reader cannot tell that both sides are about the same input.
+
+:::
+
 ::: {#def-fitted-value}
 
 ### Fitted value

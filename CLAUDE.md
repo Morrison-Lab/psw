@@ -109,6 +109,10 @@ callouts (config + color palette live in `_quarto-website.yml`).
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
 - **Link check**: tuned in `lychee.toml`; fix broken links rather than adding
   exceptions.
+  A link into a private repository, such as an `lds` or `mlg` pull request, returns a 404 to the link checker,
+  which fails the check.
+  Name such a source in plain text (`lds#3532`), not as a link
+  (psw#735 cost a push, 2026-12-02).
 - **Serial comma**: gha's `check-serial-comma` fails a changed line that lists three or more items
   without a comma before the final "and" or "or".
   Write "samples, splits, and results", not "samples, splits and results". <!-- check-serial-comma: allow -->
@@ -121,6 +125,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
   `CAW_BASE_REF=origin/main CAW_GLOBS='*.qmd *.md' python3 ../gha/check-avoided-words/check-avoided-words.py`
   (psw#709 cost two pushes on one filler word, 2026-11-24).
   Quoting a flagged word, even in a note about the check, trips it too.
+- **Equation labels**: gha's `check-equation-labels` fails a `$$ ... $$` display a PR adds with no `{#eq-...}` after its closing `$$`,
+  a display inside a blockquoted ❌ or ✅ example included (psw#736 cost a push, 2026-12-02).
+  Run `CEL_BASE_REF=origin/main python3 ../gha/check-equation-labels/check-equation-labels.py` before the first push of math.
 - **PDF glyphs**: the PDF build fails on any character its fonts cannot print,
   instead of leaving a blank (psw#387).
   Write a Greek letter or other symbol as math through a shared macro,
@@ -135,6 +142,13 @@ callouts (config + color palette live in `_quarto-website.yml`).
   The check rejects a pragma with no reason (psw#586).
   Link a plural through its singular stem, as in `[term](...)s`:
   the checker learns a plural link text as a separate term.
+- **Heading siblings**: gha's `check-heading-siblings` fails a PR that adds a heading to a page
+  with more than seven sibling headings at that level, or that leaves a heading as a lone child.
+  Most chapters are already over the limit at level 1, so a new rule there cannot get a level-1 heading of its own.
+  Fold it into the closest existing section with an explicit anchor (`[]{#rule-id}`),
+  or group it with a related section under a new parent that keeps the count at seven or fewer
+  (psw#734 did both, 2026-12-02).
+  Run `CHS_BASE_REF=origin/main CHS_GLOBS='*.qmd' python3 ../gha/check-heading-siblings/check-heading-siblings.py` before the first push.
 - **Re-running the Claude review**: a `/review` comment does not start one here.
   Run the `claude-code-review.yml` workflow with the PR number
   (`workflow_dispatch` input `pr_number`); a push also starts one.
