@@ -107,10 +107,12 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Be concise:**
   Definitions should be brief and focused,
   using only the words necessary to convey the meaning.
-  A definition block holds the defining statement and nothing else:
-  no examples, special cases, motivation or caveats.
-  The one exception is the graph of a function of one or two inputs
-  (see *Graph a function of one or two inputs in its definition*, below).
+  A definition block holds the defining statement,
+  with no examples, special cases, motivation, or caveats.
+  It may carry an optional schematic that shows the general idea
+  (see the principle *Follow every definition with an example that has a figure*),
+  and the HTML comments that exempt it from checks, listed in that principle.
+  The reader never sees these comments.
 
 - **State technical definitions and results in both prose and a display equation:**
   Give a quantitative term, or a theorem or corollary,
@@ -140,24 +142,36 @@ Follow these principles when introducing new [term](#def-term)s:
 
   not the two sums that RSS and TSS stand for.
 
-- **Graph a function of one or two inputs in its definition:**
-  Every definition of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of one or two inputs
-  includes a graph of that function,
-  in 2D for one input and in 3D for two inputs (Ezra, 2026-11-10).
-  Put the graph in the definition block, after the defining equation.
-  Draw a 3D graph by the rules in [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs).
-
-- **Follow the definition of a geometric term with an example that has a figure:**
-  When a [term](#def-term) names a geometric object,
-  such as a curve, a plane, a distance, a margin, a boundary, or a region,
-  the first example after its definition includes a figure that draws the object
-  (Ezra, 2026-11-22).
+- **Follow every definition with an example that has a figure:**
+  Each definition is followed by an example,
+  and the first example after it includes a figure of its specific case
+  unless nothing can be drawn
+  (Ezra, 2026-12-01).
+  A figure has to plot something specific,
+  so a figure inside a definition either narrows the definition to one case
+  or is a schematic that shows only the general idea.
+  The definition stays general,
+  and the figure goes in the example, where the specifics are.
   For example, the [precision-recall curve](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve) of a score
   is followed by an example that plots the curve for one score on real data,
   not only a table of the curve's points.
-  The definition says what the object is,
-  and the figure shows the reader its shape.
-  The `check-geometric-figures` check in gha flags a geometric definition whose next example has no figure.
+  For a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of one or two inputs,
+  the example graphs one specific function that fits the definition,
+  in 2D for one input,
+  or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section.
+  A definition may still carry a schematic that shows the general idea,
+  such as a tangent line touching a generic curve,
+  but a schematic is optional and does not replace the example's figure.
+  When nothing can be drawn,
+  put `<!-- no-figure: reason -->` in the definition,
+  and in the definition of a function also `<!-- no-graph: reason -->`.
+  This rule replaces two narrower ones:
+  a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10),
+  and a figured example after each definition of a geometric term (Ezra, 2026-11-22).
+  In gha, `check-geometric-figures` flags a definition whose next example has no figure,
+  and `check-function-graphs` flags a function definition whose next example has no graph;
+  `check-geometric-figures` reads only `no-figure` and `check-function-graphs` only `no-graph`,
+  so a function definition with nothing to draw needs both.
 
 - **Open a definition with the bold [term](#def-term) as its subject:**
   Start the sentence with the term, then state what it is,
@@ -897,13 +911,14 @@ Follow these principles when introducing new [term](#def-term)s:
   a value of the outcome's type.
   The macro `\candpredvalf{l}{x}` takes a candidate index $l$ and a covariate value $x$,
   and prints the prediction of candidate $l$'s fitted model at $x$.
-  Suppress the covariate value where it is not salient:
-  write `\predval` when the sentence is not about which covariate value the prediction is at,
-  and `\predvalf` or `\candpredvalf` only when the covariate value matters,
-  such as when comparing predictions at two covariate values or averaging a prediction over them.
-  For example, write $\predval$ in "the bias of the prediction $\predval$" when one covariate value is fixed throughout,
-  write $\predvalf{\predvar}$ and $\candpredvalf{\icand}{\predvar}$ when the covariate value is salient,
-  and never $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
+  Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere,
+  as [Show the argument on both sides](notation.qmd#exm-argument-both-sides) requires,
+  and write its population mean over training sets as `\Epredvalf{x}`, not `\Epredval`.
+  For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$,
+  not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
+  Write `\predval` only where nothing in the equation or the sentence names the covariate value,
+  such as "the bias of the prediction $\predval$" in a sentence about predictions in general.
+  Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$. <!-- check-fform-paren: allow -->
 
 - **Apply a function to its argument with the macro's f form:**
   Where a macro names a function, such as a fitting procedure,
