@@ -347,7 +347,8 @@ The `check-solution-citations` workflow covers only the citation of solutions.
 # Frame a result as a case of a standard result, and cite it
 
 When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one,
-state it in the standard result's terms and cite that result,
+state it in the standard result's terms and cite that result, <!-- check-term-links: allow: terms here means wording, not a defined term of a definition div -->
+
 instead of deriving it again.
 Name the object that the standard result is about,
 show that the new object is one,
@@ -363,13 +364,13 @@ a course on prediction can cite the statistics notes for a fact about estimators
 
 > ❌ The proof adds and subtracts the average fit inside the square,
 > expands it,
-> and shows that each cross term has expected value zero.
+> and shows that each cross term has expected value zero. <!-- check-term-links: allow: a cross term is a summand of an expanded square, not a defined term -->
 >
-> ✅ The prediction $\predvalf{x}$ is an estimator of the population mean $\truemeanf{x}$.
-> Its expected squared error is the noise variance plus its expected squared estimation error $\ESEE{\predvalf{x}}$,
+> ✅ The prediction $\predvalf{x}$ is an estimator of the [population](defining-terms.qmd#def-population) mean $\truemeanf{x}$.
+> Its expected squared error is the noise [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) plus its expected squared estimation error $\ESEE{\predvalf{x}}$,
 > which is its mean squared error as an estimator,
 > so the [mean squared error decomposition](https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance)
-> splits it into the squared bias plus the variance.
+> splits it into the squared [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) plus the variance.
 
 The ❌ proof derives a second time what the statistics notes already prove for every estimator.
 The ✅ proof frames the prediction as an estimator,
