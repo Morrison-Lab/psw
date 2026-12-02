@@ -6,8 +6,8 @@ even when the object itself depends on a simpler index, such as an input value.
 The argument then tells the reader what the quantity measures,
 and the same notation works for any other object of the same kind.
 The shared macros already follow this rule for an estimator:
-its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) is written $\Bias{\hparam}$,
-and its [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) is written $\Var{\hparam}$.
+$\Bias{\hparam}$ denotes its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias),
+and $\Var{\hparam}$ denotes its [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance).
 The notation names the estimator,
 not the sample size,
 although both quantities can change with the sample size.
@@ -18,7 +18,7 @@ although both quantities can change with the sample size.
 
 > ❌ The expected squared error at the input value $\predvar$ is $\ESE{\predvar}$.
 >
-> ✅ The expected squared error of the prediction $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
+> ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
 
 The expected squared error averages the squared difference between a new outcome at the input value $\predvar$
 and the prediction $\predvalf{\predvar}$.
