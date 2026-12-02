@@ -149,7 +149,7 @@ Follow these principles when introducing new [term](#def-term)s:
   (Ezra, 2026-12-01).
   A figure has to plot something specific,
   so a figure inside a definition either narrows the definition to one case
-  or is too vague to show anything.
+  or is a schematic that shows only the general idea.
   The definition stays general,
   and the figure goes in the example, where the specifics are.
   For example, the [precision-recall curve](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve) of a score
