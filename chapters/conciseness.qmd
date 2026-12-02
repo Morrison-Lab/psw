@@ -133,6 +133,33 @@ unless it sets a scope that the whole paragraph depends on.
 >
 > ✅ A common cause of garden-path sentences in technical writing is a missing *that*.
 
+[]{#make-the-actor-the-subject-not-a-clause}
+Make the person or the object that acts the subject of the sentence,
+not a whole clause such as "whether the test passed" or "that the model overfits".
+A clause as the subject makes the reader hold it
+until the verb arrives to say what the clause is for.
+It also tends to drop the actor:
+the sentence reports that a question is open
+and does not say who could close it.
+Move the clause after the verb, and name the actor as the subject.
+
+> ❌ Whether the earlier findings are still open is not settled by this review.
+>
+> ✅ This review does not check whether the earlier findings are still open.
+>
+> ✅ The earlier findings on lines 12 and 40 are fixed.
+> The finding on line 75 is still open.
+
+The second ✅ pair answers the question instead of reporting that it is open.
+Prefer that form
+whenever the writer can settle the question,
+as the [Settle each question you raise](software-text.qmd#settle-each-question-you-raise) section explains.
+
+A clause that sets a condition and ends in a comma,
+as in "Whether or not the test passes, we merge on Friday",
+is not the subject.
+The first rule of this section covers that case.
+
 # Put the emphatic words at the end
 
 The end of a sentence is the position the reader remembers.
