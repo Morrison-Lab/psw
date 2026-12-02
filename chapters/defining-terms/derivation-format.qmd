@@ -65,7 +65,7 @@ Follow these principles:
   is an ordinary step, not the pattern to avoid.
   gha's [`check-derivations`](https://github.com/Morrison-Lab/gha/tree/main/check-derivations)
   fails such a step in a checked derivation, whatever its justification says,
-  and `check-avoided-words` flags the phrase on any page.
+  and `check-avoided-words` flags the phrase "adding and subtracting" on any page. <!-- check-avoided-words: allow -->
 
 ::: {#def-sample-mean}
 
