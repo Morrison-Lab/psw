@@ -51,6 +51,12 @@ jobs:
       # (Morrison-Lab/macros), is public, so the review workflow's
       # anonymous-clone notice is harmless.
       # Remove this if a private submodule is ever added.
+      # Tracked exception (psw#743; Ezra approved, 2026-12-02): CodeQL
+      # default setup warns when GitHub's processing queue is slow, after a
+      # successful analysis. Its runs answer 403 "cannot be retried", so the
+      # warning would hold the gate red until a new commit.
+      # Alerts still come from the separate CodeQL check run.
       allow-patterns: |
         SUBMODULES_TOKEN is empty; cloning submodules anonymously
+        Timed out waiting for analysis to finish processing
     #   levels: 'warning,failure'              # skip notices
