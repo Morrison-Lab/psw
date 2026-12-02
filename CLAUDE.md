@@ -88,6 +88,16 @@ callouts (config + color palette live in `_quarto-website.yml`).
 - **Local preview**: `quarto preview` (live reload). Full build:
   `quarto render`. To verify a single page, render just it
   (`quarto render <file>.qmd --to html`).
+- **New sections**: put the body of a new section in its own include file,
+  `chapters/<chapter>/<slug>.qmd`, with the heading and the include left in the chapter,
+  even in a chapter that has no includes yet (`.github/copilot-instructions.md`, "When to Create a New Include File").
+  gha's `check-heading-siblings` fails a touched page with more than 7 sibling headings or a lone child heading,
+  and most chapters already have more than 7 level-1 headings,
+  so add the section as `##` under an existing parent;
+  if that parent has no child heading yet, give its existing body a `##` heading too
+  (psw#726, psw#727, and psw#729 each cost a push, 2026-12-01).
+  Run the siblings check before the first push:
+  `CHS_BASE_REF=origin/main CHS_PATHS_IGNORE='_extensions/**,**/outtakes/**,latex-macros/**' python3 ../gha/check-heading-siblings/check-heading-siblings.py`.
 - **New chapters**: add the page under `chapters/` and link it in the navbar in
   `_quarto-website.yml`.
 - **Spell check**: add words to `inst/WORDLIST` rather than disabling the
