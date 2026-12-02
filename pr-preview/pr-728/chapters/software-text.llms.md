@@ -4,12 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:48:38 (PST)
+Last modified: 2026-12-02 10:20:00 (PST)
 
 Software projects depend on short documents:
 
 - pull requests
 - issues
+- reviews and review comments
 - commit messages
 - READMEs
 - code comments
@@ -25,7 +26,9 @@ Readers of these documents often arrive without context on the change, so the ru
 - [Scan for clichés](../chapters/avoid-cliches.llms.md) before you post non-trivial prose. Skip the scan for code, terse status lines, and short replies, which are too short to contain a cluster of tells.
 - [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
 
-# 2 Say what changed and why
+# 2 Report changes and findings
+
+## 2.1 Say what changed and why
 
 - Open a pull request description with the behavior a reader would see before and after the change.
 - Explain the reason for the change in the commit message, not only the content of the diff.
@@ -35,6 +38,20 @@ Readers of these documents often arrive without context on the change, so the ru
 > ❌ Update plotting code.
 >
 > ✅ Label the y-axis in original units, so the figure no longer shows log-odds.
+
+## 2.2 Settle each question you raise
+
+Answer each question that a review, a reply, or a status note raises. When you can check the answer, check it and state it. When you cannot, say what you did not check, why, and who will check it. A sentence that only reports that a question is open leaves the reader to find out who owns it, and nobody may own it.
+
+A review that follows an earlier review settles each earlier finding by name: fixed, with the commit or line that fixed it, or still open, with what remains.
+
+> ❌ Whether the earlier findings are still open is not settled by this review.
+>
+> ✅ The two earlier findings are fixed: the unlinked [term](../chapters/defining-terms.llms.md#def-term) on line 12 now links its definition, and the passive sentence on line 40 now names its actor.
+>
+> ✅ I did not re-read the earlier findings, because this review covers only the new commit; the next full review checks them.
+
+“State what you checked and what you did not”, in the [Say what changed and why](#say-what-changed-and-why) section, asks for the second ✅ form only when the first is out of reach. The ❌ sentence also breaks the rules of two sections of Conciseness: the [Write in the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) section and the rule to [make the actor the subject, not a clause](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) in the [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject) section.
 
 # 3 Decide writing style here, not by imitation
 
