@@ -189,8 +189,8 @@ Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def
 An algorithm takes its input,
 maps the input to an output,
 and returns the output.
-It does not "get" its input or "give" its output,
-which are informal verbs that hide which object is the input and which is the output.
+It does not "get" its input or "give" its output.
+Those informal verbs hide which object is the input and which is the output.
 
 > ❌ The learning algorithm gives the same fitted model whenever it gets the same training set.
 >
