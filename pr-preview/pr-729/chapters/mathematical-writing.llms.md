@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:38:49 (PST)
+Last modified: 2026-12-01 16:50:25 (PST)
 
 > **NOTE:**
 >
@@ -188,6 +188,8 @@ The `check-solution-citations` workflow in [`Morrison-Lab/gha`](https://github.c
 
 # 9 Keep each div minimal: cite, never inline
 
+## 9.1 Cite each reusable step as its own result
+
 Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.
 
 > **NOTE:**
@@ -204,23 +206,23 @@ No div repeats reasoning that it could cite instead. Two arguments that share a 
 
 No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces. The `check-solution-citations` workflow covers only the citation of solutions.
 
-# 10 Frame a result as a case of a standard result, and cite it
+## 9.2 Frame a result as a case of a standard result, and cite it
 
-When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one, state it in the standard result’s terms and cite that result, instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about estimators.
+When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
 
 > **NOTE:**
 >
-> **Example 10 (Splitting a prediction’s expected squared error through an estimator’s mean squared error)**  
+> **Example 10 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
-> > ✅ The prediction $\predvalf{x}$ is an estimator of the [population](../chapters/defining-terms.llms.md#def-population) mean $\truemeanf{x}$. Its expected squared error is the noise [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) plus its expected squared estimation error $\ESEE{\predvalf{x}}$, which is its mean squared error as an estimator, so the [mean squared error decomposition](https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance) splits it into the squared [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) plus the variance.
+> > ✅ The prediction $\predvalf{\predvar}$ is a one-dimensional [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) of the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population) mean $\truemeanf{\predvar}$, and its expected squared estimation error $\ESEE{\predvalf{\predvar}}$ is its [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse) as that estimator. So the [mean squared error decomposition](https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance) splits that estimation error into the squared [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) plus the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the prediction.
 >
-> The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the second split is one citation. The bias-variance decomposition in the machine learning notes takes the ✅ route: it names its second term the expected squared estimation error of the prediction and links it to the mean squared error of an estimator in the statistics notes.
+> The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the split is one citation. As of 2026-12-01, the machine learning notes take each route once. The proof of their [theorem that splits off the noise variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise) is one citation of the statistics notes, the ✅ route. The proof of their [theorem that splits the expected squared estimation error](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-bias) derives the split again, the ❌ route that this rule replaces.
 
 Deciding that two results are cases of one takes the meaning of both, so no check can enforce this rule, and review does.
 
-# 11 Use no symbol that the statement does not need
+# 10 Use no symbol that the statement does not need
 
 Halmos advises “avoid the use of irrelevant symbols” and states the rule in its showy form as “use no letter only once” ([Halmos 1970, sec. 15](#ref-halmos1970write)). A symbol that appears once, in the sentence that introduces it, adds a name for the reader to hold and nothing to use it for. Delete the symbol, or use it in the statement that needs it.
 
@@ -248,7 +250,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 Halmos also says this rule “is sometimes better to break than to obey”: a symbol that you introduce so that a later sentence in the same paragraph can use it is not superfluous. No check can tell a symbol that a later sentence uses from one that it never uses, because “later” can span pages, so this stays a writing rule that review enforces.
 
-# 12 Repeat the wording of parallel results, then point out the difference
+# 11 Repeat the wording of parallel results, then point out the difference
 
 When a later result treats a parallel or more general case, Halmos advises that “it is a big help to the reader if you use the same words in the same order for as long as possible, and then, with a proper roll of drums, emphasize the difference” ([Halmos 1970, sec. 11](#ref-halmos1970write)). He adds that listing the shared conditions and dropping one is not enough; say which condition changed ([Halmos 1970, sec. 11](#ref-halmos1970write)).
 
@@ -266,7 +268,7 @@ Rewording is for the places where the meaning differs. Do not repeat a result fo
 
 No check can decide that two results are parallel, so this stays a writing rule that review enforces.
 
-# 13 State a theorem in one short sentence
+# 12 State a theorem in one short sentence
 
 Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one ([Halmos 1970, sec. 10](#ref-halmos1970write)). Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem ([Halmos 1970, sec. 10](#ref-halmos1970write)). A reasoning word in a statement (“so”, “because”) is a separate fault, and [Build every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units) covers it.
 
@@ -284,7 +286,7 @@ A statement that lists many hypotheses and many conclusions is too long for one 
 
 A warn-only check ([gha#1368](https://github.com/Morrison-Lab/gha/pull/1368)) flags “without loss of generality”, “moreover” and “furthermore” on a line that a pull request adds to a theorem statement. No check can measure whether a statement is short or whether its hypotheses form a concept, so the length rule stays a writing rule that review enforces.
 
-# 14 Title a result with the sentence it states
+# 13 Title a result with the sentence it states
 
 The title of a theorem, lemma, proposition, corollary, or conjecture is a declarative sentence that states the result. A reader who scans titles, in a table of contents, a list of results, or a cross-reference, then learns what each result says without opening it. A noun phrase such as “Derivative of the logistic function” names a topic and leaves the reader to look up what the result says about it.
 
@@ -308,7 +310,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 A failing check, [`check-result-titles`](https://github.com/Morrison-Lab/gha/pull/2168), flags a result title on a line that a pull request adds when the title holds no verb and no math relation. It tests for verbs with a word list, so it can flag a sentence whose verb is missing from that list; such a line takes `<!-- check-result-titles: allow: <reason> -->`, or the verb goes into the list.
 
-# 15 State the title’s sentence again in the statement, in words and in symbols
+# 14 State the title’s sentence again in the statement, in words and in symbols
 
 The statement of a result says what its title says twice more: once in words, as a sentence close to the title’s, and once in full mathematical notation. The sentence in words lets a reader check that the statement is the result the title promises, and the formula is what a reader uses in a calculation or a proof. Put the sentence first, then the formula in a display. The sentence adds the hypotheses the title leaves out, in words and in math. It also names its symbols, so that the formula after it needs no further explanation.
 
@@ -350,7 +352,7 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-result-titles.qmd) flags a result statement that gives a hypothesis as an inline inequality right after a word such as “with”, “where”, “if”, “let”, or “for every”. It cannot tell whether a condition is named in words elsewhere in the sentence, and it does not read definitions, so those parts of the rule are applied in review.
 
-# 16 Rules that other chapters cover
+# 15 Rules that other chapters cover
 
 [Table 1](#tbl-knuth-elsewhere) lists the course’s other rules and where this book discusses them.
 

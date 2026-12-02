@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-01 16:38:49 (PST)</p>
+  <p class="date">Last modified: 2026-12-01 16:50:25 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -480,6 +480,10 @@
 </section>
 <section class="slide level2">
 
+<h3 data-number="9.1" id="cite-each-reusable-step-as-its-own-result"><span class="header-section-number">9.1</span> Cite each reusable step as its own result</h3>
+</section>
+<section class="slide level2">
+
 <p>Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.</p>
 <div id="exm-never-inline" class="theorem example">
 <p><span class="theorem-title"><strong>Example 9 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
@@ -491,25 +495,23 @@
 </div>
 <p>No div repeats reasoning that it could cite instead. Two arguments that share a step cite one result div, so a correction to the step is made once.</p>
 <p>No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces. The <code>check-solution-citations</code> workflow covers only the citation of solutions.</p>
-</section>
-<section id="frame-a-result-as-a-case-of-a-standard-result-and-cite-it" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Frame a result as a case of a standard result, and cite it</h2>
+<h3 data-number="9.2" id="frame-a-result-as-a-case-of-a-standard-result-and-cite-it"><span class="header-section-number">9.2</span> Frame a result as a case of a standard result, and cite it</h3>
 </section>
 <section class="slide level2">
 
-<p>When a new <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a> is a case of a standard one, state it in the standard result’s terms and cite that result, <!-- check-term-links: allow: terms here means wording, not a defined term of a definition div --> instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about estimators.</p>
+<p>When a new <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a> is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimators</a>.</p>
 <div id="exm-frame-as-standard-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Splitting a prediction’s expected squared error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero. <!-- check-term-links: allow: a cross term is a summand of an expanded square, not a defined term --></p>
-<p>✅ The prediction <span class="math inline">\(\predvalf{x}\)</span> is an estimator of the <a href="../chapters/defining-terms.html#def-population">population</a> mean <span class="math inline">\(\truemeanf{x}\)</span>. Its expected squared error is the noise <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> plus its expected squared estimation error <span class="math inline">\(\ESEE{\predvalf{x}}\)</span>, which is its mean squared error as an estimator, so the <a href="https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance">mean squared error decomposition</a> splits it into the squared <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a> plus the variance.</p>
+<p>✅ The prediction <span class="math inline">\(\predvalf{\predvar}\)</span> is a one-dimensional <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a> of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> mean <span class="math inline">\(\truemeanf{\predvar}\)</span>, and its expected squared estimation error <span class="math inline">\(\ESEE{\predvalf{\predvar}}\)</span> is its <a href="https://morrison-lab.github.io/sds/estimation.html#def-mse">mean squared error</a> as that estimator. So the <a href="https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance">mean squared error decomposition</a> splits that estimation error into the squared <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a> plus the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of the prediction.</p>
 </blockquote>
-<p>The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the second split is one citation. The bias-variance decomposition in the machine learning notes takes the ✅ route: it names its second term the expected squared estimation error of the prediction <!-- check-term-links: allow: a term here is a summand of the decomposition, not a defined term --> and links it to the mean squared error of an estimator in the statistics notes.</p>
+<p>The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the split is one citation. As of 2026-12-01, the machine learning notes take each route once. The proof of their <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise">theorem that splits off the noise variance</a> is one citation of the statistics notes, the ✅ route. The proof of their <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-bias">theorem that splits the expected squared estimation error</a> derives the split again, the ❌ route that this rule replaces.</p>
 </div>
 <p>Deciding that two results are cases of one takes the meaning of both, so no check can enforce this rule, and review does.</p>
 </section>
-<section id="use-no-symbol-that-the-statement-does-not-need" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Use no symbol that the statement does not need</h2>
+<section id="use-no-symbol-that-the-statement-does-not-need" class="slide level2" data-number="10">
+<h2><span class="header-section-number">10</span> Use no symbol that the statement does not need</h2>
 </section>
 <section class="slide level2">
 
@@ -533,8 +535,8 @@
 </div>
 <p>Halmos also says this rule “is sometimes better to break than to obey”: a symbol that you introduce so that a later sentence in the same paragraph can use it is not superfluous. No check can tell a symbol that a later sentence uses from one that it never uses, because “later” can span pages, so this stays a writing rule that review enforces.</p>
 </section>
-<section id="repeat-the-wording-of-parallel-results-then-point-out-the-difference" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> Repeat the wording of parallel results, then point out the difference</h2>
+<section id="repeat-the-wording-of-parallel-results-then-point-out-the-difference" class="slide level2" data-number="11">
+<h2><span class="header-section-number">11</span> Repeat the wording of parallel results, then point out the difference</h2>
 </section>
 <section class="slide level2">
 
@@ -550,8 +552,8 @@
 <p>Rewording is for the places where the meaning differs. Do not repeat a result for the sake of repetition; <a href="../chapters/teaching.html#reuse-one-written-version-of-each-result">reuse one written version of each result</a> covers that case.</p>
 <p>No check can decide that two results are parallel, so this stays a writing rule that review enforces.</p>
 </section>
-<section id="state-a-theorem-in-one-short-sentence" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> State a theorem in one short sentence</h2>
+<section id="state-a-theorem-in-one-short-sentence" class="slide level2" data-number="12">
+<h2><span class="header-section-number">12</span> State a theorem in one short sentence</h2>
 </section>
 <section class="slide level2">
 
@@ -567,8 +569,8 @@
 <p>A statement that lists many hypotheses and many conclusions is too long for one sentence. Halmos says that “a list of eight hypotheses … and a list of six conclusions do not a theorem make; they are a badly expounded theory”, and that the hypotheses “probably describe a general concept that deserves to be isolated, named, and studied” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. Name the shared concept in its own definition, and state each conclusion as its own result.</p>
 <p>A warn-only check (<a href="https://github.com/Morrison-Lab/gha/pull/1368">gha#1368</a>) flags “without loss of generality”, “moreover” and “furthermore” on a line that a pull request adds to a theorem statement. No check can measure whether a statement is short or whether its hypotheses form a concept, so the length rule stays a writing rule that review enforces.</p>
 </section>
-<section id="title-a-result-with-the-sentence-it-states" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> Title a result with the sentence it states</h2>
+<section id="title-a-result-with-the-sentence-it-states" class="slide level2" data-number="13">
+<h2><span class="header-section-number">13</span> Title a result with the sentence it states</h2>
 </section>
 <section class="slide level2">
 
@@ -587,8 +589,8 @@
 </div>
 <p>A failing check, <a href="https://github.com/Morrison-Lab/gha/pull/2168"><code>check-result-titles</code></a>, flags a result title on a line that a pull request adds when the title holds no verb and no math relation. It tests for verbs with a word list, so it can flag a sentence whose verb is missing from that list; such a line takes <code>&lt;!-- check-result-titles: allow: &lt;reason&gt; --&gt;</code>, or the verb goes into the list.</p>
 </section>
-<section id="state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> State the title’s sentence again in the statement, in words and in symbols</h2>
+<section id="state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols" class="slide level2" data-number="14">
+<h2><span class="header-section-number">14</span> State the title’s sentence again in the statement, in words and in symbols</h2>
 </section>
 <section class="slide level2">
 
@@ -624,8 +626,8 @@
 </div>
 <p>The check <a href="https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-result-titles.qmd"><code>check-result-titles</code></a> flags a result statement that gives a hypothesis as an inline inequality right after a word such as “with”, “where”, “if”, “let”, or “for every”. It cannot tell whether a condition is named in words elsewhere in the sentence, and it does not read definitions, so those parts of the rule are applied in review.</p>
 </section>
-<section id="rules-that-other-chapters-cover" class="slide level2" data-number="16">
-<h2><span class="header-section-number">16</span> Rules that other chapters cover</h2>
+<section id="rules-that-other-chapters-cover" class="slide level2" data-number="15">
+<h2><span class="header-section-number">15</span> Rules that other chapters cover</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
