@@ -143,8 +143,8 @@ Follow these principles when introducing new [term](#def-term)s:
   not the two sums that RSS and TSS stand for.
 
 - **Follow every definition with an example that has a figure:**
-  Each definition is followed by at least one example,
-  and that example includes a figure of its specific case
+  Each definition is followed by an example,
+  and the first example after it includes a figure of its specific case
   unless nothing can be drawn
   (Ezra, 2026-12-01).
   A figure has to plot something specific,
