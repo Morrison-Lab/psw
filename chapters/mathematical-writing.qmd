@@ -619,6 +619,8 @@ It cannot tell whether the sentence says what the title says,
 since that needs the meaning of both, not their words,
 so that part of the rule is applied in review.
 
+## Name every hypothesis in words
+
 Name every hypothesis of a result in words,
 and write the condition in math beside the words.
 The same holds for every condition in a definition.
@@ -670,6 +672,10 @@ right after a word such as "with", "where", "if", "let", or "for every".
 It cannot tell whether a condition is named in words elsewhere in the sentence,
 and it does not read definitions,
 so those parts of the rule are applied in review.
+
+## State every hypothesis that the result needs
+
+{{< include mathematical-writing/state-every-hypothesis.qmd >}}
 
 # Rules that other chapters cover
 
