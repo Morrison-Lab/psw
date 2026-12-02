@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 06:24:56 (PST)
+Last modified: 2026-12-02 10:25:18 (PST)
 
 > **NOTE:**
 >
@@ -193,6 +193,10 @@ Replacing a named quantity with its definition is one of the most important step
 > > \end{aligned}$$
 >
 > The ❌ version applies the definition of $\tilde{e}$ and the rule for a difference in one line, and its justification names only the rule. The ✅ version shows the definition on its own line.
+
+#### Have a checker read every step
+
+In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
 
 #### Using a fact the reader has not seen
 

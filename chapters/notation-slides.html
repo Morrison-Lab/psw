@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-02 06:24:56 (PST)</p>
+  <p class="date">Last modified: 2026-12-02 10:25:18 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -468,6 +468,8 @@
 </blockquote>
 <p>The ❌ version applies the definition of <span class="math inline">\(\tilde{e}\)</span> and the rule for a difference in one line, and its justification names only the rule. The ✅ version shows the definition on its own line.</p>
 </div>
+<h5 id="have-a-checker-read-every-step">Have a checker read every step</h5>
+<p>In a notes repository, have a machine check every step of a displayed <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation">derivation</a>, as well as a reviewer. Write the derivation as an <code>aligned</code> chain of <code>&amp;=</code> rows. End each row with <code>&amp;&amp;</code> and its justification in <code>\text{...}</code>, linked with <code>\href</code> where the justification names a definition or a <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a>. List the display in a <code>&lt;subfile&gt;.derivations.yml</code> file beside its subfile. Then <a href="https://morrison-lab.github.io/gha/reference/check-derivations.html"><code>check-derivations</code></a> checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.</p>
 <h5 id="using-a-fact-the-reader-has-not-seen">Using a fact the reader has not seen</h5>
 <p>When a step relies on a fact the document has not yet shown, such as deviations from a mean summing to zero, prove that fact first, in its own short derivation or exercise, and cite that proof at the step that uses the fact. Don’t leave the fact as an unexplained justification.</p>
 <h5 id="long-derivations">Long derivations</h5>
