@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-01 16:35:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-01 16:45:45 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -403,9 +403,7 @@
 <section class="slide level2">
 
 <p>Not every statement requires citation. Well-established facts that are common knowledge within your field (for example, “DNA is a double helix” in molecular biology) can be stated without citation. However, when in doubt, provide a citation—over-citing is preferable to under-citing.</p>
-</section>
-<section id="back-claims-with-examples" class="slide level2" data-number="3">
-<h2><span class="header-section-number">3</span> Back each claim about a method with an example or a result</h2>
+<h3 data-number="2.5" id="back-claims-with-examples"><span class="header-section-number">2.5</span> Back each claim about a method with an example or a result</h3>
 </section>
 <section class="slide level2">
 
@@ -416,11 +414,11 @@
 <p>❌ Source: <code>Correlated features, for example, can take large but offsetting weights.</code></p>
 <p>✅ Source: <code>Correlated features, for example, can [take large but offsetting weights](#exm-correlated-offsetting-weights).</code></p>
 </blockquote>
-<p>The machine learning notes’ regularization page made the ❌ claim with nothing on the page to back it. The ✅ version links the claim to an example on the same page. That example fits players’ salaries in the <code>Hitters</code> data on two standardized features, career at-bats and career hits, which are almost perfectly correlated. On both features, least squares gives slopes several times larger than the slope on hits alone, with opposite signs, and their sum is close to that single slope. A figure of the slope pairs from bootstrap samples shows them spread along the line where the two slopes sum to that single slope.</p>
+<p>The machine learning notes’ <a href="https://morrison-lab.github.io/lds/chapters/regularization.html">regularization page</a> made the ❌ claim with nothing on the page to back it. The ✅ version links the claim to an example on the same page. That example fits players’ salaries in the <a href="https://morrison-lab.github.io/lds/chapters/subset-selection.html#dat-hitters"><code>Hitters</code> data</a> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021</a>)</span> on two standardized features, career at-bats and career hits, which are almost perfectly correlated. On both features, least squares gives slopes several times larger than the slope on hits alone, with opposite signs, and their sum is close to that single slope. A figure of the slope pairs from bootstrap samples shows them spread along the line where the two slopes sum to that single slope.</p>
 </div>
 </section>
-<section id="explain-analysis-choices" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Explain every arbitrary analysis choice</h2>
+<section id="explain-analysis-choices" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Explain every arbitrary analysis choice</h2>
 </section>
 <section class="slide level2">
 
@@ -453,8 +451,8 @@
 <p>Had the bins stayed, the prose would have needed to give their edges, the widths considered, and a reason drawn from the data, such as the number of men in each bin.</p>
 </div>
 </section>
-<section id="do-not-substitute-flippancy-for-support" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Do not substitute flippancy for support</h2>
+<section id="do-not-substitute-flippancy-for-support" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Do not substitute flippancy for support</h2>
 </section>
 <section class="slide level2">
 
@@ -494,15 +492,15 @@
 </blockquote>
 <p>The second version gives the reader the formula and where it came from, so they can check the algebra themselves. The first version asks them to take the writer’s word for it, and offers no help to anyone who has not seen the result before.</p>
 </div>
-<h3 data-number="5.1" id="trivial-and-trivially"><span class="header-section-number">5.1</span> “Trivial” and “trivially”</h3>
+<h3 data-number="4.1" id="trivial-and-trivially"><span class="header-section-number">4.1</span> “Trivial” and “trivially”</h3>
 </section>
 <section class="slide level2">
 
 <p>“Trivial” and “trivially” usually work the same way: they announce that a step is too small to write down, which relieves the writer of writing it down. Treat them as a prompt to check the step, and to write it out if it takes only a line.</p>
 <p>The word has one defensible use, which is describing how a general expression reduces to a simpler one in a special case. For example, a weighted average reduces to an ordinary average when all of the weights are equal. Even in that use, “minimal case” or “degenerate case” names the situation more precisely, and avoids the dismissive tone that “trivial” carries.</p>
 </section>
-<section id="what-makes-a-citation-relevant" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> What makes a citation relevant</h2>
+<section id="what-makes-a-citation-relevant" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> What makes a citation relevant</h2>
 </section>
 <section class="slide level2">
 
@@ -521,28 +519,28 @@
 <li>When citing for general background versus specific claims, make the distinction clear</li>
 </ul>
 </section>
-<section id="what-makes-a-source-trustworthy" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> What makes a source trustworthy</h2>
+<section id="what-makes-a-source-trustworthy" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> What makes a source trustworthy</h2>
 </section>
 <section class="slide level2">
 
 <p>Not all sources are equally reliable. Consider these factors when evaluating trustworthiness:</p>
-<h3 data-number="7.1" id="peer-review"><span class="header-section-number">7.1</span> Peer review</h3>
+<h3 data-number="6.1" id="peer-review"><span class="header-section-number">6.1</span> Peer review</h3>
 </section>
 <section class="slide level2">
 
 <p>Peer-reviewed publications in reputable journals have undergone expert scrutiny. This doesn’t guarantee correctness, but it provides a baseline level of quality control.</p>
-<h3 data-number="7.2" id="reputation-of-authors-and-institutions"><span class="header-section-number">7.2</span> Reputation of authors and institutions</h3>
+<h3 data-number="6.2" id="reputation-of-authors-and-institutions"><span class="header-section-number">6.2</span> Reputation of authors and institutions</h3>
 </section>
 <section class="slide level2">
 
 <p>Work from recognized experts and well-regarded institutions tends to be more reliable, though this should not be the sole criterion.</p>
-<h3 data-number="7.3" id="replication-and-consensus"><span class="header-section-number">7.3</span> Replication and consensus</h3>
+<h3 data-number="6.3" id="replication-and-consensus"><span class="header-section-number">6.3</span> Replication and consensus</h3>
 </section>
 <section class="slide level2">
 
 <p>Findings that have been replicated by independent groups or that represent scientific consensus are more trustworthy than isolated claims.</p>
-<h3 data-number="7.4" id="transparency-and-reproducibility"><span class="header-section-number">7.4</span> Transparency and reproducibility</h3>
+<h3 data-number="6.4" id="transparency-and-reproducibility"><span class="header-section-number">6.4</span> Transparency and reproducibility</h3>
 </section>
 <section class="slide level2">
 
@@ -554,7 +552,7 @@
 <li>Have been successfully reproduced by others</li>
 </ul>
 <p>are more trustworthy than those lacking these features.</p>
-<h3 data-number="7.5" id="preprints-and-non-peer-reviewed-sources"><span class="header-section-number">7.5</span> Preprints and non-peer-reviewed sources</h3>
+<h3 data-number="6.5" id="preprints-and-non-peer-reviewed-sources"><span class="header-section-number">6.5</span> Preprints and non-peer-reviewed sources</h3>
 </section>
 <section class="slide level2">
 
@@ -564,7 +562,7 @@
 <li>Check whether a peer-reviewed version has since been published</li>
 <li>Exercise extra scrutiny of the methods and conclusions</li>
 </ul>
-<h3 data-number="7.6" id="sources-to-generally-avoid"><span class="header-section-number">7.6</span> Sources to generally avoid</h3>
+<h3 data-number="6.6" id="sources-to-generally-avoid"><span class="header-section-number">6.6</span> Sources to generally avoid</h3>
 </section>
 <section class="slide level2">
 
@@ -577,8 +575,8 @@
 <li>Retracted papers</li>
 </ul>
 </section>
-<section id="copy-paste-with-caution" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Copy-paste with caution</h2>
+<section id="copy-paste-with-caution" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Copy-paste with caution</h2>
 </section>
 <section class="slide level2">
 
@@ -591,8 +589,8 @@
 </ul>
 <p>A related case is repetition <em>within</em> your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.</p>
 </section>
-<section id="link-liberally" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Link liberally</h2>
+<section id="link-liberally" class="slide level2" data-number="8">
+<h2><span class="header-section-number">8</span> Link liberally</h2>
 </section>
 <section class="slide level2">
 
@@ -640,8 +638,8 @@
 <p>A student who has not taken a listed course can see what it covers and when it is offered before deciding whether to enroll.</p>
 </div>
 </section>
-<section id="cite-wikipedia-beside-the-primary-source" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Cite Wikipedia, beside the primary source</h2>
+<section id="cite-wikipedia-beside-the-primary-source" class="slide level2" data-number="9">
+<h2><span class="header-section-number">9</span> Cite Wikipedia, beside the primary source</h2>
 </section>
 <section class="slide level2">
 
@@ -662,8 +660,8 @@
 <p>A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.</p>
 </div>
 </section>
-<section id="link-the-words" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Link the words, not a trailing citation</h2>
+<section id="link-the-words" class="slide level2" data-number="10">
+<h2><span class="header-section-number">10</span> Link the words, not a trailing citation</h2>
 </section>
 <section class="slide level2">
 
@@ -686,15 +684,15 @@
 <p>The second version makes the claim itself the link, so it needs no second sentence.</p>
 </div>
 </section>
-<section id="number-bracketed-citations" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> Number bracketed citations</h2>
+<section id="number-bracketed-citations" class="slide level2" data-number="11">
+<h2><span class="header-section-number">11</span> Number bracketed citations</h2>
 </section>
 <section class="slide level2">
 
 <p>On the lab’s notes sites, a bracketed citation, <code>[@key]</code>, prints as a number, such as [1] or [1, p.&nbsp;5]. An in-text citation, <code>@key</code>, prints the author name and the number, such as “Hastie et al.&nbsp;[2]”. Write <code>[@key]</code> when the source supports a claim, and <code>@key</code> when the author is the subject of the sentence. Never start a sentence or a list item with a bare <code>@key</code> unless the author is its subject. The author list becomes the subject, so a list of such items prints the same author name, such as “Wikipedia contributors [3]”, again and again. Write the description first, and end the sentence with the bracketed <code>[@key]</code>. The sites get this from the shared citation style and filter in <a href="https://github.com/Morrison-Lab/macros/blob/main/citations/README.md">Morrison-Lab/macros</a>.</p>
 </section>
-<section id="let-citation-name-source" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> Let the citation name the source</h2>
+<section id="let-citation-name-source" class="slide level2" data-number="12">
+<h2><span class="header-section-number">12</span> Let the citation name the source</h2>
 </section>
 <section class="slide level2">
 
@@ -708,8 +706,8 @@
 <p>The first version types the author names by hand and adds “a figure in”, so it spends six words on what the citation already says. Typed names can drift from the bibliography entry, and an author-year style prints them twice. On the notes sites, the second version prints as “The figure follows the layout of James et al.&nbsp;[2, Figure 6.7].”</p>
 </div>
 </section>
-<section id="place-citation-after-claim" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> Place a citation right after the claim it supports</h2>
+<section id="place-citation-after-claim" class="slide level2" data-number="13">
+<h2><span class="header-section-number">13</span> Place a citation right after the claim it supports</h2>
 </section>
 <section class="slide level2">
 
@@ -723,8 +721,8 @@
 <p>The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the <a href="../chapters/defining-terms.html#def-term">term</a>.</p>
 </div>
 </section>
-<section id="cite-once-per-passage" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> Cite a source once per passage</h2>
+<section id="cite-once-per-passage" class="slide level2" data-number="14">
+<h2><span class="header-section-number">14</span> Cite a source once per passage</h2>
 </section>
 <section class="slide level2">
 
@@ -738,8 +736,8 @@
 <p>Both versions credit the same article. The second one does it once, in the source line that closes the div.</p>
 </div>
 </section>
-<section id="best-practices" class="slide level2" data-number="16">
-<h2><span class="header-section-number">16</span> Best practices</h2>
+<section id="best-practices" class="slide level2" data-number="15">
+<h2><span class="header-section-number">15</span> Best practices</h2>
 </section>
 <section class="slide level2 scrollable">
 
@@ -754,8 +752,8 @@
 <li><strong>Cite diverse sources</strong>: When possible, include work from different research groups and perspectives</li>
 </ol>
 </section>
-<section id="quote-the-original" class="slide level2" data-number="17">
-<h2><span class="header-section-number">17</span> Quote the original</h2>
+<section id="quote-the-original" class="slide level2" data-number="16">
+<h2><span class="header-section-number">16</span> Quote the original</h2>
 </section>
 <section class="slide level2">
 
@@ -766,22 +764,22 @@
 </blockquote>
 <p>Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.</p>
 </section>
-<section id="copy-organization-names-from-their-source" class="slide level2" data-number="18">
-<h2><span class="header-section-number">18</span> Copy organization names from their source</h2>
+<section id="copy-organization-names-from-their-source" class="slide level2" data-number="17">
+<h2><span class="header-section-number">17</span> Copy organization names from their source</h2>
 </section>
 <section class="slide level2">
 
 <p>When a bibliography entry names an organization, copy the name from the organization’s own page (its about page, README or footer) rather than expanding an acronym from memory.</p>
 </section>
-<section id="verify-each-bibliography-entry" class="slide level2" data-number="19">
-<h2><span class="header-section-number">19</span> Verify each bibliography entry</h2>
+<section id="verify-each-bibliography-entry" class="slide level2" data-number="18">
+<h2><span class="header-section-number">18</span> Verify each bibliography entry</h2>
 </section>
 <section class="slide level2">
 
 <p>Check each detail of a bibliography entry against an official source. Look the work up through <a href="https://search.crossref.org/">Crossref search</a> or its <a href="https://api.crossref.org/">REST API</a>, check the title, volume, issue and pages against the record, and add the DOI. Check a constant in a cited theorem, such as the factors in an inequality, against a second free, official source, and say in the pull request what you checked against what.</p>
 </section>
-<section id="cite-an-alias-directly" class="slide level2" data-number="20">
-<h2><span class="header-section-number">20</span> Cite an alias directly</h2>
+<section id="cite-an-alias-directly" class="slide level2" data-number="19">
+<h2><span class="header-section-number">19</span> Cite an alias directly</h2>
 </section>
 <section class="slide level2">
 
@@ -791,8 +789,8 @@
 <p>✅ <code>also called the **alias** [@key, section]</code></p>
 </blockquote>
 </section>
-<section id="cite-the-original-for-named-results" class="slide level2" data-number="21">
-<h2><span class="header-section-number">21</span> Cite the original for named results</h2>
+<section id="cite-the-original-for-named-results" class="slide level2" data-number="20">
+<h2><span class="header-section-number">20</span> Cite the original for named results</h2>
 </section>
 <section class="slide level2">
 
@@ -826,8 +824,8 @@
 </blockquote>
 </div>
 </section>
-<section id="put-the-content-first" class="slide level2" data-number="22">
-<h2><span class="header-section-number">22</span> Put the content first</h2>
+<section id="put-the-content-first" class="slide level2" data-number="21">
+<h2><span class="header-section-number">21</span> Put the content first</h2>
 </section>
 <section class="slide level2">
 
@@ -840,8 +838,8 @@
 </blockquote>
 </blockquote>
 </section>
-<section id="adapting-another-courses-material" class="slide level2" data-number="23">
-<h2><span class="header-section-number">23</span> Adapting another course’s material</h2>
+<section id="adapting-another-courses-material" class="slide level2" data-number="22">
+<h2><span class="header-section-number">22</span> Adapting another course’s material</h2>
 </section>
 <section class="slide level2">
 
@@ -857,8 +855,8 @@
 <span id="cb2-4"><a aria-label="4"></a>This section is adapted from @zhou2024, used under the MIT License.</span>
 <span id="cb2-5"><a aria-label="5"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="material-from-your-own-work" class="slide level2" data-number="24">
-<h2><span class="header-section-number">24</span> Material from your own work</h2>
+<section id="material-from-your-own-work" class="slide level2" data-number="23">
+<h2><span class="header-section-number">23</span> Material from your own work</h2>
 </section>
 <section class="slide level2">
 
@@ -885,8 +883,8 @@
 <p>A link to a sister site that sends the reader to further reading is a cross-reference, not an attribution, so it stays.</p>
 <p>When you find an existing credit to your own work, remove it and add or keep a link to it.</p>
 </section>
-<section id="name-the-source" class="slide level2" data-number="25">
-<h2><span class="header-section-number">25</span> Name the source of every attribution</h2>
+<section id="name-the-source" class="slide level2" data-number="24">
+<h2><span class="header-section-number">24</span> Name the source of every attribution</h2>
 </section>
 <section class="slide level2">
 
@@ -902,8 +900,8 @@
 <p>The ✅ sentence names the authors and gives a page, so a reader can check the wording and the claim against the book.</p>
 </div>
 </section>
-<section id="date-volatile-claims" class="slide level2" data-number="26">
-<h2><span class="header-section-number">26</span> Date a claim that can change</h2>
+<section id="date-volatile-claims" class="slide level2" data-number="25">
+<h2><span class="header-section-number">25</span> Date a claim that can change</h2>
 </section>
 <section class="slide level2">
 
@@ -926,8 +924,8 @@
 <p>A reader months later cannot tell from the ❌ sentence whether it is still true. The ✅ sentence shows when it was checked, so the reader knows to look at CRAN before following the advice.</p>
 </div>
 </section>
-<section id="common-citation-errors-to-avoid" class="slide level2" data-number="27">
-<h2><span class="header-section-number">27</span> Common citation errors to avoid</h2>
+<section id="common-citation-errors-to-avoid" class="slide level2" data-number="26">
+<h2><span class="header-section-number">26</span> Common citation errors to avoid</h2>
 </section>
 <section class="slide level2">
 
@@ -942,12 +940,12 @@
 <li><strong>Ghost authorship</strong>: Failing to cite work that directly influenced your ideas</li>
 </ul>
 </section>
-<section id="examples" class="slide level2" data-number="28">
-<h2><span class="header-section-number">28</span> Examples</h2>
+<section id="examples" class="slide level2" data-number="27">
+<h2><span class="header-section-number">27</span> Examples</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="28.1" id="poor-unsupported-claim"><span class="header-section-number">28.1</span> Poor (unsupported claim)</h3>
+<h3 data-number="27.1" id="poor-unsupported-claim"><span class="header-section-number">27.1</span> Poor (unsupported claim)</h3>
 </section>
 <section class="slide level2">
 
@@ -955,7 +953,7 @@
 <p>Machine learning models often perform poorly on small datasets.</p>
 </blockquote>
 <p><strong>Problem</strong>: This claim is stated as fact without any support.</p>
-<h3 data-number="28.2" id="better-citation-provided"><span class="header-section-number">28.2</span> Better (citation provided)</h3>
+<h3 data-number="27.2" id="better-citation-provided"><span class="header-section-number">27.2</span> Better (citation provided)</h3>
 </section>
 <section class="slide level2">
 
@@ -963,7 +961,7 @@
 <p>Machine learning models often perform poorly on small datasets <span class="citation" data-cites="vapnik1998 hawkins2004">(<a href="#/references" role="doc-biblioref" onclick="">Vapnik 1998</a>; <a href="#/references" role="doc-biblioref" onclick="">Hawkins 2004</a>)</span>.</p>
 </blockquote>
 <p><strong>Improvement</strong>: Citations provide evidence for the claim.</p>
-<h3 data-number="28.3" id="best-citation-with-context"><span class="header-section-number">28.3</span> Best (citation with context)</h3>
+<h3 data-number="27.3" id="best-citation-with-context"><span class="header-section-number">27.3</span> Best (citation with context)</h3>
 </section>
 <section class="slide level2">
 
@@ -971,7 +969,7 @@
 <p>Machine learning models often perform poorly on small datasets. Vapnik (1998) showed that the generalization error of learning algorithms typically decreases as training set size increases, and Hawkins (2004) demonstrated that complex models are particularly prone to overfitting when trained on limited data <span class="citation" data-cites="vapnik1998 hawkins2004">(<a href="#/references" role="doc-biblioref" onclick="">Vapnik 1998</a>; <a href="#/references" role="doc-biblioref" onclick="">Hawkins 2004</a>)</span>.</p>
 </blockquote>
 <p><strong>Improvement</strong>: The specific support each citation provides is explained.</p>
-<h3 data-number="28.4" id="poor-irrelevant-citation"><span class="header-section-number">28.4</span> Poor (irrelevant citation)</h3>
+<h3 data-number="27.4" id="poor-irrelevant-citation"><span class="header-section-number">27.4</span> Poor (irrelevant citation)</h3>
 </section>
 <section class="slide level2">
 
@@ -979,7 +977,7 @@
 <p>Python is the most popular programming language for data science <span class="citation" data-cites="knuth84">(<a href="#/references" role="doc-biblioref" onclick="">Knuth 1984</a>)</span>.</p>
 </blockquote>
 <p><strong>Problem</strong>: Knuth’s 1984 paper on literate programming doesn’t address Python or data science.</p>
-<h3 data-number="28.5" id="better-relevant-citation"><span class="header-section-number">28.5</span> Better (relevant citation)</h3>
+<h3 data-number="27.5" id="better-relevant-citation"><span class="header-section-number">27.5</span> Better (relevant citation)</h3>
 </section>
 <section class="slide level2">
 
@@ -988,8 +986,8 @@
 </blockquote>
 <p><strong>Improvement</strong>: The citation is to a current survey of programming language usage.</p>
 </section>
-<section id="conclusion" class="slide level2" data-number="29">
-<h2><span class="header-section-number">29</span> Conclusion</h2>
+<section id="conclusion" class="slide level2" data-number="28">
+<h2><span class="header-section-number">28</span> Conclusion</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
