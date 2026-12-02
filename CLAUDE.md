@@ -99,7 +99,8 @@ callouts (config + color palette live in `_quarto-website.yml`).
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
 - **Link check**: tuned in `lychee.toml`; fix broken links rather than adding
   exceptions.
-  A link into a private repository, such as an `lds` or `mlg` pull request, answers 404 to the link checker and fails it.
+  A link into a private repository, such as an `lds` or `mlg` pull request, returns a 404 to the link checker,
+  which fails the check.
   Name such a source in plain text (`lds#3532`), not as a link
   (psw#735 cost a push, 2026-12-02).
 - **Serial comma**: gha's `check-serial-comma` fails a changed line that lists three or more items
