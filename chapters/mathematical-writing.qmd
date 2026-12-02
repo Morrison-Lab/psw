@@ -117,7 +117,7 @@ or reword the sentence to name the one the formula shows.
 
 # A sentence that names the wrong relation
 
-> ❌ The posterior probability of class $k$ is proportional to its prior $\pi_k$ times its class density $f_k(\vx)$:
+> ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its prior $\pi_k$ times its class density $f_k(\vx)$:
 >
 > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}.$$
 >
@@ -143,7 +143,7 @@ Flag a relation word whose symbol the math does not show.
 Also check what no pattern can:
 that the sentence's two sides are the formula's two sides,
 that "increases" and "decreases" match the sign of the change,
-and that "for every" and "for some" match the quantifiers.
+and that "for every" and "for some" match the [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier).
 The [`check-prose-math-relations`](https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html) check in gha
 flags the relation words above on the lines a pull request adds,
 and it leaves the other cases to review.
