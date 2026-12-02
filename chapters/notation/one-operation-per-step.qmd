@@ -139,10 +139,11 @@ The ✅ version shows the definition on its own line.
 #### Have a checker read every step
 
 In a notes repository,
-have a machine check every step of a displayed derivation, as well as a reviewer.
+have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation),
+as well as a reviewer.
 Write the derivation as an `aligned` chain of `&=` rows.
 End each row with `&&` and its justification in `\text{...}`,
-linked with `\href` where the justification names a definition or a result.
+linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
 List the display in a `<subfile>.derivations.yml` file beside its subfile.
 Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html)
 checks that each row follows from the row before it
