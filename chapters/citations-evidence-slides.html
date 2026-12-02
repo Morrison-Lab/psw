@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-02 11:27:38 (PST)</p>
+  <p class="date">Last modified: 2026-12-02 12:23:49 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -403,6 +403,19 @@
 <section class="slide level2">
 
 <p>Not every statement requires citation. Well-established facts that are common knowledge within your field (for example, “DNA is a double helix” in molecular biology) can be stated without citation. However, when in doubt, provide a citation—over-citing is preferable to under-citing.</p>
+<h3 data-number="2.5" id="back-claims-with-examples"><span class="header-section-number">2.5</span> Back each claim about a method with an example or a result</h3>
+</section>
+<section class="slide level2">
+
+<p>In teaching notes, a claim about what a method does is an empirical or a theoretical claim like any other. Back it on the page: add an example that shows the behavior on real data, or a <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a> whose proof establishes it, and link the claim’s words to that example or result, as the <a href="#/link-the-words">Link the words, not a trailing citation</a> section asks. A claim with nothing behind it asks the reader to take the method’s behavior on trust, and a reader who has never seen the behavior cannot check it or recognize it in their own data.</p>
+<div id="exm-back-claim-with-example" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Backing the offsetting-weights claim with an example)</strong></span> &nbsp;</p>
+<blockquote>
+<p>❌ Source: <code>Correlated features, for example, can take large but offsetting weights.</code></p>
+<p>✅ Source: <code>Correlated features, for example, can [take large but offsetting weights](#exm-correlated-offsetting-weights).</code></p>
+</blockquote>
+<p>The machine learning notes’ <a href="https://morrison-lab.github.io/lds/chapters/regularization.html">regularization page</a> made the ❌ claim with nothing on the page to back it. The ✅ version links the claim to an example on the same page. That example fits players’ salaries in the <a href="https://morrison-lab.github.io/lds/chapters/subset-selection.html#dat-hitters"><code>Hitters</code> data</a> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021</a>)</span> on two standardized features, career at-bats and career hits, which are almost perfectly correlated. On both features, least squares gives slopes several times larger than the slope on hits alone, with opposite signs, and their sum is close to that single slope. A figure of the slope pairs from bootstrap samples shows them spread along the line where the two slopes sum to that single slope.</p>
+</div>
 </section>
 <section id="explain-analysis-choices" class="slide level2" data-number="3">
 <h2><span class="header-section-number">3</span> Explain every arbitrary analysis choice</h2>
@@ -427,7 +440,7 @@
 </ul>
 <p>If you cannot give a reason for a choice, remove the choice.</p>
 <div id="exm-explain-analysis-choices" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Removing an unexplained binning choice)</strong></span> The <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression">logistic regression figure</a> in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:</p>
+<p><span class="theorem-title"><strong>Example 2 (Removing an unexplained binning choice)</strong></span> The <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression">logistic regression figure</a> in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:</p>
 <blockquote>
 <p>❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59. <!-- check-serial-comma: allow: verbatim quote of the old lds caption --></p>
 </blockquote>
@@ -462,7 +475,7 @@
 </ul>
 <p>Deleting the phrase and keeping the claim is also usually an improvement: “the log-likelihood function is a sum of three terms” <!-- check-term-links: allow: "terms" here are summands, not the defined term --> makes the same claim about the log-likelihood function as “the log-likelihood function is obviously a sum of three terms”, and it invites the reader to check the claim rather than to defer to it.</p>
 <div id="exm-flippant-derivation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Replacing an appeal to familiarity)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Replacing an appeal to familiarity)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.</p>
 <p>✅ For an independent sample <span class="math inline">\(x_1, \ldots, x_n\)</span> from a normal distribution with mean <span class="math inline">\(\mu\)</span> and variance <span class="math inline">\(\sigma^2\)</span>, <!-- check-term-links: allow --> substituting the normal density function into the likelihood function and taking logarithms gives <span class="math display">\[
@@ -594,7 +607,7 @@
 </ul>
 <p>A reader who skipped the earlier section, or who opened the page from a link to its middle, can jump to the content that a back-reference points to only if the back-reference is a link. Put the link on the words that name the target, once per paragraph. Where you can, use the target’s name instead of “above” or “earlier”, since a word that names a position becomes wrong when a later edit moves the content (see <a href="../chapters/paper-organization.html#avoid-forward-references">Avoid forward references</a>).</p>
 <div id="exm-link-back-reference" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Linking a reference back to earlier content)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Linking a reference back to earlier content)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The likelihood of the logistic regression model from the previous chapter <!-- check-term-links: allow --> is a product of Bernoulli probabilities.</p>
 <p>✅ The likelihood of the <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression">logistic regression</a> model is a product of Bernoulli probabilities.</p>
@@ -609,7 +622,7 @@
 <li>the target is unstable, and a stable alternative such as a DOI exists.</li>
 </ul>
 <div id="exm-link-liberally" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Adding links a reader would use)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Adding links a reader would use)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect. <!-- check-term-links: allow --></p>
 <p>✅ We fit the model with the <a href="https://cran.r-project.org/package=lme4">lme4</a> package and report a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> for each fixed effect.</p>
@@ -617,7 +630,7 @@
 <p>A reader who does not know lme4, or wants the exact meaning of “confidence interval” in this guide, can now follow the link instead of searching.</p>
 </div>
 <div id="exm-link-course-mentions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Linking a prerequisite course)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Linking a prerequisite course)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.</p>
 <p>✅ Prerequisites: <a href="https://morrison-lab.github.io/swc/course/MATH-341.html">MATH 341</a> and <a href="https://morrison-lab.github.io/swc/course/MATH-342.html">MATH 342</a>, or instructor permission.</p>
@@ -639,7 +652,7 @@
 <li>Cite an article once where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, not at every use; later uses link to your own definition.</li>
 </ul>
 <div id="exm-link-wikipedia" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
@@ -655,7 +668,7 @@
 <p>When a source backs the name of a defined concept or a named result, and the source has a stable web page, hyperlink the words themselves to that page. Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as [3] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as <code>(see the Wikipedia article)</code> has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in <code>Use the [`Smarket` data](#dat-smarket).</code>, not <code>Use the `Smarket` data (@dat-smarket).</code>, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.</p>
 <p>Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See <code>@sec-x</code> for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Inside a bolded name, put the link inside the bold, as <code>**[set](url)**</code>. Keep the numbered <code>[@key]</code> citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as <code>p. 5</code>. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry.</p>
 <div id="exm-link-the-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Linking the defined term to its Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Linking the defined term to its Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>A graph [@wikipedia_graph_theory] is a set of vertices joined by edges.</code></p>
 <p>✅ A <a href="https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)">graph</a> is a set of vertices joined by edges.</p>
@@ -663,7 +676,7 @@
 <p>The second version gives the reader the article from the word they were already reading.</p>
 </div>
 <div id="exm-link-not-pointer" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>Bias and variance trade off against each other. See the Wikipedia article for more.</code></p>
 <p>✅ <a href="https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff">Bias and variance trade off against each other</a>.</p>
@@ -685,7 +698,7 @@
 
 <p>Keep a citation short, and let its markup print what it can. An in-text citation, <code>@key</code>, prints the author names, so do not also type them in the sentence around it, and do not add “a figure in” or “the book by” to point to the source. To point to a part of the source, put a locator in brackets after the key, such as <code>@key [Figure 6.7]</code> or <code>@key [p. 18]</code>.</p>
 <div id="exm-citation-names-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].</code></p>
 <p>✅ <code>The figure follows the layout of @james2021islr2 [Figure 6.7].</code></p>
@@ -700,7 +713,7 @@
 
 <p>Place citations immediately after the claim or claims they support. A citation at the end of a sentence reads as support for the whole sentence, so when it supports only one claim in it, put it beside that claim. When one source supports every claim in a sentence, the end of the sentence is right after the claims.</p>
 <div id="exm-place-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Placing a citation after a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Placing a citation after a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
@@ -715,7 +728,7 @@
 
 <p>Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as <code>[@key, p. 5]</code>. The rule to cite a Wikipedia article once, where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, is a case of this one.</p>
 <div id="exm-cite-once" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Citing one source once in a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Citing one source once in a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
 <p>✅ A <em>Poisson random variable</em> counts events in a fixed interval. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
@@ -804,7 +817,7 @@
 </ul>
 <p>Never cite an unauthorized copy, and never fill in a title, volume, or page number from memory.</p>
 <div id="exm-cite-original" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Chebyshev’s inequality bounds the probability that …</p>
 <p>✅ Chebyshev’s inequality bounds the probability that … Bienaymé derived the bound <span class="citation" data-cites="bienayme1853">(<a href="#/references" role="doc-biblioref" onclick="">Bienaymé 1853</a>)</span>, and Tchébychef proved a more general form <span class="citation" data-cites="tchebichef1867">(<a href="#/references" role="doc-biblioref" onclick="">Tchébychef 1867</a>)</span>. A modern treatment is in <span class="citation" data-cites="blitzstein2019introduction">Blitzstein and Hwang (<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span>.</p>
@@ -879,7 +892,7 @@
 <p>When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or <a href="../chapters/avoid-cliches.html#def-hedge">hedge</a> it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.</p>
 <p>If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.</p>
 <div id="exm-name-the-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Naming the author who uses a word)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Naming the author who uses a word)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Some authors call the part of the error that no model can remove “irreducible”.</p>
 <p>✅ <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, 18</a>)</span> call the part of the error that no model can remove the “irreducible error”.</p>
@@ -903,7 +916,7 @@
 <p>Write the date itself, not a word relative to the time of writing, as <a href="../chapters/word-choice.html#give-a-date-or-a-version-instead-of-a-time-relative-word">Give a date or a version instead of a time-relative word</a> explains.</p>
 <p>A claim that cannot change needs no date. A mathematical identity, a definition, a statement about a named version of a language or package, and the date of a past event stay true. A vendor’s distinction between two of its own features is not in this group: the vendor can merge or rename the features in any release.</p>
 <div id="exm-date-volatile-claims" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Dating a claim about a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Dating a claim about a package)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The package is not on CRAN, so install it from GitHub.</p>
 <p>✅ The package was not on CRAN as of 2026-03-01, so install it from GitHub.</p>
