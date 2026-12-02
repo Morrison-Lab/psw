@@ -435,7 +435,7 @@ So is a phrase that names something done across models, such as *Bayesian model 
 
 Rewording around the paradigm word does not fix a sentence that still credits the method with a property of the model:
 
-> ❌ A [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) model
+> ❌ A [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) model <!-- check-term-links: allow: quoted counter-example, and the link targets the sds definition of linear regression -->
 > whose parameters are estimated by Bayesian inference
 > is probabilistic.
 >
