@@ -344,6 +344,45 @@ Two arguments that share a step cite one result div, so a correction to the step
 No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces.
 The `check-solution-citations` workflow covers only the citation of solutions.
 
+# Frame a result as a case of a standard result, and cite it
+
+When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one,
+state it in the standard result's terms and cite that result,
+instead of deriving it again.
+Name the object that the standard result is about,
+show that the new object is one,
+and cite.
+A reader who knows the standard result recognizes the new one at once,
+and a step that cites a checked result does not need checking again.
+The cited result may live on a prerequisite site:
+a course on prediction can cite the statistics notes for a fact about estimators.
+
+::: {#exm-frame-as-standard-result}
+
+# Splitting a prediction's expected squared error through an estimator's mean squared error
+
+> ❌ The proof adds and subtracts the average fit inside the square,
+> expands it,
+> and shows that each cross term has expected value zero.
+>
+> ✅ The prediction $\predvalf{x}$ is an estimator of the population mean $\truemeanf{x}$.
+> Its expected squared error is the noise variance plus its expected squared estimation error $\ESEE{\predvalf{x}}$,
+> which is its mean squared error as an estimator,
+> so the [mean squared error decomposition](https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance)
+> splits it into the squared bias plus the variance.
+
+The ❌ proof derives a second time what the statistics notes already prove for every estimator.
+The ✅ proof frames the prediction as an estimator,
+so the second split is one citation.
+The bias-variance decomposition in the machine learning notes takes the ✅ route:
+it names its second term the expected squared estimation error of the prediction
+and links it to the mean squared error of an estimator in the statistics notes.
+
+:::
+
+Deciding that two results are cases of one takes the meaning of both,
+so no check can enforce this rule, and review does.
+
 # Use no symbol that the statement does not need
 
 Halmos advises "avoid the use of irrelevant symbols"
