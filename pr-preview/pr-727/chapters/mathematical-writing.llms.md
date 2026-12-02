@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:45:45 (PST)
+Last modified: 2026-12-02 10:23:58 (PST)
 
 > **NOTE:**
 >
@@ -62,6 +62,32 @@ The sentence that introduces or interprets a formula must describe that formula.
 >
 > **Example 3 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
 
+The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:
+
+- “is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to” introduces $\propto$;
+- “approximately” introduces $\approx$;
+- “at most” introduces $\le$, and “at least” introduces $\ge$;
+- “less than” introduces $<$, and “greater than” introduces $>$;
+- “equals” introduces $=$.
+
+A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)’s title names a relation in the same way, so the result’s math shows it. When the formula shows a stronger relation than the sentence names, such as an equality the sentence calls a proportionality, either display the relation the sentence names, or reword the sentence to name the one the formula shows.
+
+> **NOTE:**
+>
+> **Example 4 (A sentence that names the wrong relation)**  
+>
+> > ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
+> >
+> > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{1}$$
+> >
+> > ✅ The posterior probability of class $k$ is proportional to its prior $\pi_k$ times its class density $f_k(\vx)$:
+> >
+> > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{2}$$
+>
+> The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on $k$. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.
+
+When you review a document, read each sentence that introduces a display, and each result title, against the math it describes. Flag a relation word whose symbol the math does not show. Also check what no pattern can: that the sentence’s two sides are the formula’s two sides, that “increases” and “decreases” match the sign of the change, and that “for every” and “for some” match the [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier). The [`check-prose-math-relations`](https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html) check in gha flags the relation words above on the lines a pull request adds, and it leaves the other cases to review.
+
 Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover [using one notation for one thing](../chapters/notation.llms.md#matching-names-and-notation) and [defining every variable when you introduce it](../chapters/defining-terms.llms.md#guidelines-for-defining-terms).
 
 ## 1.7 Write each sentence in words or in math, not both
@@ -70,7 +96,7 @@ A sentence is either entirely in words or entirely in math. A single inline expr
 
 > **NOTE:**
 >
-> **Example 4 (Splitting a hybrid sentence)**  
+> **Example 5 (Splitting a hybrid sentence)**  
 >
 > > ❌ The reducible risk is zero if and only if $\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0$.
 > >
@@ -98,7 +124,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 
 > **NOTE:**
 >
-> **Example 5 (Adding the formula to a prose relationship)**  
+> **Example 6 (Adding the formula to a prose relationship)**  
 >
 > > ❌ If random variables $X$ and $Y$ are independent, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of their sum is the sum of their variances.
 > >
@@ -114,7 +140,7 @@ The line before a theorem, lemma or algorithm should be a complete sentence, or 
 
 > **NOTE:**
 >
-> **Example 6 (Introducing a theorem)**  
+> **Example 7 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -138,7 +164,7 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 7 (Displaying the normal equations)**  
+> **Example 8 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
@@ -172,7 +198,7 @@ A proof, or any derivation that supports a result, never cites a solution to an 
 
 > **NOTE:**
 >
-> **Example 8 (Citing a result div)**  
+> **Example 9 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -192,7 +218,7 @@ Every result div states one result and every solution div answers one exercise, 
 
 > **NOTE:**
 >
-> **Example 9 (Citing a step instead of deriving it)**  
+> **Example 10 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -210,7 +236,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 
 > **NOTE:**
 >
-> **Example 10 (Deleting a symbol that is named and never used)**  
+> **Example 11 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -222,7 +248,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 11 (Naming the relation instead of tagging it)**  
+> **Example 12 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -238,7 +264,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 12 (Defining the lasso in the words of the ridge definition)**  
+> **Example 13 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -256,7 +282,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 13 (Moving an aside out of a statement)**  
+> **Example 14 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -278,7 +304,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 14 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 15 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -298,7 +324,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 15 (The logistic derivative in words and in symbols)**  
+> **Example 16 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -318,17 +344,17 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 > **NOTE:**
 >
-> **Example 16 (Markov’s inequality with its hypotheses in words)**  
+> **Example 17 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{1}$$
+> > \tag{3}$$
 > >
 > > ✅ Let $X$ be a nonnegative random variable ($X \ge 0$) with a finite expected value ($\E{X} < \infty$), and let $a$ be a positive number ($a > 0$). Then the probability that $X$ is at least $a$ is at most $\E{X}$ divided by $a$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{2}$$
+> > \tag{4}$$
 >
 > The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.
 
