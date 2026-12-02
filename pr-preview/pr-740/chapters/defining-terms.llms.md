@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 09:43:55 (PST)
+Last modified: 2026-12-02 10:17:36 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -436,7 +436,7 @@ Follow these principles:
 - **Define notation first.** Introduce any notation the exercises use in its own definition before them, not inside the theorem that follows them.
 - **One operation per line.** Inside each solution, write every displayed line with a single operation and its justification (see [One operation per step](../chapters/notation.llms.md#one-operation-per-step)).
 - **One result per theorem.** Give each theorem, corollary or lemma block a single result, with its own exercise and proof. Two results joined by a semicolon, or set side by side in one display equation, usually belong in two blocks: each can then be cited on its own, and each proof cites only the result it rests on.
-- **Start from the side that simplifies.** When a derivation would add and subtract a term to turn one side into the other, start from the other side instead. Simplifying an expression needs only definitions and algebra, while adding and subtracting a term asks the reader to accept a step whose purpose shows only later: the term comes out of nowhere. A step can hide the move inside a square, as in rewriting ${\mathopen{}\left(Y- \hat{y}\right)\mathclose{}}^{2}$ by adding and subtracting the average fit, or inside parentheses, as in writing an outcome as its mean plus the outcome minus its mean. Reversing the direction usually removes the step. Another route is to solve a definition for the term you want: add $\mu_i$ to both sides of $\varepsilon_i = Y_i - \mu_i$, then simplify the right-hand side to $Y_i$, one operation per line. Adding a term to both sides of an equation is an ordinary step, not the pattern to avoid. gha’s [`check-derivations`](https://github.com/Morrison-Lab/gha/tree/main/check-derivations) fails such a step in a checked derivation, whatever its justification says, and `check-avoided-words` flags the phrase on any page.
+- **Start from the side that simplifies.** When a derivation would add and subtract a term to turn one side into the other, start from the other side instead. Simplifying an expression needs only definitions and algebra, while adding and subtracting a term asks the reader to accept a step whose purpose shows only later: the term comes out of nowhere. A step can hide the move inside a square, as in rewriting ${\mathopen{}\left(Y- \hat{y}\right)\mathclose{}}^{2}$ by adding and subtracting the average fit, or inside parentheses, as in writing an outcome as its mean plus the outcome minus its mean. Reversing the direction usually removes the step. Another route is to solve a definition for the term you want: add $\mu_i$ to both sides of $\varepsilon_i = Y_i - \mu_i$, then simplify the right-hand side to $Y_i$, one operation per line. Adding a term to both sides of an equation is an ordinary step, not the pattern to avoid. gha’s [`check-derivations`](https://github.com/Morrison-Lab/gha/tree/main/check-derivations) fails such a step in a checked derivation, whatever its justification says, and `check-avoided-words` flags the phrase “adding and subtracting” on any page.
 
 > **NOTE:**
 >
