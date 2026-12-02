@@ -51,8 +51,10 @@ This chapter lists the general rules that matter most here and adds a few that b
 ## Settle each question you raise
 
 Answer each question that a review, a reply, or a status note raises.
-When you can check the answer, check it and state it.
-When you cannot, say what you did not check, why, and who will check it.
+When you can check the answer,
+check it and state it.
+When you cannot,
+say what you did not check, why, and who will check it.
 A sentence that only reports that a question is open
 leaves the reader to find out who owns it,
 and nobody may own it.
