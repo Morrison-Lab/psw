@@ -35,7 +35,9 @@ This chapter lists the general rules that matter most here and adds a few that b
   which are too short to contain a cluster of tells.
 - [Put lists in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 
-# Say what changed and why
+# Report changes and findings
+
+## Say what changed and why
 
 - Open a pull request description with the behavior a reader would see before and after the change.
 - Explain the reason for the change in the commit message, not only the content of the diff.
@@ -46,7 +48,7 @@ This chapter lists the general rules that matter most here and adds a few that b
 >
 > ✅ Label the y-axis in original units, so the figure no longer shows log-odds.
 
-# Settle each question you raise
+## Settle each question you raise
 
 Answer each question that a review, a reply, or a status note raises.
 When you can check the answer, check it and state it.
@@ -74,7 +76,8 @@ in the [Say what changed and why](#say-what-changed-and-why) section,
 asks for the second ✅ form only when the first is out of reach.
 The ❌ sentence also breaks the rules of two sections of Conciseness:
 the [Write in the active voice](conciseness.qmd#write-in-the-active-voice) section
-and the [Make the actor the subject, not a clause](conciseness.qmd#make-the-actor-the-subject-not-a-clause) section.
+and the rule to [make the actor the subject, not a clause](conciseness.qmd#make-the-actor-the-subject-not-a-clause)
+in the [Lead with the subject](conciseness.qmd#lead-with-the-subject) section.
 
 # Decide writing style here, not by imitation
 

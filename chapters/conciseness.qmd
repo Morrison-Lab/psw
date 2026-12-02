@@ -133,8 +133,7 @@ unless it sets a scope that the whole paragraph depends on.
 >
 > ✅ A common cause of garden-path sentences in technical writing is a missing *that*.
 
-# Make the actor the subject, not a clause
-
+[]{#make-the-actor-the-subject-not-a-clause}
 Make the person or the object that acts the subject of the sentence,
 not a whole clause such as "whether the test passed" or "that the model overfits".
 A clause as the subject makes the reader hold it
@@ -158,7 +157,7 @@ as the [Settle each question you raise](software-text.qmd#settle-each-question-y
 A clause that sets a condition and ends in a comma,
 as in "Whether or not the test passes, we merge on Friday",
 is not the subject.
-The [Lead with the subject](#lead-with-the-subject) section covers that case.
+The first rule of this section covers that case.
 
 # Put the emphatic words at the end
 
