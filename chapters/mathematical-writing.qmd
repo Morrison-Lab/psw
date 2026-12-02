@@ -128,6 +128,7 @@ or reword the sentence to name the one the formula shows.
 >
 > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx).$$ {#eq-prose-relation-proportional}
 
+The ❌ marks the pair of sentence and display, not the display alone.
 The ❌ display is true,
 and it implies the proportionality,
 because its denominator does not depend on $k$.
