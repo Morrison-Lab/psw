@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:47:02 (PST)
+Last modified: 2026-12-02 10:28:18 (PST)
 
 > **NOTE:**
 >
@@ -91,6 +91,18 @@ A fronted phrase delays the subject in the same way. Move a phrase such as “in
 > ❌ In technical writing, a common cause of garden-path sentences is a missing *that*.
 >
 > ✅ A common cause of garden-path sentences in technical writing is a missing *that*.
+
+Make the person or the object that acts the subject of the sentence, not a whole clause such as “whether the test passed” or “that the model overfits”. A clause as the subject makes the reader hold it until the verb arrives to say what the clause is for. It also tends to drop the actor: the sentence reports that a question is open and does not say who could close it. Move the clause after the verb, and name the actor as the subject.
+
+> ❌ Whether the earlier findings are still open is not settled by this review.
+>
+> ✅ This review does not check whether the earlier findings are still open.
+>
+> ✅ The earlier findings on lines 12 and 40 are fixed. The finding on line 75 is still open.
+
+The second ✅ pair answers the question instead of reporting that it is open. Prefer that form whenever the writer can settle the question, as the [Settle each question you raise](../chapters/software-text.llms.md#settle-each-question-you-raise) section explains.
+
+A clause that sets a condition and ends in a comma, as in “Whether or not the test passes, we merge on Friday”, is not the subject. The first rule of this section covers that case.
 
 # 6 Put the emphatic words at the end
 

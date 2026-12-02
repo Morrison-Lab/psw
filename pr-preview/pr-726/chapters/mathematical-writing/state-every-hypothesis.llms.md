@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:47:02 (PST)
+Last modified: 2026-12-02 10:28:18 (PST)
 
 A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section says.
 
