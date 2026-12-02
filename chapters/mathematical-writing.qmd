@@ -101,12 +101,15 @@ Write "the expected squared prediction error at $\predvar$" instead.
 :::
 
 The relation the sentence names must be the relation the formula shows.
-A sentence that runs into a display with "is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to" introduces $\propto$,
-"approximately" introduces $\approx$,
-"at most" or "at least" introduces $\le$ or $\ge$,
-"less than" or "greater than" introduces $<$ or $>$,
-and "equals" introduces $=$.
-A result's title names a relation in the same way,
+A sentence that runs into a display introduces the symbol its relation words name:
+
+- "is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to" introduces $\propto$;
+- "approximately" introduces $\approx$;
+- "at most" introduces $\le$, and "at least" introduces $\ge$;
+- "less than" introduces $<$, and "greater than" introduces $>$;
+- "equals" introduces $=$.
+
+A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)'s title names a relation in the same way,
 so the result's math shows it.
 When the formula shows a stronger relation than the sentence names,
 such as an equality the sentence calls a proportionality,
@@ -117,7 +120,7 @@ or reword the sentence to name the one the formula shows.
 
 # A sentence that names the wrong relation
 
-> ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its prior $\pi_k$ times its class density $f_k(\vx)$:
+> ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
 >
 > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}.$$
 >
