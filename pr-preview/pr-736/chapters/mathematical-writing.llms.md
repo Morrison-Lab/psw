@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 00:18:58 (PST)
+Last modified: 2026-12-02 00:39:50 (PST)
 
 > **NOTE:**
 >
@@ -84,7 +84,7 @@ A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)’s
 > >
 > > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{2}$$
 >
-> The ❌ display is true, and it implies the proportionality, because its denominator does not depend on $k$. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.
+> The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on $k$. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.
 
 When you review a document, read each sentence that introduces a display, and each result title, against the math it describes. Flag a relation word whose symbol the math does not show. Also check what no pattern can: that the sentence’s two sides are the formula’s two sides, that “increases” and “decreases” match the sign of the change, and that “for every” and “for some” match the [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier). The [`check-prose-math-relations`](https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html) check in gha flags the relation words above on the lines a pull request adds, and it leaves the other cases to review.
 

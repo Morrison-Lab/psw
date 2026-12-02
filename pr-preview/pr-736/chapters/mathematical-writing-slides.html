@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-02 00:18:58 (PST)</p>
+  <p class="date">Last modified: 2026-12-02 00:39:50 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -362,7 +362,7 @@
 <p>✅ The posterior probability of class <span class="math inline">\(k\)</span> is proportional to its prior <span class="math inline">\(\pi_k\)</span> times its class density <span class="math inline">\(f_k(\vx)\)</span>:</p>
 <p><span id="eq-prose-relation-proportional"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{2}\]</span></span></p>
 </blockquote>
-<p>The ❌ display is true, and it implies the proportionality, because its denominator does not depend on <span class="math inline">\(k\)</span>. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.</p>
+<p>The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on <span class="math inline">\(k\)</span>. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.</p>
 </div>
 <p>When you review a document, read each sentence that introduces a display, and each result title, against the math it describes. Flag a relation word whose symbol the math does not show. Also check what no pattern can: that the sentence’s two sides are the formula’s two sides, that “increases” and “decreases” match the sign of the change, and that “for every” and “for some” match the <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifiers</a>. The <a href="https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html"><code>check-prose-math-relations</code></a> check in gha flags the relation words above on the lines a pull request adds, and it leaves the other cases to review.</p>
 <p>Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover <a href="../chapters/notation.html#matching-names-and-notation">using one notation for one thing</a> and <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">defining every variable when you introduce it</a>.</p>
