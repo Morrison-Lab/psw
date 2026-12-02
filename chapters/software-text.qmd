@@ -15,6 +15,7 @@ Software projects depend on short documents:
 
 - pull requests
 - issues
+- reviews and review comments
 - commit messages
 - READMEs
 - code comments
@@ -44,6 +45,35 @@ This chapter lists the general rules that matter most here and adds a few that b
 > ❌ Update plotting code.
 >
 > ✅ Label the y-axis in original units, so the figure no longer shows log-odds.
+
+# Settle each question you raise
+
+Answer each question that a review, a reply, or a status note raises.
+When you can check the answer, check it and state it.
+When you cannot, say what you did not check, why, and who will check it.
+A sentence that only reports that a question is open
+leaves the reader to find out who owns it,
+and nobody may own it.
+
+A review that follows an earlier review settles each earlier finding by name:
+fixed, with the commit or line that fixed it,
+or still open, with what remains.
+
+> ❌ Whether the earlier findings are still open is not settled by this review.
+>
+> ✅ The two earlier findings are fixed:
+> the unlinked term on line 12 now links its definition,
+> and the passive sentence on line 40 now names its actor.
+>
+> ✅ I did not re-read the earlier findings,
+> because this review covers only the new commit;
+> the next full review checks them.
+
+"State what you checked and what you did not" in [Say what changed and why](#say-what-changed-and-why)
+asks for the second ✅ form only when the first is out of reach.
+The ❌ sentence also breaks two general rules:
+[Write in the active voice](conciseness.qmd#write-in-the-active-voice)
+and [Make the actor the subject, not a clause](conciseness.qmd#make-the-actor-the-subject-not-a-clause).
 
 # Decide writing style here, not by imitation
 
