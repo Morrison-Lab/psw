@@ -111,6 +111,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
   `CAW_BASE_REF=origin/main CAW_GLOBS='*.qmd *.md' python3 ../gha/check-avoided-words/check-avoided-words.py`
   (psw#709 cost two pushes on one filler word, 2026-11-24).
   Quoting a flagged word, even in a note about the check, trips it too.
+- **Equation labels**: gha's `check-equation-labels` fails a `$$ ... $$` display a PR adds with no `{#eq-...}` after its closing `$$`,
+  a display inside a blockquoted ❌ or ✅ example included (psw#736 cost a push, 2026-12-02).
+  Run `CEL_BASE_REF=origin/main python3 ../gha/check-equation-labels/check-equation-labels.py` before the first push of math.
 - **PDF glyphs**: the PDF build fails on any character its fonts cannot print,
   instead of leaving a blank (psw#387).
   Write a Greek letter or other symbol as math through a shared macro,
