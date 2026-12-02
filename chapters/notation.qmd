@@ -58,6 +58,10 @@ that make quantitative writing easier to read.
 
 {{< include notation/names-and-notation.qmd >}}
 
+## Writing a quantity's argument as what it depends on
+
+{{< include notation/argument-shows-dependence.qmd >}}
+
 # Keeping expressions readable
 
 ## Using shared macros
