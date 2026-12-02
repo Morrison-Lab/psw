@@ -107,9 +107,9 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Be concise:**
   Definitions should be brief and focused,
   using only the words necessary to convey the meaning.
-  A definition block holds the defining statement and nothing else:
-  no examples, special cases, motivation or caveats.
-  It may also carry an optional schematic that shows the general idea
+  A definition block holds the defining statement,
+  with no examples, special cases, motivation, or caveats.
+  It may carry an optional schematic that shows the general idea
   (see the principle *Follow every definition with an example that has a figure*),
   and an HTML comment that exempts it from a check, which the reader never sees.
 
