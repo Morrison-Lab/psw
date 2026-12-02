@@ -621,7 +621,7 @@ so those parts of the rule are applied in review.
 
 # State every hypothesis the result needs
 
-A result holds only under its hypotheses.
+A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) holds only under its hypotheses.
 A statement that leaves one out is false,
 even when every case its author had in mind meets the missing hypothesis.
 Before you state a result,
