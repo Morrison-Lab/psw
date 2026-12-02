@@ -154,8 +154,8 @@ Follow these principles when introducing new [term](#def-term)s:
   not only a table of the curve's points.
   For a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of one or two inputs,
   the example graphs one specific function that fits the definition,
-  in 2D for one input and in 3D for two inputs,
-  by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section.
+  in 2D for one input,
+  or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section.
   A definition may still carry a schematic that shows the general idea,
   such as a tangent line touching a generic curve,
   but a schematic is optional and does not replace the example's figure.
