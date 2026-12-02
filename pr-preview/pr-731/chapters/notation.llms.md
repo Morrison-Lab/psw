@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:51:52 (PST)
+Last modified: 2026-12-02 10:17:17 (PST)
 
 > **NOTE:**
 >
@@ -194,6 +194,10 @@ Replacing a named quantity with its definition is one of the most important step
 >
 > The ❌ version applies the definition of $\tilde{e}$ and the rule for a difference in one line, and its justification names only the rule. The ✅ version shows the definition on its own line.
 
+#### Have a checker read every step
+
+In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
+
 #### Using a fact the reader has not seen
 
 When a step relies on a fact the document has not yet shown, such as deviations from a mean summing to zero, prove that fact first, in its own short derivation or exercise, and cite that proof at the step that uses the fact. Don’t leave the fact as an unexplained justification.
@@ -291,6 +295,18 @@ Use the notation to match:
 - Include a placeholder argument, as in $\mu(x)$, where you introduce or define the function, to show what its argument is, as in “a mean function $\mu(x)$” or $\mu(x) := \beta_0 + \beta_x x$, and say “evaluated at” when you substitute a point into it.
 - Denote a value by $\mu(x_i)$, or call it “the value of $\mu$ at $x_i$”.
 
+Show the argument on both sides of an equation between values (Ezra, 2026-12-02, reviewing lds#3538). When one side of an equation depends on an input $\predvar$, write every value on the other side that also depends on $\predvar$ with its argument, so the reader sees that the two sides are about the same input. The same holds in each line of a proof of that equation, and in a sentence that says which input a value is at, such as “the prediction at $\predvar$”. A value whose input nothing in the equation or sentence names may drop its argument.
+
+> **NOTE:**
+>
+> **Example 11 (Showing the input on both sides)**  
+>
+> > ❌ $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$
+> >
+> > ✅ $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$
+>
+> The right side of the ❌ equation depends on $\predvar$, and the left side does not say which input its prediction is at, so the reader cannot tell that both sides are about the same input.
+
 > **NOTE:**
 >
 > **Definition 3 (Fitted value)** The **fitted value** of observation $i$ is the value that a fitted model predicts at that observation’s input. In machine learning notes, where the fitted prediction [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $h$, it is $\hat{y}_i = h(x_i)$.
@@ -315,7 +331,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 11 (Typing a procedure’s inputs and output)**  
+> **Example 12 (Typing a procedure’s inputs and output)**  
 >
 > > ❌ A fitting procedure is a rule that takes data and produces a prediction.
 > >
@@ -346,7 +362,7 @@ State the convention where you first use the symbols. Keep it in every later sec
 
 > **NOTE:**
 >
-> **Example 12 (Writing a random variable and its value)**  
+> **Example 13 (Writing a random variable and its value)**  
 >
 > > ❌ The probability that $y_i$ exceeds 3 is $0.2$.
 > >
@@ -369,7 +385,7 @@ Name the kind of object in the words, too, not only in the symbol. Call a random
 
 > **NOTE:**
 >
-> **Example 13 (Naming a variable and its value in the words)**  
+> **Example 14 (Naming a variable and its value in the words)**  
 >
 > > ❌ Fix an input $\predvar$, and let $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -387,7 +403,7 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 
 > **NOTE:**
 >
-> **Example 14 (Matching a name to its notation)**  
+> **Example 15 (Matching a name to its notation)**  
 >
 > > ❌ Compute the dot product $\tilde{a}' \tilde{b}$.
 > >
@@ -411,7 +427,7 @@ In prose, write a text label next to every inline math symbol. The label tells t
 
 > **NOTE:**
 >
-> **Example 15 (Labeling a symbol in a list of quantities)**  
+> **Example 16 (Labeling a symbol in a list of quantities)**  
 >
 > > ❌ Which of the three quantities (squared bias, variance of $\hat{y}$, $\sigma^2$) can a better prediction method reduce?
 > >
@@ -429,7 +445,7 @@ Before you write any symbol, search the group’s shared macro file for the conc
 
 > **NOTE:**
 >
-> **Example 16 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
+> **Example 17 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
 >
 > > ❌ Source: `Let $\beta_1$ be the slope and write the sum as $\sum_{i=1}^n$.`
 > >
@@ -452,7 +468,7 @@ Name a macro for what the symbol means, not for the letter it prints. A macro su
 
 > **NOTE:**
 >
-> **Example 17 (Naming a macro for its meaning)**  
+> **Example 18 (Naming a macro for its meaning)**  
 >
 > > ❌ Source: `The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.`
 > >
@@ -466,7 +482,7 @@ The same reasoning applies to decorators. A hat, a tilde or a bar says how a sym
 
 > **NOTE:**
 >
-> **Example 18 (Naming a decorator for its meaning)**  
+> **Example 19 (Naming a decorator for its meaning)**  
 >
 > > ❌ Source: `The estimate $\hat{\mean}$ is close to $\mean$.`
 > >
@@ -478,7 +494,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 
 > **NOTE:**
 >
-> **Example 19 (Naming a set for its meaning)**  
+> **Example 20 (Naming a set for its meaning)**  
 >
 > > ❌ Source: `The function maps $\mathbb{R}$ to $\mathbb{R}$.`
 > >
@@ -507,7 +523,7 @@ For an observation used to fit the model, the residual is the negative of the pr
 
 > **NOTE:**
 >
-> **Example 20 (Naming a variable for its role)**  
+> **Example 21 (Naming a variable for its role)**  
 >
 > > ❌ Source: `The residual is $e_i = y_i - \hat{y}_i$.`
 > >
@@ -519,7 +535,7 @@ Once a quantity has a name and a macro, write the macro instead of the expressio
 
 > **NOTE:**
 >
-> **Example 21 (Writing a named quantity by its name)**  
+> **Example 22 (Writing a named quantity by its name)**  
 >
 > > ❌ Source: `The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.`
 > >
@@ -531,7 +547,7 @@ Delimiters follow the same rule. Manual sizing commands, such as `\big` and `\le
 
 > **NOTE:**
 >
-> **Example 22 (Letting the macro size the bracket)**  
+> **Example 23 (Letting the macro size the bracket)**  
 >
 > > ❌ Source: `The mean is $\E{\left( X - \mu \right)^2}$.`
 > >
@@ -543,7 +559,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 
 > **NOTE:**
 >
-> **Example 23 (Describing the symbol, not the macro)**  
+> **Example 24 (Describing the symbol, not the macro)**  
 >
 > > ❌ Source: `The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.`
 > >
@@ -559,7 +575,7 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 
 > **NOTE:**
 >
-> **Example 24 (Naming a repeated chunk)**  
+> **Example 25 (Naming a repeated chunk)**  
 >
 > > ❌ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
@@ -583,7 +599,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 
 > **NOTE:**
 >
-> **Example 25 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
+> **Example 26 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
 >
 > > ❌ $$\begin{aligned}
 > > \E{\paren{X - \E{X}}^2}
@@ -621,7 +637,7 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 
 > **NOTE:**
 >
-> **Example 26 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+> **Example 27 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
@@ -661,7 +677,7 @@ When two vectors multiply to give a number, write the product as a dot product, 
 
 > **NOTE:**
 >
-> **Example 27 (Writing a dot product)**  
+> **Example 28 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -690,7 +706,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 28 (Predictor matrix and design matrix)**  
+> **Example 29 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -708,7 +724,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 29 (Writing a matrix element)**  
+> **Example 30 (Writing a matrix element)**  
 >
 > > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 > >
@@ -722,7 +738,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 > **NOTE:**
 >
-> **Example 30 (Stating the chain rule)**  
+> **Example 31 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -740,7 +756,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 31 (Mean function and fitted prediction function)**  
+> **Example 32 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -756,7 +772,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 32 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 33 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -770,7 +786,7 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 > **NOTE:**
 >
-> **Example 33 (Argument of the logistic function)**  
+> **Example 34 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -790,7 +806,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 34 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 35 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
@@ -828,7 +844,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 35 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 36 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -849,7 +865,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 36 (Writing several assumptions as one list)**  
+> **Example 37 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -863,7 +879,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 37 (Writing several names as one list)**  
+> **Example 38 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -877,7 +893,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 38 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 39 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -906,7 +922,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 39 (Stating a consequence with “by”)**  
+> **Example 40 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -918,7 +934,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 40 (Naming notation with “denote”)**  
+> **Example 41 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -943,7 +959,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 41 (Separating the function and its gradient from the stationary point)**  
+> **Example 42 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -968,7 +984,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 42 (Writing the gradient with its symbol)**  
+> **Example 43 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1004,7 +1020,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 43 (A characteristic with its own symbol)**  
+> **Example 44 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
