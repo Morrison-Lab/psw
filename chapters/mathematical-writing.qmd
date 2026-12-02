@@ -348,7 +348,6 @@ The `check-solution-citations` workflow covers only the citation of solutions.
 
 When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one,
 state it in the standard result's terms and cite that result, <!-- check-term-links: allow: terms here means wording, not a defined term of a definition div -->
-
 instead of deriving it again.
 Name the object that the standard result is about,
 show that the new object is one,
@@ -376,7 +375,7 @@ The ❌ proof derives a second time what the statistics notes already prove for 
 The ✅ proof frames the prediction as an estimator,
 so the second split is one citation.
 The bias-variance decomposition in the machine learning notes takes the ✅ route:
-it names its second term the expected squared estimation error of the prediction
+it names its second term the expected squared estimation error of the prediction <!-- check-term-links: allow: a term here is a summand of the decomposition, not a defined term -->
 and links it to the mean squared error of an estimator in the statistics notes.
 
 :::
