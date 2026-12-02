@@ -111,7 +111,8 @@ Follow these principles when introducing new [term](#def-term)s:
   with no examples, special cases, motivation, or caveats.
   It may carry an optional schematic that shows the general idea
   (see the principle *Follow every definition with an example that has a figure*),
-  and an HTML comment that exempts it from a check, which the reader never sees.
+  and an HTML comment that exempts it from a check.
+  The reader never sees such a comment.
 
 - **State technical definitions and results in both prose and a display equation:**
   Give a quantitative term, or a theorem or corollary,
