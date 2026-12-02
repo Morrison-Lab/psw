@@ -79,7 +79,7 @@ In teaching notes,
 a claim about what a method does is an empirical or a theoretical claim like any other.
 Back it on the page:
 add an example that shows the behavior on real data,
-or a result whose proof establishes it,
+or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) whose proof establishes it,
 and link the claim's words to that example or result,
 as [Link the words, not a trailing citation](#link-the-words) asks.
 A claim with nothing behind it asks the reader to take the method's behavior on trust,
