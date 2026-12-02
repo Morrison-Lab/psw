@@ -73,6 +73,10 @@ However,
 when in doubt,
 provide a citation—over-citing is preferable to under-citing.
 
+## Back each claim about a method with an example or a result {#back-claims-with-examples}
+
+{{< include citations-evidence/back-claims-with-examples.qmd >}}
+
 # Explain every arbitrary analysis choice {#explain-analysis-choices}
 
 An analysis choice is arbitrary
