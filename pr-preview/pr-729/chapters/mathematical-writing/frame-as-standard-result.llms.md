@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:50:25 (PST)
+Last modified: 2026-12-02 10:28:51 (PST)
 
 When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
 
