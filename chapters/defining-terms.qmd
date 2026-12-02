@@ -918,7 +918,7 @@ Follow these principles when introducing new [term](#def-term)s:
   not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
   Write `\predval` only where nothing in the equation or the sentence names the covariate value,
   such as "the bias of the prediction $\predval$" in a sentence about predictions in general.
-  Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
+  Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$. <!-- check-fform-paren: allow -->
 
 - **Apply a function to its argument with the macro's f form:**
   Where a macro names a function, such as a fitting procedure,
