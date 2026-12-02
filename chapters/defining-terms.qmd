@@ -109,8 +109,9 @@ Follow these principles when introducing new [term](#def-term)s:
   using only the words necessary to convey the meaning.
   A definition block holds the defining statement and nothing else:
   no examples, special cases, motivation or caveats.
-  The one exception is an optional schematic that shows the general idea
-  (see the principle *Follow every definition with an example that has a figure*).
+  It may also carry an optional schematic that shows the general idea
+  (see the principle *Follow every definition with an example that has a figure*),
+  and an HTML comment that exempts it from a check, which the reader never sees.
 
 - **State technical definitions and results in both prose and a display equation:**
   Give a quantitative term, or a theorem or corollary,
@@ -143,6 +144,7 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Follow every definition with an example that has a figure:**
   Each definition is followed by at least one example,
   and that example includes a figure of its specific case
+  unless nothing can be drawn
   (Ezra, 2026-12-01).
   A figure has to plot something specific,
   so a figure inside a definition either narrows the definition to one case
