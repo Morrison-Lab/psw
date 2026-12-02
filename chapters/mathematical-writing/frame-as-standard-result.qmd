@@ -7,7 +7,7 @@ and cite.
 A reader who knows the standard result recognizes the new one at once,
 and a step that cites a checked result does not need checking again.
 The cited result may live on a prerequisite site:
-a course on prediction can cite the statistics notes for a fact about estimators.
+a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
 
 ::: {#exm-frame-as-standard-result}
 
