@@ -122,11 +122,11 @@ or reword the sentence to name the one the formula shows.
 
 > ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
 >
-> $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}.$$
+> $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}.$$ {#eq-prose-relation-equality}
 >
 > ✅ The posterior probability of class $k$ is proportional to its prior $\pi_k$ times its class density $f_k(\vx)$:
 >
-> $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx).$$
+> $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx).$$ {#eq-prose-relation-proportional}
 
 The ❌ display is true,
 and it implies the proportionality,
