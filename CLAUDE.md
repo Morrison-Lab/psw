@@ -129,6 +129,13 @@ callouts (config + color palette live in `_quarto-website.yml`).
   The check rejects a pragma with no reason (psw#586).
   Link a plural through its singular stem, as in `[term](...)s`:
   the checker learns a plural link text as a separate term.
+- **Heading siblings**: gha's `check-heading-siblings` fails a PR that adds a heading to a page
+  with more than seven sibling headings at that level, or that leaves a heading as a lone child.
+  Most chapters are already over the limit at level 1, so a new rule there cannot get a level-1 heading of its own.
+  Fold it into the closest existing section with an explicit anchor (`[]{#rule-id}`),
+  or group it with a related section under a new parent that keeps the count at seven or fewer
+  (psw#734 did both, 2026-12-02).
+  Run `CHS_BASE_REF=origin/main CHS_GLOBS='*.qmd' python3 ../gha/check-heading-siblings/check-heading-siblings.py` before the first push.
 - **Re-running the Claude review**: a `/review` comment does not start one here.
   Run the `claude-code-review.yml` workflow with the PR number
   (`workflow_dispatch` input `pr_number`); a push also starts one.
