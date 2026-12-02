@@ -369,6 +369,8 @@ The workflow does not check prose outside proof and result divs, but the rule st
 
 # Keep each div minimal: cite, never inline
 
+## Cite each reusable step as its own result
+
 Every result div states one result and every solution div answers one exercise, and each does no more.
 When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div.
 Never derive the step inline.
@@ -395,6 +397,10 @@ Two arguments that share a step cite one result div, so a correction to the step
 
 No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces.
 The `check-solution-citations` workflow covers only the citation of solutions.
+
+## Frame a result as a case of a standard result, and cite it
+
+{{< include mathematical-writing/frame-as-standard-result.qmd >}}
 
 # Use no symbol that the statement does not need
 
