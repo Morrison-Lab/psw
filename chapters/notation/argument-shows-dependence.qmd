@@ -1,0 +1,35 @@
+Write a quantity's argument as the object that the quantity is computed from.
+A property of a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction),
+an [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator),
+or a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) takes that object as its argument,
+even when the object itself depends on a simpler index, such as an input value.
+The argument then tells the reader what the quantity measures,
+and the same notation works for any other object of the same kind.
+The shared macros already follow this rule for an estimator:
+$\Bias{\hparam}$ denotes its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias),
+and $\Var{\hparam}$ denotes its [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance).
+The notation names the estimator,
+not the sample size,
+although both quantities can change with the sample size.
+
+::: {#exm-argument-shows-dependence}
+
+### Writing the expected squared error of a prediction
+
+> ❌ The expected squared error at the input value $\predvar$ is $\ESE{\predvar}$.
+>
+> ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
+
+The expected squared error averages the squared difference between a new outcome at the input value $\predvar$
+and the prediction $\predvalf{\predvar}$.
+It depends on the prediction,
+and on the input value through the distribution of the new outcome there.
+The ❌ notation names only the input value,
+so it has no way to write the expected squared error of another prediction at the same input value.
+The ✅ argument $\predvalf{\predvar}$ names both the prediction and the input value,
+so the same symbol gives the expected squared error of the [population](defining-terms.qmd#def-population) mean at $\predvar$ as $\ESE{\truemeanf{\predvar}}$.
+As of 2026-12-01, the [bias-variance decomposition theorem](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise) in the machine learning notes writes the ❌ form,
+while the decomposition's own split of $\ESE{\predvar}$ already writes the expected squared estimation error with the prediction as its argument,
+$\ESEE{\predval}$.
+
+:::
