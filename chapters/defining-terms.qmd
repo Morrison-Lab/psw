@@ -911,13 +911,14 @@ Follow these principles when introducing new [term](#def-term)s:
   a value of the outcome's type.
   The macro `\candpredvalf{l}{x}` takes a candidate index $l$ and a covariate value $x$,
   and prints the prediction of candidate $l$'s fitted model at $x$.
-  Suppress the covariate value where it is not salient:
-  write `\predval` when the sentence is not about which covariate value the prediction is at,
-  and `\predvalf` or `\candpredvalf` only when the covariate value matters,
-  such as when comparing predictions at two covariate values or averaging a prediction over them.
-  For example, write $\predval$ in "the bias of the prediction $\predval$" when one covariate value is fixed throughout,
-  write $\predvalf{\predvar}$ and $\candpredvalf{\icand}{\predvar}$ when the covariate value is salient,
-  and never $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
+  Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere,
+  as [Show the argument on both sides](notation.qmd#exm-argument-both-sides) requires,
+  and write its population mean over training sets as `\Epredvalf{x}`, not `\Epredval`.
+  For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$,
+  not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
+  Write `\predval` only where nothing in the equation or the sentence names the covariate value,
+  such as "the bias of the prediction $\predval$" in a sentence about predictions in general.
+  Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$. <!-- check-fform-paren: allow -->
 
 - **Apply a function to its argument with the macro's f form:**
   Where a macro names a function, such as a fitting procedure,
