@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-01 16:55:18 (PST)
+Last modified: 2026-12-01 17:08:13 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -42,7 +42,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Provide explicit definitions:** State clearly what a term means, rather than assuming readers will understand from context.
 
-- **Be concise:** Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the principle *Follow every definition with an example that has a figure*), and an HTML comment that exempts it from a check. The reader never sees such a comment.
+- **Be concise:** Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the principle *Follow every definition with an example that has a figure*), and the HTML comments that exempt it from checks, listed in that principle. The reader never sees these comments.
 
 - **State technical definitions and results in both prose and a display equation:** Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block; together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means; the formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a parameter vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “the value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](#def-rss)” *and* as
 
