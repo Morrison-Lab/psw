@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 00:00:58 (PST)
+Last modified: 2026-12-02 00:12:07 (PST)
 
 > **NOTE:**
 >
@@ -78,7 +78,7 @@ Do not give a mathematical object a mind. A derivative does not “recommend” 
 >
 > ✅ The linear approximation has error $o(\norm{\vh})$ as $\vh \to \vzero$, so the objective function decreases along the negative gradient only for steps $\vh$ that are small enough.
 
-Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) or an algorithm does with the verbs of functions (Ezra, 2026-12-01, on lds#3532). An algorithm takes its input, maps the input to an output, and returns the output. It does not “get” its input or “give” its output, which are informal verbs that hide which object is the input and which is the output.
+Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) or an algorithm does with the verbs used for functions (Ezra, 2026-12-01, on lds#3532). An algorithm takes its input, maps the input to an output, and returns the output. It does not “get” its input or “give” its output, which are informal verbs that hide which object is the input and which is the output.
 
 > ❌ The learning algorithm gives the same fitted model whenever it gets the same training set.
 >
