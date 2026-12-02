@@ -1,0 +1,38 @@
+# Thin caller of Morrison-Lab/gha's reusable prose-math relation check.
+#
+# It flags the sentence that runs into a `$$` display when its last clause
+# names a relation ("proportional to", "at most", "less than", "equals")
+# whose symbol neither the display nor the sentence's inline math shows,
+# and a result div whose title does the same. It is diff-scoped, so it never
+# reflags older text, and warn-only until more pull requests have run it.
+# Mark a deliberate mismatch with
+# `<!-- check-prose-math-relations: allow: <reason> -->`.
+#
+# Why it exists: Ezra, 2026-12-02, asked why lds's Bayes classifier theorem
+# says "proportional to" while its equation shows an equality, and whether we
+# should check for that kind of mismatch. The check came in
+# Morrison-Lab/gha#2272; the rule is in psw's "Make the prose say what the
+# formula says" (psw#736). Wiring issue: Morrison-Lab/gha#2273.
+# A manual run scans the whole tree.
+
+name: Check prose relation words against the math
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-prose-math-relations.yml@v3
+    with:
+      macros-file: 'latex-macros/macros.qmd'
+      # Vendored and submodule files are not ours to edit.
+      paths-ignore: '_extensions/**,latex-macros/**'
+      # A manual run has no PR to diff against; make it report the whole tree.
+      whole-tree: ${{ github.event_name == 'workflow_dispatch' }}
