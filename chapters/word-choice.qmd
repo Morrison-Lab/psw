@@ -185,6 +185,23 @@ and display it when it is a key equation.
 > ✅ The linear approximation has error $o(\norm{\vh})$ as $\vh \to \vzero$, <!-- check-term-links: allow -->
 > so the objective function decreases along the negative gradient only for steps $\vh$ that are small enough.
 
+Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) or an algorithm does with the verbs of functions
+(Ezra, 2026-12-01, on [lds#3532](https://github.com/Morrison-Lab/lds/pull/3532)).
+An algorithm takes its input,
+maps the input to an output,
+and returns the output.
+It does not "get" its input or "give" its output,
+which are informal verbs that hide which object is the input and which is the output.
+
+> ❌ The learning algorithm gives the same fitted model whenever it gets the same training set.
+>
+> ✅ The learning algorithm maps each training set to exactly one fitted model.
+
+No check enforces this rule,
+because "gives" and "gets" are fine where no function is meant,
+as in "continuity gives us the intermediate value theorem" above,
+and a pattern cannot tell which kind of sentence it is reading.
+
 Be as specific as feasible.
 When the text has a specific object, name it,
 and do not let a generic placeholder stand in for it,
