@@ -619,6 +619,57 @@ It cannot tell whether a condition is named in words elsewhere in the sentence,
 and it does not read definitions,
 so those parts of the rule are applied in review.
 
+# State every hypothesis the result needs
+
+A result holds only under its hypotheses.
+A statement that leaves one out is false,
+even when every case its author had in mind meets the missing hypothesis.
+Before you state a result,
+look for a counterexample that meets every hypothesis you wrote.
+If you find one, a hypothesis is missing:
+add it to the statement,
+and give the counterexample in a remark after the result,
+so the reader sees why the hypothesis is there.
+When an argument applies the result,
+check that its case meets every hypothesis,
+and say so where the argument cites the result.
+A definition is the mirror case:
+[State only the conditions a definition uses](defining-terms.qmd#guidelines-for-defining-terms)
+moves a condition that only a later result needs into that result's hypotheses.
+
+::: {#exm-state-every-hypothesis}
+
+# Adding convexity to the one-sided derivative test
+
+> ❌ Let $c$ be a point where both one-sided derivatives of $f$ exist.
+> If the left-hand derivative is nonpositive ($f'_-(c) \le 0$)
+> and the right-hand derivative is nonnegative ($f'_+(c) \ge 0$),
+> then $c$ is a minimizer of $f$.
+>
+> ✅ Let $f$ be a convex function,
+> and let $c$ be a point where both one-sided derivatives of $f$ exist.
+> If the left-hand derivative is nonpositive ($f'_-(c) \le 0$)
+> and the right-hand derivative is nonnegative ($f'_+(c) \ge 0$),
+> then $c$ is a global minimizer of $f$.
+
+The cube function, $f(x) = x^3$, meets every hypothesis of the ❌ statement at $c = 0$,
+because both of its one-sided derivatives there are $0$.
+Yet $f(x) < f(0)$ for every negative $x$,
+so $0$ is not even a local minimizer.
+The cube function is not convex,
+so the ✅ statement does not apply to it.
+The mathematics prerequisites state the ✅ version
+and give this counterexample in a remark after it
+([mds#950](https://github.com/Morrison-Lab/mds/pull/950)).
+The machine learning notes apply the test to the lasso's coordinate update,
+whose objective is a convex quadratic plus an absolute value,
+so the solution there says that the objective is convex before it cites the test.
+
+:::
+
+No check can tell that a statement is missing a hypothesis,
+so this stays a writing rule that review enforces.
+
 # Rules that other chapters cover
 
 @tbl-knuth-elsewhere lists the course's other rules and where this book discusses them.
