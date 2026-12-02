@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-02 01:23:42 (PST)</p>
+  <p class="date">Last modified: 2026-12-02 06:10:07 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -345,6 +345,26 @@
 <div id="exm-prose-matches-math" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (A sentence that names the wrong average)</strong></span> Suppose the formula is <span class="math inline">\(\E{\paren{\newoutvar - \predvalf{\predvar}}^2}\)</span>, a <a href="../chapters/defining-terms.html#def-population">population</a> mean at one covariate value <span class="math inline">\(\predvar\)</span>. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at <span class="math inline">\(\predvar\)</span>” instead.</p>
 </div>
+<p>The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:</p>
+<ul>
+<li>“is <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional">proportional</a> to” introduces <span class="math inline">\(\propto\)</span>;</li>
+<li>“approximately” introduces <span class="math inline">\(\approx\)</span>;</li>
+<li>“at most” introduces <span class="math inline">\(\le\)</span>, and “at least” introduces <span class="math inline">\(\ge\)</span>;</li>
+<li>“less than” introduces <span class="math inline">\(&lt;\)</span>, and “greater than” introduces <span class="math inline">\(&gt;\)</span>;</li>
+<li>“equals” introduces <span class="math inline">\(=\)</span>.</li>
+</ul>
+<p>A <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a>’s title names a relation in the same way, so the result’s math shows it. When the formula shows a stronger relation than the sentence names, such as an equality the sentence calls a proportionality, either display the relation the sentence names, or reword the sentence to name the one the formula shows.</p>
+<div id="exm-prose-names-the-relation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (A sentence that names the wrong relation)</strong></span> &nbsp;</p>
+<blockquote>
+<p>❌ The posterior probability of class <span class="math inline">\(k\)</span> is <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional">proportional</a> to its <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior">prior</a> <span class="math inline">\(\pi_k\)</span> times its class density <span class="math inline">\(f_k(\vx)\)</span>:</p>
+<p><span id="eq-prose-relation-equality"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{1}\]</span></span></p>
+<p>✅ The posterior probability of class <span class="math inline">\(k\)</span> is proportional to its prior <span class="math inline">\(\pi_k\)</span> times its class density <span class="math inline">\(f_k(\vx)\)</span>:</p>
+<p><span id="eq-prose-relation-proportional"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{2}\]</span></span></p>
+</blockquote>
+<p>The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on <span class="math inline">\(k\)</span>. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.</p>
+</div>
+<p>When you review a document, read each sentence that introduces a display, and each result title, against the math it describes. Flag a relation word whose symbol the math does not show. Also check what no pattern can: that the sentence’s two sides are the formula’s two sides, that “increases” and “decreases” match the sign of the change, and that “for every” and “for some” match the <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifiers</a>. The <a href="https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html"><code>check-prose-math-relations</code></a> check in gha flags the relation words above on the lines a pull request adds, and it leaves the other cases to review.</p>
 <p>Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover <a href="../chapters/notation.html#matching-names-and-notation">using one notation for one thing</a> and <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">defining every variable when you introduce it</a>.</p>
 <h3 data-number="1.7" id="write-each-sentence-in-words-or-in-math-not-both"><span class="header-section-number">1.7</span> Write each sentence in words or in math, not both</h3>
 </section>
@@ -352,7 +372,7 @@
 
 <p>A sentence is either entirely in words or entirely in math. A single inline expression inside a word sentence is fine, as in “the prediction function <span class="math inline">\(\predfn\)</span> equals the conditional mean”. <!-- check-term-links: allow --> A sentence that states one condition in words and a second condition as a relation between expressions is a hybrid. Split it into two complete sentences: the first states the result in words, and the second states it as a displayed formula.</p>
 <div id="exm-no-hybrid-sentences" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Splitting a hybrid sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Splitting a hybrid sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The reducible risk is zero if and only if <span class="math inline">\(\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0\)</span>.</p>
 <p>✅ The reducible risk is zero if and only if the prediction function differs from the conditional mean with probability 0. <!-- check-term-links: allow --></p>
@@ -380,7 +400,7 @@
 </ul>
 <p>Keep the sentence, because it tells the reader what the relationship means, and add the displayed formula, because it tells the reader exactly what the relationship is. Prose alone leaves the reader to guess the quantities, the direction, and the conditions. Put every condition of the prose in the formula too, and introduce its symbols in the sentence. Keep the sentence and the formula separate, as the rule to <a href="#/write-each-sentence-in-words-or-in-math-not-both">write each sentence in words or in math</a> requires: the display may follow a lead-in such as “In symbols:”, and the formula is not part of the sentence in words.</p>
 <div id="exm-prose-relationship-formal" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Adding the formula to a prose relationship)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Adding the formula to a prose relationship)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ If random variables <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are independent, the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of their sum is the sum of their variances.</p>
 <p>✅ If random variables <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are independent, the variance of their sum is the sum of their variances. In symbols:</p>
@@ -396,7 +416,7 @@
 
 <p>The line before a theorem, lemma or algorithm should be a complete sentence, or end with a colon. Do not let a heading such as “Theorem” finish a sentence that began above it.</p>
 <div id="exm-introduce-theorem" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Introducing a theorem)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Introducing a theorem)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This gives the following <strong>Theorem.</strong> <span class="math inline">\(G(x)\)</span> is increasing.</p>
 <p>✅ Next we prove a result about monotonicity. <strong>Theorem.</strong> The function <span class="math inline">\(G(x)\)</span> defined in equation (3) is increasing. <!-- check-term-links: allow --></p>
@@ -419,7 +439,7 @@
 </ul>
 <p>In a proof, a sentence such as “so <span class="math inline">\(A = B\)</span>” or “this gives <span class="math inline">\(A = B\)</span>” hides the result in the middle of a line. Put the equation in a display and let the sentence introduce it. Use inline math for symbols and short expressions inside a sentence, not for the equation the reader is meant to remember.</p>
 <div id="exm-key-equation-displayed" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Displaying the normal equations)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Displaying the normal equations)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Setting the gradient to zero yields <span class="math inline">\(\stprod{\design} \vcoef = \tp{\design} \vy\)</span>.</p>
 <p>✅ Setting the gradient to zero yields the normal equations:</p>
@@ -464,7 +484,7 @@
 
 <p>A proof, or any derivation that supports a result, never cites a solution to an exercise. A solution answers an exercise for the reader who attempted the exercise, so the solution is not a result that other arguments can build on. Follow each solution that contains a reusable result with a result div (a theorem, lemma, corollary or proposition) that states the claim. The test is whether the solution contains a result that other arguments could use, not whether any later argument currently relies on it. Cite that result div in every argument that uses the claim.</p>
 <div id="exm-cite-results" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Citing a result div)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Citing a result div)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>Proof.</strong> By Solution 9 and Solution 10, the claim holds.</p>
 <p>✅ <strong>Proof.</strong> By Lemma 4 and Lemma 5, the claim holds.</p>
@@ -482,7 +502,7 @@
 
 <p>Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.</p>
 <div id="exm-never-inline" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>Proof.</strong> By the chain rule, <span class="math inline">\(\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)\)</span>, where <span class="math inline">\(\resid_i\)</span> is the residual and <span class="math inline">\(\vfeatmap(\vx_i)\)</span> the design vector, and summing over <span class="math inline">\(i\)</span> gives the claim.</p>
 <p>✅ <strong>Proof.</strong> Lemma 4 gives the gradient of each summand, and Lemma 5 says that the gradient of a sum is the sum of the gradients, so the gradient of the total is the sum of <span class="math inline">\(2 \resid_i \vfeatmap(\vx_i)\)</span> over <span class="math inline">\(i\)</span>.</p>
@@ -499,7 +519,7 @@
 
 <p>Halmos advises “avoid the use of irrelevant symbols” and states the rule in its showy form as “use no letter only once” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A symbol that appears once, in the sentence that introduces it, adds a name for the reader to hold and nothing to use it for. Delete the symbol, or use it in the statement that needs it.</p>
 <div id="exm-superfluous-symbol" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Deleting a symbol that is named and never used)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Deleting a symbol that is named and never used)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Every continuous real-valued <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> <span class="math inline">\(f\)</span> on a compact space is bounded.</p>
 <p>✅ Every continuous real-valued function on a compact space is bounded.</p>
@@ -508,7 +528,7 @@
 </div>
 <p>When you apply a displayed relation to a second object, name the relation or restate it, rather than citing its tag. Halmos calls “<span class="math inline">\(g\)</span> also satisfies (<em>)” ”logical and alphabetical nonsense” and advises ”(</em>) remains satisfied if <span class="math inline">\(f\)</span> is replaced by <span class="math inline">\(g\)</span>”, or, better, giving the relation a name <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A named relation also lets the reader find it without hunting for a tag.</p>
 <div id="exm-name-the-relation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Naming the relation instead of tagging it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Naming the relation instead of tagging it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> also satisfies Equation 3.</p>
 <p>✅ The sample mean is an unbiased estimator of the <a href="../chapters/defining-terms.html#def-population">population</a> mean. The sample variance is an unbiased estimator of the population variance.</p>
@@ -524,7 +544,7 @@
 
 <p>When a later result treats a parallel or more general case, Halmos advises that “it is a big help to the reader if you use the same words in the same order for as long as possible, and then, with a proper roll of drums, emphasize the difference” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>. He adds that listing the shared conditions and dropping one is not enough; say which condition changed <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>.</p>
 <div id="exm-parallel-wording" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Defining the lasso in the words of the ridge definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Defining the lasso in the words of the ridge definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The ridge estimate minimizes the <a href="../chapters/defining-terms.html#def-rss">residual sum of squares</a> plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.</p>
 <p>✅ The ridge estimate minimizes the residual sum of squares plus a penalty equal to the sum of the squared coefficients. The lasso estimate minimizes the residual sum of squares plus a penalty equal to the sum of the absolute values of the coefficients. The two definitions differ only in the penalty.</p>
@@ -541,7 +561,7 @@
 
 <p>Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. A reasoning word in a statement (“so”, “because”) is a separate fault, and <a href="../chapters/teaching.html#build-every-unit-from-smaller-atomic-units">Build every unit from smaller atomic units</a> covers it.</p>
 <div id="exm-one-sentence-statement" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Moving an aside out of a statement)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Moving an aside out of a statement)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Without loss of generality, let <span class="math inline">\(x &gt; 0\)</span>. Moreover, the sequence converges.</p>
 <p>✅ If <span class="math inline">\(x &gt; 0\)</span>, then the sequence converges.</p>
@@ -560,7 +580,7 @@
 <p>When a result has a customary name, such as “Hoeffding’s inequality” or “the bias-variance decomposition”, put the name first, then a colon, then the sentence. The name lets a reader find the result under the name other sources use, and the sentence says what the result states.</p>
 <p>The title may leave out hypotheses that the statement gives, such as “if the step size is small enough”. The statement itself still stands alone, as the <a href="#/state-a-theorem-in-one-short-sentence">State a theorem in one short sentence</a> section asks. This rule covers results only: a definition’s title names the <a href="../chapters/defining-terms.html#def-term">term</a> it defines, and an example’s title names what the example does.</p>
 <div id="exm-result-title-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Turning result titles into sentences)</strong></span> These titles come from the <a href="https://morrison-lab.github.io/lds/">machine learning notes</a>.</p>
+<p><span class="theorem-title"><strong>Example 15 (Turning result titles into sentences)</strong></span> These titles come from the <a href="https://morrison-lab.github.io/lds/">machine learning notes</a>.</p>
 <blockquote>
 <p>❌ Derivative of the logistic function <!-- check-term-links: allow: quoted title, not a use of the term --></p>
 <p>✅ The derivative of the logistic function is its value times one minus its value <!-- check-term-links: allow: quoted title, not a use of the term --></p>
@@ -578,7 +598,7 @@
 
 <p>The statement of a result says what its title says twice more: once in words, as a sentence close to the title’s, and once in full mathematical notation. The sentence in words lets a reader check that the statement is the result the title promises, and the formula is what a reader uses in a calculation or a proof. Put the sentence first, then the formula in a display. The sentence adds the hypotheses the title leaves out, in words and in math. It also names its symbols, so that the formula after it needs no further explanation.</p>
 <div id="exm-result-statement-two-forms" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (The logistic derivative in words and in symbols)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (The logistic derivative in words and in symbols)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>The derivative of the logistic function is its value times one minus its value</strong> <!-- check-term-links: allow: quoted title, not a use of the term --></p>
 <p>For every <span class="math inline">\(\predvar\)</span>, <span class="math inline">\(\dexpitf{\predvar} = \expitf{\predvar}\paren{1 - \expitf{\predvar}}\)</span>.</p>
@@ -593,16 +613,16 @@
 <p>The check <a href="https://github.com/Morrison-Lab/gha/pull/2168"><code>check-result-titles</code></a> also flags a result whose statement, the text of the div before its proof, has no display formula or no sentence in words. It cannot tell whether the sentence says what the title says, since that needs the meaning of both, not their words, so that part of the rule is applied in review.</p>
 <p>Name every hypothesis of a result in words, and write the condition in math beside the words. The same holds for every condition in a definition. Write “a nonnegative random variable <span class="math inline">\(X\)</span> (<span class="math inline">\(X \ge 0\)</span>)” and “a positive number <span class="math inline">\(a\)</span> (<span class="math inline">\(a &gt; 0\)</span>)”, not “a random variable <span class="math inline">\(X\)</span> with <span class="math inline">\(X \ge 0\)</span>” and “for every <span class="math inline">\(a &gt; 0\)</span>”. A reader who meets a result first asks when it applies. A condition written only as an inequality answers that question in symbols, which the reader has to translate before reading on. The word (“nonnegative”, “finite”, “nonzero”) also names a property that the reader can recognize in other results, and look up when it is new. The formula for a condition must follow its words, because it states the condition exactly and gives a proof or a later step the inequality it uses.</p>
 <div id="exm-hypotheses-in-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Markov’s inequality with its hypotheses in words)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Markov’s inequality with its hypotheses in words)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(X\)</span> be a random variable with <span class="math inline">\(X \ge 0\)</span> and <span class="math inline">\(\E{X} &lt; \infty\)</span>. Then for every <span class="math inline">\(a &gt; 0\)</span>:</p>
 <p><span id="eq-markov-hypotheses-symbols"><span class="math display">\[
 \Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 <p>✅ Let <span class="math inline">\(X\)</span> be a nonnegative random variable (<span class="math inline">\(X \ge 0\)</span>) with a finite expected value (<span class="math inline">\(\E{X} &lt; \infty\)</span>), and let <span class="math inline">\(a\)</span> be a positive number (<span class="math inline">\(a &gt; 0\)</span>). Then the probability that <span class="math inline">\(X\)</span> is at least <span class="math inline">\(a\)</span> is at most <span class="math inline">\(\E{X}\)</span> divided by <span class="math inline">\(a\)</span>:</p>
 <p><span id="eq-markov-hypotheses-words"><span class="math display">\[
 \Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{2}\]</span></span></p>
+\tag{4}\]</span></span></p>
 </blockquote>
 <p>The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.</p>
 </div>
