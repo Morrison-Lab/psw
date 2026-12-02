@@ -185,8 +185,7 @@ and display it when it is a key equation.
 > ✅ The linear approximation has error $o(\norm{\vh})$ as $\vh \to \vzero$, <!-- check-term-links: allow -->
 > so the objective function decreases along the negative gradient only for steps $\vh$ that are small enough.
 
-Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) or an algorithm does with the verbs used for functions
-(Ezra, 2026-12-01, on lds#3532).
+Describe what a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) or an algorithm does with the verbs used for functions (Ezra, 2026-12-01, on lds#3532).
 An algorithm takes its input,
 maps the input to an output,
 and returns the output.
