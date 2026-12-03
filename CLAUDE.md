@@ -111,6 +111,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
   and add each one to `inst/WORDLIST`, sorted case-insensitively
   (psw#209 and psw#210 each cost a review round, 2026-10-16).
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
+- **Title references**: gha's `check-title-references` fails link text that is a heading's title with nothing beside it.
+  Name the content type and link only the title, as in `the [Label every inline symbol](notation.qmd#label-every-inline-symbol) section` (psw#660).
+  A bare section title as link text cost psw#749 a push (2026-12-03).
 - **Link check**: tuned in `lychee.toml`; fix broken links rather than adding
   exceptions.
   A link into a private repository, such as an `lds` or `mlg` pull request, returns a 404 to the link checker,
