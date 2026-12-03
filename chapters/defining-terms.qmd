@@ -441,12 +441,32 @@ Follow these principles when introducing new [term](#def-term)s:
   and link the exercise's mentions to it.
 
 - **Pair each technical term with its mathematical symbol:**
-  Whenever a definition, an example or a list names a quantity in words,
+  Whenever prose names a quantity in words,
   write its symbol beside the name.
+  The rule covers every div and passage:
+  a definition, a result such as a theorem, an example, a list, and a div title.
   For example, write "the slope $\beta_x$" and "the residual sum of squares $\text{RSS}$",
   not "the slope" and "the residual sum of squares" alone.
   The words tell the reader what the quantity means,
   and the symbol tells the reader which letters stand for it in the equations that follow.
+  Pair each quantity in a chain of "of" phrases,
+  because an argument such as "at $\predvar$" names the input, not the quantity
+  (Ezra, 2026-12-02).
+
+  > ❌ The variance of the prediction of the fitted model at $\predvar$
+  > equals the variance of the estimation error of that prediction.
+  >
+  > ✅ The variance of the prediction $\predvalf{\predvar}$ of the fitted model $\fitted$ at $\predvar$
+  > equals the variance of the estimation error of that prediction.
+
+  In the ❌ version, the only symbol is the input $\predvar$,
+  so the reader cannot tell which expression in the display is "the prediction".
+  Pair the name and the symbol once in each div or passage;
+  a later "that prediction" in the same div then refers back to $\predvalf{\predvar}$.
+  [Label every inline symbol](notation.qmd#label-every-inline-symbol) states the converse:
+  a symbol in prose carries its name.
+  The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha
+  flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
 
 - **Give a definition a symbol when the object recurs in formulas:**
   Introduce a new symbol or macro for a defined term
