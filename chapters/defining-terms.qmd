@@ -463,7 +463,7 @@ Follow these principles when introducing new [term](#def-term)s:
   so the reader cannot tell which expression in the display is "the prediction".
   Pair the name and the symbol once in each div or passage;
   a later "that prediction" in the same div then refers back to $\predvalf{\predvar}$.
-  [Label every inline symbol](notation.qmd#label-every-inline-symbol) states the converse:
+  The [Label every inline symbol](notation.qmd#label-every-inline-symbol) section states the converse:
   a symbol in prose carries its name.
   The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha
   flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
