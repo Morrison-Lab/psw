@@ -12,6 +12,7 @@ and say how the attributes combine:
   For race $R$ and sex $S$, let $A = (R, S)$.
   Each value of $A$ is one cell of the cross-classification of race by sex,
   and each individual is in exactly one cell.
+  Call each cell a group.
 - **An attribute with several categories per individual**:
   either take the set of categories that an individual has as the value,
   so that "Black and White" is a cell of its own and the cells stay disjoint,
@@ -22,6 +23,7 @@ and say how the attributes combine:
 
 A comparison of single attributes can hide a gap between cells.
 The error rate of a classifier on all women is a weighted average of its error rates on the cells of women,
+with each cell weighted by its share of the women,
 so a high error rate in one cell is averaged with lower rates in the other cells.
 @buolamwini2018gender audited three commercial gender classifiers on faces grouped by skin type and gender.
 Error rates reached 34.7% for darker-skinned women,
@@ -36,12 +38,13 @@ On 2026-12-03, the definition of [demographic parity](https://morrison-lab.githu
 > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual's race.
 >
 > ✅ Let $A$ be the cell of a randomly chosen individual
-> in a cross-classification of one or more categorical attributes,
-> such as race, or race and sex.
+> in the cross-classification of race by sex,
+> where the race of an individual who marks several races is the set of races that they mark.
 
 The ❌ version suggests that race alone defines the groups,
 and that each individual has one race.
 The ✅ version says what $A$ is a value of,
+and its "where" clause turns a multi-select race item into one value per individual,
 so a reader knows that each individual has exactly one value of $A$.
 A criterion stated for every value of $A$ then compares cells, such as "Black women", with one another.
 

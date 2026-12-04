@@ -9,6 +9,14 @@ and a category of the outcome or the prediction a [*class*](https://morrison-lab
 A sentence that calls both "categories" or both "groups"
 makes the reader work out which variable each one belongs to.
 
+One attribute can supply both.
+In the audit of gender classifiers by @buolamwini2018gender,
+gender is the outcome that each classifier predicts,
+and gender is also half of each skin-type-by-gender group.
+Then name the variable as well as the word,
+as in "the group of women" for a value of $A$
+and "the predicted class *female*" for a value of $\est{\Outvar}$.
+
 ::: {#exm-groups-and-classes}
 
 ### Naming the categories in demographic parity
