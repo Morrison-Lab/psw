@@ -678,7 +678,8 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Use a deductive connective only before an entailment:**
   Write "so", "thus", "therefore", "hence", or "it follows that" before a claim
   only when the claim is an [entailment](#def-entailment) of the claims before it.
-  A deductive connective tells the reader that the new claim must be true whenever the earlier claims are.
+  A deductive connective tells the reader that the new claim must be true
+  whenever the earlier claims are.
   When the new claim adds a choice, a convention, or a further assumption,
   state it as a claim of its own,
   joined by "and", "with", or a new sentence.
