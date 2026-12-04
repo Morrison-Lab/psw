@@ -384,7 +384,8 @@ They do one of these things:
 
 - announce that a point is coming;
 - rank a point;
-- comment on how a point changes what follows.
+- comment on how a point changes what follows;
+- describe the quoted or listed material before giving it, such as its length or quality.
 
 Each one makes the reader read a sentence
 before reaching the content it promises.
@@ -413,6 +414,21 @@ lists related signpost phrases, such as "it is worth noting that".
 In the third pair,
 the rewrite states what the detail changes
 instead of saying that it changes something.
+
+> ❌ Its general principles are short enough to quote:
+>
+> - Contribute to society and to human well-being
+> - Avoid harm
+>
+> ✅ Its general principles include:
+>
+> - Contribute to society and to human well-being
+> - Avoid harm
+
+In the last pair,
+"short enough to quote" praises the list's length,
+and the reader sees the length at once.
+The rewrite names the list and gives it.
 
 :::
 
