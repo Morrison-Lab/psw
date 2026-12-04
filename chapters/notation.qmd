@@ -62,6 +62,16 @@ that make quantitative writing easier to read.
 
 {{< include notation/argument-shows-dependence.qmd >}}
 
+# Writing about groups and classes
+
+## Defining a group variable from several attributes
+
+{{< include notation/group-attributes.qmd >}}
+
+## Naming covariate groups and outcome classes
+
+{{< include notation/groups-and-classes.qmd >}}
+
 # Keeping expressions readable
 
 ## Using shared macros
