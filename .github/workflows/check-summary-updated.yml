@@ -11,6 +11,8 @@ name: Check summary updated
 
 on:
   pull_request:
+    # labeled and unlabeled re-run the check when the waiver label changes.
+    types: [opened, synchronize, reopened, labeled, unlabeled]
     branches:
       - main
 
