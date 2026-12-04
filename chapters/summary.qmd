@@ -70,8 +70,8 @@ Follow its link for the reasons and the exceptions.
 
 - [Support every claim](citations-evidence.qmd#why-claims-need-support)
   with a citation or with data.
-- [Back each claim with an example or a linked result](citations-evidence.qmd#back-claims-with-examples),
-  including every claim that the page does not prove on the spot.
+- [Back every claim that the page does not prove on the spot](citations-evidence.qmd#back-claims-with-examples)
+  with an example or a linked result.
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
@@ -124,7 +124,7 @@ Follow its link for the reasons and the exceptions.
 - [Edit out clusters of clichéd words and sentence shapes](avoid-cliches.qmd),
   which make prose seem generic or machine-drafted.
 - [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
-- [State the claim instead of denying its opposite](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
+- [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 
 # Writing for every reader
 
@@ -162,7 +162,7 @@ Follow its link for the reasons and the exceptions.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make):
   when you keep a contrast, say who holds the other reading and cite a source.
-- [Write about the subject, not about the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
+- [Write about the subject rather than the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
   and give quoted or listed material without first describing it.
 - [Put a list of three or more phrases in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
