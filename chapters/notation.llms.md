@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:06:53 (PST)
+Last modified: 2026-12-03 23:23:23 (PST)
 
 > **NOTE:**
 >
@@ -837,13 +837,25 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 >
 > In the ✅ version, the coefficient $\coef{A}$ multiplies the gestational age $a$, so a reader sees at once that $\coef{A}$ is the difference in mean birthweight per week of gestational age, holding sex fixed.
 
+The same letters label the fitted coefficients and the coefficient of an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction). Write the estimate of $\coef{a}$ as `\hcoef{a}`, which prints $\hcoef{a}$, not as $\hcoef{1}$. Subscript the coefficient of a product of covariates with the letters of its factors, as $\coef{wa}$ for the product $w a$.
+
+> **NOTE:**
+>
+> **Example 37 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
+>
+> > ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
+> >
+> > ✅ $\predvalf{w, a} = \hintcoef + \hcoef{w} w + \hcoef{a} a + \hcoef{wa} \, w a$.
+>
+> In the ✅ version, a reader sees that the slope in weight for American cars is $\hcoef{w} + \hcoef{wa}$ without counting which coefficient multiplies which column.
+
 ## 5.7 Writing the log-odds
 
 Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
 
 > **NOTE:**
 >
-> **Example 37 (Argument of the logistic function)**  
+> **Example 38 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -863,7 +875,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 38 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 39 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
@@ -901,7 +913,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 39 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 40 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -922,7 +934,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 40 (Writing several assumptions as one list)**  
+> **Example 41 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -936,7 +948,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 41 (Writing several names as one list)**  
+> **Example 42 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -950,7 +962,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 42 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 43 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -979,7 +991,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 43 (Stating a consequence with “by”)**  
+> **Example 44 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -991,7 +1003,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 44 (Naming notation with “denote”)**  
+> **Example 45 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -1016,7 +1028,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 45 (Separating the function and its gradient from the stationary point)**  
+> **Example 46 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -1041,7 +1053,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 46 (Writing the gradient with its symbol)**  
+> **Example 47 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1077,7 +1089,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 47 (A characteristic with its own symbol)**  
+> **Example 48 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
