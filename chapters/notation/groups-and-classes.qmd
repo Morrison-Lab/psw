@@ -26,7 +26,7 @@ In the ❌ version,
 "category" names a value of $\est{\Outvar}$ the first time
 and a value of $A$ the second time.
 The ✅ version gives each its own word,
-and its last two lines say which variable each word belongs to.
+and its "where" clause says which variable each word belongs to.
 The condition in symbols is
 
 $$
