@@ -47,6 +47,34 @@ Before you release a document that reuses a quantity from another one,
 search both for its name and its symbols,
 and make them agree.
 
+## Give each quantity its own symbol
+
+Write two different quantities with two different symbols,
+in every document that uses both
+(Ezra, on macros#465).
+When one glyph stands for two quantities,
+the reader has to work out from the context which one each use means,
+and a formula that holds for one of them reads as a claim about the other.
+Choose the second symbol where you define the second quantity,
+and change the shared macro that prints it,
+so every page that uses the macro changes at once.
+
+::: {#exm-distinct-symbols}
+
+### Writing the noise and an error with different glyphs
+
+> ❌ Let $\varepsilon$ be the noise in the outcome,
+> and let $\varepsilon_i$ be the error of the prediction for observation $i$. <!-- check-term-links: allow: counter-example wording -->
+
+The noise is a property of the [population](defining-terms.qmd#def-population),
+while a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model),
+but the ❌ version writes both with the same letter.
+The lab's macros print the noise, `\noise`, as $\varepsilon$
+and an error, `\prederr`, as a double-struck e,
+so a reader can tell the two apart.
+
+:::
+
 ## Label every inline symbol
 
 In prose, write a text label next to every inline math symbol.
