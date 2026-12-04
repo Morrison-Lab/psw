@@ -31,3 +31,27 @@ so a reader sees at once that $\coef{A}$ is the difference in mean birthweight p
 holding sex fixed.
 
 :::
+
+The same letters label the fitted coefficients and the coefficient of an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction).
+Write the estimate of $\coef{a}$ as `\hcoef{a}`, which prints $\hcoef{a}$, not as $\hcoef{1}$.
+Subscript the coefficient of a product of covariates with the letters of its factors,
+as $\coef{wa}$ for the product $w a$.
+
+::: {#exm-covariate-symbols-interaction}
+
+### Coefficients of an interaction model named by their covariates
+
+Consider the `Auto` data of @james2021islr2 [section 2.3.4]:
+the fuel economy, the weight, and the region of origin of a set of cars.
+Let $w$ be a car's weight,
+and let $a$ indicate a car built in America.
+A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
+
+> ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
+>
+> ✅ $\predvalf{w, a} = \hintcoef + \hcoef{w} w + \hcoef{a} a + \hcoef{wa} \, w a$.
+
+In the ✅ version, a reader sees that the slope in weight for American cars is $\hcoef{w} + \hcoef{wa}$
+without counting which coefficient multiplies which column.
+
+:::
