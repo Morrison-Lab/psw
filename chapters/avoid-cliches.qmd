@@ -299,9 +299,10 @@ whenever no reader takes X for Y.
 
 The first version rejects a reading, "an inconvenience", that no reader holds,
 and it never says what an error does.
-The second version names the consequences, which is the claim the first version points toward.
+The second version names the consequences,
+which is the claim the first version points toward.
 For the first sentence, see the
-[ethics chapter of lds](https://morrison-lab.github.io/lds/chapters/ethics.html).
+[Ethics and Fairness](https://morrison-lab.github.io/lds/chapters/ethics.html) chapter of lds.
 
 :::
 
