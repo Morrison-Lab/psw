@@ -596,6 +596,31 @@ Follow these principles when introducing new [term](#def-term)s:
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
+- **Turn a presupposition into an explicit entailment:**
+  A sentence entails what it asserts,
+  and presupposes what it takes for granted without asserting.
+  To tell the two apart, negate the sentence:
+  an entailment does not survive the negation,
+  but a presupposition does.
+  A reader can miss a presupposition,
+  and cannot check or dispute a claim that the text never makes.
+  Wherever you can,
+  state the presupposed fact as a claim of its own,
+  before the sentence that relies on it,
+  as the [Stating assumptions before using them](notation.qmd#stating-assumptions-before-using-them) section describes.
+
+  > ❌ Let $\Outvar \in \{0, 1\}$ be the individual's true class of the outcome.
+  >
+  > ✅ Assume the outcome is binary, with its two classes labeled 0 and 1.
+  > Let $\Outvar \in \{0, 1\}$ be the individual's true class.
+
+  The phrase "the individual's true class of the outcome" presupposes that the outcome is categorical,
+  because only a categorical outcome has classes.
+  The negation, "$\Outvar$ is not the individual's true class of the outcome",
+  still takes the classes for granted.
+  The ✅ version asserts the assumption,
+  so a reader sees at once that the definition does not cover a numeric outcome.
+
 - **Provide examples and counterexamples:**
   Every definition should include at least one concrete example
   that illustrates how the term is used,
