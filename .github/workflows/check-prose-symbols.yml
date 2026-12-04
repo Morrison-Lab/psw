@@ -1,0 +1,35 @@
+# Thin caller of Morrison-Lab/gha's reusable prose-symbols check.
+#
+# In a definition or result div (#def-, #thm-, #lem-, #prp-, #cor-), it flags
+# a quantity named in prose with no symbol paired to it ("the variance of the
+# prediction of the fitted model at $x$"), on lines a pull request adds.
+# It is diff-scoped, so it never reflags older text, and warn-only for now.
+# Mark a deliberate exception with
+# `<!-- check-prose-symbols: allow: <reason> -->`.
+#
+# Why it exists: Ezra, 2026-12-02: "remember to always pair prose descriptions
+# of mathematical quantities with their mathematical symbols".
+# The rule is psw#748; the check came in Morrison-Lab/gha#2304.
+# Wiring issue: Morrison-Lab/gha#2305.
+# A manual run scans the whole tree.
+
+name: Check prose quantity names paired with symbols
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-prose-symbols.yml@v3
+    with:
+      # Vendored and submodule files are not ours to edit.
+      paths-ignore: '_extensions/**,latex-macros/**'
+      # A manual run has no PR to diff against; make it report the whole tree.
+      whole-tree: ${{ github.event_name == 'workflow_dispatch' }}
