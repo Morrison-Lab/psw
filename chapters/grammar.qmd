@@ -38,6 +38,10 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/garden-path-sentences.qmd >}}
 
+# Avoid scope ambiguity
+
+{{< include grammar/scope-ambiguity.qmd >}}
+
 # Name the object of a relational noun
 
 {{< include grammar/relational-nouns.qmd >}}
