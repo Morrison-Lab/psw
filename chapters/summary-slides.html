@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-03 23:38:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-03 23:59:24 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -280,6 +280,8 @@
 <ul>
 <li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Define every technical term</a> explicitly, before its first use, and follow the definition with examples and counterexamples.</p></li>
 <li><p><a href="../chapters/defining-terms.html#mathematical-statements-require-examples">Give each mathematical statement an example</a> that applies it.</p></li>
+<li><p><a href="../chapters/defining-terms.html#def-presupposition">Turn a presupposition into an explicit entailment</a>: state a presupposed fact as a claim of its own, before the sentence that relies on it.</p></li>
+<li><p><a href="../chapters/defining-terms.html#exm-deductive-connective">Write “so” or “therefore” only before an entailment</a> of the claims before it; state a choice or a further assumption as a claim of its own.</p></li>
 <li><p><a href="../chapters/notation.html#avoiding-double-inequalities">Prefer interval notation to a double inequality</a>: <span class="math inline">\(x \in (a, b)\)</span> rather than <span class="math inline">\(a &lt; x &lt; b\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#parenthesizing-to-show-precedence">Parenthesize to show precedence</a>: <span class="math inline">\((x \in A) \lor (x \in B)\)</span> rather than <span class="math inline">\(x \in A \lor x \in B\)</span>. <!-- check-precedence-parens: allow --></p></li>
 <li><p><a href="../chapters/notation.html#abstract-unused-subexpressions">Abstract each sub-expression you are not manipulating</a> to a symbol, such as <span class="math inline">\(\mu\)</span> for <span class="math inline">\(\E{X}\)</span>.</p></li>
@@ -292,6 +294,9 @@
 <li><p><a href="../chapters/notation.html#random-variables-and-their-values">Distinguish a random variable from its value</a>: <span class="math inline">\(Y_i\)</span> before the data, <span class="math inline">\(y_i\)</span> after, and call each a “variable” or a “value” in the words too.</p></li>
 <li><p><a href="../chapters/notation.html#matching-names-and-notation">Use the notation that matches a quantity’s name</a>, and keep the pairing the same everywhere.</p></li>
 <li><p><a href="../chapters/notation.html#using-shared-macros">Write each symbol through a shared macro</a>.</p></li>
+<li><p><a href="../chapters/notation.html#defining-a-group-variable-from-several-attributes">Define a group variable from several attributes</a>: say which attributes define the groups and how they combine.</p></li>
+<li><p><a href="../chapters/notation.html#naming-covariate-groups-and-outcome-classes">Call a covariate’s categories groups and the outcome’s categories classes</a>.</p></li>
+<li><p><a href="../chapters/notation.html#naming-covariates-and-their-coefficients">Give each covariate a letter that suggests what it measures</a>, and subscript its coefficient, its <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted</a> coefficient, and any interaction coefficient with the same letters, as <span class="math inline">\(\coef{w}\)</span>, <span class="math inline">\(\hcoef{w}\)</span>, and <span class="math inline">\(\hcoef{wa}\)</span>, not <span class="math inline">\(\coef{1}\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#writing-out-notational-shorthands">Write out notational shorthands</a>, such as the limits of a sum.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#keep-formulas-inside-sentences">Put words between formulas, and start a sentence with a word</a>, not a symbol.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#introduce-a-theorem-with-a-sentence">Introduce a theorem with a complete sentence</a>, and state it so that it stands alone.</p></li>
@@ -305,11 +310,12 @@
 
 <ul>
 <li><a href="../chapters/citations-evidence.html#why-claims-need-support">Support every claim</a> with a citation or with data.</li>
+<li><a href="../chapters/citations-evidence.html#back-claims-with-examples">Back every claim that the page does not prove on the spot</a> with an example or a linked <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a>.</li>
 <li><a href="../chapters/citations-evidence.html#do-not-substitute-flippancy-for-support">Do not substitute flippancy for support</a>, such as calling a step “trivial”.</li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Cite a relevant source</a> that is <a href="../chapters/citations-evidence.html#what-makes-a-source-trustworthy">trustworthy</a>.</li>
 <li><a href="../chapters/citations-evidence.html#copy-paste-with-caution">Copy exact wording with caution</a>, even from your own earlier work.</li>
 <li><a href="../chapters/citations-evidence.html#cite-once-per-passage">Cite a source once per passage</a>.</li>
-<li><a href="../chapters/citations-evidence.html#link-liberally">Link liberally</a> to the sources and tools that you mention.</li>
+<li><a href="../chapters/citations-evidence.html#link-liberally">Link liberally</a> to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.</li>
 <li><a href="../chapters/citations-evidence.html#quote-the-original">Quote the original</a> rather than a source that quotes it.</li>
 <li><a href="../chapters/citations-evidence.html#put-the-content-first">Put the content first</a>: name the topic, not its author, in headings and sentences.</li>
 <li><a href="../chapters/citations-evidence.html#date-volatile-claims">Date a claim that can change</a>, such as what a software package supports.</li>
@@ -347,6 +353,7 @@
 <li><a href="../chapters/word-choice.html#minimize-unnecessary-jargon">Minimize unnecessary jargon</a>.</li>
 <li><a href="../chapters/avoid-cliches.html">Edit out clusters of clichéd words and sentence shapes</a>, which make prose seem generic or machine-drafted.</li>
 <li><a href="../chapters/avoid-cliches.html#say-what-it-is-before-what-it-is-not">Say what something is before what it is not</a>.</li>
+<li><a href="../chapters/avoid-cliches.html#state-the-claim-instead-of-denying-its-opposite">Replace a denial with the claim that it points toward</a>.</li>
 </ul>
 </section>
 <section id="writing-for-every-reader" class="slide level2" data-number="5">
@@ -386,7 +393,7 @@
 <li><a href="../chapters/conciseness.html#make-every-word-tell">Make every word tell</a>: cut words that carry no meaning, but keep detail that does.</li>
 <li><a href="../chapters/conciseness.html#limit-complex-sentence-structures">Limit complex sentence structures</a>.</li>
 <li><a href="../chapters/conciseness.html#do-not-rule-out-readings-no-reader-would-make">Do not rule out readings that no reader would make</a>: when you keep a contrast, say who holds the other reading and cite a source.</li>
-<li><a href="../chapters/conciseness.html#write-about-the-subject-not-about-the-text">Write about the subject, not about the text</a>.</li>
+<li><a href="../chapters/conciseness.html#write-about-the-subject-not-about-the-text">Write about the subject rather than the text</a>, and give quoted or listed material without first describing it.</li>
 <li><a href="../chapters/conciseness.html#put-lists-in-bullet-points">Put a list of three or more phrases in bullet points</a>.</li>
 <li><a href="../chapters/conciseness.html#write-to-communicate-not-to-impress">Write to communicate, not to impress</a>: use the plainest form that still carries the full meaning.</li>
 </ul>

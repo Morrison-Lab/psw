@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:38:12 (PST)
+Last modified: 2026-12-03 23:59:24 (PST)
 
 > **NOTE:**
 >
@@ -17,6 +17,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Define every technical term](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) explicitly, before its first use, and follow the definition with examples and counterexamples.
 
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
+
+- [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+
+- [Write “so” or “therefore” only before an entailment](../chapters/defining-terms.llms.md#exm-deductive-connective) of the claims before it; state a choice or a further assumption as a claim of its own.
 
 - [Prefer interval notation to a double inequality](../chapters/notation.llms.md#avoiding-double-inequalities): $x \in (a, b)$ rather than $a < x < b$.
 
@@ -42,6 +46,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write each symbol through a shared macro](../chapters/notation.llms.md#using-shared-macros).
 
+- [Define a group variable from several attributes](../chapters/notation.llms.md#defining-a-group-variable-from-several-attributes): say which attributes define the groups and how they combine.
+
+- [Call a covariate’s categories groups and the outcome’s categories classes](../chapters/notation.llms.md#naming-covariate-groups-and-outcome-classes).
+
+- [Give each covariate a letter that suggests what it measures](../chapters/notation.llms.md#naming-covariates-and-their-coefficients), and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters, as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
+
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
@@ -53,11 +63,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 # 2 Claims and evidence
 
 - [Support every claim](../chapters/citations-evidence.llms.md#why-claims-need-support) with a citation or with data.
+- [Back every claim that the page does not prove on the spot](../chapters/citations-evidence.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
 - [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Cite a relevant source](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) that is [trustworthy](../chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy).
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
-- [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention.
+- [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
 - [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it.
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
@@ -85,6 +96,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
 - [Edit out clusters of clichéd words and sentence shapes](../chapters/avoid-cliches.llms.md), which make prose seem generic or machine-drafted.
 - [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
+- [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
 
 # 5 Writing for every reader
 
@@ -114,7 +126,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.
-- [Write about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text).
+- [Write about the subject rather than the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text), and give quoted or listed material without first describing it.
 - [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](../chapters/conciseness.llms.md#write-to-communicate-not-to-impress): use the plainest form that still carries the full meaning.
 
