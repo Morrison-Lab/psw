@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 14:32:23 (PST)
+Last modified: 2026-12-04 15:37:17 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -127,7 +127,13 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Give every key term a formal definition in a `#def-` div:** A term that the document relies on needs its own definition div, even if an exercise, a solution, an example or a sentence of prose has already explained it. An explanation inside an exercise or solution cannot be linked to as a definition, and a student who skips the exercise never sees it. Find the gaps by listing the terms the document uses, such as the bolded phrases and the terms in section titles, and checking that each one has a `#def-` div, or a link to the page that has one. This extends *Give each term its own definition block* below from terms defined in passing to terms explained only in exercises. For example, if “loss function” first appears in an exercise that asks students to compute one, add a `#def-loss-function` div before the exercise, and link the exercise’s mentions to it.
 
-- **Pair each technical term with its mathematical symbol:** Whenever a definition, an example or a list names a quantity in words, write its symbol beside the name. For example, write “the slope $\beta_x$” and “the residual sum of squares $\text{RSS}$”, not “the slope” and “the residual sum of squares” alone. The words tell the reader what the quantity means, and the symbol tells the reader which letters stand for it in the equations that follow.
+- **Pair each technical term with its mathematical symbol:** Whenever prose names a quantity in words, write its symbol beside the name. The rule covers every div and passage: a definition, a result such as a theorem, an example, a list, and a div title. For example, write “the slope $\beta_x$” and “the residual sum of squares $\text{RSS}$”, not “the slope” and “the residual sum of squares” alone. The words tell the reader what the quantity means, and the symbol tells the reader which letters stand for it in the equations that follow. Pair each quantity in a chain of “of” phrases, because an argument such as “at $x$” names the input, not the quantity (Ezra, 2026-12-02).
+
+  > ❌ The variance of the prediction of the fitted model at $x$ equals the variance of the estimation error of that prediction.
+  >
+  > ✅ The variance of the prediction ${\hat y\mathopen{}\left(x\right)\mathclose{}}$ of the fitted model $\hat y$ at $x$ equals the variance of the estimation error of that prediction.
+
+  In the ❌ version, the only symbol is the input $x$, so the reader cannot tell which expression in the display is “the prediction”. Pair the name and the symbol once in each div or passage; a later “that prediction” in the same div then refers back to ${\hat y\mathopen{}\left(x\right)\mathclose{}}$. The [Label every inline symbol](../chapters/notation.llms.md#label-every-inline-symbol) section states the converse: a symbol in prose carries its name. The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
 
 - **Give a definition a symbol when the object recurs in formulas:** Introduce a new symbol or macro for a defined term when the term appears in at least two formulas. A term that appears only in words, such as “pairwise disjoint”, needs no symbol. A term that recurs in formulas, such as a level set, needs one, so the reader sees the same object written the same way each time. Give the term its own macro even when the macro prints an expression built from other symbols (Ezra, 2026-11-12). For example, the squared prediction error gets its own macro, which prints the prediction-error symbol squared. Every use then goes through that macro, so a single glyph can replace the expression later by editing one line. Define the symbol by the term’s most literal meaning, such as the preimage of a single value for a level set. No check can decide this rule, because whether a term “recurs” depends on how the notes use it, so a reviewer judges it.
 
