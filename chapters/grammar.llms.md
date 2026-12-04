@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:59:24 (PST)
+Last modified: 2026-12-04 00:49:03 (PST)
 
 > **NOTE:**
 >
@@ -171,7 +171,32 @@ When you reread a sentence and stumble, find the point where your first reading 
 >
 > In the first version, the reader takes “SHAs a command you ran” as one phrase, then reaches “printed” and has to work out that “a command you ran printed in full” is a clause describing the SHAs. The rewrite marks the clause with “that” and keeps each verb next to its own subject.
 
-# 3 Name the object of a relational noun
+# 3 Avoid scope ambiguity
+
+> **NOTE:**
+>
+> **Definition 3 (Scope ambiguity)** A phrase has **scope ambiguity** when a modifier in it can attach to more than one part of the phrase, so that the phrase has two or more grammatical readings ([Wikipedia: Syntactic ambiguity](https://en.wikipedia.org/wiki/Syntactic_ambiguity)).
+
+> **NOTE:**
+>
+> **Example 9 (Two readings of “competing fairness criteria”)**  
+>
+> > ❌ Competing fairness criteria
+>
+> The phrase has [scope ambiguity](#def-scope-ambiguity), because “competing” can attach to either of the two words after it:
+>
+> - **Competing (fairness criteria):** “competing” describes the criteria, and the phrase means fairness criteria that conflict with one another.
+> - **(Competing fairness) criteria:** “competing” describes “fairness”, and the phrase means criteria that come from competing notions of fairness.
+>
+> Each reading has its own rewrite:
+>
+> > ✅ Fairness criteria that conflict with one another
+> >
+> > ✅ Criteria from competing notions of fairness
+
+[Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When every modifier is a noun, the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section gives the same advice.
+
+# 4 Name the object of a relational noun
 
 Some nouns name a relation, so they are incomplete without the thing they relate to. Relational nouns include:
 
@@ -185,7 +210,7 @@ When one of these nouns appears without its “of” or “for” phrase, the re
 
 > **NOTE:**
 >
-> **Example 9 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
+> **Example 10 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
 >
 > > 1.  A common cause in technical writing is a clause that describes a noun but has lost its opening *that* or *that were*.
 > > 2.  In technical writing, a common cause is a clause that describes a noun but has lost its opening *that* or *that were*.
@@ -198,14 +223,14 @@ A noun that names a characteristic is relational too: a bias, a [variance](https
 
 > **NOTE:**
 >
-> **Example 10 (Naming what a bias describes)**  
+> **Example 11 (Naming what a bias describes)**  
 >
 > > 1.  The bias is the average fit minus the true mean function.
 > > 2.  The bias of a prediction at an input $\predvar$ is the average fit at $\predvar$ minus the true mean function at $\predvar$.
 >
 > Version 1 never says what has the bias, so a reader who meets it as a theorem title cannot tell whether it is the bias of a coefficient estimate, a prediction, or a whole fitted model. Version 2 names the class of objects, predictions at an input $\predvar$, and names $\predvar$ again where the two functions are compared, instead of pointing back to it with “there”.
 
-# 4 Give every clause its own verb
+# 5 Give every clause its own verb
 
 Give every clause its own verb. Do not leave a verb out of a clause and let the reader copy it from the clause before. Linguists call this omission *gapping*, a kind of *ellipsis*: in “statistics calls it the intercept, and machine learning the bias”, the second clause has lost “calls it”. A clause that has lost its verb and everything after it, as in “statistics calls it the intercept, and machine learning too”, has the same problem.
 
@@ -213,7 +238,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 11 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map), in the mds notes:
+> **Example 12 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map), in the mds notes:
 >
 > > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
@@ -231,7 +256,7 @@ The rule is about clauses, not about lists. One verb can take several subjects o
 
 This rule covers words left out of a sentence. The ellipsis mark for the omitted terms of a sequence belongs in math, as in $x_1, \ldots, x_n$. The section [Do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term) in the inclusive-writing chapter covers words left out of a technical term.
 
-# 5 Appositive fronting
+# 6 Appositive fronting
 
 An *appositive* is a noun phrase that renames or describes the noun beside it. In “Bovine respiratory disease (BRD), a disease complex with a multifactorial etiology, kills calves”, “a disease complex with a multifactorial etiology” is an appositive of “BRD”. *Appositive fronting* moves the appositive to the start of the sentence, before the noun it describes, which then follows as the subject: “A disease complex with a multifactorial etiology, BRD is a leading cause of mortality in calves.” Often the subject becomes a pronoun, as in “A disease complex with a multifactorial etiology, it is a leading cause of mortality in calves”, which needs an antecedent for “it” in the sentence before.
 
@@ -255,7 +280,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 12 (Plain and fronted forms)**  
+> **Example 13 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -263,7 +288,7 @@ Fronting is a stylistic choice, with costs and benefits.
 >
 > The fronted version is shorter and puts the category first. It works here because “a disease complex with a multifactorial etiology” describes BRD, the subject that follows it, and the subject is named, not a pronoun. If the multifactorial etiology is what the paper is about, the plain form states it as a claim the reader can challenge, and is the better choice.
 
-# 6 Put a comma before the last item of a list
+# 7 Put a comma before the last item of a list
 
 In a list of three or more items, put a comma before the “and” or “or” that closes the list. This comma is called the *serial comma*, or the *Oxford comma*. With it, the reader sees where each item ends, and does not have to guess whether the last two items form a pair.
 
@@ -271,7 +296,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 13 (Adding the serial comma)**  
+> **Example 14 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >

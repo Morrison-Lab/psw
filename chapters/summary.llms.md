@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:59:24 (PST)
+Last modified: 2026-12-04 00:49:03 (PST)
 
 > **NOTE:**
 >
@@ -120,6 +120,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Follow “this” or “that” with the noun that it refers to](../chapters/grammar.llms.md#demonstrative-pronouns).
 - [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
+- [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
 - [Name the object of a relational noun](../chapters/grammar.llms.md#name-the-object-of-a-relational-noun).
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
