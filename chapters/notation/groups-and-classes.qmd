@@ -1,7 +1,7 @@
 A classification problem can have categories in two places:
 the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate),
 such as the group attribute $A$ of a fairness criterion,
-and the categories of the outcome $\Outvar$ or of the prediction $\est{\Outvar}$.
+and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\est{\Outvar}$.
 Name them with different words,
 and say which word goes with which variable where both first appear.
 Call a category of the covariate a *group*,

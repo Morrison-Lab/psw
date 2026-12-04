@@ -43,7 +43,6 @@ The ❌ version suggests that race alone defines the groups,
 and that each individual has one race.
 The ✅ version says what $A$ is a value of,
 so a reader knows that each individual has exactly one value of $A$.
-A criterion stated for every value of $A$ then compares cells such as "Black women",
-not only races or sexes one at a time.
+A criterion stated for every value of $A$ then compares cells, such as "Black women", with one another.
 
 :::
