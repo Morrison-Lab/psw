@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:30:20 (PST)
+Last modified: 2026-12-03 23:38:12 (PST)
 
 Software projects depend on short documents:
 

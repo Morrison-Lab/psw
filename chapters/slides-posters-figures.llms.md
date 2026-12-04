@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:30:20 (PST)
+Last modified: 2026-12-03 23:38:12 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
