@@ -71,7 +71,7 @@ Follow its link for the reasons and the exceptions.
 - [Support every claim](citations-evidence.qmd#why-claims-need-support)
   with a citation or with data.
 - [Back every claim that the page does not prove on the spot](citations-evidence.qmd#back-claims-with-examples)
-  with an example or a linked result.
+  with an example or a linked [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
