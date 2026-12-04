@@ -34,7 +34,7 @@ Each reading has its own rewrite:
 
 :::
 
-Scope ambiguity is most common when two or more modifiers stand in front of a noun.
+[Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun.
 Each modifier may describe the noun at the end,
 or the modifier next to it,
 and the reader cannot ask which one you meant.

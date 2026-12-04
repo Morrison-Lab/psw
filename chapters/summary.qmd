@@ -141,7 +141,7 @@ Follow its link for the reasons and the exceptions.
 - [Follow "this" or "that" with the noun that it refers to](grammar.qmd#demonstrative-pronouns).
 - [Follow a quantifier such as "both" or "each" with its noun](grammar.qmd#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
-- [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity):
+- [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
   when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
 - [Name the object of a relational noun](grammar.qmd#name-the-object-of-a-relational-noun).
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
