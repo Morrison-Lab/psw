@@ -73,7 +73,7 @@ However,
 when in doubt,
 provide a citation—over-citing is preferable to under-citing.
 
-## Back each claim about a method with an example or a result {#back-claims-with-examples}
+## Back each claim with an example or a linked result {#back-claims-with-examples}
 
 {{< include citations-evidence/back-claims-with-examples.qmd >}}
 
@@ -362,6 +362,11 @@ Link these things whenever they appear:
   (see [Cite Wikipedia, beside the primary source](#cite-wikipedia-beside-the-primary-source));
 - a cited source to its [DOI](https://www.doi.org/) or official URL;
 - software, packages and datasets to their documentation or home page;
+- a person named in the text, such as an instructor, an author, or the originator of a method,
+  to their faculty or personal page,
+  or to their [Wikipedia](https://www.wikipedia.org/) article when they have no page of their own,
+  on the first mention in each page
+  (Ezra, 2026-12-03);
 - a mention of another course, such as a prerequisite in a syllabus,
   to that course's page in a course catalog or course explorer
   (Ezra, 2026-11-12);

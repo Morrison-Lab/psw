@@ -27,6 +27,12 @@ Follow its link for the reasons and the exceptions.
   and follow the definition with examples and counterexamples.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
+- [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
+  state a presupposed fact as a claim of its own,
+  before the sentence that relies on it.
+- [Write "so" or "therefore" only before an entailment](defining-terms.qmd#exm-deductive-connective)
+  of the claims before it;
+  state a choice or a further assumption as a claim of its own.
 - [Prefer interval notation to a double inequality](notation.qmd#avoiding-double-inequalities):
   $x \in (a, b)$ rather than $a < x < b$.
 - [Parenthesize to show precedence](notation.qmd#parenthesizing-to-show-precedence):
@@ -50,6 +56,12 @@ Follow its link for the reasons and the exceptions.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
   and keep the pairing the same everywhere.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
+- [Define a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes):
+  say which attributes define the groups and how they combine.
+- [Call a covariate's categories groups and the outcome's categories classes](notation.qmd#naming-covariate-groups-and-outcome-classes).
+- [Give each covariate a letter that suggests what it measures](notation.qmd#naming-covariates-and-their-coefficients),
+  and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters,
+  as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
 - [Write out notational shorthands](notation.qmd#writing-out-notational-shorthands),
   such as the limits of a sum.
 
@@ -64,6 +76,8 @@ Follow its link for the reasons and the exceptions.
 
 - [Support every claim](citations-evidence.qmd#why-claims-need-support)
   with a citation or with data.
+- [Back every claim that the page does not prove on the spot](citations-evidence.qmd#back-claims-with-examples)
+  with an example or a linked [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
@@ -72,7 +86,8 @@ Follow its link for the reasons and the exceptions.
   even from your own earlier work.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
 - [Link liberally](citations-evidence.qmd#link-liberally)
-  to the sources and tools that you mention.
+  to the sources and tools that you mention,
+  and to the page of each person named in the text, on first mention in each page.
 - [Quote the original](citations-evidence.qmd#quote-the-original)
   rather than a source that quotes it.
 - [Put the content first](citations-evidence.qmd#put-the-content-first):
@@ -115,6 +130,7 @@ Follow its link for the reasons and the exceptions.
 - [Edit out clusters of clichéd words and sentence shapes](avoid-cliches.qmd),
   which make prose seem generic or machine-drafted.
 - [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
+- [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 
 # Writing for every reader
 
@@ -143,6 +159,8 @@ Follow its link for the reasons and the exceptions.
 - [Follow "this" or "that" with the noun that it refers to](grammar.qmd#demonstrative-pronouns).
 - [Follow a quantifier such as "both" or "each" with its noun](grammar.qmd#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
+- [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
+  when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
 - [Name the object of a relational noun](grammar.qmd#name-the-object-of-a-relational-noun).
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
@@ -152,7 +170,8 @@ Follow its link for the reasons and the exceptions.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make):
   when you keep a contrast, say who holds the other reading and cite a source.
-- [Write about the subject, not about the text](conciseness.qmd#write-about-the-subject-not-about-the-text).
+- [Write about the subject rather than the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
+  and give quoted or listed material without first describing it.
 - [Put a list of three or more phrases in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.
