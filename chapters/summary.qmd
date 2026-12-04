@@ -30,6 +30,9 @@ Follow its link for the reasons and the exceptions.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
+- [Write "so" or "therefore" only before an entailment](defining-terms.qmd#exm-deductive-connective)
+  of the claims before it;
+  state a choice or a further assumption as a claim of its own.
 - [Prefer interval notation to a double inequality](notation.qmd#avoiding-double-inequalities):
   $x \in (a, b)$ rather than $a < x < b$.
 - [Parenthesize to show precedence](notation.qmd#parenthesizing-to-show-precedence):
@@ -56,6 +59,9 @@ Follow its link for the reasons and the exceptions.
 - [Define a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes):
   say which attributes define the groups and how they combine.
 - [Call a covariate's categories groups and the outcome's categories classes](notation.qmd#naming-covariate-groups-and-outcome-classes).
+- [Give each covariate a letter that suggests what it measures](notation.qmd#naming-covariates-and-their-coefficients),
+  and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters,
+  as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
 - [Write out notational shorthands](notation.qmd#writing-out-notational-shorthands),
   such as the limits of a sum.
 
