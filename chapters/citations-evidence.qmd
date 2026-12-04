@@ -256,6 +256,14 @@ Common problems with citation relevance include:
 - **Citing papers that don't address the claim**: Ensure the cited work actually discusses the point you're making
 - **Over-generalizing from narrow studies**: Don't cite a study with limited scope to support a broad general claim
 - **Using outdated sources**: When current knowledge has superseded older findings, cite more recent work
+- **Claiming more than the source shows**: Make the claim no stronger than what the cited work reports.
+  A report of a prototype that was built and dropped supports "a model was built for hiring",
+  not "models take part in hiring".
+  A study of scores used before trial supports a claim about pretrial decisions,
+  not one about sentencing.
+  Weaken the claim to what the source shows,
+  or find a source for the stronger claim
+  (lds#3728, a review of the ethics chapter's citations, 2026-12-04).
 
 To ensure relevance:
 
