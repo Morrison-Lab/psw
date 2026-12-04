@@ -101,6 +101,8 @@ Follow its link for the reasons and the exceptions.
   write each question or idea down as it comes.
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
   of a research paper.
+- [Keep a road map in step with the document](paper-organization.qmd#keep-a-road-map-in-step-with-the-document):
+  a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
   to fit the design of the study.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)

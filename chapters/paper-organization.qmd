@@ -40,6 +40,22 @@ Most scientific papers follow the IMRaD structure:
 
 Some papers combine Results and Discussion into a single section.
 
+[]{#keep-a-road-map-in-step-with-the-document}
+A paragraph that describes the order of a document,
+such as the road map at the end of an introduction
+or a course overview that lists its modules,
+must match the order the document has.
+Check it each time sections move,
+because moving a section does not move the sentence that lists it
+(Ezra, 2026-12-04, on the overview of the lds landing page in lds#3729).
+Where the order lives in a file,
+such as a website's sidebar,
+generate the description from that file
+or cut it to what does not change,
+as psc's rule to
+[avoid hard-coding data](https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data)
+says of every prose list.
+
 # Organizing the Results section
 
 The Results section presents your findings clearly and logically.
