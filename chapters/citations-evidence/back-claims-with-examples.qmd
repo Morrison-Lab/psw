@@ -20,6 +20,9 @@ When no result anywhere proves the claim,
 cite a source that does, with a locator such as a section or theorem number,
 and file an issue to add the result to the site that owns its topic.
 A claim whose proof follows at once needs no link.
+No automated check enforces this rule,
+because deciding whether a sentence states a result takes meaning, not pattern matching,
+so a reviewer reads for it.
 
 ::: {#exm-back-claim-with-example}
 
