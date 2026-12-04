@@ -15,7 +15,7 @@ Link the claim's words to the [result](https://morrison-lab.github.io/mcs/proof-
 wherever that result is:
 on the same page,
 on another page of the same site,
-or on a prerequisite site ([mcs](https://morrison-lab.github.io/mcs/), [mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)).
+or on a prerequisite site ([mcs](https://morrison-lab.github.io/mcs/), [mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/), or [sds](https://morrison-lab.github.io/sds/)).
 When no result anywhere proves the claim,
 cite a source that does, with a locator such as a section or theorem number,
 and file an issue to add the result to the site that owns its topic.
