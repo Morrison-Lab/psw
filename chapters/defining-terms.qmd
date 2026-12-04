@@ -596,6 +596,85 @@ Follow these principles when introducing new [term](#def-term)s:
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
+- **Turn a [presupposition](#def-presupposition) into an explicit [entailment](#def-entailment):**
+  A sentence can carry a fact as an entailment or as a presupposition.
+
+  ::: {#def-entailment}
+
+  ## Entailment
+
+  An **entailment** of a sentence is a statement
+  that must be true if the sentence is true,
+  and need not be true if the sentence is false.
+
+  :::
+
+  ::: {#exm-entailment}
+
+  ## A test error that entails a bound
+
+  The sentence "the model's test error is 0.12" has the [entailment](#def-entailment)
+  "the model's test error is below 0.2".
+  Its negation, "the model's test error is not 0.12",
+  leaves open a test error of 0.3,
+  so the bound need not hold when the sentence is false.
+
+  :::
+
+  ::: {#def-presupposition}
+
+  ## Presupposition
+
+  A **presupposition** of a sentence is a statement
+  that must be true whether the sentence is true or false.
+
+  :::
+
+  ::: {#exm-presupposition}
+
+  ## A test error that presupposes a test set
+
+  The sentence "the model's test error is 0.12" has the [presupposition](#def-presupposition)
+  "the model was evaluated on a test set".
+  Its negation, "the model's test error is not 0.12",
+  still speaks of the model's test error,
+  so it takes the test set for granted too.
+  The bound "the model's test error is below 0.2" from @exm-entailment is not a presupposition,
+  because the negation does not imply it.
+  The test set is not an [entailment](#def-entailment) of the sentence,
+  because it does not depend on whether the sentence is true.
+
+  :::
+
+  To tell the two apart, negate the sentence:
+  an [entailment](#def-entailment) does not survive the negation,
+  but a [presupposition](#def-presupposition) does.
+  A reader can miss a presupposition,
+  and cannot check or dispute a claim that the text never makes.
+  Wherever you can,
+  state the presupposed fact as a claim of its own,
+  before the sentence that relies on it,
+  so that the text asserts it as an entailment,
+  as the [Stating assumptions before using them](notation.qmd#stating-assumptions-before-using-them) section describes.
+
+  ::: {#exm-presupposition-to-entailment}
+
+  ## Asserting a categorical outcome
+
+  > ❌ Let $\Outvar \in \{0, 1\}$ be the individual's true class of the outcome.
+  >
+  > ✅ Assume the outcome is binary, with its two classes labeled 0 and 1.
+  > Let $\Outvar \in \{0, 1\}$ be the individual's true class.
+
+  The phrase "the individual's true class of the outcome" has the [presupposition](#def-presupposition) that the outcome is categorical,
+  because only a categorical outcome has classes.
+  The negation, "$\Outvar$ is not the individual's true class of the outcome",
+  still takes the classes for granted.
+  The ✅ version asserts the assumption,
+  so a reader sees at once that the definition does not cover a numeric outcome.
+
+  :::
+
 - **Provide examples and counterexamples:**
   Every definition should include at least one concrete example
   that illustrates how the term is used,
