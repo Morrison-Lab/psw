@@ -15,14 +15,17 @@ project:
     - "chapters/*.qmd"
     - "!README.md"
     - "!appendix-document-metadata.qmd"
-    # The include partials under chapters/defining-terms/, chapters/grammar/,
-    # chapters/notation/, chapters/conciseness/ and chapters/paper-organization/
-    # are pulled into their parent chapter via `{{< include >}}` shortcodes; they
-    # are not standalone pages, so don't render them directly.
+    # The include partials under each chapters/<chapter>/ directory are pulled
+    # into their parent chapter via `{{< include >}}` shortcodes; they are not
+    # standalone pages, so don't render them directly.
+    # A new partial directory needs its own line here, or the site build fails
+    # renaming '{stem}-slides.html' (2026-12-02: two partial directories had none).
+    - "!chapters/citations-evidence/"
+    - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
+    - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
-    - "!chapters/conciseness/"
     - "!chapters/paper-organization/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
