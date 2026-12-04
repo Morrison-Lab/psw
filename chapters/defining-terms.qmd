@@ -596,7 +596,7 @@ Follow these principles when introducing new [term](#def-term)s:
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
-- **Turn a presupposition into an explicit entailment:**
+- **Turn a [presupposition](#def-presupposition) into an explicit [entailment](#def-entailment):**
   A sentence can carry a fact as an entailment or as a presupposition.
 
   ::: {#def-entailment}
@@ -641,7 +641,7 @@ Follow these principles when introducing new [term](#def-term)s:
   so it takes the test set for granted too.
   The bound "the model's test error is below 0.2" from @exm-entailment is not a presupposition,
   because the negation does not imply it.
-  The test set is not an entailment of the sentence,
+  The test set is not an [entailment](#def-entailment) of the sentence,
   because it does not depend on whether the sentence is true.
 
   :::
