@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 22:20:16 (PST)
+Last modified: 2026-12-03 22:27:47 (PST)
 
 > **NOTE:**
 >
@@ -228,7 +228,8 @@ Some sentences describe the document instead of its subject. They do one of thes
 
 - announce that a point is coming;
 - rank a point;
-- comment on how a point changes what follows.
+- comment on how a point changes what follows;
+- describe the quoted or listed material before giving it, such as its length or quality.
 
 Each one makes the reader read a sentence before reaching the content it promises. State the content directly. [Rhetorical reflexes](../chapters/avoid-cliches.llms.md#rhetorical-reflexes) lists related signpost phrases, such as “it is worth noting that”.
 
@@ -249,6 +250,18 @@ Each one makes the reader read a sentence before reaching the content it promise
 > > ✅ The survey was voluntary, so the estimates apply only to people who chose to respond.
 >
 > In the third pair, the rewrite states what the detail changes instead of saying that it changes something.
+>
+> > ❌ Its general principles are short enough to quote:
+> >
+> > - Contribute to society and to human well-being
+> > - Avoid harm
+> >
+> > ✅ Its general principles include:
+> >
+> > - Contribute to society and to human well-being
+> > - Avoid harm
+>
+> In the last pair, “short enough to quote” praises the list’s length, and the reader sees the length at once. The rewrite names the list and gives it.
 
 # 14 Let a self-describing link stand alone
 
