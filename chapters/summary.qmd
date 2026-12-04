@@ -25,6 +25,9 @@ Follow its link for the reasons and the exceptions.
 - [Define every technical term](defining-terms.qmd#guidelines-for-defining-terms)
   explicitly, before its first use,
   and follow the definition with examples and counterexamples.
+- [Pair each quantity named in prose with its symbol](defining-terms.qmd#guidelines-for-defining-terms),
+  once in each div or passage,
+  including each quantity in a chain of "of" phrases.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
