@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 18:05:00 (PST)
+Last modified: 2026-12-03 18:17:50 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -229,7 +229,7 @@ A link lets a reader check a claim or learn more without searching for the sourc
 - a definition, theorem or named method to its [Wikipedia](https://www.wikipedia.org/) article, when one exists (see [Cite Wikipedia, beside the primary source](#cite-wikipedia-beside-the-primary-source));
 - a cited source to its [DOI](https://www.doi.org/) or official URL;
 - software, packages and datasets to their documentation or home page;
-- a person named in the text, such as an instructor, an author or the originator of a method, to their faculty or personal page, or to their [Wikipedia](https://www.wikipedia.org/) article when they have no page of their own, on the first mention in each page (Ezra, 2026-12-03);
+- a person named in the text, such as an instructor, an author, or the originator of a method, to their faculty or personal page, or to their [Wikipedia](https://www.wikipedia.org/) article when they have no page of their own, on the first mention in each page (Ezra, 2026-12-03);
 - a mention of another course, such as a prerequisite in a syllabus, to that course’s page in a course catalog or course explorer (Ezra, 2026-11-12);
 - a related section elsewhere in the document, instead of repeating its content;
 - a back-reference, such as “as defined above” or “the model from the previous section”, to the content that it points back to.
