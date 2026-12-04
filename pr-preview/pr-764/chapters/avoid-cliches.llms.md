@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 22:52:50 (PST)
+Last modified: 2026-12-03 23:01:30 (PST)
 
 > **NOTE:**
 >
@@ -161,13 +161,29 @@ When a sentence needs both a positive claim and a denial, state the positive cla
 
 Often the denial can be cut. Keep it only when the reader might plausibly believe the rejected reading, as with a convention versus an identity. A denial that rejects a view nobody holds is the reframe (see [Clichéd sentence shapes](#clichéd-sentence-shapes)) in miniature: cut it and keep the claim.
 
+### 2.2.2 State the claim instead of denying its opposite
+
+A sentence that says what its subject is not leaves the reader to infer what it is. When the denial carries the sentence, replace it with the claim the denial points toward. A bare “X is not Y” also fails the test in the [Do not rule out readings no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make) section whenever no reader takes X for Y.
+
+> **NOTE:**
+>
+> **Example 3 (Stating the consequence directly)**  
+>
+> > ❌ Models now participate in criminal sentencing, loan approval, hiring, policing, and medical triage, domains where an error is not an inconvenience.
+> >
+> > ✅ Models now participate in criminal sentencing, loan approval, hiring, policing, and medical triage, domains where an error can cost a person their freedom, a loan, a job, or their health.
+>
+> The first version rejects a reading, “an inconvenience”, that no reader holds, and it never says what an error does. The second version names the consequences, which is the claim the first version points toward. For the first sentence, see the [Ethics and Fairness](https://morrison-lab.github.io/lds/chapters/ethics.html) chapter of lds.
+
+If you cannot name the direct claim, the sentence has nothing beyond the denial, so cut it.
+
 ## 2.3 Clichéd sentence shapes
 
 Beyond the [antithesis](#def-antithesis), clichéd drafts lean on a set of sentence shapes that stage a point instead of stating it.
 
 > **NOTE:**
 >
-> **Example 3 (A staged point)**  
+> **Example 4 (A staged point)**  
 >
 > > ❌ It can read like a definition that says nothing. Its use is in what it forces you to name: a project that cannot say what its $E$, $T$ and $P$ are has not yet stated a machine learning problem.
 > >

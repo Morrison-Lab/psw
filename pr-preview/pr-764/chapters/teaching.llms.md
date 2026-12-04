@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 22:52:50 (PST)
+Last modified: 2026-12-03 23:01:30 (PST)
 
 > **NOTE:**
 >
@@ -325,6 +325,7 @@ Reading a worked example is passive. A reader who has just seen one method appli
 A worked example shows what a definition or a result says in one concrete case. A question posed for the reader illustrates no single definition or result, so it stays an exercise with its solution (Ezra, 2026-11-20: “only definitions and results really need examples?”).
 
 - Put an `#exm-` div only after a definition or result (a `#def-`, `#thm-`, `#lem-`, `#cor-`, or `#prp-` div), as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section requires.
+- Give an `#exm-` div one concrete case: named objects, numbers, or data. A statement that holds for every input, every distribution, or every learning algorithm is a result, so put it in a `#prp-` or `#thm-` div with a proof, and follow it with an example (Ezra, 2026-12-02, on lds#3582: “is this an example or a result?”). No check catches a general statement written as an example, because it can be worded as “apply the definition to …”, with no lexical sign that it covers every case, so the reviewer asks of each new `#exm-` div which concrete case it works.
 - Keep a small question that the reader can work by hand as an `#exr-` div with its `#sol-` div. Do not turn it into an `#exm-` div because its answer is short.
 - Put any real-data version of the same question right after the hand-worked exercise’s solution, as a second exercise with its own solution. The hand-worked version practices the method on numbers small enough to follow, and the real-data version practices applying the method to data with code.
 - A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.
