@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 12:23:49 (PST)
+Last modified: 2026-12-03 17:13:59 (PST)
 
 > **NOTE:**
 >
@@ -25,6 +25,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Abstract each sub-expression you are not manipulating](../chapters/notation.llms.md#abstract-unused-subexpressions) to a symbol, such as $\mu$ for $\E{X}$.
 
 - [Do one operation per step](../chapters/notation.llms.md#one-operation-per-step) in a derivation, and justify each step.
+
+- [Start a derivation from the side that simplifies](../chapters/defining-terms.llms.md#start-from-the-side-that-simplifies), instead of bringing in a term from nowhere.
 
 - [Give applying a definition its own step](../chapters/notation.llms.md#applying-a-definition-is-a-step); never skip it.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-02 12:23:49 (PST)
+Last modified: 2026-12-03 17:13:59 (PST)
 
 > **NOTE:**
 >
@@ -214,6 +214,8 @@ The `check-solution-citations` workflow in [`Morrison-Lab/gha`](https://github.c
 
 # 9 Keep each div minimal: cite, never inline
 
+## 9.1 Cite each reusable step as its own result
+
 Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.
 
 > **NOTE:**
@@ -230,13 +232,29 @@ No div repeats reasoning that it could cite instead. Two arguments that share a 
 
 No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces. The `check-solution-citations` workflow covers only the citation of solutions.
 
+## 9.2 Frame a result as a case of a standard result, and cite it
+
+When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
+
+> **NOTE:**
+>
+> **Example 11 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+>
+> > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
+> >
+> > ✅ The prediction $\predvalf{\predvar}$ is a one-dimensional [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) of the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population) mean $\truemeanf{\predvar}$, and its expected squared estimation error $\ESEE{\predvalf{\predvar}}$ is its [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse) as that estimator. So the [mean squared error decomposition](https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance) splits that estimation error into the squared [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) plus the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the prediction.
+>
+> The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the split is one citation. As of 2026-12-01, the machine learning notes take each route once. The proof of their [theorem that splits off the noise variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise) is one citation of the statistics notes, the ✅ route. The proof of their [theorem that splits the expected squared estimation error](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-bias) derives the split again, the ❌ route that this rule replaces.
+
+Deciding that two results are cases of one takes the meaning of both, so no check can enforce this rule, and review does.
+
 # 10 Use no symbol that the statement does not need
 
 Halmos advises “avoid the use of irrelevant symbols” and states the rule in its showy form as “use no letter only once” ([Halmos 1970, sec. 15](#ref-halmos1970write)). A symbol that appears once, in the sentence that introduces it, adds a name for the reader to hold and nothing to use it for. Delete the symbol, or use it in the statement that needs it.
 
 > **NOTE:**
 >
-> **Example 11 (Deleting a symbol that is named and never used)**  
+> **Example 12 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -248,7 +266,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 12 (Naming the relation instead of tagging it)**  
+> **Example 13 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -264,7 +282,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 13 (Defining the lasso in the words of the ridge definition)**  
+> **Example 14 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -282,7 +300,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 14 (Moving an aside out of a statement)**  
+> **Example 15 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -304,7 +322,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 15 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 16 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -324,7 +342,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 16 (The logistic derivative in words and in symbols)**  
+> **Example 17 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -340,11 +358,13 @@ The statement of a result says what its title says twice more: once in words, as
 
 The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/pull/2168) also flags a result whose statement, the text of the div before its proof, has no display formula or no sentence in words. It cannot tell whether the sentence says what the title says, since that needs the meaning of both, not their words, so that part of the rule is applied in review.
 
+## 14.1 Name every hypothesis in words
+
 Name every hypothesis of a result in words, and write the condition in math beside the words. The same holds for every condition in a definition. Write “a nonnegative random variable $X$ ($X \ge 0$)” and “a positive number $a$ ($a > 0$)”, not “a random variable $X$ with $X \ge 0$” and “for every $a > 0$”. A reader who meets a result first asks when it applies. A condition written only as an inequality answers that question in symbols, which the reader has to translate before reading on. The word (“nonnegative”, “finite”, “nonzero”) also names a property that the reader can recognize in other results, and look up when it is new. The formula for a condition must follow its words, because it states the condition exactly and gives a proof or a later step the inequality it uses.
 
 > **NOTE:**
 >
-> **Example 17 (Markov’s inequality with its hypotheses in words)**  
+> **Example 18 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
@@ -359,6 +379,22 @@ Name every hypothesis of a result in words, and write the condition in math besi
 > The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.
 
 The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-result-titles.qmd) flags a result statement that gives a hypothesis as an inline inequality right after a word such as “with”, “where”, “if”, “let”, or “for every”. It cannot tell whether a condition is named in words elsewhere in the sentence, and it does not read definitions, so those parts of the rule are applied in review.
+
+## 14.2 State every hypothesis that the result needs
+
+A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+
+> **NOTE:**
+>
+> **Example 19 (Adding convexity to the one-sided derivative test)**  
+>
+> > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist. If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$) and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$), then $c$ is a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of $f$.
+> >
+> > ✅ Let $f$ be a [convex function](https://morrison-lab.github.io/mds/algebra-convexity.html#def-convex-function), and let $c$ be a point where both one-sided derivatives of $f$ exist. If the left-hand derivative is nonpositive ($f'_-(c) \le 0$) and the right-hand derivative is nonnegative ($f'_+(c) \ge 0$), then $c$ is a global minimizer of $f$.
+>
+> The cube function, $f(x) = x^3$, meets every hypothesis of the ❌ statement at $c = 0$, because both of its one-sided derivatives there are $0$. Yet $f(x) < f(0)$ for every negative $x$, so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer). The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. [mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the mathematics prerequisites, with this counterexample in a remark after it. The symbols $f$, $c$, and $x$ are generic, because no shared macro names an arbitrary function or point.
+
+No check can tell that a statement is missing a hypothesis, so this stays a writing rule that review enforces.
 
 # 15 Rules that other chapters cover
 
