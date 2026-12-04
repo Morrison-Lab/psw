@@ -1,0 +1,47 @@
+A classification problem can have categories in two places:
+the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate),
+such as the group attribute $A$ of a fairness criterion,
+and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\est{\Outvar}$.
+Name them with different words,
+and say which word goes with which variable where both first appear.
+Call a category of the covariate a *group*,
+and a category of the outcome or the prediction a [*class*](https://morrison-lab.github.io/sds/classification.html#def-class).
+A sentence that calls both "categories" or both "groups"
+makes the reader work out which variable each one belongs to.
+
+One attribute can supply both.
+In the audit of gender classifiers by @buolamwini2018gender,
+gender is the outcome that each classifier predicts,
+and gender is also half of each skin-type-by-gender group.
+Then name the variable as well as the word,
+as in "the group of women" for a value of $A$
+and "the predicted class *female*" for a value of $\est{\Outvar}$.
+
+::: {#exm-groups-and-classes}
+
+### Naming the categories in demographic parity
+
+A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity)
+when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
+
+> ❌ The classifier predicts category $1$ for the same fraction of every category.
+>
+> ✅ The classifier predicts class $1$ for the same fraction of every group,
+> where a group is a value of $A$
+> and a class is a value of $\est{\Outvar}$.
+
+In the ❌ version,
+"category" names a value of $\est{\Outvar}$ the first time
+and a value of $A$ the second time.
+The ✅ version gives each its own word,
+and its "where" clause says which variable each word belongs to.
+The condition in symbols is
+
+$$
+\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
+\quad \text{for all groups } a \text{ and } b,
+$$ {#eq-demographic-parity-groups-classes}
+
+where $a$ and $b$ are groups, and $1$ is a class.
+
+:::

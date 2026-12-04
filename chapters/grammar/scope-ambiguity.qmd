@@ -1,0 +1,48 @@
+::: {#def-scope-ambiguity}
+
+## Scope ambiguity
+
+A phrase has **scope ambiguity**
+when a modifier in it can attach to more than one part of the phrase,
+so that the phrase has two or more grammatical readings
+([Wikipedia: Syntactic ambiguity](https://en.wikipedia.org/wiki/Syntactic_ambiguity)).
+
+<!-- no-figure: a grouping of words has nothing to plot; the example shows both groupings in brackets -->
+
+:::
+
+::: {#exm-scope-ambiguity}
+
+## Two readings of "competing fairness criteria"
+
+> ❌ Competing fairness criteria
+
+The phrase has [scope ambiguity](#def-scope-ambiguity),
+because "competing" can attach to either of the two words after it:
+
+- **Competing (fairness criteria):**
+  "competing" describes the criteria,
+  and the phrase means fairness criteria that conflict with one another.
+- **(Competing fairness) criteria:**
+  "competing" describes "fairness",
+  and the phrase means criteria that come from competing notions of fairness.
+
+Each reading has its own rewrite:
+
+> ✅ Fairness criteria that conflict with one another
+>
+> ✅ Criteria from competing notions of fairness
+
+:::
+
+[Scope ambiguity](#def-scope-ambiguity) is most common
+when two or more modifiers stand in front of a noun.
+Each modifier may describe the noun at the end,
+or the modifier next to it,
+and the reader cannot ask which one you meant.
+Decide which grouping you mean,
+and rewrite the phrase with a preposition or a relative clause
+so that only that grouping fits.
+When every modifier is a noun,
+the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section
+gives the same advice.
