@@ -9,6 +9,18 @@ A claim with nothing behind it asks the reader to take the method's behavior on 
 and a reader who has never seen the behavior cannot check it
 or recognize it in their own data.
 
+The same holds for every mathematical or statistical claim
+that the page does not prove right after stating it (Ezra, 2026-12-03).
+Link the claim's words to the [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) that proves it,
+wherever that result is:
+on the same page,
+on another page of the same site,
+or on a prerequisite site ([mcs](https://morrison-lab.github.io/mcs/), [mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)).
+When no result anywhere proves the claim,
+cite a source that does, with a locator such as a section or theorem number,
+and file an issue to add the result to the site that owns its topic.
+A claim whose proof follows at once needs no link.
+
 ::: {#exm-back-claim-with-example}
 
 ### Backing the offsetting-weights claim with an example
@@ -26,5 +38,21 @@ On both features,
 least squares gives slopes several times larger than the slope on hits alone, with opposite signs,
 and their sum is close to that single slope.
 A figure of the slope pairs from bootstrap samples shows them spread along the line where the two slopes sum to that single slope.
+
+:::
+
+::: {#exm-link-claim-to-proof}
+
+### Linking a stated result to its proof on a prerequisite site
+
+> ❌ Source: `Newton's method needs no step size, and it reaches the minimizer of a quadratic cost in one step.`
+>
+> ✅ Source: `Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/mds/optimization-newton.html#thm-newton-quadratic).`
+
+The machine learning notes' [gradient descent page](https://morrison-lab.github.io/lds/chapters/gradient-descent.html) stated the ❌ claim in a remark and proved it nowhere on the page.
+The math notes prove it as a theorem,
+so the ✅ version links the claim's words to that theorem.
+The first half of the sentence needs no link:
+the update rule of Newton's method has no step size in it.
 
 :::

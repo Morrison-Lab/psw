@@ -73,7 +73,7 @@ However,
 when in doubt,
 provide a citation—over-citing is preferable to under-citing.
 
-## Back each claim about a method with an example or a result {#back-claims-with-examples}
+## Back each claim with an example or a linked result {#back-claims-with-examples}
 
 {{< include citations-evidence/back-claims-with-examples.qmd >}}
 
