@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 23:17:31 (PST)
+Last modified: 2026-12-03 23:31:12 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
 
 - [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+
+- [Write “so” or “therefore” only before an entailment](../chapters/defining-terms.llms.md#exm-deductive-connective) of the claims before it; state a choice or a further assumption as a claim of its own.
 
 - [Prefer interval notation to a double inequality](../chapters/notation.llms.md#avoiding-double-inequalities): $x \in (a, b)$ rather than $a < x < b$.
 
@@ -47,6 +49,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Define a group variable from several attributes](../chapters/notation.llms.md#defining-a-group-variable-from-several-attributes): say which attributes define the groups and how they combine.
 
 - [Call a covariate’s categories groups and the outcome’s categories classes](../chapters/notation.llms.md#naming-covariate-groups-and-outcome-classes).
+
+- [Give each covariate a letter that suggests what it measures](../chapters/notation.llms.md#naming-covariates-and-their-coefficients), and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters, as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
 
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 

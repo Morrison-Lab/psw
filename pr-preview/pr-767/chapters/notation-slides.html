@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-03 23:17:31 (PST)</p>
+  <p class="date">Last modified: 2026-12-03 23:31:12 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1044,13 +1044,22 @@
 </blockquote>
 <p>In the ✅ version, the coefficient <span class="math inline">\(\coef{A}\)</span> multiplies the gestational age <span class="math inline">\(a\)</span>, so a reader sees at once that <span class="math inline">\(\coef{A}\)</span> is the difference in mean birthweight per week of gestational age, holding sex fixed.</p>
 </div>
+<p>The same letters label the fitted coefficients and the coefficient of an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction">interaction term</a>. Write the estimate of <span class="math inline">\(\coef{a}\)</span> as <code>\hcoef{a}</code>, which prints <span class="math inline">\(\hcoef{a}\)</span>, not as <span class="math inline">\(\hcoef{1}\)</span>. Subscript the coefficient of a product of covariates with the letters of its factors, as <span class="math inline">\(\coef{wa}\)</span> for the product <span class="math inline">\(w a\)</span>.</p>
+<div id="exm-covariate-symbols-interaction" class="theorem example">
+<p><span class="theorem-title"><strong>Example 37 (Coefficients of an interaction model named by their covariates)</strong></span> Consider the <code>Auto</code> data of <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, sec. 2.3.4</a>)</span>: the fuel economy, the weight, and the region of origin of a set of cars. Let <span class="math inline">\(w\)</span> be a car’s weight, and let <span class="math inline">\(a\)</span> indicate a car built in America. A model with an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction">interaction term</a> gives American cars their own slope in weight.</p>
+<blockquote>
+<p>❌ <span class="math inline">\(\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a\)</span>.</p>
+<p>✅ <span class="math inline">\(\predvalf{w, a} = \hintcoef + \hcoef{w} w + \hcoef{a} a + \hcoef{wa} \, w a\)</span>.</p>
+</blockquote>
+<p>In the ✅ version, a reader sees that the slope in weight for American cars is <span class="math inline">\(\hcoef{w} + \hcoef{wa}\)</span> without counting which coefficient multiplies which column.</p>
+</div>
 <h3 data-number="5.7" id="writing-the-log-odds"><span class="header-section-number">5.7</span> Writing the log-odds</h3>
 </section>
 <section class="slide level2">
 
 <p>Use <span class="math inline">\(\logodds\)</span> (the Greek letter eta) for the log-odds, not <span class="math inline">\(z\)</span> or another letter. In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write it <code>\logodds</code>. Use it wherever the quantity is the log-odds, including the argument of the logistic <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a>, so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, <span class="math inline">\(\logodds\)</span>” (see <a href="../chapters/slides-posters-figures.html#sec-scientific-figures">Scientific figures</a>).</p>
 <div id="exm-log-odds-symbol" class="theorem example">
-<p><span class="theorem-title"><strong>Example 37 (Argument of the logistic function)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 38 (Argument of the logistic function)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The logistic <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> is <span class="math inline">\(\sigma(z) = 1 / (1 + e^{-z})\)</span>, evaluated at the log-odds <span class="math inline">\(z\)</span>.</p>
 <p>✅ The logistic function is <span class="math inline">\(\sigmoidf{\logodds} \eqdef \frac{1}{1 + \e{-\logodds}}\)</span>, evaluated at the log-odds <span class="math inline">\(\logodds\)</span>.</p>
@@ -1071,7 +1080,7 @@
 <p>The full form costs the writer a few characters and saves every reader a guess. A reader who sees <span class="math inline">\(\sum_x\)</span> has to work out which values of <span class="math inline">\(x\)</span> the sum runs over, and readers who work out different answers will disagree about what the expression means. The full form also exposes mistakes. If a count variable takes only non-negative values, a sum written as <span class="math inline">\(\sum_{x \in \mathbb{Z}}\)</span> shows the wrong set at a glance, while <span class="math inline">\(\sum_x\)</span> hides the same mistake.</p>
 <p>Give the limits of every sum, product, and integral, and state the set that any other index runs over. Board work during a lecture is often less complete, but it should still aim for the full form. The <a href="https://morrison-lab.github.io/mds/algebra-sums.html#sec-notational-shorthands">notation page of the <em>Math for Data Science</em> notes</a> catalogs common shorthands and their full forms.</p>
 <div id="exm-notational-shorthand" class="theorem example">
-<p><span class="theorem-title"><strong>Example 38 (Writing out the limits of a sum and the range of an index)</strong></span> For a discrete random variable <span class="math inline">\(X\)</span>:</p>
+<p><span class="theorem-title"><strong>Example 39 (Writing out the limits of a sum and the range of an index)</strong></span> For a discrete random variable <span class="math inline">\(X\)</span>:</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\text{E}[X] = \sum_x x \Pr(X = x)\)</span></p>
 <p>✅ <span class="math inline">\(\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)\)</span></p>
@@ -1104,7 +1113,7 @@
 <p>A condition that can fail is an assumption. A parametrization is not: it writes a quantity in terms of named parameters or pieces, <!-- check-term-links: allow --> so it holds by definition and goes under “Let:”. Do not label a parametrization as an assumption, because that tells the reader a condition is being imposed when none is.</p>
 <p>Write the lead-in word once, before the list, and make each bullet complete the lead-in sentence. Do not repeat the word in every bullet, and do not mix the two kinds of list in one list. When both are needed, write the notation list first, because the assumptions use the names it introduces.</p>
 <div id="exm-assumptions-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 39 (Stating the restriction on <span class="math inline">\(x\)</span> before using it)</strong></span> To show that <span class="math inline">\(x = 2\)</span> is a strict local minimizer of <span class="math inline">\(f(x) = (x - 2)^2\)</span>, we show that <span class="math inline">\(f(x) &gt; f(2)\)</span> for every <span class="math inline">\(x\)</span> near 2 other than 2 itself.</p>
+<p><span class="theorem-title"><strong>Example 40 (Stating the restriction on <span class="math inline">\(x\)</span> before using it)</strong></span> To show that <span class="math inline">\(x = 2\)</span> is a strict local minimizer of <span class="math inline">\(f(x) = (x - 2)^2\)</span>, we show that <span class="math inline">\(f(x) &gt; f(2)\)</span> for every <span class="math inline">\(x\)</span> near 2 other than 2 itself.</p>
 <blockquote>
 <p>❌ <span class="math display">\[
 \begin{aligned}
@@ -1127,7 +1136,7 @@ f(x) - f(2)
 <p>In the ❌ version, the second line is false for <span class="math inline">\(x = 2\)</span>, and the reader learns this only from the note at its end. In the ✅ version, “let <span class="math inline">\(x \neq 2\)</span>” comes first, so the reader reads each line already knowing which values of <span class="math inline">\(x\)</span> it covers, and the justification says exactly where the condition is used.</p>
 </div>
 <div id="exm-assumptions-bullet-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 40 (Writing several assumptions as one list)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 41 (Writing several assumptions as one list)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Assume the sample size <span class="math inline">\(n\)</span> is larger than <span class="math inline">\(30\)</span>. Assume the observations are independent. Assume the population variance <span class="math inline">\(\sigma^2\)</span> is finite. <!-- check-term-links: allow --></p>
 <p>✅ Assume:</p>
@@ -1140,7 +1149,7 @@ f(x) - f(2)
 <p>The ✅ version writes “Assume” once, and the bullets show that the three assumptions are parallel and separate.</p>
 </div>
 <div id="exm-notation-bullet-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 41 (Writing several names as one list)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 42 (Writing several names as one list)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(n\)</span> be the sample size. Let <span class="math inline">\(\bar{y}\)</span> be the sample mean. <!-- check-term-links: allow --> Let <span class="math inline">\(s\)</span> be the sample standard deviation.</p>
 <p>✅ Let:</p>
@@ -1153,7 +1162,7 @@ f(x) - f(2)
 <p>These bullets name objects and assume nothing about them, so this is a notation list. If the result also needed a condition such as a sample size <span class="math inline">\(n\)</span> larger than <span class="math inline">\(30\)</span>, a separate assumptions list after this one would state it.</p>
 </div>
 <div id="exm-parametrization-is-notation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 42 (Defining the noise is a parametrization, not an assumption)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 43 (Defining the noise is a parametrization, not an assumption)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Assume:</p>
 <ul>
@@ -1182,7 +1191,7 @@ f(x) - f(2)
 </ul>
 <p>A “let” in front of a consequence presents a fact as a choice. The reader then has to work out whether the equation is a definition, a new assumption, or a result that follows from earlier definitions. Name the source with “by” instead, so the reader can check the step.</p>
 <div id="exm-by-not-let" class="theorem example">
-<p><span class="theorem-title"><strong>Example 43 (Stating a consequence with “by”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 44 (Stating a consequence with “by”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Choose an input value <span class="math inline">\(\predvar\)</span>, and let the output variable <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
 <p>✅ Choose an input value <span class="math inline">\(\predvar\)</span>. By the definition of the noise <span class="math inline">\(\noise \eqdef \Outvar - \truemeanf{\predvar}\)</span>, the output variable <span class="math inline">\(\Outvar\)</span> equals <span class="math inline">\(\truemeanf{\predvar} + \noise\)</span>.</p>
@@ -1191,7 +1200,7 @@ f(x) - f(2)
 </div>
 <p>Use “denote”, not “write”, to name notation. “Write” names the physical act of putting marks on a page, and “write <span class="math inline">\(X\)</span> in terms of <span class="math inline">\(Y\)</span>” already means “express”, <!-- check-term-links: allow: quoted idiom, not the defined term --> as the <a href="../chapters/inclusive-writing.html#use-literal-language">Use literal language</a> section explains. “Denote” names the relation between a symbol and the object that the symbol stands for.</p>
 <div id="exm-denote-not-write" class="theorem example">
-<p><span class="theorem-title"><strong>Example 44 (Naming notation with “denote”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 45 (Naming notation with “denote”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Choose the number of features before fitting the network. Write <span class="math inline">\(L\)</span> for that number. <!-- check-avoided-words: allow --></p>
 <p>✅ Choose the number of features before fitting the network. Let <span class="math inline">\(L\)</span> denote that number.</p>
@@ -1213,7 +1222,7 @@ f(x) - f(2)
 <p>A conclusion is a statement that the framing implies.</p>
 <p>A reader who meets a conclusion in the middle of the setup cannot tell which sentences define the problem and which ones report a result. A separate paragraph for each lets the reader take in the setup first, then see what follows from it.</p>
 <div id="exm-framing-apart-from-conclusions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 45 (Separating the function and its gradient from the stationary point)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 46 (Separating the function and its gradient from the stationary point)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span>. Its gradient is <span class="math inline">\(\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}\)</span>, which is <span class="math inline">\(\vzero_{2 \times 1}\)</span> only at <span class="math inline">\(\vx = \vzero_{2 \times 1}\)</span>, so <span class="math inline">\(\vzero_{2 \times 1}\)</span> is a stationary point.</p>
 <p>✅ Let <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span>. Its gradient is</p>
@@ -1237,7 +1246,7 @@ f(x) - f(2)
 <li>a mean <a href="https://morrison-lab.github.io/mds/functions.html#def-function">function</a>.</li>
 </ul>
 <div id="exm-symbol-on-the-left" class="theorem example">
-<p><span class="theorem-title"><strong>Example 46 (Writing the gradient with its symbol)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 47 (Writing the gradient with its symbol)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The gradient of <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span> is <span class="math inline">\(\tp{(2 x_1,\ -2 x_2)}\)</span>.</p>
 <p>✅ The gradient of <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span> is</p>
@@ -1271,7 +1280,7 @@ f(x) - f(2)
 </ul>
 <p>Give the characteristic of a random variable a subscript when it has its own symbol, as in <span class="math inline">\(\precision_X\)</span>, and keep the argument when it is an operator, as in <span class="math inline">\(\Var{X}\)</span>. A letter followed by a parenthesis, such as <span class="math inline">\(\precision(X)\)</span>, reads as a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> applied to <span class="math inline">\(X\)</span>, and so as a new random variable.</p>
 <div id="exm-delimiters-and-scripts" class="theorem example">
-<p><span class="theorem-title"><strong>Example 47 (A characteristic with its own symbol)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 48 (A characteristic with its own symbol)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-precision">precision</a> of <span class="math inline">\(X\)</span> is <span class="math inline">\(\tau(X) = 1 / \operatorname{Var}[X]\)</span>.</p>
 <p>✅ The precision of <span class="math inline">\(X\)</span> is <span class="math inline">\(\precision_X = 1 / \Var{X}\)</span>.</p>
