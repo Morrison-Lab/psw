@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 22:58:27 (PST)
+Last modified: 2026-12-03 23:06:53 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -149,12 +149,37 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Do not presuppose what the reader has not encountered:** A definite noun phrase, one that starts with “the”, presupposes that the reader already knows what it refers to. “Fit a line to the synthetic data” is unjustified if no earlier sentence has said which data these are, or where they came from. Check each “the …” phrase for a referent the reader has already seen. If there is none, introduce the referent first, or write “a” or “some” in place of “the”. Then link each definite noun phrase to what it refers to, with a cross-reference such as `[the synthetic data](#exm-synthetic-data)`, so that a reader who has forgotten or skipped the referent can find it. Skip the link when the referent is introduced in the same div, or in the same prose passage, as the phrase. Inside a div, the antecedent has to be in that div: an earlier div does not count, because readers jump into the middle of a page. For example, an exercise that says “Explain the labels” with no labels named in it has no antecedent, even if an earlier exercise names some. Name the labels in the exercise, or link them to where they are introduced. A personal pronoun (“it”, “its”, “they”, “them”, or “their”) follows the same rule, and a link cannot repair it, so name the referent in the div. For example, a solution that opens “It fails.” or that says “the relationship between them” sends the reader back through earlier divs; write “The step fails.” or “the relationship between the email and its label” instead. The `check-definite-antecedents` check in [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
+- **Turn a [presupposition](#def-presupposition) into an explicit [entailment](#def-entailment):** A sentence can carry a fact as an entailment or as a presupposition.
+
+  > **NOTE:**
+  > **Definition 3 (Entailment)** An **entailment** of a sentence is a statement that must be true if the sentence is true, and need not be true if the sentence is false.
+
+  > **NOTE:**
+  > **Example 5 (A test error that entails a bound)** The sentence “the model’s test error is 0.12” has the [entailment](#def-entailment) “the model’s test error is below 0.2”. Its negation, “the model’s test error is not 0.12”, leaves open a test error of 0.3, so the bound need not hold when the sentence is false.
+
+  > **NOTE:**
+  > **Definition 4 (Presupposition)** A **presupposition** of a sentence is a statement that must be true whether the sentence is true or false.
+
+  > **NOTE:**
+  > **Example 6 (A test error that presupposes a test set)** The sentence “the model’s test error is 0.12” has the [presupposition](#def-presupposition) “the model was evaluated on a test set”. Its negation, “the model’s test error is not 0.12”, still speaks of the model’s test error, so it takes the test set for granted too. The bound “the model’s test error is below 0.2” from [Example 5](#exm-entailment) is not a presupposition, because the negation does not imply it. The test set is not an [entailment](#def-entailment) of the sentence, because it does not depend on whether the sentence is true.
+
+  To tell the two apart, negate the sentence: an [entailment](#def-entailment) does not survive the negation, but a [presupposition](#def-presupposition) does. A reader can miss a presupposition, and cannot check or dispute a claim that the text never makes. Wherever you can, state the presupposed fact as a claim of its own, before the sentence that relies on it, so that the text asserts it as an entailment, as the [Stating assumptions before using them](../chapters/notation.llms.md#stating-assumptions-before-using-them) section describes.
+
+  > **NOTE:**
+  > **Example 7 (Asserting a categorical outcome)**  
+  >
+  > > ❌ Let $Y\in \{0, 1\}$ be the individual’s true class of the outcome.
+  > >
+  > > ✅ Assume the outcome is binary, with its two classes labeled 0 and 1. Let $Y\in \{0, 1\}$ be the individual’s true class.
+  >
+  > The phrase “the individual’s true class of the outcome” has the [presupposition](#def-presupposition) that the outcome is categorical, because only a categorical outcome has classes. The negation, “$Y$ is not the individual’s true class of the outcome”, still takes the classes for granted. The ✅ version asserts the assumption, so a reader sees at once that the definition does not cover a numeric outcome.
+
 - **Provide examples and counterexamples:** Every definition should include at least one concrete example that illustrates how the term is used, and at least one counterexample: a case that looks as if it fits the definition but does not. The example shows what the term covers; the counterexample shows where its boundary is, which is often where readers misapply it. Put each in its own example block after the definition.
 
 - **Give each term its own definition block:** In a Quarto document, put every definition in its own `#def-` div (see [Using theorem environments in Quarto](#using-theorem-environments-in-quarto)), one term per div, with commentary after the div rather than inside it, in a remark block (`#rem-`) when it is about the concept. Never nest one theorem-type block (any of the prefixes listed in [Using theorem environments in Quarto](#using-theorem-environments-in-quarto), such as `#def-`, `#exm-`, `#exr-`, `#sol-` or `#rem-`) inside another; give each its own div, in order. A bolded term in running prose is usually an inline definition that belongs in a div, including a term defined in passing. Give closely related terms separate divs too: only full synonyms share one (see *Name the synonyms* below). For example, the left and right distributive laws are two properties, each with its own identifier, example and exercise, so define them in two divs. A reader who needs one of them can then link to exactly that one.
 
   > **NOTE:**
-  > **Example 5 (Splitting two related definitions)**  
+  > **Example 8 (Splitting two related definitions)**  
   >
   > > ❌ **Definition (distributive laws).** Multiplication *distributes over addition on the left* if $a(b + c) = ab + ac$ and *on the right* if $(a + b)c = ac + bc$.
   > >
@@ -224,29 +249,29 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Definition 3 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
+> **Definition 5 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
 >
 > $$\Pr(\theta \in [L, U]) = 1 - \alpha.$$
 
 > **NOTE:**
 >
-> **Example 6 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
+> **Example 9 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 5](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
 
 > **NOTE:**
 >
-> **Example 7 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
+> **Example 10 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 5](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
 
 > **NOTE:**
 >
-> **Definition 4 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
+> **Definition 6 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
 
 > **NOTE:**
 >
-> **Example 8 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 4](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
+> **Example 11 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 6](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
 
 > **NOTE:**
 >
-> **Example 9 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 4](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
+> **Example 12 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 6](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
 # 3 Order: general definition, then examples
 
@@ -254,24 +279,24 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Definition 5 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
+> **Definition 7 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
 >
 > $$\text{RSS} = \sum_{i=1}^n r_i^2.$$
 
 > **NOTE:**
 >
-> **Example 10 (Residual sum of squares of a straight line)** For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/notation.llms.md#def-fitted-value) of observation $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the two coefficients:
+> **Example 13 (Residual sum of squares of a straight line)** For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/notation.llms.md#def-fitted-value) of observation $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the two coefficients:
 >
 > $$\operatorname{RSS}\mathopen{}\left(\beta_{0}, \beta_{x}\right)\mathclose{} = \sum_{i=1}^{n} \mathopen{}\left(y_{i} - \beta_{0}- \beta_{x} x_{i}\right)\mathclose{}^2.
 > \tag{1}$$
 
 > **NOTE:**
 >
-> **Example 11 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 10](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
+> **Example 14 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 13](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
 
 > **NOTE:**
 >
-> **Example 12 (A sum of squares that is not a residual sum of squares)** For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 5](#def-rss)) of the line in [Example 11](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/notation.llms.md#def-fitted-value)s.
+> **Example 15 (A sum of squares that is not a residual sum of squares)** For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 7](#def-rss)) of the line in [Example 14](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/notation.llms.md#def-fitted-value)s.
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
@@ -281,11 +306,11 @@ When a [term](#def-term) names a quantity with a mathematical form, the definiti
 
 > **NOTE:**
 >
-> **Definition 6 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
+> **Definition 8 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
 
 > **NOTE:**
 >
-> **Example 13 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 6](#def-variance-expression-and-prose) gives both.
+> **Example 16 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
 
 # 5 Define an activity separately from doing it well
 
@@ -297,15 +322,15 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
 > **NOTE:**
 >
-> **Example 14 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+> **Example 17 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
 
 > **NOTE:**
 >
-> **Example 15 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+> **Example 18 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
 
 > **NOTE:**
 >
-> **Example 16 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+> **Example 19 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
 
 # 6 Why examples matter
 
@@ -406,7 +431,7 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 17 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
+> **Example 20 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
@@ -416,11 +441,11 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Definition 7 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
+> **Definition 9 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
 
 > **NOTE:**
 >
-> **Example 18 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+> **Example 21 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
 >
 > If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
@@ -440,7 +465,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Definition 8 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
+> **Definition 10 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
 >
 > $${\bar{x}}:= \frac{1}{n} \sum_{i=1}^n x_i.$$
 
@@ -476,7 +501,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 19 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
+> **Example 22 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
 >
 > > ❌ $$\begin{aligned}
 > > Y_i
@@ -508,7 +533,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 20 (Splitting a theorem that states two results)**  
+> **Example 23 (Splitting a theorem that states two results)**  
 >
 > > ❌ **Theorem.** Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: $$Y_i = \mu_i + \varepsilon_i,
 > > \qquad
