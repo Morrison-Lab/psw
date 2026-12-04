@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-03 22:27:47 (PST)</p>
+  <p class="date">Last modified: 2026-12-03 22:35:12 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -693,19 +693,62 @@
 <p>The expected squared error averages the squared difference between a new outcome at the input value <span class="math inline">\(\predvar\)</span> and the prediction <span class="math inline">\(\predvalf{\predvar}\)</span>. It depends on the prediction, and on the input value through the distribution of the new outcome there. The ❌ notation names only the input value, so it has no way to write the expected squared error of another prediction at the same input value. The ✅ argument <span class="math inline">\(\predvalf{\predvar}\)</span> names both the prediction and the input value, so the same symbol gives the expected squared error of the <a href="../chapters/defining-terms.html#def-population">population</a> mean at <span class="math inline">\(\predvar\)</span> as <span class="math inline">\(\ESE{\truemeanf{\predvar}}\)</span>. As of 2026-12-01, the <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise">bias-variance decomposition theorem</a> in the machine learning notes writes the ❌ form, while the decomposition’s own split of <span class="math inline">\(\ESE{\predvar}\)</span> already writes the expected squared estimation error with the prediction as its argument, <span class="math inline">\(\ESEE{\predval}\)</span>.</p>
 </div>
 </section>
-<section id="keeping-expressions-readable" class="slide level2" data-number="3">
-<h2><span class="header-section-number">3</span> Keeping expressions readable</h2>
+<section id="writing-about-groups-and-classes" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Writing about groups and classes</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="3.1" id="using-shared-macros"><span class="header-section-number">3.1</span> Using shared macros</h3>
+<h3 data-number="3.1" id="defining-a-group-variable-from-several-attributes"><span class="header-section-number">3.1</span> Defining a group variable from several attributes</h3>
+</section>
+<section class="slide level2">
+
+<p>“The group of an individual” says that each individual has exactly one group. That reading holds only when the groups partition the <a href="../chapters/defining-terms.html#def-population">population</a>, so that every individual belongs to one group and no individual belongs to two. People belong to several groups at once, such as a race, a sex, and an age band. Some attributes also let one individual have several categories, such as a survey item that lets a respondent mark more than one race. So say which attributes define the groups, and say how the attributes combine:</p>
+<ul>
+<li><strong>Several attributes</strong>: define the group variable as the combination of the attributes. For race <span class="math inline">\(R\)</span> and sex <span class="math inline">\(S\)</span>, let <span class="math inline">\(A = (R, S)\)</span>. Each value of <span class="math inline">\(A\)</span> is one cell of the cross-classification of race by sex, and each individual is in exactly one cell. Call each cell a group.</li>
+<li><strong>An attribute with several categories per individual</strong>: either take the set of categories that an individual has as the value, so that “Black and White” is a cell of its own and the cells stay disjoint, or say that the groups overlap. With overlapping groups, write “a group that the individual belongs to”, not “the group of the individual”, and say that a condition stated for every group compares groups that share members.</li>
+</ul>
+<p>A comparison of single attributes can hide a gap between cells. The error rate of a classifier on all women is a weighted average of its error rates on the cells of women, with each cell weighted by its share of the women, so a high error rate in one cell is averaged with lower rates in the other cells. <span class="citation" data-cites="buolamwini2018gender">Buolamwini and Gebru (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span> audited three commercial gender classifiers on faces grouped by skin type and gender. Error rates reached 34.7% for darker-skinned women, and were at most 0.8% for lighter-skinned men.</p>
+<div id="exm-group-as-cell" class="theorem example">
+<p><span class="theorem-title"><strong>Example 18 (Defining the group variable in a fairness criterion)</strong></span> On 2026-12-03, the definition of <a href="https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity">demographic parity</a> in the DATA 571 notes opened with the ❌ line.</p>
+<blockquote>
+<p>❌ Let <span class="math inline">\(A\)</span> be the group of a randomly chosen individual, such as the individual’s race.</p>
+<p>✅ Let <span class="math inline">\(A\)</span> be the cell of a randomly chosen individual in the cross-classification of race by sex, where the race of an individual who marks several races is the set of races that they mark.</p>
+</blockquote>
+<p>The ❌ version suggests that race alone defines the groups, and that each individual has one race. The ✅ version says what <span class="math inline">\(A\)</span> is a value of, and its “where” clause turns a multi-select race item into one value per individual, so a reader knows that each individual has exactly one value of <span class="math inline">\(A\)</span>. A criterion stated for every value of <span class="math inline">\(A\)</span> then compares cells, such as “Black women”, with one another.</p>
+</div>
+<h3 data-number="3.2" id="naming-covariate-groups-and-outcome-classes"><span class="header-section-number">3.2</span> Naming covariate groups and outcome classes</h3>
+</section>
+<section class="slide level2">
+
+<p>A classification problem can have categories in two places: the categories of a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a>, such as the group attribute <span class="math inline">\(A\)</span> of a fairness criterion, and the categories of the outcome <span class="math inline">\(\Outvar\)</span> or of the <a href="https://morrison-lab.github.io/sds/prediction.html#def-prediction">prediction</a> <span class="math inline">\(\est{\Outvar}\)</span>. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a <em>group</em>, and a category of the outcome or the prediction a <a href="https://morrison-lab.github.io/sds/classification.html#def-class"><em>class</em></a>. A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.</p>
+<p>One attribute can supply both. In the audit of gender classifiers by <span class="citation" data-cites="buolamwini2018gender">Buolamwini and Gebru (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span>, gender is the outcome that each classifier predicts, and gender is also half of each skin-type-by-gender group. Then name the variable as well as the word, as in “the group of women” for a value of <span class="math inline">\(A\)</span> and “the predicted class <em>female</em>” for a value of <span class="math inline">\(\est{\Outvar}\)</span>.</p>
+<div id="exm-groups-and-classes" class="theorem example">
+<p><span class="theorem-title"><strong>Example 19 (Naming the categories in demographic parity)</strong></span> A classifier satisfies <a href="https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity">demographic parity</a> when the probability that it predicts <span class="math inline">\(\est{\Outvar} = 1\)</span> is the same for every value of <span class="math inline">\(A\)</span>.</p>
+<blockquote>
+<p>❌ The classifier predicts category <span class="math inline">\(1\)</span> for the same fraction of every category.</p>
+<p>✅ The classifier predicts class <span class="math inline">\(1\)</span> for the same fraction of every group, where a group is a value of <span class="math inline">\(A\)</span> and a class is a value of <span class="math inline">\(\est{\Outvar}\)</span>.</p>
+</blockquote>
+<p>In the ❌ version, “category” names a value of <span class="math inline">\(\est{\Outvar}\)</span> the first time and a value of <span class="math inline">\(A\)</span> the second time. The ✅ version gives each its own word, and its “where” clause says which variable each word belongs to. The condition in symbols is</p>
+<p><span id="eq-demographic-parity-groups-classes"><span class="math display">\[
+\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
+\quad \text{for all groups } a \text{ and } b,
+\tag{1}\]</span></span></p>
+<p>where <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are groups, and <span class="math inline">\(1\)</span> is a class.</p>
+</div>
+</section>
+<section id="keeping-expressions-readable" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Keeping expressions readable</h2>
+</section>
+<section class="slide level2">
+
+<h3 data-number="4.1" id="using-shared-macros"><span class="header-section-number">4.1</span> Using shared macros</h3>
 </section>
 <section class="slide level2">
 
 <p>Write each symbol through a shared macro file, and write the macro everywhere the symbol appears. A group that writes the same quantity in raw LaTeX in one document and with a macro in another ends up with two notations for one quantity. Changing a convention then means editing every document by hand.</p>
 <p>Before you write any symbol, search the group’s shared macro file for the concept it names. If a macro names the concept, use it. If none does, add one to the shared file before you use the symbol, so the next document finds it.</p>
 <div id="exm-use-shared-macro" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Using a shared macro)</strong></span> This example compares the source you type, so both versions appear as code.</p>
+<p><span class="theorem-title"><strong>Example 20 (Using a shared macro)</strong></span> This example compares the source you type, so both versions appear as code.</p>
 <blockquote>
 <p>❌ Source: <code>Let $\beta_1$ be the slope and write the sum as $\sum_{i=1}^n$.</code></p>
 <p>✅ Source: <code>Let $\coef{1}$ be the slope and write the sum as $\sumin$.</code></p>
@@ -724,7 +767,7 @@
 <p>A quantity that has a macro keeps the same symbol in every document.</p>
 <p>Name a macro for what the symbol means, not for the letter it prints. A macro such as <code>\vdelta</code> or <code>\hbeta</code> only spells a Greek letter, so it names no concept, and changing the symbol for that concept still means editing every use. Outside a passage that discusses the notation itself, do not write a Greek letter in a math expression, either as a raw command such as <code>\delta</code> or inside a letter-named macro such as <code>\vdelta</code>. The only exception is a one-off symbol that fits no semantic category, and the rule for Latin letters below says when that applies.</p>
 <div id="exm-semantic-macro-name" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Naming a macro for its meaning)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Naming a macro for its meaning)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.</code></p>
 <p>✅ Source: <code>The error at layer $\ell$ is $\backerr^{(\ell)}$, and the step size is $\learnrate$.</code></p>
@@ -734,7 +777,7 @@
 <p>A passage about the notation itself, such as a table that lists each symbol and what it means, may write the letters directly.</p>
 <p>The same reasoning applies to decorators. A hat, a tilde or a bar says how a symbol is drawn, not what it means. A hat can mark an estimate, a <a href="#/def-fitted-value">fitted value</a> or a Fourier transform, so <code>\hat</code> names no concept either. Write the macro that names the role instead, such as <code>\est{}</code> for an estimate, and keep <code>\hat</code> for passages that discuss the notation itself. New math follows this now; existing hats are converted in separate sweeps.</p>
 <div id="exm-semantic-decorator" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Naming a decorator for its meaning)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Naming a decorator for its meaning)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The estimate $\hat{\mean}$ is close to $\mean$.</code></p>
 <p>✅ Source: <code>The estimate $\est{\mean}$ is close to $\mean$.</code></p>
@@ -743,7 +786,7 @@
 </div>
 <p>Font commands follow the same rule. <code>\mathscr</code>, <code>\mathcal</code>, <code>\mathbb</code> and <code>\mathbf</code> say how a letter is drawn, not what it stands for, so a raw <code>\mathbb{R}</code> or <code>\mathscr{A}</code> leaves the reader of the source guessing at the concept and leaves the group editing every use to change the symbol. Write the macro that names the concept. Name the macro for the set, such as <code>\reals</code> for the real numbers, not for the font, as <code>\bbR</code> would be. A document that reaches for a font command directly has found a concept with no macro yet: add the macro to the shared file, then use it. As with Greek letters, a passage that discusses the notation itself may write the font command directly.</p>
 <div id="exm-semantic-font" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Naming a set for its meaning)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Naming a set for its meaning)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The function maps $\mathbb{R}$ to $\mathbb{R}$.</code></p>
 <p>✅ Source: <code>The function maps $\reals$ to $\reals$.</code></p>
@@ -767,7 +810,7 @@
 </ul>
 <p>For an observation used to fit the model, the residual is the negative of the prediction error. Write <code>\resid</code> for the observed minus the predicted outcome and <code>\prederr</code> for the predicted minus the observed outcome, never one for the other. For an estimate of a parameter, <code>\erf{\eparam}</code> is the estimation error, the estimate minus the true value; it prints <span class="math inline">\(\varepsilon\)</span>, the symbol the shared macros use for an error. These macros need a version of the shared macros that includes them, so update a repository’s copy before using them there. The outcome, predictor and residual macros also have random-variable and vector forms, such as <code>\Outvar</code>, <code>\voutvar</code> and <code>\vresid</code>.</p>
 <div id="exm-semantic-latin-letter" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Naming a variable for its role)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (Naming a variable for its role)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The residual is $e_i = y_i - \hat{y}_i$.</code></p>
 <p>✅ Source: <code>The residual is $\resid_i = \outvar_i - \eoutvar_i$.</code></p>
@@ -776,7 +819,7 @@
 </div>
 <p>Once a quantity has a name and a macro, write the macro instead of the expression that defines it. Each equation then stays short, and a reader sees which quantity it is about.</p>
 <div id="exm-named-quantity" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Writing a named quantity by its name)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 25 (Writing a named quantity by its name)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.</code></p>
 <p>✅ Source: <code>The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \vprederr$.</code></p>
@@ -785,7 +828,7 @@
 </div>
 <p>Delimiters follow the same rule. Manual sizing commands, such as <code>\big</code> and <code>\left</code> with <code>\right</code>, say how a bracket is drawn, not what it groups. The shared macros <code>\paren{}</code>, <code>\sb{}</code>, <code>\cb{}</code>, <code>\set{}</code> and <code>\abs{}</code> size themselves to their contents, so write them instead of a hand-sized pair. Arrows such as <code>\leftarrow</code> are not delimiters.</p>
 <div id="exm-semantic-delimiter" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Letting the macro size the bracket)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 26 (Letting the macro size the bracket)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The mean is $\E{\left( X - \mu \right)^2}$.</code></p>
 <p>✅ Source: <code>The mean is $\E{\paren{X - \mu}^2}$.</code></p>
@@ -794,21 +837,21 @@
 </div>
 <p>Macros are for the author, not the reader. Reader-facing text, such as a lecture, a handout or a notation section, describes the symbols that a macro prints and what they mean, and never names the macro that produced them. List every symbol that the reader encounters in the document’s notation table, with its meaning.</p>
 <div id="exm-describe-symbol-not-macro" class="theorem example">
-<p><span class="theorem-title"><strong>Example 25 (Describing the symbol, not the macro)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 27 (Describing the symbol, not the macro)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.</code></p>
 <p>✅ Source: <code>The average fit at $x$ is written $\avgfitf{x}$.</code></p>
 </blockquote>
 <p>The ✅ version tells the reader what the symbol means. The reader never sees the macro name, and the symbol has its own row in the notation table.</p>
 </div>
-<h3 data-number="3.2" id="making-expressions-concise"><span class="header-section-number">3.2</span> Making expressions concise</h3>
+<h3 data-number="4.2" id="making-expressions-concise"><span class="header-section-number">4.2</span> Making expressions concise</h3>
 </section>
 <section class="slide level2">
 
 <p>Make each expression as concise as possible. The less clutter an expression has, the easier it is to read. This is one case of <a href="../chapters/teaching.html#build-every-unit-from-smaller-atomic-units">building every unit from smaller atomic units</a>.</p>
 <p>Before you finish a definition, theorem or proof, scan it for a sub-expression that is written out in full more than once, or that is a conceptually coherent chunk even if it appears only once, such as the prediction error (the <a href="#/def-fitted-value">fitted value</a> minus the outcome) or the loss of a prediction on one observation. Give the chunk a name and a macro, and write the macro everywhere the chunk appears.</p>
 <div id="exm-concise-expression" class="theorem example">
-<p><span class="theorem-title"><strong>Example 26 (Naming a repeated chunk)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 28 (Naming a repeated chunk)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Source: <code>The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.</code></p>
 <p>✅ Source: <code>The loss is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.</code></p>
@@ -818,7 +861,7 @@
 <p>Write each expression in its most compact form, built from named sub-pieces that are defined separately. Use one form per expression, and keep it simple. For example, write the expected squared prediction error as the squared bias plus the variance plus the residual variance, <!-- check-term-links: allow --> and define each of the three pieces on its own, instead of expanding them inside the formula.</p>
 <p>Search the shared macros for the chunk before you write it by hand. A macro often exists already, and any expression spelled out in full that a macro or a shorter form could say is the sign that nobody looked. A difference is only the commonest case. For example, an exercise wrote the left side of the bias–variance decomposition as <code>\E{\paren{\newoutvar - \predvalf{\newpredval}}^2}</code>, when <code>\prederrf{\predvalf{\newpredval}}</code> names the same prediction error, and the squared bias, written out the same way, has <code>\biassymf</code>. When you find one such chunk, sweep the other notes repositories for it, in small batches of one repository each.</p>
 <p>Add the macro to the shared macro file before you use it, never as a local macro in one document (see <a href="#/using-shared-macros">Using shared macros</a>), and record its meaning in that file’s <code>interpretations.tsv</code>.</p>
-<h3 data-number="3.3" id="abstract-unused-subexpressions"><span class="header-section-number">3.3</span> Abstracting sub-expressions you are not manipulating</h3>
+<h3 data-number="4.3" id="abstract-unused-subexpressions"><span class="header-section-number">4.3</span> Abstracting sub-expressions you are not manipulating</h3>
 </section>
 <section class="slide level2">
 
@@ -826,7 +869,7 @@
 <p>This is one case of <a href="#/making-expressions-concise">making each expression as concise as possible</a>. It also asks for the habit behind that advice: split a long expression into short named pieces, and give each piece the symbol or <a href="#/using-shared-macros">shared macro</a> that names its concept.</p>
 <p>Choose the symbol to match the thing it names. Denote the <a href="../chapters/defining-terms.html#def-population">population</a> mean <span class="math inline">\(\E{X}\)</span> by <span class="math inline">\(\mu\)</span>. Add a subscript, such as <span class="math inline">\(\mu_X\)</span>, only when the context holds a second mean and the reader could confuse the two. State the abstraction once, in a sentence such as “Let <span class="math inline">\(\mu = \E{X}\)</span>”, before the first line that uses the symbol.</p>
 <div id="exm-abstract-unused-subexpressions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 27 (Abstracting the population mean)</strong></span> Suppose a derivation expands the <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> of a random variable <span class="math inline">\(X\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 29 (Abstracting the population mean)</strong></span> Suppose a derivation expands the <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> of a random variable <span class="math inline">\(X\)</span>.</p>
 <blockquote>
 <p>❌ <span class="math display">\[
 \begin{aligned}
@@ -851,7 +894,7 @@
 </blockquote>
 <p>In the ❌ version, <span class="math inline">\(\E{X}\)</span> is a constant that no step manipulates until the last one, yet it clutters every line. In the ✅ version, only the line that uses the definition of <span class="math inline">\(\mu\)</span> needs to know what <span class="math inline">\(\mu\)</span> stands for.</p>
 </div>
-<h3 data-number="3.4" id="color-coding-recurring-terms"><span class="header-section-number">3.4</span> Color-coding recurring terms</h3>
+<h3 data-number="4.4" id="color-coding-recurring-terms"><span class="header-section-number">4.4</span> Color-coding recurring terms</h3>
 </section>
 <section class="slide level2">
 
@@ -866,21 +909,21 @@
 </ul>
 <p>Coloring does not replace <a href="#/abstract-unused-subexpressions">abstracting sub-expressions you are not manipulating</a>. Abstract a long sub-expression into a symbol first, then color the symbol if it still recurs. To color an intermediate <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a> where a <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation">derivation</a> uses it, see the <a href="#/color-where-a-result-is-used">Color where a result is used</a> section.</p>
 <div id="exm-color-recurring-terms" class="theorem example">
-<p><span class="theorem-title"><strong>Example 28 (Coloring a matrix and two vectors that recur)</strong></span> A <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-summation">sum</a> of two <a href="https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form">bilinear forms</a> and two <a href="https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form">quadratic forms</a> repeats the <a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">matrix</a> <span class="math inline">\(\inv{\covmat}\)</span> four times and each of the vectors <span class="math inline">\(\vm_1\)</span> and <span class="math inline">\(\vm_0\)</span> twice.</p>
+<p><span class="theorem-title"><strong>Example 30 (Coloring a matrix and two vectors that recur)</strong></span> A <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-summation">sum</a> of two <a href="https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form">bilinear forms</a> and two <a href="https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form">quadratic forms</a> repeats the <a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">matrix</a> <span class="math inline">\(\inv{\covmat}\)</span> four times and each of the vectors <span class="math inline">\(\vm_1\)</span> and <span class="math inline">\(\vm_0\)</span> twice.</p>
 <blockquote>
 <p>❌ <span id="eq-color-recurring-terms-uncolored"><span class="math display">\[
 \bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
-\tag{1}\]</span></span></p>
+\tag{2}\]</span></span></p>
 <p>✅ Write <span class="math inline">\(\inv{\covmat}\)</span> in vermillion, <span class="math inline">\(\vm_1\)</span> in blue, and <span class="math inline">\(\vm_0\)</span> in violet: <span id="eq-color-recurring-terms-colored"><span class="math display">\[
 \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
 - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
 - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
-\tag{2}\]</span></span></p>
+\tag{3}\]</span></span></p>
 </blockquote>
 <p>In the ✅ version, the eye finds the four copies of <span class="math inline">\(\inv{\covmat}\)</span> at once, and sees that each of the four terms pairs <span class="math inline">\(\inv{\covmat}\)</span> with one blue vector or one violet vector. <!-- check-term-links: allow: a term of an expression, not a technical word --></p>
 </div>
-<h3 data-number="3.5" id="using-the-notation-that-best-represents-the-concept"><span class="header-section-number">3.5</span> Using the notation that best represents the concept</h3>
+<h3 data-number="4.5" id="using-the-notation-that-best-represents-the-concept"><span class="header-section-number">4.5</span> Using the notation that best represents the concept</h3>
 </section>
 <section class="slide level2">
 
@@ -900,18 +943,18 @@
 </ul>
 <p>When no rule covers a case, ask the same question: which symbol, name and form best represents the concept here? Then record the answer as a rule, with this principle as its reason.</p>
 </section>
-<section id="writing-vectors-matrices-and-model-formulas" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Writing vectors, matrices, and model formulas</h2>
+<section id="writing-vectors-matrices-and-model-formulas" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Writing vectors, matrices, and model formulas</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="4.1" id="writing-dot-products"><span class="header-section-number">4.1</span> Writing dot products</h3>
+<h3 data-number="5.1" id="writing-dot-products"><span class="header-section-number">5.1</span> Writing dot products</h3>
 </section>
 <section class="slide level2">
 
 <p>When two vectors multiply to give a number, write the product as a dot product, <span class="math inline">\(\tilde{x} \cdot \tilde{\beta}\)</span>. Do not write it as a transpose product, <span class="math inline">\(\tilde{x}' \tilde{\beta}\)</span>, or with inner-product brackets, <span class="math inline">\(\langle \tilde{x}, \tilde{\beta} \rangle\)</span>. The dot shows one operation on two vectors. A transpose product asks the reader to picture a row vector times a column vector and to work out that the result is a single number.</p>
 <div id="exm-dot-product" class="theorem example">
-<p><span class="theorem-title"><strong>Example 29 (Writing a dot product)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 31 (Writing a dot product)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The model is <span class="math inline">\(f(\tilde{x}) = \tilde{x}' \tilde{\beta}\)</span>.</p>
 <p>✅ The model is <span class="math inline">\(f(\tilde{x}) = \tilde{x} \cdot \tilde{\beta}\)</span>.</p>
@@ -925,7 +968,7 @@
 <li>a quadratic form, such as <span class="math inline">\(\tilde{x}' A \tilde{x}\)</span></li>
 </ul>
 <p>Keep the inner-product brackets where the text means any inner product, such as a definition of an inner product space.</p>
-<h3 data-number="4.2" id="writing-the-predictor-and-design-matrices"><span class="header-section-number">4.2</span> Writing the predictor and design matrices</h3>
+<h3 data-number="5.2" id="writing-the-predictor-and-design-matrices"><span class="header-section-number">5.2</span> Writing the predictor and design matrices</h3>
 </section>
 <section class="slide level2">
 
@@ -937,14 +980,14 @@
 </ul>
 <p>The same split holds for one observation: the predictor vector is <code>\vx</code>, and the design vector is <code>\vfeatmap(\vx)</code>. Without a feature map or a column of ones for the intercept term, the design matrix equals the predictor matrix, but say so rather than reuse one symbol for both.</p>
 <div id="exm-predictor-vs-design-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 30 (Predictor matrix and design matrix)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 32 (Predictor matrix and design matrix)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(X\)</span> be the design matrix, and fit <span class="math inline">\(\hat{\beta} = (X'X)^{-1}X'y\)</span>.</p>
 <p>✅ Let <span class="math inline">\(\mX\)</span> be the predictor matrix and <span class="math inline">\(\design(\mX)\)</span> the design matrix. The fitted coefficients solve the normal equations for <span class="math inline">\(\design(\mX)\)</span>.</p>
 </blockquote>
 <p>The ✅ version shows which matrix holds the raw inputs and which holds the columns the model uses.</p>
 </div>
-<h3 data-number="4.3" id="writing-matrix-elements"><span class="header-section-number">4.3</span> Writing matrix elements</h3>
+<h3 data-number="5.3" id="writing-matrix-elements"><span class="header-section-number">5.3</span> Writing matrix elements</h3>
 </section>
 <section class="slide level2">
 
@@ -952,20 +995,20 @@
 <p>This bold form is the lab’s convention. Some textbooks write the elements of a bold matrix in plain italics, for example <span class="math inline">\(x_{ij}\)</span> for an element of <span class="math inline">\(\mX\)</span> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021, chap. 1</a>)</span>, so a reader who knows those books will see a difference here. Keep the bold form in every file you edit: notes, assignments, solutions, slides, and note sheets.</p>
 <p>In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write the element with the matrix macro: <code>\matr{W}_{ij}</code>. Write a row or a column of a matrix, or a slice of it, the same way, as in <code>\matr{U}_{1:L,\,:}</code>.</p>
 <div id="exm-matrix-elements" class="theorem example">
-<p><span class="theorem-title"><strong>Example 31 (Writing a matrix element)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 33 (Writing a matrix element)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The hidden-layer weight <span class="math inline">\(W_{ij}\)</span> connects input <span class="math inline">\(i\)</span> to hidden unit <span class="math inline">\(j\)</span>.</p>
 <p>✅ The hidden-layer weight <span class="math inline">\(\matr{W}_{ij}\)</span> connects input <span class="math inline">\(i\)</span> to hidden unit <span class="math inline">\(j\)</span>.</p>
 </blockquote>
 <p>The ✅ version uses the same bold letter as the weight matrix <span class="math inline">\(\matr{W}\)</span>, so the element is visibly a part of that matrix.</p>
 </div>
-<h3 data-number="4.4" id="stating-formulas-in-their-general-form"><span class="header-section-number">4.4</span> Stating formulas in their general form</h3>
+<h3 data-number="5.4" id="stating-formulas-in-their-general-form"><span class="header-section-number">5.4</span> Stating formulas in their general form</h3>
 </section>
 <section class="slide level2">
 
 <p>On a reference sheet, a formula sheet or a summary, state each formula in its general form. Do not state it only for a specific example. A reader looks a formula up to apply it to a new case, and an example shows only one case.</p>
 <div id="exm-general-form-formula" class="theorem example">
-<p><span class="theorem-title"><strong>Example 32 (Stating the chain rule)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 34 (Stating the chain rule)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\frac{d(u^2)}{dw} = 2u \frac{du}{dw}\)</span></p>
 <p>✅ <span class="math inline">\(\dif{f(u)}{w} = f'(u) \dif{u}{w}\)</span></p>
@@ -973,41 +1016,41 @@
 <p>The ❌ line is the chain rule for squaring only. The ✅ line holds for every differentiable <span class="math inline">\(f\)</span>, and the squaring case follows by taking <span class="math inline">\(f(u) = u^2\)</span>.</p>
 </div>
 <p>Put a specific case on the sheet only as a labeled example next to the general formula.</p>
-<h3 data-number="4.5" id="writing-the-mean-function-and-the-prediction-function"><span class="header-section-number">4.5</span> Writing the mean function and the prediction function</h3>
+<h3 data-number="5.5" id="writing-the-mean-function-and-the-prediction-function"><span class="header-section-number">5.5</span> Writing the mean function and the prediction function</h3>
 </section>
 <section class="slide level2">
 
 <p>Write the mean <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> as <span class="math inline">\(\truemean\)</span>, not as <span class="math inline">\(\predfn\)</span>. The mean function is the <a href="../chapters/defining-terms.html#def-population">population</a> mean of the outcome given the inputs, <span class="math inline">\(\truemeanf{x}\)</span>. In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write it <code>\truemeanf{x}</code>.</p>
 <p>Name the object you mean. When the text refers to the fitted prediction function as a concept, the rule that turns an input into a predicted outcome, write the fitted prediction function, not the fitted mean function. Write it <code>\epredfnf{x}</code> (symbol <span class="math inline">\(\epredfn\)</span>) for an estimated one, or <code>\predfnf{x}</code> (symbol <span class="math inline">\(\predfn\)</span>) for any prediction function. Use the fitted or estimated mean function only where the text is about estimating the mean function <span class="math inline">\(\truemean\)</span> itself.</p>
 <div id="exm-mean-vs-prediction-function" class="theorem example">
-<p><span class="theorem-title"><strong>Example 33 (Mean function and fitted prediction function)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 35 (Mean function and fitted prediction function)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The expected squared error of the fitted mean function at <span class="math inline">\(x\)</span> is <span class="math inline">\(\E{(y - \hat{f}(x))^2}\)</span>. <!-- check-term-links: allow --></p>
 <p>✅ The expected squared error of the fitted prediction function at <span class="math inline">\(x\)</span> is <span class="math inline">\(\E{\paren{\outvar - \epredfnf{x}}^2}\)</span>, and its bias is <span class="math inline">\(\E{\epredfnf{x}} - \truemeanf{x}\)</span>.</p>
 </blockquote>
 <p>The ✅ version names the fitted prediction function where the concept is a prediction, and keeps <span class="math inline">\(\truemean\)</span> for the mean it is compared with.</p>
 </div>
-<h3 data-number="4.6" id="naming-covariates-and-their-coefficients"><span class="header-section-number">4.6</span> Naming covariates and their coefficients</h3>
+<h3 data-number="5.6" id="naming-covariates-and-their-coefficients"><span class="header-section-number">5.6</span> Naming covariates and their coefficients</h3>
 </section>
 <section class="slide level2">
 
 <p>Give each named <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a> a letter that suggests what it measures, and subscript its regression coefficient with that same letter. A reader then knows which covariate a coefficient multiplies without looking it up. In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write the coefficient of a covariate <span class="math inline">\(A\)</span> as <code>\coef{A}</code>, which prints <span class="math inline">\(\coef{A}\)</span>.</p>
 <p>Keep the numbered covariate <span class="math inline">\(x_j\)</span>, with coefficient <span class="math inline">\(\coef{x_j}\)</span>, for statements that hold for any covariate in a model with <span class="math inline">\(p\)</span> of them, where no particular covariate is meant, as in the <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression">linear regression model</a>. Do not number the covariates of a worked example. A numbered coefficient such as <span class="math inline">\(\coef{1}\)</span> makes the reader count positions in the model, and the count changes when a covariate is added or dropped.</p>
 <div id="exm-covariate-symbols" class="theorem example">
-<p><span class="theorem-title"><strong>Example 34 (Coefficients named by their covariates)</strong></span> Consider the birthweight data of <span class="citation" data-cites="dobson4e">Dobson and Barnett (<a href="#/references" role="doc-biblioref" onclick="">2018</a>, Example 2.2.2)</span>: the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let <span class="math inline">\(Y\)</span> be birthweight, let the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a> <span class="math inline">\(M\)</span> indicate a male infant, and let the covariate <span class="math inline">\(A\)</span> be gestational age.</p>
+<p><span class="theorem-title"><strong>Example 36 (Coefficients named by their covariates)</strong></span> Consider the birthweight data of <span class="citation" data-cites="dobson4e">Dobson and Barnett (<a href="#/references" role="doc-biblioref" onclick="">2018</a>, Example 2.2.2)</span>: the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let <span class="math inline">\(Y\)</span> be birthweight, let the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a> <span class="math inline">\(M\)</span> indicate a male infant, and let the covariate <span class="math inline">\(A\)</span> be gestational age.</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2\)</span>, where <span class="math inline">\(X_1\)</span> is the male indicator and <span class="math inline">\(X_2\)</span> is gestational age.</p>
 <p>✅ <span class="math inline">\(\condE{Y}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a\)</span>.</p>
 </blockquote>
 <p>In the ✅ version, the coefficient <span class="math inline">\(\coef{A}\)</span> multiplies the gestational age <span class="math inline">\(a\)</span>, so a reader sees at once that <span class="math inline">\(\coef{A}\)</span> is the difference in mean birthweight per week of gestational age, holding sex fixed.</p>
 </div>
-<h3 data-number="4.7" id="writing-the-log-odds"><span class="header-section-number">4.7</span> Writing the log-odds</h3>
+<h3 data-number="5.7" id="writing-the-log-odds"><span class="header-section-number">5.7</span> Writing the log-odds</h3>
 </section>
 <section class="slide level2">
 
 <p>Use <span class="math inline">\(\logodds\)</span> (the Greek letter eta) for the log-odds, not <span class="math inline">\(z\)</span> or another letter. In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write it <code>\logodds</code>. Use it wherever the quantity is the log-odds, including the argument of the logistic <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a>, so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, <span class="math inline">\(\logodds\)</span>” (see <a href="../chapters/slides-posters-figures.html#sec-scientific-figures">Scientific figures</a>).</p>
 <div id="exm-log-odds-symbol" class="theorem example">
-<p><span class="theorem-title"><strong>Example 35 (Argument of the logistic function)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 37 (Argument of the logistic function)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The logistic <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> is <span class="math inline">\(\sigma(z) = 1 / (1 + e^{-z})\)</span>, evaluated at the log-odds <span class="math inline">\(z\)</span>.</p>
 <p>✅ The logistic function is <span class="math inline">\(\sigmoidf{\logodds} \eqdef \frac{1}{1 + \e{-\logodds}}\)</span>, evaluated at the log-odds <span class="math inline">\(\logodds\)</span>.</p>
@@ -1015,12 +1058,12 @@
 <p>The ✅ version uses the lab’s symbol for the log-odds, so a reader who has seen <span class="math inline">\(\logodds\)</span> elsewhere recognizes it here.</p>
 </div>
 </section>
-<section id="introducing-notation-and-stating-assumptions" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Introducing notation and stating assumptions</h2>
+<section id="introducing-notation-and-stating-assumptions" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Introducing notation and stating assumptions</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="5.1" id="writing-out-notational-shorthands"><span class="header-section-number">5.1</span> Writing out notational shorthands</h3>
+<h3 data-number="6.1" id="writing-out-notational-shorthands"><span class="header-section-number">6.1</span> Writing out notational shorthands</h3>
 </section>
 <section class="slide level2">
 
@@ -1028,7 +1071,7 @@
 <p>The full form costs the writer a few characters and saves every reader a guess. A reader who sees <span class="math inline">\(\sum_x\)</span> has to work out which values of <span class="math inline">\(x\)</span> the sum runs over, and readers who work out different answers will disagree about what the expression means. The full form also exposes mistakes. If a count variable takes only non-negative values, a sum written as <span class="math inline">\(\sum_{x \in \mathbb{Z}}\)</span> shows the wrong set at a glance, while <span class="math inline">\(\sum_x\)</span> hides the same mistake.</p>
 <p>Give the limits of every sum, product, and integral, and state the set that any other index runs over. Board work during a lecture is often less complete, but it should still aim for the full form. The <a href="https://morrison-lab.github.io/mds/algebra-sums.html#sec-notational-shorthands">notation page of the <em>Math for Data Science</em> notes</a> catalogs common shorthands and their full forms.</p>
 <div id="exm-notational-shorthand" class="theorem example">
-<p><span class="theorem-title"><strong>Example 36 (Writing out the limits of a sum and the range of an index)</strong></span> For a discrete random variable <span class="math inline">\(X\)</span>:</p>
+<p><span class="theorem-title"><strong>Example 38 (Writing out the limits of a sum and the range of an index)</strong></span> For a discrete random variable <span class="math inline">\(X\)</span>:</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\text{E}[X] = \sum_x x \Pr(X = x)\)</span></p>
 <p>✅ <span class="math inline">\(\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)\)</span></p>
@@ -1040,7 +1083,7 @@
 </blockquote>
 <p>Each full form tells the reader the set the operator runs over: the values <span class="math inline">\(X\)</span> can take, and the indices of the <span class="math inline">\(n\)</span> observations.</p>
 </div>
-<h3 data-number="5.2" id="stating-assumptions-before-using-them"><span class="header-section-number">5.2</span> Stating assumptions before using them</h3>
+<h3 data-number="6.2" id="stating-assumptions-before-using-them"><span class="header-section-number">6.2</span> Stating assumptions before using them</h3>
 </section>
 <section class="slide level2">
 
@@ -1061,7 +1104,7 @@
 <p>A condition that can fail is an assumption. A parametrization is not: it writes a quantity in terms of named parameters or pieces, <!-- check-term-links: allow --> so it holds by definition and goes under “Let:”. Do not label a parametrization as an assumption, because that tells the reader a condition is being imposed when none is.</p>
 <p>Write the lead-in word once, before the list, and make each bullet complete the lead-in sentence. Do not repeat the word in every bullet, and do not mix the two kinds of list in one list. When both are needed, write the notation list first, because the assumptions use the names it introduces.</p>
 <div id="exm-assumptions-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 37 (Stating the restriction on <span class="math inline">\(x\)</span> before using it)</strong></span> To show that <span class="math inline">\(x = 2\)</span> is a strict local minimizer of <span class="math inline">\(f(x) = (x - 2)^2\)</span>, we show that <span class="math inline">\(f(x) &gt; f(2)\)</span> for every <span class="math inline">\(x\)</span> near 2 other than 2 itself.</p>
+<p><span class="theorem-title"><strong>Example 39 (Stating the restriction on <span class="math inline">\(x\)</span> before using it)</strong></span> To show that <span class="math inline">\(x = 2\)</span> is a strict local minimizer of <span class="math inline">\(f(x) = (x - 2)^2\)</span>, we show that <span class="math inline">\(f(x) &gt; f(2)\)</span> for every <span class="math inline">\(x\)</span> near 2 other than 2 itself.</p>
 <blockquote>
 <p>❌ <span class="math display">\[
 \begin{aligned}
@@ -1084,7 +1127,7 @@ f(x) - f(2)
 <p>In the ❌ version, the second line is false for <span class="math inline">\(x = 2\)</span>, and the reader learns this only from the note at its end. In the ✅ version, “let <span class="math inline">\(x \neq 2\)</span>” comes first, so the reader reads each line already knowing which values of <span class="math inline">\(x\)</span> it covers, and the justification says exactly where the condition is used.</p>
 </div>
 <div id="exm-assumptions-bullet-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 38 (Writing several assumptions as one list)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 40 (Writing several assumptions as one list)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Assume the sample size <span class="math inline">\(n\)</span> is larger than <span class="math inline">\(30\)</span>. Assume the observations are independent. Assume the population variance <span class="math inline">\(\sigma^2\)</span> is finite. <!-- check-term-links: allow --></p>
 <p>✅ Assume:</p>
@@ -1097,7 +1140,7 @@ f(x) - f(2)
 <p>The ✅ version writes “Assume” once, and the bullets show that the three assumptions are parallel and separate.</p>
 </div>
 <div id="exm-notation-bullet-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 39 (Writing several names as one list)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 41 (Writing several names as one list)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(n\)</span> be the sample size. Let <span class="math inline">\(\bar{y}\)</span> be the sample mean. <!-- check-term-links: allow --> Let <span class="math inline">\(s\)</span> be the sample standard deviation.</p>
 <p>✅ Let:</p>
@@ -1110,7 +1153,7 @@ f(x) - f(2)
 <p>These bullets name objects and assume nothing about them, so this is a notation list. If the result also needed a condition such as a sample size <span class="math inline">\(n\)</span> larger than <span class="math inline">\(30\)</span>, a separate assumptions list after this one would state it.</p>
 </div>
 <div id="exm-parametrization-is-notation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 40 (Defining the noise is a parametrization, not an assumption)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 42 (Defining the noise is a parametrization, not an assumption)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Assume:</p>
 <ul>
@@ -1126,7 +1169,7 @@ f(x) - f(2)
 </blockquote>
 <p>In the ❌ version, the reader is told that the decomposition and the zero mean are conditions on the data. They are not. Defining <span class="math inline">\(\noise = \Outvar - \truemeanf{\predvar}\)</span> makes both statements true for every distribution of <span class="math inline">\(\Outvar\)</span> that has a finite population mean. The ✅ version puts the definitions under “Let:” and derives the zero mean. A real assumption, such as the noise variable being independent of the input value, can fail, so it belongs under “Assume:”.</p>
 </div>
-<h3 data-number="5.3" id="choosing-the-verb-for-each-step-let-suppose-by-and-denote"><span class="header-section-number">5.3</span> Choosing the verb for each step: let, suppose, by, and denote</h3>
+<h3 data-number="6.3" id="choosing-the-verb-for-each-step-let-suppose-by-and-denote"><span class="header-section-number">6.3</span> Choosing the verb for each step: let, suppose, by, and denote</h3>
 </section>
 <section class="slide level2">
 
@@ -1139,7 +1182,7 @@ f(x) - f(2)
 </ul>
 <p>A “let” in front of a consequence presents a fact as a choice. The reader then has to work out whether the equation is a definition, a new assumption, or a result that follows from earlier definitions. Name the source with “by” instead, so the reader can check the step.</p>
 <div id="exm-by-not-let" class="theorem example">
-<p><span class="theorem-title"><strong>Example 41 (Stating a consequence with “by”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 43 (Stating a consequence with “by”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Choose an input value <span class="math inline">\(\predvar\)</span>, and let the output variable <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
 <p>✅ Choose an input value <span class="math inline">\(\predvar\)</span>. By the definition of the noise <span class="math inline">\(\noise \eqdef \Outvar - \truemeanf{\predvar}\)</span>, the output variable <span class="math inline">\(\Outvar\)</span> equals <span class="math inline">\(\truemeanf{\predvar} + \noise\)</span>.</p>
@@ -1148,7 +1191,7 @@ f(x) - f(2)
 </div>
 <p>Use “denote”, not “write”, to name notation. “Write” names the physical act of putting marks on a page, and “write <span class="math inline">\(X\)</span> in terms of <span class="math inline">\(Y\)</span>” already means “express”, <!-- check-term-links: allow: quoted idiom, not the defined term --> as the <a href="../chapters/inclusive-writing.html#use-literal-language">Use literal language</a> section explains. “Denote” names the relation between a symbol and the object that the symbol stands for.</p>
 <div id="exm-denote-not-write" class="theorem example">
-<p><span class="theorem-title"><strong>Example 42 (Naming notation with “denote”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 44 (Naming notation with “denote”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Choose the number of features before fitting the network. Write <span class="math inline">\(L\)</span> for that number. <!-- check-avoided-words: allow --></p>
 <p>✅ Choose the number of features before fitting the network. Let <span class="math inline">\(L\)</span> denote that number.</p>
@@ -1156,7 +1199,7 @@ f(x) - f(2)
 <p>The ❌ sentence adapts a passage of the lab’s notes on neural networks. The “write” in the ❌ sentence reads as an instruction to the reader, although the sentence only names a symbol.</p>
 </div>
 <p>The <a href="https://morrison-lab.github.io/gha/reference/check-avoided-words.html"><code>check-avoided-words</code> workflow</a> in Morrison-Lab/gha flags “write <span class="math inline">\(X\)</span> for”, “writing <span class="math inline">\(X\)</span> for”, and “is written <span class="math inline">\(X\)</span>” <!-- check-avoided-words: allow --> on the lines that a pull request adds. No check can tell a consequence from an assumption, because the answer depends on what the text has already defined, so a reviewer reads for the “let” and “suppose” rules.</p>
-<h3 data-number="5.4" id="separating-the-framing-from-the-conclusions"><span class="header-section-number">5.4</span> Separating the framing from the conclusions</h3>
+<h3 data-number="6.4" id="separating-the-framing-from-the-conclusions"><span class="header-section-number">6.4</span> Separating the framing from the conclusions</h3>
 </section>
 <section class="slide level2">
 
@@ -1170,7 +1213,7 @@ f(x) - f(2)
 <p>A conclusion is a statement that the framing implies.</p>
 <p>A reader who meets a conclusion in the middle of the setup cannot tell which sentences define the problem and which ones report a result. A separate paragraph for each lets the reader take in the setup first, then see what follows from it.</p>
 <div id="exm-framing-apart-from-conclusions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 43 (Separating the function and its gradient from the stationary point)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 45 (Separating the function and its gradient from the stationary point)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span>. Its gradient is <span class="math inline">\(\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}\)</span>, which is <span class="math inline">\(\vzero_{2 \times 1}\)</span> only at <span class="math inline">\(\vx = \vzero_{2 \times 1}\)</span>, so <span class="math inline">\(\vzero_{2 \times 1}\)</span> is a stationary point.</p>
 <p>✅ Let <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span>. Its gradient is</p>
@@ -1181,7 +1224,7 @@ f(x) - f(2)
 </blockquote>
 <p>In the ❌ version, one sentence defines <span class="math inline">\(f\)</span>, computes its gradient, locates its zero, and concludes. In the ✅ version, the first paragraph holds the framing, which is <span class="math inline">\(f\)</span> and its gradient, and the second holds the conclusion.</p>
 </div>
-<h3 data-number="5.5" id="writing-a-quantitys-symbol-on-the-left"><span class="header-section-number">5.5</span> Writing a quantity’s symbol on the left</h3>
+<h3 data-number="6.5" id="writing-a-quantitys-symbol-on-the-left"><span class="header-section-number">6.5</span> Writing a quantity’s symbol on the left</h3>
 </section>
 <section class="slide level2">
 
@@ -1194,7 +1237,7 @@ f(x) - f(2)
 <li>a mean <a href="https://morrison-lab.github.io/mds/functions.html#def-function">function</a>.</li>
 </ul>
 <div id="exm-symbol-on-the-left" class="theorem example">
-<p><span class="theorem-title"><strong>Example 44 (Writing the gradient with its symbol)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 46 (Writing the gradient with its symbol)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The gradient of <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span> is <span class="math inline">\(\tp{(2 x_1,\ -2 x_2)}\)</span>.</p>
 <p>✅ The gradient of <span class="math inline">\(f(\vx) = x_1^2 - x_2^2\)</span> is</p>
@@ -1204,7 +1247,7 @@ f(x) - f(2)
 </blockquote>
 <p>The ✅ version supplies <span class="math inline">\(\gradf{f}(\vx)\)</span>, which a later line can set equal to <span class="math inline">\(\vzero_{2 \times 1}\)</span>.</p>
 </div>
-<h3 data-number="5.6" id="choosing-delimiters-and-scripts"><span class="header-section-number">5.6</span> Choosing delimiters and scripts</h3>
+<h3 data-number="6.6" id="choosing-delimiters-and-scripts"><span class="header-section-number">6.6</span> Choosing delimiters and scripts</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -1228,7 +1271,7 @@ f(x) - f(2)
 </ul>
 <p>Give the characteristic of a random variable a subscript when it has its own symbol, as in <span class="math inline">\(\precision_X\)</span>, and keep the argument when it is an operator, as in <span class="math inline">\(\Var{X}\)</span>. A letter followed by a parenthesis, such as <span class="math inline">\(\precision(X)\)</span>, reads as a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> applied to <span class="math inline">\(X\)</span>, and so as a new random variable.</p>
 <div id="exm-delimiters-and-scripts" class="theorem example">
-<p><span class="theorem-title"><strong>Example 45 (A characteristic with its own symbol)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 47 (A characteristic with its own symbol)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-precision">precision</a> of <span class="math inline">\(X\)</span> is <span class="math inline">\(\tau(X) = 1 / \operatorname{Var}[X]\)</span>.</p>
 <p>✅ The precision of <span class="math inline">\(X\)</span> is <span class="math inline">\(\precision_X = 1 / \Var{X}\)</span>.</p>
@@ -1428,6 +1471,9 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-buolamwini2018gender" class="csl-entry" role="listitem">
+Buolamwini, Joy, and Timnit Gebru. 2018. <span>“Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.”</span> <em>Proceedings of the 1st Conference on Fairness, Accountability and Transparency</em>, Proceedings of machine learning research, vol. 81: 77–91. <a href="https://proceedings.mlr.press/v81/buolamwini18a.html">https://proceedings.mlr.press/v81/buolamwini18a.html</a>.
+</div>
 <div id="ref-dobson4e" class="csl-entry" role="listitem">
 Dobson, Annette J., and Adrian G. Barnett. 2018. <em>An Introduction to Generalized Linear Models</em>. 4th ed. CRC Press. <a href="https://doi.org/10.1201/9781315182780">https://doi.org/10.1201/9781315182780</a>.
 </div>

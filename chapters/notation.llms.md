@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-03 22:27:47 (PST)
+Last modified: 2026-12-03 22:35:12 (PST)
 
 > **NOTE:**
 >
@@ -449,9 +449,52 @@ Write a quantity’s argument as the object that the quantity is computed from. 
 >
 > The expected squared error averages the squared difference between a new outcome at the input value $\predvar$ and the prediction $\predvalf{\predvar}$. It depends on the prediction, and on the input value through the distribution of the new outcome there. The ❌ notation names only the input value, so it has no way to write the expected squared error of another prediction at the same input value. The ✅ argument $\predvalf{\predvar}$ names both the prediction and the input value, so the same symbol gives the expected squared error of the [population](../chapters/defining-terms.llms.md#def-population) mean at $\predvar$ as $\ESE{\truemeanf{\predvar}}$. As of 2026-12-01, the [bias-variance decomposition theorem](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise) in the machine learning notes writes the ❌ form, while the decomposition’s own split of $\ESE{\predvar}$ already writes the expected squared estimation error with the prediction as its argument, $\ESEE{\predval}$.
 
-# 3 Keeping expressions readable
+# 3 Writing about groups and classes
 
-## 3.1 Using shared macros
+## 3.1 Defining a group variable from several attributes
+
+“The group of an individual” says that each individual has exactly one group. That reading holds only when the groups partition the [population](../chapters/defining-terms.llms.md#def-population), so that every individual belongs to one group and no individual belongs to two. People belong to several groups at once, such as a race, a sex, and an age band. Some attributes also let one individual have several categories, such as a survey item that lets a respondent mark more than one race. So say which attributes define the groups, and say how the attributes combine:
+
+- **Several attributes**: define the group variable as the combination of the attributes. For race $R$ and sex $S$, let $A = (R, S)$. Each value of $A$ is one cell of the cross-classification of race by sex, and each individual is in exactly one cell. Call each cell a group.
+- **An attribute with several categories per individual**: either take the set of categories that an individual has as the value, so that “Black and White” is a cell of its own and the cells stay disjoint, or say that the groups overlap. With overlapping groups, write “a group that the individual belongs to”, not “the group of the individual”, and say that a condition stated for every group compares groups that share members.
+
+A comparison of single attributes can hide a gap between cells. The error rate of a classifier on all women is a weighted average of its error rates on the cells of women, with each cell weighted by its share of the women, so a high error rate in one cell is averaged with lower rates in the other cells. Buolamwini and Gebru ([2018](#ref-buolamwini2018gender)) audited three commercial gender classifiers on faces grouped by skin type and gender. Error rates reached 34.7% for darker-skinned women, and were at most 0.8% for lighter-skinned men.
+
+> **NOTE:**
+>
+> **Example 18 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
+>
+> > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual’s race.
+> >
+> > ✅ Let $A$ be the cell of a randomly chosen individual in the cross-classification of race by sex, where the race of an individual who marks several races is the set of races that they mark.
+>
+> The ❌ version suggests that race alone defines the groups, and that each individual has one race. The ✅ version says what $A$ is a value of, and its “where” clause turns a multi-select race item into one value per individual, so a reader knows that each individual has exactly one value of $A$. A criterion stated for every value of $A$ then compares cells, such as “Black women”, with one another.
+
+## 3.2 Naming covariate groups and outcome classes
+
+A classification problem can have categories in two places: the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate), such as the group attribute $A$ of a fairness criterion, and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\est{\Outvar}$. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a *group*, and a category of the outcome or the prediction a [*class*](https://morrison-lab.github.io/sds/classification.html#def-class). A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.
+
+One attribute can supply both. In the audit of gender classifiers by Buolamwini and Gebru ([2018](#ref-buolamwini2018gender)), gender is the outcome that each classifier predicts, and gender is also half of each skin-type-by-gender group. Then name the variable as well as the word, as in “the group of women” for a value of $A$ and “the predicted class *female*” for a value of $\est{\Outvar}$.
+
+> **NOTE:**
+>
+> **Example 19 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
+>
+> > ❌ The classifier predicts category $1$ for the same fraction of every category.
+> >
+> > ✅ The classifier predicts class $1$ for the same fraction of every group, where a group is a value of $A$ and a class is a value of $\est{\Outvar}$.
+>
+> In the ❌ version, “category” names a value of $\est{\Outvar}$ the first time and a value of $A$ the second time. The ✅ version gives each its own word, and its “where” clause says which variable each word belongs to. The condition in symbols is
+>
+> $$\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
+> \quad \text{for all groups } a \text{ and } b,
+> \tag{1}$$
+>
+> where $a$ and $b$ are groups, and $1$ is a class.
+
+# 4 Keeping expressions readable
+
+## 4.1 Using shared macros
 
 Write each symbol through a shared macro file, and write the macro everywhere the symbol appears. A group that writes the same quantity in raw LaTeX in one document and with a macro in another ends up with two notations for one quantity. Changing a convention then means editing every document by hand.
 
@@ -459,7 +502,7 @@ Before you write any symbol, search the group’s shared macro file for the conc
 
 > **NOTE:**
 >
-> **Example 18 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
+> **Example 20 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
 >
 > > ❌ Source: `Let $\beta_1$ be the slope and write the sum as $\sum_{i=1}^n$.`
 > >
@@ -482,7 +525,7 @@ Name a macro for what the symbol means, not for the letter it prints. A macro su
 
 > **NOTE:**
 >
-> **Example 19 (Naming a macro for its meaning)**  
+> **Example 21 (Naming a macro for its meaning)**  
 >
 > > ❌ Source: `The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.`
 > >
@@ -496,7 +539,7 @@ The same reasoning applies to decorators. A hat, a tilde or a bar says how a sym
 
 > **NOTE:**
 >
-> **Example 20 (Naming a decorator for its meaning)**  
+> **Example 22 (Naming a decorator for its meaning)**  
 >
 > > ❌ Source: `The estimate $\hat{\mean}$ is close to $\mean$.`
 > >
@@ -508,7 +551,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 
 > **NOTE:**
 >
-> **Example 21 (Naming a set for its meaning)**  
+> **Example 23 (Naming a set for its meaning)**  
 >
 > > ❌ Source: `The function maps $\mathbb{R}$ to $\mathbb{R}$.`
 > >
@@ -537,7 +580,7 @@ For an observation used to fit the model, the residual is the negative of the pr
 
 > **NOTE:**
 >
-> **Example 22 (Naming a variable for its role)**  
+> **Example 24 (Naming a variable for its role)**  
 >
 > > ❌ Source: `The residual is $e_i = y_i - \hat{y}_i$.`
 > >
@@ -549,7 +592,7 @@ Once a quantity has a name and a macro, write the macro instead of the expressio
 
 > **NOTE:**
 >
-> **Example 23 (Writing a named quantity by its name)**  
+> **Example 25 (Writing a named quantity by its name)**  
 >
 > > ❌ Source: `The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.`
 > >
@@ -561,7 +604,7 @@ Delimiters follow the same rule. Manual sizing commands, such as `\big` and `\le
 
 > **NOTE:**
 >
-> **Example 24 (Letting the macro size the bracket)**  
+> **Example 26 (Letting the macro size the bracket)**  
 >
 > > ❌ Source: `The mean is $\E{\left( X - \mu \right)^2}$.`
 > >
@@ -573,7 +616,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 
 > **NOTE:**
 >
-> **Example 25 (Describing the symbol, not the macro)**  
+> **Example 27 (Describing the symbol, not the macro)**  
 >
 > > ❌ Source: `The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.`
 > >
@@ -581,7 +624,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 >
 > The ✅ version tells the reader what the symbol means. The reader never sees the macro name, and the symbol has its own row in the notation table.
 
-## 3.2 Making expressions concise
+## 4.2 Making expressions concise
 
 Make each expression as concise as possible. The less clutter an expression has, the easier it is to read. This is one case of [building every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units).
 
@@ -589,7 +632,7 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 
 > **NOTE:**
 >
-> **Example 26 (Naming a repeated chunk)**  
+> **Example 28 (Naming a repeated chunk)**  
 >
 > > ❌ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
@@ -603,7 +646,7 @@ Search the shared macros for the chunk before you write it by hand. A macro ofte
 
 Add the macro to the shared macro file before you use it, never as a local macro in one document (see [Using shared macros](#using-shared-macros)), and record its meaning in that file’s `interpretations.tsv`.
 
-## 3.3 Abstracting sub-expressions you are not manipulating
+## 4.3 Abstracting sub-expressions you are not manipulating
 
 Replace each sub-expression that you are not manipulating with a symbol that stands for it. Keep a sub-expression written out only on the line where you are about to apply its definition, a rule or a theorem to it. Every other line shows the symbol.
 
@@ -613,7 +656,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 
 > **NOTE:**
 >
-> **Example 27 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
+> **Example 29 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
 >
 > > ❌ $$\begin{aligned}
 > > \E{\paren{X - \E{X}}^2}
@@ -635,7 +678,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 >
 > In the ❌ version, $\E{X}$ is a constant that no step manipulates until the last one, yet it clutters every line. In the ✅ version, only the line that uses the definition of $\mu$ needs to know what $\mu$ stands for.
 
-## 3.4 Color-coding recurring terms
+## 4.4 Color-coding recurring terms
 
 When a long expression or derivation repeats a few terms many times, give each of those terms a color, and keep that color for it everywhere it appears. The reader can then follow each term from line to line, and can see the structure around it, such as which parts cancel and which factor out.
 
@@ -651,20 +694,20 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 
 > **NOTE:**
 >
-> **Example 28 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+> **Example 30 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
-> > \tag{1}$$
+> > \tag{2}$$
 > >
 > > ✅ Write $\inv{\covmat}$ in vermillion, $\vm_1$ in blue, and $\vm_0$ in violet: $$\bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
 > > - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
 > > - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
-> > \tag{2}$$
+> > \tag{3}$$
 >
 > In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once, and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
 
-## 3.5 Using the notation that best represents the concept
+## 4.5 Using the notation that best represents the concept
 
 Use the notation that best represents the concept being depicted. Choose the symbol, the macro and the name by asking what the object is, not by asking what is quicker to type or what the nearby text used. A symbol that fits a different concept sends the reader to the wrong idea.
 
@@ -683,15 +726,15 @@ The rules that follow are cases of this principle:
 
 When no rule covers a case, ask the same question: which symbol, name and form best represents the concept here? Then record the answer as a rule, with this principle as its reason.
 
-# 4 Writing vectors, matrices, and model formulas
+# 5 Writing vectors, matrices, and model formulas
 
-## 4.1 Writing dot products
+## 5.1 Writing dot products
 
 When two vectors multiply to give a number, write the product as a dot product, $\tilde{x} \cdot \tilde{\beta}$. Do not write it as a transpose product, $\tilde{x}' \tilde{\beta}$, or with inner-product brackets, $\langle \tilde{x}, \tilde{\beta} \rangle$. The dot shows one operation on two vectors. A transpose product asks the reader to picture a row vector times a column vector and to work out that the result is a single number.
 
 > **NOTE:**
 >
-> **Example 29 (Writing a dot product)**  
+> **Example 31 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -707,7 +750,7 @@ Keep the transpose where the product is not a dot product of two vectors:
 
 Keep the inner-product brackets where the text means any inner product, such as a definition of an inner product space.
 
-## 4.2 Writing the predictor and design matrices
+## 5.2 Writing the predictor and design matrices
 
 Write a matrix in matrix styling, not in the plain italic of a scalar. This holds for the predictor matrix $\mX$ in every file you edit: notes, assignments, solutions, slides and note sheets. A plain italic $X$ suggests a random variable or a single number. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the predictor matrix with the matrix macro `\mX`.
 
@@ -720,7 +763,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 30 (Predictor matrix and design matrix)**  
+> **Example 32 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -728,7 +771,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 >
 > The ✅ version shows which matrix holds the raw inputs and which holds the columns the model uses.
 
-## 4.3 Writing matrix elements
+## 5.3 Writing matrix elements
 
 Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: $\matr{W}_{ij}$, not $W_{ij}$. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.
 
@@ -738,7 +781,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 31 (Writing a matrix element)**  
+> **Example 33 (Writing a matrix element)**  
 >
 > > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 > >
@@ -746,13 +789,13 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 >
 > The ✅ version uses the same bold letter as the weight matrix $\matr{W}$, so the element is visibly a part of that matrix.
 
-## 4.4 Stating formulas in their general form
+## 5.4 Stating formulas in their general form
 
 On a reference sheet, a formula sheet or a summary, state each formula in its general form. Do not state it only for a specific example. A reader looks a formula up to apply it to a new case, and an example shows only one case.
 
 > **NOTE:**
 >
-> **Example 32 (Stating the chain rule)**  
+> **Example 34 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -762,7 +805,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 Put a specific case on the sheet only as a labeled example next to the general formula.
 
-## 4.5 Writing the mean function and the prediction function
+## 5.5 Writing the mean function and the prediction function
 
 Write the mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) as $\truemean$, not as $\predfn$. The mean function is the [population](../chapters/defining-terms.llms.md#def-population) mean of the outcome given the inputs, $\truemeanf{x}$. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\truemeanf{x}`.
 
@@ -770,7 +813,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 33 (Mean function and fitted prediction function)**  
+> **Example 35 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -778,7 +821,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 >
 > The ✅ version names the fitted prediction function where the concept is a prediction, and keeps $\truemean$ for the mean it is compared with.
 
-## 4.6 Naming covariates and their coefficients
+## 5.6 Naming covariates and their coefficients
 
 Give each named [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) a letter that suggests what it measures, and subscript its regression coefficient with that same letter. A reader then knows which covariate a coefficient multiplies without looking it up. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the coefficient of a covariate $A$ as `\coef{A}`, which prints $\coef{A}$.
 
@@ -786,7 +829,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 34 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 36 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -794,13 +837,13 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 >
 > In the ✅ version, the coefficient $\coef{A}$ multiplies the gestational age $a$, so a reader sees at once that $\coef{A}$ is the difference in mean birthweight per week of gestational age, holding sex fixed.
 
-## 4.7 Writing the log-odds
+## 5.7 Writing the log-odds
 
 Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
 
 > **NOTE:**
 >
-> **Example 35 (Argument of the logistic function)**  
+> **Example 37 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -808,9 +851,9 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 >
 > The ✅ version uses the lab’s symbol for the log-odds, so a reader who has seen $\logodds$ elsewhere recognizes it here.
 
-# 5 Introducing notation and stating assumptions
+# 6 Introducing notation and stating assumptions
 
-## 5.1 Writing out notational shorthands
+## 6.1 Writing out notational shorthands
 
 A notational shorthand drops part of an expression that the writer expects the reader to fill in. The commonest case is leaving the limits off a sum, product, or integral, as in $\sum_x f(x)$. In permanent writing (notes, papers, and published slides), write the full form instead: $\sum_{x \in \mathcal{R}(X)} f(x)$, where $\mathcal{R}(X)$ is the set of values that $X$ can take.
 
@@ -820,7 +863,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 36 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 38 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
@@ -834,7 +877,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 >
 > Each full form tells the reader the set the operator runs over: the values $X$ can take, and the indices of the $n$ observations.
 
-## 5.2 Stating assumptions before using them
+## 6.2 Stating assumptions before using them
 
 State each assumption before the step that uses it. A reader processes a derivation line by line, and a condition that arrives after the line it governs forces them to go back and reread that line with the condition in mind. A first-time reader may not realize the line was incomplete, and may conclude that the step is wrong or unjustified.
 
@@ -858,7 +901,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 37 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 39 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -879,7 +922,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 38 (Writing several assumptions as one list)**  
+> **Example 40 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -893,7 +936,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 39 (Writing several names as one list)**  
+> **Example 41 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -907,7 +950,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 40 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 42 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -923,7 +966,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 >
 > In the ❌ version, the reader is told that the decomposition and the zero mean are conditions on the data. They are not. Defining $\noise = \Outvar - \truemeanf{\predvar}$ makes both statements true for every distribution of $\Outvar$ that has a finite population mean. The ✅ version puts the definitions under “Let:” and derives the zero mean. A real assumption, such as the noise variable being independent of the input value, can fail, so it belongs under “Assume:”.
 
-## 5.3 Choosing the verb for each step: let, suppose, by, and denote
+## 6.3 Choosing the verb for each step: let, suppose, by, and denote
 
 Each verb that opens a mathematical statement tells the reader what kind of statement follows. Use each verb only for its own job:
 
@@ -936,7 +979,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 41 (Stating a consequence with “by”)**  
+> **Example 43 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -948,7 +991,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 42 (Naming notation with “denote”)**  
+> **Example 44 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -958,7 +1001,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 The [`check-avoided-words` workflow](https://morrison-lab.github.io/gha/reference/check-avoided-words.html) in Morrison-Lab/gha flags “write $X$ for”, “writing $X$ for”, and “is written $X$” on the lines that a pull request adds. No check can tell a consequence from an assumption, because the answer depends on what the text has already defined, so a reviewer reads for the “let” and “suppose” rules.
 
-## 5.4 Separating the framing from the conclusions
+## 6.4 Separating the framing from the conclusions
 
 Put the framing in one paragraph and the conclusions drawn from it in the next. The framing is the setup that the conclusions rest on:
 
@@ -973,7 +1016,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 43 (Separating the function and its gradient from the stationary point)**  
+> **Example 45 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -985,7 +1028,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 >
 > In the ❌ version, one sentence defines $f$, computes its gradient, locates its zero, and concludes. In the ✅ version, the first paragraph holds the framing, which is $f$ and its gradient, and the second holds the conclusion.
 
-## 5.5 Writing a quantity’s symbol on the left
+## 6.5 Writing a quantity’s symbol on the left
 
 When you state the value of a quantity, write the quantity’s symbol as the left-hand side of the expression. A sentence such as “its value is” followed by an expression gives the expression a name in words only, so the reader has no symbol to cite in the steps that follow. Writing the symbol, an equals sign, and the expression names the quantity and gives its value together. Give the equation its own display when later steps refer to it.
 
@@ -998,7 +1041,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 44 (Writing the gradient with its symbol)**  
+> **Example 46 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1008,7 +1051,7 @@ The rule holds for any quantity that later steps use:
 >
 > The ✅ version supplies $\gradf{f}(\vx)$, which a later line can set equal to $\vzero_{2 \times 1}$.
 
-## 5.6 Choosing delimiters and scripts
+## 6.6 Choosing delimiters and scripts
 
 Choose each delimiter and each script by what it says, so a reader can tell the argument of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from a group of [term](../chapters/defining-terms.llms.md#def-term)s, and an index from a power.
 
@@ -1034,7 +1077,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 45 (A characteristic with its own symbol)**  
+> **Example 47 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
@@ -1045,6 +1088,8 @@ Give the characteristic of a random variable a subscript when it has its own sym
 Back to top
 
 ## References
+
+Buolamwini, Joy, and Timnit Gebru. 2018. “Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.” *Proceedings of the 1st Conference on Fairness, Accountability and Transparency*, Proceedings of machine learning research, vol. 81: 77–91. <https://proceedings.mlr.press/v81/buolamwini18a.html>.
 
 Dobson, Annette J., and Adrian G. Barnett. 2018. *An Introduction to Generalized Linear Models*. 4th ed. CRC Press. <https://doi.org/10.1201/9781315182780>.
 
