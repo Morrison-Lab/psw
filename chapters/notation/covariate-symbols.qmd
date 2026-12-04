@@ -33,7 +33,9 @@ holding sex fixed.
 :::
 
 The same letters label the fitted coefficients and the coefficient of an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction).
-Write the estimate of $\coef{a}$ as `\hcoef{a}`, which prints $\hcoef{a}$, not as $\hcoef{1}$.
+Write the estimate of $\coef{a}$ as `\hcoef{a}`,
+which prints $\hcoef{a}$,
+not as $\hcoef{1}$.
 Subscript the coefficient of a product of covariates with the letters of its factors,
 as $\coef{wa}$ for the product $w a$.
 
