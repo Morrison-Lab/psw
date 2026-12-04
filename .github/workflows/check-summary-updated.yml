@@ -1,0 +1,35 @@
+# Fails a PR that changes a chapter without changing chapters/summary.qmd,
+# the one-page checklist that links every rule in this guide.
+# Agents learn psw's rules through that page: ai-config's require-psw-rules
+# hook makes a writing session read it, and the Claude review reads it on
+# prose PRs (Morrison-Lab/ai-config#6465). A rule added or edited in a
+# chapter but missing from the Summary reaches neither, so the two change
+# together.
+# A chapter edit that adds or changes no rule (a typo, a link, an example)
+# takes the `no-rule-change` label, which waives the check.
+name: Check summary updated
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    uses: Morrison-Lab/gha/.github/workflows/check-paired-file-change.yml@v3
+    with:
+      trigger-paths: |
+        :(glob)chapters/**/*.qmd
+        :(exclude)chapters/summary.qmd
+        :(exclude)chapters/_copilot-disclaimer.qmd
+      required-paths: 'chapters/summary.qmd'
+      skip-label: 'no-rule-change'
+      message: >-
+        A chapter changed without a change to chapters/summary.qmd.
+        Add or update the Summary line for each rule this PR adds or edits,
+        linking the rule's section, so agents that read the Summary see it.
+        If the PR adds or changes no rule, add the no-rule-change label.

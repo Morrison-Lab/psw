@@ -153,6 +153,12 @@ callouts (config + color palette live in `_quarto-website.yml`).
   or group it with a related section under a new parent that keeps the count at seven or fewer
   (psw#734 did both, 2026-12-02).
   Run `CHS_BASE_REF=origin/main CHS_GLOBS='*.qmd' python3 ../gha/check-heading-siblings/check-heading-siblings.py` before the first push.
+- **Summary checklist**: a PR that changes a chapter must also change `chapters/summary.qmd`,
+  adding or updating the one-line entry, with a link to its section, for each rule it adds or edits.
+  Writing and review agents learn psw's rules from that page (Morrison-Lab/ai-config#6465),
+  so a rule missing from it reaches neither.
+  `check-summary-updated.yml` enforces it;
+  a chapter edit that changes no rule (a typo, a link, an example) takes the `no-rule-change` label.
 - **Re-running the Claude review**: a `/review` comment does not start one here.
   Run the `claude-code-review.yml` workflow with the PR number
   (`workflow_dispatch` input `pr_number`); a push also starts one.
