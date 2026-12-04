@@ -282,19 +282,20 @@ A sentence that says what its subject is not
 leaves the reader to infer what it is.
 When the denial carries the sentence,
 replace it with the claim the denial points toward.
-A bare "X is not Y" also fails the test in
+A bare "X is not Y" also fails the test in the
 [Do not rule out readings no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make)
-whenever no reader takes X for Y.
+section whenever no reader takes X for Y.
 
 :::{#exm-direct-statement}
 
 # Stating the consequence directly
 
 > ❌ Models now participate in criminal sentencing, loan approval, hiring, policing, and medical triage,
-> domains where an error is not an inconvenience.
+> domains where an error is not an inconvenience. <!-- check-term-links: allow: quoted counter-example, ordinary sense of domain -->
 >
 > ✅ Models now participate in criminal sentencing, loan approval, hiring, policing, and medical triage,
-> domains where an error can cost a person their freedom, a loan, a job, or their health.
+> domains where an error can cost a person their freedom, a loan, a job, or their health. <!-- check-term-links: allow: quoted example, ordinary sense of domain -->
+
 
 The first version rejects a reading, "an inconvenience", that no reader holds,
 and it never says what an error does.
