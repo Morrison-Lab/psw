@@ -671,7 +671,6 @@ Follow these principles when introducing new [term](#def-term)s:
   The negation, "$\Outvar$ is not the individual's true class of the outcome",
   still takes the classes for granted.
   The ✅ version asserts the assumption,
-  so a reader sees at once that the definition does not cover a numeric outcome.
   and a reader can see from it that the definition does not cover a numeric outcome.
 
   :::
