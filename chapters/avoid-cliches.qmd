@@ -283,8 +283,8 @@ leaves the reader to infer what it is.
 When the denial carries the sentence,
 replace it with the claim the denial points toward.
 A bare "X is not Y" also fails the test in the
-[Do not rule out readings no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make)
-section whenever no reader takes X for Y.
+[Do not rule out readings no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make) section
+whenever no reader takes X for Y.
 
 :::{#exm-direct-statement}
 
