@@ -671,7 +671,33 @@ Follow these principles when introducing new [term](#def-term)s:
   The negation, "$\Outvar$ is not the individual's true class of the outcome",
   still takes the classes for granted.
   The ✅ version asserts the assumption,
-  so a reader sees at once that the definition does not cover a numeric outcome.
+  and a reader can see from it that the definition does not cover a numeric outcome.
+
+  :::
+
+- **Use a deductive connective only before an entailment:**
+  Write "so", "thus", "therefore", "hence", or "it follows that" before a claim
+  only when the claim is an [entailment](#def-entailment) of the claims before it.
+  A deductive connective tells the reader that the new claim must be true
+  whenever the earlier claims are.
+  When the new claim adds a choice, a convention, or a further assumption,
+  state it as a claim of its own,
+  joined by "and", "with", or a new sentence.
+
+  ::: {#exm-deductive-connective}
+
+  ## Coding a binary outcome
+
+  > ❌ Suppose the outcome is a binary variable, so its two classes are 0 and 1.
+  >
+  > ✅ Suppose the outcome is a binary variable, with its two classes coded as 0 and 1.
+
+  A binary variable has two classes,
+  but being binary does not fix the numbers that name them:
+  a coding of $-1$ and $1$, or of "no" and "yes", fits a binary variable too.
+  The 0/1 coding is a choice and not an [entailment](#def-entailment) of "binary".
+  The ✅ version states the coding as a second assumption,
+  joined by "with".
 
   :::
 
