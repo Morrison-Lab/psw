@@ -1,16 +1,14 @@
 Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter,
 through the shared macro that names its role
 (see the [Using shared macros](#using-shared-macros) section).
-A parameter is a constant that picks out one member of a family: <!-- check-term-links: allow: a fixed number, not a constant function -->
-the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model,
+A parameter is a constant that picks out one member of a family:the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model,
 the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), <!-- check-serial-comma: allow: the "and" joins two parameters inside one list item -->
 or the [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset of](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane).
 The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space).
 Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$,
 for indices and counts, such as $i$, $n$, and $p$,
 and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$.
-A reader can then tell from the alphabet which symbols pick out the member <!-- check-term-links: allow: the Greek or Latin alphabet, not a formal-language alphabet -->
-and which ones vary within it.
+A reader can then tell from the alphabet which symbols pick out the memberand which ones vary within it.
 
 ::: {#exm-greek-parameters}
 
