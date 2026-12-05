@@ -1,0 +1,37 @@
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter,
+through the shared macro that names its role
+(see the [Using shared macros](#using-shared-macros) section).
+A parameter is a constant that picks out one member of a family:
+the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model,
+the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), <!-- check-serial-comma: allow: the "and" joins two parameters inside one list item -->
+or a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane)'s [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset).
+The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space).
+Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$,
+for indices and counts, such as $i$, $n$, and $p$,
+and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$.
+A reader can then tell from the alphabet which symbols pick out the member
+and which ones vary within it.
+
+::: {#exm-greek-parameters}
+
+### The parameters of a hyperplane
+
+<!-- no-figure: the example compares two ways of writing one definition; the mds hyperplane example it links draws the hyperplane -->
+
+> ❌ A [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+>
+> ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
+
+The [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane,
+while $\vx$ ranges over its points. <!-- check-term-links: allow: "ranges" is the verb, not the range of a function -->
+In the ❌ version, $\vec{w}$ and $b$ look like $\vx$,
+so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter).
+The ✅ version writes the parameters as $\vcoef$ and $\intcoef$,
+as the mds definition does.
+
+:::
+
+The shared macros' [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons,
+such as the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\noise$,
+a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) written with a Greek letter to match the textbooks.
+Follow the macro there.
