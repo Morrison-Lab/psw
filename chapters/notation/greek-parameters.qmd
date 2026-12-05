@@ -31,7 +31,7 @@ as the mds definition does.
 
 :::
 
-A matrix that picks out one map from a family is a parameter too,
+A [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too,
 such as the matrix of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map).
 Write it with a capital Greek letter,
 even one that looks like a Latin letter:
