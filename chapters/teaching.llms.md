@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 17:30:25 (PST)
+Last modified: 2026-12-04 19:44:45 (PST)
 
 > **NOTE:**
 >
@@ -218,6 +218,14 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 # 12 Use real data and compute every number
 
+> **NOTE:**
+>
+> **Definition 1 (Toy example)** A **toy example** is an example whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world (adapted from [Wikipedia contributors 2026](#ref-wikipedia_toy_problem)).
+
+> **NOTE:**
+>
+> **Example 6 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/mds/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
 - Check whether a dataset is simulated before you present it as real data. Read its documentation, such as the help page of the package that ships it. Some teaching datasets look like records of real people but were generated: the [ISLR2 reference manual](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) describes `Default` and `Carseats` as simulated data sets. When the documentation says a dataset is simulated, pick a real one, or say in the text that the data are simulated (lds#3744, 2026-12-04).
@@ -229,7 +237,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 6 (Showing the data at first mention)**  
+> **Example 7 (Showing the data at first mention)**  
 >
 > > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
 > >
@@ -239,7 +247,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 7 (Showing a toy dataset as a table)**  
+> **Example 8 (Showing a toy dataset as a table)**  
 >
 > > ❌ The dataset has one input: $x = 0, 1$ with $y = 0$, and $x = 3, 4$ with $y = 1$.
 > >
@@ -302,7 +310,7 @@ Reading a worked example is passive. A reader who has just seen one method appli
 
 > **NOTE:**
 >
-> **Example 8 (An example followed by a practice exercise)**  
+> **Example 9 (An example followed by a practice exercise)**  
 >
 > > ✅
 > >
@@ -334,7 +342,7 @@ A worked example shows what a definition or a result says in one concrete case. 
 
 > **NOTE:**
 >
-> **Example 9 (A hand-worked exercise followed by its real-data version)**  
+> **Example 10 (A hand-worked exercise followed by its real-data version)**  
 >
 > > ❌
 > >
@@ -377,7 +385,7 @@ Within a unit, give the reader less of each successive solution. A novice who so
 
 > **NOTE:**
 >
-> **Example 10 (Fading three cases of one method)**  
+> **Example 11 (Fading three cases of one method)**  
 >
 > > ✅
 > >
@@ -497,7 +505,7 @@ A chunk hidden with `#| include: false` is exempt, because the reader never sees
 
 > **NOTE:**
 >
-> **Example 11 (Showing the data that a chunk loads)**  
+> **Example 12 (Showing the data that a chunk loads)**  
 >
 > > ❌
 > >
@@ -530,7 +538,7 @@ Rendered code shows its output and nothing else. A reader should never see a lin
 
 > **NOTE:**
 >
-> **Example 12 (Removing the message under a fitted line)**  
+> **Example 13 (Removing the message under a fitted line)**  
 >
 > > ❌
 > >
@@ -622,7 +630,7 @@ This rule applies to all teaching materials that name commands, in every course 
 
 > **NOTE:**
 >
-> **Example 13 (Moving an install command out of a sentence)**  
+> **Example 14 (Moving an install command out of a sentence)**  
 >
 > > ❌ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`: `install.packages(c("readr", "dplyr", "ggplot2", "purrr"))`.
 > >
@@ -721,7 +729,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 14 (Splitting a merged row)**  
+> **Example 15 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -743,7 +751,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 15 (Reordering a gradient descent table)**  
+> **Example 16 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -787,7 +795,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 16 (Refuting a misreading of the p-value)**  
+> **Example 17 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -816,7 +824,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 
 > **NOTE:**
 >
-> **Example 17 (A rubric as a checklist)**  
+> **Example 18 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >
@@ -885,3 +893,5 @@ Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. *Organizing Inst
 Sweller, John. 1988. “Cognitive Load During Problem Solving: Effects on Learning.” *Cognitive Science* 12 (2): 257–85. <https://doi.org/10.1207/s15516709cog1202_4>.
 
 Tippett, Christine D. 2010. “Refutation Text in Science Education: A Review of Two Decades of Research.” *International Journal of Science and Mathematics Education* 8 (6): 951–70. <https://doi.org/10.1007/s10763-010-9203-x>.
+
+Wikipedia contributors. 2026. *Toy Problem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Toy_problem>.
