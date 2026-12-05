@@ -204,7 +204,9 @@ Follow its link for the reasons and the exceptions.
   and give a classification example an outcome whose classes are recorded in the data,
   not classes cut from a continuous variable.
 - [Pair exploratory data analysis with plots](teaching.qmd#pair-exploratory-data-analysis-with-plots).
-- [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure).
+- [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure),
+  with one example per div:
+  an example that illustrates two divs is split, each half after its own div.
 - [Fade worked examples into exercises](teaching.qmd#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](teaching.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](teaching.qmd#refute-common-misconceptions)
