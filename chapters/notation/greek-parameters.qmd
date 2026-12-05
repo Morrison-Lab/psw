@@ -1,7 +1,7 @@
 Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter,
 through the shared macro that names its role
 (see the [Using shared macros](#using-shared-macros) section).
-A parameter is a constant that picks out one member of a family:
+A parameter is a constant that picks out one member of a family: <!-- check-term-links: allow: a fixed number, not a constant function -->
 the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model,
 the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), <!-- check-serial-comma: allow: the "and" joins two parameters inside one list item -->
 or the [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset of](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane).
