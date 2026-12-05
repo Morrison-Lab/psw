@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-04 16:12:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-04 16:25:11 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -607,7 +607,10 @@
 <section class="slide level2">
 
 <div id="def-toy-example" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Toy example)</strong></span> A <strong>toy example</strong> is an example whose <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world <span class="citation" data-cites="wikipedia_toy_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Toy example)</strong></span> A <strong>toy example</strong> is an example whose <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world <span class="citation" data-cites="wikipedia_toy_problem">(adapted from <a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
+</div>
+<div id="exm-toy-example" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/mds/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
 </div>
 <ul>
 <li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.</li>
@@ -618,7 +621,7 @@
 <li>Never type or paste output. The page shows what the code printed when the page was rendered, and each number in the prose comes from inline code. A number typed into prose goes stale when the data or the code changes.</li>
 </ul>
 <div id="exm-show-data-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Showing the data at first mention)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Showing the data at first mention)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> we will minimize. Slide 10 shows a table of the first rows.</p>
 <p>✅ Slide 3 introduces the spam data and shows a table of its first rows and a plot of one predictor by class. Slides 4 to 10 discuss the predictors, the class imbalance, and the loss function, and refer back to that table and plot.</p>
@@ -626,7 +629,7 @@
 <p>The ✅ version lets every later slide refer to something the reader has already seen.</p>
 </div>
 <div id="exm-toy-data-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The dataset has one input: <span class="math inline">\(x = 0, 1\)</span> with <span class="math inline">\(y = 0\)</span>, and <span class="math inline">\(x = 3, 4\)</span> with <span class="math inline">\(y = 1\)</span>.</p>
 <p>✅ <a href="#/tbl-toy-dataset" class="quarto-xref">Table&nbsp;1</a> shows the toy dataset, which has one input.</p>
@@ -737,7 +740,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Give the practice exercise its own slug and follow the numbering and slide-break rules above.</li>
 </ul>
 <div id="exm-practice-after-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a aria-label="1"></a>::: {#exm-sample-mean}</span>
@@ -769,7 +772,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.</li>
 </ul>
 <div id="exm-toy-then-real-exercise" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><a aria-label="1"></a>::: {#exm-slope-three-points}</span>
@@ -810,7 +813,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>In a later unit that uses the method again, link to the first worked example instead of working it again.</li>
 </ul>
 <div id="exm-faded-examples" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Fading three cases of one method)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Fading three cases of one method)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a aria-label="1"></a>::: {#exm-mean-height}</span>
@@ -951,7 +954,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>A chunk hidden with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
 <div id="exm-visible-chunk-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
@@ -979,7 +982,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Never hide a message or warning that you have not read</strong>, whether by a chunk option or by a wrapper such as <code>suppressWarnings()</code> or <code>warnings.filterwarnings("ignore")</code>, because that hides a defect from the author as well as from the reader.</li>
 </ul>
 <div id="exm-no-code-messages" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
@@ -1086,7 +1089,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.</li>
 </ul>
 <div id="exm-command-block" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
 <p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
@@ -1200,7 +1203,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1223,7 +1226,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1281,7 +1284,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1316,7 +1319,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
