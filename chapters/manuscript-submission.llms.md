@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:38:37 (PST)
+Last modified: 2026-12-04 17:13:03 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 

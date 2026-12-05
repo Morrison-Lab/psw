@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:38:37 (PST)
+Last modified: 2026-12-04 17:13:03 (PST)
 
 > **NOTE:**
 >
@@ -152,7 +152,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Use real data and compute every number](../chapters/teaching.llms.md#use-real-data-and-compute-every-number).
 - [Check whether a dataset is simulated](../chapters/teaching.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
 - [Pair exploratory data analysis with plots](../chapters/teaching.llms.md#pair-exploratory-data-analysis-with-plots).
-- [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure).
+- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
 - [Fade worked examples into exercises](../chapters/teaching.llms.md#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](../chapters/teaching.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
