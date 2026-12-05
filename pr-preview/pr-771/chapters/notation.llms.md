@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 15:53:48 (PST)
+Last modified: 2026-12-04 16:04:24 (PST)
 
 > **NOTE:**
 >
@@ -431,7 +431,7 @@ Write two different quantities with two different symbols, in every document tha
 >
 > > ❌ Let $\varepsilon$ be the noise in the outcome, and let $\varepsilon_i$ be the error of the prediction for observation $i$.
 >
-> The noise is a property of the [population](../chapters/defining-terms.llms.md#def-population), while a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model), but the ❌ version writes both with the same letter. The lab’s macros print the noise, `\noise`, as $\varepsilon$ and an error, `\prederr`, as a double-struck e, so a reader can tell the two apart.
+> The noise is a property of the [population](../chapters/defining-terms.llms.md#def-population), while a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model), but the ❌ version writes both with the same letter. The lab’s macros name the two quantities separately, as `\noise` and `\prederr`, so one edit to the definition of `\prederr` gives every error on every page its own glyph (macros#465 makes that edit).
 
 ## 2.6 Label every inline symbol
 
