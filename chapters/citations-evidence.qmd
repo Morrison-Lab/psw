@@ -454,6 +454,14 @@ before deciding whether to enroll.
 
 :::
 
+[]{#list-related-courses-at-your-institution}
+In course notes, link courses the text does not mention too:
+list in each topic's Further reading the courses at your own institution that cover that topic,
+under every department prefix that teaches it,
+each linked to its catalog page
+(Ezra, 2026-12-04, on mds#967).
+A student who wants more of a topic then sees where to take it next.
+
 # Cite Wikipedia, beside the primary source {#cite-wikipedia-beside-the-primary-source}
 
 Wikipedia is free to every reader,

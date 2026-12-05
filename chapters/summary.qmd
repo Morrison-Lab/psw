@@ -97,6 +97,8 @@ Follow its link for the reasons and the exceptions.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
+- [List related courses at your institution](citations-evidence.qmd#list-related-courses-at-your-institution)
+  in each topic's Further reading, linked to their catalog pages.
 - [Quote the original](citations-evidence.qmd#quote-the-original)
   rather than a source that quotes it.
 - [Put the content first](citations-evidence.qmd#put-the-content-first):
