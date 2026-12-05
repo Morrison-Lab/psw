@@ -448,6 +448,23 @@ Open the chapter and list the dataset each section uses, rather than recalling t
   When adapting material from a source,
   [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts)
   says which dataset to use.
+- Check whether a dataset is simulated
+  before you present it as real data.
+  Read its documentation, such as the help page of the package that ships it.
+  Some teaching datasets look like records of real people but were generated:
+  the [ISLR2 reference manual](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) describes `Default` and `Carseats` as simulated data sets.
+  When the documentation says a dataset is simulated,
+  pick a real one,
+  or say in the text that the data are simulated
+  (lds#3744, 2026-12-04).
+- In a classification example, use an outcome whose classes are recorded in the data,
+  such as a yes-or-no record or a category label.
+  Do not make the classes by cutting a continuous variable at a threshold:
+  the class boundary is then a choice of the writer,
+  and the example teaches a classifier to recover that choice.
+  For example, label cars by the region of origin that the `Auto` data records for each car,
+  not by whether their fuel economy passes a cutoff
+  (Ezra, 2026-12-04, on the support vector machine examples in lds).
 - Show a dataset before analyzing it,
   with a printed look at its first rows and its structure.
 - Show the data where it is first mentioned.

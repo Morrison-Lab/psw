@@ -190,6 +190,9 @@ Follow its link for the reasons and the exceptions.
 - [Lead with the simplest correct form of a definition](teaching.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](teaching.qmd#use-real-data-and-compute-every-number).
+- [Check whether a dataset is simulated](teaching.qmd#use-real-data-and-compute-every-number) before presenting it as real,
+  and give a classification example an outcome whose classes are recorded in the data,
+  not classes cut from a continuous variable.
 - [Pair exploratory data analysis with plots](teaching.qmd#pair-exploratory-data-analysis-with-plots).
 - [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure).
 - [Fade worked examples into exercises](teaching.qmd#fade-worked-examples-into-exercises) within a unit.
