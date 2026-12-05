@@ -74,6 +74,8 @@ Follow its link for the reasons and the exceptions.
   not a symbol.
 - [Introduce a theorem with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence),
   and state it so that it stands alone.
+- [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
+  not a fragment that reads as a label.
 - [Spell out a number used as an adjective](mathematical-writing.qmd#write-numbers-according-to-how-they-are-used),
   and write the numeral for a number used as a name.
 
