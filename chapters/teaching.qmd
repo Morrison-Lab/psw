@@ -449,7 +449,18 @@ whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-da
 that a reader can check every number in it by hand,
 and that is chosen to show how a method works
 rather than for what its answer says about the world
-[@wikipedia_toy_problem].
+[adapted from @wikipedia_toy_problem].
+
+:::
+
+::: {#exm-toy-example}
+
+# A toy example
+
+Finding the least-squares slope through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example).
+A reader can check by hand every number on the way to its slope of 1.5,
+and nobody needs that slope for its own sake.
+The same method then applies to a real data set with thousands of points.
 
 :::
 
