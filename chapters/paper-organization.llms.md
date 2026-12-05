@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:32:02 (PST)
+Last modified: 2026-12-04 16:38:37 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -28,6 +28,8 @@ Most scientific papers follow the IMRaD structure:
 - **Discussion**: Interpret the findings and their implications
 
 Some papers combine Results and Discussion into a single section.
+
+A paragraph that describes the order of a document, such as the road map at the end of an introduction or a course overview that lists its modules, must match the order the document has. Check it each time sections move, because moving a section does not move the sentence that lists it (Ezra, 2026-12-04, on the overview of the lds landing page in lds#3729). Where the order lives in a file, such as a website’s sidebar, generate the description from that file or cut it to what does not change, as psc’s rule to [avoid hard-coding data](https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data) says of every prose list.
 
 # 3 Organizing the Results section
 

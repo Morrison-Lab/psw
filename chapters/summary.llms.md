@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:32:02 (PST)
+Last modified: 2026-12-04 16:38:37 (PST)
 
 > **NOTE:**
 >
@@ -46,6 +46,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Use the notation that matches a quantity’s name](../chapters/notation.llms.md#matching-names-and-notation), and keep the pairing the same everywhere.
 
+- [Give each quantity](../chapters/notation.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
+
 - [Write each symbol through a shared macro](../chapters/notation.llms.md#using-shared-macros).
 
 - [Define a group variable from several attributes](../chapters/notation.llms.md#defining-a-group-variable-from-several-attributes): say which attributes define the groups and how they combine.
@@ -60,6 +62,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
 
+- [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
+
 - [Spell out a number used as an adjective](../chapters/mathematical-writing.llms.md#write-numbers-according-to-how-they-are-used), and write the numeral for a number used as a name.
 
 # 2 Claims and evidence
@@ -68,9 +72,11 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Back every claim that the page does not prove on the spot](../chapters/citations-evidence.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
 - [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Cite a relevant source](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) that is [trustworthy](../chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy).
+- [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
+- [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it.
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
@@ -79,6 +85,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write to clarify your thinking](../chapters/paper-organization.llms.md#write-to-clarify-your-thinking): write each question or idea down as it comes.
 - [Follow the standard structure](../chapters/paper-organization.llms.md#standard-paper-structure) of a research paper.
+- [Keep a road map in step with the document](../chapters/paper-organization.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings).
@@ -153,6 +160,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write labs in both R and Python](../chapters/teaching.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching.llms.md#keep-expository-content-out-of-labs) section explains.
 - [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
+- [Split a page](../chapters/teaching.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages.
+- [Open each page with a list of its prerequisites](../chapters/teaching.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
 - [Structure slides for the reader](../chapters/teaching.llms.md#structure-slides-for-the-reader).
 - [Credit another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.

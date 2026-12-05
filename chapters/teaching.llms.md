@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:32:02 (PST)
+Last modified: 2026-12-04 16:38:37 (PST)
 
 > **NOTE:**
 >
@@ -667,6 +667,12 @@ Put separate topics on separate pages too, even when the page holding both is no
 - Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.
 - Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.
 - When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.
+
+Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and [results](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.
+
+- List the direct prerequisites, each linked to the div that states it, and group them by the page that holds them, in the order of the site’s sidebar.
+- Fold the list in a collapsed callout, so a reader who knows the material can pass over it.
+- Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.
 
 # 36 Keep sibling headings to about five
 

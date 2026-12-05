@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:32:02 (PST)
+Last modified: 2026-12-04 16:38:37 (PST)
 
 > **NOTE:**
 >
@@ -147,6 +147,14 @@ The line before a theorem, lemma or algorithm should be a complete sentence, or 
 > > ✅ Next we prove a result about monotonicity. **Theorem.** The function $G(x)$ defined in equation (3) is increasing.
 >
 > The ❌ version breaks a sentence across the theorem and starts the theorem with a symbol. The ✅ version uses a complete sentence, and the theorem names its object.
+
+Introduce each stage or step of a sequence with a complete sentence too, when the stages are paragraphs or divs of running prose (Ezra, 2026-12-04, reviewing the bias-source definitions in lds). A fragment such as “The world the data describe.” reads as a label, so the reader cannot tell what it says about the material after it. A sentence says how the stage fits the sequence.
+
+> ❌ **The world the data describe.**
+>
+> ✅ **The first stage is the world the data describe.**
+
+A bold case label at the start of a bullet stays a label, as the rule to [put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) asks for a case analysis: a bullet list already shows that its items are parallel cases.
 
 Write the statement of a theorem so that it stands alone. A reader who jumps to the theorem should not need the assumptions in the paragraph before it, so repeat them in the statement.
 

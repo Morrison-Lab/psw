@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 16:32:02 (PST)
+Last modified: 2026-12-04 16:38:37 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -167,6 +167,7 @@ A relevant citation is one that actually supports the specific claim you are mak
 - **Citing papers that don’t address the claim**: Ensure the cited work actually discusses the point you’re making
 - **Over-generalizing from narrow studies**: Don’t cite a study with limited scope to support a broad general claim
 - **Using outdated sources**: When current knowledge has superseded older findings, cite more recent work
+- **Claiming more than the source shows**: Make the claim no stronger than what the cited work reports. A report of a prototype that was built and dropped supports “a model was built for hiring”, not “models take part in hiring”. A study of scores used before trial supports a claim about pretrial decisions, not one about sentencing. Weaken the claim to what the source shows, or find a source for the stronger claim (lds#3728, a review of the ethics chapter’s citations, 2026-12-04).
 
 To ensure relevance:
 
@@ -285,6 +286,8 @@ Leave a link out only for a reason such as one of the following:
 > > ✅ Prerequisites: [MATH 341](https://morrison-lab.github.io/swc/course/MATH-341.html) and [MATH 342](https://morrison-lab.github.io/swc/course/MATH-342.html), or instructor permission.
 >
 > A student who has not taken a listed course can see what it covers and when it is offered before deciding whether to enroll.
+
+In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.
 
 # 9 Cite Wikipedia, beside the primary source
 
