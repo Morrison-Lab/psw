@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-04 19:44:45 (PST)
+Last modified: 2026-12-05 00:47:53 (PST)
 
 > **NOTE:**
 >
@@ -738,6 +738,22 @@ The rules that follow are cases of this principle:
 
 When no rule covers a case, ask the same question: which symbol, name and form best represents the concept here? Then record the answer as a rule, with this principle as its reason.
 
+## 4.6 Writing parameters with Greek letters
+
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
+
+> **NOTE:**
+>
+> **Example 32 (The parameters of a hyperplane)**  
+>
+> > ❌ A [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+> >
+> > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
+>
+> The [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the mds definition does.
+
+The shared macros’ [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons, such as the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\noise$, a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) written with a Greek letter to match the textbooks. Follow the macro there.
+
 # 5 Writing vectors, matrices, and model formulas
 
 ## 5.1 Writing dot products
@@ -746,7 +762,7 @@ When two vectors multiply to give a number, write the product as a dot product, 
 
 > **NOTE:**
 >
-> **Example 32 (Writing a dot product)**  
+> **Example 33 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -775,7 +791,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 33 (Predictor matrix and design matrix)**  
+> **Example 34 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -793,7 +809,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 34 (Writing a matrix element)**  
+> **Example 35 (Writing a matrix element)**  
 >
 > > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 > >
@@ -807,7 +823,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 > **NOTE:**
 >
-> **Example 35 (Stating the chain rule)**  
+> **Example 36 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -825,7 +841,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 36 (Mean function and fitted prediction function)**  
+> **Example 37 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -841,7 +857,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 37 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 38 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -853,7 +869,7 @@ The same letters label the fitted coefficients and the coefficient of an [intera
 
 > **NOTE:**
 >
-> **Example 38 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
+> **Example 39 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
 >
 > > ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
 > >
@@ -867,7 +883,7 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 > **NOTE:**
 >
-> **Example 39 (Argument of the logistic function)**  
+> **Example 40 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -887,7 +903,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 40 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 41 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
@@ -925,7 +941,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 41 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 42 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -946,7 +962,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 42 (Writing several assumptions as one list)**  
+> **Example 43 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -960,7 +976,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 43 (Writing several names as one list)**  
+> **Example 44 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -974,7 +990,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 44 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 45 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -1003,7 +1019,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 45 (Stating a consequence with “by”)**  
+> **Example 46 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -1015,7 +1031,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 46 (Naming notation with “denote”)**  
+> **Example 47 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -1040,7 +1056,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 47 (Separating the function and its gradient from the stationary point)**  
+> **Example 48 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -1065,7 +1081,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 48 (Writing the gradient with its symbol)**  
+> **Example 49 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1101,7 +1117,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 49 (A characteristic with its own symbol)**  
+> **Example 50 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
