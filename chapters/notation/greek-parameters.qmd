@@ -37,6 +37,8 @@ Write it with a capital Greek letter,
 even one that looks like a Latin letter:
 the matrix of an affine map is a capital Alpha (`\mapmat`),
 which prints as a bold upright A.
+For example, a linear map sends $\vx$ to $\mapmat \vx$,
+where $\mapmat$ prints the same as $\matr{A}$.
 
 The shared macros' [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons,
 such as the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\noise$,
