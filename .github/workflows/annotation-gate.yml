@@ -56,7 +56,12 @@ jobs:
       # successful analysis. Its runs answer 403 "cannot be retried", so the
       # warning would hold the gate red until a new commit.
       # Alerts still come from the separate CodeQL check run.
+      # Tracked exception (psw#776; Ezra approved, 2026-12-04): the
+      # summary-pairing check prints a notice when a PR carries the
+      # no-rule-change label. The label is a reviewed, human-applied exemption,
+      # so the notice only reports that the exemption was used.
       allow-patterns: |
         SUBMODULES_TOKEN is empty; cloning submodules anonymously
         Timed out waiting for analysis to finish processing
+        carries the 'no-rule-change' label, so the pairing is not required
     #   levels: 'warning,failure'              # skip notices
