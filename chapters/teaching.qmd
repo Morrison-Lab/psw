@@ -576,7 +576,7 @@ both help students learn [@pashler2007, recommendations 3 and 4].
   or a definition and a result that follows from it.
   Split the example and put each half directly after its own div.
   Keep the original id on the half that matches the earlier div
-  (Ezra, 2026-11-12 and 2026-12-04).
+  (Ezra, 2026-11-12, widened 2026-12-04).
   For example, one example of the bias and the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a prediction,
   placed after the variance definition,
   leaves the bias definition with no example until after the next definition,
