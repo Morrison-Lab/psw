@@ -440,6 +440,19 @@ Open the chapter and list the dataset each section uses, rather than recalling t
 
 # Use real data and compute every number
 
+::: {#def-toy-example}
+
+# Toy example
+
+A **toy example** is an example whose data are small enough
+that a reader can check every number in it by hand.
+It is not of interest for its own sake:
+it shows how a method works,
+so that the reader can then apply the method to larger data
+[@wikipedia_toy_problem].
+
+:::
+
 - Where an example needs data, use a real dataset
   instead of invented round numbers.
   Name its original source, link to where it is published, and cite it.
