@@ -1,0 +1,34 @@
+Write each parameter with a Greek letter,
+through the shared macro that names its role
+(see the [Using shared macros](#using-shared-macros) section).
+A parameter here is a constant that picks out one member of a family:
+the coefficients of a regression model,
+the mean and variance of a distribution,
+or the normal vector and offset of a hyperplane.
+The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space).
+Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$,
+for indices and counts, such as $i$, $n$, and $p$,
+and for functions, such as $f$.
+A reader can then tell from the alphabet which symbols pick out the member
+and which ones vary within it.
+
+::: {#exm-greek-parameters}
+
+### The parameters of a hyperplane
+
+> ❌ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+>
+> ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
+
+The normal vector and the offset pick out one hyperplane,
+while $\vx$ ranges over its points.
+In the ❌ version, $\vec{w}$ and $b$ look like $\vx$,
+so the letters do not show which symbols are parameters.
+The ✅ version writes the parameters as $\vcoef$ and $\intcoef$,
+as [the hyperplane definition in mds](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane) does.
+
+:::
+
+The shared macros' [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons,
+such as the noise $\noise$, a random variable written with a Greek letter to match the textbooks.
+Follow the macro there.

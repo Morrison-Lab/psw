@@ -54,6 +54,10 @@ that make quantitative writing easier to read.
 
 {{< include notation/random-variables.qmd >}}
 
+## Writing parameters with Greek letters
+
+{{< include notation/greek-parameters.qmd >}}
+
 ## Matching names and notation
 
 {{< include notation/names-and-notation.qmd >}}
