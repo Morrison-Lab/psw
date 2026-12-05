@@ -54,10 +54,6 @@ that make quantitative writing easier to read.
 
 {{< include notation/random-variables.qmd >}}
 
-## Writing parameters with Greek letters
-
-{{< include notation/greek-parameters.qmd >}}
-
 ## Matching names and notation
 
 {{< include notation/names-and-notation.qmd >}}
@@ -97,6 +93,10 @@ that make quantitative writing easier to read.
 ## Using the notation that best represents the concept
 
 {{< include notation/best-notation-for-the-concept.qmd >}}
+
+## Writing parameters with Greek letters
+
+{{< include notation/greek-parameters.qmd >}}
 
 # Writing vectors, matrices, and model formulas
 
