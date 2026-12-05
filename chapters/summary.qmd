@@ -58,6 +58,8 @@ Follow its link for the reasons and the exceptions.
   and call each a "variable" or a "value" in the words too.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
   and keep the pairing the same everywhere.
+- [Give each quantity](notation.qmd#give-each-quantity-its-own-symbol) its own symbol:
+  never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
 - [Define a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes):
   say which attributes define the groups and how they combine.
