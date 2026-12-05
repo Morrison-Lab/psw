@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-05 00:47:53 (PST)
+Last modified: 2026-12-05 01:51:42 (PST)
 
 > **NOTE:**
 >
@@ -751,6 +751,8 @@ Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.htm
 > > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 >
 > The [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the mds definition does.
+
+A [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, such as the matrix of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map). Write it with a capital Greek letter, even one that looks like a Latin letter: the matrix of an affine map is a capital Alpha (`\mapmat`), which prints as a bold upright A. For example, a linear map sends $\vx$ to $\mapmat \vx$, where $\mapmat$ prints the same as $\matr{A}$.
 
 The shared macros’ [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons, such as the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\noise$, a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) written with a Greek letter to match the textbooks. Follow the macro there.
 

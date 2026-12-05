@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-05 00:47:53 (PST)
+Last modified: 2026-12-05 01:51:42 (PST)
 
 > **NOTE:**
 >
@@ -44,7 +44,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 
-- [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function).
+- [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function). A [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
 
 - [Use the notation that matches a quantity’s name](../chapters/notation.llms.md#matching-names-and-notation), and keep the pairing the same everywhere.
 
