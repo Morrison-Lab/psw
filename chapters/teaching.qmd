@@ -1320,6 +1320,25 @@ where it can only list two.
   keep it on one of them and link to it from the other,
   rather than defining it twice.
 
+[]{#open-each-page-with-its-prerequisites}
+Once the material spans several pages,
+open each page with a list of its prerequisites
+(Ezra, 2026-12-03, on lds#3653):
+the definitions and [results](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) on other pages that the page uses.
+A reader who arrives from a search or a link
+can then see what to review before reading on.
+
+- List the direct prerequisites,
+  each linked to the div that states it,
+  and group them by the page that holds them,
+  in the order of the site's sidebar.
+- Fold the list in a collapsed callout,
+  so a reader who knows the material can pass over it.
+- Generate the list from the cross-references the page already makes,
+  as lds does from its dependency graph,
+  rather than typing it,
+  so it stays in step with the page.
+
 # Keep sibling headings to about five
 
 Aim for at most about five sibling headings under one parent heading,
