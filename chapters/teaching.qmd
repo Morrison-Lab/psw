@@ -444,11 +444,11 @@ Open the chapter and list the dataset each section uses, rather than recalling t
 
 # Toy example
 
-A **toy example** is an example whose data are small enough
-that a reader can check every number in it by hand.
-It is not of interest for its own sake:
-it shows how a method works,
-so that the reader can then apply the method to larger data
+A **toy example** is an example
+whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough
+that a reader can check every number in it by hand,
+and that is chosen to show how a method works
+rather than for what its answer says about the world
 [@wikipedia_toy_problem].
 
 :::
