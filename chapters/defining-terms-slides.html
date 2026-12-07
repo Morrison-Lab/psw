@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-05 01:51:42 (PST)</p>
+  <p class="date">Last modified: 2026-12-07 13:44:48 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -375,15 +375,15 @@
 <li><p><strong>Provide explicit definitions:</strong> State clearly what a term means, rather than assuming readers will understand from context.</p></li>
 <li><p><strong>Be concise:</strong> Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the principle <em>Follow every definition with an example that has a figure</em>), and the HTML comments that exempt it from checks, listed in that principle. The reader never sees these comments.</p></li>
 <li><p><strong>State technical definitions and results in both prose and a display equation:</strong> Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block; together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means; the formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a parameter vector <span class="math inline">\(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}\)</span> as “the value of <span class="math inline">\(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}\)</span> that minimizes the <a href="#/def-rss">residual sum of squares</a>” <em>and</em> as</p>
-<p><span class="math display">\[\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} := \arg\min_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} \text{RSS}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}),\]</span></p>
+<p><span id="eqn-27936c1a" class="equation-anchor-auto"><span class="math display">\[\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} := \arg\min_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} \text{RSS}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}),\]</span></span></p>
 <p>not with only one of the two. Build the formula from terms already defined, rather than expanding them again: once the residual and total sums of squares are defined, write</p>
-<p><span class="math display">\[R^2 := 1 - \frac{\text{RSS}}{\text{TSS}},\]</span></p>
+<p><span id="eqn-8add0bb8" class="equation-anchor-auto"><span class="math display">\[R^2 := 1 - \frac{\text{RSS}}{\text{TSS}},\]</span></span></p>
 <p>not the two sums that RSS and TSS stand for.</p></li>
 <li><p><strong>Follow every definition with an example that has a figure:</strong> Each definition is followed by an example, and the first example after it includes a figure of its specific case unless nothing can be drawn (Ezra, 2026-12-01). A figure has to plot something specific, so a figure inside a definition either narrows the definition to one case or is a schematic that shows only the general idea. The definition stays general, and the figure goes in the example, where the specifics are. For example, the <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve">precision-recall curve</a> of a score is followed by an example that plots the curve for one score on real data, not only a table of the curve’s points. For a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> of one or two inputs, the example graphs one specific function that fits the definition, in 2D for one input, or in 3D for two inputs by the rules in the <a href="../chapters/slides-posters-figures.html#sec-3d-graphs">Three-dimensional graphs</a> section. A definition may still carry a schematic that shows the general idea, such as a tangent line touching a generic curve, but a schematic is optional and does not replace the example’s figure. When nothing can be drawn, put <code>&lt;!-- no-figure: reason --&gt;</code> in the definition, and in the definition of a function also <code>&lt;!-- no-graph: reason --&gt;</code>. This rule replaces two narrower ones: a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10), and a figured example after each definition of a geometric term (Ezra, 2026-11-22). In gha, <code>check-geometric-figures</code> flags a definition whose next example has no figure, and <code>check-function-graphs</code> flags a function definition whose next example has no graph; <code>check-geometric-figures</code> reads only <code>no-figure</code> and <code>check-function-graphs</code> only <code>no-graph</code>, so a function definition with nothing to draw needs both.</p></li>
 <li><p><strong>Open a definition with the bold <a href="#/def-term">term</a> as its subject:</strong> Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The <strong><a href="#/def-variance-expression-and-prose">variance</a></strong> of a random variable <span class="math inline">\(X\)</span> is the <a href="#/def-population">population</a> mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean,” followed by the equation <span class="math inline">\({\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>. Do not open with the expression and name the term afterward, as in “<span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span> is the variance of <span class="math inline">\(X\)</span>.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.</p></li>
 <li><p><strong>Define a statistical model by its distribution, and derive its other forms:</strong> Define a regression model by the distribution of the outcome conditional on the covariates, centered on a named mean <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a>. For example, define simple linear regression as <span class="math inline">\(Y_i \mid X_i = x_i \sim \text{N}(\mu_i, \sigma^2)\)</span>, independently, with <span class="math inline">\(\mu_i := \mu(x_i)\)</span> and <span class="math inline">\(\mu(x) := \beta_0 + \beta_x x\)</span>. Then define the deviation <span class="math inline">\(\varepsilon_i := Y_i - \mu(x_i)\)</span>, and state <span class="math inline">\(Y_i = \mu_i + \varepsilon_i\)</span> with <span class="math inline">\(\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2)\)</span> as a result proved from those definitions. Writing the model as “<span class="math inline">\(Y_i = \beta_0 + \beta_x x_i + \varepsilon_i\)</span> with Gaussian errors” makes the definition rest on a quantity that has not been defined yet, and hides that the model is a statement about the outcome’s distribution.</p></li>
 <li><p><strong>Define a new symbol by its most direct, literal meaning, and derive its other forms:</strong> Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations <span class="math inline">\(\delta_i := y_i - \mu\)</span> from the <a href="#/def-population">population</a> mean <span class="math inline">\(\mu\)</span>, define the <a href="#/def-sample-mean">sample mean</a> of the deviations as</p>
-<p><span class="math display">\[\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,\]</span></p>
+<p><span id="eqn-7c0089e1" class="equation-anchor-auto"><span class="math display">\[\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,\]</span></span></p>
 <p>then show that <span class="math inline">\(\bar{\delta} = \bar{y} - \mu\)</span>. Defining <span class="math inline">\(\bar{\delta}\)</span> as <span class="math inline">\(\bar{y} - \mu\)</span> states a result in place of the meaning, and hides that the symbol is a mean of the deviations.</p></li>
 <li><p><strong>Put only the defining equation in a definition, and state equivalences as results:</strong> A definition div displays one equation, the one that links the symbol of the defined <a href="#/def-term">term</a> to its definitional expression. It does not display a chain of equal expressions, and it does not display an equivalent form. It does not state that the defined concept is the same as, or equivalent to, another concept either. State each equality between expressions, and each equivalence between concepts, in its own result (a theorem, lemma, corollary or proposition) after the definition. For example, define the residual <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> at <span class="math inline">\(x\)</span> as <span class="math inline">\(\sigma^2\stackrel{\text{def}}{=}{{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}}\)</span>, then state <span class="math inline">\(\sigma^2= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}\)</span> as a result. A definition that also shows <span class="math inline">\(= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}\)</span> asserts a result without a statement or a proof, and the reader cannot tell which equality is the definition. The same holds for a sentence: a definition that adds “equivalently, the variance of the outcome given the covariates” states a result, so it belongs in one.</p></li>
 <li><p><strong>Say in prose whether “is” defines or asserts:</strong> In mathematics, <span class="math inline">\(\stackrel{\text{def}}{=}\)</span> marks a definition and <span class="math inline">\(=\)</span> marks a result, but the <a href="../chapters/avoid-cliches.html#def-copula">copula</a> “is” can mean either. Inside a definition div, the bold <a href="#/def-term">term</a> with “is” defines it, as <span class="math inline">\(\stackrel{\text{def}}{=}\)</span> does. Outside one, write “is defined as” when a sentence restates a definition, and link that definition. When two concepts that each have their own definition turn out to agree, write “equals” or “is the same as”, and link the result that proves it. A bare “is” between two defined concepts leaves the reader to guess whether the sentence is a definition or a claim that needs a proof.</p>
@@ -402,15 +402,15 @@
 <p>✅ The bias is the expected value of the prediction error.</p>
 </blockquote></li>
 <li><p><strong>Write a definition with an <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a> operator where one fits:</strong> When a quantity is a probability-weighted sum, or a probability-weighted integral, of a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> of a random variable, define it as the <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a> of that function, not as the sum, or the integral, written out. The expectation operator already stands for the sum when the variable is discrete and for the integral when it is continuous, so one definition covers both and need not repeat the support. For example, define the entropy of a discrete random variable <span class="math inline">\(X\)</span> with mass function <span class="math inline">\(p\)</span> as</p>
-<p><span class="math display">\[{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} \stackrel{\text{def}}{=}{\mathbb{E}\mathopen{}\left[-\log p(X)\right]\mathclose{}},\]</span></p>
+<p><span id="eqn-087915b7" class="equation-anchor-auto"><span class="math display">\[{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} \stackrel{\text{def}}{=}{\mathbb{E}\mathopen{}\left[-\log p(X)\right]\mathclose{}},\]</span></span></p>
 <p>not as <span class="math inline">\(-\sum_x p(x) \log p(x)\)</span> with a note that the sum runs over the <span class="math inline">\(x\)</span> with <span class="math inline">\(p(x) &gt; 0\)</span>. The <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a> sums over the possible values of <span class="math inline">\(X\)</span>, which are the values <span class="math inline">\(x\)</span> with <span class="math inline">\(p(x) &gt; 0\)</span>, so <span class="math inline">\(-\log p(x)\)</span> is defined at each of them. Likewise, define the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of any random variable <span class="math inline">\(X\)</span> as</p>
-<p><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} \stackrel{\text{def}}{=}{\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}},\]</span></p>
+<p><span id="eqn-0bf570a8" class="equation-anchor-auto"><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} \stackrel{\text{def}}{=}{\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}},\]</span></span></p>
 <p>not as a sum for one case and an integral for the other. The expanded sum or integral belongs in a result that follows from the definition of <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a>. Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one that defines <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a> itself.</p></li>
 <li><p><strong>Write the defining expression with the highest-level macros available:</strong> Write each quantity in the defining expression with the <a href="notation/shared-macros.qmd">semantic macro</a> of the highest-level concept that names it, such as <code>\entropyf{X}</code> for an entropy, not with the lower-level expression that the macro stands for. Among equivalent defining expressions, choose the one that makes the most important property visible. For example, define the <a href="https://morrison-lab.github.io/ids/entropy.html#def-mutual-information">mutual information</a> of discrete random variables <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> as</p>
-<p><span class="math display">\[I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} + {\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(X, Y\right)\mathclose{}},\]</span></p>
+<p><span id="eqn-f97d829c" class="equation-anchor-auto"><span class="math display">\[I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} + {\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(X, Y\right)\mathclose{}},\]</span></span></p>
 <p>which is symmetric in <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> at a glance, and not as <span class="math inline">\({\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}\)</span> or as a sum over the joint mass <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a>. The other forms are results that follow from the definition.</p></li>
 <li><p><strong>Define a probability distribution by its density or mass function:</strong> Define a named distribution directly, by its probability density <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with <span class="math inline">\(k\)</span> degrees of freedom by its pdf</p>
-<p><span class="math display">\[f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),\]</span></p>
+<p><span id="eqn-924d22b9" class="equation-anchor-auto"><span class="math display">\[f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),\]</span></span></p>
 <p>and state as a theorem that, for a positive integer <span class="math inline">\(k\)</span>, the sum of the squares of <span class="math inline">\(k\)</span> independent standard normal random variables has this distribution. The density is defined for every real <span class="math inline">\(k &gt; 0\)</span>; the theorem covers only integer <span class="math inline">\(k\)</span>. Defining the chi-square distribution as that sum turns a result into a definition, and leaves the reader without the density function <!-- check-term-links: allow --> that later calculations need.</p></li>
 <li><p><strong>Define a term directly, not as a modification of another term:</strong> State what the term is, in its own words and symbols. Do not make the reader recall a different term and then apply a list of changes to it. For example, define the expected prediction error as the population mean of the squared prediction error over training sets and new observations, rather than as “the sample mean squared error of predictions, with the average over observations replaced by an expectation”. The second wording makes the reader build a term that the definition then discards. Link a related term when it helps, and relate the two in an example or a remark after the definition.</p></li>
 <li><p><strong>Define a concept from its primary objects, and state relationships to other concepts as results:</strong> A concept has primary objects, the parts it is made of, and a definition says what the concept is in those objects. A relationship to another concept is a fact about the concept, and it belongs in a result. For example, the <a href="https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix">concentration matrix</a> of a random vector is the matrix whose diagonal entries are the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-precision">precisions</a> of its elements and whose off-diagonal entries are their coprecisions. Many sources call it the precision matrix. That it is the inverse of the covariance matrix is a theorem. Defining it as that inverse makes the reader define the covariance matrix first, and hides what its entries are. The definition div then holds the definition and nothing else:</p>
@@ -553,7 +553,7 @@
 <p>Here are examples of well-defined <a href="#/def-term">term</a>s:</p>
 <div id="def-confidence-interval" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 5 (Confidence interval)</strong></span> A <strong>confidence interval</strong> with confidence level <span class="math inline">\(1 - \alpha\)</span> for a parameter <span class="math inline">\(\theta\)</span> is an interval <span class="math inline">\([L, U]\)</span> computed from a sample that contains <span class="math inline">\(\theta\)</span> with probability <span class="math inline">\(1 - \alpha\)</span> over repeated samples:</p>
-<p><span class="math display">\[\Pr(\theta \in [L, U]) = 1 - \alpha.\]</span></p>
+<p><span id="eqn-b91a8289" class="equation-anchor-auto"><span class="math display">\[\Pr(\theta \in [L, U]) = 1 - \alpha.\]</span></span></p>
 </div>
 <div id="exm-confidence-interval" class="theorem example">
 <p><span class="theorem-title"><strong>Example 10 (A confidence interval for mean height)</strong></span> If we calculate a 95% confidence interval (<a href="#/def-confidence-interval" class="quarto-xref">Definition&nbsp;5</a>) for mean height as [165 cm, 175 cm], we are 95% confident that the true population mean height falls within this range.</p>
@@ -579,7 +579,7 @@
 <p>When a concept has special cases, write the general definition first and compactly, then one example block per special case, ordered from the most general to the most specific. Put any commentary in a remark block after them. When the special cases have their own definitions, define the general concept first from prerequisite <a href="#/def-term">term</a>s defined before it, and then define the special cases after it. Do not define the general concept by listing the special-case definitions that follow it, or move the general definition after its special cases: define the prerequisite terms first (for example, define lower and upper bounds first, then define an interval as a subset of the real numbers between two bounds, possibly including one or both bounds, and then define closed, open and half-open intervals). For example, a statistics text that defines the <a href="#/def-rss">residual sum of squares</a> would give these blocks, in this order:</p>
 <div id="def-rss" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 7 (Residual sum of squares)</strong></span> The <strong>residual sum of squares</strong> of a model fitted to data is the sum of its squared residuals:</p>
-<p><span class="math display">\[\text{RSS} = \sum_{i=1}^n r_i^2.\]</span></p>
+<p><span id="eqn-e1e93a3c" class="equation-anchor-auto"><span class="math display">\[\text{RSS} = \sum_{i=1}^n r_i^2.\]</span></span></p>
 </div>
 <div id="exm-rss-line" class="theorem example">
 <p><span class="theorem-title"><strong>Example 14 (Residual sum of squares of a straight line)</strong></span> For a straight line with <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term">intercept term</a> <span class="math inline">\(\beta_{0}\)</span> and slope <span class="math inline">\(\beta_{x}\)</span>, the <a href="../chapters/notation.html#def-fitted-value">fitted value</a> of observation <span class="math inline">\(i\)</span> is <span class="math inline">\(\beta_{0}+ \beta_{x} x_{i}\)</span>, so the <a href="#/def-rss">residual sum of squares</a> is a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> of the two coefficients:</p>
@@ -602,7 +602,7 @@
 
 <p>When a <a href="#/def-term">term</a> names a quantity with a mathematical form, the definition states the expression and then reads it aloud in a prose sentence that says the same thing. The expression makes the definition exact. The prose reading lets the reader check that they understood it. The two must match (see <a href="../chapters/mathematical-writing.html#make-the-prose-say-what-the-formula-says">Make the prose say what the formula says</a>). A term with no mathematical form, such as <a href="#/def-active-voice">active voice</a>, keeps its prose definition alone.</p>
 <div id="def-variance-expression-and-prose" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Variance, with its expression and its prose reading)</strong></span> The <strong>variance</strong> of a random variable <span class="math inline">\(X\)</span> is <span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.\]</span> In words, it is the population mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean.</p>
+<p><span class="theorem-title"><strong>Definition 8 (Variance, with its expression and its prose reading)</strong></span> The <strong>variance</strong> of a random variable <span class="math inline">\(X\)</span> is <span id="eqn-6cb1d669" class="equation-anchor-auto"><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.\]</span></span> In words, it is the population mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean.</p>
 </div>
 <div id="exm-not-expression-and-prose" class="theorem example">
 <p><span class="theorem-title"><strong>Example 17 (A definition that gives only one of the two)</strong></span> “The variance is how spread out <span class="math inline">\(X\)</span> is” gives no expression, so a reader cannot compute it. “The variance is <span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>” gives no reading, so a reader cannot check their understanding. <a href="#/def-variance-expression-and-prose" class="quarto-xref">Definition&nbsp;8</a> gives both.</p>
@@ -714,17 +714,17 @@
 
 <div id="thm-pythagoras" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (Pythagorean theorem)</strong></span> In a right triangle, the square of the hypotenuse equals the sum of squares of the other two sides:</p>
-<p><span class="math display">\[a^2 + b^2 = c^2.\]</span></p>
+<p><span id="eqn-07d8e467" class="equation-anchor-auto"><span class="math display">\[a^2 + b^2 = c^2.\]</span></span></p>
 </div>
 <div id="exm-pythagoras" class="theorem example">
 <p><span class="theorem-title"><strong>Example 21 (Pythagorean theorem example)</strong></span> For a triangle with sides 3, 4, and 5:</p>
-<p><span class="math display">\[
+<p><span id="eqn-b2f897d0" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
   3^2 + 4^2 &amp;= 9 + 16 \\
   &amp;= 25 \\
   &amp;= 5^2.
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 </div>
 <div id="def-postulate" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 9 (Postulate (axiom))</strong></span> A <strong>postulate</strong> (or <strong>axiom</strong>) is a statement accepted as true without proof, serving as a starting point for further reasoning.</p>
@@ -752,16 +752,16 @@
 </ul>
 <div id="def-sample-mean" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 10 (Sample mean)</strong></span> The <strong>sample mean</strong> of numbers <span class="math inline">\(x_1, \ldots, x_n\)</span> is their average:</p>
-<p><span class="math display">\[{\bar{x}}:= \frac{1}{n} \sum_{i=1}^n x_i.\]</span></p>
+<p><span id="eqn-339cb4a4" class="equation-anchor-auto"><span class="math display">\[{\bar{x}}:= \frac{1}{n} \sum_{i=1}^n x_i.\]</span></span></p>
 </div>
 <div id="exr-sum-deviations" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (Deviations from the mean)</strong></span> Let <span class="math inline">\({\bar{x}}\)</span> be the <a href="#/def-sample-mean">sample mean</a> of <span class="math inline">\(x_1, \ldots, x_n\)</span>. Show that</p>
-<p><span class="math display">\[
+<p><span id="eqn-97ab9d75" class="equation-anchor-auto"><span class="math display">\[
 \sum_{i=1}^n (x_i - {\bar{x}}) = 0.
-\]</span></p>
+\]</span></span></p>
 </div>
 <div id="sol-sum-deviations" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span><span class="math display">\[
+<p><span class="proof-title"><em>Solution 1</em>. </span><span id="eqn-92185c66" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 \sum_{i=1}^n (x_i - {\bar{x}})
 &amp;= \sum_{i=1}^n x_i - \sum_{i=1}^n {\bar{x}}
@@ -773,11 +773,11 @@
 &amp;= 0
 &amp;&amp; \text{(subtract)}
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 </div>
 <div id="thm-sum-deviations" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 2 (Deviations from the mean sum to zero)</strong></span> The deviations of numbers <span class="math inline">\(x_1, \ldots, x_n\)</span> from their <a href="#/def-sample-mean">sample mean</a> <span class="math inline">\({\bar{x}}\)</span> sum to zero:</p>
-<p><span class="math display">\[\sum_{i=1}^n (x_i - {\bar{x}}) = 0.\]</span></p>
+<p><span id="eqn-97ab9d75-2" class="equation-anchor-auto"><span class="math display">\[\sum_{i=1}^n (x_i - {\bar{x}}) = 0.\]</span></span></p>
 </div>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span><a href="#/exr-sum-deviations" class="quarto-xref">Exercise&nbsp;1</a> derives this result.</p>
@@ -785,7 +785,7 @@
 <div id="exm-derivation-direction" class="theorem example">
 <p><span class="theorem-title"><strong>Example 23 (Deriving an equality from the side that simplifies)</strong></span> Suppose an outcome <span class="math inline">\(Y_i\)</span> has mean <span class="math inline">\(\mu_i\)</span> and deviation <span class="math inline">\(\varepsilon_i := Y_i - \mu_i\)</span>, and a derivation needs <span class="math inline">\(Y_i = \mu_i + \varepsilon_i\)</span>.</p>
 <blockquote>
-<p>❌ <span class="math display">\[
+<p>❌ <span id="eqn-5b79fb59" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 Y_i
 &amp;= Y_i - \mu_i + \mu_i
@@ -795,8 +795,8 @@ Y_i
 &amp;= \mu_i + \varepsilon_i
 &amp;&amp; \text{(reorder the terms)}
 \end{aligned}
-\]</span></p>
-<p>✅ <span class="math display">\[
+\]</span></span></p>
+<p>✅ <span id="eqn-62253c04" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 \mu_i + \varepsilon_i
 &amp;= \mu_i + (Y_i - \mu_i)
@@ -812,36 +812,85 @@ Y_i
 &amp;= Y_i
 &amp;&amp; \text{(} a + 0 = a\text{)}
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 </blockquote>
 <p>The ❌ version’s first line adds a term the reader has no reason to expect. <!-- check-term-links: allow --> The ✅ version starts from <span class="math inline">\(\mu_i + \varepsilon_i\)</span>, which a definition expands, and every line after that rewrites or simplifies what is already there. The ✅ version is longer because it gives a line to each step that a single “cancel” justification would hide (see <a href="../chapters/notation.html#one-operation-per-step">One operation per step</a>).</p>
 </div>
 <div id="exm-one-result-per-theorem" class="theorem example">
 <p><span class="theorem-title"><strong>Example 24 (Splitting a theorem that states two results)</strong></span> &nbsp;</p>
 <blockquote>
-<p>❌ <strong>Theorem.</strong> Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: <span class="math display">\[Y_i = \mu_i + \varepsilon_i,
+<p>❌ <strong>Theorem.</strong> Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: <span id="eqn-8b2b3e71" class="equation-anchor-auto"><span class="math display">\[Y_i = \mu_i + \varepsilon_i,
 \qquad
-\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2).\]</span></p>
-<p>✅ <strong>Theorem 1.</strong> Each outcome is its mean plus its deviation: <span class="math display">\[Y_i = \mu_i + \varepsilon_i.\]</span></p>
-<p><strong>Theorem 2.</strong> Given the covariates, each deviation is Gaussian with mean 0: <span class="math display">\[\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2).\]</span></p>
+\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2).\]</span></span></p>
+<p>✅ <strong>Theorem 1.</strong> Each outcome is its mean plus its deviation: <span id="eqn-decaf7c9" class="equation-anchor-auto"><span class="math display">\[Y_i = \mu_i + \varepsilon_i.\]</span></span></p>
+<p><strong>Theorem 2.</strong> Given the covariates, each deviation is Gaussian with mean 0: <span id="eqn-cab24ada" class="equation-anchor-auto"><span class="math display">\[\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2).\]</span></span></p>
 </blockquote>
 <p>The first result is algebra from the definition of <span class="math inline">\(\varepsilon_i\)</span>; the second needs the model’s distribution. In separate blocks, each gets the proof it needs, and a later step that uses only the first can cite only the first.</p>
 </div>
 
 
 <script>
-const defaultAnchorIconFallback = "#";
+function getQuartoHeadingAnchorIcon() {
+  const afterBodyScript = document.getElementById("quarto-html-after-body");
+  if (!afterBodyScript) {
+    return null;
+  }
+
+  const match = afterBodyScript.textContent.match(/const icon = ["']([^"']+)["']/);
+  return match ? match[1] : null;
+}
+
+// Quarto chain-link glyph from Bootstrap Icons.
+const chainLinkIconFallback = "\ue9cb";
+const headingAnchorIcon = getQuartoHeadingAnchorIcon();
+const defaultAnchorIconFallback =
+  headingAnchorIcon && headingAnchorIcon !== "#" ? headingAnchorIcon : chainLinkIconFallback;
 
 function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
+  // Prefer Quarto heading anchors first so the visible chain-link icon is reused.
+  const defaultAnchor =
+    document.querySelector(".anchored > a.anchorjs-link") ||
+    document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
   if (!defaultAnchor) {
     return null;
   }
 
   return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
+    // Detect icon value from the template anchor's attribute or text.
+    icon: defaultAnchor.getAttribute("data-anchorjs-icon") || defaultAnchor.textContent.trim(),
+    hasDataIcon: defaultAnchor.hasAttribute("data-anchorjs-icon"),
     style: defaultAnchor.getAttribute("style")
   };
+}
+
+function normalizeAnchorIcon(icon) {
+  if (!icon || icon === "#") {
+    return defaultAnchorIconFallback;
+  }
+
+  return icon;
+}
+
+function createChainLinkSvgIcon() {
+  const svgNs = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(svgNs, "svg");
+  svg.setAttribute("viewBox", "0 0 16 16");
+  svg.setAttribute("fill", "currentColor");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("focusable", "false");
+  svg.setAttribute("class", "equation-anchor-icon");
+
+  [
+    "M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-2H11a4 4 0 0 1-4 3H4a4 4 0 0 1 0-8h2.354z",
+    "M9.646 10.5H12a3 3 0 1 0 0-6H9a3 3 0 0 0-2.83 2H5a4 4 0 0 1 4-3h3a4 4 0 0 1 0 8H9.646z",
+    "M5.5 8a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1H6a.5.5 0 0 1-.5-.5"
+  ].forEach(function (pathData) {
+    const path = document.createElementNS(svgNs, "path");
+    path.setAttribute("d", pathData);
+    svg.appendChild(path);
+  });
+
+  return svg;
 }
 
 function alignEquationAnchorWithDefault(anchor, template) {
@@ -850,12 +899,19 @@ function alignEquationAnchorWithDefault(anchor, template) {
   }
 
   anchor.classList.remove("external");
+  anchor.classList.add("no-external");
 
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
+  const normalizedIcon = normalizeAnchorIcon(template && template.icon);
+  if (normalizedIcon === chainLinkIconFallback) {
+    anchor.removeAttribute("data-anchorjs-icon");
     anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
+    anchor.appendChild(createChainLinkSvgIcon());
+  } else if (template && template.hasDataIcon) {
+    anchor.setAttribute("data-anchorjs-icon", normalizedIcon);
+    anchor.textContent = normalizedIcon;
+  } else {
+    anchor.removeAttribute("data-anchorjs-icon");
+    anchor.textContent = normalizedIcon;
   }
 
   if (template && template.style) {
@@ -872,35 +928,180 @@ function alignEquationAnchorsWithDefault() {
   });
 }
 
+function markCollapseTogglesExpanded(collapseEl) {
+  const toggleTargets = [];
+  if (collapseEl.id) {
+    toggleTargets.push("#" + collapseEl.id);
+  }
+
+  const genericCollapseClasses = new Set(["collapse", "show", "collapsing", "callout-collapse", "navbar-collapse"]);
+  collapseEl.classList.forEach(function (className) {
+    if (!genericCollapseClasses.has(className)) {
+      toggleTargets.push("." + className);
+    }
+  });
+
+  document.querySelectorAll("[data-bs-target], [href]").forEach(function (toggle) {
+    if (
+      toggleTargets.includes(toggle.getAttribute("data-bs-target")) ||
+      toggleTargets.includes(toggle.getAttribute("href"))
+    ) {
+      toggle.classList.remove("collapsed");
+      toggle.setAttribute("aria-expanded", "true");
+    }
+  });
+}
+
+function expandCollapsedAncestors(target) {
+  if (!target) {
+    return;
+  }
+
+  const collapsedAncestors = [];
+  let current = target.parentElement;
+  while (current) {
+    if (current.classList && current.classList.contains("collapse") && !current.classList.contains("show")) {
+      collapsedAncestors.unshift(current);
+    }
+    current = current.parentElement;
+  }
+
+  collapsedAncestors.forEach(function (collapseEl) {
+    if (window.bootstrap && window.bootstrap.Collapse) {
+      window.bootstrap.Collapse.getOrCreateInstance(collapseEl, { toggle: false }).show();
+    } else {
+      collapseEl.classList.add("show");
+      collapseEl.style.height = "";
+    }
+
+    markCollapseTogglesExpanded(collapseEl);
+  });
+}
+
+// Version 1.0.0 numbered unlabeled equations `eq-anchor-1`, `eq-anchor-2`, ...
+// in page order. A link saved from then still lands on the Nth unlabeled
+// equation, which is the one it named if no equation was added above it.
+function legacyCounterTarget(id) {
+  const match = id.match(/^eq-anchor-(\d+)$/);
+  if (!match) {
+    return null;
+  }
+
+  const autoTargets = document.querySelectorAll(".equation-anchor-auto[id]");
+  return autoTargets[Number(match[1]) - 1] || null;
+}
+
+function revealEquationHashTarget() {
+  if (!window.location.hash) {
+    return;
+  }
+
+  const rawId = window.location.hash.slice(1);
+  let id = rawId;
+  try {
+    id = decodeURIComponent(rawId);
+  } catch (error) {
+    // A malformed percent-escape: look the hash up as written.
+  }
+  if (!id) {
+    return;
+  }
+
+  const target = document.getElementById(id) || legacyCounterTarget(id);
+  if (!target) {
+    return;
+  }
+
+  expandCollapsedAncestors(target);
+
+  window.setTimeout(function () {
+    target.scrollIntoView({ block: "center" });
+  }, 400);
+}
+
+function ensureEquationAnchorStyles() {
+  if (document.getElementById("equation-anchor-styles")) {
+    return;
+  }
+
+  const style = document.createElement("style");
+  style.id = "equation-anchor-styles";
+  style.textContent = `
+    .equation-anchor-target {
+      --equation-anchor-offset: 1.2rem;
+      position: relative;
+      display: block;
+    }
+    .equation-anchor {
+      position: absolute;
+      left: calc(-1 * var(--equation-anchor-offset));
+      top: 50%;
+      transform: translateY(-50%);
+      text-decoration: none;
+      opacity: 0.7;
+      font-size: 0.9em;
+    }
+    .equation-anchor:hover {
+      opacity: 1;
+    }
+    .equation-anchor-icon {
+      width: 0.9em;
+      height: 0.9em;
+      vertical-align: -0.125em;
+    }
+  `;
+  document.head.appendChild(style);
+}
+
 document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
+  ensureEquationAnchorStyles();
+
+  let counter = 0;
+
+  document.querySelectorAll(".math.display").forEach(function (mathEl) {
+    // For labeled equations, Quarto wraps the math display span in an eq-* span.
+    // For unlabeled equations, the Lua filter wraps it in a span whose id is
+    // a hash of the equation's TeX, so the id survives reordering.
+    // Only output this filter did not process falls back to the parent element.
+    const labeledContainer =
+      mathEl.closest("[id^='eq-']") || mathEl.closest(".equation-anchor-auto[id]");
+    const target = labeledContainer || mathEl.parentElement;
+
+    if (!target) {
       return;
     }
 
-    if (!equation.querySelector(".math.display")) {
+    // Skip if already processed.
+    if (target.querySelector(".equation-anchor")) {
       return;
     }
 
-    const id = equation.getAttribute("id");
+    // Use the labeled container's id, or assign an auto-generated id.
+    let id = labeledContainer ? labeledContainer.id : target.id;
     if (!id) {
-      return;
+      counter++;
+      id = "eq-anchor-" + counter;
+      target.id = id;
     }
 
-    equation.classList.add("equation-anchor-target");
+    target.classList.add("equation-anchor-target");
 
     const anchor = document.createElement("a");
     anchor.className = "equation-anchor anchorjs-link";
     anchor.href = "#" + id;
     anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
+    target.appendChild(anchor);
   });
 
   alignEquationAnchorsWithDefault();
+  revealEquationHashTarget();
 });
 
-window.addEventListener("load", alignEquationAnchorsWithDefault);
+window.addEventListener("load", function () {
+  alignEquationAnchorsWithDefault();
+  revealEquationHashTarget();
+});
+window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <script>
