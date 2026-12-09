@@ -884,8 +884,10 @@ Follow these principles when introducing new [term](#def-term)s:
   A reviewer of a new definition or result asks the same question,
   and flags a duplicate even when its name differs.
   The [`check-duplicate-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-duplicate-definitions) check fails a pull request
-  that adds a definition or result whose id or name the same site or an earlier one already holds;
-  it compares names only, so a duplicate under another name is the reviewer's to catch.
+  that adds a definition or result
+  whose id or name the same site or an earlier one already holds;
+  it compares names only,
+  so a duplicate under another name is the reviewer's to catch.
   The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
 
   > ❌ A *function* assigns one output to each input.
