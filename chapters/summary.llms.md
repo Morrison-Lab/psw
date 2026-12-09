@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 09:17:03 (PST)
+Last modified: 2026-12-09 09:41:51 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
+
+- [Link an earlier site’s definition instead of defining a concept again](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), search the same site and earlier sites for it, by name and by meaning.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 

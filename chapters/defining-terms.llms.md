@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 09:17:03 (PST)
+Last modified: 2026-12-09 09:41:51 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -220,7 +220,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Tell synonyms from equivalent concepts:** Only true synonyms share a div title as aliases: names for one concept, which has one definition. Two concepts that happen to be equivalent are different concepts, however often they coincide. Give each its own definition, an example after each, and a theorem showing that they agree (see *Put only the defining equation in a definition, and state equivalences as results* above). A test: if each name has its own natural definition, they are two concepts. For example, a loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) defined as the negative log of the predicted probability of the observed class and a loss function defined as the [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy) between two distributions each have a natural definition, so give each its own div and state that they agree as a theorem, instead of titling one div with both names.
 
-- **Link an earlier site’s definition instead of defining a concept again:** The lab’s notes sites form a prerequisite sequence, so before defining a [term](#def-term), search the sites earlier in the sequence for it. When one defines it, link that definition, and define the term locally only to name a difference. Two definitions of one term on two sites drift apart in notation and scope, and a reader who meets both cannot tell which one the notes mean. The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
+- **Link an earlier site’s definition instead of defining a concept again:** The lab’s notes sites form a prerequisite sequence, so before you define a [term](#def-term) or state a result, search for it on the same site and on each site earlier in the sequence. When one defines it, link that definition, and define the term locally only to name a difference. Two definitions of one term on two sites drift apart in notation and scope, and a reader who meets both cannot tell which one the notes mean. Search by meaning as well as by name: the same concept under another name, such as “training set” and “training data”, is a duplicate too. A reviewer of a new definition or result asks the same question, and flags a duplicate even when its name differs. The [`check-duplicate-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-duplicate-definitions) check fails a pull request that adds a definition or result whose id or name the same site or an earlier one already holds; it compares names only, so a duplicate under another name is the reviewer’s to catch. The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
 
   > ❌ A *function* assigns one output to each input. The mean of a regression model is a function of the predictors.
   >
