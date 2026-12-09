@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 06:18:14 (PST)
+Last modified: 2026-12-09 08:38:45 (PST)
 
 > **NOTE:**
 >
@@ -90,7 +90,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Keep a road map in step with the document](../chapters/paper-organization.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
-- [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings).
+- [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
