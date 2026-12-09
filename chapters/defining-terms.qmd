@@ -871,12 +871,23 @@ Follow these principles when introducing new [term](#def-term)s:
   instead of titling one div with both names.
 
 - **Link an earlier site's definition instead of defining a concept again:**
+  []{#link-an-earlier-sites-definition}
   The lab's notes sites form a prerequisite sequence,
-  so before defining a [term](#def-term), search the sites earlier in the sequence for it.
+  so before you define a [term](#def-term) or state a result,
+  search for it on the same site and on each site earlier in the sequence.
   When one defines it, link that definition,
   and define the term locally only to name a difference.
   Two definitions of one term on two sites drift apart in notation and scope,
   and a reader who meets both cannot tell which one the notes mean.
+  Search by meaning as well as by name:
+  the same concept under another name, such as "training set" and "training data", is a duplicate too.
+  A reviewer of a new definition or result asks the same question,
+  and flags a duplicate even when its name differs.
+  The [`check-duplicate-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-duplicate-definitions) check fails a pull request
+  that adds a definition or result
+  whose id or name the same site or an earlier one already holds;
+  it compares names only,
+  so a duplicate under another name is the reviewer's to catch.
   The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
 
   > ❌ A *function* assigns one output to each input.
