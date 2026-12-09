@@ -31,7 +31,7 @@ Follow its link for the reasons and the exceptions.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
 - [Link an earlier site's definition instead of defining a concept again](defining-terms.qmd#link-an-earlier-sites-definition):
-  before adding a definition or result, search the same site and earlier sites for it, by name and by meaning.
+  before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), search the same site and earlier sites for it, by name and by meaning.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
