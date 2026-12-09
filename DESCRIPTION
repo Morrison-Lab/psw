@@ -18,9 +18,11 @@ Depends:
 Imports:
     tibble
 Suggests:
+    downlit,
     knitr,
     rmarkdown,
     spelling,
     usethis,
-    devtools
+    devtools,
+    xml2
 VignetteBuilder: knitr
