@@ -27,8 +27,6 @@ jobs:
         any::knitr
         any::rmarkdown
         any::tibble
-        any::downlit
-        any::xml2
       tinytex: true
       # One bare `quarto render` of every declared format, as before.
       formats: ''
