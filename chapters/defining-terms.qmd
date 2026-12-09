@@ -912,8 +912,6 @@ Follow these principles when introducing new [term](#def-term)s:
   > "orthonormal matrix" would describe the columns,
   > but "orthogonal" describes the map, which preserves lengths and angles.
 
-  For example, the mds page on least squares explains the name "normal equations" in a remark after their definition,
-  and lds explains in a remark that discriminant analysis, despite its name, is a generative method.
   No pattern check can tell a misleading name from an accurate one,
   so a reviewer enforces this rule (see the [Name a quantity for what it is](word-choice.qmd#name-a-quantity-for-what-it-is) section).
 
