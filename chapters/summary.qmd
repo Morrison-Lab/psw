@@ -33,6 +33,8 @@ Follow its link for the reasons and the exceptions.
 - [Link an earlier site's definition instead of defining a concept again](defining-terms.qmd#link-an-earlier-sites-definition):
   before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result),
   search the same site and earlier sites for it, by name and by meaning.
+- [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
+  in the definition div or in a remark right after it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
@@ -126,7 +128,10 @@ Follow its link for the reasons and the exceptions.
   to fit the design of the study.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)
   in figures and tables.
-- [Use descriptive subsection headings](paper-organization.qmd#subsection-headings).
+- [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
+  write a verb phrase or a statement of the result.
+  Never write a question or a bare prepositional phrase,
+  in a heading or in a div title.
 - [Keep heading levels in order](paper-organization.qmd#heading-levels):
   skip no level, and give each level at least two headings.
 - [Avoid forward references](paper-organization.qmd#avoid-forward-references):
