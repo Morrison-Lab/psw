@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 08:48:50 (PST)
+Last modified: 2026-12-09 09:17:03 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
+
+- [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
 - [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
 
