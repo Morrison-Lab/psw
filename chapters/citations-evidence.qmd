@@ -470,7 +470,7 @@ Choose one of two targets for it (Ezra, 2026-12-09):
 - an external reference,
   when the topic lies outside what your notes teach:
   the official documentation for a phrase that names a specific API, command, or language feature,
-  such as Java's [`Arrays.binarySearch`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html),
+  such as Java's [`Arrays.binarySearch`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html#binarySearch(int%5B%5D,int)),
   the [`du` command](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html),
   or a [Python keyword](https://docs.python.org/3/reference/lexical_analysis.html#keywords),
   and the [Wikipedia](https://www.wikipedia.org/) article for a general concept;
