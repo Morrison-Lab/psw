@@ -123,7 +123,10 @@ Follow its link for the reasons and the exceptions.
   to fit the design of the study.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)
   in figures and tables.
-- [Use descriptive subsection headings](paper-organization.qmd#subsection-headings).
+- [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
+  write a verb phrase or a statement of the result.
+  Never write a question or a bare prepositional phrase,
+  in a heading or in a div title.
 - [Keep heading levels in order](paper-organization.qmd#heading-levels):
   skip no level, and give each level at least two headings.
 - [Avoid forward references](paper-organization.qmd#avoid-forward-references):
