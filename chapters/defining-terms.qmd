@@ -873,7 +873,8 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Link an earlier site's definition instead of defining a concept again:**
   []{#link-an-earlier-sites-definition}
   The lab's notes sites form a prerequisite sequence,
-  so before defining a [term](#def-term) or stating a result, search the same site and the sites earlier in the sequence for it.
+  so before you define a [term](#def-term) or state a result,
+  search for it on the same site and on each site earlier in the sequence.
   When one defines it, link that definition,
   and define the term locally only to name a difference.
   Two definitions of one term on two sites drift apart in notation and scope,
