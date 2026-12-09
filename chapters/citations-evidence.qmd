@@ -468,9 +468,12 @@ A phrase whose topic none of your own notes covers still gets a link.
 Choose one of two targets for it (Ezra, 2026-12-09):
 
 - an external reference,
-  such as the concept's [Wikipedia](https://www.wikipedia.org/) article
-  or a tool's official documentation,
-  when the topic lies outside what your notes teach;
+  when the topic lies outside what your notes teach:
+  the official documentation for a phrase that names a specific API, command, or language feature,
+  such as Java's [`Arrays.binarySearch`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html),
+  the [`du` command](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html),
+  or a [Python keyword](https://docs.python.org/3/reference/lexical_analysis.html#keywords),
+  and the [Wikipedia](https://www.wikipedia.org/) article for a general concept;
 - a new page or new notes site of your own,
   when your notes will keep needing the topic,
   for example because a course you teach covers it
