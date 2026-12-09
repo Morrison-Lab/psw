@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 09:41:51 (PST)
+Last modified: 2026-12-09 15:50:19 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -289,6 +289,23 @@ Leave a link out only for a reason such as one of the following:
 
 In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.
 
+A phrase whose topic none of your own notes covers still gets a link. “There is no page of ours to link to” is not a reason to leave it out. Choose one of two targets for it (Ezra, 2026-12-09):
+
+- an external reference, such as the concept’s [Wikipedia](https://www.wikipedia.org/) article or a tool’s official documentation, when the topic lies outside what your notes teach;
+- a new page or new notes site of your own, when your notes will keep needing the topic, for example because a course you teach covers it or because several pages already mention it.
+
+Leaving the phrase without a link is not a third choice. When you start a new page for the topic, link the phrase to that page in the same change.
+
+> **NOTE:**
+>
+> **Example 8 (Linking a term that no notes site covers)**  
+>
+> > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
+> >
+> > ✅ Every Ubuntu download mirror publishes a file listing the [SHA-256 hash](https://en.wikipedia.org/wiki/SHA-2) of each installer file.
+>
+> The sentence comes from an exercise in discrete-math notes, whose topics do not include cryptography. A new notes page on hashing would serve only this one sentence, so the Wikipedia article is the better target.
+
 # 9 Cite Wikipedia, beside the primary source
 
 Wikipedia is free to every reader, and its articles on definitions, theorems and methods are usually reliable enough to orient a newcomer. So cite the Wikipedia article for each definition, theorem or named method whenever one exists: the citation gives readers a second, free presentation without leaving them to search for it.
@@ -302,7 +319,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 8 (Citing a definition’s Wikipedia article)**  
+> **Example 9 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -318,7 +335,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 9 (Linking the defined term to its Wikipedia article)**  
+> **Example 10 (Linking the defined term to its Wikipedia article)**  
 >
 > > ❌ `A graph [@wikipedia_graph_theory] is a set of vertices joined by edges.`
 > >
@@ -328,7 +345,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 10 (Linking the claim instead of pointing to it)**  
+> **Example 11 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -346,7 +363,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 11 (Citing the figure that a layout follows)**  
+> **Example 12 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -360,7 +377,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 12 (Placing a citation after a definition)**  
+> **Example 13 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -374,7 +391,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 13 (Citing one source once in a definition)**  
+> **Example 14 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
 > >
@@ -450,7 +467,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 14 (Crediting Chebyshev’s inequality)**  
+> **Example 15 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -536,7 +553,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 15 (Naming the author who uses a word)**  
+> **Example 16 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -561,7 +578,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 16 (Dating a claim about a package)**  
+> **Example 17 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
