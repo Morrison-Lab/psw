@@ -462,6 +462,40 @@ each linked to its catalog page
 (Ezra, 2026-12-04, on mds#967).
 A student who wants more of a topic then sees where to take it next.
 
+[]{#link-out-of-scope-phrases}
+A phrase whose topic none of your own notes covers still gets a link.
+"There is no page of ours to link to" is not a reason to leave it out.
+Choose one of two targets for it (Ezra, 2026-12-09):
+
+- an external reference,
+  such as the concept's [Wikipedia](https://www.wikipedia.org/) article
+  or a tool's official documentation,
+  when the topic lies outside what your notes teach;
+- a new page or new notes site of your own,
+  when your notes will keep needing the topic,
+  for example because a course you teach covers it
+  or because several pages already mention it.
+
+Leaving the phrase without a link is not a third choice.
+When you start a new page for the topic,
+link the phrase to that page in the same change.
+
+::: {#exm-link-out-of-scope}
+
+# Linking a term that no notes site covers
+
+> ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
+>
+> ✅ Every Ubuntu download mirror publishes a file listing the
+> [SHA-256 hash](https://en.wikipedia.org/wiki/SHA-2) of each installer file.
+
+The sentence comes from an exercise in discrete-math notes,
+whose topics do not include cryptography.
+A new notes page on hashing would serve only this one sentence,
+so the Wikipedia article is the better target.
+
+:::
+
 # Cite Wikipedia, beside the primary source {#cite-wikipedia-beside-the-primary-source}
 
 Wikipedia is free to every reader,
