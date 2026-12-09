@@ -30,6 +30,8 @@ Follow its link for the reasons and the exceptions.
   including each quantity in a chain of "of" phrases.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
+- [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
+  in the definition div or in a remark right after it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.

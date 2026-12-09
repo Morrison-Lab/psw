@@ -896,9 +896,24 @@ Follow these principles when introducing new [term](#def-term)s:
   Keep a name the reader will meet in other sources,
   such as linear regression, linear decay or linear approximation,
   because renaming it cuts the reader off from that literature.
-  Clarify it once, in parentheses, at its definition or its first use on a page,
+  Clarify it once, in parentheses, at its first use on a page,
   as in "linear (strictly, affine) decay",
   and use the established name unqualified after that.
+  Where the term is defined, explain the misnomer there:
+  in the definition div itself, or in a remark div immediately after the definition
+  (after its example, when a rule puts the example right after the definition).
+  Say what the term actually means and why the name suggests something else.
+  A parenthetical at a later first use on another page can then point back to that explanation.
+
+  > ❌ An *orthogonal matrix* has orthonormal columns, with no word on the name.
+  >
+  > ✅ An *orthogonal matrix* has orthonormal columns.
+  > The name is a misnomer:
+  > "orthonormal matrix" would describe the columns,
+  > but "orthogonal" describes the map, which preserves lengths and angles.
+
+  No pattern check can tell a misleading name from an accurate one,
+  so a reviewer enforces this rule (see the [Name a quantity for what it is](word-choice.qmd#name-a-quantity-for-what-it-is) section).
 
 - **Distinguish estimands from estimators:**
   An *estimand* is the quantity a study is after,
