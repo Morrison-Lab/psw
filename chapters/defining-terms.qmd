@@ -915,7 +915,7 @@ Follow these principles when introducing new [term](#def-term)s:
   For example, the mds page on least squares explains the name "normal equations" in a remark after their definition,
   and lds explains in a remark that discriminant analysis, despite its name, is a generative method.
   No pattern check can tell a misleading name from an accurate one,
-  so a reviewer enforces this rule (see [Name a quantity for what it is](word-choice.qmd#name-a-quantity-for-what-it-is)).
+  so a reviewer enforces this rule (see the [Name a quantity for what it is](word-choice.qmd#name-a-quantity-for-what-it-is) section).
 
 - **Distinguish estimands from estimators:**
   An *estimand* is the quantity a study is after,
