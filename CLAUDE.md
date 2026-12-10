@@ -102,8 +102,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
   (psw#726, psw#727, and psw#729 each cost a push, 2026-12-01).
   Run the siblings check before the first push:
   `CHS_BASE_REF=origin/main CHS_PATHS_IGNORE='_extensions/**,**/outtakes/**,latex-macros/**' python3 ../gha/check-heading-siblings/check-heading-siblings.py`.
-- **New chapters**: add the page under `chapters/` and link it in the navbar in
-  `_quarto-website.yml`.
+- **New chapters**: add the page under `chapters/`, link it under its group in the sidebar in
+  `_quarto-website.yml`, and add it to the same group in the "How the book is organized" list in
+  `chapters/intro.qmd`.
 - **Spell check**: add words to `inst/WORDLIST` rather than disabling the
   check (`.github/workflows/check-spelling.yaml`).
   The spell check does not know acronyms or tool names.

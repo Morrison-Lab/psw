@@ -101,26 +101,27 @@ and uses the maxims to explain why each rule exists.
 
 # How the book is organized
 
-The chapters fall into six groups:
+The sidebar lists this Introduction and the Summary under "Overview",
+and the other chapters in four groups:
 
 - Terms, notation, and evidence: <!-- check-term-links: allow -->
   - [Defining terms clearly](defining-terms.qmd)
   - [Mathematical notation](notation.qmd)
+  - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
-- Papers:
-  - [Paper organization](paper-organization.qmd)
-  - [Preparing a manuscript for submission](manuscript-submission.qmd)
 - Words and sentences:
   - [Word choice](word-choice.qmd)
   - [Avoiding clichés](avoid-cliches.qmd)
   - [Writing for every reader](inclusive-writing.qmd)
   - [Grammar](grammar.qmd)
   - [Conciseness](conciseness.qmd)
-- Teaching:
+- Papers and presentations:
+  - [Paper organization](paper-organization.qmd)
+  - [Preparing a manuscript for submission](manuscript-submission.qmd)
+  - [Slides, posters, and figures](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+- Other kinds of writing:
   - [Writing for teaching](teaching.qmd)
-- Software:
   - [Writing for code review and software](software-text.qmd)
-- Thinking:
   - [Writing to clarify your thinking](writing-to-think.qmd)
 
 The [Summary](summary.qmd) lists the book's main rules
