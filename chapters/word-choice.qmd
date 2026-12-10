@@ -610,6 +610,25 @@ Keep the word when it carries meaning.
 "Just before the loop ends" states a position in time,
 and deleting "just" changes it.
 
+[]{#write-about-people-in-a-formal-register}
+Write about people in a formal [register](avoid-cliches.qmd#def-register),
+as in a syllabus's welcome statement or a course policy.
+"Whatever" in "whatever your background" reads as a shrug,
+as if the writer did not mind who the reader is.
+Keep "whatever" where it quantifies over values,
+as in "whatever input the function receives, it returns a list".
+
+A list of the reader's traits,
+such as race, gender, background, or personality,
+earns its place only when the text after it uses them,
+for example by naming a resource or a policy for one of them.
+Otherwise the list says nothing a reader can act on;
+cut it:
+
+> ❌ I want every one of you to succeed, whatever your race, gender, background, or personality.
+>
+> ✅ I want every one of you to succeed.
+
 # Give a date or a version instead of a time-relative word
 
 Do not write "now", "new" or "currently" for a state that will change.
