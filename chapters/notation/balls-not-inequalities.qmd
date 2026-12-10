@@ -5,7 +5,7 @@ read "$\vx$ is in the ball of radius $\tolin$ around $\vx^*$".
 Do not write it as an inequality on the distance between the two points.
 
 Ezra Morrison asked for the rule on 2026-11-20,
-after rewriting the [local maximizer](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-local-maximizer) definition in mds:
+after rewriting the [local maximizer](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-local-maximizer) definition in vcods:
 
 > should we add a psw principle for writing this type of relationship using balls rather than inequalities?
 

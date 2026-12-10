@@ -16,9 +16,9 @@ and which ones vary within it.
 
 ### The parameters of a hyperplane
 
-<!-- no-figure: the example compares two ways of writing one definition; the mds hyperplane example it links draws the hyperplane -->
+<!-- no-figure: the example compares two ways of writing one definition; the lads hyperplane example it links draws the hyperplane -->
 
-> ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR -->
+> ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 >
 > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 
@@ -27,12 +27,12 @@ while $\vx$ ranges over its points. <!-- check-term-links: allow: "ranges" is th
 In the ❌ version, $\vec{w}$ and $b$ look like $\vx$,
 so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter).
 The ✅ version writes the parameters as $\vcoef$ and $\intcoef$,
-as the mds definition does.
+as the lads definition does.
 
 :::
 
-A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR -->
-such as the matrix of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map). <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR -->
+A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too,
+such as the matrix of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map).
 Write it with a capital Greek letter,
 even one that looks like a Latin letter:
 the matrix of an affine map is a capital Alpha (`\mapmat`),
