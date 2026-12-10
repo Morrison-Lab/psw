@@ -222,9 +222,11 @@ Follow these principles when introducing new [term](#def-term)s:
   State each other definition as a result (a theorem, lemma, corollary, or proposition) after the definition,
   with its proof or a citation of one.
   For example, *[congruent](https://en.wiktionary.org/wiki/congruent)* comes from the Latin *congruere*, "to agree",
-  so define integers $a$ and $b$ to be [congruent modulo $n$](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-congruence)
+  so define integers $a$ and $b$ to be congruent modulo $n$
   when they leave the same remainder on division by $n$,
-  and state as a theorem that this holds exactly when $n \divides (a - b)$.
+  and state as a theorem that the congruence holds exactly when $n \divides (a - b)$.
+  As of 2026-12-09, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) by divisibility,
+  and a follow-up there moves it to the remainder form under this rule.
   The divisibility form is shorter and is easier to use in proofs,
   but it does not say in what way $a$ and $b$ agree.
   The name then tells the reader what the definition says,
