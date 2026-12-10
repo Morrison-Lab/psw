@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:49:10 (PST)
+Last modified: 2026-12-10 05:20:19 (PST)
 
 > **NOTE:**
 >
@@ -224,7 +224,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 6 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/mds/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+> **Example 6 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
 
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.

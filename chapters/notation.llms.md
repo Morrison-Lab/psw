@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:49:10 (PST)
+Last modified: 2026-12-10 05:20:19 (PST)
 
 > **NOTE:**
 >
@@ -56,9 +56,9 @@ Finally, a chain that compares three *different* quantities — for example $\ha
 
 ## 1.3 Writing a neighborhood as a ball, not an inequality
 
-When a condition says that one point lies near another, write it as membership in a [ball](https://morrison-lab.github.io/mds/vector-calculus.html#def-ball): $\vx \in \ball{\vx^*}{\tolin}$, read “$\vx$ is in the ball of radius $\tolin$ around $\vx^*$”. Do not write it as an inequality on the distance between the two points.
+When a condition says that one point lies near another, write it as membership in a [ball](https://morrison-lab.github.io/vcods/vector-calculus-hessian.html#def-ball): $\vx \in \ball{\vx^*}{\tolin}$, read “$\vx$ is in the ball of radius $\tolin$ around $\vx^*$”. Do not write it as an inequality on the distance between the two points.
 
-Ezra Morrison asked for the rule on 2026-11-20, after rewriting the [local maximizer](https://morrison-lab.github.io/mds/optimization-critical-points.html#def-local-maximizer) definition in mds:
+Ezra Morrison asked for the rule on 2026-11-20, after rewriting the [local maximizer](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-local-maximizer) definition in vcods:
 
 > should we add a psw principle for writing this type of relationship using balls rather than inequalities?
 
@@ -80,8 +80,8 @@ Ball notation is easier to read for three reasons:
 
 Keep the inequality when the distance itself is the point, as in these cases:
 
-- the [definition of the ball](https://morrison-lab.github.io/mds/vector-calculus.html#def-ball);
-- the [triangle inequality](https://morrison-lab.github.io/mds/linear-algebra-inner-products.html#thm-triangle-inequality);
+- the [definition of the ball](https://morrison-lab.github.io/vcods/vector-calculus-hessian.html#def-ball);
+- the [triangle inequality](https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#thm-triangle-inequality);
 - a bound on how far an estimate lies from its target;
 - a stopping rule for an algorithm.
 
@@ -706,7 +706,7 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 
 > **NOTE:**
 >
-> **Example 31 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+> **Example 31 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
@@ -740,19 +740,19 @@ When no rule covers a case, ask the same question: which symbol, name and form b
 
 ## 4.6 Writing parameters with Greek letters
 
-Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
 
 > **NOTE:**
 >
 > **Example 32 (The parameters of a hyperplane)**  
 >
-> > ❌ A [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+> > ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 > >
 > > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 >
-> The [normal vector](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the mds definition does.
+> The [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the lads definition does.
 
-A [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, such as the matrix of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map). Write it with a capital Greek letter, even one that looks like a Latin letter: the matrix of an affine map is a capital Alpha (`\mapmat`), which prints as a bold upright A. For example, a linear map sends $\vx$ to $\mapmat \vx$, where $\mapmat$ prints the same as $\matr{A}$.
+A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, such as the matrix of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map). Write it with a capital Greek letter, even one that looks like a Latin letter: the matrix of an affine map is a capital Alpha (`\mapmat`), which prints as a bold upright A. For example, a linear map sends $\vx$ to $\mapmat \vx$, where $\mapmat$ prints the same as $\matr{A}$.
 
 The shared macros’ [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) record the few exceptions and their reasons, such as the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\noise$, a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) written with a Greek letter to match the textbooks. Follow the macro there.
 

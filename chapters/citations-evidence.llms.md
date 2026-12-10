@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:49:10 (PST)
+Last modified: 2026-12-10 05:20:19 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -77,7 +77,7 @@ The same holds for every mathematical or statistical claim that the page does no
 >
 > > ❌ Source: `Newton's method needs no step size, and it reaches the minimizer of a quadratic cost in one step.`
 > >
-> > ✅ Source: `Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/mds/optimization-newton.html#thm-newton-quadratic).`
+> > ✅ Source: `Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/vcods/optimization-newton.html#thm-newton-quadratic).`
 >
 > The machine learning notes’ [gradient descent page](https://morrison-lab.github.io/lds/chapters/gradient-descent.html) stated the ❌ claim in a remark and proved it nowhere on the page. The math notes prove it as a theorem, so the ✅ version links the claim’s words to that theorem. The first half of the sentence needs no link: the update rule of Newton’s method has no step size in it.
 
@@ -530,7 +530,7 @@ The Cauchy-Schwarz inequality bounds the inner product by the product of the nor
 ``` markdown
 The Cauchy-Schwarz inequality bounds the inner product by the product of the norms [@original, sec. 2; @textbook, ch. 3].
 See also the
-[Cauchy-Schwarz inequality](https://morrison-lab.github.io/mds/linear-algebra-inner-products.html#thm-cauchy-schwarz)
+[Cauchy-Schwarz inequality](https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#thm-cauchy-schwarz)
 in the sister notes.
 ```
 

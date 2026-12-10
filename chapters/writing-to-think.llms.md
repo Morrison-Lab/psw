@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:49:10 (PST)
+Last modified: 2026-12-10 05:20:19 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 

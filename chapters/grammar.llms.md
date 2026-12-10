@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:49:10 (PST)
+Last modified: 2026-12-10 05:20:19 (PST)
 
 > **NOTE:**
 >
@@ -238,7 +238,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 12 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#def-affine-map), in the mds notes:
+> **Example 12 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
 >
 > > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
