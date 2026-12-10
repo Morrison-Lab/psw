@@ -832,12 +832,16 @@ Follow these principles when introducing new [term](#def-term)s:
   When the defined name is a phrase,
   link each of its meaningful words and subphrases to its own entry
   (Ezra, 2026-12-09).
-  Split the phrase into the longest meaningful subphrases, shorter than the whole phrase, that have entries.
-  Link each of those subphrases, and link each remaining word.
+  Split the phrase into the longest meaningful subphrases,
+  shorter than the whole phrase,
+  that have entries.
+  Link each of those subphrases,
+  and link each remaining word.
   The phrase is split even when the whole phrase has an entry of its own,
   because the links show what each part of the name means.
   Link only whole words.
-  Never link a prefix or a root by itself, such as *non-* in *nonparametric*.
+  Never link a prefix or a root by itself,
+  such as *non-* in *nonparametric*.
   Skip function words such as "of" and "the".
 
   - **A phrase that contains a shorter phrase with an entry:**
@@ -851,7 +855,8 @@ Follow these principles when introducing new [term](#def-term)s:
     a definition of the standard deviation begins
     "The **[standard](https://en.wiktionary.org/wiki/standard) [deviation](https://en.wiktionary.org/wiki/deviation)** of a random variable is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
     The whole phrase has an entry too,
-    but it is the defined name itself, so it is split into its words.
+    but it is the defined name itself,
+    so it is split into its words.
 
   An alternative name in the div title
   gets its own link where it first appears in bold.
