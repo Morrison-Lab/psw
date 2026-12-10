@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:51:05 (PST)
+Last modified: 2026-12-09 17:34:38 (PST)
 
 > **NOTE:**
 >
@@ -15,6 +15,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 # 1 Terms and notation
 
 - [Define every technical term](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) explicitly, before its first use, and follow the definition with examples and counterexamples.
+
+- [Link each longest run of words in a defined name that has a Wiktionary or Wikipedia entry](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), so a name with an entry of its own gets one link.
 
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 

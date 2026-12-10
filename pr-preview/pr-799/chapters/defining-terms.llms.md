@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:51:05 (PST)
+Last modified: 2026-12-09 17:34:38 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -214,7 +214,20 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Name the synonyms:** When a field uses several words for one concept, such as *learning*, *training* and *fitting* a model, every word that names the concept is an alternative name, and each is treated exactly as the primary name: put all of them in the div title as a comma-separated list, with the primary name first, as in “Postulate, axiom”, and bold each where it first appears in the definition. Do not use parentheses or a phrase such as “also called” in the title. This covers the names other sources use, such as a textbook’s, which belong in the title and in bold too, as in “Risk, expected loss, population risk, true risk, generalization error, expected prediction error”. Say which one the document uses. Name near-synonyms in the definition block or in a callout beside it, and state how they differ. A reader who encounters the other words in another source can then connect them to the concept already learned (see [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon)).
 
-- **Link the defined word to its Wiktionary entry:** In a `#def-` div, link the first instance of the bolded [term](#def-term) being defined to its entry in [Wiktionary](https://en.wiktionary.org/), where an entry exists (Ezra, 2026-11-06). For example, a definition of a [population](#def-population) begins “The **[population](https://en.wiktionary.org/wiki/population)** of a study is …”. Link only the defined name itself, not the words around it, such as “of a study”. Link only the first bolded instance in the div, and check that the entry exists before linking it. Look up the whole name, however many words it has: “standard deviation” has an entry, so it gets the link. When the whole name has no entry, it gets no link; do not link one of its words instead. An alternative name in the div title gets its own link where it first appears in bold. The reader then sees the ordinary meaning of the word before the technical one.
+- **Link the longest parts of a defined name that have a Wiktionary or Wikipedia entry:** In a `#def-` div, link the first bolded instance of the [term](#def-term) being defined to its entry in [Wiktionary](https://en.wiktionary.org/), where an entry exists (Ezra, 2026-11-06). For example, a definition of a [population](#def-population) begins “The **[population](https://en.wiktionary.org/wiki/population)** of a study is …”. Link only the defined name itself, not the words around it, such as “of a study”. Link only the first bolded instance in the div, and check that each entry exists before linking it. When the defined name is a phrase, link its longest parts that have an entry (Ezra, 2026-12-09):
+
+  1.  Start at the first word of the name.
+  2.  Find the longest run of words from there that has an entry in Wiktionary or an article in [Wikipedia](https://en.wikipedia.org/).
+  3.  Link that run to its entry, preferring the Wiktionary entry when both sites have one.
+  4.  Repeat from the word after the run, until no words of the name are left.
+
+  So a phrase that has an entry of its own gets one link, to that entry. A run is one word when no longer run has an entry. Link only whole words. Never link a prefix or a root by itself, such as *non-* in *nonparametric*. Skip function words such as “of” and “the”.
+
+  - **A phrase with a Wiktionary entry of its own:** a definition of an equivalence relation begins “An **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** on a set is …”. The whole phrase has an entry, so it gets one link.
+  - **A phrase whose longest part with an entry is shorter than the phrase:** a definition of a breadth-first search tree begins “A **[breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of a graph is …”. Wiktionary has no entry for the whole phrase, but it has one for “breadth-first search”, so that run gets one link, and “tree” gets its own.
+  - **A phrase with only a Wikipedia article:** a definition of a direct proof begins “A **[direct proof](https://en.wikipedia.org/wiki/Direct_proof)** of a statement is …”. Wiktionary has no entry for “direct proof” (as of 2026-12-09), and Wikipedia has an article, so the whole phrase links to the article.
+
+  An alternative name in the div title gets its own link where it first appears in bold. The reader then sees the ordinary meaning of the word before the technical one.
 
 - **Tell synonyms from hyponyms:** A *synonym* names the same concept as the primary term, so it belongs in the div title. A *hyponym* names a special case of another term, such as “linear regression” for “regression model”, so it is a different concept. Give each hyponym its own `#def-` div, and never put it in the title of the general term or introduce it with “also called” (Ezra, 2026-10-23). When unsure, check both directions. Is every instance of the new term an instance of the old term? Is every instance of the old term an instance of the new term? If only the first holds, the new term is a hyponym.
 
