@@ -841,7 +841,8 @@ Follow these principles when introducing new [term](#def-term)s:
      until no words of the name are left.
 
   So a phrase that has an entry of its own gets one link, to that entry.
-  A run is one word when no longer run has an entry.
+  A run is one word
+  when no longer run has an entry.
   Link only whole words.
   Never link a prefix or a root by itself,
   such as *non-* in *nonparametric*.
@@ -857,7 +858,8 @@ Follow these principles when introducing new [term](#def-term)s:
     "A **[breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of a graph is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
     Wiktionary has no entry for the whole phrase,
     but it has one for "breadth-first search",
-    so that run gets one link, and "tree" gets its own.
+    so that run gets one link,
+    and "tree" gets its own.
   - **A phrase with only a Wikipedia article:**
     a definition of a direct proof begins
     "A **[direct proof](https://en.wikipedia.org/wiki/Direct_proof)** of a statement is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
