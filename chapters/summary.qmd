@@ -33,6 +33,8 @@ Follow its link for the reasons and the exceptions.
 - [Link an earlier site's definition instead of defining a concept again](defining-terms.qmd#link-an-earlier-sites-definition):
   before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result),
   search the same site and earlier sites for it, by name and by meaning.
+- [Link a defined word to its Wiktionary entry](defining-terms.qmd#guidelines-for-defining-terms),
+  and link each meaningful word and subphrase of a defined phrase to its own entry.
 - [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
   in the definition div or in a remark right after it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):

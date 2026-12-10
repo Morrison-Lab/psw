@@ -819,7 +819,7 @@ Follow these principles when introducing new [term](#def-term)s:
   can then connect them to the concept already learned
   (see [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)).
 
-- **Link the defined word to its Wiktionary entry:**
+- **Link the defined word, or each meaningful part of a defined phrase, to its Wiktionary entry:**
   In a `#def-` div, link the first instance of the bolded [term](#def-term) being defined
   to its entry in [Wiktionary](https://en.wiktionary.org/),
   where an entry exists (Ezra, 2026-11-06).
@@ -829,10 +829,19 @@ Follow these principles when introducing new [term](#def-term)s:
   not the words around it, such as "of a study".
   Link only the first bolded instance in the div,
   and check that the entry exists before linking it.
-  Look up the whole name, however many words it has:
-  "standard deviation" has an entry, so it gets the link.
-  When the whole name has no entry, it gets no link;
-  do not link one of its words instead.
+  When the defined name is a phrase,
+  link each of its meaningful words and subphrases to its own entry
+  (Ezra, 2026-12-09).
+  Split the phrase into the longest meaningful subphrases, shorter than the whole phrase, that have entries.
+  Link each of those subphrases, and link each remaining word.
+  Link only whole words.
+  Do not link a prefix or a root by itself.
+  Skip function words such as "of" and "the".
+  For example, a definition of the sample standard deviation begins
+  "The **[sample](https://en.wiktionary.org/wiki/sample) [standard deviation](https://en.wiktionary.org/wiki/standard_deviation)** of a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is ...", <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
+  because "standard deviation" has an entry of its own,
+  and a definition of the standard deviation begins
+  "The **[standard](https://en.wiktionary.org/wiki/standard) [deviation](https://en.wiktionary.org/wiki/deviation)** of a random variable is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
   An alternative name in the div title
   gets its own link where it first appears in bold.
   The reader then sees the ordinary meaning of the word
