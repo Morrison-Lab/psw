@@ -50,7 +50,7 @@ A figure of the slope pairs from bootstrap samples shows them spread along the l
 
 > ❌ Source: `Newton's method needs no step size, and it reaches the minimizer of a quadratic cost in one step.`
 >
-> ✅ Source: `Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/mds/optimization-newton.html#thm-newton-quadratic).`
+> ✅ Source: `Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/vcods/optimization-newton.html#thm-newton-quadratic).`
 
 The machine learning notes' [gradient descent page](https://morrison-lab.github.io/lds/chapters/gradient-descent.html) stated the ❌ claim in a remark and proved it nowhere on the page.
 The math notes prove it as a theorem,
