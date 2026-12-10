@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:27:46 (PST)
+Last modified: 2026-12-09 16:39:34 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ The maxims describe what a reader expects. They are not a checklist, because whe
 
 # 4 How the book is organized
 
-The sidebar lists this Introduction and the Summary under “Start here”, and the other chapters in four groups:
+The sidebar lists this Introduction and the Summary under “Overview”, and the other chapters in four groups:
 
 - Terms, notation, and evidence:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
