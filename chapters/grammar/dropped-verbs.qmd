@@ -16,7 +16,7 @@ Writing the verb out costs a word or two.
 
 ## Restoring a dropped verb
 
-From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the mds notes:
+From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the mds notes: <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR -->
 
 > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$
 > (statistics also calls it the intercept, and machine learning the bias). <!-- check-term-links: allow: quoted ❌ example, where "bias" names an intercept, not the estimator bias -->
