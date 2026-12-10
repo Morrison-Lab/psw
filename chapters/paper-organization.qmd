@@ -357,7 +357,8 @@ or, for a numbered heading, at any depth
 
 []{#navigation-groups}
 The same test applies one level up, to a website's navigation.
-A sidebar section, or a navbar menu, is a grouping level,
+A sidebar section, or a navbar menu, is a grouping level:
+like a heading with subsections, it groups the entries under it,
 so it needs at least two entries.
 A section that holds one page adds a click and separates nothing,
 so link that page directly in the sidebar, at the section's level,
