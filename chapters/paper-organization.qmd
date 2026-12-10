@@ -366,8 +366,8 @@ and keep the section's label as the link text
 For example, the Introduction module of the
 [functional programming notes](https://morrison-lab.github.io/ifp/chapters/functional-programming.html)
 holds one page,
-so its sidebar entry is "1. Introduction", a link to that page,
-not a collapsible "1. Introduction" section with the page under it
+so its sidebar entry is a link to that page, labeled with the module's number and name,
+not a collapsible section of that name with the page under it
 ([ifp#11](https://github.com/Morrison-Lab/ifp/pull/11)).
 The `check-heading-siblings` workflow flags a sidebar section or navbar menu with one entry
 when a pull request adds, changes, or deletes a line of it
