@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:21:44 (PST)
+Last modified: 2026-12-09 17:02:06 (PST)
 
 > **NOTE:**
 >
@@ -54,26 +54,26 @@ The maxims describe what a reader expects. They are not a checklist, because whe
 
 # 4 How the book is organized
 
-The chapters fall into six groups:
+The sidebar lists this Introduction and the Summary under “Overview”, and the other chapters in four groups:
 
 - Terms, notation, and evidence:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
+  - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
-- Papers:
-  - [Paper organization](../chapters/paper-organization.llms.md)
-  - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
 - Words and sentences:
   - [Word choice](../chapters/word-choice.llms.md)
   - [Avoiding clichés](../chapters/avoid-cliches.llms.md)
   - [Writing for every reader](../chapters/inclusive-writing.llms.md)
   - [Grammar](../chapters/grammar.llms.md)
   - [Conciseness](../chapters/conciseness.llms.md)
-- Teaching:
+- Papers and presentations:
+  - [Paper organization](../chapters/paper-organization.llms.md)
+  - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
+  - [Slides, posters, and figures](../chapters/slides-posters-figures.llms.md)
+- Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
-- Software:
   - [Writing for code review and software](../chapters/software-text.llms.md)
-- Thinking:
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
 
 The [Summary](../chapters/summary.llms.md) lists the book’s main rules as a checklist for revising a draft.
