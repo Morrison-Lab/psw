@@ -107,7 +107,7 @@ which the sidebar on every page also shows:
 - Terms, notation, and evidence: <!-- check-term-links: allow -->
   - [Defining terms clearly](defining-terms.qmd)
   - [Mathematical notation](notation.qmd)
-  - [Writing mathematics in sentences](mathematical-writing.qmd)
+  - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
 - Words and sentences:
   - [Word choice](word-choice.qmd)
@@ -118,7 +118,7 @@ which the sidebar on every page also shows:
 - Papers and presentations:
   - [Paper organization](paper-organization.qmd)
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
-  - [Slides, posters, and figures](slides-posters-figures.qmd)
+  - [Slides, posters, and figures](slides-posters-figures.qmd) <!-- check-title-references: allow -->
 - Other kinds of writing:
   - [Writing for teaching](teaching.qmd)
   - [Writing for code review and software](software-text.qmd)
