@@ -101,8 +101,8 @@ and uses the maxims to explain why each rule exists.
 
 # How the book is organized
 
-The chapters fall into four groups,
-which the sidebar on every page also shows:
+The sidebar lists this Introduction and the Summary under "Start here",
+and the other chapters in four groups:
 
 - Terms, notation, and evidence: <!-- check-term-links: allow -->
   - [Defining terms clearly](defining-terms.qmd)
