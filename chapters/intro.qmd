@@ -101,7 +101,7 @@ and uses the maxims to explain why each rule exists.
 
 # How the book is organized
 
-The sidebar lists this Introduction and the Summary under "Start here",
+The sidebar lists this Introduction and the Summary under "Overview",
 and the other chapters in four groups:
 
 - Terms, notation, and evidence: <!-- check-term-links: allow -->

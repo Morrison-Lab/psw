@@ -68,7 +68,7 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Start here"
+      - section: "Overview"
         contents:
           - chapters/intro.qmd
           - chapters/summary.qmd
