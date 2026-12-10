@@ -843,12 +843,15 @@ Follow these principles when introducing new [term](#def-term)s:
   - **A phrase that contains a shorter phrase with an entry:**
     a definition of the sample standard deviation begins
     "The **[sample](https://en.wiktionary.org/wiki/sample) [standard deviation](https://en.wiktionary.org/wiki/standard_deviation)** of a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
-    "Standard deviation" has an entry of its own, so it gets one link.
-    The link on "data set" goes to that term's definition, not to Wiktionary, because "data set" is not part of the defined name.
+    "Standard deviation" has an entry of its own,
+    so it gets one link.
+    The link on "data set" goes to that term's definition, not to Wiktionary,
+    because "data set" is not part of the defined name.
   - **A phrase whose parts are single words:**
     a definition of the standard deviation begins
     "The **[standard](https://en.wiktionary.org/wiki/standard) [deviation](https://en.wiktionary.org/wiki/deviation)** of a random variable is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
-
+    The whole phrase has an entry too,
+    but it is the defined name itself, so it is split into its words.
 
   An alternative name in the div title
   gets its own link where it first appears in bold.
