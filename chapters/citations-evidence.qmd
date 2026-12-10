@@ -898,7 +898,7 @@ The Cauchy-Schwarz inequality bounds the inner product by the product of the nor
 ```markdown
 The Cauchy-Schwarz inequality bounds the inner product by the product of the norms [@original, sec. 2; @textbook, ch. 3].
 See also the
-[Cauchy-Schwarz inequality](https://morrison-lab.github.io/mds/linear-algebra-inner-products.html#thm-cauchy-schwarz)
+[Cauchy-Schwarz inequality](https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#thm-cauchy-schwarz)
 in the sister notes.
 ```
 
