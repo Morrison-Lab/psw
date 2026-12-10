@@ -25,8 +25,7 @@ Follow its link for the reasons and the exceptions.
 - [Define every technical term](defining-terms.qmd#guidelines-for-defining-terms)
   explicitly, before its first use,
   and follow the definition with examples and counterexamples.
-- [Link a defined word to its Wiktionary entry](defining-terms.qmd#guidelines-for-defining-terms),
-  and link each meaningful word and subphrase of a defined phrase to its own entry.
+- [Link a defined word, or each meaningful word and shorter subphrase of a defined phrase, to its Wiktionary entry](defining-terms.qmd#guidelines-for-defining-terms).
 - [Pair each quantity named in prose with its symbol](defining-terms.qmd#guidelines-for-defining-terms),
   once in each div or passage,
   including each quantity in a chain of "of" phrases.

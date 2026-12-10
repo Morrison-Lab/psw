@@ -820,8 +820,8 @@ Follow these principles when introducing new [term](#def-term)s:
   (see [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)).
 
 - **Link the defined word, or each meaningful part of a defined phrase, to its Wiktionary entry:**
-  In a `#def-` div, link the first instance of the bolded [term](#def-term) being defined
-  to its entry in [Wiktionary](https://en.wiktionary.org/),
+  In a `#def-` div, when the bolded [term](#def-term) being defined is one word,
+  link its first instance to its entry in [Wiktionary](https://en.wiktionary.org/),
   where an entry exists (Ezra, 2026-11-06).
   For example, a definition of a [population](#def-population) begins
   "The **[population](https://en.wiktionary.org/wiki/population)** of a study is ...".
@@ -834,14 +834,22 @@ Follow these principles when introducing new [term](#def-term)s:
   (Ezra, 2026-12-09).
   Split the phrase into the longest meaningful subphrases, shorter than the whole phrase, that have entries.
   Link each of those subphrases, and link each remaining word.
+  The phrase is split even when the whole phrase has an entry of its own,
+  because the links show what each part of the name means.
   Link only whole words.
-  Do not link a prefix or a root by itself.
+  Never link a prefix or a root by itself, such as *non-* in *nonparametric*.
   Skip function words such as "of" and "the".
-  For example, a definition of the sample standard deviation begins
-  "The **[sample](https://en.wiktionary.org/wiki/sample) [standard deviation](https://en.wiktionary.org/wiki/standard_deviation)** of a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is ...", <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
-  because "standard deviation" has an entry of its own,
-  and a definition of the standard deviation begins
-  "The **[standard](https://en.wiktionary.org/wiki/standard) [deviation](https://en.wiktionary.org/wiki/deviation)** of a random variable is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
+
+  - **A phrase that contains a shorter phrase with an entry:**
+    a definition of the sample standard deviation begins
+    "The **[sample](https://en.wiktionary.org/wiki/sample) [standard deviation](https://en.wiktionary.org/wiki/standard_deviation)** of a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
+    "Standard deviation" has an entry of its own, so it gets one link.
+    The link on "data set" goes to that term's definition, not to Wiktionary, because "data set" is not part of the defined name.
+  - **A phrase whose parts are single words:**
+    a definition of the standard deviation begins
+    "The **[standard](https://en.wiktionary.org/wiki/standard) [deviation](https://en.wiktionary.org/wiki/deviation)** of a random variable is ...". <!-- check-term-links: allow: quoted example of a bold defined name inside a definition div -->
+
+
   An alternative name in the div title
   gets its own link where it first appears in bold.
   The reader then sees the ordinary meaning of the word
