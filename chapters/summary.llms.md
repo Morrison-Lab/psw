@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:11:23 (PST)
+Last modified: 2026-12-09 17:49:10 (PST)
 
 > **NOTE:**
 >
@@ -99,6 +99,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
+- [Link a one-page module directly in the navigation](../chapters/paper-organization.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).

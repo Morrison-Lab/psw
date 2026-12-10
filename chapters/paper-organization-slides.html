@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-09 17:11:23 (PST)</p>
+  <p class="date">Last modified: 2026-12-09 17:49:10 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -509,6 +509,7 @@
 <p>The ✅ outline keeps the lone heading and gives its untitled neighbors headings of their own.</p>
 </div>
 <p>The <a href="https://morrison-lab.github.io/gha/reference/check-heading-levels.html"><code>check-heading-levels</code> workflow</a> in Morrison-Lab/gha flags the first three mistakes on the heading lines a pull request adds. Its <a href="https://morrison-lab.github.io/gha/reference/check-heading-siblings.html"><code>check-heading-siblings</code> workflow</a> flags the fourth when a pull request adds or changes the lone heading or its parent, at the top level of a page or, for a numbered heading, at any depth (<a href="https://github.com/Morrison-Lab/gha/pull/2170">gha#2170</a>).</p>
+<p><span id="navigation-groups"></span> The same test applies one level up, to a website’s navigation. A sidebar section, or a navbar menu, is a grouping level: like a heading with subsections, it groups the entries under it, so it needs at least two entries. A section that holds one page adds a click and separates nothing, so link that page directly in the sidebar, at the section’s level, and keep the section’s label as the link text (Ezra, 2026-12-10). For example, the Introduction module of the <a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">functional programming notes</a> holds one page, so its sidebar entry is a link to that page, labeled with the module’s number and name, not a collapsible section of that name with the page under it (<a href="https://github.com/Morrison-Lab/ifp/pull/11">ifp#11</a>). The <code>check-heading-siblings</code> workflow flags a sidebar section or navbar menu with one entry when a pull request adds, changes, or deletes a line of it (<a href="https://github.com/Morrison-Lab/gha/pull/2387">gha#2387</a>).</p>
 </section>
 <section id="avoid-forward-references" class="slide level2" data-number="7">
 <h2><span class="header-section-number">7</span> Avoid forward references</h2>

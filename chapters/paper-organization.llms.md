@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 17:11:23 (PST)
+Last modified: 2026-12-09 17:49:10 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -241,6 +241,8 @@ The `####` title of a definition, example or exercise div is not a heading in th
 > The ✅ outline keeps the lone heading and gives its untitled neighbors headings of their own.
 
 The [`check-heading-levels` workflow](https://morrison-lab.github.io/gha/reference/check-heading-levels.html) in Morrison-Lab/gha flags the first three mistakes on the heading lines a pull request adds. Its [`check-heading-siblings` workflow](https://morrison-lab.github.io/gha/reference/check-heading-siblings.html) flags the fourth when a pull request adds or changes the lone heading or its parent, at the top level of a page or, for a numbered heading, at any depth ([gha#2170](https://github.com/Morrison-Lab/gha/pull/2170)).
+
+The same test applies one level up, to a website’s navigation. A sidebar section, or a navbar menu, is a grouping level: like a heading with subsections, it groups the entries under it, so it needs at least two entries. A section that holds one page adds a click and separates nothing, so link that page directly in the sidebar, at the section’s level, and keep the section’s label as the link text (Ezra, 2026-12-10). For example, the Introduction module of the [functional programming notes](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) holds one page, so its sidebar entry is a link to that page, labeled with the module’s number and name, not a collapsible section of that name with the page under it ([ifp#11](https://github.com/Morrison-Lab/ifp/pull/11)). The `check-heading-siblings` workflow flags a sidebar section or navbar menu with one entry when a pull request adds, changes, or deletes a line of it ([gha#2387](https://github.com/Morrison-Lab/gha/pull/2387)).
 
 # 7 Avoid forward references
 
