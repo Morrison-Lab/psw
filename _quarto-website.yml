@@ -51,48 +51,52 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Chapters"
-        menu:
-          - text: "Introduction"
-            href: chapters/intro.qmd
-          - text: "Defining terms clearly"
-            href: chapters/defining-terms.qmd
-          - text: "Mathematical notation"
-            href: chapters/notation.qmd
-          - text: "Writing mathematics in sentences"
-            href: chapters/mathematical-writing.qmd
-          - text: "Citations and evidence"
-            href: chapters/citations-evidence.qmd
-          - text: "Paper organization"
-            href: chapters/paper-organization.qmd
-          - text: "Preparing a manuscript for submission"
-            href: chapters/manuscript-submission.qmd
-          - text: "Word choice"
-            href: chapters/word-choice.qmd
-          - text: "Avoiding clichés"
-            href: chapters/avoid-cliches.qmd
-          - text: "Writing for every reader"
-            href: chapters/inclusive-writing.qmd
-          - text: "Grammar"
-            href: chapters/grammar.qmd
-          - text: "Conciseness"
-            href: chapters/conciseness.qmd
-          - text: "Writing for teaching"
-            href: chapters/teaching.qmd
-          - text: "Writing for code review and software"
-            href: chapters/software-text.qmd
-          - text: "Writing to clarify your thinking"
-            href: chapters/writing-to-think.qmd
-          - text: "Slides, posters, and figures"
-            href: chapters/slides-posters-figures.qmd
-          - text: "Summary"
-            href: chapters/summary.qmd
+      - text: "Summary"
+        href: chapters/summary.qmd
       - text: "References"
         href: references.qmd
     right:
       - icon: github
         href: https://github.com/Morrison-Lab/psw
         aria-label: GitHub
+  # The chapter list lives here only; the navbar links the Summary and References.
+  # Keep these groups in step with "How the book is organized" in chapters/intro.qmd.
+  sidebar:
+    style: docked
+    search: false # the navbar already has the search box
+    collapse-level: 1
+    contents:
+      - text: "Home"
+        href: index.qmd
+      - section: "Start here"
+        contents:
+          - chapters/intro.qmd
+          - chapters/summary.qmd
+      - section: "Terms, notation, and evidence"
+        contents:
+          - chapters/defining-terms.qmd
+          - chapters/notation.qmd
+          - chapters/mathematical-writing.qmd
+          - chapters/citations-evidence.qmd
+      - section: "Words and sentences"
+        contents:
+          - chapters/word-choice.qmd
+          - chapters/avoid-cliches.qmd
+          - chapters/inclusive-writing.qmd
+          - chapters/grammar.qmd
+          - chapters/conciseness.qmd
+      - section: "Papers and presentations"
+        contents:
+          - chapters/paper-organization.qmd
+          - chapters/manuscript-submission.qmd
+          - chapters/slides-posters-figures.qmd
+      - section: "Other kinds of writing"
+        contents:
+          - chapters/teaching.qmd
+          - chapters/software-text.qmd
+          - chapters/writing-to-think.qmd
+      - text: "References"
+        href: references.qmd
 
 callouty-theorem:
   thm:
