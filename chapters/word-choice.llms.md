@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 15:50:19 (PST)
+Last modified: 2026-12-09 16:21:44 (PST)
 
 > **NOTE:**
 >
@@ -315,6 +315,14 @@ Do not use “above” or “below” for a position in a document. The same sou
 “Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
 
 Keep the word when it carries meaning. “Just before the loop ends” states a position in time, and deleting “just” changes it.
+
+Write about people in a formal [register](../chapters/avoid-cliches.llms.md#def-register), as in a syllabus’s welcome statement or a course policy. “Whatever” in “whatever your background” reads as a shrug, as if the writer did not mind who the reader is. Keep “whatever” where it quantifies over values, as in “whatever input the function receives, it returns a list”.
+
+A list of the reader’s traits, such as race, gender, background, or personality, earns its place only when the text after it uses them, for example by naming a resource or a policy for one of them. Otherwise the list says nothing a reader can act on; cut it:
+
+> ❌ I want every one of you to succeed, whatever your race, gender, background, or personality.
+>
+> ✅ I want every one of you to succeed.
 
 # 14 Give a date or a version instead of a time-relative word
 

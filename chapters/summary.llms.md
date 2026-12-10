@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 15:50:19 (PST)
+Last modified: 2026-12-09 16:21:44 (PST)
 
 > **NOTE:**
 >
@@ -110,6 +110,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
 - [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
+- [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](../chapters/avoid-cliches.llms.md), which make prose seem generic or machine-drafted.
 - [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
 - [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
