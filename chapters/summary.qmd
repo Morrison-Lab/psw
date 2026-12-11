@@ -115,7 +115,8 @@ Follow its link for the reasons and the exceptions.
 - [List related courses at your institution](citations-evidence.qmd#list-related-courses-at-your-institution)
   in each topic's Further reading, linked to their catalog pages.
 - [Link a phrase that no notes site covers](citations-evidence.qmd#link-out-of-scope-phrases)
-  to an external reference such as Wikipedia, or to a new page of your own;
+  to the official documentation of a named API, command, or language feature,
+  to Wikipedia for a general concept, or to a new page of your own;
   never leave it without a link.
 - [Quote the original](citations-evidence.qmd#quote-the-original)
   rather than a source that quotes it.
