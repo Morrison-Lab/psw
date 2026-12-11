@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 23:06:14 (PST)
+Last modified: 2026-12-10 23:15:03 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -347,7 +347,9 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 6 (Anchoring an example whose result moved away)** A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
+> **Example 6 (Anchoring an example whose result moved away)**  
+>
+> A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
 > > ❌ The hyperplane misses the origin. For the hyperplane of inputs with a predicted fuel economy of 25 miles per gallon, check that the origin is not on it.
 > >
