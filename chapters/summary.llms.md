@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 16:43:37 (PST)
+Last modified: 2026-12-10 18:28:31 (PST)
 
 > **NOTE:**
 >
@@ -116,6 +116,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
 - [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](../chapters/avoid-cliches.llms.md), which make prose seem generic or machine-drafted.
+- [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
 - [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
 - [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
 
@@ -145,6 +146,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Name the object of a relational noun](../chapters/grammar.llms.md#name-the-object-of-a-relational-noun).
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
+- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
 - [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.

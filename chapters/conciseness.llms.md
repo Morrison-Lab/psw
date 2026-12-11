@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 16:43:37 (PST)
+Last modified: 2026-12-10 18:28:31 (PST)
 
 > **NOTE:**
 >
@@ -121,6 +121,14 @@ Open each sentence with information that the reader already has, and end it with
 > ✅ The lasso sets some coefficients exactly to zero. Setting a coefficient to zero removes its predictor from the model, so the lasso also selects variables.
 
 In the ✅ version, the second sentence opens with the idea that the first sentence ended on, and ends with the new idea, variable selection. The subject of a sentence usually carries the known information, so this rule and [Lead with the subject](#lead-with-the-subject) work together. The new information is usually also the part to emphasize, so [Put the emphatic words at the end](#put-the-emphatic-words-at-the-end) applies too.
+
+A sentence that shares no known information with the text before it is a *non sequitur* (“it does not follow”): the reader cannot tell why it is there, and reads it as a change of subject or as a stray remark. Either connect it, by opening with the idea it follows from, or move it to the passage it belongs to.
+
+> ❌ Please say whether you used an AI tool, and name it, on each homework. Naming the tool is a request, not a graded rule. I have used AI tools to help prepare some of the course materials.
+>
+> ✅ Please say whether you used an AI tool, and name it, on each homework. Naming the tool is a request, not a graded rule. I disclose my own use too: I have used AI tools to help prepare some of the course materials.
+
+In the ❌ version, the third sentence turns from the student to the instructor with no link, so it reads as an aside. The ✅ version opens with the idea it shares with the request before it, disclosure.
 
 # 8 Express coordinate ideas in parallel form
 
