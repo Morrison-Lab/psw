@@ -234,7 +234,7 @@ Other reflexes to watch for:
   from "The draft is ready, if you still want it"
   leaves "The draft is ready".
 - **Understatement.**[]{#match-quantifiers-to-the-facts}
-  A quantifier such as "some", "a few", or "occasionally" is a claim about an amount,
+  A [quantifier](grammar.qmd#quantifiers-used-as-pronouns) such as "some", "a few", or "occasionally" is a claim about an amount,
   so it must match the facts.
   Writers reach for the smaller word out of modesty,
   most often about their own role,
