@@ -380,7 +380,12 @@ The `check-heading-siblings` workflow flags a sidebar section or navbar menu wit
 when a pull request adds, changes, or deletes a line of it
 ([gha#2387](https://github.com/Morrison-Lab/gha/pull/2387)).
 
-# Avoid forward references
+# Keep the text in reading order
+
+A reader takes the text in the order it is written.
+The rules in this section keep each sentence readable from what comes before it.
+
+## Avoid forward references
 
 A forward reference points the reader to content they have not reached yet.
 Common forms are:
@@ -457,7 +462,7 @@ link it instead of describing its position:
 write "Exercises `@exr-a` through `@exr-b` establish the properties",
 not "The next exercises establish the properties".
 
-# Lead with what is true
+## Lead with what is true
 
 Do not state a claim and then retract or replace it a sentence or two later.
 Each sentence in such a passage can be true and cited;
@@ -515,7 +520,71 @@ Where you can only edit the comment,
 replace its text with what is now true,
 and do not describe what it used to say.
 
-# Links to videos and other media
+## Keep the narrative intact when you insert or remove content
+
+An edit that inserts or removes a passage also changes the text around it
+(Ezra, 2026-12-10).
+Removing a passage includes moving it to another page or site,
+splitting a page,
+sending the passage to the outtakes,
+and deleting a duplicate.
+After the edit, read from the paragraph before the change to the paragraph after it,
+as a reader who never saw the old version,
+and check that each sentence still follows from the text now in front of it.
+
+- After removing a passage, read what stays behind.
+  Rewrite or delete a transition that introduced the removed passage,
+  such as "Next, we prove that the [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) misses the origin",
+  since it now introduces something else.
+  Link each [term](defining-terms.qmd#def-term) or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that the remaining text uses and the removed passage defined
+  to the place where it now lives.
+- After moving a definition or result away from its example,
+  open the example with a sentence that states in words what the example applies,
+  linked to its new home.
+  Without that sentence the example illustrates nothing in the text before it.
+  Do not copy the definition or result back to give the example something to follow:
+  link it, as the rule to [link an earlier site's definition](defining-terms.qmd#link-an-earlier-sites-definition) asks.
+- After inserting a passage, read both of its edges.
+  The sentence before the insertion should lead into it,
+  and the sentence after the insertion should follow from the inserted text,
+  not only from the text the insertion pushed away.
+  Do not insert a passage between a statement and its example,
+  or between a claim and the sentence that supports it.
+- After either kind of edit, check the references that name a position,
+  as the [Avoid forward references](#avoid-forward-references) section describes.
+
+A reviewer applies the same test (Ezra, 2026-12-10).
+Read the paragraphs around each changed line, not only the changed lines,
+and check that the unchanged text before and after an edit still reads as one argument.
+A coherence defect that an edit causes often sits entirely in lines the diff does not show,
+such as an example whose definition the diff removed from the page.
+
+::: {#exm-anchor-example-after-move}
+
+# Anchoring an example whose result moved away
+
+A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon.
+The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes,
+and the example that applied the result stayed behind.
+
+> ❌ The hyperplane misses the origin.
+> For the hyperplane of inputs with a predicted fuel economy of 25 miles per gallon, check that the origin is not on it.
+>
+> ✅ The hyperplane misses the origin.
+> [A hyperplane with a nonzero offset does not contain the origin](https://morrison-lab.github.io/lads/linear-algebra-affine-subspaces.html#thm-hyperplane-origin).
+> For the hyperplane of inputs with a predicted fuel economy of 25 miles per gallon, whose offset is not zero, check that the origin is not on it.
+
+In the ❌ version,
+the reader meets a check with no reason to make it,
+because the result that motivates the check now lives on another page.
+In the ✅ version,
+the first sentence states the result,
+and its link leads to the result's new home,
+so the example reads as an application of the result.
+
+:::
+
+## Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material
 in a short note right after the text the material supports.

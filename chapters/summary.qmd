@@ -153,6 +153,10 @@ Follow its link for the reasons and the exceptions.
   move the content ahead of the sentence that uses it.
 - [Lead with what is true](paper-organization.qmd#lead-with-what-is-true):
   do not state a claim and then retract it.
+- Keep the narrative intact when you insert or remove content
+  (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
+  reread the text around the edit, and review the unchanged text around a diff,
+  and open an example whose definition or result moved away with a linked statement of it.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
