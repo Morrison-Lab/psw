@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 05:20:19 (PST)
+Last modified: 2026-12-10 16:43:37 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -168,6 +168,8 @@ Captions, page breaks, and figure placement are properties of the rendered docum
 
 # 5 Subsection headings
 
+## 5.1 Write a descriptive heading
+
 Use descriptive subsection headings to guide readers through your results. Headings should clearly indicate the content of each section.
 
 **Poor heading**: “Analysis 1”
@@ -199,6 +201,29 @@ These rules hold for the title of an example, exercise, or remark div too. A def
 - “Fitting the model in R”
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd) fails a pull request that adds a heading or div title breaking these rules.
+
+## 5.2 Give each heading one topic
+
+An “and” in a heading often means the section covers two topics. Ask whether the pair is one unit. If it is not, split the section in two, or name the concept that covers both. If it is, keep the “and”.
+
+How the “and” joins its parts says how likely the pair is one unit.
+
+- **Unlike parts, a strong sign of two topics**: the “and” joins a prepositional phrase to another phrase, a phrase to a clause, or one action to another. A comma before the “and” in a title of two parts is a sign of this case too. Split the section, or name the concept that covers both parts.
+- **Two noun phrases, often one unit**: “Terms and evidence” names one module, and so do “Words and sentences” and “Papers and presentations”. Keep such a pair when the section treats it as one subject. Split it when the section treats each noun on its own.
+
+**Poor headings**:
+
+- “Using the Hessian condition, and where it stops”
+- “In papers and in talks”
+- “Say what changed and why”
+
+**Better headings**:
+
+- “Using the Hessian condition to find a minimum”, with a second section that states where the condition stops
+- “Writing a paper”, with a second section “Giving a talk”
+- “Say why each change was made”, since the answer to why also says what changed
+
+The advisory check `check-and-in-titles` lists each heading and div title that a pull request adds with an “and” in it, strong cases first. It reports notices and never fails a pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to mute it.
 
 # 6 Heading levels
 
