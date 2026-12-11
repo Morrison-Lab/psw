@@ -137,6 +137,10 @@ Follow its link for the reasons and the exceptions.
   write a verb phrase or a statement of the result.
   Never write a question or a bare prepositional phrase,
   in a heading or in a div title.
+- [Give each heading one topic](paper-organization.qmd#and-in-headings): <!-- check-title-references: allow -->
+  an "and" in a heading or div title that joins unlike parts means two topics,
+  so split the section or name the concept that covers both.
+  Keep an "and" that joins one unit, such as "Terms and evidence". <!-- check-term-links: allow: quoted title, not a use of the term -->
 - [Keep heading levels in order](paper-organization.qmd#heading-levels):
   skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](paper-organization.qmd#navigation-groups):
