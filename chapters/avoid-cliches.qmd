@@ -233,6 +233,17 @@ Other reflexes to watch for:
   For example, deleting the conditional
   from "The draft is ready, if you still want it"
   leaves "The draft is ready".
+- **Understatement.**[]{#match-quantifiers-to-the-facts}
+  A quantifier such as "some", "a few", or "occasionally" is a claim about an amount,
+  so it must match the facts.
+  Writers reach for the smaller word out of modesty,
+  most often about their own role,
+  but understating a role misleads as much as overstating it.
+  For example, a syllabus whose instructor drafted most of the course with AI tools
+  should not say
+  "I have used AI tools to help prepare some of the course materials";
+  it should say
+  "I used AI tools extensively to write and check the course materials."
 - **Hollow summaries.** A closing paragraph that opens with "in conclusion" and
   only restates what you just said adds nothing. End on a real point.
 

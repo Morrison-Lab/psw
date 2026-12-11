@@ -169,6 +169,8 @@ Follow its link for the reasons and the exceptions.
   and no list of the reader's traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](avoid-cliches.qmd),
   which make prose seem generic or machine-drafted.
+- [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
+  understating your own role misleads as much as overstating it.
 - [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
 - [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 
