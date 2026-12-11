@@ -563,6 +563,8 @@ such as an example whose definition the diff removed from the page.
 
 # Anchoring an example whose result moved away
 
+<!-- no-figure: the example shows how to word an edit; the hyperplane is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
+
 A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon.
 The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes,
 and the example that applied the result stayed behind.
