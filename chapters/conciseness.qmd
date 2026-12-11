@@ -212,11 +212,11 @@ by opening with the idea it follows from,
 or move it to the passage it belongs to.
 
 > ❌ Please say whether you used an AI tool, and name it, on each homework.
-> This is a request, not a graded rule.
+> Naming the tool is a request, not a graded rule.
 > I have used AI tools to help prepare some of the course materials.
 >
 > ✅ Please say whether you used an AI tool, and name it, on each homework.
-> This is a request, not a graded rule.
+> Naming the tool is a request, not a graded rule.
 > I disclose my own use too:
 > I have used AI tools to help prepare some of the course materials.
 
