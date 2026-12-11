@@ -1,0 +1,33 @@
+# Lists headings and div titles that contain "and" on lines a PR adds,
+# strong cases first (psw#801; chapters/paper-organization.qmd, "Avoid "and" in a heading").
+# Advisory: it reports notices, never warnings, and always passes,
+# because annotation-gate fails a PR on a warning annotation.
+# A manual run lists every title in the tree.
+name: Check and in titles
+
+on:
+  pull_request:
+    paths:
+      - '**.qmd'
+      - '**.md'
+      - '.github/scripts/check-and-in-titles.py'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: List titles with "and"
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if [ -n "$BASE_REF" ]; then
+            python3 -I .github/scripts/check-and-in-titles.py --base "origin/$BASE_REF"
+          else
+            python3 -I .github/scripts/check-and-in-titles.py
+          fi

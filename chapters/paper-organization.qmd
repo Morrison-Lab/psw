@@ -200,6 +200,8 @@ not only its text and numbers:
 
 # Subsection headings
 
+## Write a descriptive heading
+
 Use descriptive subsection headings to guide readers through your results.
 Headings should clearly indicate the content of each section.
 
@@ -251,6 +253,10 @@ and a result's title is a sentence
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd)
 fails a pull request that adds a heading or div title breaking these rules.
+
+## Give each heading one topic {#and-in-headings}
+
+{{< include paper-organization/and-in-headings.qmd >}}
 
 # Heading levels
 
