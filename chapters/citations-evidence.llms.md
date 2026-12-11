@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 18:37:24 (PST)
+Last modified: 2026-12-10 18:45:19 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -291,7 +291,7 @@ In course notes, link courses the text does not mention too: list in each topic�
 
 A phrase whose topic none of your own notes covers still gets a link. “There is no page of ours to link to” is not a reason to leave it out. Choose one of two targets for it (Ezra, 2026-12-09):
 
-- an external reference, such as the concept’s [Wikipedia](https://www.wikipedia.org/) article or a tool’s official documentation, when the topic lies outside what your notes teach;
+- an external reference, when the topic lies outside what your notes teach: the official documentation for a phrase that names a specific API, command, or language feature, such as Java’s [`Arrays.binarySearch`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html#binarySearch(int%5B%5D,int)), the [`du` command](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html), or a [Python keyword](https://docs.python.org/3/reference/lexical_analysis.html#keywords), and the [Wikipedia](https://www.wikipedia.org/) article for a general concept;
 - a new page or new notes site of your own, when your notes will keep needing the topic, for example because a course you teach covers it or because several pages already mention it.
 
 Leaving the phrase without a link is not a third choice. When you start a new page for the topic, link the phrase to that page in the same change.
