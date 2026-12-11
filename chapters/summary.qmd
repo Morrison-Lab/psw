@@ -205,6 +205,8 @@ Follow its link for the reasons and the exceptions.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
+  [Connect each sentence to the one before it](conciseness.qmd#connect-each-sentence-to-the-one-before):
+  a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
 - [Make every word tell](conciseness.qmd#make-every-word-tell):
   cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
