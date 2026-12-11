@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 23:15:03 (PST)
+Last modified: 2026-12-10 23:52:35 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -102,7 +102,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
   not as a sum for one case and an integral for the other. The expanded sum or integral belongs in a result that follows from the definition of [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation). Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one that defines [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) itself.
 
-- **Write the defining expression with the highest-level macros available:** Write each quantity in the defining expression with the [semantic macro](notation/shared-macros.qmd) of the highest-level concept that names it, such as `\entropyf{X}` for an entropy, not with the lower-level expression that the macro stands for. Among equivalent defining expressions that the name’s meaning does not choose between (see [the rule on equivalent definitions](#choose-the-definition-the-name-means)), choose the one that makes the most important property visible. For example, define the [mutual information](https://morrison-lab.github.io/ids/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
+- **Write the defining expression with the highest-level macros available:** Write each quantity in the defining expression with the [semantic macro](notation/shared-macros.qmd) of the highest-level concept that names it, such as `\entropyf{X}` for an entropy, not with the lower-level expression that the macro stands for. Among equivalent defining expressions that the name’s meaning does not choose between (see [the rule on equivalent definitions](#choose-the-definition-the-name-means)), choose the one that makes the most important property visible. For example, define the [mutual information](https://morrison-lab.github.io/itds/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
 
   $$I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} + {\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(X, Y\right)\mathclose{}},$$
 
