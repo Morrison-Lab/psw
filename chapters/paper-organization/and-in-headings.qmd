@@ -26,7 +26,7 @@ How the "and" joins its parts says how likely the pair is one unit.
 
 - "Using the Hessian condition to find a minimum", with a second section that states where the condition stops
 - "Writing a paper", with a second section "Giving a talk"
-- "Say why each change was made", since the sentence that says why also says what changed
+- "Say why each change was made", since the answer to why also says what changed
 
 The advisory check `check-and-in-titles` lists each heading and div title that a pull request adds with an "and" in it,
 strong cases first.

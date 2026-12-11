@@ -3,7 +3,7 @@
 
 Advisory: always exits 0 and reports GitHub notices, never warnings,
 because the `annotation-gate` check fails a PR on a warning annotation.
-See the "Avoid "and" in a heading" section of chapters/paper-organization.qmd
+See the "Give each heading one topic" section of chapters/paper-organization.qmd
 for the rule and psw#801 for the design.
 
 Usage:
@@ -23,7 +23,8 @@ import re
 import subprocess
 import sys
 
-IGNORED = ("_extensions/", "latex-macros/", "_site/", "_freeze/", ".quarto/")
+IGNORED = ("_extensions/", "latex-macros/", "_site/", "_freeze/", ".quarto/",
+           ".reference-repos/", ".claude-pr/")
 
 PREPOSITIONS = (
     "about|above|across|after|against|among|around|as|at|before|between|by|"
@@ -54,7 +55,9 @@ def classify(title):
         return "strong", 'joins to a prepositional phrase ("and ' + word + '")'
     if re.fullmatch(WH_WORDS, word):
         return "strong", 'joins to a wh-clause ("and ' + word + '")'
-    if word.endswith("ing") and len(word) > 4:
+    opening = re.match(r"[A-Za-z]+", before.strip())
+    starts_with_action = bool(opening) and opening.group(0).lower().endswith("ing")
+    if starts_with_action and word.endswith("ing") and len(word) > 4:
         return "strong", 'joins to a second action ("and ' + word + '")'
     return "weak", "joins two noun phrases"
 

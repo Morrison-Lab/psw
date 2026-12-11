@@ -1,5 +1,5 @@
 # Lists headings and div titles that contain "and" on lines a PR adds,
-# strong cases first (psw#801; chapters/paper-organization.qmd, "Avoid "and" in a heading").
+# strong cases first (psw#801; chapters/paper-organization.qmd, "Give each heading one topic").
 # Advisory: it reports notices, never warnings, and always passes,
 # because annotation-gate fails a PR on a warning annotation.
 # A manual run lists every title in the tree.
