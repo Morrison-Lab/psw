@@ -358,7 +358,7 @@ Follow these principles when introducing new [term](#def-term)s:
   Among equivalent defining expressions that the name's meaning does not choose between
   (see [the rule on equivalent definitions](#choose-the-definition-the-name-means)),
   choose the one that makes the most important property visible.
-  For example, define the [mutual information](https://morrison-lab.github.io/ids/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
+  For example, define the [mutual information](https://morrison-lab.github.io/itds/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
 
   $$I(X; Y) \eqdef \entropyf{X} + \entropyf{Y} - \entropyf{X, Y},$$
 
