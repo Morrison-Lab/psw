@@ -12,7 +12,7 @@ How the "and" joins its parts says how likely the pair is one unit.
   A comma before the "and" in a title of two parts is a sign of this case too.
   Split the section, or name the concept that covers both parts.
 - **Two noun phrases, often one unit**:
-  "Terms and evidence" names one module, and so do "Words and sentences" and "Papers and presentations".
+  "Terms and evidence" names one module, and so do "Words and sentences" and "Papers and presentations". <!-- check-term-links: allow: quoted title, not a use of the term -->
   Keep such a pair when the section treats it as one subject.
   Split it when the section treats each noun on its own.
 
