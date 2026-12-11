@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 23:52:25 (PST)
+Last modified: 2026-12-10 23:59:35 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -269,7 +269,11 @@ The [`check-heading-levels` workflow](https://morrison-lab.github.io/gha/referen
 
 The same test applies one level up, to a website’s navigation. A sidebar section, or a navbar menu, is a grouping level: like a heading with subsections, it groups the entries under it, so it needs at least two entries. A section that holds one page adds a click and separates nothing, so link that page directly in the sidebar, at the section’s level, and keep the section’s label as the link text (Ezra, 2026-12-10). For example, the Introduction module of the [functional programming notes](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) holds one page, so its sidebar entry is a link to that page, labeled with the module’s number and name, not a collapsible section of that name with the page under it ([ifp#11](https://github.com/Morrison-Lab/ifp/pull/11)). The `check-heading-siblings` workflow flags a sidebar section or navbar menu with one entry when a pull request adds, changes, or deletes a line of it ([gha#2387](https://github.com/Morrison-Lab/gha/pull/2387)).
 
-# 7 Avoid forward references
+# 7 Keep the text in reading order
+
+A reader takes the text in the order it is written. The rules in this section keep each sentence readable from what comes before it.
+
+## 7.1 Avoid forward references
 
 A forward reference points the reader to content they have not reached yet. Common forms are:
 
@@ -304,7 +308,7 @@ A word such as “below” in an ordinary comparison, as in “values below the 
 
 When you insert or move a section, check the references that name a position, such as “the two sections above”, “the previous section”, or “the next exercises”. Name the target instead, as in “the sections on mortality and morbidity”, so that a later insertion does not make the position wrong. When the target has a cross-reference label, link it instead of describing its position: write “Exercises `@exr-a` through `@exr-b` establish the properties”, not “The next exercises establish the properties”.
 
-# 8 Lead with what is true
+## 7.2 Lead with what is true
 
 Do not state a claim and then retract or replace it a sentence or two later. Each sentence in such a passage can be true and cited; the defect is in the order. The reader builds a picture from the first sentence and has to discard it on reading the second. Common forms are:
 
@@ -330,7 +334,30 @@ Stating a wrong idea first is right when the reader already holds it and the pas
 
 The same rule applies to a review comment or reply that you revise. Where the platform allows replies, reply to the earlier comment with what is now true, instead of rewriting it. Where you can only edit the comment, replace its text with what is now true, and do not describe what it used to say.
 
-# 9 Links to videos and other media
+## 7.3 Keep the narrative intact when you insert or remove content
+
+An edit that inserts or removes a passage also changes the text around it (Ezra, 2026-12-10). Removing a passage includes moving it to another page or site, splitting a page, sending the passage to the outtakes, and deleting a duplicate. After the edit, read from the paragraph before the change to the paragraph after it, as a reader who never saw the old version, and check that each sentence still follows from the text now in front of it.
+
+- After removing a passage, read what stays behind. Rewrite or delete a transition that introduced the removed passage, such as “Next, we prove that the [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) misses the origin”, since it now introduces something else. Link each [term](../chapters/defining-terms.llms.md#def-term) or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that the remaining text uses and the removed passage defined to the place where it now lives.
+- After moving a definition or result away from its example, open the example with a sentence that states in words what the example applies, linked to its new home. Without that sentence the example illustrates nothing in the text before it. Do not copy the definition or result back to give the example something to follow: link it, as the rule to [link an earlier site’s definition](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition) asks.
+- After inserting a passage, read both of its edges. The sentence before the insertion should lead into it, and the sentence after the insertion should follow from the inserted text, not only from the text the insertion pushed away. Do not insert a passage between a statement and its example, or between a claim and the sentence that supports it.
+- After either kind of edit, check the references that name a position, as the [Avoid forward references](#avoid-forward-references) section describes.
+
+A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page.
+
+> **NOTE:**
+>
+> **Example 6 (Anchoring an example whose result moved away)**  
+>
+> A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
+>
+> > ❌ The hyperplane misses the origin. For the hyperplane of inputs with a predicted fuel economy of 25 miles per gallon, check that the origin is not on it.
+> >
+> > ✅ The hyperplane misses the origin. [A hyperplane with a nonzero offset does not contain the origin](https://morrison-lab.github.io/lads/linear-algebra-affine-subspaces.html#thm-hyperplane-origin). For the hyperplane of inputs with a predicted fuel economy of 25 miles per gallon, whose offset is not zero, check that the origin is not on it.
+>
+> In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.
+
+## 7.4 Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material in a short note right after the text the material supports. Do not collect the links in a list at the end of the document. If the material covers several sections, put the note after the first section the material supports. If the text the note supports is a question followed by its answer, put the note after the answer, not between them.
 
