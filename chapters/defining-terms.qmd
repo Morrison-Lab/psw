@@ -214,6 +214,27 @@ Follow these principles when introducing new [term](#def-term)s:
   Defining $\bar{\delta}$ as $\bar{y} - \mu$ states a result in place of the meaning,
   and hides that the symbol is a mean of the deviations.
 
+- **Among equivalent definitions, choose the one that the name means, and state the others as results:**
+  []{#choose-the-definition-the-name-means}
+  When a concept has several equivalent definitions,
+  define it by the one most directly tied to the plain-language meaning and the etymology of its name
+  (Ezra, 2026-12-09).
+  State each other definition as a result (a theorem, lemma, corollary, or proposition) after the definition,
+  with its proof or a citation of one.
+  For example, *[congruent](https://en.wiktionary.org/wiki/congruent)* comes from the Latin *congruere*, "to agree",
+  so define integers $a$ and $b$ to be congruent modulo $n$
+  when they leave the same remainder on division by $n$,
+  and state as a theorem that the congruence holds exactly when $n \divides (a - b)$.
+  As of 2026-12-09, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) by divisibility,
+  and a follow-up there moves it to the remainder form under this rule.
+  The divisibility form is shorter and is easier to use in proofs,
+  but it does not say in what way $a$ and $b$ agree.
+  The name then tells the reader what the definition says,
+  and each other form comes with the proof that it describes the same concept.
+  When the name's meaning does not pick one form,
+  for example because the name is a person's name,
+  choose by the rule for equivalent defining expressions under *Write the defining expression with the highest-level macros available* below.
+
 - **Put only the defining equation in a definition, and state equivalences as results:**
   A definition div displays one equation,
   the one that links the symbol of the defined [term](#def-term) to its definitional expression.
@@ -334,7 +355,8 @@ Follow these principles when introducing new [term](#def-term)s:
   Write each quantity in the defining expression with the [semantic macro](notation/shared-macros.qmd) of the highest-level concept that names it,
   such as `\entropyf{X}` for an entropy,
   not with the lower-level expression that the macro stands for.
-  Among equivalent defining expressions,
+  Among equivalent defining expressions that the name's meaning does not choose between
+  (see [the rule on equivalent definitions](#choose-the-definition-the-name-means)),
   choose the one that makes the most important property visible.
   For example, define the [mutual information](https://morrison-lab.github.io/ids/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
 
