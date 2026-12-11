@@ -13,6 +13,12 @@ With --base, report only titles on lines that the PR adds
 (`git diff REF...HEAD`); without it, scan every file.
 With no PATH, scan every .qmd and .md file outside the ignored folders.
 
+The strong-case test is a token heuristic, not a parser:
+it recognizes a comma, a preposition, a wh-word, or an -ing word after "and",
+so it misses other clauses and imperative verbs
+and can misread an -ing noun such as "Morning and evening".
+That is why the output is advisory.
+
 Put `<!-- check-and-in-titles: allow: <reason> -->` on a title's line
 when its "and" joins one unit.
 """
@@ -45,9 +51,9 @@ def classify(title):
         return None
     before = title[: match.start()]
     after = title[match.end():].strip()
+    if "," in before.rstrip().rstrip(","):
+        return "weak", "lists three or more items"
     if before.rstrip().endswith(","):
-        if "," in before.rstrip()[:-1]:
-            return "weak", "lists three or more items"
         return "strong", 'a comma before "and"'
     first = re.match(r"[A-Za-z][A-Za-z-]*", after)
     word = first.group(0).lower() if first else ""
@@ -145,11 +151,12 @@ def main():
 
     findings.sort(key=lambda f: (f[0] != "strong", f[1], f[2]))
     for level, path, number, title, why in findings:
-        hint = (
-            "Split the section or name the umbrella concept."
-            if level == "strong"
-            else "Keep it only if the pair is one unit."
-        )
+        if level == "strong":
+            hint = "Split the section or name the umbrella concept."
+        elif "lists" in why:
+            hint = "Check that every item is one topic of this section."
+        else:
+            hint = "Keep it only if the pair is one unit."
         print(
             f'::notice file={path},line={number},title="and" in a title ({level})::'
             f'"{title}" {why}. {hint}'
