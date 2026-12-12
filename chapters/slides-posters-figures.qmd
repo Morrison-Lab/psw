@@ -417,7 +417,7 @@ A contour plot needs its surface beside it, but a surface plot can stand alone.
   In HTML the 3D subfigure is the interactive plot;
   in PDF, Word, and PowerPoint it is the static view at a fixed angle.
 - A plot of one level set of a function of two variables is a level-curve plot too,
-  such as the line where a fitted regression plane takes one value,
+  such as the line where a [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) regression plane takes one value,
   or a classifier's decision boundary drawn among the inputs.
   Pair it with a 3D plot of the function,
   and in that plot draw the horizontal plane at the level
