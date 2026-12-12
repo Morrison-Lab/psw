@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-11 18:02:07 (PST)
+Last modified: 2026-12-11 18:24:20 (PST)
 
 > **NOTE:**
 >
@@ -177,6 +177,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write labs in both R and Python](../chapters/teaching.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching.llms.md#keep-expository-content-out-of-labs) section explains.
 - [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
+- [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Split a page](../chapters/teaching.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages.
 - [Open each page with a list of its prerequisites](../chapters/teaching.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
 - [Structure slides for the reader](../chapters/teaching.llms.md#structure-slides-for-the-reader).

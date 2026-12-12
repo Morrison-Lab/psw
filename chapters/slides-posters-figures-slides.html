@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-11 18:02:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-11 18:24:20 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -528,6 +528,7 @@
 <li><p>Use a 3D plot for a surface, with the function’s value on the vertical axis.</p></li>
 <li><p>Give every contour plot or level-curve plot of a function of two variables a corresponding 3D surface plot of the same function (Ezra, 2026-11-03), with the same colors and marked points. The pairing runs one way only: a 3D surface plot needs no contour plot beside it (Ezra, 2026-11-16: “every contour plot should have a corresponding 3d plot; not every 3d plot needs a corresponding contour plot”). Add the contour plot only when the reader needs to read values off the surface.</p></li>
 <li><p>Put a contour plot and its 3D surface plot in one figure, as two subfigures (Ezra, 2026-11-12: “why didn’t you pair the 2d and 3d figures as subfigures? that should be a psw principle by now”), so one caption describes both views, and a cross-reference such as “Figure 3b” names one of them (see <a href="#/sec-combine-panels">Combine panels with Quarto layout or in code</a>). In HTML the 3D subfigure is the interactive plot; in PDF, Word, and PowerPoint it is the static view at a fixed angle.</p></li>
+<li><p>A plot of one level set of a function of two variables is a level-curve plot too, such as the line where a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted</a> regression plane takes one value, or a classifier’s decision boundary drawn among the inputs. <!-- no-figure: a style rule, and the lds hyperplane example (lds#3914) draws one --> Pair it with a 3D plot of the function, and in that plot draw the horizontal plane at the level and the curve where it cuts the surface, so the reader sees the level set as a slice of the surface (Ezra, 2026-12-11: “shouldn’t that figure be 3d so that we can see that it corresponds to a slice of the model surface?”).</p></li>
 <li><p>Do not use 3D for data that are not a surface, such as bars or pie charts: perspective makes lengths and areas harder to compare.</p></li>
 <li><p>Choose the viewing angle so that the feature you discuss, such as the minimum, is not hidden, and label all three axes.</p></li>
 <li><p>Write a subscript in a plotly axis title with HTML, as in <code>"Feature 1, x&lt;sub&gt;1&lt;/sub&gt;"</code>, not with a Unicode subscript character such as subscript one (U+2081). An R session whose locale is not UTF-8 writes that character as the literal text <code>&lt;U+2081&gt;</code>, so the axis label on the page shows the escape code (measured on lds#3129, in a private repository). <code>matplotlib</code> does not read HTML, so write the static version’s label in mathtext, as in <code>"Feature 1, $x_1$"</code>.</p></li>
