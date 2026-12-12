@@ -262,6 +262,7 @@ Follow its link for the reasons and the exceptions.
   so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
 - [Split a page](teaching.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
   and put separate topics on separate pages.
+  Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](teaching.qmd#open-each-page-with-its-prerequisites),
   each linked to the div that states it.
 - [Structure slides for the reader](teaching.qmd#structure-slides-for-the-reader).
