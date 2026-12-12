@@ -1325,7 +1325,7 @@ leaves the reader no way to see where they are in it.
   (Ezra, 2026-12-11).
   A note that a section moved, if readers need one while a course runs,
   is one sentence in a section that has content of its own,
-  and comes out when the term ends.
+  and comes out when the course ends.
   The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html)
   flags a stub section a pull request adds or edits.
 - Link between the new pages where one page uses a concept that another page defines.
