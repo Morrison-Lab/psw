@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-11 17:05:24 (PST)
+Last modified: 2026-12-11 18:03:07 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -192,7 +192,7 @@ A [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of 
 
 - Put a contour plot and its 3D surface plot in one figure, as two subfigures (Ezra, 2026-11-12: “why didn’t you pair the 2d and 3d figures as subfigures? that should be a psw principle by now”), so one caption describes both views, and a cross-reference such as “Figure 3b” names one of them (see [Combine panels with Quarto layout or in code](#sec-combine-panels)). In HTML the 3D subfigure is the interactive plot; in PDF, Word, and PowerPoint it is the static view at a fixed angle.
 
-- A plot of one level set of a function of two variables is a level-curve plot too, such as the line where a [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) regression plane takes one value, or a classifier’s decision boundary drawn among the inputs. Pair it with a 3D plot of the function, and in that plot draw the horizontal plane at the level and the curve where it cuts the surface, so the reader sees the level set as a slice of the surface (Ezra, 2026-12-11: “shouldn’t that figure be 3d so that we can see that it corresponds to a slice of the model surface?”). Mark the same points in both views, in the same colors.
+- A plot of one level set of a function of two variables is a level-curve plot too, such as the line where a [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) regression plane takes one value, or a classifier’s decision boundary drawn among the inputs. Pair it with a 3D plot of the function, and in that plot draw the horizontal plane at the level and the curve where it cuts the surface, so the reader sees the level set as a slice of the surface (Ezra, 2026-12-11: “shouldn’t that figure be 3d so that we can see that it corresponds to a slice of the model surface?”).
 
 - Do not use 3D for data that are not a surface, such as bars or pie charts: perspective makes lengths and areas harder to compare.
 
