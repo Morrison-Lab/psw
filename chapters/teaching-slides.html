@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-11 18:24:20 (PST)</p>
+  <p class="date">Last modified: 2026-12-11 18:29:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1134,7 +1134,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <ul>
 <li>Split a page that fails either test into several pages, one coherent topic each. The <a href="https://morrison-lab.github.io/mds/">math prerequisites</a> page on measures, for example, became six pages for this reason.</li>
 <li>Split along the headings that already divide the page, and give each new page its own title and a short introduction.</li>
-<li>Keep the old section ids as stubs that link to the new pages, so links from other pages and other sites still reach the content.</li>
+<li>Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The <code>check-stub-sections</code> check in <a href="https://morrison-lab.github.io/gha/reference/check-stub-sections.html"><code>gha</code></a> flags a stub section a pull request adds or edits.</li>
 <li>Link between the new pages where one page uses a concept that another page defines.</li>
 <li>Do not delete anything to shorten a page: move it to the page where it belongs.</li>
 </ul>

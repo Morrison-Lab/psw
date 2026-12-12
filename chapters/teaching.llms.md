@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-11 18:24:20 (PST)
+Last modified: 2026-12-11 18:29:41 (PST)
 
 > **NOTE:**
 >
@@ -664,7 +664,7 @@ A page should load and finish rendering its math in under 5 seconds, and its scr
 
 - Split a page that fails either test into several pages, one coherent topic each. The [math prerequisites](https://morrison-lab.github.io/mds/) page on measures, for example, became six pages for this reason.
 - Split along the headings that already divide the page, and give each new page its own title and a short introduction.
-- Keep the old section ids as stubs that link to the new pages, so links from other pages and other sites still reach the content.
+- Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html) flags a stub section a pull request adds or edits.
 - Link between the new pages where one page uses a concept that another page defines.
 - Do not delete anything to shorten a page: move it to the page where it belongs.
 
