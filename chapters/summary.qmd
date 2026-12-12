@@ -257,6 +257,9 @@ Follow its link for the reasons and the exceptions.
   a lab links to the definitions and results that it uses,
   as the [Keep expository content out of labs](teaching.qmd#keep-expository-content-out-of-labs) section explains.
 - [Make figures accessible](teaching.qmd#make-figures-accessible).
+- [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
+  and in the 3D plot draw the plane at the level,
+  so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
 - [Split a page](teaching.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
   and put separate topics on separate pages.
 - [Open each page with a list of its prerequisites](teaching.qmd#open-each-page-with-its-prerequisites),
