@@ -147,8 +147,11 @@ it misses repeated mentions and one-word terms,
 and it can include an edited line that already held a use, or an ordinary word that matches a term.
 Count the uses by hand.
 By default it warns rather than fails.
-It also warns on an exercise that asks before defining,
-so mark that exercise's line with `<!-- check-forward-crossrefs: allow: asks before the definition -->`.
+It warns on an exercise that asks before defining
+only when a line of the exercise or its solution cites the definition's label
+or names a term of two or more words that the definition states.
+Check that such a line names the term only to lead into the definition,
+then mark each flagged line with `<!-- check-forward-crossrefs: allow: asks before the definition -->`.
 It cannot see a citation, in prose outside those divs, of a label further down the same page,
 or an exercise that needs a table without citing it.
 So it supports the read-through and does not replace it.
