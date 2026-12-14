@@ -68,7 +68,7 @@ Pose each task as an exercise, give students time to try it, and then show the s
   Do not show the code first and explain it afterwards.
 - Pose every calculation, derivation, or proof as an exercise,
   and put the worked steps in the solution.
-- Ask the question that a definition or theorem answers before stating it.
+- []{#ask-before-defining}Ask the question that a definition or theorem answers before stating it.
   The solution answers informally, in plain words,
   and the formal `#def-` or `#thm-` div follows the solution div.
 - Restate every result that a solution first derives in its own theorem-type div
