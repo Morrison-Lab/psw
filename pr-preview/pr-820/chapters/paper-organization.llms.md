@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 13:35:17 (PST)
+Last modified: 2026-12-14 14:01:28 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -271,7 +271,7 @@ The same test applies one level up, to a website’s navigation. A sidebar secti
 
 # 7 Keep the text in reading order
 
-A reader takes the text in the order it is written. The rules in this section keep each sentence readable from what comes before it.
+A reader takes the text in the order it is written. The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
 
 ## 7.1 Avoid forward references
 
@@ -359,28 +359,32 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 ## 7.4 Make each paragraph follow from the one before
 
-A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) sets this order for sentences. This section sets it for paragraphs, exercises, examples, figures, and tables.
+A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. Paragraphs, exercises, examples, figures, and tables follow the order that the rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) sets for sentences.
 
-- **Open from what the reader has:** begin each paragraph with an idea that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
+- **Open from what the reader has:** begin each paragraph with an idea the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
 - **Answer the question the text raised:** each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset says what question needs that data, after text that raises the question.
-- **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset it needs. A table that appears only in the exercise’s solution does not count, since the reader meets the exercise first. This is the rule to [avoid forward references](#avoid-forward-references), applied to exercises and examples.
-- **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A phrase that refers to something the reader never met is a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) the text does not support.
+- **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset it needs. A table that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table breaks the rule to [avoid forward references](#avoid-forward-references) even when it never cites the table.
+- **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) the text does not support, which the [guidance on what a reader has encountered](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) forbids.
 
-The same order holds across the pages of a site and the chapters of a book. Put content on the first page in reading order that needs it, not only on the page whose topic it fits best. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move and state the count with the reason for it.
+The same order holds across the pages of a site and the chapters of a book. Put content on the first page in reading order that needs it, not only on the page whose topic it fits best; for a term, the [guidance on defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move and state the count, with the reason for the move, in the recommendation and in the pull request description.
 
-To check a page, read it from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets it needs, and check that each one comes before it. Do this after writing a page and when reviewing a change to one, since an edit can break the order of text it did not touch.
+To check a page, read it from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets it needs, and check that each one comes before it. Read a page this way after writing it and when reviewing a change to it, since an edit can break the order of text it did not touch.
 
-The gha check `check-forward-crossrefs` flags an exercise or example that cites a table, figure, or other label defined later on the same page. It cannot see an exercise that needs a table without citing it, so read for that case yourself.
+The gha check [`check-forward-crossrefs`](https://github.com/Morrison-Lab/gha/pull/2454) flags an exercise or example that cites a table, figure, or other label defined later on the same page, a citation of a label defined on a later page, and a plain mention of a term whose definition comes on a later page. It cannot see an exercise that needs a table without citing it, so read for that case yourself.
 
 > **NOTE:**
 >
 > **Example 7 (Saying what question a dataset answers)**  
 >
-> > ❌ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts. The examples on this page classify the men of one cohort study. The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease.
+> > ❌ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
-> > ✅ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts. To see those pieces, we need data with a class to predict. The Western Collaborative Group Study followed 3154 middle-aged men and recorded which of them developed coronary heart disease. The examples on this page predict that outcome from each man’s systolic blood pressure.
+> > The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease. The examples on this page classify the men of that study.
+> >
+> > ✅ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
+> >
+> > A rule of this kind can answer a question such as: can a man’s systolic blood pressure predict whether he develops coronary heart disease? Such a rule splits the blood pressures into two pieces, one for each answer. The Western Collaborative Group Study followed 3154 middle-aged men and recorded which of them developed coronary heart disease, so its data can test such a rule.
 >
-> In the ❌ version, the second sentence turns from classification rules to a cohort study with no link, and “the examples” names examples that the reader has not met. In the ✅ version, the second sentence opens from the pieces that the first sentence ended on and says why data is needed, the study supplies the data, and the last sentence states the question that the examples answer.
+> In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph ended on, states the question that such a rule answers, and only then brings in the study whose data can answer it.
 
 > **NOTE:**
 >
@@ -400,7 +404,7 @@ The gha check `check-forward-crossrefs` flags an exercise or example that cites 
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and year.
 > >
-> > ✅ Does horsepower change a car’s miles per gallon once weight, acceleration, and model year are held fixed? Figure 6 answers this inference question. It shows the estimated change in miles per gallon for one standard deviation more of each of the four inputs, holding the other three fixed.
+> > ✅ Among cars that match in three of horsepower, weight, acceleration, and model year, how much does miles per gallon differ with the fourth? Figure 6 answers this inference question. For each of the four inputs, it shows the estimated difference in miles per gallon for one standard deviation more of that input, holding the other three fixed.
 >
 > In the ❌ version, the figure is said to ask a question that the text never states, so the reader has to guess what the figure is for. In the ✅ version, the first sentence asks the question, and the figure answers it.
 

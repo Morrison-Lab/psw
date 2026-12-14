@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 13:35:17 (PST)
+Last modified: 2026-12-14 14:01:28 (PST)
 
 > **NOTE:**
 >
@@ -106,7 +106,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
-- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): each paragraph answers a question the text before it raised, each exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset it needs, and “the question” or “the examples” names something the text has stated; across pages, put content on the first page in reading order that needs it, and count the earlier links and plain mentions a move would turn into forward references.
+- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): each paragraph answers a question the text before it raised. Each exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset it needs. “The question” or “the examples” names something the text has stated. Across pages, put content on the first page in reading order that needs it. Before moving content, count the earlier links and plain mentions the move would turn into forward references. State that count in the recommendation and in the pull request description.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 
