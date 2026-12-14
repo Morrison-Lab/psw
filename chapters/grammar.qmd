@@ -42,9 +42,15 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/scope-ambiguity.qmd >}}
 
-# Name the object of a relational noun
+# Complete a word that names a relation {#name-the-object-of-a-relational-noun}
+
+## Name the object of a relational noun {#relational-nouns}
 
 {{< include grammar/relational-nouns.qmd >}}
+
+## State what a necessity word is for {#state-what-a-necessity-word-is-for}
+
+{{< include grammar/necessity-words.qmd >}}
 
 # Give every clause its own verb
 
