@@ -159,7 +159,7 @@ Follow its link for the reasons and the exceptions.
   and open an example whose definition or result moved away with a linked statement of it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
-  open each paragraph from an idea the reader already has, and end it with the new idea.
+  open each paragraph from an idea that the reader already has, and end it with the new idea.
   Each paragraph answers a question that the text before it raised.
   Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
   Write "the question" or "the examples" only after the text states the question or the examples.

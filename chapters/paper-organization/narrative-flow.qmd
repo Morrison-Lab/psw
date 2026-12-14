@@ -6,11 +6,11 @@ Paragraphs, exercises, examples, figures, and tables follow the same order:
 what the reader already knows comes first, and new information comes last.
 
 - **Open from what the reader has:**
-  begin each paragraph with an idea the reader already has,
+  begin each paragraph with an idea that the reader already has,
   usually one that the text before it ended on,
   and end the paragraph with the new idea.
   A paragraph that shares nothing with the one before it is a [non sequitur](conciseness.qmd#connect-each-sentence-to-the-one-before).
-- **Answer the question the text raised:**
+- **Answer the question that the text raised:**
   each paragraph answers a question that the text before it made the reader ask.
   A paragraph that introduces a dataset says what question needs that data,
   after text that raises the question.
@@ -19,6 +19,9 @@ what the reader already knows comes first, and new information comes last.
   A table that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
   An exercise or example that needs a later table breaks this rule even when it never cites the table.
+  This bullet is the rule to [avoid forward references](#avoid-forward-references) applied to exercises and examples,
+  and its exception holds here too:
+  when no order works, keep the reference as a working link that says where the content is.
 - **Name every referent:**
   "the question", "the examples", and "this data" each refer to something,
   so the text must state the question, the examples, or the data before the phrase.
@@ -31,7 +34,7 @@ The same order holds across the pages of a site and the chapters of a book.
 Put content on the first page in reading order that needs it,
 not on a later page whose topic it fits better;
 for a term, the [guidance on defining terms](defining-terms.qmd#define-in-the-earliest-document) already says to define it in the earliest document that needs it.
-Judge a move, split, or merge of pages by the reader's whole path through them, not by the one page it tidies.
+Judge a move, split, or merge of pages by the reader's whole path through them, not by the one page that it tidies.
 Moving a definition to a later page turns every earlier use of it into a forward reference,
 whether that use is a link or a plain mention of the term,
 so count those uses before the move.
@@ -64,7 +67,7 @@ and review a change to it as the [section on keeping the narrative intact](#keep
 >
 > A rule of this kind can answer a question about one man:
 > given his systolic blood pressure, will he develop coronary heart disease?
-> To learn how often its answers are right,
+> To learn how often the rule's answers are right,
 > we need men whose blood pressure and outcome are both known.
 > The Western Collaborative Group Study followed 3154 middle-aged men and recorded both.
 
@@ -73,7 +76,7 @@ the second paragraph turns from classification rules to a cohort study with noth
 and "the examples" names examples that the reader has not met.
 In the ✅ version,
 the second paragraph opens from the rule that the first paragraph describes,
-states a question about one man that such a rule answers,
+states a question that such a rule answers about one man,
 says what data would show how well the rule answers it,
 and only then brings in the study that has that data.
 
@@ -128,15 +131,15 @@ The gha check [`check-forward-crossrefs`](https://morrison-lab.github.io/gha/ref
 
 - an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div that cites a label defined later on its own page;
 - a citation of a label defined on a later page;
-- a plain mention of a term of two or more words, by default, whose definition comes later.
+- a plain mention of a term whose definition comes later (by default, only a term of two or more words).
 
 On a pull request, it compares the site with the pull request's merge base
-and reports every forward reference that the change creates,
+and reports the forward references that the change creates,
 including one that a deletion creates, such as removing the earlier of two copies of a definition.
 It does not see a change inside a submodule.
-Its whole-tree mode reports the forward references on the whole site,
-but it reports each term once per page and, by default, only terms of two or more words.
-So its total is a floor for the count to state before and after a move, not the count itself.
+Its whole-tree mode reports the forward references on the whole site.
+In both modes it reports each term once per page and, by default, only terms of two or more words.
+So the number it reports is a floor for the count of uses that a move strands, not the count itself.
 By default it warns rather than fails.
 It cannot see a citation, in prose outside those divs, of a label further down the same page,
 or an exercise that needs a table without citing it.
