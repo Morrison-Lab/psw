@@ -188,6 +188,12 @@ custom-callout:
     color: "#4E342E"  # dark cocoa
   remark:
     color: "#AD1457"  # dark magenta
+  # A definition from another page or site, restated in the page's notation,
+  # linked to its #def- div (defining-terms.qmd, gha check-recall-links).
+  recall:
+    title: "Recall"
+    icon-symbol: "fa-rotate-left"
+    color: "#66BB6A"  # light green: a tint of the definition green
 
 format:
   html:

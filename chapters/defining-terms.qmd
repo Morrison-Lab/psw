@@ -951,6 +951,26 @@ Follow these principles when introducing new [term](#def-term)s:
   >
   > ✅ The mean of a regression model is a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the predictors.
 
+- **Put a definition restated in local notation in a recall div:**
+  []{#restate-a-definition-in-a-recall-div}
+  Sometimes a page needs another page's definition in front of the reader,
+  written in the page's own notation.
+  Put that restatement in a `.recall` div, titled "Recall: " and the term,
+  and link the original `#def-` div from inside it (Ezra, 2026-12-14).
+  A recall div is not numbered and adds no `#def-` id,
+  so the original stays the one definition of the term,
+  and the link tells the reader where it lives.
+  Without the link, a restatement reads as a second definition,
+  which drifts from the original as either changes.
+  The [`check-recall-links`](https://github.com/Morrison-Lab/gha/tree/main/check-recall-links) check fails a pull request
+  that adds or edits a recall div with no link to a `#def-` id.
+
+  ::: {.recall title="Recall: hyperplane"}
+  In this page's notation, a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-hyperplane)
+  is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) $\set{ \vx : \dprod{\vcoef}{\vx} + \coef{0} = 0 }$,
+  with a nonzero [normal vector](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-normal-vector) $\vcoef$.
+  :::
+
 - **Keep an entrenched misnomer, and clarify it once:**
   Some names the literature has fixed are technically wrong,
   such as "linear regression" for a model with an [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term),
