@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-11 18:29:41 (PST)
+Last modified: 2026-12-13 19:20:17 (PST)
 
 > **NOTE:**
 >
@@ -196,7 +196,9 @@ When you reread a sentence and stumble, find the point where your first reading 
 
 [Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When every modifier is a noun, the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section gives the same advice.
 
-# 4 Name the object of a relational noun
+# 4 Complete a word that names a relation
+
+## 4.1 Name the object of a relational noun
 
 Some nouns name a relation, so they are incomplete without the thing they relate to. Relational nouns include:
 
@@ -230,6 +232,23 @@ A noun that names a characteristic is relational too: a bias, a [variance](https
 >
 > Version 1 never says what has the bias, so a reader who meets it as a theorem title cannot tell whether it is the bias of a coefficient estimate, a prediction, or a whole fitted model. Version 2 names the class of objects, predictions at an input $\predvar$, and names $\predvar$ again where the two functions are compared, instead of pointing back to it with “there”.
 
+## 4.2 State what a necessity word is for
+
+A necessity word says that an action or a property is needed: *should*, *must*, *needs to*, *ought to*, *has to*, or *is required*. Like a [relational noun](#relational-nouns), it is incomplete on its own, because an action is needed only *for* some purpose or *under* some condition. When the purpose is missing, the reader cannot tell whether the claim is a mathematical requirement, a convention, or the writer’s preference, or what goes wrong if the advice is ignored.
+
+Name the purpose or the condition in the same sentence or the one before it, for example with a clause that starts with “for”, “so that”, or “otherwise”. The purpose can stay unstated only when the sentence before already names it, or when the requirement sits in a list whose heading names the goal.
+
+> **NOTE:**
+>
+> **Example 12 (Stating what a requirement is for)**  
+>
+> > 1.  ❌ The sample size should be large.
+> > 2.  ✅ For the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) to be approximately Gaussian, the sample size must be large.
+> > 3.  ❌ Predictors should be standardized before fitting a lasso model.
+> > 4.  ✅ Predictors should be standardized before fitting a lasso model, so that the penalty shrinks every coefficient on the same scale.
+>
+> Version 1 does not say what a small sample would break, so the reader cannot judge how large is large enough. Version 2 names the goal, an approximately Gaussian sample mean, so the reader knows that the Gaussian approximation decides how large the sample must be. Version 3 does not say why standardizing helps, so the reader cannot tell whether the step applies to their data. Version 4 gives the reason, so a reader whose predictors already share one scale knows that the step changes nothing.
+
 # 5 Give every clause its own verb
 
 Give every clause its own verb. Do not leave a verb out of a clause and let the reader copy it from the clause before. Linguists call this omission *gapping*, a kind of *ellipsis*: in “statistics calls it the intercept, and machine learning the bias”, the second clause has lost “calls it”. A clause that has lost its verb and everything after it, as in “statistics calls it the intercept, and machine learning too”, has the same problem.
@@ -238,7 +257,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 12 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
+> **Example 13 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
 >
 > > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
@@ -280,7 +299,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 13 (Plain and fronted forms)**  
+> **Example 14 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -296,7 +315,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 14 (Adding the serial comma)**  
+> **Example 15 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >

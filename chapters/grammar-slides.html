@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-11 18:29:41 (PST)</p>
+  <p class="date">Last modified: 2026-12-13 19:20:17 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -438,7 +438,11 @@
 <p><a href="#/def-scope-ambiguity">Scope ambiguity</a> is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When every modifier is a noun, the <a href="../chapters/inclusive-writing.html#rewrite-noun-strings-and-hidden-verbs">Rewrite noun strings and hidden verbs</a> section gives the same advice.</p>
 </section>
 <section id="name-the-object-of-a-relational-noun" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Name the object of a relational noun</h2>
+<h2><span class="header-section-number">4</span> Complete a word that names a relation</h2>
+</section>
+<section class="slide level2">
+
+<h3 data-number="4.1" id="relational-nouns"><span class="header-section-number">4.1</span> Name the object of a relational noun</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -470,6 +474,22 @@
 </ol>
 <p>Version 1 never says what has the bias, so a reader who meets it as a theorem title cannot tell whether it is the bias of a coefficient estimate, a prediction, or a whole fitted model. Version 2 names the class of objects, predictions at an input <span class="math inline">\(\predvar\)</span>, and names <span class="math inline">\(\predvar\)</span> again where the two functions are compared, instead of pointing back to it with “there”.</p>
 </div>
+<h3 data-number="4.2" id="state-what-a-necessity-word-is-for"><span class="header-section-number">4.2</span> State what a necessity word is for</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<p>A necessity word says that an action or a property is needed: <em>should</em>, <em>must</em>, <em>needs to</em>, <em>ought to</em>, <em>has to</em>, or <em>is required</em>. Like a <a href="#/relational-nouns">relational noun</a>, it is incomplete on its own, because an action is needed only <em>for</em> some purpose or <em>under</em> some condition. When the purpose is missing, the reader cannot tell whether the claim is a mathematical requirement, a convention, or the writer’s preference, or what goes wrong if the advice is ignored.</p>
+<p>Name the purpose or the condition in the same sentence or the one before it, for example with a clause that starts with “for”, “so that”, or “otherwise”. The purpose can stay unstated only when the sentence before already names it, or when the requirement sits in a list whose heading names the goal.</p>
+<div id="exm-necessity-word-purpose" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Stating what a requirement is for)</strong></span> &nbsp;</p>
+<ol type="1">
+<li class="fragment">❌ The sample size should be large.</li>
+<li class="fragment">✅ For the <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> to be approximately Gaussian, the sample size must be large.</li>
+<li class="fragment">❌ Predictors should be standardized before fitting a lasso model.</li>
+<li class="fragment">✅ Predictors should be standardized before fitting a lasso model, so that the penalty shrinks every coefficient on the same scale.</li>
+</ol>
+<p>Version 1 does not say what a small sample would break, so the reader cannot judge how large is large enough. Version 2 names the goal, an approximately Gaussian sample mean, so the reader knows that the Gaussian approximation decides how large the sample must be. Version 3 does not say why standardizing helps, so the reader cannot tell whether the step applies to their data. Version 4 gives the reason, so a reader whose predictors already share one scale knows that the step changes nothing.</p>
+</div>
 </section>
 <section id="give-every-clause-its-own-verb" class="slide level2" data-number="5">
 <h2><span class="header-section-number">5</span> Give every clause its own verb</h2>
@@ -479,7 +499,7 @@
 <p>Give every clause its own verb. Do not leave a verb out of a clause and let the reader copy it from the clause before. Linguists call this omission <em>gapping</em>, a kind of <em>ellipsis</em>: <!-- no-figure: grammatical ellipsis, not the conic --> in “statistics calls it the intercept, and machine learning the bias”, <!-- check-term-links: allow: a quoted example, where "bias" names an intercept, not the estimator bias that def-bias defines --> the second clause has lost “calls it”. A clause that has lost its verb and everything after it, as in “statistics calls it the intercept, and machine learning too”, has the same problem.</p>
 <p>A reader has to notice the gap, find the verb it stands for, and carry it over. A reader who is learning English may not see the gap at all, and may read “machine learning the bias” as a phrase about learning. <!-- check-term-links: allow: quotes the example above, where "bias" names an intercept, not the estimator bias --> Writing the verb out costs a word or two.</p>
 <div id="exm-dropped-verb" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Restoring a dropped verb)</strong></span> From a definition of the offset of an <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map">affine map</a>, in the lads notes: <!-- check-term-links: allow: "offset" names the term of the quoted lads definition, and this wording predates the repointing --></p>
+<p><span class="theorem-title"><strong>Example 13 (Restoring a dropped verb)</strong></span> From a definition of the offset of an <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map">affine map</a>, in the lads notes: <!-- check-term-links: allow: "offset" names the term of the quoted lads definition, and this wording predates the repointing --></p>
 <blockquote>
 <p>❌ In the definition of an affine map, the vector <span class="math inline">\(\vec{b}\)</span> is called the offset of <span class="math inline">\(f\)</span> (statistics also calls it the intercept, and machine learning the bias). <!-- check-term-links: allow: quoted ❌ example, where "bias" names an intercept, not the estimator bias --></p>
 <p>✅ In the definition of an affine map, the vector <span class="math inline">\(\vb\)</span> is called the offset of <span class="math inline">\(f\)</span>. Statistics also calls it the intercept, and machine learning calls it the bias. <!-- check-term-links: allow: quoted ✅ example, where "bias" names an intercept, not the estimator bias --></p>
@@ -517,7 +537,7 @@
 </ul>
 <p><strong>Guideline.</strong> Front an appositive when it is short, familiar to the reader, and describes the subject. Keep the plain “X is Y” form when the description is the new information the paper depends on, when it is long, or when the subject is a pronoun without a clear antecedent.</p>
 <div id="exm-appositive-fronting" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Plain and fronted forms)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Plain and fronted forms)</strong></span> &nbsp;</p>
 <blockquote>
 <p>Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.</p>
 <p>Fronted: A disease complex with a multifactorial etiology, BRD is a leading cause of mortality in both preweaned calves and weaned cattle.</p>
@@ -533,7 +553,7 @@
 <p>In a list of three or more items, put a comma before the “and” or “or” that closes the list. This comma is called the <em>serial comma</em>, or the <em>Oxford comma</em>. With it, the reader sees where each item ends, and does not have to guess whether the last two items form a pair.</p>
 <p>Write “the mean, the median, and the mode”, not “the mean, the median and the mode”. <!-- check-serial-comma: allow --> The same holds when the items are long, are split across source lines, or contain math.</p>
 <div id="exm-serial-comma" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Adding the serial comma)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Adding the serial comma)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ We compare the lasso, ridge regression and elastic net. <!-- check-serial-comma: allow --></p>
 <p>✅ We compare the lasso, ridge regression, and elastic net.</p>

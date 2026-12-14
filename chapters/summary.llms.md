@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-11 18:29:41 (PST)
+Last modified: 2026-12-13 19:20:17 (PST)
 
 > **NOTE:**
 >
@@ -146,7 +146,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
-- [Name the object of a relational noun](../chapters/grammar.llms.md#name-the-object-of-a-relational-noun).
+- [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
+- [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
 - [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
