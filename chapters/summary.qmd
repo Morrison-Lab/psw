@@ -159,11 +159,11 @@ Follow its link for the reasons and the exceptions.
   and open an example whose definition or result moved away with a linked statement of it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
-  each paragraph answers a question the text before it raised.
-  Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset it needs.
-  "The question" or "the examples" names something the text has stated.
+  each paragraph answers a question that the text before it raised.
+  Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
+  "The question" or "the examples" names something that the text has stated.
   Across pages, put content on the first page in reading order that needs it.
-  Before moving content, count the earlier links and plain mentions the move would turn into forward references.
+  Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
   State that count in the comment or issue that proposes the move and in the pull request description.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
