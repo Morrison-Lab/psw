@@ -966,8 +966,9 @@ Follow these principles when introducing new [term](#def-term)s:
   that adds or edits a recall div with no link to a `#def-` id.
 
   ::: {.recall title="Recall: hyperplane"}
+  <!-- no-figure: this example shows recall-div markup; the linked mds definition has the figure -->
   In this page's notation, a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-hyperplane)
-  is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) $\set{ \vx : \dprod{\vcoef}{\vx} + \coef{0} = 0 }$,
+  is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
   with a nonzero [normal vector](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-normal-vector) $\vcoef$.
   :::
 
