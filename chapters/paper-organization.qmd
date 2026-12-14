@@ -586,6 +586,10 @@ so the example reads as an application of the result.
 
 :::
 
+## Make each paragraph follow from the one before
+
+{{< include paper-organization/narrative-flow.qmd >}}
+
 ## Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material

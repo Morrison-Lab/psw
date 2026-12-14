@@ -1,0 +1,105 @@
+A page reads as one argument
+when each paragraph starts from what the reader already has
+and answers a question that the text before it raised.
+The rule to [start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows) sets this order for sentences.
+This section sets it for paragraphs, exercises, examples, figures, and tables.
+
+- **Open from what the reader has:**
+  begin each paragraph with an idea that the text before it ended on,
+  and end the paragraph with the new idea.
+  A paragraph that shares nothing with the one before it is a [non sequitur](conciseness.qmd#connect-each-sentence-to-the-one-before).
+- **Answer the question the text raised:**
+  each paragraph answers a question that the text before it made the reader ask.
+  A paragraph that introduces a dataset says what question needs that data,
+  after text that raises the question.
+- **Introduce everything before it is used:**
+  an exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset it needs.
+  A table that appears only in the exercise's solution does not count,
+  since the reader meets the exercise first.
+  This is the rule to [avoid forward references](#avoid-forward-references), applied to exercises and examples.
+- **Name every referent:**
+  "the question", "the examples", and "this data" each refer to something,
+  so the text must state the question, the examples, or the data before the phrase.
+  A figure does not ask a question:
+  the text asks it, and the figure answers it.
+  A phrase that refers to something the reader never met is a [presupposition](defining-terms.qmd#def-presupposition) the text does not support.
+
+To check a page, read it from top to bottom as a student who is meeting it for the first time.
+At each paragraph, name the question it answers and the earlier text that raised that question.
+At each exercise or example, list the tables, figures, terms, and datasets it needs,
+and check that each one comes before it.
+Do this after writing a page and when reviewing a change to one,
+since an edit can break the order of text it did not touch.
+
+The gha check `check-forward-crossrefs` flags an exercise or example that cites a table, figure, or other label defined later on the same page.
+It cannot see an exercise that needs a table without citing it,
+so read for that case yourself.
+
+::: {#exm-flow-dataset-question}
+
+# Saying what question a dataset answers
+
+<!-- no-figure: the example shows the order of sentences in a paragraph; a plot of the cohort's data would not show the writing rule -->
+
+> ❌ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts.
+> The examples on this page classify the men of one cohort study.
+> The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease.
+>
+> ✅ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts.
+> To see those pieces, we need data with a class to predict.
+> The Western Collaborative Group Study followed 3154 middle-aged men and recorded which of them developed coronary heart disease.
+> The examples on this page predict that outcome from each man's systolic blood pressure.
+
+In the ❌ version,
+the second sentence turns from classification rules to a cohort study with no link,
+and "the examples" names examples that the reader has not met.
+In the ✅ version,
+the second sentence opens from the pieces that the first sentence ended on and says why data is needed,
+the study supplies the data,
+and the last sentence states the question that the examples answer.
+
+:::
+
+::: {#exm-flow-exercise-after-table}
+
+# Placing an exercise after the table it needs
+
+<!-- no-figure: the example shows the order of an exercise and a table; the table itself is described in the quoted text -->
+
+A page of machine learning notes asks students to translate a sentence into the words statisticians use.
+
+> ❌ An exercise asks: rewrite "We trained a model on the features to predict the output, and learned the bias along with the other weights" the way a statistician would say it. <!-- check-term-links: allow: quoted vocabulary words from a word table, not uses of the terms -->
+> Its solution then gives a table that pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*. <!-- check-term-links: allow: quoted vocabulary words from a word table, not uses of the terms -->
+>
+> ✅ A table pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*. <!-- check-term-links: allow: quoted vocabulary words from a word table, not uses of the terms -->
+> An exercise then asks: using the table, rewrite "We trained a model on the features to predict the output, and learned the bias along with the other weights" the way a statistician would say it. <!-- check-term-links: allow: quoted vocabulary words from a word table, not uses of the terms -->
+
+In the ❌ version,
+the student meets the exercise before the words it tests,
+so the exercise asks for knowledge that the page has not given.
+In the ✅ version,
+the table comes first,
+and the exercise asks the student to apply it.
+
+:::
+
+::: {#exm-flow-state-the-question}
+
+# Stating the question that a figure answers
+
+<!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
+
+> ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and year.
+>
+> ✅ Does horsepower change a car's miles per gallon once weight, acceleration, and model year are held fixed?
+> Figure 6 answers this inference question.
+> It shows the estimated change in miles per gallon for one standard deviation more of each of the four inputs, holding the other three fixed.
+
+In the ❌ version,
+the figure is said to ask a question that the text never states,
+so the reader has to guess what the figure is for.
+In the ✅ version,
+the first sentence asks the question,
+and the figure answers it.
+
+:::

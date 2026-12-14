@@ -157,6 +157,11 @@ Follow its link for the reasons and the exceptions.
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,
   and open an example whose definition or result moved away with a linked statement of it.
+- Make each paragraph follow from the one before
+  (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
+  each paragraph answers a question the text before it raised,
+  each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset it needs,
+  and "the question" or "the examples" names something the text has stated.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
