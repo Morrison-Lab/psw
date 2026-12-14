@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 15:42:40 (PST)
+Last modified: 2026-12-14 15:53:08 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -303,7 +303,7 @@ Four cases are not forward references to fix:
 - An overview near the start that previews the structure of the whole document, such as “Section 2 describes the data, and Section 3 gives the results”. The reader is not meant to resolve the preview immediately.
 - An overview of a group of items, such as “The next four exercises establish the properties of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function)”. Put it in its own paragraph before the first item, not inside the first item, because it describes the whole group and an item that carries it reads wrongly alone, or on its own slide. [Write about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text): say “The negative gradient decreases the cost function the most”, not “This exercise shows that the negative gradient is the best direction”.
 - A sentence that names a figure or table placed beside it, such as “Table 2 shows the estimates”. The reader encounters the table at once.
-- An exercise, with its solution, that asks the question a following definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) answers, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires. The exercise uses the idea before its name on purpose, and the definition or result that follows it gives the name.
+- An exercise, with its solution, that asks the question that a following definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) answers, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires. The exercise uses the idea before its name on purpose, and the definition or result that follows it gives the name.
 
 A word such as “below” in an ordinary comparison, as in “values below the detection limit”, is not a pointer at all.
 
@@ -413,7 +413,7 @@ A program can do part of the read-through. The gha check [`check-forward-crossre
 - a citation of a label defined on a later page;
 - a plain mention of a term whose definition comes later (by default, only a term of two or more words).
 
-On a pull request, it compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page and, by default, only terms of two or more words. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It also warns on an exercise that asks before defining, so mark that exercise’s line with `<!-- check-forward-crossrefs: allow: asks before the definition -->`. It cannot see a citation, in prose outside those divs, of a label further down the same page, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
+On a pull request, it compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page and, by default, only terms of two or more words. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Check that such a line names the term only to lead into the definition, then mark each flagged line with `<!-- check-forward-crossrefs: allow: asks before the definition -->`. It cannot see a citation, in prose outside those divs, of a label further down the same page, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
 ## 7.5 Links to videos and other media
 
