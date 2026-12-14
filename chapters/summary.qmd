@@ -211,7 +211,10 @@ Follow its link for the reasons and the exceptions.
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
   when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
-- [Name the object of a relational noun](grammar.qmd#name-the-object-of-a-relational-noun).
+- [Name the object of a relational noun](grammar.qmd#relational-nouns).
+- [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for):
+  after "should", "must", "needs to", or "ought to", name the purpose or condition,
+  unless the same sentence or the one before already states it.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.

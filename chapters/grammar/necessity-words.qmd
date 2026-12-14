@@ -1,0 +1,33 @@
+A necessity word says that something is needed:
+*should*, *must*, *needs to*, *ought to*, *has to*, or *is required*.
+Like a relational noun, it is incomplete on its own,
+because a thing is needed only *for* some purpose or *under* some condition.
+When the purpose is missing,
+the reader cannot tell whether the claim is a mathematical requirement, a convention, or the writer's preference,
+or what goes wrong if the advice is ignored.
+
+Name the purpose or the condition in the same sentence or the one before it,
+for example with "for ...", "so that ...", or "otherwise ...".
+The purpose can stay implicit only when the sentence or the one before already states it,
+as in a list of requirements under a heading that names their goal.
+
+::: {#exm-necessity-word-purpose}
+
+## Stating what a requirement is for
+
+> 1. ❌ The sample size should be large.
+> 2. ✅ For the sample mean to be approximately normally distributed,
+>    the sample size must be large.
+> 3. ❌ Predictors should be standardized before fitting a lasso model.
+> 4. ✅ Predictors should be standardized before fitting a lasso model,
+>    so that the penalty shrinks every coefficient on the same scale.
+
+Version 1 does not say what a small sample would break,
+so the reader cannot judge how large is large enough.
+Version 2 names the goal, an approximately normal sample mean,
+which tells the reader which result sets the threshold.
+Version 3 reads as a habit.
+Version 4 gives the reason,
+so a reader whose predictors already share one scale knows that the step changes nothing.
+
+:::
