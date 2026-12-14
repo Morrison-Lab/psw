@@ -162,10 +162,12 @@ Follow its link for the reasons and the exceptions.
   open each paragraph from an idea that the reader already has, and end it with the new idea.
   Each paragraph answers a question that the text before it raised.
   Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
+  An exercise that leads into a definition, as the [rule to ask before defining](teaching.qmd#exm-exercise-before-definition) requires, is not a use of the term that it defines.
   Write "the question" or "the examples" only after the text states the question or the examples.
   Across pages, put content on the first page in reading order that needs it.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
   State that count in the comment or issue that proposes the move and in the pull request description.
+  Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)

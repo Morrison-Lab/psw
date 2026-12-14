@@ -19,9 +19,12 @@ what the reader already knows comes first, and new information comes last.
   A table that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
   An exercise or example that needs a later table breaks this rule even when it never cites the table.
-  This bullet is the rule to [avoid forward references](#avoid-forward-references) applied to exercises and examples,
-  and its exception holds here too:
-  when no order works, keep the reference as a working link that says where the content is.
+  An exercise that leads into a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) is not a use of the term that it defines:
+  the [rule to ask before defining](teaching.qmd#exm-exercise-before-definition) puts that exercise first on purpose.
+  The rule still forbids an exercise that tests a term, table, or dataset that the page has not yet given.
+  Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,
+  and that rule's exception holds too:
+  when no order works, add or keep a working link to the content that says where it is.
 - **Name every referent:**
   "the question", "the examples", and "this data" each refer to something,
   so the text must state the question, the examples, or the data before the phrase.
@@ -139,7 +142,10 @@ including one that a deletion creates, such as removing the earlier of two copie
 It does not see a change inside a submodule.
 Its whole-tree mode reports the forward references on the whole site.
 In both modes it reports each term once per page and, by default, only terms of two or more words.
-So the number it reports is a floor for the count of uses that a move strands, not the count itself.
+So the number it reports is not the count of uses that a move strands, nor a bound on it:
+it misses repeated mentions and one-word terms,
+and it can include an edited line that already held a use, or an ordinary word that matches a term.
+Count the uses by hand.
 By default it warns rather than fails.
 It cannot see a citation, in prose outside those divs, of a label further down the same page,
 or an exercise that needs a table without citing it.
