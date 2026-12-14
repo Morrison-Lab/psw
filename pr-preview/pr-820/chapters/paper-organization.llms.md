@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 14:20:41 (PST)
+Last modified: 2026-12-14 14:33:38 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -359,38 +359,42 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 ## 7.4 Make each paragraph follow from the one before
 
-A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. Paragraphs, exercises, examples, figures, and tables follow the order that the rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) sets for sentences.
+A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order.
 
 - **Open from what the reader has:** begin each paragraph with an idea the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
 - **Answer the question the text raised:** each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset says what question needs that data, after text that raises the question.
-- **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset it needs. A table that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table breaks this rule even when it never cites the table.
-- **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) the text does not support, which the [guidance on what a reader has encountered](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) forbids.
+- **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. A table that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table breaks this rule even when it never cites the table.
+- **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) that the text does not support. The [guidance on what a reader has encountered](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) forbids such a presupposition.
 
 The same order holds across the pages of a site and the chapters of a book. Put content on the first page in reading order that needs it, not on a later page whose topic it fits better; for a term, the [guidance on defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
 
-To check a page, read it from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets it needs, and check that each one comes before it. Read a page this way after writing it, and review a change to it as the [section on keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) describes.
+To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the [section on keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) describes.
 
 > **NOTE:**
 >
 > **Example 7 (Saying what question a dataset answers)**  
 >
-> > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts.\> Each piece holds the feature vectors that the rule assigns to its class.\> The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease. The examples on this page classify the men of that study.
+> > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
-> > ✅ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts.\> Each piece holds the feature vectors that the rule assigns to its class.\> A rule of this kind can answer a question about one man: given his systolic blood pressure, will he develop coronary heart disease? To learn how often its answers are right, we need men whose blood pressure and outcome are both known. The Western Collaborative Group Study followed 3154 middle-aged men and recorded both.
+> > The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease. The examples on this page classify the men of that study.
 >
-> In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph ended on, states a question about one man that such a rule answers, says what data would show how well the rule answers it, and only then brings in the study that has that data.
+> > ✅ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
+> >
+> > A rule of this kind can answer a question about one man: given his systolic blood pressure, will he develop coronary heart disease? To learn how often its answers are right, we need men whose blood pressure and outcome are both known. The Western Collaborative Group Study followed 3154 middle-aged men and recorded both.
+>
+> In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question about one man that such a rule answers, says what data would show how well the rule answers it, and only then brings in the study that has that data.
 
 > **NOTE:**
 >
 > **Example 8 (Placing an exercise after the table it needs)**  
 >
-> A page of machine learning notes asks students to translate a sentence into the words statisticians use.
+> A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
 > > ❌ An exercise asks: rewrite “We trained a model on the features to predict the output, and learned the bias along with the other weights” the way a statistician would say it. Its solution then gives a table that pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*.
 > >
 > > ✅ A table pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*. An exercise then asks: using the table, rewrite “We trained a model on the features to predict the output, and learned the bias along with the other weights” the way a statistician would say it.
 >
-> In the ❌ version, the student meets the exercise before the words it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.
+> In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.
 
 > **NOTE:**
 >
@@ -402,13 +406,13 @@ To check a page, read it from top to bottom as a student who is meeting it for t
 >
 > In the ❌ version, the figure is said to ask a question that the text never states, so the reader has to guess what the figure is for. In the ✅ version, the first sentence asks the question, and the figure answers it.
 
-Part of this reading can be done by a program. The gha check [`check-forward-crossrefs`](https://github.com/Morrison-Lab/gha/pull/2454) reads the pages that a site’s sidebar lists, in order, and warns about three kinds of use:
+A program can do part of the read-through. The gha check [`check-forward-crossrefs`](https://github.com/Morrison-Lab/gha/pull/2454) reads the pages that a site’s sidebar lists, in order, and warns about three kinds of use:
 
-- an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) div that cites a label defined later on its own page;
+- an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div that cites a label defined later on its own page;
 - a citation of a label defined on a later page;
-- a plain mention of a term of two or more words whose definition comes later.
+- a plain mention of a term of two or more words, by default, whose definition comes later.
 
-It reports only uses that a pull request’s changed lines create or strand, it warns rather than fails, and it cannot see a one-word term, a citation in plain prose outside those divs, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
+On a pull request, it reports only uses that the changed lines create or strand, so a change that only deletes lines, such as the earlier of two copies of a definition, goes unreported. Its whole-tree mode reports every forward reference on the site, which gives the count to state before and after a move. By default it warns rather than fails. It cannot see a citation, in prose outside those divs, of a label further down the same page, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
 ## 7.5 Links to videos and other media
 
