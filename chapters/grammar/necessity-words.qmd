@@ -16,7 +16,7 @@ or when the requirement sits in a list whose heading names the goal.
 ## Stating what a requirement is for
 
 > 1. ❌ The sample size should be large.
-> 2. ✅ For the sample mean to be approximately Gaussian,
+> 2. ✅ For the [sample mean](defining-terms.qmd#def-sample-mean) to be approximately Gaussian,
 >    the sample size must be large.
 > 3. ❌ Predictors should be standardized before fitting a lasso model.
 > 4. ✅ Predictors should be standardized before fitting a lasso model,
@@ -25,7 +25,7 @@ or when the requirement sits in a list whose heading names the goal.
 Version 1 does not say what a small sample would break,
 so the reader cannot judge how large is large enough.
 Version 2 names the goal, an approximately Gaussian sample mean,
-which tells the reader which result sets the threshold.
+so the reader knows which approximation decides how large is large enough.
 Version 3 reads as a habit.
 Version 4 gives the reason,
 so a reader whose predictors already share one scale knows that the step changes nothing.

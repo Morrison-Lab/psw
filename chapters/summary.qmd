@@ -212,7 +212,7 @@ Follow its link for the reasons and the exceptions.
 - [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
   when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
 - [Name the object of a relational noun](grammar.qmd#relational-nouns).
-- [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for):
+- [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for): <!-- check-title-references: allow -->
   next to a word such as "must" or "should",
   name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
