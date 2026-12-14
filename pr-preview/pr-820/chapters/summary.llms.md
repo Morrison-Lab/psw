@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 15:33:19 (PST)
+Last modified: 2026-12-14 15:42:40 (PST)
 
 > **NOTE:**
 >
@@ -23,6 +23,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
 
 - [Link an earlier site’s definition instead of defining a concept again](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), search the same site and earlier sites for it, by name and by meaning.
+
+- [Put a definition restated in local notation in a recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
@@ -106,7 +108,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
-- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. An exercise that leads into a definition, as the [rule to ask before defining](../chapters/teaching.llms.md#exm-exercise-before-definition) requires, is not a use of the term that it defines. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the first page in reading order that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
+- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. An exercise that leads into a definition, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires, does not use the term that the following definition states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the first page in reading order that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 

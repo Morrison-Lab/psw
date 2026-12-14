@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-14 15:33:19 (PST)</p>
+  <p class="date">Last modified: 2026-12-14 15:42:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -422,7 +422,7 @@
 <ul>
 <li><p>Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards.</p></li>
 <li><p>Pose every calculation, derivation, or proof as an exercise, and put the worked steps in the solution.</p></li>
-<li><p>Ask the question that a definition or theorem answers before stating it. The solution answers informally, in plain words, and the formal <code>#def-</code> or <code>#thm-</code> div follows the solution div.</p></li>
+<li><p><span id="ask-before-defining"></span>Ask the question that a definition or theorem answers before stating it. The solution answers informally, in plain words, and the formal <code>#def-</code> or <code>#thm-</code> div follows the solution div.</p></li>
 <li><p>Restate every result that a solution first derives in its own theorem-type div (<code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code> or <code>#prp-</code>) after the exercise (Ezra, 2026-10-29). The solution shows the working, and the theorem div states the result by itself, so a reader can find and cite it. The <code>check-restated-results</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> warns about a derivation solution that a pull request edits and that no theorem-type div follows (<a href="https://github.com/Morrison-Lab/gha/issues/1309">gha#1309</a>). The check never sweeps existing content: restate the result when you edit the passage anyway. <code>&lt;!-- restated-ok: reason --&gt;</code> in the solution exempts a result that is stated elsewhere. A restated theorem passes review only when it meets these four conditions:</p>
 <ul>
 <li><strong>The proof stands alone.</strong> It derives the result step by step, or cites earlier results, and does not only point back at the solution that first derived it.</li>

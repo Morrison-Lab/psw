@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-14 15:33:19 (PST)</p>
+  <p class="date">Last modified: 2026-12-14 15:42:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -510,6 +510,11 @@
 <p>❌ A <em>function</em> assigns one output to each input. The mean of a regression model is a function of the predictors.</p>
 <p>✅ The mean of a regression model is a <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> of the predictors.</p>
 </blockquote></li>
+<li><p><strong>Put a definition restated in local notation in a recall div:</strong> <span id="restate-a-definition-in-a-recall-div"></span> Sometimes a page needs another page’s definition in front of the reader, written in the page’s own notation. Put that restatement in a <code>.recall</code> div, titled “Recall:” and the term, and link the original <code>#def-</code> div from inside it (Ezra, 2026-12-14). A recall div is not numbered and adds no <code>#def-</code> id, so the original stays the one definition of the term, and the link tells the reader where it lives. Without the link, a restatement reads as a second definition, which drifts from the original as either changes. The <a href="https://github.com/Morrison-Lab/gha/tree/main/check-recall-links"><code>check-recall-links</code></a> check fails a pull request that adds or edits a recall div with no link to a <code>#def-</code> id.</p>
+<div class="recall" title="Recall: hyperplane">
+<!-- no-figure: this example shows recall-div markup; the linked mds definition has the figure -->
+<p>In this page’s notation, a <a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-hyperplane">hyperplane</a> is the <a href="https://morrison-lab.github.io/mcs/sets.html#def-set">set</a> <span class="math inline">\({{\mathopen{}\left\{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}} : \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}} \cdot \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}} + \beta_{0} = 0\right\}\mathclose{}}}\)</span>, with a nonzero <a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-normal-vector">normal vector</a> <span class="math inline">\(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}\)</span>.</p>
+</div></li>
 <li><p><strong>Keep an entrenched misnomer, and clarify it once:</strong> Some names the literature has fixed are technically wrong, such as “linear regression” for a model with an <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term">intercept term</a>, whose mean is an <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-affine-function">affine</a> <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> of the predictors, not a <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-linear-function">linear</a> one (Ezra, 2026-10-28). Wherever the wording is yours, use the precise word: write “affine in the predictors” for a function with an intercept term, and “linear” only when the intercept term is zero. Keep a name the reader will meet in other sources, such as linear regression, linear decay or linear approximation, because renaming it cuts the reader off from that literature. Clarify it once, in parentheses, at its first use on a page, as in “linear (strictly, affine) decay”, and use the established name unqualified after that. Where the term is defined, explain the misnomer there: in the definition div itself, or in a remark div immediately after the definition (after its example, when a rule puts the example right after the definition). Say what the term actually means and why the name suggests something else. A parenthetical at a later first use on another page can then point back to that explanation.</p>
 <blockquote>
 <p>❌ An <em>orthogonal matrix</em> has orthonormal columns, with no word on the name.</p>
