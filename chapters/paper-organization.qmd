@@ -383,7 +383,7 @@ when a pull request adds, changes, or deletes a line of it
 # Keep the text in reading order
 
 A reader takes the text in the order it is written.
-The rules in this section keep each sentence readable from what comes before it.
+The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
 
 ## Avoid forward references
 
