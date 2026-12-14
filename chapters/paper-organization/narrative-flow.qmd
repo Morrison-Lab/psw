@@ -50,7 +50,7 @@ and review a change to it as the [section on keeping the narrative intact](#keep
 
 <!-- no-figure: the example shows the order of paragraphs; a plot of the cohort's data would not show the writing rule -->
 
-> ❌ A classification rule splits the set of all feature vectors into pieces, one for each class that it predicts.> Each piece holds the feature vectors that the rule assigns to its class.>
+> ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts.> Each piece holds the feature vectors that the rule assigns to its class.>
 > The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease.
 > The examples on this page classify the men of that study.
 >
@@ -119,7 +119,7 @@ and the figure answers it.
 Part of this reading can be done by a program.
 The gha check [`check-forward-crossrefs`](https://github.com/Morrison-Lab/gha/pull/2454) reads the pages that a site's sidebar lists, in order, and warns about three kinds of use:
 
-- an exercise, example, solution, definition, or result div that cites a label defined later on its own page;
+- an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) div that cites a label defined later on its own page;
 - a citation of a label defined on a later page;
 - a plain mention of a term of two or more words whose definition comes later.
 
