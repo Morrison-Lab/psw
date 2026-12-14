@@ -1,6 +1,6 @@
 A necessity word says that an action or a property is needed:
 *should*, *must*, *needs to*, *ought to*, *has to*, or *is required*.
-Like a relational noun, it is incomplete on its own,
+Like a [relational noun](#relational-nouns), it is incomplete on its own,
 because an action is needed only *for* some purpose or *under* some condition.
 When the purpose is missing,
 the reader cannot tell whether the claim is a mathematical requirement, a convention, or the writer's preference,
@@ -25,8 +25,9 @@ or when the requirement sits in a list whose heading names the goal.
 Version 1 does not say what a small sample would break,
 so the reader cannot judge how large is large enough.
 Version 2 names the goal, an approximately Gaussian sample mean,
-so the reader knows which approximation decides how large is large enough.
-Version 3 reads as a habit.
+so the reader knows that the Gaussian approximation decides how large the sample must be.
+Version 3 does not say why standardizing helps,
+so the reader cannot tell whether the step applies to their data.
 Version 4 gives the reason,
 so a reader whose predictors already share one scale knows that the step changes nothing.
 
