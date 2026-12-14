@@ -24,6 +24,14 @@ This section sets it for paragraphs, exercises, examples, figures, and tables.
   the text asks it, and the figure answers it.
   A phrase that refers to something the reader never met is a [presupposition](defining-terms.qmd#def-presupposition) the text does not support.
 
+The same order holds across the pages of a site and the chapters of a book.
+Put content on the first page in reading order that needs it,
+not only on the page whose topic it fits best.
+Judge a move, split, or merge of pages by the reader's whole path through them, not by the one page it tidies.
+Moving a definition to a later page turns every earlier use of it into a forward reference,
+whether that use is a link or a plain mention of the term,
+so count those uses before the move and state the count with the reason for it.
+
 To check a page, read it from top to bottom as a student who is meeting it for the first time.
 At each paragraph, name the question it answers and the earlier text that raised that question.
 At each exercise or example, list the tables, figures, terms, and datasets it needs,
