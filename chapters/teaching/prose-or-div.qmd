@@ -2,7 +2,7 @@ Put a block in a div when it has a type that a reader will look for or link to,
 and leave it as unboxed prose when it only carries the reader from one block to the next
 (Ezra, 2026-10-02: "the div structure helps with reading").
 A div's frame tells the reader what kind of block they are about to read,
-so a reader skimming for a definition or a result finds it by its frame.
+so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame.
 A frame around every paragraph tells the reader nothing.
 
 Give a block a div when it is one of these:
@@ -15,8 +15,7 @@ Give a block a div when it is one of these:
 - **An example**: an `#exm-` div after the definition or result it illustrates.
 - **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
 - **Commentary on one block**: a `#rem-` div after that block,
-  or a callout when the block speaks to the reader rather than about the math,
-  as the next section explains.
+  or a callout when the commentary speaks to the reader rather than about the math.
 - **A definition restated from another page**: a `.recall` div,
   as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
@@ -54,7 +53,7 @@ because a script cannot tell a sentence that joins blocks from a sentence about 
 
 <!-- no-figure: the example compares the markup of two versions of one paragraph -->
 
-The overview at the top of a machine learning course page compares the field with statistics.
+A course page on machine learning opens with an overview that compares the field with statistics.
 
 > ❌
 >
@@ -74,7 +73,7 @@ The overview at the top of a machine learning course page compares the field wit
 
 The paragraph places the course among its neighbors and comments on no single block,
 so it is narrative and stays unboxed.
-If it introduced a term in bold, such as **supervised learning**, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term -->
+If it introduced a [term](defining-terms.qmd#def-term) in bold, such as **supervised learning**, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term -->
 that term would move to its own `#def-` div after the paragraph.
 
 :::
@@ -104,7 +103,7 @@ that term would move to its own `#def-` div after the paragraph.
 > ```
 
 The first sentence opens the section, so it stays unboxed.
-The second sentence defines a term that later blocks use, so it moves to a `#def-` div.
+The second sentence defines a [term](defining-terms.qmd#def-term) that later blocks use, so it moves to a `#def-` div.
 
 :::
 
