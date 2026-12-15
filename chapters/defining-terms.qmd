@@ -235,14 +235,14 @@ Follow these principles when introducing new [term](#def-term)s:
   for example because the name is a person's name,
   choose by the rule for equivalent defining expressions under *Write the defining expression with the highest-level macros available* below.
 
-- **Define a set by one description, implicit or generative, and state the other as a result:**
+- **Define a set by one of its two descriptions, and state the other as a result:**
   []{#implicit-or-generative-definition}
   Many definitions say which elements a set holds,
   and they do it in one of two ways (Ezra, 2026-12-15).
   An [implicit description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-implicit-description),
   also called a constraint-based description,
   gives a test that the elements pass,
-  such as a hyperplane written as the points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$.
+  such as a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) written as the points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$.
   A [generative description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-generative-description),
   also called a parametric or explicit description,
   gives a rule that builds each element from free parameters,
@@ -268,10 +268,11 @@ Follow these principles when introducing new [term](#def-term)s:
   with a proof that both describe the same set
   and an example whose figure shows both.
   For example, a text on classifiers defines a hyperplane implicitly,
-  because its normal vector, its margins, and its half-spaces all come from the equation,
+  because its [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector), its margins, and its half-spaces all come from the equation,
   and states the parametric form as a theorem.
   A text on drawing surfaces in three dimensions may define a plane generatively instead.
   A term with two definitions leaves the reader unsure which one a proof relies on.
+  <!-- no-figure: a writing rule; the mcs examples it links draw one line both ways -->
 
 - **Put only the defining equation in a definition, and state equivalences as results:**
   A definition div displays one equation,
