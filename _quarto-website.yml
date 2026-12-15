@@ -27,6 +27,7 @@ project:
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
+    - "!chapters/teaching/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
 
