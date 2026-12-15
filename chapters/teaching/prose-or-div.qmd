@@ -18,7 +18,7 @@ Give a block a div or a callout when it is one of these:
 - **Commentary on one block**: a `#rem-` div after that block,
   or a callout when the commentary speaks to the reader rather than about the math,
   as the start of this section explains.
-- **A definition from another page, restated in this page's notation**: a `.recall` div,
+- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div,
   as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
 - **A recurring kind of block that no type above fits**,
