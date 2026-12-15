@@ -280,7 +280,15 @@ without sending the reader through the comparison with residuals.
 
 :::
 
-# Choose a remark or a callout by what the block is about
+# Choose the container for each block
+
+Each block of a page is unboxed prose, a div, or a callout.
+
+## Choose unboxed prose or a div
+
+{{< include teaching/prose-or-div.qmd >}}
+
+## Choose a remark or a callout by what the block is about
 
 A remark and a callout look alike,
 so choose between them by what the block says.

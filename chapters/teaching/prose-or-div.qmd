@@ -1,0 +1,135 @@
+Put a block in a div when it has a type that a reader will look for or link to,
+and leave it as unboxed prose when it only carries the reader from one block to the next
+(Ezra, 2026-10-02: "the div structure helps with reading").
+A div's frame tells the reader what kind of block they are about to read,
+so a reader skimming for a definition or a result finds it by its frame.
+A frame around every paragraph tells the reader nothing.
+
+Give a block a div when it is one of these:
+
+- **A definition**: a `#def-` div, one [term](defining-terms.qmd#def-term) per div.
+- **A result**: a `#thm-`, `#lem-`, `#cor-`, `#prp-`, or `#cnj-` div.
+  A claim that a later passage relies on is a result,
+  even when the text states it in passing.
+- **A proof**: a `proof` div right after the result it proves.
+- **An example**: an `#exm-` div after the definition or result it illustrates.
+- **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
+- **Commentary on one block**: a `#rem-` div after that block,
+  or a callout when the block speaks to the reader rather than about the math,
+  as the next section explains.
+- **A definition restated from another page**: a `.recall` div,
+  as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
+- **A figure or a table**: a `#fig-` or `#tbl-` div.
+
+Leave a block as unboxed prose when it does one of these:
+
+- **Opens a page or a section**: it says what the section covers and why the reader needs it.
+- **Joins two blocks**: it says how the next block follows from the last one.
+- **Motivates a group of blocks**: it gives the reason for studying a topic as a whole,
+  not the reason for one definition or result.
+- **Places the material in the course**: it says how a subject relates to neighboring subjects,
+  or what the course covers and leaves out.
+
+To decide a borderline sentence, ask what it is about.
+
+- **About one block**: a sentence that gives one block's motivation, a synonym, or a caveat
+  is commentary on that block,
+  so it goes in a remark or a callout after the block.
+- **About the passage**: a sentence that joins blocks or opens a section is narrative,
+  so it stays unboxed.
+- **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses
+  goes in a definition or result div, wherever it sits.
+  A bolded keyword in prose usually marks such a definition
+  (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section).
+
+Give each box one type.
+A paragraph that states a definition and then warns about a common mistake
+becomes a `#def-` div followed by a `.callout-warning`.
+No automated check enforces this rule,
+because a script cannot tell a sentence that joins blocks from a sentence about one block.
+
+::: {#exm-course-overview-prose}
+
+# Leaving a course overview unboxed
+
+<!-- no-figure: the example compares the markup of two versions of one paragraph -->
+
+The overview at the top of a machine learning course page compares the field with statistics.
+
+> ❌
+>
+> ```markdown
+> ::: {#rem-ml-and-statistics}
+> Machine learning and statistics both fit models to data.
+> This course emphasizes prediction rather than inference about parameters.
+> :::
+> ```
+>
+> ✅
+>
+> ```markdown
+> Machine learning and statistics both fit models to data.
+> This course emphasizes prediction rather than inference about parameters.
+> ```
+
+The paragraph places the course among its neighbors and comments on no single block,
+so it is narrative and stays unboxed.
+If it introduced a term in bold, such as **supervised learning**, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term -->
+that term would move to its own `#def-` div after the paragraph.
+
+:::
+
+::: {#exm-definition-out-of-prose}
+
+# Moving a definition out of an opening paragraph
+
+<!-- no-figure: the example compares the markup of two versions of one passage -->
+
+> ❌
+>
+> ```markdown
+> We now check how well a fitted line describes the data.
+> The **residual** of an observation is its outcome minus its fitted value.
+> ```
+>
+> ✅
+>
+> ```markdown
+> We now check how well a fitted line describes the data.
+>
+> ::: {#def-residual}
+> # Residual
+> The **residual** of an observation is its outcome minus its fitted value.
+> :::
+> ```
+
+The first sentence opens the section, so it stays unboxed.
+The second sentence defines a term that later blocks use, so it moves to a `#def-` div.
+
+:::
+
+::: {#exm-transition-out-of-remark}
+
+# Taking a transition out of a remark
+
+<!-- no-figure: the example compares the markup of two versions of one sentence -->
+
+> ❌
+>
+> ```markdown
+> ::: {#rem-loss-to-risk}
+> Next we average the loss over the population of observations.
+> :::
+> ```
+>
+> ✅
+>
+> ```markdown
+> Next we average the loss over the population of observations.
+> ```
+
+The sentence joins the definition of a loss function to the definition of risk that follows it.
+It comments on neither definition,
+so a remark frame tells the reader to expect commentary that is not there.
+
+:::

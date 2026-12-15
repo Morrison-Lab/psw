@@ -240,6 +240,9 @@ Follow its link for the reasons and the exceptions.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
+- [Choose unboxed prose or a div](teaching.qmd#choose-unboxed-prose-or-a-div) for each block:
+  a div for a definition, result, proof, example, exercise, remark, or recall,
+  and unboxed prose for text that opens a section or joins one block to the next.
 - [State the notation and its alternatives](teaching.qmd#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](teaching.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result).
