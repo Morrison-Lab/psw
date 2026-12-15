@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 16:53:11 (PST)
+Last modified: 2026-12-14 17:05:52 (PST)
 
 > **NOTE:**
 >
@@ -166,6 +166,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
+- [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [State the notation and its alternatives](../chapters/teaching.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/teaching.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/teaching.llms.md#reuse-one-written-version-of-each-result).

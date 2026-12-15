@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-14 16:53:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-14 17:05:52 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -527,6 +527,82 @@
 </blockquote>
 <p>The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.</p>
 </div>
+<p><span id="choose-unboxed-prose-or-a-div"></span></p>
+<p>What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a> finds it by its frame. A frame around every paragraph tells the reader nothing.</p>
+<p>Give a block a div or a callout when it is one of these:</p>
+<ul>
+<li><strong>A definition</strong>: a <code>#def-</code> div, one <a href="../chapters/defining-terms.html#def-term">term</a> per div.</li>
+<li><strong>A result</strong>: a <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, <code>#prp-</code>, or <code>#cnj-</code> div. A claim that a later passage relies on is a result, even when the text states it in passing.</li>
+<li><strong>A proof</strong>: a <code>proof</code> div right after the result it proves.</li>
+<li><strong>An example</strong>: an <code>#exm-</code> div after the definition or result it illustrates.</li>
+<li><strong>An exercise and its solution</strong>: an <code>#exr-</code> div followed by a <code>#sol-</code> div.</li>
+<li><strong>Commentary on one block</strong>: a <code>#rem-</code> div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the <a href="#/choose-a-remark-or-a-callout-by-what-the-block-is-about">Choose a remark or a callout by what the block is about</a> section explains.</li>
+<li><strong>A definition from another page, restated in the notation of the page that uses it</strong>: a <code>.recall</code> div, as the <a href="../chapters/defining-terms.html#restate-a-definition-in-a-recall-div">recall div</a> rule describes.</li>
+<li><strong>A figure or a table</strong>: a <code>#fig-</code> or <code>#tbl-</code> div.</li>
+<li><strong>A recurring kind of block that no type above fits</strong>, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.</li>
+</ul>
+<p>Leave a block as unboxed prose when it does one of these:</p>
+<ul>
+<li><strong>Opens a page or a section</strong>: it says what the section covers and why the reader needs it.</li>
+<li><strong>Joins two blocks</strong>: it says how the next block follows from the last one.</li>
+<li><strong>Motivates a group of blocks</strong>: it gives the reason for studying a topic as a whole, not the reason for one definition or result.</li>
+<li><strong>Places the material in the course</strong>: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.</li>
+</ul>
+<p>To decide a borderline sentence, ask what it is about.</p>
+<ul>
+<li><strong>About one block</strong>: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.</li>
+<li><strong>About the passage</strong>: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.</li>
+<li><strong>A claim the notes rely on</strong>: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a> section later in this chapter).</li>
+</ul>
+<p>Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a <code>#def-</code> div followed by a <code>.callout-warning</code>. Two checks catch parts of this rule: <code>check-def-commentary</code> flags commentary inside a definition div, and <code>check-results-in-remarks</code> flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.</p>
+<div id="exm-course-overview-prose" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Leaving a course overview unboxed)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the markup of two versions of one paragraph -->
+<p>A course page on machine learning opens with an overview that compares the field with statistics.</p>
+<blockquote>
+<p>❌</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a aria-label="1"></a>::: {#rem-ml-and-statistics}</span>
+<span id="cb2-2"><a aria-label="2"></a>Machine learning and statistics both fit models to data.</span>
+<span id="cb2-3"><a aria-label="3"></a>This course emphasizes prediction rather than inference about parameters.</span>
+<span id="cb2-4"><a aria-label="4"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>✅</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><a aria-label="1"></a>Machine learning and statistics both fit models to data.</span>
+<span id="cb3-2"><a aria-label="2"></a>This course emphasizes prediction rather than inference about parameters.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</blockquote>
+<p>The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a <a href="../chapters/defining-terms.html#def-term">term</a> in bold, such as <strong>supervised learning</strong>, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term --> that term would move to its own <code>#def-</code> div after the paragraph.</p>
+</div>
+<div id="exm-definition-out-of-prose" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Moving a definition out of an opening paragraph)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the markup of two versions of one passage -->
+<blockquote>
+<p>❌</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a aria-label="1"></a>We now check how well a fitted line describes the data.</span>
+<span id="cb4-2"><a aria-label="2"></a>The **residual** of an observation is its outcome minus its fitted value.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>✅</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a aria-label="1"></a>We now check how well a fitted line describes the data.</span>
+<span id="cb5-2"><a aria-label="2"></a></span>
+<span id="cb5-3"><a aria-label="3"></a>::: {#def-residual}</span>
+<span id="cb5-4"><a aria-label="4"></a><span class="fu"># Residual</span></span>
+<span id="cb5-5"><a aria-label="5"></a>The **residual** of an observation is its outcome minus its fitted value.</span>
+<span id="cb5-6"><a aria-label="6"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</blockquote>
+<p>The first sentence opens the section, so it stays unboxed. The second sentence defines a <a href="../chapters/defining-terms.html#def-term">term</a> that later blocks use, so it moves to a <code>#def-</code> div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the <a href="#/build-the-lecture-from-exercises-and-solutions">Build the lecture from exercises and solutions</a> section requires.</p>
+</div>
+<div id="exm-transition-out-of-remark" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Taking a transition out of a remark)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the markup of two versions of one sentence -->
+<blockquote>
+<p>❌</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb6-1"><a aria-label="1"></a>::: {#rem-loss-to-risk}</span>
+<span id="cb6-2"><a aria-label="2"></a>A loss scores one prediction.</span>
+<span id="cb6-3"><a aria-label="3"></a>To compare models, we need a score for a whole model.</span>
+<span id="cb6-4"><a aria-label="4"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>✅</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb7-1"><a aria-label="1"></a>A loss scores one prediction.</span>
+<span id="cb7-2"><a aria-label="2"></a>To compare models, we need a score for a whole model.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</blockquote>
+<p>The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.</p>
+</div>
 </section>
 <section id="say-what-a-yes-or-no-answer-means" class="slide level2" data-number="5">
 <h2><span class="header-section-number">5</span> Say what a yes-or-no answer means</h2>
@@ -535,7 +611,7 @@
 
 <p>Follow a “Yes” or “No” with what the answer means in the words of the question, as in “No: it’s not possible that the advanced network has a test error of 0.25,” not a bare “No.” (Ezra, 2026-10-28). A reader who sees only the first line then still knows what the answer claims, and a bare “No.” leaves open what is being denied. The rule covers solutions, worked examples and any other answer to a question.</p>
 <div id="exm-yes-no-conclusion" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Saying what a “No” means)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Saying what a “No” means)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ No.&nbsp;The irreducible error is a lower bound on the expected squared prediction error.</p>
 <p>✅ No: it’s not possible that the advanced network has a test error of 0.25. The irreducible error is a lower bound on the expected squared prediction error.</p>
@@ -610,7 +686,7 @@
 <p><span class="theorem-title"><strong>Definition 1 (Toy example)</strong></span> A <strong>toy example</strong> is an example whose <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world <span class="citation" data-cites="wikipedia_toy_problem">(adapted from <a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
 </div>
 <div id="exm-toy-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
+<p><span class="theorem-title"><strong>Example 9 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
 </div>
 <ul>
 <li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.</li>
@@ -623,7 +699,7 @@
 <li>Never type or paste output. The page shows what the code printed when the page was rendered, and each number in the prose comes from inline code. A number typed into prose goes stale when the data or the code changes.</li>
 </ul>
 <div id="exm-show-data-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Showing the data at first mention)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Showing the data at first mention)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">function</a> we will minimize. Slide 10 shows a table of the first rows.</p>
 <p>✅ Slide 3 introduces the spam data and shows a table of its first rows and a plot of one predictor by class. Slides 4 to 10 discuss the predictors, the class imbalance, and the loss function, and refer back to that table and plot.</p>
@@ -631,7 +707,7 @@
 <p>The ✅ version lets every later slide refer to something the reader has already seen.</p>
 </div>
 <div id="exm-toy-data-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The dataset has one input: <span class="math inline">\(x = 0, 1\)</span> with <span class="math inline">\(y = 0\)</span>, and <span class="math inline">\(x = 3, 4\)</span> with <span class="math inline">\(y = 1\)</span>.</p>
 <p>✅ <a href="#/tbl-toy-dataset" class="quarto-xref">Table&nbsp;1</a> shows the toy dataset, which has one input.</p>
@@ -742,20 +818,20 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Give the practice exercise its own slug and follow the numbering and slide-break rules above.</li>
 </ul>
 <div id="exm-practice-after-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a aria-label="1"></a>::: {#exm-sample-mean}</span>
-<span id="cb2-2"><a aria-label="2"></a>(the sample mean of one variable in a real dataset, computed by a code chunk)</span>
-<span id="cb2-3"><a aria-label="3"></a>:::</span>
-<span id="cb2-4"><a aria-label="4"></a></span>
-<span id="cb2-5"><a aria-label="5"></a>::: {#exr-sample-mean-new-variable}</span>
-<span id="cb2-6"><a aria-label="6"></a>Compute the sample mean of a different variable in the same dataset.</span>
-<span id="cb2-7"><a aria-label="7"></a>:::</span>
-<span id="cb2-8"><a aria-label="8"></a></span>
-<span id="cb2-9"><a aria-label="9"></a>::: {#sol-sample-mean-new-variable}</span>
-<span id="cb2-10"><a aria-label="10"></a>(the code chunk and its output)</span>
-<span id="cb2-11"><a aria-label="11"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb8-1"><a aria-label="1"></a>::: {#exm-sample-mean}</span>
+<span id="cb8-2"><a aria-label="2"></a>(the sample mean of one variable in a real dataset, computed by a code chunk)</span>
+<span id="cb8-3"><a aria-label="3"></a>:::</span>
+<span id="cb8-4"><a aria-label="4"></a></span>
+<span id="cb8-5"><a aria-label="5"></a>::: {#exr-sample-mean-new-variable}</span>
+<span id="cb8-6"><a aria-label="6"></a>Compute the sample mean of a different variable in the same dataset.</span>
+<span id="cb8-7"><a aria-label="7"></a>:::</span>
+<span id="cb8-8"><a aria-label="8"></a></span>
+<span id="cb8-9"><a aria-label="9"></a>::: {#sol-sample-mean-new-variable}</span>
+<span id="cb8-10"><a aria-label="10"></a>(the code chunk and its output)</span>
+<span id="cb8-11"><a aria-label="11"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The example shows the method once. The exercise asks the reader to repeat it on a new variable before moving on, and the solution’s numbers still come from running code (see <a href="#/use-real-data-and-compute-every-number">Use real data and compute every number</a>).</p>
 </div>
@@ -774,30 +850,30 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.</li>
 </ul>
 <div id="exm-toy-then-real-exercise" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><a aria-label="1"></a>::: {#exm-slope-three-points}</span>
-<span id="cb3-2"><a aria-label="2"></a>(the least-squares slope through three points, worked by hand)</span>
-<span id="cb3-3"><a aria-label="3"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb9-1"><a aria-label="1"></a>::: {#exm-slope-three-points}</span>
+<span id="cb9-2"><a aria-label="2"></a>(the least-squares slope through three points, worked by hand)</span>
+<span id="cb9-3"><a aria-label="3"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a aria-label="1"></a>::: {#exr-slope-three-points}</span>
-<span id="cb4-2"><a aria-label="2"></a>Compute the least-squares slope through the points (0, 1), (1, 2), and (2, 4).</span>
-<span id="cb4-3"><a aria-label="3"></a>:::</span>
-<span id="cb4-4"><a aria-label="4"></a></span>
-<span id="cb4-5"><a aria-label="5"></a>::: {#sol-slope-three-points}</span>
-<span id="cb4-6"><a aria-label="6"></a>(every step, worked by hand)</span>
-<span id="cb4-7"><a aria-label="7"></a>:::</span>
-<span id="cb4-8"><a aria-label="8"></a></span>
-<span id="cb4-9"><a aria-label="9"></a>::: {#exr-slope-real-data}</span>
-<span id="cb4-10"><a aria-label="10"></a>Fit the least-squares slope of the outcome on one predictor in a real dataset.</span>
-<span id="cb4-11"><a aria-label="11"></a>:::</span>
-<span id="cb4-12"><a aria-label="12"></a></span>
-<span id="cb4-13"><a aria-label="13"></a>::: {#sol-slope-real-data}</span>
-<span id="cb4-14"><a aria-label="14"></a>(the code chunk and its output)</span>
-<span id="cb4-15"><a aria-label="15"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb10-1"><a aria-label="1"></a>::: {#exr-slope-three-points}</span>
+<span id="cb10-2"><a aria-label="2"></a>Compute the least-squares slope through the points (0, 1), (1, 2), and (2, 4).</span>
+<span id="cb10-3"><a aria-label="3"></a>:::</span>
+<span id="cb10-4"><a aria-label="4"></a></span>
+<span id="cb10-5"><a aria-label="5"></a>::: {#sol-slope-three-points}</span>
+<span id="cb10-6"><a aria-label="6"></a>(every step, worked by hand)</span>
+<span id="cb10-7"><a aria-label="7"></a>:::</span>
+<span id="cb10-8"><a aria-label="8"></a></span>
+<span id="cb10-9"><a aria-label="9"></a>::: {#exr-slope-real-data}</span>
+<span id="cb10-10"><a aria-label="10"></a>Fit the least-squares slope of the outcome on one predictor in a real dataset.</span>
+<span id="cb10-11"><a aria-label="11"></a>:::</span>
+<span id="cb10-12"><a aria-label="12"></a></span>
+<span id="cb10-13"><a aria-label="13"></a>::: {#sol-slope-real-data}</span>
+<span id="cb10-14"><a aria-label="14"></a>(the code chunk and its output)</span>
+<span id="cb10-15"><a aria-label="15"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The three-point slope is a question, not an illustration of a definition, so it stays an exercise. The real-data exercise follows it and asks for the same quantity with code.</p>
 </div>
@@ -815,29 +891,29 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>In a later unit that uses the method again, link to the first worked example instead of working it again.</li>
 </ul>
 <div id="exm-faded-examples" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Fading three cases of one method)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Fading three cases of one method)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a aria-label="1"></a>::: {#exm-mean-height}</span>
-<span id="cb5-2"><a aria-label="2"></a>(the average height, with every step worked)</span>
-<span id="cb5-3"><a aria-label="3"></a>:::</span>
-<span id="cb5-4"><a aria-label="4"></a></span>
-<span id="cb5-5"><a aria-label="5"></a>::: {#exr-mean-weight}</span>
-<span id="cb5-6"><a aria-label="6"></a>Compute the average weight.</span>
-<span id="cb5-7"><a aria-label="7"></a>The sum of the weights is given; divide it by the number of people.</span>
-<span id="cb5-8"><a aria-label="8"></a>:::</span>
-<span id="cb5-9"><a aria-label="9"></a></span>
-<span id="cb5-10"><a aria-label="10"></a>::: {#sol-mean-weight}</span>
-<span id="cb5-11"><a aria-label="11"></a>(the division, computed by a code chunk)</span>
-<span id="cb5-12"><a aria-label="12"></a>:::</span>
-<span id="cb5-13"><a aria-label="13"></a></span>
-<span id="cb5-14"><a aria-label="14"></a>::: {#exr-mean-age}</span>
-<span id="cb5-15"><a aria-label="15"></a>Compute the average age.</span>
-<span id="cb5-16"><a aria-label="16"></a>:::</span>
-<span id="cb5-17"><a aria-label="17"></a></span>
-<span id="cb5-18"><a aria-label="18"></a>::: {#sol-mean-age}</span>
-<span id="cb5-19"><a aria-label="19"></a>(every step, computed by a code chunk)</span>
-<span id="cb5-20"><a aria-label="20"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb11-1"><a aria-label="1"></a>::: {#exm-mean-height}</span>
+<span id="cb11-2"><a aria-label="2"></a>(the average height, with every step worked)</span>
+<span id="cb11-3"><a aria-label="3"></a>:::</span>
+<span id="cb11-4"><a aria-label="4"></a></span>
+<span id="cb11-5"><a aria-label="5"></a>::: {#exr-mean-weight}</span>
+<span id="cb11-6"><a aria-label="6"></a>Compute the average weight.</span>
+<span id="cb11-7"><a aria-label="7"></a>The sum of the weights is given; divide it by the number of people.</span>
+<span id="cb11-8"><a aria-label="8"></a>:::</span>
+<span id="cb11-9"><a aria-label="9"></a></span>
+<span id="cb11-10"><a aria-label="10"></a>::: {#sol-mean-weight}</span>
+<span id="cb11-11"><a aria-label="11"></a>(the division, computed by a code chunk)</span>
+<span id="cb11-12"><a aria-label="12"></a>:::</span>
+<span id="cb11-13"><a aria-label="13"></a></span>
+<span id="cb11-14"><a aria-label="14"></a>::: {#exr-mean-age}</span>
+<span id="cb11-15"><a aria-label="15"></a>Compute the average age.</span>
+<span id="cb11-16"><a aria-label="16"></a>:::</span>
+<span id="cb11-17"><a aria-label="17"></a></span>
+<span id="cb11-18"><a aria-label="18"></a>::: {#sol-mean-age}</span>
+<span id="cb11-19"><a aria-label="19"></a>(every step, computed by a code chunk)</span>
+<span id="cb11-20"><a aria-label="20"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The reader sees the method once in full, then supplies one step, then does every step.</p>
 </div>
@@ -956,15 +1032,15 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>A chunk hidden with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
 <div id="exm-visible-chunk-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb6-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
+<span id="cb12-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb7-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span>
-<span id="cb7-3"><a aria-label="3"></a>hers <span class="sc">|&gt;</span> <span class="fu">head</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
+<span id="cb13-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span>
+<span id="cb13-3"><a aria-label="3"></a>hers <span class="sc">|&gt;</span> <span class="fu">head</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.</p>
 </div>
@@ -984,18 +1060,18 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Never hide a message or warning that you have not read</strong>, whether by a chunk option or by a wrapper such as <code>suppressWarnings()</code> or <code>warnings.filterwarnings("ignore")</code>, because that hides a defect from the author as well as from the reader.</li>
 </ul>
 <div id="exm-no-code-messages" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb8-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb8-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb8-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb14-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb14-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb14-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb9-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb9-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb9-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb15-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb15-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb15-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk prints “<code>geom_smooth()</code> using formula = ‘y ~ x’” above its figure. The second names the formula, so the chunk shows the figure alone.</p>
 </div>
@@ -1091,11 +1167,11 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.</li>
 </ul>
 <div id="exm-command-block" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
 <p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The package names stay inline because they sit in the sentence. The install command moves to a block, so the reader copies it with one click.</p>
 </div>
@@ -1211,7 +1287,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1234,7 +1310,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1292,7 +1368,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1327,18 +1403,18 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb11-1"><a aria-label="1"></a>Grading (6 points):</span>
-<span id="cb11-2"><a aria-label="2"></a></span>
-<span id="cb11-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
-<span id="cb11-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
-<span id="cb11-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
-<span id="cb11-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb17-1"><a aria-label="1"></a>Grading (6 points):</span>
+<span id="cb17-2"><a aria-label="2"></a></span>
+<span id="cb17-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
+<span id="cb17-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
+<span id="cb17-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
+<span id="cb17-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>
