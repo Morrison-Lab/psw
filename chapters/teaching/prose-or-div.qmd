@@ -1,4 +1,4 @@
-The same question, what a block is about, decides whether the block gets a box at all.
+What a block is about also decides whether the block gets a box at all.
 Put every block that has a type in a div or callout of that type,
 and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks
 (Ezra, 2026-10-02: "the div structure helps with reading").
@@ -55,7 +55,7 @@ Two checks catch parts of this rule:
 `check-def-commentary` flags commentary inside a definition div,
 and `check-results-in-remarks` flags a result inside a remark.
 No check can tell a sentence that joins blocks from a sentence about one block,
-so the writer and the reviewer decide that.
+so the writer and the reviewer make that call.
 
 ::: {#exm-course-overview-prose}
 
