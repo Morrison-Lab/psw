@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 14:59:13 (PST)
+Last modified: 2026-12-14 16:53:11 (PST)
 
 > **NOTE:**
 >
@@ -23,6 +23,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
 
 - [Link an earlier site’s definition instead of defining a concept again](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), search the same site and earlier sites for it, by name and by meaning.
+
+- [Put a definition restated in local notation in a recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
