@@ -1,7 +1,7 @@
 Put a block in a div when it has a type that a reader will look for or link to,
 and leave it as unboxed prose when it only carries the reader from one block to the next
 (Ezra, 2026-10-02: "the div structure helps with reading").
-A div's frame tells the reader what kind of block they are about to read,
+The frame of a div tells the reader what kind of block they are about to read,
 so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame.
 A frame around every paragraph tells the reader nothing.
 
