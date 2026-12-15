@@ -16,8 +16,9 @@ Give a block a div or a callout when it is one of these:
 - **An example**: an `#exm-` div after the definition or result it illustrates.
 - **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
 - **Commentary on one block**: a `#rem-` div after that block,
-  or a callout when the commentary speaks to the reader rather than about the math,
-  as the start of this section explains.
+  or a callout
+  when the commentary speaks to the reader rather than about the math,
+  as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
 - **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div,
   as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
@@ -39,12 +40,16 @@ To decide a borderline sentence, ask what it is about.
 - **About one block**: a sentence that gives one block's motivation or a caveat about it
   is commentary on that block,
   so it goes in a remark or a callout after the block.
-  A synonym is the exception: it stays in the definition div of the term it names.
-- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one,
-  is narrative, so it stays unboxed.
+  A synonym is the exception:
+  it stays in the definition div of the term it names.
+- **About the passage**: a sentence that opens a section,
+  or says how the next block depends on the last one,
+  is narrative,
+  so it stays unboxed.
   A sentence that leads into the next block from before it counts as narrative.
 - **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses
-  goes in a definition or result div, wherever it sits.
+  goes in a definition or result div,
+  wherever it sits.
   A bolded keyword in prose usually marks such a definition
   (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
 
@@ -113,8 +118,10 @@ that term would move to its own `#def-` div after the paragraph.
 > :::
 > ```
 
-The first sentence opens the section, so it stays unboxed.
-The second sentence defines a [term](defining-terms.qmd#def-term) that later blocks use, so it moves to a `#def-` div.
+The first sentence opens the section,
+so it stays unboxed.
+The second sentence defines a [term](defining-terms.qmd#def-term) that later blocks use,
+so it moves to a `#def-` div.
 The excerpt shows only the choice of box:
 in full notes, an exercise comes before the definition and an example follows it,
 as the [Build the lecture from exercises and solutions](#build-the-lecture-from-exercises-and-solutions) section requires.
