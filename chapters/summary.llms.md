@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 17:05:52 (PST)
+Last modified: 2026-12-15 14:44:14 (PST)
 
 > **NOTE:**
 >
@@ -90,7 +90,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.
-- [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it.
+- [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
 

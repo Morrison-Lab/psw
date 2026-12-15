@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 17:05:52 (PST)
+Last modified: 2026-12-15 14:44:14 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -418,6 +418,12 @@ Quote and cite the source that said it, not a later source that quotes it. Check
 > ❌ Mitchell (1997), as quoted in Goodfellow et al. (2016), defines …
 >
 > ✅ “A computer program is said to learn …” ([Mitchell 1997](#ref-mitchell1997))
+
+Never take a quotation or a citation from a secondary quotation, such as a blog post, a wiki, or a lecture that quotes the work, even with a note that it came from there, and never ask a reader or reviewer to check it against their own copy. Find the primary source instead: the book or paper itself, a library copy, or a preview from its publisher or Google Books, and read the passage there before you quote or cite it. If you cannot reach the primary source, leave the quotation out.
+
+> ❌ Knuth’s finiteness requirement, quoted from a blog post and a wiki, with the note “taken from secondary quotations, so check it against your copy.”
+>
+> ✅ Knuth’s finiteness requirement, quoted after reading section 1.1 of *The Art of Computer Programming*, volume 1, in a preview of the book.
 
 Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.
 
