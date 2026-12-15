@@ -1,11 +1,12 @@
-Put a block in a div when it has a type that a reader will look for or link to,
-and leave it as unboxed prose when it only carries the reader from one block to the next
+The same question, what a block is about, decides whether the block gets a box at all.
+Put every block that has a type in a div or callout of that type,
+and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks
 (Ezra, 2026-10-02: "the div structure helps with reading").
 The frame of a div tells the reader what kind of block they are about to read,
 so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame.
 A frame around every paragraph tells the reader nothing.
 
-Give a block a div when it is one of these:
+Give a block a div or a callout when it is one of these:
 
 - **A definition**: a `#def-` div, one [term](defining-terms.qmd#def-term) per div.
 - **A result**: a `#thm-`, `#lem-`, `#cor-`, `#prp-`, or `#cnj-` div.
@@ -15,10 +16,14 @@ Give a block a div when it is one of these:
 - **An example**: an `#exm-` div after the definition or result it illustrates.
 - **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
 - **Commentary on one block**: a `#rem-` div after that block,
-  or a callout when the commentary speaks to the reader rather than about the math.
-- **A definition restated from another page**: a `.recall` div,
+  or a callout when the commentary speaks to the reader rather than about the math,
+  as the start of this section explains.
+- **A definition from another page, restated in this page's notation**: a `.recall` div,
   as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
+- **A recurring kind of block that no type above fits**,
+  such as a notation box or a description of a dataset's variables:
+  a custom div class or callout type made for it, not plain prose.
 
 Leave a block as unboxed prose when it does one of these:
 
@@ -31,21 +36,26 @@ Leave a block as unboxed prose when it does one of these:
 
 To decide a borderline sentence, ask what it is about.
 
-- **About one block**: a sentence that gives one block's motivation, a synonym, or a caveat
+- **About one block**: a sentence that gives one block's motivation or a caveat about it
   is commentary on that block,
   so it goes in a remark or a callout after the block.
-- **About the passage**: a sentence that joins blocks or opens a section is narrative,
-  so it stays unboxed.
+  A synonym is the exception: it stays in the definition div of the term it names.
+- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one,
+  is narrative, so it stays unboxed.
+  A sentence that leads into the next block from before it counts as narrative.
 - **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses
   goes in a definition or result div, wherever it sits.
   A bolded keyword in prose usually marks such a definition
-  (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section).
+  (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
 
 Give each box one type.
 A paragraph that states a definition and then warns about a common mistake
 becomes a `#def-` div followed by a `.callout-warning`.
-No automated check enforces this rule,
-because a script cannot tell a sentence that joins blocks from a sentence about one block.
+Two checks catch parts of this rule:
+`check-def-commentary` flags commentary inside a definition div,
+and `check-results-in-remarks` flags a result inside a remark.
+No check can tell a sentence that joins blocks from a sentence about one block,
+so the writer and the reviewer decide that.
 
 ::: {#exm-course-overview-prose}
 
@@ -71,7 +81,8 @@ A course page on machine learning opens with an overview that compares the field
 > This course emphasizes prediction rather than inference about parameters.
 > ```
 
-The paragraph places the course among its neighbors and comments on no single block,
+The paragraph compares the field with statistics and says what the course emphasizes.
+It comments on no single block,
 so it is narrative and stays unboxed.
 If it introduced a [term](defining-terms.qmd#def-term) in bold, such as **supervised learning**, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term -->
 that term would move to its own `#def-` div after the paragraph.
@@ -104,6 +115,9 @@ that term would move to its own `#def-` div after the paragraph.
 
 The first sentence opens the section, so it stays unboxed.
 The second sentence defines a [term](defining-terms.qmd#def-term) that later blocks use, so it moves to a `#def-` div.
+The excerpt shows only the choice of box:
+in full notes, an exercise comes before the definition and an example follows it,
+as the [Build the lecture from exercises and solutions](#build-the-lecture-from-exercises-and-solutions) section requires.
 
 :::
 
@@ -117,18 +131,21 @@ The second sentence defines a [term](defining-terms.qmd#def-term) that later blo
 >
 > ```markdown
 > ::: {#rem-loss-to-risk}
-> Next we average the loss over the population of observations.
+> A loss scores one prediction.
+> To compare models, we need a score for a whole model.
 > :::
 > ```
 >
 > ✅
 >
 > ```markdown
-> Next we average the loss over the population of observations.
+> A loss scores one prediction.
+> To compare models, we need a score for a whole model.
 > ```
 
-The sentence joins the definition of a loss function to the definition of risk that follows it.
-It comments on neither definition,
+The two sentences sit between the definition of a loss function and the definition of risk,
+and say why the second definition is needed after the first.
+They comment on neither definition alone,
 so a remark frame tells the reader to expect commentary that is not there.
 
 :::

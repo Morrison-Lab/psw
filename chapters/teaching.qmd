@@ -280,10 +280,6 @@ without sending the reader through the comparison with residuals.
 
 :::
 
-[]{#choose-unboxed-prose-or-a-div}
-
-{{< include teaching/prose-or-div.qmd >}}
-
 # Choose a remark or a callout by what the block is about
 
 A remark and a callout look alike,
@@ -319,6 +315,10 @@ The ✅ version keeps the remark about the definition itself
 and puts the advice on using R where a reader looks for advice.
 
 :::
+
+[]{#choose-unboxed-prose-or-a-div}
+
+{{< include teaching/prose-or-div.qmd >}}
 
 # Say what a yes-or-no answer means
 
