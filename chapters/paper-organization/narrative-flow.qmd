@@ -19,8 +19,8 @@ what the reader already knows comes first, and new information comes last.
   A table that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
   An exercise or example that needs a later table breaks this rule even when it never cites the table.
-  An exercise that leads into a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) does not use the term or result that the following div states:
-  the [rule to ask before defining](teaching.qmd#ask-before-defining) puts that exercise first on purpose.
+  The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that answers it, on purpose.
+  Such an exercise uses the idea without the term or result that the following div states.
   Introducing everything before it is used still forbids an exercise that tests a term, table, or dataset that the page has not yet given.
   Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,
   and that rule's exceptions hold too.
@@ -150,8 +150,9 @@ By default it warns rather than fails.
 It warns on an exercise that asks before defining
 only when a line of the exercise or its solution cites the definition's label
 or names a term of two or more words that the definition states.
-Check that such a line names the term only to lead into the definition,
-then mark each flagged line with `<!-- check-forward-crossrefs: allow: asks before the definition -->`.
-It cannot see a citation, in prose outside those divs, of a label further down the same page,
+Such a line uses the term before the definition gives it,
+so reword the line to describe the idea without the term or the label.
+It cannot see a citation of a label further down the same page
+in prose outside an exercise, example, solution, definition, or result div,
 or an exercise that needs a table without citing it.
 So it supports the read-through and does not replace it.

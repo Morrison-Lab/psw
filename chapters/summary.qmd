@@ -162,7 +162,7 @@ Follow its link for the reasons and the exceptions.
   open each paragraph from an idea that the reader already has, and end it with the new idea.
   Each paragraph answers a question that the text before it raised.
   Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
-  An exercise that leads into a definition, as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires, does not use the term that the following definition states.
+  An exercise that leads into a definition or result, as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires, uses the idea without the term or result that the following div states.
   Write "the question" or "the examples" only after the text states the question or the examples.
   Across pages, put content on the first page in reading order that needs it.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
