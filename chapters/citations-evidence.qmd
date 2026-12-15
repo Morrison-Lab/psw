@@ -613,6 +613,8 @@ Use a text fragment only when the page gives the passage no id.
 
 # Crediting one section of another course's syllabus
 
+<!-- no-figure: the example compares two link targets in prose; it has no data, model or results to plot -->
+
 > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 >
 > ✅ `(Adapted from the ["Grading" section](https://example.edu/cs103/syllabus#grading) of the CS 103 syllabus.)`
