@@ -316,6 +316,10 @@ and puts the advice on using R where a reader looks for advice.
 
 :::
 
+[]{#choose-unboxed-prose-or-a-div}
+
+{{< include teaching/prose-or-div.qmd >}}
+
 # Say what a yes-or-no answer means
 
 Follow a "Yes" or "No" with what the answer means in the words of the question,
