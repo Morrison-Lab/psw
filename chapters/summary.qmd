@@ -122,6 +122,8 @@ Follow its link for the reasons and the exceptions.
   never leave it without a link.
 - [Quote the original](citations-evidence.qmd#quote-the-original)
   rather than a source that quotes it.
+  Find and read the primary source before you quote or cite it,
+  and leave the quotation out if you cannot reach it.
 - [Put the content first](citations-evidence.qmd#put-the-content-first):
   name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](citations-evidence.qmd#date-volatile-claims),
