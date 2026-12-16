@@ -258,6 +258,8 @@ Follow its link for the reasons and the exceptions.
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure) section),
   with one example per div:
   an example that illustrates two divs is split, each half after its own div.
+- [Draw each structure](teaching.qmd#draw-each-structure) that a definition or example names when it has a standard picture,
+  such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
 - [Fade worked examples into exercises](teaching.qmd#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](teaching.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](teaching.qmd#refute-common-misconceptions)
