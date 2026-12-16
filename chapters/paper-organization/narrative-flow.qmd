@@ -16,11 +16,11 @@ what the reader already knows comes first, and new information comes last.
   after text that raises the question.
 - **Introduce everything before it is used:**
   an exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
-  A table that appears only in the exercise's solution does not count,
+  A table, figure, term, or dataset that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
   An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it.
-  The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that answers it, on purpose.
-  Such an exercise uses the idea without the term or result that the following div states.
+  The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose.
+  Such an exercise uses the idea without the term or theorem that the following div states.
   The rule to introduce everything before its first use still forbids an exercise or example that needs a term, table, figure, or dataset that the page has not yet given.
   Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,
   and that rule's exceptions hold too.
@@ -114,7 +114,7 @@ and the exercise asks the student to apply it.
 
 <!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
 
-> ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and year.
+> ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 
 > ✅ Among cars that match in three of horsepower, weight, acceleration, and model year, how much does miles per gallon differ with the fourth?
 > Figure 6 answers this inference question.
