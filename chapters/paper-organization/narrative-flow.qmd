@@ -18,10 +18,10 @@ what the reader already knows comes first, and new information comes last.
   an exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
   A table that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
-  An exercise or example that needs a later table breaks this rule even when it never cites the table.
+  An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it.
   The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that answers it, on purpose.
   Such an exercise uses the idea without the term or result that the following div states.
-  The rule to introduce everything before its first use still forbids an exercise that tests a term, table, or dataset that the page has not yet given.
+  The rule to introduce everything before its first use still forbids an exercise or example that needs a term, table, figure, or dataset that the page has not yet given.
   Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,
   and that rule's exceptions hold too.
   When no order works, add or keep a working link that says where the content is.
