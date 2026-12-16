@@ -641,7 +641,7 @@ both help students learn [@pashler2007, recommendations 3 and 4].
 - Give every topic at least one figure that shows the idea,
   such as the data with a fitted curve, a distribution, or a diagram of the procedure.
   A page of definitions with no figure and no data is incomplete.
-- Draw each structure that a definition or example names,
+- []{#draw-each-structure}Draw each structure that a definition or example names,
   when the structure has a standard picture
   (Ezra, 2026-12-15: "we should be trying harder to add figures").
   A reader follows a drawn graph or set faster than its description in symbols.
@@ -652,7 +652,7 @@ both help students learn [@pashler2007, recommendations 3 and 4].
   - **A graph, tree, coloring, or matching:** a drawing of it, with the coloring or matching marked.
   - **A traversal or search:** a drawing of the graph, with each node numbered by its visit order.
   - **A recursive function or recurrence:** its call tree or recursion tree.
-  - **A growth rate or asymptotic bound:** a plot of the [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), with any witness constants marked.
+  - **A growth rate or asymptotic bound:** a plot of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), with any witness constants marked.
   - **A list, pair, or other nested value:** a box-and-pointer diagram.
   - **A state machine or automaton:** its state diagram.
 
@@ -665,7 +665,9 @@ both help students learn [@pashler2007, recommendations 3 and 4].
   name a figure that would show its idea,
   or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits.
   The checks in this section each read one div or one claim,
-  so none of them reports a page that has no figure at all.
+  so none of them reports a page that has no figure at all,
+  and only a human reviewer reads that comment at the page level
+  ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
 - Prerequisite notes follow the same rule as course lectures.
   A prerequisite page that is only definitions and algebra needs an applied example and a figure.
 - Place each figure directly after the sentence that first refers to it.
