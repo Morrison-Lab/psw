@@ -24,6 +24,7 @@ Crossref
 CSL
 CSV
 DAG
+digraph
 DOI
 dplyr
 easystats
@@ -46,6 +47,7 @@ ggplot2
 ggview
 gha
 Gopen
+Graphviz
 Grice
 gtsummary
 Halmos
@@ -76,6 +78,7 @@ maximizer
 mcs
 mds
 mentees
+Mermaid
 MeSH
 MSE
 multifactorial

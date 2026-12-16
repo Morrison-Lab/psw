@@ -641,6 +641,33 @@ both help students learn [@pashler2007, recommendations 3 and 4].
 - Give every topic at least one figure that shows the idea,
   such as the data with a fitted curve, a distribution, or a diagram of the procedure.
   A page of definitions with no figure and no data is incomplete.
+- []{#draw-each-structure}Draw each structure that a definition or example names,
+  when the structure has a standard picture
+  (Ezra, 2026-12-15: "we should be trying harder to add figures").
+  A reader follows a drawn graph or set faster than its description in symbols.
+
+  - **A set operation or set identity:** a Venn diagram.
+  - **A relation or function on finite sets:** an arrow diagram or a digraph.
+  - **An equivalence relation:** the partition into its classes.
+  - **A graph, tree, coloring, or matching:** a drawing of it, with the coloring or matching marked.
+  - **A traversal or search:** a drawing of the graph, with each node numbered by its visit order.
+  - **A recursive function or recurrence:** its call tree or recursion tree.
+  - **A growth rate or asymptotic bound:** a plot of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), with any witness constants marked.
+  - **A list, pair, or other nested value:** a box-and-pointer diagram.
+  - **A state machine or automaton:** its state diagram.
+
+  Generate the figure from code, such as R, Graphviz, or Mermaid,
+  so that it changes when the example changes.
+- Writers: before finishing a page or section,
+  list the objects it defines or computes,
+  and draw each one that has a standard picture.
+- Reviewers: for each page or section that a pull request changes and that has no figure,
+  name a figure that would show its idea,
+  or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits.
+  The checks in this section each read one div or one claim,
+  so none of them reports a page that has no figure at all,
+  and only a human reviewer reads that comment at the page level
+  ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
 - Prerequisite notes follow the same rule as course lectures.
   A prerequisite page that is only definitions and algebra needs an applied example and a figure.
 - Place each figure directly after the sentence that first refers to it.
@@ -1459,6 +1486,24 @@ a definition, a distinct step or a named result can be short.
 - Add structure only where content has a shape.
   Do not put a heading over a single item,
   or over the same topic as the heading just before it.
+- Fit each slide on one screen,
+  even when the deck sets `scrollable: true`
+  (Ezra, 2026-12-15).
+  The audience sees one screen at a time,
+  and a slide that scrolls hides its lower half
+  while the speaker talks about the upper half.
+  Scrolling is a fallback for a slide that the speaker could not shorten,
+  not a way to fit more on it.
+  - **Writer:** after adding content to a page, look at each of its slides in the rendered deck.
+    Where one runs past the bottom of the screen,
+    put a `{{</* slidebreak */>}}` between two of its blocks,
+    or split a long box into two boxes or into a short box plus a speaker-notes remark.
+  - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed,
+    and name the block after which to break it.
+  As of 2026-12-16, gha's `check-slide-overflow` check,
+  proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478),
+  is to measure each slide of the rendered decks in a headless browser
+  and report the ones taller than the screen.
 - Keep body text off section and title slides.
   Reveal.js centers those slides vertically and does not scroll them,
   so long text is clipped at the top and bottom of the screen
