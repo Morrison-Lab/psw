@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-14 19:26:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-16 10:09:53 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -709,6 +709,16 @@
 </blockquote>
 <p>The second version makes the claim itself the link, so it needs no second sentence.</p>
 </div>
+<p><span id="link-the-part"></span> When a link credits or supports one part of a long web page, such as a section of a syllabus, link that part’s anchor, not the top of the page (Ezra, 2026-12-15). A link to the top of the page leaves the reader to search for what you used, which is the job a locator does for a printed source. Put the link on the words that name the part, so the anchor and its name stay together. Prefer the page’s own heading id, such as <code>#grading</code>, to a text fragment, such as <code>#:~:text=...</code>. A heading id survives edits to the passage’s wording, while a text fragment that no longer matches drops the reader at the top of the page with no warning. Use a text fragment only when the page gives the passage no id.</p>
+<div id="exm-link-the-part" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Crediting one section of another course’s syllabus)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two link targets in prose; it has no data, model or results to plot -->
+<blockquote>
+<p>❌ <code>(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)</code></p>
+<p>✅ <code>(Adapted from the ["Grading" section](https://example.edu/cs103/syllabus#grading) of the CS 103 syllabus.)</code></p>
+</blockquote>
+<p>The second version takes the reader straight to the section it names.</p>
+</div>
 </section>
 <section id="number-bracketed-citations" class="slide level2" data-number="11">
 <h2><span class="header-section-number">11</span> Number bracketed citations</h2>
@@ -724,7 +734,7 @@
 
 <p>Keep a citation short, and let its markup print what it can. An in-text citation, <code>@key</code>, prints the author names, so do not also type them in the sentence around it, and do not add “a figure in” or “the book by” to point to the source. To point to a part of the source, put a locator in brackets after the key, such as <code>@key [Figure 6.7]</code> or <code>@key [p. 18]</code>.</p>
 <div id="exm-citation-names-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].</code></p>
 <p>✅ <code>The figure follows the layout of @james2021islr2 [Figure 6.7].</code></p>
@@ -739,7 +749,7 @@
 
 <p>Place citations immediately after the claim or claims they support. A citation at the end of a sentence reads as support for the whole sentence, so when it supports only one claim in it, put it beside that claim. When one source supports every claim in a sentence, the end of the sentence is right after the claims.</p>
 <div id="exm-place-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Placing a citation after a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Placing a citation after a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
@@ -754,7 +764,7 @@
 
 <p>Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as <code>[@key, p. 5]</code>. The rule to cite a Wikipedia article once, where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, is a case of this one.</p>
 <div id="exm-cite-once" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Citing one source once in a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Citing one source once in a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
 <p>✅ A <em>Poisson random variable</em> counts events in a fixed interval. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
@@ -787,6 +797,11 @@
 <blockquote>
 <p>❌ Mitchell (1997), as quoted in Goodfellow et al.&nbsp;(2016), defines …</p>
 <p>✅ “A computer program is said to learn …” <span class="citation" data-cites="mitchell1997">(<a href="#/references" role="doc-biblioref" onclick="">Mitchell 1997</a>)</span></p>
+</blockquote>
+<p>Never take a quotation or a citation from a secondary quotation, such as a blog post, a wiki, or a lecture that quotes the work, even with a note that it came from there, and never ask a reader or reviewer to check it against their own copy. Find the primary source instead: the book or paper itself, a library copy, or a preview from its publisher or Google Books, and read the passage there before you quote or cite it. If you cannot reach the primary source, leave the quotation out.</p>
+<blockquote>
+<p>❌ Knuth’s finiteness requirement, quoted from a blog post and a wiki, with the note “taken from secondary quotations, so check it against your copy.”</p>
+<p>✅ Knuth’s finiteness requirement, quoted after reading section 1.1 of <em>The Art of Computer Programming</em>, volume 1, in a preview of the book.</p>
 </blockquote>
 <p>Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.</p>
 </section>
@@ -843,7 +858,7 @@
 </ul>
 <p>Never cite an unauthorized copy, and never fill in a title, volume, or page number from memory.</p>
 <div id="exm-cite-original" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Chebyshev’s inequality bounds the probability that …</p>
 <p>✅ Chebyshev’s inequality bounds the probability that … Bienaymé derived the bound <span class="citation" data-cites="bienayme1853">(<a href="#/references" role="doc-biblioref" onclick="">Bienaymé 1853</a>)</span>, and Tchébychef proved a more general form <span class="citation" data-cites="tchebichef1867">(<a href="#/references" role="doc-biblioref" onclick="">Tchébychef 1867</a>)</span>. A modern treatment is in <span class="citation" data-cites="blitzstein2019introduction">Blitzstein and Hwang (<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span>.</p>
@@ -918,7 +933,7 @@
 <p>When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or <a href="../chapters/avoid-cliches.html#def-hedge">hedge</a> it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.</p>
 <p>If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.</p>
 <div id="exm-name-the-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Naming the author who uses a word)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Naming the author who uses a word)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Some authors call the part of the error that no model can remove “irreducible”.</p>
 <p>✅ <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, 18</a>)</span> call the part of the error that no model can remove the “irreducible error”.</p>
@@ -942,7 +957,7 @@
 <p>Write the date itself, not a word relative to the time of writing, as <a href="../chapters/word-choice.html#give-a-date-or-a-version-instead-of-a-time-relative-word">Give a date or a version instead of a time-relative word</a> explains.</p>
 <p>A claim that cannot change needs no date. A mathematical identity, a definition, a statement about a named version of a language or package, and the date of a past event stay true. A vendor’s distinction between two of its own features is not in this group: the vendor can merge or rename the features in any release.</p>
 <div id="exm-date-volatile-claims" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Dating a claim about a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Dating a claim about a package)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The package is not on CRAN, so install it from GitHub.</p>
 <p>✅ The package was not on CRAN as of 2026-03-01, so install it from GitHub.</p>
