@@ -12,8 +12,8 @@ what the reader already knows comes first, and new information comes last.
   A paragraph that shares nothing with the one before it is a [non sequitur](conciseness.qmd#connect-each-sentence-to-the-one-before).
 - **Answer the question that the text raised:**
   each paragraph answers a question that the text before it made the reader ask.
-  A paragraph that introduces a dataset says what question needs that data,
-  after text that raises the question.
+  A paragraph that introduces a dataset comes after the text that raises the question,
+  and says what in that question needs the data.
 - **Introduce everything before it is used:**
   an exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
   A table, figure, term, or dataset that appears only in the exercise's solution does not count,

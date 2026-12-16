@@ -449,10 +449,10 @@ Four cases are not forward references to fix:
   not "This exercise shows that the negative gradient is the best direction".
 - A sentence that names a figure or table placed beside it, such as "Table 2 shows the estimates".
   The reader encounters the table at once.
-- An exercise, with its solution, that asks the question that a following definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) answers,
+- An exercise, with its solution, that asks the question that a following definition or theorem answers,
   as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires.
   The exercise uses the idea before its name on purpose,
-  and the definition or result that follows it gives the name.
+  and the definition or theorem that follows it gives the name.
 
 A word such as "below" in an ordinary comparison, as in "values below the detection limit",
 is not a pointer at all.
