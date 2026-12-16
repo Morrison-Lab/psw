@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-15 16:51:42 (PST)
+Last modified: 2026-12-15 17:10:23 (PST)
 
 > **NOTE:**
 >
@@ -841,6 +841,9 @@ Give a heading to a point that can stand alone, and fold a section of a single s
 - Put on a slide only what you want the audience to look at. Put an example in an `#exm-` div and short commentary in a `#rem-` div, because a `::: notes` div is plain text without a box on the web page.
 - Put a long paragraph of commentary in a remark that is also speaker notes: `::: {#rem-name .remark .notes}`. Reveal.js shows it only in speaker view, so the audience does not have to read it, and the web page shows it as a boxed remark. Readers who did not attend the lecture use the web page, so nothing is lost, and nothing is said twice. Give a long paragraph a separate short `#rem-` div only when the slide needs a takeaway to look at.
 - Add structure only where content has a shape. Do not put a heading over a single item, or over the same topic as the heading just before it.
+- Fit each slide on one screen, even when the deck sets `scrollable: true` (Ezra, 2026-12-15). The audience sees one screen at a time, and a slide that scrolls hides its lower half while the speaker talks about the upper half. Scrolling is a fallback for a slide that the speaker could not shorten, not a way to fit more on it.
+  - **Writer:** after adding content to a page, look at each of its slides in the rendered deck. Where one runs past the bottom of the screen, put a `{{< slidebreak >}}` between two of its blocks, or split a long box into two boxes or into a short box plus a speaker-notes remark.
+  - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed, and name the block after which to break it. As of 2026-12-16, gha’s `check-slide-overflow` check, proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478), is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.
 - Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.
 
 # 39 Give each concept in a note sheet its own row
