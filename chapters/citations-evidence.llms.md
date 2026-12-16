@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-15 14:44:14 (PST)
+Last modified: 2026-12-15 16:05:15 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -353,6 +353,18 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 >
 > The second version makes the claim itself the link, so it needs no second sentence.
 
+When a link credits or supports one part of a long web page, such as a section of a syllabus, link that part’s anchor, not the top of the page (Ezra, 2026-12-15). A link to the top of the page leaves the reader to search for what you used, which is the job a locator does for a printed source. Put the link on the words that name the part, so the anchor and its name stay together. Prefer the page’s own heading id, such as `#grading`, to a text fragment, such as `#:~:text=...`. A heading id survives edits to the passage’s wording, while a text fragment that no longer matches drops the reader at the top of the page with no warning. Use a text fragment only when the page gives the passage no id.
+
+> **NOTE:**
+>
+> **Example 12 (Crediting one section of another course’s syllabus)**  
+>
+> > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
+> >
+> > ✅ `(Adapted from the ["Grading" section](https://example.edu/cs103/syllabus#grading) of the CS 103 syllabus.)`
+>
+> The second version takes the reader straight to the section it names.
+
 # 11 Number bracketed citations
 
 On the lab’s notes sites, a bracketed citation, `[@key]`, prints as a number, such as \[1\] or \[1, p. 5\]. An in-text citation, `@key`, prints the author name and the number, such as “Hastie et al. \[2\]”. Write `[@key]` when the source supports a claim, and `@key` when the author is the subject of the sentence. Never start a sentence or a list item with a bare `@key` unless the author is its subject. The author list becomes the subject, so a list of such items prints the same author name, such as “Wikipedia contributors \[3\]”, again and again. Write the description first, and end the sentence with the bracketed `[@key]`. The sites get this from the shared citation style and filter in [Morrison-Lab/macros](https://github.com/Morrison-Lab/macros/blob/main/citations/README.md).
@@ -363,7 +375,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 12 (Citing the figure that a layout follows)**  
+> **Example 13 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -377,7 +389,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 13 (Placing a citation after a definition)**  
+> **Example 14 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -391,7 +403,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 14 (Citing one source once in a definition)**  
+> **Example 15 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
 > >
@@ -473,7 +485,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 15 (Crediting Chebyshev’s inequality)**  
+> **Example 16 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -559,7 +571,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 16 (Naming the author who uses a word)**  
+> **Example 17 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -584,7 +596,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 17 (Dating a claim about a package)**  
+> **Example 18 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
