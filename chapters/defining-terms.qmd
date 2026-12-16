@@ -610,8 +610,7 @@ Follow these principles when introducing new [term](#def-term)s:
   so check those by hand.
 
 - **Do not presuppose what the reader has not encountered:**
-  []{#do-not-presuppose-what-the-reader-has-not-encountered}
-  A definite noun phrase, one that starts with "the",
+  []{#do-not-presuppose-what-the-reader-has-not-encountered}A definite noun phrase, one that starts with "the",
   presupposes that the reader already knows what it refers to.
   "Fit a line to the synthetic data" is unjustified
   if no earlier sentence has said which data these are, or where they came from.

@@ -130,7 +130,7 @@ and the figure answers it.
 :::
 
 A program can do part of the read-through.
-The gha check [`check-forward-crossrefs`](https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html) reads the pages that a site's sidebar lists, in order, and warns about three kinds of use:
+The [`check-forward-crossrefs`](https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html) check in gha reads the pages that a site's sidebar lists, in order, and warns about three kinds of use:
 
 - an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div that cites a label defined later on its own page;
 - a citation of a label defined on a later page;

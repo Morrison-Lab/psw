@@ -166,7 +166,7 @@ Follow its link for the reasons and the exceptions.
   Write "the question" or "the examples" only after the text states the question or the examples.
   Across pages, put content on the first page in reading order that needs it.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
-  State that count in the comment or issue that proposes the move and in the pull request description.
+  State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
   Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
