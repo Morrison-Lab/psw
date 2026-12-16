@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 16:26:33 (PST)
+Last modified: 2026-12-16 10:11:13 (PST)
 
 > **NOTE:**
 >
@@ -160,13 +160,112 @@ A limit on what a result says is a remark, because it is about the math. A mista
 >
 > The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.
 
+What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
+
+Give a block a div or a callout when it is one of these:
+
+- **A definition**: a `#def-` div, one [term](../chapters/defining-terms.llms.md#def-term) per div.
+- **A result**: a `#thm-`, `#lem-`, `#cor-`, `#prp-`, or `#cnj-` div. A claim that a later passage relies on is a result, even when the text states it in passing.
+- **A proof**: a `proof` div right after the result it proves.
+- **An example**: an `#exm-` div after the definition or result it illustrates.
+- **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
+- **Commentary on one block**: a `#rem-` div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
+- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div, as the [recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div) rule describes.
+- **A figure or a table**: a `#fig-` or `#tbl-` div.
+- **A recurring kind of block that no type above fits**, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.
+
+Leave a block as unboxed prose when it does one of these:
+
+- **Opens a page or a section**: it says what the section covers and why the reader needs it.
+- **Joins two blocks**: it says how the next block follows from the last one.
+- **Motivates a group of blocks**: it gives the reason for studying a topic as a whole, not the reason for one definition or result.
+- **Places the material in the course**: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.
+
+To decide a borderline sentence, ask what it is about.
+
+- **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.
+- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.
+- **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
+
+Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a `#def-` div followed by a `.callout-warning`. Two checks catch parts of this rule: `check-def-commentary` flags commentary inside a definition div, and `check-results-in-remarks` flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.
+
+> **NOTE:**
+>
+> **Example 5 (Leaving a course overview unboxed)**  
+>
+> A course page on machine learning opens with an overview that compares the field with statistics.
+>
+> > ❌
+> >
+> > ``` markdown
+> > ::: {#rem-ml-and-statistics}
+> > Machine learning and statistics both fit models to data.
+> > This course emphasizes prediction rather than inference about parameters.
+> > :::
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > Machine learning and statistics both fit models to data.
+> > This course emphasizes prediction rather than inference about parameters.
+> > ```
+>
+> The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a [term](../chapters/defining-terms.llms.md#def-term) in bold, such as **supervised learning**, that term would move to its own `#def-` div after the paragraph.
+
+> **NOTE:**
+>
+> **Example 6 (Moving a definition out of an opening paragraph)**  
+>
+> > ❌
+> >
+> > ``` markdown
+> > We now check how well a fitted line describes the data.
+> > The **residual** of an observation is its outcome minus its fitted value.
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > We now check how well a fitted line describes the data.
+> >
+> > ::: {#def-residual}
+> > # Residual
+> > The **residual** of an observation is its outcome minus its fitted value.
+> > :::
+> > ```
+>
+> The first sentence opens the section, so it stays unboxed. The second sentence defines a [term](../chapters/defining-terms.llms.md#def-term) that later blocks use, so it moves to a `#def-` div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the [Build the lecture from exercises and solutions](#build-the-lecture-from-exercises-and-solutions) section requires.
+
+> **NOTE:**
+>
+> **Example 7 (Taking a transition out of a remark)**  
+>
+> > ❌
+> >
+> > ``` markdown
+> > ::: {#rem-loss-to-risk}
+> > A loss scores one prediction.
+> > To compare models, we need a score for a whole model.
+> > :::
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > A loss scores one prediction.
+> > To compare models, we need a score for a whole model.
+> > ```
+>
+> The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.
+
 # 5 Say what a yes-or-no answer means
 
 Follow a “Yes” or “No” with what the answer means in the words of the question, as in “No: it’s not possible that the advanced network has a test error of 0.25,” not a bare “No.” (Ezra, 2026-10-28). A reader who sees only the first line then still knows what the answer claims, and a bare “No.” leaves open what is being denied. The rule covers solutions, worked examples and any other answer to a question.
 
 > **NOTE:**
 >
-> **Example 5 (Saying what a “No” means)**  
+> **Example 8 (Saying what a “No” means)**  
 >
 > > ❌ No. The irreducible error is a lower bound on the expected squared prediction error.
 > >
@@ -224,7 +323,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 6 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+> **Example 9 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
 
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
@@ -237,7 +336,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 7 (Showing the data at first mention)**  
+> **Example 10 (Showing the data at first mention)**  
 >
 > > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
 > >
@@ -247,7 +346,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 8 (Showing a toy dataset as a table)**  
+> **Example 11 (Showing a toy dataset as a table)**  
 >
 > > ❌ The dataset has one input: $x = 0, 1$ with $y = 0$, and $x = 3, 4$ with $y = 1$.
 > >
@@ -287,15 +386,43 @@ This rule applies to all teaching materials, in every course and every teaching 
 Connecting an abstract idea to a concrete case, and pairing words with a figure, both help students learn ([Pashler et al. 2007](#ref-pashler2007), recommendations 3 and 4).
 
 - Give every definition, method and result at least one applied example that computes it on real data, so the reader sees what the idea does before or beside the algebra.
+
 - Follow every abstract div directly with a concrete `#exm-` div. The rule covers each `#def-`, `#thm-`, `#lem-`, `#cor-` and similar div. The example of a related result does not exempt a definition: a theorem that uses a definition gets its own example, and so does the definition. An example that illustrates two divs is two examples. The two divs may be two definitions, or a definition and a result that follows from it. Split the example and put each half directly after its own div. Keep the original id on the half that matches the earlier div (Ezra, 2026-11-12, widened 2026-12-04). For example, one example of the bias and the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a prediction, placed after the variance definition, leaves the bias definition with no example until after the next definition, so split it into an example of the bias after the bias definition and an example of the variance after the variance definition. Likewise, an example that shows what quasi-separated data look like and also what that does to [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) is two examples: one of the data after the definition of quasi-complete separation, and one of the consequences after the result about the fit. The [ai-config rule](https://github.com/Morrison-Lab/ai-config/pull/4386) links here.
+
 - Give nearly every `#exm-` div a figure of its data, model or results (Ezra, 2026-10-23). When an example has no figure, state the reason in that div. Put the figure inside the div, or include a subfile whose name ends in `_fig` inside the div. When an example has nothing to plot, such as a single number, add `<!-- no-figure: reason -->` inside the div, replacing `reason` with why there is nothing to plot. The `check-exm-figures` workflow in [`gha`](https://github.com/Morrison-Lab/gha) reports, in a pull request, each example that has no figure and no `no-figure` comment ([gha#1193](https://github.com/Morrison-Lab/gha/issues/1193)).
+
 - Give every div whose title mentions visualization (*visualize*, *visualizing*, *visualization*) a corresponding figure (Ezra, 2026-10-26). For an exercise, the figure may sit in the exercise or in its solution. The rule also covers any div that asks for a picture: a title or an exercise prompt that says *plot*, *sketch*, *draw*, *diagram*, or *contour* (in any inflection, such as *plotting* or *sketching*), or that asks the reader to mark points on a surface. The `check-visualization-figures` workflow in [`gha`](https://github.com/Morrison-Lab/gha) reports, in a pull request, each such div that has no figure in it or in its solution, and a `<!-- no-figure: reason -->` comment inside the div suppresses that report, as it does for an example ([gha#1262](https://github.com/Morrison-Lab/gha/pull/1262)).
+
 - Give every topic at least one figure that shows the idea, such as the data with a fitted curve, a distribution, or a diagram of the procedure. A page of definitions with no figure and no data is incomplete.
+
+- Draw each structure that a definition or example names, when the structure has a standard picture (Ezra, 2026-12-15: “we should be trying harder to add figures”). A reader follows a drawn graph or set faster than its description in symbols.
+
+  - **A set operation or set identity:** a Venn diagram.
+  - **A relation or function on finite sets:** an arrow diagram or a digraph.
+  - **An equivalence relation:** the partition into its classes.
+  - **A graph, tree, coloring, or matching:** a drawing of it, with the coloring or matching marked.
+  - **A traversal or search:** a drawing of the graph, with each node numbered by its visit order.
+  - **A recursive function or recurrence:** its call tree or recursion tree.
+  - **A growth rate or asymptotic bound:** a plot of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), with any witness constants marked.
+  - **A list, pair, or other nested value:** a box-and-pointer diagram.
+  - **A state machine or automaton:** its state diagram.
+
+  Generate the figure from code, such as R, Graphviz, or Mermaid, so that it changes when the example changes.
+
+- Writers: before finishing a page or section, list the objects it defines or computes, and draw each one that has a standard picture.
+
+- Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits. The checks in this section each read one div or one claim, so none of them reports a page that has no figure at all, and only a human reviewer reads that comment at the page level ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
+
 - Prerequisite notes follow the same rule as course lectures. A prerequisite page that is only definitions and algebra needs an applied example and a figure.
+
 - Place each figure directly after the sentence that first refers to it. Do not refer to a figure, table, or result that appears later in the document, because the reader encounters the reference before the thing it points to. This rule is for teaching materials, which are reading copies. A journal submission may collect its figures at the end, as [Figures and tables](../chapters/paper-organization.llms.md#figures-and-tables) describes.
+
 - Make each figure follow the accessibility rules below.
+
 - Discuss and cross-reference every figure in the prose (Ezra, 2026-11-02). Cite it with `@fig-id`, and say what the reader should see in it. A figure that no sentence cites or interprets is decoration.
+
 - Nest a figure that belongs to one example or exercise inside that `#exm-`, `#exr-` or `#sol-` div (Ezra, 2026-11-02). A figure outside the div leaves the example or exercise incomplete when the reader meets it alone, and moves with the wrong text when the page is reorganized. Leave a figure that several examples share outside every div, and cite it from each. The `check-figure-placement` workflow in [`gha`](https://github.com/Morrison-Lab/gha) reports, in a pull request, each figure on a changed line that no prose cites and each figure placed directly after an example, exercise or solution div without being inside it. A `<!-- figure-placement: allow -->` comment on the figure or inside its div suppresses the report for a shared figure ([gha#1378](https://github.com/Morrison-Lab/gha/pull/1378)).
+
 - Pair every geometric claim with a figure nearby (Ezra, 2026-11-16). A claim such as “the loss has elliptical contours” or “the penalty has circular contours centered at the origin” asks the reader to see a shape, so show the shape in a plot or diagram within a few lines of the claim, and cite it with `@fig-id`. The `check-geometric-figures` workflow in [`gha`](https://github.com/Morrison-Lab/gha) reports, in a pull request, each added line that has no figure within 40 lines or in an enclosing div and says one of these: contour, ellipse, circle, level set, tangent line, hyperplane, decision boundary, perpendicular, “projects onto”, “geometrically”, or right angle. A `<!-- no-figure: reason -->` comment nearby exempts a claim that no figure can show ([gha#2044](https://github.com/Morrison-Lab/gha/issues/2044)). A check sees only that some figure is near. It cannot see that the figure shows the claim, so the Claude review checks that the figure draws the shapes the sentence names.
 
 # 16 Follow every example with an exercise and solution
@@ -310,7 +437,7 @@ Reading a worked example is passive. A reader who has just seen one method appli
 
 > **NOTE:**
 >
-> **Example 9 (An example followed by a practice exercise)**  
+> **Example 12 (An example followed by a practice exercise)**  
 >
 > > ✅
 > >
@@ -342,7 +469,7 @@ A worked example shows what a definition or a result says in one concrete case. 
 
 > **NOTE:**
 >
-> **Example 10 (A hand-worked exercise followed by its real-data version)**  
+> **Example 13 (A hand-worked exercise followed by its real-data version)**  
 >
 > > ❌
 > >
@@ -385,7 +512,7 @@ Within a unit, give the reader less of each successive solution. A novice who so
 
 > **NOTE:**
 >
-> **Example 11 (Fading three cases of one method)**  
+> **Example 14 (Fading three cases of one method)**  
 >
 > > ✅
 > >
@@ -505,7 +632,7 @@ A chunk hidden with `#| include: false` is exempt, because the reader never sees
 
 > **NOTE:**
 >
-> **Example 12 (Showing the data that a chunk loads)**  
+> **Example 15 (Showing the data that a chunk loads)**  
 >
 > > ❌
 > >
@@ -538,7 +665,7 @@ Rendered code shows its output and nothing else. A reader should never see a lin
 
 > **NOTE:**
 >
-> **Example 13 (Removing the message under a fitted line)**  
+> **Example 16 (Removing the message under a fitted line)**  
 >
 > > ❌
 > >
@@ -630,7 +757,7 @@ This rule applies to all teaching materials that name commands, in every course 
 
 > **NOTE:**
 >
-> **Example 14 (Moving an install command out of a sentence)**  
+> **Example 17 (Moving an install command out of a sentence)**  
 >
 > > ❌ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`: `install.packages(c("readr", "dplyr", "ggplot2", "purrr"))`.
 > >
@@ -714,6 +841,9 @@ Give a heading to a point that can stand alone, and fold a section of a single s
 - Put on a slide only what you want the audience to look at. Put an example in an `#exm-` div and short commentary in a `#rem-` div, because a `::: notes` div is plain text without a box on the web page.
 - Put a long paragraph of commentary in a remark that is also speaker notes: `::: {#rem-name .remark .notes}`. Reveal.js shows it only in speaker view, so the audience does not have to read it, and the web page shows it as a boxed remark. Readers who did not attend the lecture use the web page, so nothing is lost, and nothing is said twice. Give a long paragraph a separate short `#rem-` div only when the slide needs a takeaway to look at.
 - Add structure only where content has a shape. Do not put a heading over a single item, or over the same topic as the heading just before it.
+- Fit each slide on one screen, even when the deck sets `scrollable: true` (Ezra, 2026-12-15). The audience sees one screen at a time, and a slide that scrolls hides its lower half while the speaker talks about the upper half. Scrolling is a fallback for a slide that the speaker could not shorten, not a way to fit more on it.
+  - **Writer:** after adding content to a page, look at each of its slides in the rendered deck. Where one runs past the bottom of the screen, put a `{{< slidebreak >}}` between two of its blocks, or split a long box into two boxes or into a short box plus a speaker-notes remark.
+  - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed, and name the block after which to break it. As of 2026-12-16, gha’s `check-slide-overflow` check, proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478), is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.
 - Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.
 
 # 39 Give each concept in a note sheet its own row
@@ -729,7 +859,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 15 (Splitting a merged row)**  
+> **Example 18 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -751,7 +881,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 16 (Reordering a gradient descent table)**  
+> **Example 19 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -795,7 +925,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 17 (Refuting a misreading of the p-value)**  
+> **Example 20 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -824,7 +954,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 
 > **NOTE:**
 >
-> **Example 18 (A rubric as a checklist)**  
+> **Example 21 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 16:26:33 (PST)
+Last modified: 2026-12-16 10:11:13 (PST)
 
 > **NOTE:**
 >
@@ -88,9 +88,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
+- [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.
-- [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it.
+- [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
 
@@ -167,6 +168,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
+- [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [State the notation and its alternatives](../chapters/teaching.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/teaching.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/teaching.llms.md#reuse-one-written-version-of-each-result).
@@ -174,6 +176,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Check whether a dataset is simulated](../chapters/teaching.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
 - [Pair exploratory data analysis with plots](../chapters/teaching.llms.md#pair-exploratory-data-analysis-with-plots).
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
+- [Draw each structure](../chapters/teaching.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
 - [Fade worked examples into exercises](../chapters/teaching.llms.md#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](../chapters/teaching.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
@@ -184,7 +187,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Split a page](../chapters/teaching.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](../chapters/teaching.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
-- [Structure slides for the reader](../chapters/teaching.llms.md#structure-slides-for-the-reader).
+- Follow the [Structure slides for the reader](../chapters/teaching.llms.md#structure-slides-for-the-reader) section, and fit each slide on one screen, even in a deck that can scroll.
 - [Credit another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
 
