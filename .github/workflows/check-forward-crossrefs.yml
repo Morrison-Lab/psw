@@ -4,9 +4,10 @@
 # has not reached yet: a div citing a label further down its page, a citation
 # of or link to a label first defined on a later page, and a plain mention of
 # a term whose definition div comes later.
-# Warn-only and diff-scoped: it reports only forward references a PR creates.
-# The annotation gate still fails a PR on its warnings, so a deliberate
-# preview takes `<!-- check-forward-crossrefs: allow: <reason> -->`.
+# Diff-scoped: it reports only forward references a PR creates.
+# Its findings are warnings rather than errors (`fail` is off), but the
+# annotation gate fails a PR on any warning, so a deliberate preview takes
+# `<!-- check-forward-crossrefs: allow: <reason> -->`.
 # No `push` trigger: with no PR base to diff against, the reusable workflow
 # skips, so a push run would report success having checked nothing.
 name: Check forward cross-references
