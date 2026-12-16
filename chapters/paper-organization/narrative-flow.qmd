@@ -21,7 +21,7 @@ what the reader already knows comes first, and new information comes last.
   An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it.
   The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose.
   Such an exercise uses the idea without the term or theorem that the following div states.
-  The rule to introduce everything before its first use still forbids an exercise or example that needs a term, table, figure, or dataset that the page has not yet given.
+  The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given.
   Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,
   and that rule's exceptions hold too.
   When no order works, add or keep a working link that says where the content is.
@@ -34,7 +34,7 @@ what the reader already knows comes first, and new information comes last.
   The [guidance on what a reader has encountered](defining-terms.qmd#do-not-presuppose-what-the-reader-has-not-encountered) forbids such a presupposition.
 
 The same order holds across the pages of a site and the chapters of a book.
-Put content on the first page in reading order that needs it,
+Put content on the earliest page, in reading order, that needs it,
 not on a later page whose topic it fits better.
 For a term, the [guidance on defining terms](defining-terms.qmd#define-in-the-earliest-document) already says to define it in the earliest document that needs it.
 Judge a move, split, or merge of pages by the reader's whole path through them, not by the one page that it tidies.
