@@ -6,8 +6,9 @@
 # a term whose definition div comes later.
 # Diff-scoped: it reports only forward references a PR creates.
 # Its findings are warnings rather than errors (`fail` is off), but the
-# annotation gate fails a PR on any warning, so a deliberate preview takes
-# `<!-- check-forward-crossrefs: allow: <reason> -->`.
+# annotation gate fails a PR on any warning.
+# So a forward reference that is meant, such as a preview of later content,
+# takes `<!-- check-forward-crossrefs: allow: <reason> -->` on its line.
 # No `push` trigger: with no PR base to diff against, the reusable workflow
 # skips, so a push run would report success having checked nothing.
 name: Check forward cross-references
