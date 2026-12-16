@@ -596,6 +596,33 @@ so it needs no second sentence.
 
 :::
 
+[]{#link-the-part}
+When a link credits or supports one part of a long web page,
+such as a section of a syllabus,
+link that part's anchor, not the top of the page (Ezra, 2026-12-15).
+A link to the top of the page leaves the reader to search for what you used,
+which is the job a locator does for a printed source.
+Put the link on the words that name the part,
+so the anchor and its name stay together.
+Prefer the page's own heading id, such as `#grading`, to a text fragment, such as `#:~:text=...`.
+A heading id survives edits to the passage's wording,
+while a text fragment that no longer matches drops the reader at the top of the page with no warning.
+Use a text fragment only when the page gives the passage no id.
+
+::: {#exm-link-the-part}
+
+# Crediting one section of another course's syllabus
+
+<!-- no-figure: the example compares two link targets in prose; it has no data, model or results to plot -->
+
+> ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
+>
+> ✅ `(Adapted from the ["Grading" section](https://example.edu/cs103/syllabus#grading) of the CS 103 syllabus.)`
+
+The second version takes the reader straight to the section it names.
+
+:::
+
 # Number bracketed citations {#number-bracketed-citations}
 
 On the lab's notes sites, a bracketed citation, `[@key]`, prints as a number, such as [1] or [1, p. 5].
