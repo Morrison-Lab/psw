@@ -242,7 +242,7 @@ Follow these principles when introducing new [term](#def-term)s:
   An [implicit description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-implicit-description),
   also called a constraint-based description,
   gives a test that the elements pass,
-  such as a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) written as the points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$.
+  such as a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) written as the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$.
   A [generative description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-generative-description),
   also called a parametric or explicit description,
   gives a rule that builds each element from free parameters,
@@ -262,8 +262,7 @@ Follow these principles when introducing new [term](#def-term)s:
   Give each set one definition,
   in the description that the [rule on equivalent definitions](#choose-the-definition-the-name-means) picks.
   When the name's meaning does not pick one,
-  the most important property is the one the text uses most,
-  so choose the description that the text's later results work with.
+  choose the description that the text's later results use most.
   State the other description as a theorem right after the definition,
   with a proof that both describe the same set
   and an example whose figure shows both.
