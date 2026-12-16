@@ -1463,16 +1463,20 @@ a definition, a distinct step or a named result can be short.
   even when the deck sets `scrollable: true`
   (Ezra, 2026-12-15).
   The audience sees one screen at a time,
-  and a slide that scrolls hides its lower half while the speaker talks about the upper half.
-  Scrolling is a fallback for a slide that the speaker could not shorten, not a way to fit more on it.
+  and a slide that scrolls hides its lower half
+  while the speaker talks about the upper half.
+  Scrolling is a fallback for a slide that the speaker could not shorten,
+  not a way to fit more on it.
   - **Writer:** after adding content to a page, look at each of its slides in the rendered deck.
-    Where one runs past the bottom of the screen, put a `{{</* slidebreak */>}}` between two of its blocks,
+    Where one runs past the bottom of the screen,
+    put a `{{</* slidebreak */>}}` between two of its blocks,
     or split a long box into two boxes or into a short box plus a speaker-notes remark.
   - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed,
     and name the block after which to break it.
-  The `check-slide-overflow` check in [`gha`](https://github.com/Morrison-Lab/gha)
-  measures each slide of the rendered decks in a headless browser
-  and reports the ones taller than the screen.
+  As of 2026-12-16, gha's `check-slide-overflow` check,
+  proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478),
+  is to measure each slide of the rendered decks in a headless browser
+  and report the ones taller than the screen.
 - Keep body text off section and title slides.
   Reveal.js centers those slides vertically and does not scroll them,
   so long text is clipped at the top and bottom of the screen
