@@ -633,8 +633,8 @@ Follow these principles when introducing new [term](#def-term)s:
   and a link cannot repair it, so name the referent in the div.
   For example, a solution that opens "It fails."
   or that says "the relationship between them"
-  sends the reader back through earlier divs;
-  write "The step fails."
+  sends the reader back through earlier divs.
+  Write "The step fails."
   or "the relationship between the email and its label" instead.
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.

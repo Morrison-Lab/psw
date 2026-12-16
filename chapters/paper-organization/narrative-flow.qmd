@@ -35,8 +35,8 @@ what the reader already knows comes first, and new information comes last.
 
 The same order holds across the pages of a site and the chapters of a book.
 Put content on the first page in reading order that needs it,
-not on a later page whose topic it fits better;
-for a term, the [guidance on defining terms](defining-terms.qmd#define-in-the-earliest-document) already says to define it in the earliest document that needs it.
+not on a later page whose topic it fits better.
+For a term, the [guidance on defining terms](defining-terms.qmd#define-in-the-earliest-document) already says to define it in the earliest document that needs it.
 Judge a move, split, or merge of pages by the reader's whole path through them, not by the one page that it tidies.
 Moving a definition to a later page turns every earlier use of it into a forward reference,
 whether that use is a link or a plain mention of the term,
