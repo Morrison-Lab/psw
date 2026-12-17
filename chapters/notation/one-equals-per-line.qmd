@@ -95,7 +95,7 @@ such as a case label or a reason.
 > $$ {#eq-equation-run-chain}
 
 The ❌ version makes the reader find where each equation ends,
-then repeats the calls in the last sentence to reach the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+then gathers the factors again in the last sentence to reach 81. <!-- removed-content-ok: corrects the inaccurate wording this line replaced (psw#852) -->
 The ✅ version lines up the equals signs,
 so each row can be checked against the row above it,
 and the last row is the result.
