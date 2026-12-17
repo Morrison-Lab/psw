@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 13:19:50 (PST)
+Last modified: 2026-12-17 13:40:02 (PST)
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Show why you need a result before you derive it](../chapters/notation.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/notation.llms.md#color-where-a-result-is-used).
 
-- [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display.
+- [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display. Set three or more equations listed one after another in a sentence as a display, one equation on each row, not as a bullet list unless each equation needs words of its own.
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
 
@@ -122,7 +122,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
-- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
+- Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 
