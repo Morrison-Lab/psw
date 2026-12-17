@@ -10,14 +10,17 @@ Do not say "rule", and do not use the noun "map" for a function.
 []{#naming-domain-and-codomain}
 Name the domain and codomain with "from" and "to",
 as in "a function from the positive integers to the real numbers",
-or with the arrow notation $f\colon A \to B$. <!-- check-literal-math-letters: allow -->
+<!-- check-literal-math-letters: allow -->
+or with the arrow notation $f\colon A \to B$.
 Keep the verb "maps" for what the function does to each element,
-as in "$f$ maps each $a \in A$ to $f(a)$", <!-- check-literal-math-letters: allow -->
+<!-- check-literal-math-letters: allow -->
+as in "$f$ maps each $a \in A$ to $f(a)$",
 because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
 A phrase that uses "mapping" to name the two sets reads as a statement about elements,
 so the reader must work out that it names two sets.
 The textbook *Mathematics for Computer Science* [@lehman2015mathematics] uses the same split:
-it writes "function from $A$ to $B$" for the two sets, <!-- check-literal-math-letters: allow -->
+<!-- check-literal-math-letters: allow -->
+it writes "function from $A$ to $B$" for the two sets,
 and "the function mapping each ear to its owner" for the elements.
 
 A procedure that takes several inputs is a function of all of them,
