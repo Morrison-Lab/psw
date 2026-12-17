@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 15:12:22 (PST)
+Last modified: 2026-12-17 15:30:01 (PST)
 
 > **NOTE:**
 >
@@ -284,7 +284,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 > > \end{aligned}
 > > \tag{1}$$
 >
-> The ❌ version makes the reader find where each equation ends, then repeats the calls in the last sentence to reach the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
+> The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
 
 # 2 Writing functions, variables, and their names
 
