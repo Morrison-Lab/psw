@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-17 12:44:03 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 13:05:51 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -528,11 +528,12 @@
 <li><strong>In running text.</strong> An inline chain such as ❌ <span class="math inline">\(\bar{x} = \frac{6}{3} = 2\)</span> becomes an aligned display, or two statements in the sentence.</li>
 <li><strong>For a statement that several quantities are equal.</strong> Write ✅ <span class="math inline">\(H_0\colon \beta_j = 0\)</span> for every <span class="math inline">\(j \in \{1, \ldots, p\}\)</span> rather than ❌ <span class="math inline">\(H_0\colon \beta_1 = \beta_2 = \cdots = \beta_p = 0\)</span>, so that each claim is a single equality.</li>
 </ul>
-<p>Separate equations set side by side, such as <span class="math inline">\(x = 1, \quad y = 2\)</span>, each have one equals sign, so they are not chains. Two of them may stay in a sentence. Three or more in one sentence, in math or in code spans, go in a display, one equation on each row. When each equation rewrites the result of the one before, write the run as one aligned chain, so the reader sees the steps and the result together. Use a bullet list instead only when each equation needs words of its own, such as a case label or a reason.</p>
+<p>Separate equations set side by side, such as <span class="math inline">\(x = 1, \quad y = 2\)</span>, each have one equals sign, so they are not chains. They still read more easily as separate rows, or as separate statements in the text. Two of them may stay in a sentence. Three or more listed one after another in a sentence, in math or in code spans, go in a display, one equation on each row. When each equation rewrites the result of the one before, write the run as one aligned chain, so the reader sees the steps and the result together. Use a bullet list instead only when each equation needs words of its own, such as a case label or a reason.</p>
 <div id="exm-equation-run-as-display" class="theorem example">
 <p><span class="theorem-title"><strong>Example 10 (Setting a run of equations as a display)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about typesetting equations, with no data or model to plot -->
 <blockquote>
-<p>❌ The calls are <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)\)</span>, <span class="math inline">\(\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)\)</span>, <span class="math inline">\(\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)\)</span>, <span class="math inline">\(\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)\)</span>, and <span class="math inline">\(\operatorname{p}(3, 0) = 1\)</span>. So <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81\)</span>.</p>
+<p>❌ The calls are <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)\)</span>, <span class="math inline">\(\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)\)</span>, <span class="math inline">\(\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)\)</span>, <span class="math inline">\(\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)\)</span>, and <span class="math inline">\(\operatorname{p}(3, 0) = 1\)</span>. <!-- check-equation-runs: allow: counterexample of this rule --> So <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81\)</span>.</p>
 <p>✅ Each call multiplies by 3, until <span class="math inline">\(\operatorname{p}(3, 0) = 1\)</span>:</p>
 <p><span id="eq-equation-run-chain"><span class="math display">\[
 \begin{aligned}

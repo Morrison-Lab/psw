@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 12:44:03 (PST)
+Last modified: 2026-12-17 13:05:51 (PST)
 
 > **NOTE:**
 >
@@ -263,7 +263,7 @@ The rule applies wherever an equals sign appears:
 - **In running text.** An inline chain such as ❌ $\bar{x} = \frac{6}{3} = 2$ becomes an aligned display, or two statements in the sentence.
 - **For a statement that several quantities are equal.** Write ✅ $H_0\colon \beta_j = 0$ for every $j \in \{1, \ldots, p\}$ rather than ❌ $H_0\colon \beta_1 = \beta_2 = \cdots = \beta_p = 0$, so that each claim is a single equality.
 
-Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one equals sign, so they are not chains. Two of them may stay in a sentence. Three or more in one sentence, in math or in code spans, go in a display, one equation on each row. When each equation rewrites the result of the one before, write the run as one aligned chain, so the reader sees the steps and the result together. Use a bullet list instead only when each equation needs words of its own, such as a case label or a reason.
+Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one equals sign, so they are not chains. They still read more easily as separate rows, or as separate statements in the text. Two of them may stay in a sentence. Three or more listed one after another in a sentence, in math or in code spans, go in a display, one equation on each row. When each equation rewrites the result of the one before, write the run as one aligned chain, so the reader sees the steps and the result together. Use a bullet list instead only when each equation needs words of its own, such as a case label or a reason.
 
 > **NOTE:**
 >
