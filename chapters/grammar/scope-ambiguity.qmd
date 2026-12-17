@@ -48,14 +48,14 @@ the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-s
 gives the same advice.
 
 []{#put-only-next-to-what-it-limits}
-A limiting word such as "only", "just", or "even" can attach to more than one part of a sentence in the same way.
+A limiting word such as "only" or "even" can attach to more than one part of a sentence in the same way.
 Put it right before the word or phrase that it limits [@strunk1920elements, rule 16].
 
 ::: {#exm-only-placement}
 
 ## Placing "only" before what it limits
 
-> ❌ The lasso only sets some coefficients to zero.
+> ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
 >
 > ✅ The lasso sets only some coefficients to zero.
 

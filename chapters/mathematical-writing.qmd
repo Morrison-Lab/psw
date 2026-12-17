@@ -69,7 +69,7 @@ The same goes for the symbols for "therefore" and "such that".
 Keep the symbols in a work on logic.
 
 []{#put-quantifiers-first}
-Put each quantifier before the statement it governs
+Put each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) before the statement it governs
 when the statement has a second quantifier,
 or when a trailing "for every" could attach to more than one clause.
 The order of the quantifiers decides the meaning:
@@ -89,7 +89,7 @@ as in "$\norm{\vx} \ge 0$ for every vector $\vx$".
 Read in the order written,
 the ❌ version says that one vector $\vy$ cancels every vector $\vx$,
 which is false.
-The ✅ version puts both quantifiers first, in the order that gives the intended meaning:
+The ✅ version puts both [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) first, in the order that gives the intended meaning:
 each $\vx$ has its own $\vy$.
 
 <!-- no-figure: a sentence's word order has nothing to plot -->
@@ -343,11 +343,11 @@ such as after the complete clause "Setting the gradient to zero yields the norma
 
 # Punctuating a display
 
-> ❌ The sample mean of the outcomes is:
+> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) of the outcomes is:
 >
 > $$\smean{\outvar} = \avgin \outvari$$ {#eq-punctuate-display-bad}
 >
-> where $\nobs$ is the number of observations.
+> where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
 >
 > ✅ The sample mean of the outcomes is
 >
@@ -393,11 +393,11 @@ Write in the present tense what the text states, defines, and shows:
 "we show", "the proof uses", "the lemma gives".
 The Stanford course's notes recommend one of two consistent choices:
 the present tense throughout,
-or, in a long work read in order, a sequence such as "we saw this before" and "we will prove it soon"
+or, in a long work read in order, a sequence such as "we saw this before" and "we will prove it soon" <!-- check-definite-antecedents: allow -->
 [@knuth1987mathematical].
 Use the present tense in course notes,
 whose pages a reader may open in any order.
-A manuscript's methods and results are the exception,
+A manuscript's Methods and Results sections are the exception, <!-- check-term-links: allow: names of manuscript sections, not mathematical results -->
 since they report what was done and found,
 as the [Prose](manuscript-submission.qmd#prose) section says.
 
