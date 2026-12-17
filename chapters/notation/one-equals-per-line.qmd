@@ -57,6 +57,8 @@ Separate equations set side by side,
 such as $x = 1, \quad y = 2$,
 each have one equals sign,
 so they are not chains.
+They still read more easily as separate rows,
+or as separate statements in the text.
 Two of them may stay in a sentence.
 Three or more listed one after another in a sentence, in math or in code spans,
 go in a display, one equation on each row.
@@ -69,6 +71,8 @@ such as a case label or a reason.
 ::: {#exm-equation-run-as-display}
 
 ### Setting a run of equations as a display
+
+<!-- no-figure: the example is about typesetting equations, with no data or model to plot -->
 
 > ❌
 > The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$,
