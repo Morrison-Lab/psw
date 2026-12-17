@@ -4,7 +4,28 @@ Name the type of every [function](https://morrison-lab.github.io/mcs/functions.h
 - the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain))
 - for each input and output, what kind of mathematical object it is
 
-Say "function", not "rule" or "map".
+Say "function".
+Do not say "rule", and do not use the noun "map" for a function.
+
+[]{#naming-domain-and-codomain}
+Name the domain and codomain twice:
+in words, with "from" and "to",
+<!-- check-literal-math-letters: allow -->
+and in the arrow notation $f\colon A \to B$,
+<!-- check-literal-math-letters: allow -->
+as in "Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers". <!-- check-term-links: allow: a quoted example sentence, and line 1 links the definition of a function -->
+The words tell a reader who does not yet read the arrow notation what the two sets are,
+and the arrow gives the symbols that later formulas use.
+Keep the verb "maps" for what the function does to each element,
+<!-- check-literal-math-letters: allow -->
+as in "$f$ maps each $a \in A$ to $f(a)$",
+because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
+A phrase that uses "mapping" to name the two sets reads as a statement about elements,
+so the reader must work out that it names two sets.
+The textbook *Mathematics for Computer Science* [@lehman2015mathematics] uses the same split:
+<!-- check-literal-math-letters: allow -->
+it writes "function from $A$ to $B$" for the two sets,
+and "the function mapping each ear to its owner" for the elements.
 
 A procedure that takes several inputs is a function of all of them,
 so list each input with its type.
@@ -16,6 +37,8 @@ Give the argument in the definition, as the domain,
 and list only the other inputs as what specifies the function.
 
 ::: {#exm-function-types}
+
+<!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
 
 ### Typing a procedure's inputs and output
 
@@ -46,6 +69,15 @@ is an acceptable input to the next.
 
 The data set is the argument of the fitting procedure,
 so it is not one of the inputs that specify the procedure.
+
+> ❌ Let $f$ and $g$ be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written -->
+>
+> <!-- check-literal-math-letters: allow -->
+> ✅ Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
+
+The ❌ version uses "mapping", the verb for elements, to name the two sets.
+The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) in words, with "from" and "to",
+and in arrow notation.
 
 :::
 
