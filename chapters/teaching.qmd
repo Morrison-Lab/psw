@@ -63,6 +63,8 @@ The exercise-first structure is this guide's own convention
 for putting that result into practice.
 Pose each task as an exercise, give students time to try it, and then show the solution.
 
+## Pose each task as an exercise
+
 - Pose every data manipulation or analysis as an exercise,
   and show the code in the solution.
   Do not show the code first and explain it afterwards.
@@ -194,6 +196,10 @@ The revised version lets students attempt the idea
 before they see the formal definition.
 
 :::
+
+## Order each page from its problem to its answer
+
+{{< include teaching/page-arc.qmd >}}
 
 # Build every unit from smaller atomic units
 

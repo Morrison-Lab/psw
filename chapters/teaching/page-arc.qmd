@@ -1,0 +1,115 @@
+<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+A page of course notes answers one problem.
+The [rule to make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page.
+The rules in this section order the page as a whole,
+from the problem it opens with to the answer it closes with.
+In between, each section answers a question that the problem or the section before it raised.
+
+- **Open each page with a motivating problem** (Ezra, 2026-12-09).
+  Before the first definition, pose one real problem from the course's field
+  whose answer needs the page's main idea,
+  as an `#exr-` div followed by its `#sol-` div.
+  Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source.
+  A drill, such as "list the days that begin with T", gives the reader no reason to care about the topic,
+  and a graded item cannot serve as the problem.
+  The solution answers informally, names the idea that the answer needs,
+  and links that idea's definition.
+- **Place the problem before the first section heading,**
+  after the page's "Source" callout,
+  with a slide break before it.
+  The problem motivates the whole page, so it belongs under no single section,
+  and a later move of the first section cannot carry it away.
+  It gets no heading of its own,
+  since a heading would make it one more section rather than the frame for all of them.
+- **Open each section with the question that it answers.**
+  Ask the question about the subject,
+  as the rule to [write about the subject, not about the text](conciseness.qmd#write-about-the-subject-not-about-the-text) requires,
+  not "In this section we ...".
+  The question comes from the motivating problem or from what the section before it left open.
+- **End each section with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open.**
+  The last paragraph says what the reader can now do,
+  or what the result cannot yet answer,
+  so that the question opening the next section is one the reader already has.
+- **Carry one running example through the page.**
+  Apply each new idea to the dataset or case of the motivating problem
+  before bringing in another,
+  so the reader meets one new idea at a time.
+  Describe the dataset once, in its own callout,
+  as the [rule to describe each dataset once](#talk-about-the-ideas-not-the-notes) says.
+- **Go from the concrete case to the general idea and back.**
+  Each idea arrives in this order:
+
+  1. the problem;
+  2. an informal answer, in a solution;
+  3. the formal statement, in a definition div or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div;
+  4. the statement applied to the problem.
+
+  This order combines the rules to [ask before defining](#ask-before-defining),
+  to [lead with the simplest correct form of a definition](#lead-with-the-simplest-correct-form-of-a-definition),
+  and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure).
+- **Close the page by answering its motivating problem.**
+  After the last section, return to the problem in a short exercise and solution,
+  and answer it with the ideas the page defined.
+  Do not end with a recap that restates the page:
+  the answer to the problem is the recap.
+
+To check a page,
+read its motivating problem, the first paragraph of each section, and its closing answer in order, and skip everything else.
+Those parts alone should read as one argument.
+A section whose opening paragraph does not follow from the text before it is out of order,
+or answers a question that no earlier text raised.
+
+::: {#exm-page-arc-motivating-problem}
+
+# Opening a page with a real failure
+
+<!-- no-figure: the example shows how a page opens; a figure of a loop would not show the writing rule -->
+
+> ❌ A page on loop invariants opens with its first section,
+> which defines a precondition and a postcondition.
+
+> ✅ A page on loop invariants opens with an exercise.
+> It recounts how [Zune 30](https://en.wikipedia.org/wiki/Zune#First_generation) music players froze on December 31, 2008,
+> when a clock driver mishandled the last day of a leap year.
+> It shows the loop that converts a day count to a year,
+> and asks what the loop does on day 366 of a leap year.
+> The solution traces the loop and finds that it never stops,
+> although it gives the right year on every other day.
+> The page then asks what a proof that a loop stops, and stops with the right answer, would need.
+
+In the ❌ version,
+the reader meets two definitions before learning why a loop needs a proof at all.
+In the ✅ version,
+a loop that is right on almost every date froze real devices,
+so the reader wants the tools that the sections then define.
+The [loop invariants chapter of mcs](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) opens this way.
+
+:::
+
+::: {#exm-page-arc-section-bridge}
+
+# Ending a section with the question that the next one answers
+
+<!-- no-figure: the example shows how two sections join; a plot of the fitted model would not show the writing rule -->
+
+A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the Western Collaborative Group Study.
+
+> ❌ The first section ends with the [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient of behavior pattern.
+> The next section opens: "The ratio of the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) of two groups is their odds ratio."
+
+> ✅ The first section ends:
+> "The fitted coefficient of behavior pattern is a difference in log odds,
+> a scale on which few readers can judge whether a difference is large."
+> The next section opens:
+> "How many times higher are the odds of coronary heart disease for men with type A behavior than for men with type B behavior?
+> The odds ratio answers this question."
+
+In the ❌ version,
+the second section starts a new topic,
+and the reader has to guess why the odds ratio comes next.
+In the ✅ version,
+the first section ends on what its fitted coefficient cannot show,
+and the second section opens with the question that the odds ratio answers.
+
+:::
