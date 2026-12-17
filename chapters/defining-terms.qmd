@@ -235,14 +235,15 @@ Follow these principles when introducing new [term](#def-term)s:
   for example because the name is a person's name,
   choose by the rule for equivalent defining expressions under *Write the defining expression with the highest-level macros available* below.
 
-- **Define a set by one of its two descriptions, and state the other as a result:**
+- **Define a set by one of the two kinds of description, and state the other as a result:**
   []{#implicit-or-generative-definition}
   Many definitions say which elements a set holds,
   and they do it in one of two ways (Ezra, 2026-12-15).
   An [implicit description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-implicit-description),
   also called a constraint-based description,
   gives a test that the elements pass,
-  such as a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) written as the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$.
+  such as a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) written as the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$
+  for a nonzero coefficient vector $\vcoef$.
   A [generative description](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#def-generative-description),
   also called a parametric or explicit description,
   gives a rule that builds each element from free parameters,
@@ -257,8 +258,8 @@ Follow these principles when introducing new [term](#def-term)s:
     and telling which side of a boundary a point lies on.
   - **Generative:**
     listing, sampling, or drawing elements,
-    and reading off the set's dimension as the number of free parameters,
-    when the rule gives each element from exactly one choice of parameters.
+    and reading off the dimension of a flat set, such as a line or a hyperplane,
+    as the number of linearly independent directions its rule combines.
 
   Give each set one definition,
   in the description that the [rule on equivalent definitions](#choose-the-definition-the-name-means) picks.
