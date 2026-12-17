@@ -8,10 +8,14 @@ Say "function".
 Do not say "rule", and do not use the noun "map" for a function.
 
 []{#naming-domain-and-codomain}
-Name the domain and codomain with "from" and "to",
-as in "a function from the positive integers to the real numbers",
+Name the domain and codomain twice:
+in words, with "from" and "to",
 <!-- check-literal-math-letters: allow -->
-or with the arrow notation $f\colon A \to B$.
+and in the arrow notation $f\colon A \to B$,
+<!-- check-literal-math-letters: allow -->
+as in "Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers". <!-- check-term-links: allow: a quoted example sentence, and line 1 links the definition of a function -->
+The words tell a reader who does not yet read the arrow notation what the two sets are,
+and the arrow gives the symbols that later formulas use.
 Keep the verb "maps" for what the function does to each element,
 <!-- check-literal-math-letters: allow -->
 as in "$f$ maps each $a \in A$ to $f(a)$",
@@ -69,10 +73,11 @@ so it is not one of the inputs that specify the procedure.
 > ❌ Let $f$ and $g$ be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written -->
 >
 > <!-- check-literal-math-letters: allow -->
-> ✅ Let $f$ and $g$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
+> ✅ Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
 
 The ❌ version uses "mapping", the verb for elements, to name the two sets.
-The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) with "from" and "to".
+The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) in words, with "from" and "to",
+and in arrow notation.
 
 :::
 
