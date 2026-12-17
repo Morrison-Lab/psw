@@ -47,9 +47,9 @@
     {
       "path": "cross-site-xrefs.lua",
       "source_path": "cross-site-xrefs.lua",
-      "commit": "714fa956ba47d78513e867144c08ed8f6f88ad4c",
-      "sha256": "3db92a365b10807a1aaf88a6e07ebac28283002addd9a1d5801e7e410d2e9cdd",
-      "source_url": "https://github.com/Morrison-Lab/qwt/blob/714fa956ba47d78513e867144c08ed8f6f88ad4c/cross-site-xrefs.lua"
+      "commit": "db51099f069e3d2045b85fc5098c2c3d5d5e0aa5",
+      "sha256": "aedbca929534c6ee9ce64fa871b0c7eef8310f7f213ccaad0b5e6051ef0df09c",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/db51099f069e3d2045b85fc5098c2c3d5d5e0aa5/cross-site-xrefs.lua"
     }
   ]
 }
