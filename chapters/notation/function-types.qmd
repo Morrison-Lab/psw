@@ -4,7 +4,8 @@ Name the type of every [function](https://morrison-lab.github.io/mcs/functions.h
 - the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain))
 - for each input and output, what kind of mathematical object it is
 
-Say "function", not "rule" or "map".
+Say "function".
+Do not say "rule", and do not use the noun "map" for a function.
 
 []{#naming-domain-and-codomain}
 Name the domain and codomain with "from" and "to",
@@ -13,11 +14,10 @@ or with the arrow notation $f\colon A \to B$.
 Keep the verb "maps" for what the function does to each element,
 as in "$f$ maps each $a \in A$ to $f(a)$",
 because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
-"Functions mapping positive integers to real numbers" reads as a statement about elements, <!-- check-term-links: allow: a quoted phrase under discussion, and the paragraph links the definition of a function -->
-
+A phrase that uses "mapping" to name the two sets reads as a statement about elements,
 so the reader must work out that it names two sets.
-@lehman2015mathematics use the same split:
-"function from $A$ to $B$" for the two sets,
+The textbook *Mathematics for Computer Science* [@lehman2015mathematics] uses the same split:
+it writes "function from $A$ to $B$" for the two sets,
 and "the function mapping each ear to its owner" for the elements.
 
 A procedure that takes several inputs is a function of all of them,
@@ -60,6 +60,13 @@ is an acceptable input to the next.
 
 The data set is the argument of the fitting procedure,
 so it is not one of the inputs that specify the procedure.
+
+> ❌ Let $f$ and $g$ be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written -->
+>
+> ✅ Let $f$ and $g$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
+
+The ❌ version uses "mapping", the verb for elements, to name the two sets.
+The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) with "from" and "to".
 
 :::
 
