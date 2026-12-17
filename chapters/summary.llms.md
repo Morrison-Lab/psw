@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-16 22:27:55 (PST)
+Last modified: 2026-12-17 01:41:12 (PST)
 
 > **NOTE:**
 >
@@ -53,6 +53,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display.
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
+
+- [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
 
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-16 22:27:55 (PST)
+Last modified: 2026-12-17 01:41:12 (PST)
 
 > **NOTE:**
 >
@@ -323,7 +323,9 @@ Name the type of every [function](https://morrison-lab.github.io/mcs/functions.h
 - the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain))
 - for each input and output, what kind of mathematical object it is
 
-Say “function”, not “rule” or “map”.
+Say “function”. Do not say “rule”, and do not use the noun “map” for a function.
+
+Name the domain and codomain twice: in words, with “from” and “to”, and in the arrow notation $f\colon A \to B$, as in “Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers”. The words tell a reader who does not yet read the arrow notation what the two sets are, and the arrow gives the symbols that later formulas use. Keep the verb “maps” for what the function does to each element, as in “$f$ maps each $a \in A$ to $f(a)$”, because “maps” names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function). A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook *Mathematics for Computer Science* ([Lehman et al. 2015](#ref-lehman2015mathematics)) uses the same split: it writes “function from $A$ to $B$” for the two sets, and “the function mapping each ear to its owner” for the elements.
 
 A procedure that takes several inputs is a function of all of them, so list each input with its type. When an output is itself a function, say so and give its domain and codomain too.
 
@@ -331,7 +333,9 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 12 (Typing a procedure’s inputs and output)**  
+> **Example 12**  
+>
+> ### 2.2.1 Typing a procedure’s inputs and output
 >
 > > ❌ A fitting procedure is a rule that takes data and produces a prediction.
 > >
@@ -344,6 +348,12 @@ A function’s argument is not part of what specifies the function. Give the arg
 > > ✅ A fitting procedure is specified by its model family and its objective function. It takes a data set as its argument.
 >
 > The data set is the argument of the fitting procedure, so it is not one of the inputs that specify the procedure.
+>
+> > ❌ Let $f$ and $g$ be functions mapping positive integers to real numbers.
+> >
+> > ✅ Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers.
+>
+> The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) in words, with “from” and “to”, and in arrow notation.
 
 Check each use against the stated types: a function applied to something outside its domain, or a value described with the wrong type, is an error even when the notation looks right.
 
@@ -1138,3 +1148,5 @@ Dobson, Annette J., and Adrian G. Barnett. 2018. *An Introduction to Generalized
 International Organization for Standardization. 2019. *ISO 80000-2:2019 — Quantities and Units — Part 2: Mathematics*.
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
+
+Lehman, Eric, F. Tom Leighton, and Albert R. Meyer. 2015. *Mathematics for Computer Science*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf>.
