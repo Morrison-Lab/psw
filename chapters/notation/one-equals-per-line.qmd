@@ -58,7 +58,7 @@ such as $x = 1, \quad y = 2$,
 each have one equals sign,
 so they are not chains.
 Two of them may stay in a sentence.
-Three or more in one sentence, in math or in code spans,
+Three or more listed one after another in a sentence, in math or in code spans,
 go in a display, one equation on each row.
 When each equation rewrites the result of the one before,
 write the run as one aligned chain,
@@ -72,7 +72,7 @@ such as a case label or a reason.
 
 > ❌
 > The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$,
-> $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$.
+> $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$. <!-- check-equation-runs: allow: counterexample of this rule -->
 > So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 >
 > ✅
