@@ -679,6 +679,15 @@ Follow these principles when introducing new [term](#def-term)s:
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
+- **Write "the" in mathematics only for an object shown to be unique:** []{#the-claims-uniqueness}
+  In a mathematical statement,
+  "the" also claims that exactly one such object exists,
+  as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic.
+  Write "a minimizer of $f$" until the text has shown that $f$ has exactly one minimizer,
+  and "the minimizer of $f$" only after that.
+  A loss function with two minimizers has no "the minimizer",
+  so a sentence about "the minimizer" claims a fact that is false for that loss.
+
 - **Turn a [presupposition](#def-presupposition) into an explicit [entailment](#def-entailment):**
   A sentence can carry a fact as an entailment or as a presupposition.
 
