@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 01:41:12 (PST)
+Last modified: 2026-12-17 02:11:37 (PST)
 
 > **NOTE:**
 >
@@ -33,6 +33,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
 - [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+
+- [Write “the” in mathematics only for an object shown to be unique](../chapters/defining-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
 
 - [Write “so” or “therefore” only before an entailment](../chapters/defining-terms.llms.md#exm-deductive-connective) of the claims before it; state a choice or a further assumption as a claim of its own.
 
@@ -75,6 +77,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
+
+- [Put each quantifier before the statement it governs](../chapters/mathematical-writing.llms.md#put-quantifiers-first) when the statement has two quantifiers or a trailing one could attach to more than one clause.
+
+- [Punctuate a displayed formula as part of its sentence](../chapters/mathematical-writing.llms.md#punctuate-displayed-formulas): a comma or a period after it, and no colon before it unless the sentence needs one.
+
+- [Use the present tense](../chapters/mathematical-writing.llms.md#use-the-present-tense) for what the text states, defines, and shows: “we show”, not “we will show”.
 
 - [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
 
@@ -154,6 +162,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
+- [Put “only” right before what it limits](../chapters/grammar.llms.md#put-only-next-to-what-it-limits): “sets only some coefficients to zero”, not “only sets some coefficients to zero”.
+- [Make the subject of a sentence the one that does the action of its opening “-ing” phrase](../chapters/grammar.llms.md#attach-an-opening-phrase-to-the-subject), so the phrase does not dangle.
 - [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
 - [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
