@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 19:06:03 (PST)
+Last modified: 2026-12-17 15:14:50 (PST)
 
 > **NOTE:**
 >
@@ -99,6 +99,24 @@ These shorter guides cover some of the same ground:
 - The Pathway to Publishing: A Guide to Quantitative Writing in the Health Sciences ([Luby and Southern 2022](#ref-luby2022pathway))
 - [Secret, actionable writing tips](https://x.com/acagamic/status/1680381737816424450) - a thread on X
 
+These longer style guides for technical and public writing are searchable by word and topic:
+
+- [Google developer documentation style guide](https://developers.google.com/style) ([Google, n.d.](#ref-google2025style))
+- [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
+- The U.S. federal government’s guidelines for clear writing ([Plain Language Action and Information Network 2026](#ref-plainlanguage_gov))
+
+These classics cover writing in general and mathematical writing in particular:
+
+- *The Elements of Style* ([Strunk 1920](#ref-strunk1920elements)) - a short book of rules for English prose
+- “How to Write Mathematics” ([Halmos 1970](#ref-halmos1970write)) - an essay on writing mathematical papers and books
+- *Mathematical Writing* ([Knuth et al. 1987](#ref-knuth1987mathematical)) - the notes of a Stanford course on writing about mathematics and computer science
+
+These books treat the same ground at length, and are not free:
+
+- *Style: Lessons in Clarity and Grace* ([Williams and Bizup 2017](#ref-williams2017style)) - how to make a sentence’s subjects name its characters and its verbs name their actions
+- *The Sense of Style* ([Pinker 2014](#ref-pinker2014sense)) - a guide to clear prose drawn from linguistics and cognitive science
+- *Handbook of Writing for the Mathematical Sciences* ([Higham 2020](#ref-higham2020handbook)) - a guide to writing, revising, and publishing mathematics
+
 For who counts as an author, see the ICMJE criteria in [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md).
 
 > **NOTE:**
@@ -117,10 +135,26 @@ Back to top
 
 Davis, Wayne. 2024. *Implicature*. The Stanford Encyclopedia of Philosophy, edited by Edward N. Zalta and Uri Nodelman. <https://plato.stanford.edu/entries/implicature/>.
 
+Google. n.d. *Google Developer Documentation Style Guide*. Web page. <https://developers.google.com/style>.
+
 Grice, H. Paul. 1975. “Logic and Conversation.” In *Syntax and Semantics 3: Speech Acts*, edited by Peter Cole and Jerry L. Morgan. Academic Press.
+
+Halmos, Paul R. 1970. “How to Write Mathematics.” *L’Enseignement Mathématique* 16. <https://doi.org/10.5169/seals-43857>.
+
+Higham, Nicholas J. 2020. *Handbook of Writing for the Mathematical Sciences*. 3rd ed. Society for Industrial; Applied Mathematics. <https://doi.org/10.1137/1.9781611976106>.
+
+Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. *Mathematical Writing*. <https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf>.
 
 Luby, Stephen, and Dorothy L. Southern. 2022. *The Pathway to Publishing: A Guide to Quantitative Writing in the Health Sciences*. Springer International Publishing. <https://doi.org/10.1007/978-3-030-98175-4>.
 
 Nature Physics. 2007. “Elements of Style.” *Nature Physics* 3: 581. <https://doi.org/10.1038/nphys724>.
 
+Pinker, Steven. 2014. *The Sense of Style: The Thinking Person’s Guide to Writing in the 21st Century*. Viking.
+
+Plain Language Action and Information Network. 2026. *Federal Plain Language Guidelines*. <https://github.com/GSA/plainlanguage.gov/tree/main/_pages/guidelines>.
+
 Savage, Van, and Pamela Yeh. 2019. “Novelist Cormac McCarthy’s Tips on How to Write a Great Science Paper.” *Nature* 574 (7778): 441–42. <https://doi.org/10.1038/d41586-019-02918-5>.
+
+Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
+
+Williams, Joseph M., and Joseph Bizup. 2017. *Style: Lessons in Clarity and Grace*. 12th ed. Pearson.

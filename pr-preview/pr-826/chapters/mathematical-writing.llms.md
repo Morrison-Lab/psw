@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-14 19:06:03 (PST)
+Last modified: 2026-12-17 15:14:50 (PST)
 
 > **NOTE:**
 >
@@ -46,6 +46,18 @@ A sentence that starts with a symbol is hard to see as a new sentence, because t
 
 In prose, write “implies”, “for every” and “there exists”, not $\Rightarrow$, $\forall$ and $\exists$. The same goes for the symbols for “therefore” and “such that”. Keep the symbols in a work on logic.
 
+Put each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) before the statement it governs when the statement has a second quantifier, or when a trailing “for every” could attach to more than one clause. The order of the quantifiers decides the meaning: “for every $\vx$ there is a $\vy$” lets $\vy$ depend on $\vx$, while “there is a $\vy$ such that for every $\vx$” asks for one $\vy$ that serves every $\vx$. A single trailing quantifier after a short formula is clear, as in “$\norm{\vx} \ge 0$ for every vector $\vx$”.
+
+> **NOTE:**
+>
+> **Example 3 (Putting the quantifiers first)**  
+>
+> > ❌ $\vx + \vy = \vzero$ for some vector $\vy$, for every vector $\vx$.
+> >
+> > ✅ For every vector $\vx$, there is a vector $\vy$ such that $\vx + \vy = \vzero$.
+>
+> Read in the order written, the ❌ version says that one vector $\vy$ cancels every vector $\vx$, which is false. The ✅ version puts both [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) first, in the order that gives the intended meaning: each $\vx$ has its own $\vy$.
+
 ## 1.4 Test the sentence with the formulas removed
 
 Many readers skim past the formulas on a first reading. Replace each formula by a placeholder such as “blah”. If the sentence no longer reads smoothly, rewrite it.
@@ -60,7 +72,7 @@ The sentence that introduces or interprets a formula must describe that formula.
 
 > **NOTE:**
 >
-> **Example 3 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
+> **Example 4 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
 
 The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:
 
@@ -74,7 +86,7 @@ A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)’s
 
 > **NOTE:**
 >
-> **Example 4 (A sentence that names the wrong relation)**  
+> **Example 5 (A sentence that names the wrong relation)**  
 >
 > > ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
 > >
@@ -96,7 +108,7 @@ A sentence is either entirely in words or entirely in math. A single inline expr
 
 > **NOTE:**
 >
-> **Example 5 (Splitting a hybrid sentence)**  
+> **Example 6 (Splitting a hybrid sentence)**  
 >
 > > ❌ The reducible risk is zero if and only if $\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0$.
 > >
@@ -124,7 +136,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 
 > **NOTE:**
 >
-> **Example 6 (Adding the formula to a prose relationship)**  
+> **Example 7 (Adding the formula to a prose relationship)**  
 >
 > > ❌ If random variables $X$ and $Y$ are independent, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of their sum is the sum of their variances.
 > >
@@ -140,7 +152,7 @@ The line before a theorem, lemma or algorithm should be a complete sentence, or 
 
 > **NOTE:**
 >
-> **Example 7 (Introducing a theorem)**  
+> **Example 8 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -172,15 +184,35 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 8 (Displaying the normal equations)**  
+> **Example 9 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
 > > ✅ Setting the gradient to zero yields the normal equations:
 > >
-> > $$\stprod{\design} \vcoef = \tp{\design} \vy$$
+> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{3}$$
 >
 > In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.
+
+A displayed formula is part of the sentence around it, so it ends with the punctuation that the sentence needs at that point: a comma when the sentence goes on after the display, and a period when the sentence ends with it ([Knuth et al. 1987](#ref-knuth1987mathematical)). Put a colon before a display only where the sentence would take one with the formula written inline, such as after the complete clause “Setting the gradient to zero yields the normal equations” above.
+
+> **NOTE:**
+>
+> **Example 10 (Punctuating a display)**  
+>
+> > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) of the outcomes is:
+> >
+> > $$\smean{\outvar} = \avgin \outvari \tag{4}$$
+> >
+> > where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
+> >
+> > ✅ The sample mean of the outcomes is
+> >
+> > $$\smean{\outvar} = \avgin \outvari, \tag{5}$$
+> >
+> > where $\nobs$ is the number of observations.
+>
+> In the ❌ version the colon splits the verb “is” from what follows it, and the display has no comma before the “where” clause that finishes the sentence. Read aloud, the ✅ version is one sentence.
 
 # 4 Write numbers according to how they are used
 
@@ -194,6 +226,8 @@ Do not name the elements of a set unless you need to. If you write “Let $X = \
 
 Use “we” to mean the author and the reader together, as in “we can now prove”. Write “we prove”, not the passive “it can be proved”. Avoid “I” unless the author’s persona is relevant.
 
+Write in the present tense what the text states, defines, and shows: “we show”, “the proof uses”, “the lemma gives”. The Stanford course’s notes recommend one of two consistent choices: the present tense throughout, or, in a long work read in order, a sequence such as “we saw this before” and “we will prove it soon” ([Knuth et al. 1987](#ref-knuth1987mathematical)). Use the present tense in course notes, whose pages a reader may open in any order. A manuscript’s Methods and Results sections are the exception, since they report what was done and found, as the [Prose](../chapters/manuscript-submission.llms.md#prose) section says.
+
 Write “assume that $G$ is finite”, not “assume $G$ is finite”. The word “that” helps the reader parse the sentence. Do not write “we have that $y = z$”; write “we have $y = z$”.
 
 # 7 Choose the proof that fits the claim
@@ -206,7 +240,7 @@ A proof, or any derivation that supports a result, never cites a solution to an 
 
 > **NOTE:**
 >
-> **Example 9 (Citing a result div)**  
+> **Example 11 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -228,7 +262,7 @@ Every result div states one result and every solution div answers one exercise, 
 
 > **NOTE:**
 >
-> **Example 10 (Citing a step instead of deriving it)**  
+> **Example 12 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -246,7 +280,7 @@ When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-re
 
 > **NOTE:**
 >
-> **Example 11 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+> **Example 13 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
@@ -262,7 +296,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 
 > **NOTE:**
 >
-> **Example 12 (Deleting a symbol that is named and never used)**  
+> **Example 14 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -274,7 +308,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 13 (Naming the relation instead of tagging it)**  
+> **Example 15 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -290,7 +324,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 14 (Defining the lasso in the words of the ridge definition)**  
+> **Example 16 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -308,7 +342,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 15 (Moving an aside out of a statement)**  
+> **Example 17 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -330,7 +364,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 16 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 18 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -350,7 +384,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 17 (The logistic derivative in words and in symbols)**  
+> **Example 19 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -372,17 +406,17 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 > **NOTE:**
 >
-> **Example 18 (Markov’s inequality with its hypotheses in words)**  
+> **Example 20 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{3}$$
+> > \tag{6}$$
 > >
 > > ✅ Let $X$ be a nonnegative random variable ($X \ge 0$) with a finite expected value ($\E{X} < \infty$), and let $a$ be a positive number ($a > 0$). Then the probability that $X$ is at least $a$ is at most $\E{X}$ divided by $a$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{4}$$
+> > \tag{7}$$
 >
 > The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.
 
@@ -394,7 +428,7 @@ A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) hol
 
 > **NOTE:**
 >
-> **Example 19 (Adding convexity to the one-sided derivative test)**  
+> **Example 21 (Adding convexity to the one-sided derivative test)**  
 >
 > > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist. If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$) and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$), then $c$ is a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of $f$.
 > >
