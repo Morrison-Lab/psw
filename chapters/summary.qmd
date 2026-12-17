@@ -161,8 +161,8 @@ Follow its link for the reasons and the exceptions.
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
   open each paragraph from an idea that the reader already has, and end it with the new idea.
   Each paragraph answers a question that the text before it raised.
-  Each exercise or example comes after every table, figure, [term](defining-terms.qmd#def-term), and dataset that it needs.
-  An exercise that leads into a definition or theorem, as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires, uses the idea without the term or theorem that the following div states.
+  Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it -->
+  An exercise that leads into a definition or theorem, as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above -->
   Write "the question" or "the examples" only after the text states the question or the examples.
   Across pages, put content on the earliest page, in reading order, that needs it.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
