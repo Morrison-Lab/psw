@@ -157,6 +157,12 @@ These shorter guides cover some of the same ground:
 - [Secret, actionable writing tips](https://x.com/acagamic/status/1680381737816424450) -
   a thread on X
 
+These longer style guides for technical and public writing are searchable by word and topic:
+
+- [Google developer documentation style guide](https://developers.google.com/style) [@google2025style]
+- [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
+- Federal Plain Language Guidelines [@plainlanguage_gov] - the U.S. government's guide to plain language
+
 For who counts as an author, see the ICMJE criteria in
 [Preparing a manuscript for submission](manuscript-submission.qmd).
 
