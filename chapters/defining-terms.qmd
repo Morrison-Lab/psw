@@ -565,7 +565,7 @@ Follow these principles when introducing new [term](#def-term)s:
   In a series of related documents, such as course notes,
   first look for a definition in an earlier document
   and link to it if one exists.
-  Otherwise write the definition in the earliest document that needs the term.
+  []{#define-in-the-earliest-document}Otherwise write the definition in the earliest document that needs the term.
   A passage is the prose outside divs between one heading and the next,
   and each div counts separately from the passage around it
   and from every other div.
@@ -651,7 +651,7 @@ Follow these principles when introducing new [term](#def-term)s:
   so check those by hand.
 
 - **Do not presuppose what the reader has not encountered:**
-  A definite noun phrase, one that starts with "the",
+  []{#do-not-presuppose-what-the-reader-has-not-encountered}A definite noun phrase, one that starts with "the",
   presupposes that the reader already knows what it refers to.
   "Fit a line to the synthetic data" is unjustified
   if no earlier sentence has said which data these are, or where they came from.
@@ -673,8 +673,8 @@ Follow these principles when introducing new [term](#def-term)s:
   and a link cannot repair it, so name the referent in the div.
   For example, a solution that opens "It fails."
   or that says "the relationship between them"
-  sends the reader back through earlier divs;
-  write "The step fails."
+  sends the reader back through earlier divs.
+  Write "The step fails."
   or "the relationship between the email and its label" instead.
   The `check-definite-antecedents` check in
   [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
