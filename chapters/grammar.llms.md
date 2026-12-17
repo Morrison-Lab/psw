@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 15:03:40 (PST)
+Last modified: 2026-12-17 15:12:22 (PST)
 
 > **NOTE:**
 >
@@ -86,6 +86,18 @@ English lets you drop a relative pronoun in some sentences, but keeping it makes
 >
 > The word “that” signals immediately that a describing clause is beginning, so the reader does not briefly misread “the methodological groundwork I” as a single phrase and then have to backtrack.
 
+Dropping the pronoun is especially misleading after *those*, because *those* can also start a noun phrase, as in “those topics”, so the reader first tries to join it to the word that follows.
+
+> **NOTE:**
+>
+> **Example 5 (Restoring *that* after *those*)**  
+>
+> > ❌ The topics listed are only those their catalog descriptions name.
+> >
+> > ✅ The topics listed are only those **that** their catalog descriptions name.
+>
+> Without “that”, the reader expects a noun right after “those”, and has to reread when the next word, “their”, turns out not to be a noun.
+
 ## 1.2 Demonstrative pronouns
 
 There are four demonstrative words:
@@ -103,7 +115,7 @@ A demonstrative at the end of a sentence has no room after it for a naming noun,
 
 > **NOTE:**
 >
-> **Example 5 (Naming the referent)**  
+> **Example 6 (Naming the referent)**  
 >
 > > ❌ The model overfit the training data. **This** poses a problem for deployment.
 > >
@@ -117,7 +129,7 @@ A demonstrative at the end of a sentence has no room after it for a naming noun,
 
 > **NOTE:**
 >
-> **Example 6 (Naming the place instead of saying “there”)**  
+> **Example 7 (Naming the place instead of saying “there”)**  
 >
 > > ❌ The bias of a prediction at an input is the average fit there minus the true mean function there.
 > >
@@ -145,7 +157,7 @@ You do not need a complete list of quantifiers to apply the advice. Whenever a q
 
 > **NOTE:**
 >
-> **Example 7 (Naming what a quantifier refers to)**  
+> **Example 8 (Naming what a quantifier refers to)**  
 >
 > > ❌ We fit a linear model and a spline model to the 2019 and 2020 surveys. **Both** return the same fit.
 > >
@@ -163,7 +175,7 @@ When you reread a sentence and stumble, find the point where your first reading 
 
 > **NOTE:**
 >
-> **Example 8 (Rewriting a garden-path sentence)**  
+> **Example 9 (Rewriting a garden-path sentence)**  
 >
 > > ❌ Report only SHAs a command you ran printed in full.
 > >
@@ -175,7 +187,7 @@ A phrase that opens a sentence with a verb ending in “-ing”, such as “Sett
 
 > **NOTE:**
 >
-> **Example 9 (Attaching an opening phrase to its subject)**  
+> **Example 10 (Attaching an opening phrase to its subject)**  
 >
 > > ❌ Setting the gradient to zero, the normal equations follow.
 > >
@@ -191,7 +203,7 @@ A phrase that opens a sentence with a verb ending in “-ing”, such as “Sett
 
 > **NOTE:**
 >
-> **Example 10 (Two readings of “competing fairness criteria”)**  
+> **Example 11 (Two readings of “competing fairness criteria”)**  
 >
 > > ❌ Competing fairness criteria
 >
@@ -212,7 +224,7 @@ A limiting word such as “only” or “even” can attach to more than one par
 
 > **NOTE:**
 >
-> **Example 11 (Placing “only” before what it limits)**  
+> **Example 12 (Placing “only” before what it limits)**  
 >
 > > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
 > >
@@ -236,7 +248,7 @@ When one of these nouns appears without its “of” or “for” phrase, the re
 
 > **NOTE:**
 >
-> **Example 12 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
+> **Example 13 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
 >
 > > 1.  A common cause in technical writing is a clause that describes a noun but has lost its opening *that* or *that were*.
 > > 2.  In technical writing, a common cause is a clause that describes a noun but has lost its opening *that* or *that were*.
@@ -249,7 +261,7 @@ A noun that names a characteristic is relational too: a bias, a [variance](https
 
 > **NOTE:**
 >
-> **Example 13 (Naming what a bias describes)**  
+> **Example 14 (Naming what a bias describes)**  
 >
 > > 1.  The bias is the average fit minus the true mean function.
 > > 2.  The bias of a prediction at an input $\predvar$ is the average fit at $\predvar$ minus the true mean function at $\predvar$.
@@ -264,7 +276,7 @@ Name the purpose or the condition in the same sentence or the one before it, for
 
 > **NOTE:**
 >
-> **Example 14 (Stating what a requirement is for)**  
+> **Example 15 (Stating what a requirement is for)**  
 >
 > > 1.  ❌ The sample size should be large.
 > > 2.  ✅ For the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) to be approximately Gaussian, the sample size must be large.
@@ -281,7 +293,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 15 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
+> **Example 16 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
 >
 > > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
@@ -323,7 +335,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 16 (Plain and fronted forms)**  
+> **Example 17 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -339,7 +351,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 17 (Adding the serial comma)**  
+> **Example 18 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >
