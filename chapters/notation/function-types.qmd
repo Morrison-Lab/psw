@@ -10,14 +10,14 @@ Do not say "rule", and do not use the noun "map" for a function.
 []{#naming-domain-and-codomain}
 Name the domain and codomain with "from" and "to",
 as in "a function from the positive integers to the real numbers",
-or with the arrow notation $f\colon A \to B$.
+or with the arrow notation $f\colon A \to B$. <!-- check-literal-math-letters: allow -->
 Keep the verb "maps" for what the function does to each element,
-as in "$f$ maps each $a \in A$ to $f(a)$",
+as in "$f$ maps each $a \in A$ to $f(a)$", <!-- check-literal-math-letters: allow -->
 because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
 A phrase that uses "mapping" to name the two sets reads as a statement about elements,
 so the reader must work out that it names two sets.
 The textbook *Mathematics for Computer Science* [@lehman2015mathematics] uses the same split:
-it writes "function from $A$ to $B$" for the two sets,
+it writes "function from $A$ to $B$" for the two sets, <!-- check-literal-math-letters: allow -->
 and "the function mapping each ear to its owner" for the elements.
 
 A procedure that takes several inputs is a function of all of them,
@@ -30,6 +30,8 @@ Give the argument in the definition, as the domain,
 and list only the other inputs as what specifies the function.
 
 ::: {#exm-function-types}
+
+<!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
 
 ### Typing a procedure's inputs and output
 
@@ -63,6 +65,7 @@ so it is not one of the inputs that specify the procedure.
 
 > ❌ Let $f$ and $g$ be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written -->
 >
+> <!-- check-literal-math-letters: allow -->
 > ✅ Let $f$ and $g$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
 
 The ❌ version uses "mapping", the verb for elements, to name the two sets.
