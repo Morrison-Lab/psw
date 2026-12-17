@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 14:55:19 (PST)
+Last modified: 2026-12-17 15:03:40 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -271,7 +271,7 @@ The same test applies one level up, to a website’s navigation. A sidebar secti
 
 # 7 Keep the text in reading order
 
-A reader takes the text in the order it is written. The rules in this section keep each sentence readable from what comes before it.
+A reader takes the text in the order it is written. The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
 
 ## 7.1 Avoid forward references
 
@@ -298,11 +298,12 @@ When there is no good way to reorder the material, because every order would bre
 >
 > In the ❌ version, both pointers send the reader to content that comes later, so the reader sees “adjusted” before the paper says what was adjusted. In the ✅ version, the sentence that defines the adjustment comes first, so neither pointer is needed.
 
-Three cases are not forward references to fix:
+Four cases are not forward references to fix:
 
 - An overview near the start that previews the structure of the whole document, such as “Section 2 describes the data, and Section 3 gives the results”. The reader is not meant to resolve the preview immediately.
 - An overview of a group of items, such as “The next four exercises establish the properties of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function)”. Put it in its own paragraph before the first item, not inside the first item, because it describes the whole group and an item that carries it reads wrongly alone, or on its own slide. [Write about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text): say “The negative gradient decreases the cost function the most”, not “This exercise shows that the negative gradient is the best direction”.
 - A sentence that names a figure or table placed beside it, such as “Table 2 shows the estimates”. The reader encounters the table at once.
+- An exercise, with its solution, that asks the question that a following definition or theorem answers, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires. The exercise uses the idea before its name on purpose, and the definition or theorem that follows it gives the name.
 
 A word such as “below” in an ordinary comparison, as in “values below the detection limit”, is not a pointer at all.
 
@@ -357,7 +358,64 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 >
 > In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.
 
-## 7.4 Links to videos and other media
+## 7.4 Make each paragraph follow from the one before
+
+A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.
+
+- **Open from what the reader has:** begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
+- **Answer the question that the text raised:** each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset comes after the text that raises the question, and says what in that question needs the data.
+- **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. A table, figure, term, or dataset that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it. The [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose. Such an exercise uses the idea without the term or theorem that the following div states. The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given. Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them, and that rule’s exceptions hold too. When no order works, add or keep a working link that says where the content is.
+- **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) that the text does not support. The [guidance on what a reader has encountered](../chapters/defining-terms.llms.md#do-not-presuppose-what-the-reader-has-not-encountered) forbids such a presupposition.
+
+The same order holds across the pages of a site and the chapters of a book. Put content on the earliest page, in reading order, that needs it, not on a later page whose topic it fits better. For a term, the [guidance on defining terms](../chapters/defining-terms.llms.md#define-in-the-earliest-document) already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page that it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
+
+To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the [section on keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) describes.
+
+> **NOTE:**
+>
+> **Example 7 (Saying what question a dataset answers)**  
+>
+> > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
+> >
+> > The Western Collaborative Group Study followed 3154 middle-aged men for coronary heart disease. The examples on this page classify the men of that study.
+>
+> > ✅ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
+> >
+> > A rule of this kind can answer a question about one man: given his systolic blood pressure, will he develop coronary heart disease? To learn how often the rule’s answers are right, we need men whose blood pressure and outcome are both known. The Western Collaborative Group Study followed 3154 middle-aged men and recorded both.
+>
+> In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question that such a rule answers about one man, says what data would show how well the rule answers it, and only then brings in the study that has that data.
+
+> **NOTE:**
+>
+> **Example 8 (Placing an exercise after the table it needs)**  
+>
+> A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
+>
+> > ❌ An exercise asks: rewrite “We trained a model on the features to predict the output, and learned the bias along with the other weights” the way a statistician would say it. Its solution then gives a table that pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*.
+>
+> > ✅ A table pairs each machine learning word with the statistics word for it, such as *features* with *predictors* and *bias* with *intercept*. An exercise then asks: using the table, rewrite “We trained a model on the features to predict the output, and learned the bias along with the other weights” the way a statistician would say it.
+>
+> In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.
+
+> **NOTE:**
+>
+> **Example 9 (Stating the question that a figure answers)**  
+>
+> > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
+>
+> > ✅ Among cars that match in three of horsepower, weight, acceleration, and model year, how much does miles per gallon differ with the fourth? Figure 6 answers this inference question. For each of the four inputs, it shows the estimated difference in miles per gallon for one standard deviation more of that input, holding the other three fixed.
+>
+> In the ❌ version, the figure is said to ask a question that the text never states, so the reader has to guess what the figure is for. In the ✅ version, the first sentence asks the question, and the figure answers it.
+
+A program can do part of the read-through. The [`check-forward-crossrefs`](https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html) check in gha reads the pages that a site’s sidebar lists, in order, and warns about three kinds of use:
+
+- an exercise, example, solution, definition, or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div that cites a label defined later on its own page;
+- a citation of a label defined on a later page;
+- a plain mention of a term whose definition comes later (by default, only a term of two or more words).
+
+On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
+
+## 7.5 Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material in a short note right after the text the material supports. Do not collect the links in a list at the end of the document. If the material covers several sections, put the note after the first section the material supports. If the text the note supports is a question followed by its answer, put the note after the answer, not between them.
 
