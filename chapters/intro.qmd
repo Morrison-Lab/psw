@@ -161,7 +161,7 @@ These longer style guides for technical and public writing are searchable by wor
 
 - [Google developer documentation style guide](https://developers.google.com/style) [@google2025style]
 - [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
-- The Federal Plain Language Guidelines of @plainlanguage_gov - the U.S. government's guide to plain language
+- The U.S. federal government's guidelines for clear writing [@plainlanguage_gov]
 
 These classics cover writing in general and mathematical writing in particular:
 
