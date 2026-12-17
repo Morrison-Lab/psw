@@ -68,6 +68,34 @@ not $\Rightarrow$, $\forall$ and $\exists$.
 The same goes for the symbols for "therefore" and "such that".
 Keep the symbols in a work on logic.
 
+[]{#put-quantifiers-first}
+Put each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) before the statement it governs
+when the statement has a second quantifier,
+or when a trailing "for every" could attach to more than one clause.
+The order of the quantifiers decides the meaning:
+"for every $\vx$ there is a $\vy$" lets $\vy$ depend on $\vx$,
+while "there is a $\vy$ such that for every $\vx$" asks for one $\vy$ that serves every $\vx$.
+A single trailing quantifier after a short formula is clear,
+as in "$\norm{\vx} \ge 0$ for every vector $\vx$".
+
+::: {#exm-quantifiers-first}
+
+# Putting the quantifiers first
+
+> ❌ $\vx + \vy = \vzero$ for some vector $\vy$, for every vector $\vx$.
+>
+> ✅ For every vector $\vx$, there is a vector $\vy$ such that $\vx + \vy = \vzero$.
+
+Read in the order written,
+the ❌ version says that one vector $\vy$ cancels every vector $\vx$,
+which is false.
+The ✅ version puts both [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) first, in the order that gives the intended meaning:
+each $\vx$ has its own $\vy$.
+
+<!-- no-figure: a sentence's word order has nothing to plot -->
+
+:::
+
 ## Test the sentence with the formulas removed
 
 Many readers skim past the formulas on a first reading.
@@ -294,10 +322,44 @@ not for the equation the reader is meant to remember.
 >
 > ✅ Setting the gradient to zero yields the normal equations:
 >
-> $$\stprod{\design} \vcoef = \tp{\design} \vy$$
+> $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}.$$ {#eq-normal-equations-displayed}
 
 In the ❌ version the result sits in the middle of a line, where the reader can miss it.
 The ✅ version gives it a line of its own.
+
+<!-- no-figure: where an equation sits on the page has nothing to plot -->
+
+:::
+
+[]{#punctuate-displayed-formulas}
+A displayed formula is part of the sentence around it,
+so it ends with the punctuation that the sentence needs at that point:
+a comma when the sentence goes on after the display,
+and a period when the sentence ends with it [@knuth1987mathematical].
+Put a colon before a display only where the sentence would take one with the formula written inline,
+such as after the complete clause "Setting the gradient to zero yields the normal equations" above.
+
+::: {#exm-punctuate-display}
+
+# Punctuating a display
+
+> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) of the outcomes is:
+>
+> $$\smean{\outvar} = \avgin \outvari$$ {#eq-punctuate-display-bad}
+>
+> where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
+>
+> ✅ The sample mean of the outcomes is
+>
+> $$\smean{\outvar} = \avgin \outvari,$$ {#eq-punctuate-display-good}
+>
+> where $\nobs$ is the number of observations.
+
+In the ❌ version the colon splits the verb "is" from what follows it,
+and the display has no comma before the "where" clause that finishes the sentence.
+Read aloud, the ✅ version is one sentence.
+
+<!-- no-figure: punctuation has nothing to plot -->
 
 :::
 
@@ -325,6 +387,19 @@ Use "we" to mean the author and the reader together,
 as in "we can now prove".
 Write "we prove", not the passive "it can be proved".
 Avoid "I" unless the author's persona is relevant.
+
+[]{#use-the-present-tense}
+Write in the present tense what the text states, defines, and shows:
+"we show", "the proof uses", "the lemma gives".
+The Stanford course's notes recommend one of two consistent choices:
+the present tense throughout,
+or, in a long work read in order, a sequence such as "we saw this before" and "we will prove it soon" <!-- check-definite-antecedents: allow -->
+[@knuth1987mathematical].
+Use the present tense in course notes,
+whose pages a reader may open in any order.
+A manuscript's Methods and Results sections are the exception, <!-- check-term-links: allow: names of manuscript sections, not mathematical results -->
+since they report what was done and found,
+as the [Prose](manuscript-submission.qmd#prose) section says.
 
 Write "assume that $G$ is finite", not "assume $G$ is finite".
 The word "that" helps the reader parse the sentence.

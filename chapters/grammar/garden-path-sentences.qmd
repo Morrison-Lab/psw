@@ -35,3 +35,27 @@ The rewrite marks the clause with "that"
 and keeps each verb next to its own subject.
 
 :::
+
+[]{#attach-an-opening-phrase-to-the-subject}
+A phrase that opens a sentence with a verb ending in "-ing", such as "Setting the gradient to zero",
+describes the subject of the clause that follows it.
+The reader attaches the phrase to that subject,
+so the subject must be the one that does the action [@strunk1920elements, rule 7].
+When it is not, the phrase is called a *dangling modifier*,
+and the reader has to go back and find who acted.
+
+::: {#exm-dangling-modifier}
+
+## Attaching an opening phrase to its subject
+
+> ❌ Setting the gradient to zero, the normal equations follow.
+>
+> ✅ Setting the gradient to zero gives the normal equations.
+
+In the ❌ version the subject is "the normal equations",
+which do not set anything to zero.
+The ✅ version makes the opening phrase the subject of "gives".
+
+<!-- no-figure: a sentence's grammar has nothing to plot -->
+
+:::

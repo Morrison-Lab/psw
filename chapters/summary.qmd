@@ -50,6 +50,8 @@ Follow its link for the reasons and the exceptions.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
+- [Write "the" in mathematics only for an object shown to be unique](defining-terms.qmd#the-claims-uniqueness):
+  "a minimizer" until there is exactly one, "the minimizer" after.
 - [Write "so" or "therefore" only before an entailment](defining-terms.qmd#exm-deductive-connective)
   of the claims before it;
   state a choice or a further assumption as a claim of its own.
@@ -97,6 +99,12 @@ Follow its link for the reasons and the exceptions.
 
 - [Put words between formulas, and start a sentence with a word](mathematical-writing.qmd#keep-formulas-inside-sentences),
   not a symbol.
+- [Put each quantifier before the statement it governs](mathematical-writing.qmd#put-quantifiers-first)
+  when the statement has two quantifiers or a trailing one could attach to more than one clause.
+- [Punctuate a displayed formula as part of its sentence](mathematical-writing.qmd#punctuate-displayed-formulas):
+  a comma or a period after it, and no colon before it unless the sentence needs one.
+- [Use the present tense](mathematical-writing.qmd#use-the-present-tense)
+  for what the text states, defines, and shows: "we show", not "we will show".
 - [Introduce a theorem with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence),
   and state it so that it stands alone.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
@@ -228,6 +236,10 @@ Follow its link for the reasons and the exceptions.
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
   when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
+- [Put "only" right before what it limits](grammar.qmd#put-only-next-to-what-it-limits):
+  "sets only some coefficients to zero", not "only sets some coefficients to zero". <!-- check-term-links: allow: quoted example sentences, not uses of the term -->
+- [Make the subject of a sentence the one that does the action of its opening "-ing" phrase](grammar.qmd#attach-an-opening-phrase-to-the-subject),
+  so the phrase does not dangle.
 - [Name the object of a relational noun](grammar.qmd#relational-nouns).
 - [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for): <!-- check-title-references: allow -->
   next to a word such as "must" or "should",

@@ -157,6 +157,24 @@ These shorter guides cover some of the same ground:
 - [Secret, actionable writing tips](https://x.com/acagamic/status/1680381737816424450) -
   a thread on X
 
+These longer style guides for technical and public writing are searchable by word and topic:
+
+- [Google developer documentation style guide](https://developers.google.com/style) [@google2025style]
+- [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
+- The U.S. federal government's guidelines for clear writing [@plainlanguage_gov]
+
+These classics cover writing in general and mathematical writing in particular:
+
+- *The Elements of Style* [@strunk1920elements] - a short book of rules for English prose
+- "How to Write Mathematics" [@halmos1970write] - an essay on writing mathematical papers and books
+- *Mathematical Writing* [@knuth1987mathematical] - the notes of a Stanford course on writing about mathematics and computer science
+
+These books treat the same ground at length, and are not free:
+
+- *Style: Lessons in Clarity and Grace* [@williams2017style] - how to make a sentence's subjects name its characters and its verbs name their actions
+- *The Sense of Style* [@pinker2014sense] - a guide to clear prose drawn from linguistics and cognitive science
+- *Handbook of Writing for the Mathematical Sciences* [@higham2020handbook] - a guide to writing, revising, and publishing mathematics
+
 For who counts as an author, see the ICMJE criteria in
 [Preparing a manuscript for submission](manuscript-submission.qmd).
 
