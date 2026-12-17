@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-16 11:32:51 (PST)
+Last modified: 2026-12-17 13:19:50 (PST)
 
 > **NOTE:**
 >
@@ -16,7 +16,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Define every technical term](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) explicitly, before its first use, and follow the definition with examples and counterexamples.
 
-- [Link each longest run of words in a defined name that has a Wiktionary or Wikipedia entry](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), so a name with an entry of its own gets one link.
+- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/defining-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 
@@ -28,9 +28,13 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
+- [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
+
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
 - [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+
+- [Write “the” in mathematics only for an object shown to be unique](../chapters/defining-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
 
 - [Write “so” or “therefore” only before an entailment](../chapters/defining-terms.llms.md#exm-deductive-connective) of the claims before it; state a choice or a further assumption as a claim of its own.
 
@@ -52,6 +56,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
 
+- [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
+
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 
 - [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function). A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
@@ -72,6 +78,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
 
+- [Put each quantifier before the statement it governs](../chapters/mathematical-writing.llms.md#put-quantifiers-first) when the statement has two quantifiers or a trailing one could attach to more than one clause.
+
+- [Punctuate a displayed formula as part of its sentence](../chapters/mathematical-writing.llms.md#punctuate-displayed-formulas): a comma or a period after it, and no colon before it unless the sentence needs one.
+
+- [Use the present tense](../chapters/mathematical-writing.llms.md#use-the-present-tense) for what the text states, defines, and shows: “we show”, not “we will show”.
+
 - [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
 
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
@@ -88,6 +100,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
+- [Link the words that name a theorem, method, or dataset](../chapters/citations-evidence.llms.md#link-the-words) to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.
 - [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.
@@ -150,6 +163,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
+- [Put “only” right before what it limits](../chapters/grammar.llms.md#put-only-next-to-what-it-limits): “sets only some coefficients to zero”, not “only sets some coefficients to zero”.
+- [Make the subject of a sentence the one that does the action of its opening “-ing” phrase](../chapters/grammar.llms.md#attach-an-opening-phrase-to-the-subject), so the phrase does not dangle.
 - [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
 - [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).

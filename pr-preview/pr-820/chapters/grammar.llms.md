@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-16 11:32:51 (PST)
+Last modified: 2026-12-17 13:19:50 (PST)
 
 > **NOTE:**
 >
@@ -171,6 +171,18 @@ When you reread a sentence and stumble, find the point where your first reading 
 >
 > In the first version, the reader takes “SHAs a command you ran” as one phrase, then reaches “printed” and has to work out that “a command you ran printed in full” is a clause describing the SHAs. The rewrite marks the clause with “that” and keeps each verb next to its own subject.
 
+A phrase that opens a sentence with a verb ending in “-ing”, such as “Setting the gradient to zero”, describes the subject of the clause that follows it. The reader attaches the phrase to that subject, so the subject must be the one that does the action ([Strunk 1920](#ref-strunk1920elements), rule 7). When it is not, the phrase is called a *dangling modifier*, and the reader has to go back and find who acted.
+
+> **NOTE:**
+>
+> **Example 9 (Attaching an opening phrase to its subject)**  
+>
+> > ❌ Setting the gradient to zero, the normal equations follow.
+> >
+> > ✅ Setting the gradient to zero gives the normal equations.
+>
+> In the ❌ version the subject is “the normal equations”, which do not set anything to zero. The ✅ version makes the opening phrase the subject of “gives”.
+
 # 3 Avoid scope ambiguity
 
 > **NOTE:**
@@ -179,7 +191,7 @@ When you reread a sentence and stumble, find the point where your first reading 
 
 > **NOTE:**
 >
-> **Example 9 (Two readings of “competing fairness criteria”)**  
+> **Example 10 (Two readings of “competing fairness criteria”)**  
 >
 > > ❌ Competing fairness criteria
 >
@@ -195,6 +207,18 @@ When you reread a sentence and stumble, find the point where your first reading 
 > > ✅ Criteria from competing notions of fairness
 
 [Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When every modifier is a noun, the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section gives the same advice.
+
+A limiting word such as “only” or “even” can attach to more than one part of a sentence in the same way. Put it right before the word or phrase that it limits ([Strunk 1920](#ref-strunk1920elements), rule 16).
+
+> **NOTE:**
+>
+> **Example 11 (Placing “only” before what it limits)**  
+>
+> > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
+> >
+> > ✅ The lasso sets only some coefficients to zero.
+>
+> In the ❌ version “only” can limit the verb, and the sentence then says that setting coefficients to zero is all the lasso does, though the lasso also shrinks the coefficients that it keeps. The ✅ version puts “only” before “some coefficients”, so it says that the lasso leaves the other coefficients nonzero.
 
 # 4 Complete a word that names a relation
 
@@ -212,7 +236,7 @@ When one of these nouns appears without its “of” or “for” phrase, the re
 
 > **NOTE:**
 >
-> **Example 10 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
+> **Example 12 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
 >
 > > 1.  A common cause in technical writing is a clause that describes a noun but has lost its opening *that* or *that were*.
 > > 2.  In technical writing, a common cause is a clause that describes a noun but has lost its opening *that* or *that were*.
@@ -225,7 +249,7 @@ A noun that names a characteristic is relational too: a bias, a [variance](https
 
 > **NOTE:**
 >
-> **Example 11 (Naming what a bias describes)**  
+> **Example 13 (Naming what a bias describes)**  
 >
 > > 1.  The bias is the average fit minus the true mean function.
 > > 2.  The bias of a prediction at an input $\predvar$ is the average fit at $\predvar$ minus the true mean function at $\predvar$.
@@ -240,7 +264,7 @@ Name the purpose or the condition in the same sentence or the one before it, for
 
 > **NOTE:**
 >
-> **Example 12 (Stating what a requirement is for)**  
+> **Example 14 (Stating what a requirement is for)**  
 >
 > > 1.  ❌ The sample size should be large.
 > > 2.  ✅ For the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) to be approximately Gaussian, the sample size must be large.
@@ -257,7 +281,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 13 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
+> **Example 15 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
 >
 > > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
@@ -299,7 +323,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 14 (Plain and fronted forms)**  
+> **Example 16 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -315,7 +339,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 15 (Adding the serial comma)**  
+> **Example 17 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >
@@ -328,3 +352,7 @@ A list of two items takes no comma: “the mean and the median”. A phrase that
 A line that must keep a list without the serial comma, such as a quotation or the ❌ half of an example, takes the marker `<!-- check-serial-comma: allow -->`.
 
 Back to top
+
+## References
+
+Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.

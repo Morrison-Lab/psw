@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-16 11:32:51 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 13:19:50 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -279,14 +279,16 @@
 
 <ul>
 <li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Define every technical term</a> explicitly, before its first use, and follow the definition with examples and counterexamples.</p></li>
-<li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Link each longest run of words in a defined name that has a Wiktionary or Wikipedia entry</a>, so a name with an entry of its own gets one link.</p></li>
+<li><p><a href="../chapters/defining-terms.html#cite-defined-name-entries">Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name</a> as an ordinary <code>[@key]</code> citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.</p></li>
 <li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Pair each quantity named in prose with its symbol</a>, once in each div or passage, including each quantity in a chain of “of” phrases.</p></li>
 <li><p><a href="../chapters/defining-terms.html#mathematical-statements-require-examples">Give each mathematical statement an example</a> that applies it.</p></li>
 <li><p><a href="../chapters/defining-terms.html#link-an-earlier-sites-definition">Link an earlier site’s definition instead of defining a concept again</a>: before adding a definition or <a href="https://morrison-lab.github.io/mcs/proof-writing.html#def-result">result</a>, search the same site and earlier sites for it, by name and by meaning.</p></li>
 <li><p><a href="../chapters/defining-terms.html#restate-a-definition-in-a-recall-div">Put a definition restated in local notation in a recall div</a>: a <code>.recall</code> div titled “Recall:” and the term, which links the original <code>#def-</code> div.</p></li>
 <li><p><a href="../chapters/defining-terms.html#choose-the-definition-the-name-means">Among equivalent definitions, define a concept by the one its name means</a>, judged by the name’s plain-language meaning and etymology, and state the others as results.</p></li>
+<li><p><a href="../chapters/defining-terms.html#implicit-or-generative-definition">Define a set by one of the two kinds of description, and state the other as a result</a>: choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.</p></li>
 <li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Keep an entrenched misnomer, and explain it at its definition</a>, in the definition div or in a remark right after it.</p></li>
 <li><p><a href="../chapters/defining-terms.html#def-presupposition">Turn a presupposition into an explicit entailment</a>: state a presupposed fact as a claim of its own, before the sentence that relies on it.</p></li>
+<li><p><a href="../chapters/defining-terms.html#the-claims-uniqueness">Write “the” in mathematics only for an object shown to be unique</a>: “a minimizer” until there is exactly one, “the minimizer” after.</p></li>
 <li><p><a href="../chapters/defining-terms.html#exm-deductive-connective">Write “so” or “therefore” only before an entailment</a> of the claims before it; state a choice or a further assumption as a claim of its own.</p></li>
 <li><p><a href="../chapters/notation.html#avoiding-double-inequalities">Prefer interval notation to a double inequality</a>: <span class="math inline">\(x \in (a, b)\)</span> rather than <span class="math inline">\(a &lt; x &lt; b\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#parenthesizing-to-show-precedence">Parenthesize to show precedence</a>: <span class="math inline">\((x \in A) \lor (x \in B)\)</span> rather than <span class="math inline">\(x \in A \lor x \in B\)</span>. <!-- check-precedence-parens: allow --></p></li>
@@ -297,6 +299,7 @@
 <li><p><a href="../chapters/notation.html#show-why-you-need-a-result-before-you-derive-it">Show why you need a result before you derive it</a>, and <a href="../chapters/notation.html#color-where-a-result-is-used">color each result where it is used</a>.</p></li>
 <li><p><a href="../chapters/notation.html#one-equals-sign-per-line">Put one equals sign on each line</a>: split a chain such as <span class="math inline">\(a = b = c\)</span> into the rows of an aligned display.</p></li>
 <li><p><a href="../chapters/notation.html#functions-and-their-values">Distinguish a function from its value</a>.</p></li>
+<li><p><a href="../chapters/notation.html#naming-domain-and-codomain">Name a function’s domain and codomain in words, with “from” and “to”</a>, and in arrow notation, and keep “maps” for what it does to each element.</p></li>
 <li><p><a href="../chapters/notation.html#random-variables-and-their-values">Distinguish a random variable from its value</a>: <span class="math inline">\(Y_i\)</span> before the data, <span class="math inline">\(y_i\)</span> after, and call each a “variable” or a “value” in the words too.</p></li>
 <li><p><a href="../chapters/notation.html#writing-parameters-with-greek-letters">Write each parameter with a Greek letter</a>, such as <span class="math inline">\(\vcoef\)</span> and <span class="math inline">\(\intcoef\)</span> for a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a>’s <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector">normal vector</a> and <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a>, <!-- no-figure: a checklist entry, and the lads hyperplane example draws one --> and keep Latin letters for variables, indices, and <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">functions</a>. A <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix">matrix</a> that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.</p></li>
 <li><p><a href="../chapters/notation.html#matching-names-and-notation">Use the notation that matches a quantity’s name</a>, and keep the pairing the same everywhere.</p></li>
@@ -307,6 +310,9 @@
 <li><p><a href="../chapters/notation.html#naming-covariates-and-their-coefficients">Give each covariate a letter that suggests what it measures</a>, and subscript its coefficient, its <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted</a> coefficient, and any interaction coefficient with the same letters, as <span class="math inline">\(\coef{w}\)</span>, <span class="math inline">\(\hcoef{w}\)</span>, and <span class="math inline">\(\hcoef{wa}\)</span>, not <span class="math inline">\(\coef{1}\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#writing-out-notational-shorthands">Write out notational shorthands</a>, such as the limits of a sum.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#keep-formulas-inside-sentences">Put words between formulas, and start a sentence with a word</a>, not a symbol.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#put-quantifiers-first">Put each quantifier before the statement it governs</a> when the statement has two quantifiers or a trailing one could attach to more than one clause.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#punctuate-displayed-formulas">Punctuate a displayed formula as part of its sentence</a>: a comma or a period after it, and no colon before it unless the sentence needs one.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#use-the-present-tense">Use the present tense</a> for what the text states, defines, and shows: “we show”, not “we will show”.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#introduce-a-theorem-with-a-sentence">Introduce a theorem with a complete sentence</a>, and state it so that it stands alone.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#lead-in-each-stage-with-a-sentence">Lead in to each stage of a sequence with a sentence</a>, not a fragment that reads as a label.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#write-numbers-according-to-how-they-are-used">Spell out a number used as an adjective</a>, and write the numeral for a number used as a name.</p></li>
@@ -326,6 +332,7 @@
 <li><a href="../chapters/citations-evidence.html#copy-paste-with-caution">Copy exact wording with caution</a>, even from your own earlier work.</li>
 <li><a href="../chapters/citations-evidence.html#cite-once-per-passage">Cite a source once per passage</a>.</li>
 <li><a href="../chapters/citations-evidence.html#link-liberally">Link liberally</a> to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.</li>
+<li><a href="../chapters/citations-evidence.html#link-the-words">Link the words that name a theorem, method, or dataset</a> to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.</li>
 <li><a href="../chapters/citations-evidence.html#link-the-part">Link the part of the page you drew on</a>, through its heading id, not the top of the page.</li>
 <li><a href="../chapters/citations-evidence.html#list-related-courses-at-your-institution">List related courses at your institution</a> in each topic’s Further reading, linked to their catalog pages.</li>
 <li><a href="../chapters/citations-evidence.html#link-out-of-scope-phrases">Link a phrase that no notes site covers</a> to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.</li>
@@ -408,6 +415,8 @@
 <li><a href="../chapters/grammar.html#quantifiers-used-as-pronouns">Follow a quantifier such as “both” or “each” with its noun</a>.</li>
 <li><a href="../chapters/grammar.html#avoid-garden-path-sentences">Avoid garden-path sentences</a>.</li>
 <li><a href="../chapters/grammar.html#avoid-scope-ambiguity">Avoid scope ambiguity</a>: <!-- check-title-references: allow --> when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.</li>
+<li><a href="../chapters/grammar.html#put-only-next-to-what-it-limits">Put “only” right before what it limits</a>: “sets only some coefficients to zero”, not “only sets some coefficients to zero”. <!-- check-term-links: allow: quoted example sentences, not uses of the term --></li>
+<li><a href="../chapters/grammar.html#attach-an-opening-phrase-to-the-subject">Make the subject of a sentence the one that does the action of its opening “-ing” phrase</a>, so the phrase does not dangle.</li>
 <li><a href="../chapters/grammar.html#relational-nouns">Name the object of a relational noun</a>.</li>
 <li><a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">State what a necessity word is for</a>: <!-- check-title-references: allow --> next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.</li>
 <li><a href="../chapters/conciseness.html#lead-with-the-subject">Lead with the subject</a>.</li>

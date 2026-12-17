@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-16 11:32:51 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 13:19:50 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -586,11 +586,14 @@
 <li>the set its values lie in (its <a href="https://morrison-lab.github.io/mcs/functions.html#def-codomain">codomain</a>)</li>
 <li>for each input and output, what kind of mathematical object it is</li>
 </ul>
-<p>Say “function”, not “rule” or “map”.</p>
+<p>Say “function”. Do not say “rule”, and do not use the noun “map” for a function.</p>
+<p><span id="naming-domain-and-codomain"></span> Name the domain and codomain twice: in words, with “from” and “to”, <!-- check-literal-math-letters: allow --> and in the arrow notation <span class="math inline">\(f\colon A \to B\)</span>, <!-- check-literal-math-letters: allow --> as in “Let <span class="math inline">\(f, g\colon \posints \to \reals\)</span> be functions from the positive integers to the real numbers”. <!-- check-term-links: allow: a quoted example sentence, and line 1 links the definition of a function --> The words tell a reader who does not yet read the arrow notation what the two sets are, and the arrow gives the symbols that later formulas use. Keep the verb “maps” for what the function does to each element, <!-- check-literal-math-letters: allow --> as in “<span class="math inline">\(f\)</span> maps each <span class="math inline">\(a \in A\)</span> to <span class="math inline">\(f(a)\)</span>”, because “maps” names the element-to-value step in the <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">definition of a function</a>. A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook <em>Mathematics for Computer Science</em> <span class="citation" data-cites="lehman2015mathematics">(<a href="#/references" role="doc-biblioref" onclick="">Lehman et al. 2015</a>)</span> uses the same split: <!-- check-literal-math-letters: allow --> it writes “function from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span>” for the two sets, and “the function mapping each ear to its owner” for the elements.</p>
 <p>A procedure that takes several inputs is a function of all of them, so list each input with its type. When an output is itself a function, say so and give its domain and codomain too.</p>
 <p>A function’s argument is not part of what specifies the function. Give the argument in the definition, as the domain, and list only the other inputs as what specifies the function.</p>
 <div id="exm-function-types" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Typing a procedure’s inputs and output)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12</strong></span> &nbsp;</p>
+<!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
+<h4 id="typing-a-procedures-inputs-and-output">Typing a procedure’s inputs and output</h4>
 <blockquote>
 <p>❌ A fitting procedure is a rule that takes data and produces a prediction.</p>
 <p>✅ A fitting procedure is a function <!-- check-term-links: allow --> from data sets to fitted models. A fitted model is a function from covariate values to predicted outcomes.</p>
@@ -601,6 +604,12 @@
 <p>✅ A fitting procedure is specified by its model family and its objective function. It takes a data set as its argument.</p>
 </blockquote>
 <p>The data set is the argument of the fitting procedure, so it is not one of the inputs that specify the procedure.</p>
+<blockquote>
+<p>❌ Let <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written --></p>
+<!-- check-literal-math-letters: allow -->
+<p>✅ Let <span class="math inline">\(f, g\colon \posints \to \reals\)</span> be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function --></p>
+</blockquote>
+<p>The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the <a href="https://morrison-lab.github.io/mcs/functions.html#def-domain">domain</a> and <a href="https://morrison-lab.github.io/mcs/functions.html#def-codomain">codomain</a> in words, with “from” and “to”, and in arrow notation.</p>
 </div>
 <p>Check each use against the stated types: a function applied to something outside its domain, or a value described with the wrong type, is an error even when the notation looks right.</p>
 <h3 data-number="2.3" id="random-variables-and-their-values"><span class="header-section-number">2.3</span> Random variables and their values</h3>
@@ -1720,6 +1729,9 @@ International Organization for Standardization. 2019. <em><span>ISO</span> 80000
 </div>
 <div id="ref-james2021islr2" class="csl-entry" role="listitem">
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. <em>An Introduction to Statistical Learning: With Applications in r</em>. 2nd ed. Springer. <a href="https://doi.org/10.1007/978-1-0716-1418-1">https://doi.org/10.1007/978-1-0716-1418-1</a>.
+</div>
+<div id="ref-lehman2015mathematics" class="csl-entry" role="listitem">
+Lehman, Eric, F. Tom Leighton, and Albert R. Meyer. 2015. <em>Mathematics for Computer Science</em>. MIT OpenCourseWare. <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf</a>.
 </div>
 </div>
 </section>
