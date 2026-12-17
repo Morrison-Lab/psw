@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 02:11:37 (PST)
+Last modified: 2026-12-17 13:37:54 (PST)
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Show why you need a result before you derive it](../chapters/notation.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/notation.llms.md#color-where-a-result-is-used).
 
-- [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display.
+- [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display. Set three or more equations listed one after another in a sentence as a display, one equation on each row, not as a bullet list unless each equation needs words of its own.
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
 
