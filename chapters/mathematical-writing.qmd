@@ -73,10 +73,10 @@ Put each quantifier before the statement it governs
 when the statement has a second quantifier,
 or when a trailing "for every" could attach to more than one clause.
 The order of the quantifiers decides the meaning:
-"for every $x$ there is a $y$" lets $y$ depend on $x$,
-while "there is a $y$ such that for every $x$" asks for one $y$ that serves every $x$.
+"for every $\vx$ there is a $\vy$" lets $\vy$ depend on $\vx$,
+while "there is a $\vy$ such that for every $\vx$" asks for one $\vy$ that serves every $\vx$.
 A single trailing quantifier after a short formula is clear,
-as in "$x^2 \ge 0$ for every real number $x$".
+as in "$\norm{\vx} \ge 0$ for every vector $\vx$".
 
 ::: {#exm-quantifiers-first}
 
@@ -91,6 +91,8 @@ the ❌ version says that one vector $\vy$ cancels every vector $\vx$,
 which is false.
 The ✅ version puts both quantifiers first, in the order that gives the intended meaning:
 each $\vx$ has its own $\vy$.
+
+<!-- no-figure: a sentence's word order has nothing to plot -->
 
 :::
 
@@ -320,10 +322,12 @@ not for the equation the reader is meant to remember.
 >
 > ✅ Setting the gradient to zero yields the normal equations:
 >
-> $$\stprod{\design} \vcoef = \tp{\design} \vy.$$ {#eq-normal-equations-displayed}
+> $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}.$$ {#eq-normal-equations-displayed}
 
 In the ❌ version the result sits in the middle of a line, where the reader can miss it.
 The ✅ version gives it a line of its own.
+
+<!-- no-figure: where an equation sits on the page has nothing to plot -->
 
 :::
 
@@ -339,21 +343,23 @@ such as after the complete clause "Setting the gradient to zero yields the norma
 
 # Punctuating a display
 
-> ❌ The sample mean is:
+> ❌ The sample mean of the outcomes is:
 >
-> $$\xbar = \frac{1}{n} \sum_{i=1}^{n} x_i$$ {#eq-punctuate-display-bad}
+> $$\smean{\outvar} = \avgin \outvari$$ {#eq-punctuate-display-bad}
 >
-> where $n$ is the number of observations.
+> where $\nobs$ is the number of observations.
 >
-> ✅ The sample mean is
+> ✅ The sample mean of the outcomes is
 >
-> $$\xbar = \frac{1}{n} \sum_{i=1}^{n} x_i,$$ {#eq-punctuate-display-good}
+> $$\smean{\outvar} = \avgin \outvari,$$ {#eq-punctuate-display-good}
 >
-> where $n$ is the number of observations.
+> where $\nobs$ is the number of observations.
 
 In the ❌ version the colon splits the verb "is" from what follows it,
 and the display has no comma before the "where" clause that finishes the sentence.
 Read aloud, the ✅ version is one sentence.
+
+<!-- no-figure: punctuation has nothing to plot -->
 
 :::
 

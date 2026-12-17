@@ -683,8 +683,8 @@ Follow these principles when introducing new [term](#def-term)s:
   In a mathematical statement,
   "the" also claims that exactly one such object exists,
   as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic.
-  Write "a minimizer of $f$" until the text has shown that $f$ has exactly one minimizer,
-  and "the minimizer of $f$" only after that.
+  Write "a minimizer of the loss $\loss$" until the text has shown that $\loss$ has exactly one minimizer,
+  and "the minimizer of $\loss$" only after that.
   A loss function with two minimizers has no "the minimizer",
   so a sentence about "the minimizer" claims a fact that is false for that loss.
 

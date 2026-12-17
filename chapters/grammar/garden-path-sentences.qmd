@@ -56,4 +56,6 @@ In the ❌ version the subject is "the normal equations",
 which do not set anything to zero.
 The ✅ version makes the opening phrase the subject of "gives".
 
+<!-- no-figure: a sentence's grammar has nothing to plot -->
+
 :::

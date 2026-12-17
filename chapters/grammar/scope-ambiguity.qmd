@@ -65,4 +65,6 @@ though the lasso also shrinks the coefficients that it keeps.
 The ✅ version puts "only" before "some coefficients",
 so it says that the lasso leaves the other coefficients nonzero.
 
+<!-- no-figure: the placement of a word has nothing to plot -->
+
 :::
