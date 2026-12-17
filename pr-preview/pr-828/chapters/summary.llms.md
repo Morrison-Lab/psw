@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-16 21:24:00 (PST)
+Last modified: 2026-12-16 21:55:44 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
-- [Define a set by one of its two descriptions, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
+- [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
