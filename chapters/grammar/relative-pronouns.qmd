@@ -122,7 +122,7 @@ and then have to backtrack.
 
 :::
 
-The omission is most costly after *those*, <!-- check-definite-antecedents: allow -->
+Dropping the pronoun is especially misleading after *those*, <!-- check-definite-antecedents: allow -->
 because *those* can also start a noun phrase, as in "those topics", <!-- check-definite-antecedents: allow -->
 so the reader first tries to join it to the word that follows.
 
@@ -138,6 +138,7 @@ so the reader first tries to join it to the word that follows.
 
 Without "that",
 the reader expects a noun right after "those",
-and has to reread when "their" arrives instead.
+and has to reread
+when the next word, "their", turns out not to be a noun.
 
 :::
