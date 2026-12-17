@@ -122,19 +122,22 @@ and then have to backtrack.
 
 :::
 
-The omission is most costly after *those*, *ones*, and a plural noun,
-because the reader takes the next word as part of the same phrase.
+The omission is most costly after *those*, <!-- check-definite-antecedents: allow -->
+because *those* can also start a noun phrase, as in "those topics", <!-- check-definite-antecedents: allow -->
+so the reader first tries to join it to the word that follows.
 
 ::: {#exm-omitted-pronoun-after-those}
 
 ## Restoring *that* after *those*
+
+<!-- no-figure: a single-sentence grammar example, with no data or structure to draw -->
 
 > ❌ The topics listed are only those their catalog descriptions name.
 >
 > ✅ The topics listed are only those **that** their catalog descriptions name.
 
 Without "that",
-the reader parses "those their" as one phrase
-and rereads when the verb "name" arrives.
+the reader expects a noun right after "those",
+and has to reread when "their" arrives instead.
 
 :::
