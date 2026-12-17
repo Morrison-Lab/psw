@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 00:27:32 (PST)
+Last modified: 2026-12-17 00:44:19 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
 
-- [Name a function’s domain and codomain with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), or with arrow notation, and keep “maps” for what it does to each element.
+- [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
 
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 

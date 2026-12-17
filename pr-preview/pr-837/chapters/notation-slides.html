@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-17 00:27:32 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 00:44:19 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -587,7 +587,7 @@
 <li>for each input and output, what kind of mathematical object it is</li>
 </ul>
 <p>Say “function”. Do not say “rule”, and do not use the noun “map” for a function.</p>
-<p><span id="naming-domain-and-codomain"></span> Name the domain and codomain with “from” and “to”, as in “a function from the positive integers to the real numbers”, or with the arrow notation <span class="math inline">\(f\colon A \to B\)</span>. <!-- check-literal-math-letters: allow --> Keep the verb “maps” for what the function does to each element, as in “<span class="math inline">\(f\)</span> maps each <span class="math inline">\(a \in A\)</span> to <span class="math inline">\(f(a)\)</span>”, <!-- check-literal-math-letters: allow --> because “maps” names the element-to-value step in the <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">definition of a function</a>. A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook <em>Mathematics for Computer Science</em> <span class="citation" data-cites="lehman2015mathematics">(<a href="#/references" role="doc-biblioref" onclick="">Lehman et al. 2015</a>)</span> uses the same split: it writes “function from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span>” for the two sets, <!-- check-literal-math-letters: allow --> and “the function mapping each ear to its owner” for the elements.</p>
+<p><span id="naming-domain-and-codomain"></span> Name the domain and codomain twice: in words, with “from” and “to”, <!-- check-literal-math-letters: allow --> and in the arrow notation <span class="math inline">\(f\colon A \to B\)</span>, <!-- check-literal-math-letters: allow --> as in “Let <span class="math inline">\(f, g\colon \posints \to \reals\)</span> be functions from the positive integers to the real numbers”. <!-- check-term-links: allow: a quoted example sentence, and line 1 links the definition of a function --> The words tell a reader who does not yet read the arrow notation what the two sets are, and the arrow gives the symbols that later formulas use. Keep the verb “maps” for what the function does to each element, <!-- check-literal-math-letters: allow --> as in “<span class="math inline">\(f\)</span> maps each <span class="math inline">\(a \in A\)</span> to <span class="math inline">\(f(a)\)</span>”, because “maps” names the element-to-value step in the <a href="https://morrison-lab.github.io/mcs/functions.html#def-function">definition of a function</a>. A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook <em>Mathematics for Computer Science</em> <span class="citation" data-cites="lehman2015mathematics">(<a href="#/references" role="doc-biblioref" onclick="">Lehman et al. 2015</a>)</span> uses the same split: <!-- check-literal-math-letters: allow --> it writes “function from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span>” for the two sets, and “the function mapping each ear to its owner” for the elements.</p>
 <p>A procedure that takes several inputs is a function of all of them, so list each input with its type. When an output is itself a function, say so and give its domain and codomain too.</p>
 <p>A function’s argument is not part of what specifies the function. Give the argument in the definition, as the domain, and list only the other inputs as what specifies the function.</p>
 <div id="exm-function-types" class="theorem example">
@@ -607,9 +607,9 @@
 <blockquote>
 <p>❌ Let <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> be functions mapping positive integers to real numbers. <!-- check-term-links: allow: a counter-example quoted as written --></p>
 <!-- check-literal-math-letters: allow -->
-<p>✅ Let <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function --></p>
+<p>✅ Let <span class="math inline">\(f, g\colon \posints \to \reals\)</span> be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function --></p>
 </blockquote>
-<p>The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the <a href="https://morrison-lab.github.io/mcs/functions.html#def-domain">domain</a> and <a href="https://morrison-lab.github.io/mcs/functions.html#def-codomain">codomain</a> with “from” and “to”.</p>
+<p>The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the <a href="https://morrison-lab.github.io/mcs/functions.html#def-domain">domain</a> and <a href="https://morrison-lab.github.io/mcs/functions.html#def-codomain">codomain</a> in words, with “from” and “to”, and in arrow notation.</p>
 </div>
 <p>Check each use against the stated types: a function applied to something outside its domain, or a value described with the wrong type, is an error even when the notation looks right.</p>
 <h3 data-number="2.3" id="random-variables-and-their-values"><span class="header-section-number">2.3</span> Random variables and their values</h3>
