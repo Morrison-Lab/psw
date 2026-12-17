@@ -72,6 +72,9 @@ Follow its link for the reasons and the exceptions.
 - [Put one equals sign on each line](notation.qmd#one-equals-sign-per-line):
   split a chain such as $a = b = c$ into the rows of an aligned display.
 - [Distinguish a function from its value](notation.qmd#functions-and-their-values).
+- [Name a function's domain and codomain in words, with "from" and "to"](notation.qmd#naming-domain-and-codomain),
+  and in arrow notation,
+  and keep "maps" for what it does to each element.
 - [Distinguish a random variable from its value](notation.qmd#random-variables-and-their-values):
   $Y_i$ before the data, $y_i$ after,
   and call each a "variable" or a "value" in the words too.
