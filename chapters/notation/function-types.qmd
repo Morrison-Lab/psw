@@ -6,6 +6,20 @@ Name the type of every [function](https://morrison-lab.github.io/mcs/functions.h
 
 Say "function", not "rule" or "map".
 
+[]{#naming-domain-and-codomain}
+Name the domain and codomain with "from" and "to",
+as in "a function from the positive integers to the real numbers",
+or with the arrow notation $f\colon A \to B$.
+Keep the verb "maps" for what the function does to each element,
+as in "$f$ maps each $a \in A$ to $f(a)$",
+because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
+"Functions mapping positive integers to real numbers" reads as a statement about elements, <!-- check-term-links: allow: a quoted phrase under discussion, and the paragraph links the definition of a function -->
+
+so the reader must work out that it names two sets.
+@lehman2015mathematics use the same split:
+"function from $A$ to $B$" for the two sets,
+and "the function mapping each ear to its owner" for the elements.
+
 A procedure that takes several inputs is a function of all of them,
 so list each input with its type.
 When an output is itself a function,
