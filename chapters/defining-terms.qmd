@@ -247,7 +247,7 @@ Follow these principles when introducing new [term](#def-term)s:
   also called a parametric or explicit description,
   gives a rule that builds each element from free parameters,
   such as the same hyperplane written as one point on it
-  plus every linear combination of a set of direction vectors,
+  plus every linear combination of a set of linearly independent direction vectors,
   one fewer than the number of coordinates.
   The two suit different tasks:
 
@@ -257,7 +257,8 @@ Follow these principles when introducing new [term](#def-term)s:
     and telling which side of a boundary a point lies on.
   - **Generative:**
     listing, sampling, or drawing elements,
-    and reading off the set's dimension as the number of free parameters.
+    and reading off the set's dimension as the number of free parameters,
+    when the rule gives each element from exactly one choice of parameters.
 
   Give each set one definition,
   in the description that the [rule on equivalent definitions](#choose-the-definition-the-name-means) picks.
@@ -265,7 +266,8 @@ Follow these principles when introducing new [term](#def-term)s:
   choose the description that the text's later results use most.
   State the other description as a theorem right after the definition,
   with a proof that both describe the same set
-  and an example whose figure shows both.
+  and an example,
+  with a figure of both descriptions when the set can be drawn.
   For example, a text on classifiers defines a hyperplane implicitly,
   because its [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector), its margins, and its half-spaces all come from the equation,
   and states the parametric form as a theorem.
