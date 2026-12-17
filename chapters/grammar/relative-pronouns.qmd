@@ -121,3 +121,20 @@ so the reader does not briefly misread
 and then have to backtrack.
 
 :::
+
+The omission is most costly after *those*, *ones*, and a plural noun,
+because the reader takes the next word as part of the same phrase.
+
+::: {#exm-omitted-pronoun-after-those}
+
+## Restoring *that* after *those*
+
+> ❌ The topics listed are only those their catalog descriptions name.
+>
+> ✅ The topics listed are only those **that** their catalog descriptions name.
+
+Without "that",
+the reader parses "those their" as one phrase
+and rereads when the verb "name" arrives.
+
+:::
