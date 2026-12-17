@@ -141,7 +141,7 @@ and reports the forward references that the change creates,
 including one that a deletion creates, such as removing the earlier of two copies of a definition.
 It does not see a change inside a submodule.
 Its whole-tree mode reports the forward references on the whole site.
-In both modes it reports each term once per page and, by default, only terms of two or more words.
+In both modes it reports each term once per page.
 So the number it reports is not the count of uses that a move strands, nor a bound on it:
 it misses repeated mentions and one-word terms,
 and it can include an edited line that already held a use, or an ordinary word that matches a term.
