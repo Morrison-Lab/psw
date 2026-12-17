@@ -57,5 +57,43 @@ Separate equations set side by side,
 such as $x = 1, \quad y = 2$,
 each have one equals sign,
 so they are not chains.
-They still read more easily as separate rows,
-or as separate statements in the text.
+Two of them may stay in a sentence.
+Three or more in one sentence, in math or in code spans,
+go in a display, one equation on each row.
+When each equation rewrites the result of the one before,
+write the run as one aligned chain,
+so the reader sees the steps and the result together.
+Use a bullet list instead only when each equation needs words of its own,
+such as a case label or a reason.
+
+::: {#exm-equation-run-as-display}
+
+### Setting a run of equations as a display
+
+> ❌
+> The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$,
+> $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$.
+> So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
+>
+> ✅
+> Each call multiplies by 3, until $\operatorname{p}(3, 0) = 1$:
+>
+> $$
+> \begin{aligned}
+> \operatorname{p}(3, 4)
+> &= 3 \cdot \operatorname{p}(3, 3) \\
+> &= 3 \cdot 3 \cdot \operatorname{p}(3, 2) \\
+> &= 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 1) \\
+> &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 0) \\
+> &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
+> &= 81
+> \end{aligned}
+> $$ {#eq-equation-run-chain}
+
+The ❌ version makes the reader find where each equation ends,
+then repeats the calls in the last sentence to reach the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+The ✅ version lines up the equals signs,
+so each row can be checked against the row above it,
+and the last row is the result.
+
+:::
