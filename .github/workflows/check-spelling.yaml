@@ -1,4 +1,10 @@
----
+# Spellchecks the package prose with {spelling}, using inst/WORDLIST.
+# Runs Morrison-Lab/gha's spellcheck action on the runner itself, with R from
+# r-lib/actions/setup-r, rather than in a rocker/tidyverse container:
+# a failed Docker Hub pull blocked every psw PR on 2026-12-16 (psw#836).
+# The job keeps the name "Spellcheck", which the main branch ruleset requires,
+# so it calls the composite action rather than the reusable workflow, whose
+# check would be named "<job> / spellcheck".
 name: Spellcheck
 
 on:
@@ -13,14 +19,14 @@ jobs:
   check:
     runs-on: ubuntu-latest
     name: Spellcheck
-    container:
-      image: rocker/tidyverse:latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Disable renv
-        run: echo "RENV_CONFIG_AUTOLOADER_ENABLED=FALSE" >> $GITHUB_ENV
-
-      - name: Run Spelling Check test
-        uses: insightsengineering/r-spellcheck-action@v3.0.2
+      - name: Spellcheck
+        uses: Morrison-Lab/gha/spellcheck@v3
