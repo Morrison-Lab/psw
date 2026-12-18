@@ -82,9 +82,12 @@ or answers a question that no earlier text raised.
 > when a clock driver mishandled the last day of a leap year.
 > It shows the loop that converts a day count to a year,
 > and asks what the loop does on day 366 of a leap year.
-> The solution traces the loop on that day and finds that each pass leaves its variables unchanged, so the loop never stops,
+> The solution traces the loop on that day
+> and finds that each pass leaves its variables unchanged,
+> so the loop never stops,
 > although it gives the right year on every other day.
-> The page then asks what a proof would need to show that a loop stops, and that it stops with the right answer.
+> The page then asks what a proof would need to show that a loop stops,
+> and that it stops with the right answer.
 
 In the ❌ version,
 the reader meets two definitions before learning why a loop needs a proof at all.
