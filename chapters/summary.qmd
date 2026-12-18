@@ -277,6 +277,14 @@ Follow its link for the reasons and the exceptions.
 
 - [Build the lecture from exercises and solutions](teaching.qmd#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](teaching.qmd#exm-exercise-before-definition).
+- Order each page from its problem to its answer
+  (see the [Order each page from its problem to its answer](teaching.qmd#order-each-page-from-its-problem-to-its-answer) section):
+  open the page with a real motivating problem as an exercise, before the first section heading.
+  Open each section with the question that it answers,
+  and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open.
+  Carry one running example through the page.
+  Go from the concrete case to the general idea and back.
+  Close the page by answering the motivating problem, not with a recap.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).

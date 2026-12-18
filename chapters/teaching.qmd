@@ -63,6 +63,8 @@ The exercise-first structure is this guide's own convention
 for putting that result into practice.
 Pose each task as an exercise, give students time to try it, and then show the solution.
 
+## Pair each exercise with its solution
+
 - Pose every data manipulation or analysis as an exercise,
   and show the code in the solution.
   Do not show the code first and explain it afterwards.
@@ -194,6 +196,10 @@ The revised version lets students attempt the idea
 before they see the formal definition.
 
 :::
+
+## Order each page from its problem to its answer
+
+{{< include teaching/page-arc.qmd >}}
 
 # Build every unit from smaller atomic units
 
@@ -1629,7 +1635,7 @@ not "the WCGS data (`@dat-wcgs`)"
 Prefer a self-contained sentence
 when the part needs only one or two of those objects.
 
-Describe each dataset once,
+[]{#describe-each-dataset-once}Describe each dataset once,
 in its own dataset callout with a linkable id (`#dat-<name>`),
 never in a definition div,
 because a dataset is not a term with a defining equation <!-- check-term-links: allow: "term" is linked earlier in this passage, at the top of the section -->
