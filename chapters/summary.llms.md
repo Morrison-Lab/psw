@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 15:35:59 (PST)
+Last modified: 2026-12-17 16:31:47 (PST)
 
 > **NOTE:**
 >
@@ -181,6 +181,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Build the lecture from exercises and solutions](../chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
+- Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
