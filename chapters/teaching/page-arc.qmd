@@ -10,9 +10,10 @@ In between, each section answers a question that the problem or the section befo
   Before the first definition, pose one real problem from the course's field
   whose answer needs the page's main idea,
   as an `#exr-` div followed by its `#sol-` div.
-  Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source.
-  A drill, such as "list the days that begin with T", gives the reader no reason to care about the topic,
-  and a graded item cannot serve as the problem.
+  Prefer a documented real-world case, such as a known software bug or a real dataset,
+  and link its source.
+  A drill, such as "list the days that begin with T", gives the reader no reason to care about the topic.
+  A graded item cannot serve as the problem either.
   The solution answers informally, names the idea that the answer needs,
   and links that idea's definition.
   That link goes to a later part of the page,
@@ -20,7 +21,8 @@ In between, each section answers a question that the problem or the section befo
 - **Place the problem before the first section heading,**
   after the page's "Source" callout,
   with a slide break before it.
-  The problem motivates the whole page, so it belongs under no single section,
+  The problem motivates the whole page,
+  so it belongs under no single section,
   and a later move of the first section cannot carry it away.
   It gets no heading of its own,
   since a heading would make it one more section rather than the frame for all of them.
@@ -99,7 +101,7 @@ The [loop invariants chapter of mcs](https://morrison-lab.github.io/mcs/chapters
 
 <!-- no-figure: the example shows how two sections join; a plot of the fitted model would not show the writing rule -->
 
-A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the Western Collaborative Group Study.
+A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the [Western Collaborative Group Study](https://morrison-lab.github.io/lds/chapters/classification-problems.html#dat-wcgs).
 
 > ❌ The first section ends with the [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient of behavior pattern.
 > The next section opens: "The ratio of the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) of two groups is their odds ratio."
