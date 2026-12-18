@@ -63,7 +63,7 @@ The exercise-first structure is this guide's own convention
 for putting that result into practice.
 Pose each task as an exercise, give students time to try it, and then show the solution.
 
-## Lay out each exercise and its solution
+## Pair each exercise with its solution
 
 - Pose every data manipulation or analysis as an exercise,
   and show the code in the solution.
