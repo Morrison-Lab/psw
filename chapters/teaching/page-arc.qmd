@@ -15,6 +15,8 @@ In between, each section answers a question that the problem or the section befo
   and a graded item cannot serve as the problem.
   The solution answers informally, names the idea that the answer needs,
   and links that idea's definition.
+  That link goes to a later part of the page,
+  which the [rule to avoid forward references](paper-organization.qmd#avoid-forward-references) allows for an exercise that asks before defining.
 - **Place the problem before the first section heading,**
   after the page's "Source" callout,
   with a slide break before it.
@@ -36,7 +38,7 @@ In between, each section answers a question that the problem or the section befo
   before bringing in another,
   so the reader meets one new idea at a time.
   Describe the dataset once, in its own callout,
-  as the [rule to describe each dataset once](#talk-about-the-ideas-not-the-notes) says.
+  as the [rule to describe each dataset once](#describe-each-dataset-once) says.
 - **Go from the concrete case to the general idea and back.**
   Each idea arrives in this order:
 
@@ -54,8 +56,12 @@ In between, each section answers a question that the problem or the section befo
   Do not end with a recap that restates the page:
   the answer to the problem is the recap.
 
-To check a page,
-read its motivating problem, the first paragraph of each section, and its closing answer in order, and skip everything else.
+To check a page, read only these parts of it, in order:
+
+- its motivating problem;
+- the first and last paragraphs of each section;
+- its closing answer.
+
 Those parts alone should read as one argument.
 A section whose opening paragraph does not follow from the text before it is out of order,
 or answers a question that no earlier text raised.
@@ -74,9 +80,9 @@ or answers a question that no earlier text raised.
 > when a clock driver mishandled the last day of a leap year.
 > It shows the loop that converts a day count to a year,
 > and asks what the loop does on day 366 of a leap year.
-> The solution traces the loop and finds that it never stops,
+> The solution traces the loop on that day and finds that each pass leaves its variables unchanged, so the loop never stops,
 > although it gives the right year on every other day.
-> The page then asks what a proof that a loop stops, and stops with the right answer, would need.
+> The page then asks what a proof would need to show that a loop stops, and that it stops with the right answer.
 
 In the ❌ version,
 the reader meets two definitions before learning why a loop needs a proof at all.
