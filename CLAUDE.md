@@ -112,6 +112,11 @@ callouts (config + color palette live in `_quarto-website.yml`).
   and add each one to `inst/WORDLIST`, sorted case-insensitively
   (psw#209 and psw#210 each cost a review round, 2026-10-16).
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
+  The Spellcheck workflow reads only `DESCRIPTION` and the Markdown and Quarto files at the repository root, never `chapters/` (psw#856).
+  Chapter prose is checked by `check-typos.yml` instead, which flags known misspellings on the lines a PR adds.
+  When it misreads a word psw uses on purpose, such as the `thm` cross-reference prefix, add the word to `_typos.toml` with a comment saying why.
+  Run it before the first push from a gha checkout beside this one:
+  `TYPOS_BIN_DIR=<dir holding the typos binary> TYPOS_GLOBS='*.qmd *.md' TYPOS_BASE_REF=origin/main TYPOS_FAIL=true python3 ../gha/check-typos/check-typos.py`.
 - **Title references**: gha's `check-title-references` fails link text that is a heading's title with nothing beside it.
   Name the content type and link only the title, as in `the [Label every inline symbol](notation.qmd#label-every-inline-symbol) section` (psw#660).
   A bare section title as link text cost psw#749 a push (2026-12-03).
