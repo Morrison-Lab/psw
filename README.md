@@ -50,7 +50,8 @@ and the pull-request checks enforce some of them.
 Two that the checks enforce:
 
 - Start every sentence on its own source line.
-- Add new words to `inst/WORDLIST` for the spell check of the root pages, and to `_typos.toml` for the typo check of the chapters.
+- Add a new word in `index.qmd` or another root page to `inst/WORDLIST` for the spell check.
+  Add a word to `_typos.toml` only when the typo check misreads it.
 
 ## License
 
