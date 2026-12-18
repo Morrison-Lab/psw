@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-17 15:55:42 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 16:13:50 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -419,7 +419,7 @@
 <section class="slide level2">
 
 <p>Active learning, in which students work through tasks themselves during class, improves exam performance over lecture alone <span class="citation" data-cites="freeman2014active">(<a href="#/references" role="doc-biblioref" onclick="">Freeman et al. 2014</a>)</span>. A practice guide from the Institute of Education Sciences rates the evidence as strong for two related practices: quizzes that bring students back to key content, and deep explanatory questions such as “why” and “how do you know” <span class="citation" data-cites="pashler2007">(<a href="#/references" role="doc-biblioref" onclick="">Pashler et al. 2007</a>, recommendations 5b and 7)</span>. The exercise-first structure is this guide’s own convention for putting that result into practice. Pose each task as an exercise, give students time to try it, and then show the solution.</p>
-<h3 data-number="2.1" id="pose-each-task-as-an-exercise"><span class="header-section-number">2.1</span> Pose each task as an exercise</h3>
+<h3 data-number="2.1" id="pair-each-exercise-with-its-solution"><span class="header-section-number">2.1</span> Pair each exercise with its solution</h3>
 </section>
 <section class="slide level2">
 
@@ -478,11 +478,11 @@
 <!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 <p>A page of course notes answers one problem. The <a href="../chapters/paper-organization.html#make-each-paragraph-follow-from-the-one-before">rule to make each paragraph follow from the one before</a> orders the paragraphs of a page. The rules in this section order the page as a whole, from the problem it opens with to the answer it closes with. In between, each section answers a question that the problem or the section before it raised.</p>
 <ul>
-<li><p><strong>Open each page with a motivating problem</strong> (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an <code>#exr-</code> div followed by its <code>#sol-</code> div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic, and a graded item cannot serve as the problem. The solution answers informally, names the idea that the answer needs, and links that idea’s definition.</p></li>
+<li><p><strong>Open each page with a motivating problem</strong> (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an <code>#exr-</code> div followed by its <code>#sol-</code> div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic. A graded item cannot serve as the problem either. The solution answers informally, names the idea that the answer needs, and links that idea’s definition. That link goes to a later part of the page, which the <a href="../chapters/paper-organization.html#avoid-forward-references">rule to avoid forward references</a> allows for an exercise that asks before defining.</p></li>
 <li><p><strong>Place the problem before the first section heading,</strong> after the page’s “Source” callout, with a slide break before it. The problem motivates the whole page, so it belongs under no single section, and a later move of the first section cannot carry it away. It gets no heading of its own, since a heading would make it one more section rather than the frame for all of them.</p></li>
 <li><p><strong>Open each section with the question that it answers.</strong> Ask the question about the subject, as the rule to <a href="../chapters/conciseness.html#write-about-the-subject-not-about-the-text">write about the subject, not about the text</a> requires, not “In this section we …”. The question comes from the motivating problem or from what the section before it left open.</p></li>
 <li><p><strong>End each section with what its <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> leaves open.</strong> The last paragraph says what the reader can now do, or what the result cannot yet answer, so that the question opening the next section is one the reader already has.</p></li>
-<li><p><strong>Carry one running example through the page.</strong> Apply each new idea to the dataset or case of the motivating problem before bringing in another, so the reader meets one new idea at a time. Describe the dataset once, in its own callout, as the <a href="#/talk-about-the-ideas-not-the-notes">rule to describe each dataset once</a> says.</p></li>
+<li><p><strong>Carry one running example through the page.</strong> Apply each new idea to the dataset or case of the motivating problem before bringing in another, so the reader meets one new idea at a time. Describe the dataset once, in its own callout, as the <a href="#/describe-each-dataset-once">rule to describe each dataset once</a> says.</p></li>
 <li><p><strong>Go from the concrete case to the general idea and back.</strong> Each idea arrives in this order:</p>
 <ol type="1">
 <li>the problem;</li>
@@ -493,7 +493,13 @@
 <p>This order combines the rules to <a href="#/ask-before-defining">ask before defining</a>, to <a href="#/lead-with-the-simplest-correct-form-of-a-definition">lead with the simplest correct form of a definition</a>, and to <a href="#/show-each-idea-applied-and-in-a-figure">show each idea applied and in a figure</a>.</p></li>
 <li><p><strong>Close the page by answering its motivating problem.</strong> After the last section, return to the problem in a short exercise and solution, and answer it with the ideas the page defined. Do not end with a recap that restates the page: the answer to the problem is the recap.</p></li>
 </ul>
-<p>To check a page, read its motivating problem, the first paragraph of each section, and its closing answer in order, and skip everything else. Those parts alone should read as one argument. A section whose opening paragraph does not follow from the text before it is out of order, or answers a question that no earlier text raised.</p>
+<p>To check a page, read only these parts of it, in order:</p>
+<ul>
+<li>its motivating problem;</li>
+<li>the first and last paragraphs of each section;</li>
+<li>its closing answer.</li>
+</ul>
+<p>Those parts alone should read as one argument. A section whose opening paragraph does not follow from the text before it is out of order, or answers a question that no earlier text raised.</p>
 <div id="exm-page-arc-motivating-problem" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Opening a page with a real failure)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how a page opens; a figure of a loop would not show the writing rule -->
@@ -501,14 +507,14 @@
 <p>❌ A page on loop invariants opens with its first section, which defines a precondition and a postcondition.</p>
 </blockquote>
 <blockquote>
-<p>✅ A page on loop invariants opens with an exercise. It recounts how <a href="https://en.wikipedia.org/wiki/Zune#First_generation">Zune 30</a> music players froze on December 31, 2008, when a clock driver mishandled the last day of a leap year. It shows the loop that converts a day count to a year, and asks what the loop does on day 366 of a leap year. The solution traces the loop and finds that it never stops, although it gives the right year on every other day. The page then asks what a proof that a loop stops, and stops with the right answer, would need.</p>
+<p>✅ A page on loop invariants opens with an exercise. It recounts how <a href="https://en.wikipedia.org/wiki/Zune#First_generation">Zune 30</a> music players froze on December 31, 2008, when a clock driver mishandled the last day of a leap year. It shows the loop that converts a day count to a year, and asks what the loop does on day 366 of a leap year. The solution traces the loop on that day and finds that each pass leaves its variables unchanged, so the loop never stops, although it gives the right year on every other day. The page then asks what a proof would need to show that a loop stops, and that it stops with the right answer.</p>
 </blockquote>
 <p>In the ❌ version, the reader meets two definitions before learning why a loop needs a proof at all. In the ✅ version, a loop that is right on almost every date froze real devices, so the reader wants the tools that the sections then define. The <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">loop invariants chapter of mcs</a> opens this way.</p>
 </div>
 <div id="exm-page-arc-section-bridge" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (Ending a section with the question that the next one answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how two sections join; a plot of the fitted model would not show the writing rule -->
-<p>A page fits a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model of coronary heart disease on behavior pattern in the Western Collaborative Group Study.</p>
+<p>A page fits a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model of coronary heart disease on behavior pattern in the <a href="https://morrison-lab.github.io/lds/chapters/classification-problems.html#dat-wcgs">Western Collaborative Group Study</a>.</p>
 <blockquote>
 <p>❌ The first section ends with the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted</a> coefficient of behavior pattern. The next section opens: “The ratio of the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds">odds</a> of two groups is their odds ratio.”</p>
 </blockquote>
@@ -1418,7 +1424,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </div>
 </div>
 <p>Keep the cross-reference so that the reader can look up the full statement, and add the names of the reused data, variables, parameters, or model. When the notes define a dataset in its own callout, link the dataset by that callout’s id instead of describing it again, and put the link on the dataset’s name. Quarto renders <code>@dat-wcgs</code> as “Dataset 1” in the link text, so write the dataset name as the link text, as in <code>[WCGS data](#dat-wcgs)</code>, not “the WCGS data (<code>@dat-wcgs</code>)” (Ezra, 2026-11-04; see “Link the words, not a trailing citation” in <code>chapters/citations-evidence.qmd</code>). Prefer a self-contained sentence when the part needs only one or two of those objects.</p>
-<p>Describe each dataset once, in its own dataset callout with a linkable id (<code>#dat-&lt;name&gt;</code>), never in a definition div, because a dataset is not a term with a defining equation <!-- check-term-links: allow: "term" is linked earlier in this passage, at the top of the section --> (Ezra, 2026-11-02). The callout gives:</p>
+<p><span id="describe-each-dataset-once"></span>Describe each dataset once, in its own dataset callout with a linkable id (<code>#dat-&lt;name&gt;</code>), never in a definition div, because a dataset is not a term with a defining equation <!-- check-term-links: allow: "term" is linked earlier in this passage, at the top of the section --> (Ezra, 2026-11-02). The callout gives:</p>
 <ul>
 <li>the cited original source;</li>
 <li>the outcome and the predictors, described in words;</li>

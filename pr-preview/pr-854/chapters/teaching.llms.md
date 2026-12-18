@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 15:55:42 (PST)
+Last modified: 2026-12-17 16:13:50 (PST)
 
 > **NOTE:**
 >
@@ -38,7 +38,7 @@ The rest of this chapter gives the rules for teaching materials. The chapters on
 
 Active learning, in which students work through tasks themselves during class, improves exam performance over lecture alone ([Freeman et al. 2014](#ref-freeman2014active)). A practice guide from the Institute of Education Sciences rates the evidence as strong for two related practices: quizzes that bring students back to key content, and deep explanatory questions such as “why” and “how do you know” ([Pashler et al. 2007](#ref-pashler2007), recommendations 5b and 7). The exercise-first structure is this guide’s own convention for putting that result into practice. Pose each task as an exercise, give students time to try it, and then show the solution.
 
-## 2.1 Pose each task as an exercise
+## 2.1 Pair each exercise with its solution
 
 - Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards.
 
@@ -107,7 +107,7 @@ Active learning, in which students work through tasks themselves during class, i
 
 A page of course notes answers one problem. The [rule to make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page. The rules in this section order the page as a whole, from the problem it opens with to the answer it closes with. In between, each section answers a question that the problem or the section before it raised.
 
-- **Open each page with a motivating problem** (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an `#exr-` div followed by its `#sol-` div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic, and a graded item cannot serve as the problem. The solution answers informally, names the idea that the answer needs, and links that idea’s definition.
+- **Open each page with a motivating problem** (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an `#exr-` div followed by its `#sol-` div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic. A graded item cannot serve as the problem either. The solution answers informally, names the idea that the answer needs, and links that idea’s definition. That link goes to a later part of the page, which the [rule to avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references) allows for an exercise that asks before defining.
 
 - **Place the problem before the first section heading,** after the page’s “Source” callout, with a slide break before it. The problem motivates the whole page, so it belongs under no single section, and a later move of the first section cannot carry it away. It gets no heading of its own, since a heading would make it one more section rather than the frame for all of them.
 
@@ -115,7 +115,7 @@ A page of course notes answers one problem. The [rule to make each paragraph fol
 
 - **End each section with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open.** The last paragraph says what the reader can now do, or what the result cannot yet answer, so that the question opening the next section is one the reader already has.
 
-- **Carry one running example through the page.** Apply each new idea to the dataset or case of the motivating problem before bringing in another, so the reader meets one new idea at a time. Describe the dataset once, in its own callout, as the [rule to describe each dataset once](#talk-about-the-ideas-not-the-notes) says.
+- **Carry one running example through the page.** Apply each new idea to the dataset or case of the motivating problem before bringing in another, so the reader meets one new idea at a time. Describe the dataset once, in its own callout, as the [rule to describe each dataset once](#describe-each-dataset-once) says.
 
 - **Go from the concrete case to the general idea and back.** Each idea arrives in this order:
 
@@ -128,7 +128,13 @@ A page of course notes answers one problem. The [rule to make each paragraph fol
 
 - **Close the page by answering its motivating problem.** After the last section, return to the problem in a short exercise and solution, and answer it with the ideas the page defined. Do not end with a recap that restates the page: the answer to the problem is the recap.
 
-To check a page, read its motivating problem, the first paragraph of each section, and its closing answer in order, and skip everything else. Those parts alone should read as one argument. A section whose opening paragraph does not follow from the text before it is out of order, or answers a question that no earlier text raised.
+To check a page, read only these parts of it, in order:
+
+- its motivating problem;
+- the first and last paragraphs of each section;
+- its closing answer.
+
+Those parts alone should read as one argument. A section whose opening paragraph does not follow from the text before it is out of order, or answers a question that no earlier text raised.
 
 > **NOTE:**
 >
@@ -136,7 +142,7 @@ To check a page, read its motivating problem, the first paragraph of each sectio
 >
 > > ❌ A page on loop invariants opens with its first section, which defines a precondition and a postcondition.
 >
-> > ✅ A page on loop invariants opens with an exercise. It recounts how [Zune 30](https://en.wikipedia.org/wiki/Zune#First_generation) music players froze on December 31, 2008, when a clock driver mishandled the last day of a leap year. It shows the loop that converts a day count to a year, and asks what the loop does on day 366 of a leap year. The solution traces the loop and finds that it never stops, although it gives the right year on every other day. The page then asks what a proof that a loop stops, and stops with the right answer, would need.
+> > ✅ A page on loop invariants opens with an exercise. It recounts how [Zune 30](https://en.wikipedia.org/wiki/Zune#First_generation) music players froze on December 31, 2008, when a clock driver mishandled the last day of a leap year. It shows the loop that converts a day count to a year, and asks what the loop does on day 366 of a leap year. The solution traces the loop on that day and finds that each pass leaves its variables unchanged, so the loop never stops, although it gives the right year on every other day. The page then asks what a proof would need to show that a loop stops, and that it stops with the right answer.
 >
 > In the ❌ version, the reader meets two definitions before learning why a loop needs a proof at all. In the ✅ version, a loop that is right on almost every date froze real devices, so the reader wants the tools that the sections then define. The [loop invariants chapter of mcs](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) opens this way.
 
@@ -144,7 +150,7 @@ To check a page, read its motivating problem, the first paragraph of each sectio
 >
 > **Example 3 (Ending a section with the question that the next one answers)**  
 >
-> A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the Western Collaborative Group Study.
+> A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the [Western Collaborative Group Study](https://morrison-lab.github.io/lds/chapters/classification-problems.html#dat-wcgs).
 >
 > > ❌ The first section ends with the [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient of behavior pattern. The next section opens: “The ratio of the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) of two groups is their odds ratio.”
 >
