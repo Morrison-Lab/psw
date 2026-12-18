@@ -105,13 +105,22 @@ callouts (config + color palette live in `_quarto-website.yml`).
 - **New chapters**: add the page under `chapters/`, link it under its group in the sidebar in
   `_quarto-website.yml`, and add it to the same group in the "How the book is organized" list in
   `chapters/intro.qmd`.
-- **Spell check**: add words to `inst/WORDLIST` rather than disabling the
-  check (`.github/workflows/check-spelling.yaml`).
-  The spell check does not know acronyms or tool names.
-  Before the first push of a prose change, grep the diff for new capitalized acronyms and tool names,
-  and add each one to `inst/WORDLIST`, sorted case-insensitively
-  (psw#209 and psw#210 each cost a review round, 2026-10-16).
+- **Spell check**: two checks read psw's prose, each on its own files. <!-- removed-content-ok: the old spell-check bullet is reworded into the two sub-bullets below, with the WORDLIST steps kept under Root pages -->
+  Fix the cause or extend the check's word list rather than disabling either check.
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
+  - **Root pages**: Spellcheck (`.github/workflows/check-spelling.yaml`) runs `spelling::spell_check_package()`,
+    which reads `DESCRIPTION` and the Markdown and Quarto files at the repository root, such as `index.qmd`, and never `chapters/`
+    (measured with a planted misspelling in each, psw#856).
+    It does not know acronyms or tool names.
+    Grep the diff of a change to those files for new capitalized acronyms and tool names before its first push.
+    Add each one to `inst/WORDLIST` in case-insensitive order
+    (psw#209 and psw#210 each cost a review round, 2026-10-16).
+  - **Chapters and every other page**: `check-typos.yml` runs crate-ci/typos on the `.qmd` and `.md` lines a PR adds.
+    It flags only known misspellings, so a new acronym or tool name in a chapter needs no entry in either list.
+    Only when it misreads a word psw uses on purpose, such as the `thm` cross-reference prefix,
+    add that word to `_typos.toml` with a comment saying why.
+    Run it before the first push from a gha checkout beside this one:
+    `TYPOS_BIN_DIR=<dir holding the typos binary> TYPOS_GLOBS='*.qmd *.md' TYPOS_BASE_REF=origin/main TYPOS_FAIL=true python3 ../gha/check-typos/check-typos.py`.
 - **Title references**: gha's `check-title-references` fails link text that is a heading's title with nothing beside it.
   Name the content type and link only the title, as in `the [Label every inline symbol](notation.qmd#label-every-inline-symbol) section` (psw#660).
   A bare section title as link text cost psw#749 a push (2026-12-03).

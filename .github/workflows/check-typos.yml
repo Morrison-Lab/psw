@@ -1,0 +1,24 @@
+# Checks the prose a PR adds to the chapters and other pages for typos (psw#856).
+# Spellcheck (check-spelling.yaml) runs spelling::spell_check_package(),
+# which reads only DESCRIPTION, man/, vignettes/, and root Markdown files,
+# so it never sees chapters/.
+# This check runs crate-ci/typos, which flags known misspellings rather than
+# unknown words, so math macros and jargon need no wordlist.
+# A word typos misreads goes in _typos.toml.
+# Diff-scoped: only lines a PR adds are checked. A manual run scans the whole tree.
+# No push trigger: a push run has no base to diff against and would check nothing.
+name: Check typos
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-typos.yml@v3
+    with:
+      globs: '*.qmd *.md'
+      paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**'
+      base-ref: ${{ github.event_name == 'workflow_dispatch' && 'all' || '' }}
