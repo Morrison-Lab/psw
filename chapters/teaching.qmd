@@ -1500,12 +1500,24 @@ a definition, a distinct step or a named result can be short.
   while the speaker talks about the upper half.
   Scrolling is a fallback for a slide that the speaker could not shorten,
   not a way to fit more on it.
+  Fit a long slide in this order (Ezra, 2026-12-19):
+  shrink its figure,
+  then trim its prose or move some into a speaker-notes remark,
+  and only then add one slide break.
+  A slide may stay longer than one screen
+  when a split would break a unit the audience follows together,
+  such as a proof,
+  and shrinking would make a figure or formula unreadable.
   - **Writer:** after adding content to a page, look at each of its slides in the rendered deck.
     Where one runs past the bottom of the screen,
+    shrink or trim it first.
+    If it still does not fit,
     put a `{{</* slidebreak */>}}` between two of its blocks,
     or split a long box into two boxes or into a short box plus a speaker-notes remark.
+    Where neither makes sense, leave the slide long and say why in the pull request's description.
   - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed,
-    and name the block after which to break it.
+    and name what to shrink or trim, or the block after which to break it.
+    Accept a long slide whose pull request's description says why it cannot be split or shrunk.
   As of 2026-12-16, gha's `check-slide-overflow` check,
   proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478),
   is to measure each slide of the rendered decks in a headless browser
