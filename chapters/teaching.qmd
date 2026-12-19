@@ -1492,20 +1492,28 @@ a definition, a distinct step or a named result can be short.
 - Add structure only where content has a shape.
   Do not put a heading over a single item,
   or over the same topic as the heading just before it.
-- Fit each slide on one screen,
+- Aim to fit each slide on one screen,
   even when the deck sets `scrollable: true`
-  (Ezra, 2026-12-15).
+  (Ezra, 2026-12-15),
+  but do not force it (Ezra, 2026-12-19).
+  <!-- removed-content-ok: the old "scrolling is a fallback" sentence and the fixed slide-break writer step were withdrawn by Ezra on 2026-12-19 at 13:01 PST -->
   The audience sees one screen at a time,
   and a slide that scrolls hides its lower half
   while the speaker talks about the upper half.
-  Scrolling is a fallback for a slide that the speaker could not shorten,
-  not a way to fit more on it.
+  Change a long slide only where the change makes the slide better in its own right:
+  a slide break at a natural seam between two blocks,
+  a figure that reads as well at a smaller size,
+  or a long paragraph that belongs in a speaker-notes remark.
+  None of these comes first.
+  Do not shrink a figure, cut prose, or add several slide breaks only to make a slide fit.
+  A slide that scrolls is better than a slide whose content got worse.
   - **Writer:** after adding content to a page, look at each of its slides in the rendered deck.
     Where one runs past the bottom of the screen,
-    put a `{{</* slidebreak */>}}` between two of its blocks,
-    or split a long box into two boxes or into a short box plus a speaker-notes remark.
-  - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed,
-    and name the block after which to break it.
+    make a change of the kind above if one suits the content.
+    Otherwise leave the slide long and say why in the pull request's description.
+  - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed
+    only when you can name a change of the kind above that keeps its content whole.
+    Accept a long slide whose pull request's description says why it stays long.
   As of 2026-12-16, gha's `check-slide-overflow` check,
   proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478),
   is to measure each slide of the rendered decks in a headless browser
