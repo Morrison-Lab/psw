@@ -1496,6 +1496,7 @@ a definition, a distinct step or a named result can be short.
   even when the deck sets `scrollable: true`
   (Ezra, 2026-12-15),
   but do not force it (Ezra, 2026-12-19).
+  <!-- removed-content-ok: the old "scrolling is a fallback" sentence and the fixed slide-break writer step were withdrawn by Ezra on 2026-12-19 at 13:01 PST -->
   The audience sees one screen at a time,
   and a slide that scrolls hides its lower half
   while the speaker talks about the upper half.
