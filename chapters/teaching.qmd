@@ -1511,8 +1511,10 @@ a definition, a distinct step or a named result can be short.
   or a figure that is unreadable any smaller.
   - **Writer:** after adding content to a page, look at each of its slides in the rendered deck.
     Where one runs past the bottom of the screen,
-    shrink or trim it first,
-    and put a `{{</* slidebreak */>}}` between two of its blocks only if it still does not fit.
+    shrink or trim it first.
+    If it still does not fit,
+    put a `{{</* slidebreak */>}}` between two of its blocks,
+    or split a long box into two boxes or into a short box plus a speaker-notes remark.
     Where neither makes sense, leave the slide long and say why in the pull request.
   - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed,
     and name what to shrink or trim, or the block after which to break it.
