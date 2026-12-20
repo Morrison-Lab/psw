@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-19 19:37:11 (PST)
+Last modified: 2026-12-19 19:59:12 (PST)
 
 > **NOTE:**
 >
@@ -105,6 +105,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Link the words that name a theorem, method, or dataset](../chapters/citations-evidence.llms.md#link-the-words) to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.
 - [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
+- [Order each list of resources from introductory to advanced](../chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty).
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.
 - [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
