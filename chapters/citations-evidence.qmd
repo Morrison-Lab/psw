@@ -480,6 +480,8 @@ so writers and reviewers check the order by reading each item.
 
 # Ordering a Further reading list on additive models
 
+<!-- no-figure: the example is the order of a list of books, which has no data, model or results to plot -->
+
 > ❌ Further reading:
 > the original monograph on additive models,
 > a book-length treatment with R code,
