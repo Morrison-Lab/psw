@@ -471,7 +471,7 @@ A reader often stops partway down such a list,
 so the first item should be the one that most readers can use next.
 Judge each item's level by the background it assumes.
 Neither an item's fame nor its publication date sets its place.
-No script can rank items by difficulty,
+No script can tell which of two books is harder,
 so writers and reviewers check the order by reading each item.
 
 ::: {#exm-order-reference-list}
