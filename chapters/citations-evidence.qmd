@@ -462,6 +462,41 @@ each linked to its catalog page
 (Ezra, 2026-12-04, on mds#967).
 A student who wants more of a topic then sees where to take it next.
 
+[]{#order-reference-lists-by-difficulty}
+Order each list of resources from the most introductory item to the most advanced
+(Ezra, 2026-12-19, psw#860).
+The rule covers every Further reading section.
+It also covers every other list of books, videos, courses, or similar resources.
+A reader often stops partway down such a list,
+so the first item should be the one that most readers can use next.
+Judge each item's level by the background it assumes.
+Neither an item's fame nor its publication date sets its place.
+No script can tell which of two books is harder,
+so writers and reviewers check the order by reading each item.
+
+::: {#exm-order-reference-list}
+
+# Ordering a Further reading list on additive models
+
+<!-- no-figure: the example is the order of a list of books, which has no data, model or results to plot -->
+
+> ❌ Further reading:
+> the original monograph on additive models,
+> a book-length treatment with R code,
+> an introductory textbook chapter,
+> a graduate textbook chapter.
+>
+> ✅ Further reading:
+> an introductory textbook chapter,
+> a graduate textbook chapter,
+> a book-length treatment with R code,
+> the original monograph on additive models.
+
+The corrected list begins with the chapter most readers of the notes can follow
+and ends with the research monograph.
+
+:::
+
 []{#link-out-of-scope-phrases}
 A phrase whose topic none of your own notes covers still gets a link.
 "There is no page of ours to link to" is not a reason to leave it out.
