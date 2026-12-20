@@ -42,6 +42,9 @@ Follow its link for the reasons and the exceptions.
 - [Among equivalent definitions, define a concept by the one its name means](defining-terms.qmd#choose-the-definition-the-name-means),
   judged by the name's plain-language meaning and etymology,
   and state the others as results.
+- [Give every equation in a definition a left-hand side](defining-terms.qmd#definition-equations-have-a-left-hand-side):
+  the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$,
+  never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
