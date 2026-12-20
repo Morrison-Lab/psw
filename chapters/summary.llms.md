@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-19 13:28:44 (PST)
+Last modified: 2026-12-19 17:53:44 (PST)
 
 > **NOTE:**
 >
@@ -27,6 +27,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put a definition restated in local notation in a recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
+
+- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
