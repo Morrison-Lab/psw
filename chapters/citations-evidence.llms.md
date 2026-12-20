@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-19 17:53:44 (PST)
+Last modified: 2026-12-19 20:30:36 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -289,6 +289,18 @@ Leave a link out only for a reason such as one of the following:
 
 In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.
 
+Order each list of resources from the most introductory item to the most advanced (Ezra, 2026-12-19, psw#860). The rule covers every Further reading section. It also covers every other list of books, videos, courses, or similar resources. A reader often stops partway down such a list, so the first item should be the one that most readers can use next. Judge each item’s level by the background it assumes. Neither an item’s fame nor its publication date sets its place. No script can tell which of two books is harder, so writers and reviewers check the order by reading each item.
+
+> **NOTE:**
+>
+> **Example 8 (Ordering a Further reading list on additive models)**  
+>
+> > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
+> >
+> > ✅ Further reading: an introductory textbook chapter, a graduate textbook chapter, a book-length treatment with R code, the original monograph on additive models.
+>
+> The corrected list begins with the chapter most readers of the notes can follow and ends with the research monograph.
+
 A phrase whose topic none of your own notes covers still gets a link. “There is no page of ours to link to” is not a reason to leave it out. Choose one of two targets for it (Ezra, 2026-12-09):
 
 - an external reference, when the topic lies outside what your notes teach: the official documentation for a phrase that names a specific API, command, or language feature, such as Java’s [`Arrays.binarySearch`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html#binarySearch(int%5B%5D,int)), the [`du` command](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html), or a [Python keyword](https://docs.python.org/3/reference/lexical_analysis.html#keywords), and the [Wikipedia](https://www.wikipedia.org/) article for a general concept;
@@ -298,7 +310,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 8 (Linking a term that no notes site covers)**  
+> **Example 9 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -319,7 +331,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 9 (Citing a definition’s Wikipedia article)**  
+> **Example 10 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -335,7 +347,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 10 (Linking a named theorem to its Wikipedia article)**  
+> **Example 11 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -345,7 +357,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 11 (Linking the claim instead of pointing to it)**  
+> **Example 12 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -357,7 +369,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 12 (Crediting one section of another course’s syllabus)**  
+> **Example 13 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -375,7 +387,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 13 (Citing the figure that a layout follows)**  
+> **Example 14 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -389,7 +401,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 14 (Placing a citation after a definition)**  
+> **Example 15 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -403,7 +415,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 15 (Citing one source once in a definition)**  
+> **Example 16 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
 > >
@@ -485,7 +497,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 16 (Crediting Chebyshev’s inequality)**  
+> **Example 17 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -571,7 +583,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 17 (Naming the author who uses a word)**  
+> **Example 18 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -596,7 +608,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 18 (Dating a claim about a package)**  
+> **Example 19 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
