@@ -465,14 +465,12 @@ A student who wants more of a topic then sees where to take it next.
 []{#order-reference-lists-by-difficulty}
 Order each list of resources from the most introductory item to the most advanced
 (Ezra, 2026-12-19, psw#860).
-The rule covers a Further reading section
-and every similar list of things to read, watch or take,
-such as a list of videos, courses or other resources.
+The rule covers every Further reading section.
+It also covers every other list of books, videos, courses, or similar resources.
 A reader often stops partway down such a list,
 so the first item should be the one that most readers can use next.
-Rank by what each item asks of the reader,
-such as the mathematics it assumes and how much of the method it covers,
-not by its fame or its date.
+Judge each item's level by the background it assumes.
+Neither an item's fame nor its publication date sets its place.
 No script can rank items by difficulty,
 so writers and reviewers check the order by reading each item.
 
