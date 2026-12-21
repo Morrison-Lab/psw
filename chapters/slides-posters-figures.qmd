@@ -195,6 +195,24 @@ Before you share a figure:
   This matters most with more than 3 or 4 groups,
   because even a colorblind-friendly palette then has pairs of colors that are close together.
 - Define colors, shapes, and line types in a legend.
+  []{#key-every-encoding}
+  The rule holds for every figure, diagrams included:
+  when a flowchart or topic map draws dashed and solid arrows,
+  colors its boxes, or sets some boxes in bold,
+  say what each style means on the figure or in its caption.
+  A key on another page does not count,
+  because a reader who finds the figure by itself never sees it.
+  When code writes the figure, write the key from the same data,
+  so a new style cannot appear without its meaning.
+
+  - **Writer**: list each style the figure uses (line type, color, weight, and shape).
+    Then check that the legend or caption names each one.
+  - **Reviewer**: read only the rendered figure and its caption.
+    Report each style you cannot decode from those two.
+
+  [gha#2568](https://github.com/Morrison-Lab/gha/issues/2568) proposes a
+  [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check
+  that flags a Mermaid diagram that draws a styled encoding with no key beside it.
 - Put the plot's legend (the key to colors, shapes and line types) at the bottom of the plot, unless you have a reason to put it elsewhere.
   A bottom legend leaves the full plot width for the data and gives every figure the same layout.
 - In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/),
