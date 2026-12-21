@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-21 02:33:58 (PST)
+Last modified: 2026-12-21 02:58:53 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -66,19 +66,38 @@ Lead with a well-labeled figure or table instead of a long paragraph that descri
 A clear figure lets a reader check a result without help from the text. Before you share a figure:
 
 - Label the x-axis and y-axis clearly. Name each quantity in plain words, and add its symbol only as an option: “Probability, $\prob$” and “Log-odds, $\logodds$”, not “$\prob$” or “$\logodds$” alone, and not “f(x)” or “x1”. A reader should not have to look up a symbol to know what an axis shows. Wrap a long y-axis title onto two lines so that it stays horizontal and readable, rather than rotating it or shortening it to a symbol.
+
 - Use panel labels when a figure has several subplots.
+
 - Include enough tick marks and tick labels.
+
 - Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 50, 100, 150 and 200, not 0 to 1. Report numbers such as an error in the response’s units too.
+
 - Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation. A logarithmic axis is fine. Only the label format matters, so write 1, 10, 100 and 1,000, not 1e+00 through 1e+03. When the numbers are huge or tiny, rescale the units and say so in the axis title, such as “dollars (millions)”.
+
 - Use a pseudo-log axis when the data include zero or negative values that a logarithmic axis cannot show. A pseudo-log axis is [linear](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-linear-function) near zero and logarithmic far from zero, so every real number has a position. The `transform_pseudo_log()` [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the R package [scales](https://scales.r-lib.org/reference/transform_log.html) maps a value $x$ to $\operatorname{asinh}\paren{x / (2 \sigma)}$ divided by the natural logarithm of its `base`, and the argument $\sigma$ (`sigma`) sets the width of the linear part around zero. Pass it to a ggplot2 scale, as in `scale_y_continuous(transform = scales::transform_pseudo_log(sigma = 0.1))`. Say in the axis title or the caption that the axis is pseudo-log.
+
 - Use font sizes that are easy to read without dominating the plot.
+
 - Use colorblind-friendly palettes (see [ColorBrewer](http://colorbrewer2.org/) or [iwanthue](https://medialab.github.io/iwanthue/)). Pair color with shape or line type, so that color is never the only way to tell groups apart. This matters most with more than 3 or 4 groups, because even a colorblind-friendly palette then has pairs of colors that are close together.
-- Define colors, shapes, and line types in a legend. The rule holds for every figure, diagrams included: when a flowchart or topic map draws dashed and solid arrows, colors its boxes, or sets some boxes in bold, say what each style means on the figure or in its caption. A key on another page does not count, because a reader who lands on the figure never sees it. When code writes the figure, write the key from the same data, so a new style cannot appear without its meaning. A writer lists each style the figure uses (line type, color, weight, and shape) and checks that the legend or caption names each one. A reviewer reads only the rendered figure and its caption, and reports each style they cannot decode from those two. The [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check proposed in [gha#2568](https://github.com/Morrison-Lab/gha/issues/2568) is to flag a Mermaid diagram that draws a styled encoding with no key beside it.
+
+- Define colors, shapes, and line types in a legend. The rule holds for every figure, diagrams included: when a flowchart or topic map draws dashed and solid arrows, colors its boxes, or sets some boxes in bold, say what each style means on the figure or in its caption. A key on another page does not count, because a reader who finds the figure by itself never sees it. When code writes the figure, write the key from the same data, so a new style cannot appear without its meaning.
+
+  - **Writer**: list each style the figure uses (line type, color, weight, and shape). Then check that the legend or caption names each one.
+  - **Reviewer**: read only the rendered figure and its caption. Report each style you cannot decode from those two.
+
+  [gha#2568](https://github.com/Morrison-Lab/gha/issues/2568) proposes a [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check that flags a Mermaid diagram that draws a styled encoding with no key beside it.
+
 - Put the plot’s legend (the key to colors, shapes and line types) at the bottom of the plot, unless you have a reason to put it elsewhere. A bottom legend leaves the full plot width for the data and gives every figure the same layout.
+
 - In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/), and the interactive version with plotly as described in [Section 4](#sec-scientific-figures). [Present R results with modern packages](../chapters/teaching.llms.md#present-r-results-with-modern-packages) gives the reasons.
+
 - Draw a tree (a parse tree, decision tree, dendrogram, or any other hierarchy) as a diagram figure, not only as nested bullets. A nested list hides how the branches relate and makes a reader count indentation to find a node’s parent. Keep the list too when it adds information the diagram lacks. Draw the diagram from the tree’s data and fill leaves and internal nodes differently, with the legend at the bottom. Wrap the diagram in a `#fig-` div with a caption, and set alt text that reads out the structure with `fig-alt`. The [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check `check-tree-lists` flags a pull request that adds a definition, example, or other labeled div that mentions a tree, holds a list nested three or more levels deep, and has no figure; a `<!-- no-tree-figure: reason -->` comment inside the div exempts it.
+
 - Minimize abbreviations in labels and legends.
+
 - Use transparency to show overlapping data.
+
 - Show measures of precision, such as 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s.
 
 For more:
