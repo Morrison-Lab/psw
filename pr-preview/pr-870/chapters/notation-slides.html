@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 14:29:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 14:45:03 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -674,20 +674,21 @@
 <p>The ❌ version leaves the reader to work out that <span class="math inline">\(\predvar\)</span> is a number you choose and <span class="math inline">\(\Outvar\)</span> is random. The ✅ version names the input as a value and the output as a variable, which is what the symbols say.</p>
 </div>
 <p>Some fields reserve capital letters for matrices, or use the same letter for a random variable and its value. In that case, say so where you introduce the symbols. Add a word that tells the reader which meaning applies, such as “the random variable <span class="math inline">\(Y_i\)</span>” or “the observed value <span class="math inline">\(y_i\)</span>”.</p>
-<p><span id="say-where-the-randomness-comes-from"></span> Say where the randomness comes from. Do not call a dataset or a training set “random” on its own. The word leaves open what is random: the selection of the observations, or the process that produced their values. Say that the data were “randomly sampled from” a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> or a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process">data-generating process</a>, and link each of them to its definition. For a sample drawn from a population, link <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample">random sample</a> too.</p>
+<p><span id="say-where-the-randomness-comes-from"></span> Say where the randomness comes from. Do not call a dataset or a training set “random” on its own. The word leaves open what is random: the selection of the observations, or the process that produced their values. Say that the data were “<a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample">randomly sampled</a>” from a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> or a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process">data-generating process</a>, and link each of them to its definition.</p>
 <div id="exm-source-of-randomness" class="theorem example">
 <p><span class="theorem-title"><strong>Example 16 (Naming the source of the randomness)</strong></span> &nbsp;</p>
 <!-- no-figure: a pair of rewordings with nothing to plot -->
 <blockquote>
 <p>❌ The model is fit to a random training set.</p>
-<p>✅ The model is fit to a training set randomly sampled from a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a>.</p>
+<p>✅ The model is fit to a training set <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample">randomly sampled</a> from a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a>.</p>
 </blockquote>
 <blockquote>
-<p>❌ The simulated outcomes are random.</p>
-<p>✅ The simulated outcomes are randomly sampled from a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process">data-generating process</a>.</p>
+<p>❌ The simulated dataset is random.</p>
+<p>✅ The simulated dataset is randomly sampled from a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process">data-generating process</a>.</p>
 </blockquote>
 <p>The ❌ versions do not say what varies from one dataset to the next. The ✅ versions name the source of that variation.</p>
 </div>
+<!-- check-page-figures: allow: the examples are paired rewordings that a figure cannot show -->
 <h3 data-number="2.4" id="matching-names-and-notation"><span class="header-section-number">2.4</span> Matching names and notation</h3>
 </section>
 <section class="slide level2">
@@ -1358,6 +1359,7 @@ f(x) - f(2)
 </blockquote>
 <p>The ✅ version writes the precision as a number with the random variable as a subscript, and writes the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> with its parenthesized argument.</p>
 </div>
+<!-- check-page-figures: allow: the page is about notation, and its examples are paired rewordings that a figure cannot show -->
 
 
 <script>

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:29:55 (PST)
+Last modified: 2026-12-22 14:45:03 (PST)
 
 > **NOTE:**
 >
@@ -64,7 +64,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 
-- [Say where the randomness comes from](../chapters/notation.llms.md#say-where-the-randomness-comes-from): write “randomly sampled from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)” or “from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)”, not a bare “random” dataset.
+- [Say where the randomness comes from](../chapters/notation.llms.md#say-where-the-randomness-comes-from): write “[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)” or “from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)”, not a bare “random” dataset.
 
 - [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function). A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
 

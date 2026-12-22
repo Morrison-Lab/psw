@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:29:55 (PST)
+Last modified: 2026-12-22 14:45:03 (PST)
 
 > **NOTE:**
 >
@@ -426,7 +426,7 @@ Name the kind of object in the words, too, not only in the symbol. Call a random
 
 Some fields reserve capital letters for matrices, or use the same letter for a random variable and its value. In that case, say so where you introduce the symbols. Add a word that tells the reader which meaning applies, such as “the random variable $Y_i$” or “the observed value $y_i$”.
 
-Say where the randomness comes from. Do not call a dataset or a training set “random” on its own. The word leaves open what is random: the selection of the observations, or the process that produced their values. Say that the data were “randomly sampled from” a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population) or a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process), and link each of them to its definition. For a sample drawn from a population, link [random sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) too.
+Say where the randomness comes from. Do not call a dataset or a training set “random” on its own. The word leaves open what is random: the selection of the observations, or the process that produced their values. Say that the data were “[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample)” from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population) or a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process), and link each of them to its definition.
 
 > **NOTE:**
 >
@@ -434,11 +434,11 @@ Say where the randomness comes from. Do not call a dataset or a training set “
 >
 > > ❌ The model is fit to a random training set.
 > >
-> > ✅ The model is fit to a training set randomly sampled from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population).
+> > ✅ The model is fit to a training set [randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population).
 >
-> > ❌ The simulated outcomes are random.
+> > ❌ The simulated dataset is random.
 > >
-> > ✅ The simulated outcomes are randomly sampled from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process).
+> > ✅ The simulated dataset is randomly sampled from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process).
 >
 > The ❌ versions do not say what varies from one dataset to the next. The ✅ versions name the source of that variation.
 
