@@ -86,3 +86,34 @@ or use the same letter for a random variable and its value.
 In that case, say so where you introduce the symbols.
 Add a word that tells the reader which meaning applies,
 such as "the random variable $Y_i$" or "the observed value $y_i$".
+
+[]{#say-where-the-randomness-comes-from}
+Say where the randomness comes from.
+Do not call a dataset or a training set "random" on its own.
+The word leaves open what is random:
+the selection of the observations,
+or the process that produced their values.
+Say that the data were "randomly sampled from" a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)
+or a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process),
+and link each term to its definition.
+For a sample drawn from a population, link [random sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) too.
+
+::: {#exm-source-of-randomness}
+
+### Naming the source of the randomness
+
+<!-- no-figure: a pair of rewordings with nothing to plot -->
+
+> ❌ The model is fit to a random training set.
+>
+> ✅ The model is fit to a training set randomly sampled from a population.
+
+> ❌ The simulated outcomes are random.
+>
+> ✅ The simulated outcomes are randomly sampled from a data-generating process.
+
+The ❌ versions do not say what varies from one dataset to the next.
+The ✅ versions name the source,
+so a reader can tell which distribution the random variables describe.
+
+:::

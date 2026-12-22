@@ -87,6 +87,9 @@ Follow its link for the reasons and the exceptions.
 - [Distinguish a random variable from its value](notation.qmd#random-variables-and-their-values):
   $Y_i$ before the data, $y_i$ after,
   and call each a "variable" or a "value" in the words too.
+- [Say where the randomness comes from](notation.qmd#say-where-the-randomness-comes-from):
+  write "randomly sampled from a population" or "from a data-generating process",
+  linked to their definitions, not a bare "random" dataset.
 - [Write each parameter with a Greek letter](notation.qmd#writing-parameters-with-greek-letters),
   such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)'s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), <!-- no-figure: a checklist entry, and the lads hyperplane example draws one -->
   and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function).
