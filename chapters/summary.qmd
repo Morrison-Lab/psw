@@ -139,6 +139,13 @@ Follow its link for the reasons and the exceptions.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
+- When a sentence says that the notes already did something,
+  [link the words that name the work](citations-evidence.qmd#link-claims-about-earlier-work)
+  to the place that did it,
+  and read that place to confirm it.
+  If no place did it,
+  the claim is false,
+  so state the fact or the assumption directly.
 - [Link the words that name a theorem, method, or dataset](citations-evidence.qmd#link-the-words)
   to its source's page, not a trailing citation.
   A name that a definition defines takes a citation instead.
