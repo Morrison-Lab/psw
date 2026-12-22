@@ -13,6 +13,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the page is about word choice, and no figure shows it -->
+
 Concise writing conveys ideas efficiently,
 using only the words necessary to communicate meaning clearly.
 Every word should serve a purpose.
@@ -38,7 +40,7 @@ do so.
   - "make a decision" → "decide"
   - "give consideration to" → "consider"
   - "is able to" → "can"
-  - "the standardization of feature $i$" → "standardizing feature $i$"
+  - "the standardization of each feature" → "standardizing each feature"
     (see the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section)
 
 Remember: concise writing is not about making every sentence as short as possible,

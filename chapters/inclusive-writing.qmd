@@ -326,10 +326,10 @@ says the same without adding words.
 Keep the noun in these cases:
 
 - The noun names a quantity, object, or result <!-- check-term-links: allow: ordinary use of the word --> rather than an action,
-  as in "the variance of $X$", "the probability of default", or "the moments of a distribution". <!-- check-term-links: allow: example nouns, not uses of the terms -->
+  as in "the variance of the outcome", "the probability of default", or "the moments of a distribution". <!-- check-term-links: allow: example nouns, not uses of the terms -->
 - The sentence is a definition that begins with the term. <!-- check-term-links: allow: ordinary use of the word -->
   Keep the term as a noun and rewrite the rest, <!-- check-term-links: allow: ordinary use of the word -->
-  as in "Standardization of feature $i$ means replacing each value $x_i$ with ...".
+  as in "Standardization of a feature means replacing each of its values with ...".
 - Later text refers back to the noun ("this decomposition"),
   or the verb would need a tense or agent that a gerund cannot carry,
   as in "the convergence of the algorithm".
