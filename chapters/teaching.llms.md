@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 15:31:07 (PST)
+Last modified: 2026-12-22 15:39:39 (PST)
 
 > **NOTE:**
 >
@@ -468,7 +468,7 @@ Connecting an abstract idea to a concrete case, and pairing words with a figure,
 
 - Writers: before finishing a page or section, list the objects it defines or computes, and draw each one that has a standard picture.
 
-- Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits. The checks in this section each read one div or one claim, so none of them reports a page that has no figure at all, and only a human reviewer reads that comment at the page level ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
+- Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits. The other checks in this section each read one div or one claim. gha’s [`check-page-figures`](https://github.com/Morrison-Lab/gha/issues/2477) reports a page that holds three or more definition and example divs and no figure. A page that has no figure and fewer divs than that gets no report, so a human reviewer reads its `<!-- no-figure: reason -->` comment. A page that the check reports takes `<!-- check-page-figures: allow: reason -->` instead.
 
 - Prerequisite notes follow the same rule as course lectures. A prerequisite page that is only definitions and algebra needs an applied example and a figure.
 
@@ -677,6 +677,8 @@ This rule applies to every executed code chunk in teaching materials, in every c
 
 This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.
 
+## 25.1 Show a result from each visible chunk
+
 A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:
 
 - **Loaded data**: show its first rows, such as `hers |> head()`, which stays short whether the object is a tibble or a data frame.
@@ -685,7 +687,7 @@ A code chunk that readers can see should produce a visible result: a figure, a t
 - **Set-up code**: show what it set up, such as a summary of the variables or settings that it created.
 - **A result that the next chunk displays**: merge the two chunks, rather than printing the result twice.
 
-A chunk hidden with `#| include: false` is exempt, because the reader never sees its code.
+A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is exempt, because the reader never sees its code.
 
 > **NOTE:**
 >
@@ -708,6 +710,41 @@ A chunk hidden with `#| include: false` is exempt, because the reader never sees
 >
 > The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.
 
+## 25.2 Hide a chunk that checks the page
+
+A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with `#| include: false`. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones you wrote in reader facing content?”).
+
+Hide a chunk when its only job is one of these:
+
+- **Check the page’s own claims**: a `stopifnot()` call or an `assert` statement that fails the build unless a number quoted in the prose matches the number the code computes, such as an `identical()` or `all.equal()` comparison, or a tolerance for floating-point values.
+- **Check that two versions agree**: a check that fails the build unless the Python tab matches the R tab.
+- **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
+
+Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.
+
+> **NOTE:**
+>
+> **Example 18 (Hiding a check of the page’s own claim)**  
+>
+> > ❌
+> >
+> > ``` r
+> > # check that the prose quotes the right mean
+> > stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
+> > ```
+> >
+> > ✅
+> >
+> > ``` r
+> > #| include: false
+> > # check that the prose quotes the right mean
+> > stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
+> > ```
+>
+> The first chunk shows the reader an assertion that guards the page against its own numbers. The second still stops the build when the quoted mean drifts, and the reader sees only the analysis.
+
+When the chunk that computes the values is already hidden, merge the check into it.
+
 # 26 Show output without warnings or messages
 
 This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.
@@ -722,7 +759,7 @@ Rendered code shows its output and nothing else. A reader should never see a lin
 
 > **NOTE:**
 >
-> **Example 18 (Removing the message under a fitted line)**  
+> **Example 19 (Removing the message under a fitted line)**  
 >
 > > ❌
 > >
@@ -814,7 +851,7 @@ This rule applies to all teaching materials that name commands, in every course 
 
 > **NOTE:**
 >
-> **Example 19 (Moving an install command out of a sentence)**  
+> **Example 20 (Moving an install command out of a sentence)**  
 >
 > > ❌ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`: `install.packages(c("readr", "dplyr", "ggplot2", "purrr"))`.
 > >
@@ -916,7 +953,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 20 (Splitting a merged row)**  
+> **Example 21 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -938,7 +975,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 21 (Reordering a gradient descent table)**  
+> **Example 22 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -982,7 +1019,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 22 (Refuting a misreading of the p-value)**  
+> **Example 23 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -1011,7 +1048,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 
 > **NOTE:**
 >
-> **Example 23 (A rubric as a checklist)**  
+> **Example 24 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >

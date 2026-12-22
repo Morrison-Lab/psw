@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 15:31:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 15:39:39 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -355,6 +355,7 @@
 </div>
 </div>
 </div>
+<!-- check-page-figures: allow: the examples are paired text rules about writing, with no data or model to plot -->
 <p>Lecture notes, slides, and problem sets teach rather than report. The general rules for scientific writing in the other chapters still apply. This chapter adds the rules that apply to teaching materials in particular.</p>
 </section>
 <section id="teaching-writing-and-writing-for-peers" class="slide level2" data-number="1">
@@ -866,7 +867,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Generate the figure from code, such as R, Graphviz, or Mermaid, so that it changes when the example changes.</p></li>
 <li><p>Writers: before finishing a page or section, list the objects it defines or computes, and draw each one that has a standard picture.</p></li>
-<li><p>Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a <code>&lt;!-- no-figure: reason --&gt;</code> comment that says why no figure fits. The checks in this section each read one div or one claim, so none of them reports a page that has no figure at all, and only a human reviewer reads that comment at the page level (<a href="https://github.com/Morrison-Lab/gha/issues/2477">gha#2477</a> proposes a check for it).</p></li>
+<li><p>Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a <code>&lt;!-- no-figure: reason --&gt;</code> comment that says why no figure fits. The other checks in this section each read one div or one claim. <!-- removed-content-ok: reworded because check-page-figures now reports pages with no figure --> gha’s <a href="https://github.com/Morrison-Lab/gha/issues/2477"><code>check-page-figures</code></a> reports a page that holds three or more definition and example divs and no figure. A page that has no figure and fewer divs than that gets no report, so a human reviewer reads its <code>&lt;!-- no-figure: reason --&gt;</code> comment. A page that the check reports takes <code>&lt;!-- check-page-figures: allow: reason --&gt;</code> instead.</p></li>
 <li><p>Prerequisite notes follow the same rule as course lectures. A prerequisite page that is only definitions and algebra needs an applied example and a figure.</p></li>
 <li><p>Place each figure directly after the sentence that first refers to it. Do not refer to a figure, table, or result that appears later in the document, because the reader encounters the reference before the thing it points to. This rule is for teaching materials, which are reading copies. A journal submission may collect its figures at the end, as <a href="../chapters/paper-organization.html#figures-and-tables">Figures and tables</a> describes.</p></li>
 <li><p>Make each figure follow the accessibility rules below.</p></li>
@@ -1093,6 +1094,10 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <section class="slide level2">
 
 <p>This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.</p>
+<h3 data-number="25.1" id="show-a-result-from-each-visible-chunk"><span class="header-section-number">25.1</span> Show a result from each visible chunk</h3>
+</section>
+<section class="slide level2">
+
 <p>A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:</p>
 <ul>
 <li><strong>Loaded data</strong>: show its first rows, such as <code>hers |&gt; head()</code>, which stays short whether the object is a tibble or a data frame.</li>
@@ -1101,7 +1106,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Set-up code</strong>: show what it set up, such as a summary of the variables or settings that it created.</li>
 <li><strong>A result that the next chunk displays</strong>: merge the two chunks, rather than printing the result twice.</li>
 </ul>
-<p>A chunk hidden with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
+<p>A chunk <a href="#/hide-a-chunk-that-checks-the-page">hidden</a> with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
 <div id="exm-visible-chunk-result" class="theorem example">
 <p><span class="theorem-title"><strong>Example 17 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
 <blockquote>
@@ -1115,6 +1120,34 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </blockquote>
 <p>The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.</p>
 </div>
+<h3 data-number="25.2" id="hide-a-chunk-that-checks-the-page"><span class="header-section-number">25.2</span> Hide a chunk that checks the page</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+<p>A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with <code>#| include: false</code>. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones <!-- check-term-links: allow: quotation --> you wrote in reader facing content?”).</p>
+<p>Hide a chunk when its only job is one of these:</p>
+<ul>
+<li><strong>Check the page’s own claims</strong>: a <code>stopifnot()</code> call or an <code>assert</code> statement that fails the build unless a number quoted in the prose matches the number the code computes, such as an <code>identical()</code> or <code>all.equal()</code> comparison, or a tolerance for floating-point values.</li>
+<li><strong>Check that two versions agree</strong>: a check that fails the build unless the Python tab matches the R tab.</li>
+<li><strong>Compute values for inline prose</strong>: the values that <code>`r`</code> or <code>`{python}`</code> inline code reads.</li>
+</ul>
+<p>Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.</p>
+<div id="exm-hidden-check" class="theorem example">
+<p><span class="theorem-title"><strong>Example 18 (Hiding a check of the page’s own claim)</strong></span> &nbsp;</p>
+<!-- no-figure: the example contrasts two code chunks, and there is no data to plot -->
+<blockquote>
+<p>❌</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a aria-label="1"></a><span class="co"># check that the prose quotes the right mean</span></span>
+<span id="cb14-2"><a aria-label="2"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>✅</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a aria-label="1"></a><span class="co">#| include: false</span></span>
+<span id="cb15-2"><a aria-label="2"></a><span class="co"># check that the prose quotes the right mean</span></span>
+<span id="cb15-3"><a aria-label="3"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</blockquote>
+<p>The first chunk shows the reader an assertion that guards the page against its own numbers. The second still stops the build when the quoted mean drifts, and the reader sees only the analysis.</p>
+</div>
+<p>When the chunk that computes the values is already hidden, merge the check into it.</p>
 </section>
 <section id="show-output-without-warnings-or-messages" class="slide level2" data-number="26">
 <h2><span class="header-section-number">26</span> Show output without warnings or messages</h2>
@@ -1131,18 +1164,18 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Never hide a message or warning that you have not read</strong>, whether by a chunk option or by a wrapper such as <code>suppressWarnings()</code> or <code>warnings.filterwarnings("ignore")</code>, because that hides a defect from the author as well as from the reader.</li>
 </ul>
 <div id="exm-no-code-messages" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb14-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb14-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb14-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb16-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb16-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb16-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb15-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb15-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb15-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb17-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb17-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb17-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk prints “<code>geom_smooth()</code> using formula = ‘y ~ x’” above its figure. The second names the formula, so the chunk shows the figure alone.</p>
 </div>
@@ -1238,11 +1271,11 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.</li>
 </ul>
 <div id="exm-command-block" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
 <p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The package names stay inline because they sit in the sentence. The install command moves to a block, so the reader copies it with one click.</p>
 </div>
@@ -1363,7 +1396,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1386,7 +1419,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1444,7 +1477,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1479,18 +1512,18 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb17-1"><a aria-label="1"></a>Grading (6 points):</span>
-<span id="cb17-2"><a aria-label="2"></a></span>
-<span id="cb17-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
-<span id="cb17-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
-<span id="cb17-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
-<span id="cb17-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb19-1"><a aria-label="1"></a>Grading (6 points):</span>
+<span id="cb19-2"><a aria-label="2"></a></span>
+<span id="cb19-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
+<span id="cb19-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
+<span id="cb19-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
+<span id="cb19-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 15:31:07 (PST)
+Last modified: 2026-12-22 15:39:39 (PST)
 
 > **NOTE:**
 >
@@ -63,6 +63,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
 
 - [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
+
+- [Say where the randomness comes from](../chapters/notation.llms.md#say-where-the-randomness-comes-from): write “[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)” or “from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)”, not a bare “random” dataset.
 
 - [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
 
@@ -205,6 +207,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Revisit earlier units in later exercises](../chapters/teaching.llms.md#revisit-earlier-units-in-later-exercises).
 - [Write labs in both R and Python](../chapters/teaching.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching.llms.md#keep-expository-content-out-of-labs) section explains.
+- Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching.llms.md#hide-a-chunk-that-checks-the-page) section).
 - [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
