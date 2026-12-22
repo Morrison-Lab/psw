@@ -311,32 +311,32 @@ such as "perform", "carry out", "make", or "conduct".
 Use the verb that shares the noun's root,
 as a gerund or a plain verb.
 
-> ❌ The decomposition of the matrix reveals its rank.
+> ❌ The decomposition of the matrix reveals its rank. <!-- check-term-links: allow: example sentence -->
 >
-> ✅ Decomposing the matrix reveals its rank.
+> ✅ Decomposing the matrix reveals its rank. <!-- check-term-links: allow: example sentence -->
 
-> ❌ We carried out a multiplication of the two matrices.
+> ❌ We carried out a multiplication of the two matrices. <!-- check-term-links: allow: example sentence -->
 >
-> ✅ We multiplied the two matrices.
+> ✅ We multiplied the two matrices. <!-- check-term-links: allow: example sentence -->
 
 A suffix such as -tion, -sion, -ment, -ance, or -al only suggests a hidden verb.
 The test is whether a verb of the same root,
 such as "standardize", "decompose", or "multiply",
-says the same thing without adding words.
+says the same without adding words.
 Keep the noun in these cases:
 
-- The noun names a quantity, object, or result rather than an action,
-  as in "the variance of $X$", "the probability of default", or "the moments of a distribution".
-- The sentence names a defined term.
-  Keep the bold term as a noun and rewrite the rest,
-  as in "**Standardization** of feature $i$ means replacing each value $x_i$ with ...".
+- The noun names a quantity, object, or result <!-- check-term-links: allow: ordinary use of the word --> rather than an action,
+  as in "the variance of $X$", "the probability of default", or "the moments of a distribution". <!-- check-term-links: allow: example nouns, not uses of the terms -->
+- The sentence is a definition that begins with the term. <!-- check-term-links: allow: ordinary use of the word -->
+  Keep the term as a noun and rewrite the rest, <!-- check-term-links: allow: ordinary use of the word -->
+  as in "Standardization of feature $i$ means replacing each value $x_i$ with ...".
 - Later text refers back to the noun ("this decomposition"),
   or the verb would need a tense or agent that a gerund cannot carry,
   as in "the convergence of the algorithm".
 
 In a review, flag an action noun used as a subject or object where its verb would do.
 Quote the line and give the verb rewrite.
-Do not flag the nouns in the list above.
+Do not flag a noun that fits one of these cases.
 
 # Put one idea in each sentence
 
