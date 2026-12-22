@@ -153,3 +153,5 @@ that make quantitative writing easier to read.
 ## Choosing delimiters and scripts
 
 {{< include notation/delimiters-and-scripts.qmd >}}
+
+<!-- check-page-figures: allow: the page is about notation, and its examples are paired rewordings that a figure cannot show -->

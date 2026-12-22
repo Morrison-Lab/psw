@@ -115,3 +115,5 @@ The ❌ versions do not say what varies from one dataset to the next.
 The ✅ versions name the source of that variation.
 
 :::
+
+<!-- check-page-figures: allow: the examples are paired rewordings that a figure cannot show -->
