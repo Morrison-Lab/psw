@@ -26,7 +26,8 @@ Follow its link for the reasons and the exceptions.
   explicitly, before its first use,
   and follow the definition with examples and counterexamples.
 - [Define a term by what it is, not by what it does](defining-terms.qmd#define-by-what-it-is):
-  name the kind of object the term is,
+  name the category of what the term refers to,
+  say which members of that category it covers,
   and put what it does in a remark after the definition.
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](defining-terms.qmd#cite-defined-name-entries)
   as an ordinary `[@key]` citation at the end of the defining sentence,
