@@ -329,6 +329,8 @@ Follow its link for the reasons and the exceptions.
 - Keep definitions and results out of labs:
   a lab links to the definitions and results that it uses,
   as the [Keep expository content out of labs](teaching.qmd#keep-expository-content-out-of-labs) section explains.
+- [Hide a chunk that checks the page](teaching.qmd#hide-a-chunk-that-checks-the-page) with `#| include: false`,
+  and show the analysis itself.
 - [Make figures accessible](teaching.qmd#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
   and in the 3D plot draw the plane at the level,

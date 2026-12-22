@@ -1,0 +1,46 @@
+A chunk that exists for the author and the build is not part of the analysis that the reader learns from.
+Hide it with `#| include: false`.
+Textbooks do not print the checks that guard their own prose against their numbers
+(Ezra, 2026-11-14, on Morrison-Lab/lds#2513's thread:
+"have you ever seen a textbook put results checks like the ones you wrote in reader facing content?").
+<!-- check-term-links: allow: "results" here is a verbatim quotation, not a use of the defined term -->
+
+
+Hide a chunk when its only job is one of these:
+
+- **Check the page's own claims**: `stopifnot()`, `assert`, or an `identical()` guard
+  that a number quoted in the prose matches the number the code computes.
+- **Check that two versions agree**: a guard that the Python tab matches the R tab.
+- **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
+
+Keep a chunk visible when it shows the analysis itself:
+a fit, a table, a figure, or output that the prose discusses.
+A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis,
+so it stays visible.
+
+::: {#exm-hidden-check}
+
+# Hiding a check of the page's own claim
+
+> ❌
+>
+> ```r
+> # check that the prose quotes the right mean
+> stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
+> ```
+>
+> ✅
+>
+> ```r
+> #| include: false
+> # check that the prose quotes the right mean
+> stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
+> ```
+
+The first chunk shows the reader an assertion that guards the page against its own numbers.
+The second still stops the build when the quoted mean drifts,
+and the reader sees only the analysis.
+
+:::
+
+When the chunk that computes the values is already hidden, merge the check into it.

@@ -1054,6 +1054,8 @@ in every course and every teaching repository, in every language.
 This rule applies to every executed code chunk in teaching materials,
 in every course and every teaching repository, in every language.
 
+## Show a result from each visible chunk
+
 A code chunk that readers can see should produce a visible result:
 a figure, a table, or console output.
 A chunk that only assigns shows code with nothing to connect it to,
@@ -1100,6 +1102,10 @@ so the reader sees the variables and their types
 before any later chunk uses them.
 
 :::
+
+## Hide a chunk that checks the page
+
+{{< include teaching/hidden-checks.qmd >}}
 
 # Show output without warnings or messages
 
