@@ -22,6 +22,8 @@ so it stays visible.
 
 # Hiding a check of the page's own claim
 
+<!-- no-figure: the example contrasts two code chunks, and there is no data to plot -->
+
 > ❌
 >
 > ```r
