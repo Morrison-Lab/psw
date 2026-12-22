@@ -190,11 +190,12 @@ Follow these principles when introducing new [term](#def-term)s:
   After the term, the defining sentence names the kind of object the term is,
   then says which objects of that kind the term covers
   (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)).
-  For example, define a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from $A$ to $B$
-  as a subset of $A \times B$ that holds exactly one pair $(a, b)$ for each $a \in A$.
-  Do not define it as something that "assigns to each $a \in A$ exactly one element $f(a) \in B$":
+  For example, define a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from one set to another
+  as a subset of their Cartesian product
+  that holds exactly one ordered pair for each element of the first set.
+  Do not define it as something that "assigns to each element of the first set exactly one element of the second":
   that sentence says what a function does,
-  and leaves the reader to guess what kind of object $f$ is.
+  and leaves the reader to guess what kind of object a function is.
   Put what the term does, such as "a function maps each input to one output,"
   in a remark right after the definition.
   A term for an activity names the activity it is,
