@@ -13,6 +13,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the examples are paired text rules about writing, with no data or model to plot -->
+
 Lecture notes, slides, and problem sets teach rather than report.
 The general rules for scientific writing in the other chapters still apply.
 This chapter adds the rules that apply to teaching materials in particular.
@@ -670,10 +672,12 @@ both help students learn [@pashler2007, recommendations 3 and 4].
 - Reviewers: for each page or section that a pull request changes and that has no figure,
   name a figure that would show its idea,
   or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits.
-  The checks in this section each read one div or one claim,
-  so none of them reports a page that has no figure at all,
-  and only a human reviewer reads that comment at the page level
-  ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
+  The other checks in this section each read one div or one claim. <!-- removed-content-ok: reworded because check-page-figures now reports pages with no figure -->
+  gha's [`check-page-figures`](https://github.com/Morrison-Lab/gha/issues/2477) reports a page
+  that holds three or more definition and example divs and no figure.
+  A page that has no figure and fewer divs than that gets no report,
+  so a human reviewer reads its `<!-- no-figure: reason -->` comment.
+  A page that the check reports takes `<!-- check-page-figures: allow: reason -->` instead.
 - Prerequisite notes follow the same rule as course lectures.
   A prerequisite page that is only definitions and algebra needs an applied example and a figure.
 - Place each figure directly after the sentence that first refers to it.
@@ -1054,6 +1058,8 @@ in every course and every teaching repository, in every language.
 This rule applies to every executed code chunk in teaching materials,
 in every course and every teaching repository, in every language.
 
+## Show a result from each visible chunk
+
 A code chunk that readers can see should produce a visible result:
 a figure, a table, or console output.
 A chunk that only assigns shows code with nothing to connect it to,
@@ -1072,7 +1078,7 @@ End such a chunk with an expression that shows its result:
 - **A result that the next chunk displays**: merge the two chunks,
   rather than printing the result twice.
 
-A chunk hidden with `#| include: false` is exempt,
+A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is exempt,
 because the reader never sees its code.
 
 ::: {#exm-visible-chunk-result}
@@ -1100,6 +1106,10 @@ so the reader sees the variables and their types
 before any later chunk uses them.
 
 :::
+
+## Hide a chunk that checks the page
+
+{{< include teaching/hidden-checks.qmd >}}
 
 # Show output without warnings or messages
 
