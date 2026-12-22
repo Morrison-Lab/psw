@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:24:09 (PST)
+Last modified: 2026-12-22 15:31:07 (PST)
 
 > **NOTE:**
 >
@@ -211,13 +211,13 @@ A limit on what a result says is a remark, because it is about the math. A mista
 >
 > **Example 6 (Moving a software tip out of a remark)**  
 >
-> > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
+> > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
 > >
 > > ✅ That sentence goes in a `.callout-tip` after the definition. A remark after the definition says that some texts call the function the sigmoid or the expit.
 >
 > The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.
 
-What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
+What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
 
 Give a block a div or a callout when it is one of these:
 
@@ -340,7 +340,7 @@ When a prompt asks several questions, answer each one in its own paragraph, or i
 
 - Replace a bolded keyword in running prose with a `#def-` div. A bolded keyword usually marks an inline definition.
 - Define one term per `#def-` div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.
-- Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/functions.html#def-function), gets its own div after the general case, and the two link to each other.
+- Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), gets its own div after the general case, and the two link to each other.
 - Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the rule below requires.
 
 Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../chapters/defining-terms.llms.md#def-term) that it uses to that term’s definition (Ezra, 2026-11-09), with `@def-id` or a link to the `#def-id` anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an `<!-- check-result-definition-links: allow: reason -->` comment. The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
@@ -395,7 +395,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 >
 > **Example 12 (Showing the data at first mention)**  
 >
-> > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
+> > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
 > >
 > > ✅ Slide 3 introduces the spam data and shows a table of its first rows and a plot of one predictor by class. Slides 4 to 10 discuss the predictors, the class imbalance, and the loss function, and refer back to that table and plot.
 >
@@ -681,7 +681,7 @@ A code chunk that readers can see should produce a visible result: a figure, a t
 
 - **Loaded data**: show its first rows, such as `hers |> head()`, which stays short whether the object is a tibble or a data frame.
 - **A computed value**: print it.
-- **A defined [function](https://morrison-lab.github.io/mcs/functions.html#def-function)**: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.
+- **A defined [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)**: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.
 - **Set-up code**: show what it set up, such as a summary of the variables or settings that it created.
 - **A result that the next chunk displays**: merge the two chunks, rather than printing the result twice.
 
@@ -793,7 +793,7 @@ This rule applies to every executed code chunk in teaching materials, in every c
 
 Set `#| code-fold:` on each chunk to `show` or `true`. Never set `false`: it removes the toggle and gains nothing, because `show` also keeps the code and its output together. The choice depends on one question: does the prose mention the code?
 
-- `#| code-fold: show` when the prose mentions the code. The choice of `show` holds whether the code produces output outside the chunk or not, and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/functions.html#def-function)s or objects that later chunks use. Such a chunk still ends by showing what it defined (see [Make every visible code chunk show a result](#make-every-visible-code-chunk-show-a-result)). The code starts open, and a reader who wants to focus on the output can hide it.
+- `#| code-fold: show` when the prose mentions the code. The choice of `show` holds whether the code produces output outside the chunk or not, and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)s or objects that later chunks use. Such a chunk still ends by showing what it defined (see [Make every visible code chunk show a result](#make-every-visible-code-chunk-show-a-result)). The code starts open, and a reader who wants to focus on the output can hide it.
 - `#| code-fold: true` when the prose does not mention the code. The code starts hidden, and a reader who wants it can open it.
 
 For example:
@@ -860,7 +860,7 @@ Put separate topics on separate pages too, even when the page holding both is no
 - Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.
 - When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.
 
-Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and [results](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.
+Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.
 
 - List the direct prerequisites, each linked to the div that states it, and group them by the page that holds them, in the order of the site’s sidebar.
 - Fold the list in a collapsed callout, so a reader who knows the material can pass over it.

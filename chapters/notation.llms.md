@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:24:09 (PST)
+Last modified: 2026-12-22 15:31:07 (PST)
 
 > **NOTE:**
 >
@@ -25,7 +25,7 @@ Prefer interval notation instead: $x \in (a, b)$.
 Interval notation is easier to read for three reasons:
 
 - It states one relation instead of two, so the reader parses a single claim rather than combining a pair of them.
-- It names the set you actually mean, so the same expression can be reused as a [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain), a constraint, or the argument of a quantifier.
+- It names the set you actually mean, so the same expression can be reused as a [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain), a constraint, or the argument of a quantifier.
 - It marks inclusive and exclusive endpoints with brackets and parentheses, which are easier to distinguish at a glance than $\le$ and $<$.
 
 > **NOTE:**
@@ -65,7 +65,7 @@ Ezra Morrison asked for the rule on 2026-11-20, after rewriting the [local maxim
 Ball notation is easier to read for three reasons:
 
 - It says what the condition means, “near $\vx^*$”, instead of a computation that the reader must interpret.
-- It names the set, so the same symbol can serve as the set that a [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) runs over, the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) of a function, or a set to compare with another.
+- It names the set, so the same symbol can serve as the set that a [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) runs over, the [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) of a function, or a set to compare with another.
 - It extends the [double inequality](#def-double-inequality) rule. On the real line, a ball is an open interval, and $x \in \ball{c}{\tolin}$ says the same as $x \in (c - \tolin, c + \tolin)$.
 
 > **NOTE:**
@@ -196,7 +196,7 @@ Replacing a named quantity with its definition is one of the most important step
 
 #### Have a checker read every step
 
-In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
+In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
 
 #### Using a fact the reader has not seen
 
@@ -208,7 +208,7 @@ Splitting every step makes derivations longer. Keep them readable by breaking th
 
 ##### Show why you need a result before you derive it
 
-Derive an intermediate result only after the main derivation has shown that it needs that result. For example, to differentiate a composite [function](https://morrison-lab.github.io/mcs/functions.html#def-function):
+Derive an intermediate result only after the main derivation has shown that it needs that result. For example, to differentiate a composite [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function):
 
 1.  Start the main derivation, and apply the chain rule. The result is a product of an inner and an outer derivative, not yet known.
 2.  Pause the main derivation, and derive the inner derivative in its own block.
@@ -290,7 +290,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 
 ## 2.1 Functions and their values
 
-A [function](https://morrison-lab.github.io/mcs/functions.html#def-function) and its value at a point are different objects. In $\mu_i = \mu(x_i)$, $\mu$ is a function, and $\mu(x_i)$ is a number: the value of $\mu$ at $x_i$. Written with its placeholder argument, $\mu(x)$ already denotes a value, so “the value of $\mu(x)$ at $x_i$” names a value of a value. Either drop the placeholder and write “the value of $\mu$ at $x_i$”, or keep the placeholder and name the substitution: “$\mu(x)$ evaluated at $x_i$”.
+A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) and its value at a point are different objects. In $\mu_i = \mu(x_i)$, $\mu$ is a function, and $\mu(x_i)$ is a number: the value of $\mu$ at $x_i$. Written with its placeholder argument, $\mu(x)$ already denotes a value, so “the value of $\mu(x)$ at $x_i$” names a value of a value. Either drop the placeholder and write “the value of $\mu$ at $x_i$”, or keep the placeholder and name the substitution: “$\mu(x)$ evaluated at $x_i$”.
 
 > **NOTE:**
 >
@@ -330,7 +330,7 @@ Show the argument on both sides of an equation between values (Ezra, 2026-12-02,
 
 > **NOTE:**
 >
-> **Definition 3 (Fitted value)** The **fitted value** of observation $i$ is the value that a fitted model predicts at that observation’s input. In machine learning notes, where the fitted prediction [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $h$, it is $\hat{y}_i = h(x_i)$.
+> **Definition 3 (Fitted value)** The **fitted value** of observation $i$ is the value that a fitted model predicts at that observation’s input. In machine learning notes, where the fitted prediction [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is $h$, it is $\hat{y}_i = h(x_i)$.
 
 Define the [fitted value](#def-fitted-value) once, then print $\hat{y}_i$, not $h(x_i)$, wherever it appears in a loss, a residual or a risk sum. Keep $h(x)$ where $h$ itself is the subject, as in “the linear function $h(x) = \beta_0 + \beta_x x$”, and where the output is not a prediction of $y_i$, such as the decision score of a support vector machine or a vector of class probabilities.
 
@@ -338,15 +338,15 @@ In the source, a document that uses the shared macros writes the fitted value wi
 
 ## 2.2 Types of functions and procedures
 
-Name the type of every [function](https://morrison-lab.github.io/mcs/functions.html#def-function) and procedure when you define it:
+Name the type of every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) and procedure when you define it:
 
-- the set it takes its argument from (its [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain))
-- the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain))
+- the set it takes its argument from (its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain))
+- the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain))
 - for each input and output, what kind of mathematical object it is
 
 Say “function”. Do not say “rule”, and do not use the noun “map” for a function.
 
-Name the domain and codomain twice: in words, with “from” and “to”, and in the arrow notation $f\colon A \to B$, as in “Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers”. The words tell a reader who does not yet read the arrow notation what the two sets are, and the arrow gives the symbols that later formulas use. Keep the verb “maps” for what the function does to each element, as in “$f$ maps each $a \in A$ to $f(a)$”, because “maps” names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function). A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook *Mathematics for Computer Science* ([Lehman et al. 2015](#ref-lehman2015mathematics)) uses the same split: it writes “function from $A$ to $B$” for the two sets, and “the function mapping each ear to its owner” for the elements.
+Name the domain and codomain twice: in words, with “from” and “to”, and in the arrow notation $f\colon A \to B$, as in “Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers”. The words tell a reader who does not yet read the arrow notation what the two sets are, and the arrow gives the symbols that later formulas use. Keep the verb “maps” for what the function does to each element, as in “$f$ maps each $a \in A$ to $f(a)$”, because “maps” names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). A phrase that uses “mapping” to name the two sets reads as a statement about elements, so the reader must work out that it names two sets. The textbook *Mathematics for Computer Science* ([Lehman et al. 2015](#ref-lehman2015mathematics)) uses the same split: it writes “function from $A$ to $B$” for the two sets, and “the function mapping each ear to its owner” for the elements.
 
 A procedure that takes several inputs is a function of all of them, so list each input with its type. When an output is itself a function, say so and give its domain and codomain too.
 
@@ -374,7 +374,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 > >
 > > ✅ Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers.
 >
-> The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) in words, with “from” and “to”, and in arrow notation.
+> The ❌ version uses “mapping”, the verb for elements, to name the two sets. The ✅ version names the [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) in words, with “from” and “to”, and in arrow notation.
 
 Check each use against the stated types: a function applied to something outside its domain, or a value described with the wrong type, is an error even when the notation looks right.
 
@@ -605,7 +605,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 The macro for a set picks its font by what the set holds:
 
 - A standard number set, such as the real numbers or the natural numbers, prints in blackboard bold: `\reals` prints $\reals$, and `\Nat` prints $\Nat$.
-- Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/functions.html#def-range) of a random variable, prints as a calligraphic capital: `\dataset` prints $\dataset$, `\modelfam` prints $\modelfam$, and `\range` prints $\range$.
+- Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/chapters/functions.html#def-range) of a random variable, prints as a calligraphic capital: `\dataset` prints $\dataset$, `\modelfam` prints $\modelfam$, and `\range` prints $\range$.
 
 Neither font is reserved for sets. Blackboard bold also prints the expectation operator $\Expp$ and the probability operator $\P$, and a calligraphic capital also prints named functions such as the likelihood, $\Lik$. The shared macros’ [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) explain several of these choices. When you add a macro for a new set, give its definition the font that this rule picks.
 
@@ -727,13 +727,13 @@ When a long expression or derivation repeats a few terms many times, give each o
 
 Follow these guidelines:
 
-- **Color only the recurring terms.** Leave the [operators](https://morrison-lab.github.io/mcs/functions.html#def-operator), and the terms that appear once, in the text color.
+- **Color only the recurring terms.** Leave the [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator), and the terms that appear once, in the text color.
 - **Use at most three colors in one display.** Past three, the colors are harder to tell apart than the structure they are meant to show.
 - **Use the shared macros, in order.** Write the first recurring term as `\colorterma{...}`, the second as `\colortermb{...}`, and the third as `\colortermc{...}`. Their colors stay legible on light and dark pages, and stay distinct for most color-blind readers, as the macros’ [notes on recurring-term colors](https://morrison-lab.github.io/macros/notation-choices.html#sec-recurring-term-colors) explain. Raw `\textcolor{blue}{...}` and the named-color macros, such as `\blue`, nearly vanish on a dark page.
 - **Keep each term’s color across the passage.** A term printed in vermillion in one display stays vermillion in the next display.
-- **State the color key in words before the display**, so the [expression](https://morrison-lab.github.io/mcs/expressions-algorithms.html#def-expression) still reads without color: in grayscale print, in Word output, and for readers who do not see the difference.
+- **State the color key in words before the display**, so the [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) still reads without color: in grayscale print, in Word output, and for readers who do not see the difference.
 
-Coloring does not replace [abstracting sub-expressions you are not manipulating](#abstract-unused-subexpressions). Abstract a long sub-expression into a symbol first, then color the symbol if it still recurs. To color an intermediate [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) where a [derivation](https://morrison-lab.github.io/mcs/proof-writing.html#def-derivation) uses it, see the [Color where a result is used](#color-where-a-result-is-used) section.
+Coloring does not replace [abstracting sub-expressions you are not manipulating](#abstract-unused-subexpressions). Abstract a long sub-expression into a symbol first, then color the symbol if it still recurs. To color an intermediate [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) where a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) uses it, see the [Color where a result is used](#color-where-a-result-is-used) section.
 
 > **NOTE:**
 >
@@ -762,7 +762,7 @@ Two tests settle most choices:
 The rules that follow are cases of this principle:
 
 - The predictor matrix and the design matrix are different objects, so they get different symbols.
-- The mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is a mean, so it is $\truemean$, not $\predfn$.
+- The mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is a mean, so it is $\truemean$, not $\predfn$.
 - A predicted value is an estimated outcome, so it is $\predval$, not a value of a generic function.
 - The fitted prediction function is a prediction function, so it is named as one, not as a fitted mean function.
 - A reference formula is a general statement, so it is written in its general form, not for one example.
@@ -771,13 +771,13 @@ When no rule covers a case, ask the same question: which symbol, name and form b
 
 ## 4.6 Writing parameters with Greek letters
 
-Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
 
 > **NOTE:**
 >
 > **Example 33 (The parameters of a hyperplane)**  
 >
-> > ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+> > ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 > >
 > > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 >
@@ -868,7 +868,7 @@ Put a specific case on the sheet only as a labeled example next to the general f
 
 ## 5.5 Writing the mean function and the prediction function
 
-Write the mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function) as $\truemean$, not as $\predfn$. The mean function is the [population](../chapters/defining-terms.llms.md#def-population) mean of the outcome given the inputs, $\truemeanf{x}$. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\truemeanf{x}`.
+Write the mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) as $\truemean$, not as $\predfn$. The mean function is the [population](../chapters/defining-terms.llms.md#def-population) mean of the outcome given the inputs, $\truemeanf{x}$. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\truemeanf{x}`.
 
 Name the object you mean. When the text refers to the fitted prediction function as a concept, the rule that turns an input into a predicted outcome, write the fitted prediction function, not the fitted mean function. Write it `\epredfnf{x}` (symbol $\epredfn$) for an estimated one, or `\predfnf{x}` (symbol $\predfn$) for any prediction function. Use the fitted or estimated mean function only where the text is about estimating the mean function $\truemean$ itself.
 
@@ -912,13 +912,13 @@ The same letters label the fitted coefficients and the coefficient of an [intera
 
 ## 5.7 Writing the log-odds
 
-Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
+Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
 
 > **NOTE:**
 >
 > **Example 41 (Argument of the logistic function)**  
 >
-> > ❌ The logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
+> > ❌ The logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
 > > ✅ The logistic function is $\sigmoidf{\logodds} \eqdef \frac{1}{1 + \e{-\logodds}}$, evaluated at the log-odds $\logodds$.
 >
@@ -942,7 +942,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 > >
 > > ✅ $\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)$
 >
-> For the likelihood [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of $n$ independent observations $x_1, \ldots, x_n$:
+> For the likelihood [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of $n$ independent observations $x_1, \ldots, x_n$:
 >
 > > ❌ $L(\theta) = \prod_i f(x_i; \theta)$
 > >
@@ -1126,16 +1126,16 @@ The rule holds for any quantity that later steps use:
 
 ## 6.6 Choosing delimiters and scripts
 
-Choose each delimiter and each script by what it says, so a reader can tell the argument of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from a group of [term](../chapters/defining-terms.llms.md#def-term)s, and an index from a power.
+Choose each delimiter and each script by what it says, so a reader can tell the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a group of [term](../chapters/defining-terms.llms.md#def-term)s, and an index from a power.
 
 Delimiters:
 
-- Parentheses group [term](../chapters/defining-terms.llms.md#def-term)s and hold the argument of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function): $\pf{x}$, $\Var{X}$, $\Prf{A}$, and $(a, b)$ for an open interval.
+- Parentheses group [term](../chapters/defining-terms.llms.md#def-term)s and hold the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function): $\pf{x}$, $\Var{X}$, $\Prf{A}$, and $(a, b)$ for an open interval.
 - Square brackets hold the argument of an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation), $\E{X}$, and the closed end of an interval, $[a, b]$.
 - Curly braces hold the members of a set, $\set{x : x > 0}$, and an event inside an indicator.
 - Write no more than two levels of one kind of delimiter. Past that, name the sub-expression with a macro.
 
-The international standard for mathematical notation, ISO 80000-2:2019 ([International Organization for Standardization 2019](#ref-iso80000_2_2019)), agrees on these delimiters. It writes the argument of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) in parentheses (clause 4), the members of a set in curly braces (Table 2), and an interval with a square bracket at a closed end and a parenthesis at an open end (Table 3). Its clauses on variables, functions, sets, and intervals say nothing about square brackets for an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) or about subscripts and superscripts, so the rules for those rest on the lab’s convention.
+The international standard for mathematical notation, ISO 80000-2:2019 ([International Organization for Standardization 2019](#ref-iso80000_2_2019)), agrees on these delimiters. It writes the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) in parentheses (clause 4), the members of a set in curly braces (Table 2), and an interval with a square bracket at a closed end and a parenthesis at an open end (Table 3). Its clauses on variables, functions, sets, and intervals say nothing about square brackets for an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) or about subscripts and superscripts, so the rules for those rest on the lab’s convention.
 
 Scripts:
 
@@ -1146,7 +1146,7 @@ Scripts:
 - Write a transpose with the macro `\tp{}` and an inverse with the macro `\inv{}`. Never type a $\top$ or a $-1$ as a superscript.
 - Do not put a subscript on a subscript, or a superscript on a superscript. Name the sub-expression with a macro instead.
 
-Give the characteristic of a random variable a subscript when it has its own symbol, as in $\precision_X$, and keep the argument when it is an operator, as in $\Var{X}$. A letter followed by a parenthesis, such as $\precision(X)$, reads as a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) applied to $X$, and so as a new random variable.
+Give the characteristic of a random variable a subscript when it has its own symbol, as in $\precision_X$, and keep the argument when it is an operator, as in $\Var{X}$. A letter followed by a parenthesis, such as $\precision(X)$, reads as a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) applied to $X$, and so as a new random variable.
 
 > **NOTE:**
 >

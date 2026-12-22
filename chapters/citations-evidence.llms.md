@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:24:09 (PST)
+Last modified: 2026-12-22 15:31:07 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -57,9 +57,9 @@ Not every statement requires citation. Well-established facts that are common kn
 
 ## 2.5 Back each claim with an example or a linked result
 
-In teaching notes, a claim about what a method does is an empirical or a theoretical claim like any other. Back it on the page: add an example that shows the behavior on real data, or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) whose proof establishes it, and link the claim’s words to that example or result, as the [Link the words, not a trailing citation](#link-the-words) section asks. A claim with nothing behind it asks the reader to take the method’s behavior on trust, and a reader who has never seen the behavior cannot check it or recognize it in their own data.
+In teaching notes, a claim about what a method does is an empirical or a theoretical claim like any other. Back it on the page: add an example that shows the behavior on real data, or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) whose proof establishes it, and link the claim’s words to that example or result, as the [Link the words, not a trailing citation](#link-the-words) section asks. A claim with nothing behind it asks the reader to take the method’s behavior on trust, and a reader who has never seen the behavior cannot check it or recognize it in their own data.
 
-The same holds for every mathematical or statistical claim that the page does not prove right after stating it (Ezra, 2026-12-03). Link the claim’s words to the [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) that proves it, wherever that result is: on the same page, on another page of the same site, or on a prerequisite site ([mcs](https://morrison-lab.github.io/mcs/), [mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/), or [sds](https://morrison-lab.github.io/sds/)). When no result anywhere proves the claim, cite a source that does, with a locator such as a section or theorem number, and file an issue to add the result to the site that owns its topic. A claim whose proof follows at once needs no link. No automated check enforces this rule, because deciding whether a sentence states a result takes meaning, not pattern matching, so a reviewer reads for it.
+The same holds for every mathematical or statistical claim that the page does not prove right after stating it (Ezra, 2026-12-03). Link the claim’s words to the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that proves it, wherever that result is: on the same page, on another page of the same site, or on a prerequisite site ([mcs](https://morrison-lab.github.io/mcs/), [mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/), or [sds](https://morrison-lab.github.io/sds/)). When no result anywhere proves the claim, cite a source that does, with a locator such as a section or theorem number, and file an issue to add the result to the site that owns its topic. A claim whose proof follows at once needs no link. No automated check enforces this rule, because deciding whether a sentence states a result takes meaning, not pattern matching, so a reviewer reads for it.
 
 > **NOTE:**
 >
@@ -551,7 +551,7 @@ This section is adapted from @zhou2024, used under the MIT License.
 :::
 ```
 
-Say what you adapted. A credit names the content (definitions, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)s, examples, data, or wording), the structure (the order of topics and the section outline), or both. “Adapted from” alone does not tell a reader which parts follow the source, and a license that limits adaptation, such as ShareAlike or NonCommercial, applies differently to each. When the adaptation differs from the source in a way a reader would want to know, say how in a few words.
+Say what you adapted. A credit names the content (definitions, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)s, examples, data, or wording), the structure (the order of topics and the section outline), or both. “Adapted from” alone does not tell a reader which parts follow the source, and a license that limits adaptation, such as ShareAlike or NonCommercial, applies differently to each. When the adaptation differs from the source in a way a reader would want to know, say how in a few words.
 
 ❌ A credit that does not say what was adapted:
 

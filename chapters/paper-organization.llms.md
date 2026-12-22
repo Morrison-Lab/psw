@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:24:09 (PST)
+Last modified: 2026-12-22 15:31:07 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -301,7 +301,7 @@ When there is no good way to reorder the material, because every order would bre
 Four cases are not forward references to fix:
 
 - An overview near the start that previews the structure of the whole document, such as “Section 2 describes the data, and Section 3 gives the results”. The reader is not meant to resolve the preview immediately.
-- An overview of a group of items, such as “The next four exercises establish the properties of the logistic [function](https://morrison-lab.github.io/mcs/functions.html#def-function)”. Put it in its own paragraph before the first item, not inside the first item, because it describes the whole group and an item that carries it reads wrongly alone, or on its own slide. [Write about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text): say “The negative gradient decreases the cost function the most”, not “This exercise shows that the negative gradient is the best direction”.
+- An overview of a group of items, such as “The next four exercises establish the properties of the logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)”. Put it in its own paragraph before the first item, not inside the first item, because it describes the whole group and an item that carries it reads wrongly alone, or on its own slide. [Write about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text): say “The negative gradient decreases the cost function the most”, not “This exercise shows that the negative gradient is the best direction”.
 - A sentence that names a figure or table placed beside it, such as “Table 2 shows the estimates”. The reader encounters the table at once.
 - An exercise, with its solution, that asks the question that a following definition or theorem answers, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires. The exercise uses the idea before its name on purpose, and the definition or theorem that follows it gives the name.
 

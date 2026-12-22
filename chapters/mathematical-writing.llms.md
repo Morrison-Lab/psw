@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:24:09 (PST)
+Last modified: 2026-12-22 15:31:07 (PST)
 
 > **NOTE:**
 >
@@ -82,7 +82,7 @@ The relation the sentence names must be the relation the formula shows. A senten
 - “less than” introduces $<$, and “greater than” introduces $>$;
 - “equals” introduces $=$.
 
-A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)’s title names a relation in the same way, so the result’s math shows it. When the formula shows a stronger relation than the sentence names, such as an equality the sentence calls a proportionality, either display the relation the sentence names, or reword the sentence to name the one the formula shows.
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)’s title names a relation in the same way, so the result’s math shows it. When the formula shows a stronger relation than the sentence names, such as an equality the sentence calls a proportionality, either display the relation the sentence names, or reword the sentence to name the one the formula shows.
 
 > **NOTE:**
 >
@@ -276,7 +276,7 @@ No check can decide whether a step is reusable, so this rule stays a writing rul
 
 ## 9.2 Frame a result as a case of a standard result, and cite it
 
-When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
+When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
 
 > **NOTE:**
 >
@@ -298,7 +298,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 >
 > **Example 14 (Deleting a symbol that is named and never used)**  
 >
-> > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $f$ on a compact space is bounded.
+> > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f$ on a compact space is bounded.
 > >
 > > ✅ Every continuous real-valued function on a compact space is bounded.
 >
@@ -424,7 +424,7 @@ The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/
 
 ## 14.2 State every hypothesis that the result needs
 
-A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
 
 > **NOTE:**
 >
