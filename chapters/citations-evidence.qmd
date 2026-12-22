@@ -417,12 +417,15 @@ For a target on another page, use an ordinary link to that page's anchor.
 
 []{#link-claims-about-earlier-work}
 A sentence saying that the notes already did something,
-such as "these notes have already fit this model" or "we showed earlier that the [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) is unbiased",
-also makes a claim about the notes themselves.
+such as "these notes have already fit this model"
+or "we showed earlier that the [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) is unbiased",
+makes a claim about the notes themselves.
 Link the words that name the work to the place that did it,
 and read that place to confirm that it did what the sentence says
 (Ezra, 2026-11-12).
-If no place did it, the claim is false, and no link can repair it.
+If no place did it,
+the claim is false,
+and no link can repair it.
 Rewrite the sentence to state the fact or the assumption directly.
 
 ::: {#exm-link-claims-about-earlier-work}
