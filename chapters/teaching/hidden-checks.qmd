@@ -8,9 +8,9 @@ you wrote in reader facing content?").
 
 Hide a chunk when its only job is one of these:
 
-- **Check the page's own claims**: `stopifnot()`, `assert`, or an `identical()` guard
-  that a number quoted in the prose matches the number the code computes.
-- **Check that two versions agree**: a guard that the Python tab matches the R tab.
+- **Check the page's own claims**: a `stopifnot()`, `assert`, or `identical()` call
+  that fails the build unless a number quoted in the prose matches the number the code computes.
+- **Check that two versions agree**: a call that fails the build unless the Python tab matches the R tab.
 - **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
 
 Keep a chunk visible when it shows the analysis itself:
