@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 13:39:48 (PST)
+Last modified: 2026-12-22 14:03:27 (PST)
 
 > **NOTE:**
 >
@@ -712,12 +712,12 @@ A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is
 
 ## 25.2 Hide a chunk that checks the page
 
-A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with `#| include: false`. Textbooks rarely print the checks that guard their own prose against their numbers (Ezra, 2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones you wrote in reader facing content?”).
+A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with `#| include: false`. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones you wrote in reader facing content?”).
 
 Hide a chunk when its only job is one of these:
 
-- **Check the page’s own claims**: `stopifnot()`, `assert`, or an `identical()` guard that a number quoted in the prose matches the number the code computes.
-- **Check that two versions agree**: a guard that the Python tab matches the R tab.
+- **Check the page’s own claims**: a `stopifnot()`, `assert`, or `identical()` call that fails the build unless a number quoted in the prose matches the number the code computes.
+- **Check that two versions agree**: a call that fails the build unless the Python tab matches the R tab.
 - **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
 
 Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.
