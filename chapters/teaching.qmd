@@ -315,11 +315,13 @@ because it speaks to the reader.
 
 # Moving a software tip out of a remark
 
+<!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
+
 > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function),
 > a remark says: "R's `plogis()` computes this function."
 >
 > ✅ That sentence goes in a `.callout-tip` after the definition.
-> A remark after the definition says that some texts write the function with the Greek letter sigma.
+> A remark after the definition says that some texts denote the function by the Greek letter sigma.
 
 The ✅ version keeps the remark about the definition itself
 and puts the advice on using R where a reader looks for advice.
