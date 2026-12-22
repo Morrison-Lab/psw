@@ -672,8 +672,8 @@ both help students learn [@pashler2007, recommendations 3 and 4].
 - Reviewers: for each page or section that a pull request changes and that has no figure,
   name a figure that would show its idea,
   or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits.
-  The checks in this section each read one div or one claim.
-  gha's `check-page-figures` ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477)) reports a page
+  The checks in this section each read one div or one claim. <!-- removed-content-ok: reworded because check-page-figures now reports pages with no figure -->
+  gha's [`check-page-figures`](https://github.com/Morrison-Lab/gha/issues/2477) reports a page
   that holds three or more definition and example divs and no figure.
   A page that has no figure and fewer divs than that gets no report,
   so a human reviewer reads its `<!-- no-figure: reason -->` comment.
