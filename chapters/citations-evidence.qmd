@@ -408,6 +408,13 @@ In the ✅ version, the link takes the reader to the model's definition.
 
 :::
 
+In [Quarto](https://quarto.org/docs/authoring/cross-references.html),
+use a cross-reference such as `@def-confidence-interval`
+for a definition or result in the same document,
+so the link updates when numbering changes
+(see [Defining terms clearly](defining-terms.qmd)).
+For a target on another page, use an ordinary link to that page's anchor.
+
 []{#link-claims-about-earlier-work}
 A sentence saying that the notes already did something,
 such as "these notes have already fit this model" or "we showed earlier that the [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) is unbiased",
@@ -424,7 +431,7 @@ Rewrite the sentence to state the fact or the assumption directly.
 
 <!-- no-figure: the example is about whether a sentence is true of the notes; it has no data or results to plot -->
 
-An exercise in the DATA 571 notes on support vector machines opened with this claim:
+An [exercise in the DATA 571 notes on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) opened with this claim:
 
 > ❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
 > A logistic regression on two inputs returned ... <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
@@ -438,13 +445,6 @@ The ✅ version poses the coefficients as an assumption,
 which is all that the exercise needs (lds#2356).
 
 :::
-
-In [Quarto](https://quarto.org/docs/authoring/cross-references.html),
-use a cross-reference such as `@def-confidence-interval`
-for a definition or result in the same document,
-so the link updates when numbering changes
-(see [Defining terms clearly](defining-terms.qmd)).
-For a target on another page, use an ordinary link to that page's anchor.
 
 Leave a link out only for a reason such as one of the following:
 
