@@ -986,7 +986,7 @@ and a license that limits adaptation,
 such as ShareAlike or NonCommercial,
 applies differently to each.
 When the adaptation differs from the source in a way a reader would want to know,
-say how in one clause.
+say how in a few words.
 
 ❌ A credit that does not say what was adapted:
 
