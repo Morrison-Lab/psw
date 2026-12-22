@@ -181,7 +181,7 @@ Before you share a figure:
 - Use a pseudo-log axis when the data include zero or negative values that a logarithmic axis cannot show.
   A pseudo-log axis is [linear](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-linear-function) near zero
   and logarithmic far from zero, so every real number has a position.
-  The `transform_pseudo_log()` [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the R package
+  The `transform_pseudo_log()` [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the R package
   [scales](https://scales.r-lib.org/reference/transform_log.html)
   maps a value $x$ to $\operatorname{asinh}\paren{x / (2 \sigma)}$ divided by the natural logarithm of its `base`,
   and the argument $\sigma$ (`sigma`) sets the width of the linear part around zero.
@@ -409,7 +409,7 @@ The expression puts `p1` and `p2` side by side above `p3`:
 
 # Three-dimensional graphs {#sec-3d-graphs}
 
-A [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of two variables, such as a loss function or a [residual sum of squares](defining-terms.qmd#def-rss)
+A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of two variables, such as a loss function or a [residual sum of squares](defining-terms.qmd#def-rss)
 as a function of a regression's [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) and slope,
 is a surface.
 A contour plot shows where the function takes given values and is easy to read values from.

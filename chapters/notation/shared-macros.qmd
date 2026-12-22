@@ -126,7 +126,7 @@ The macro for a set picks its font by what the set holds:
 - A standard number set, such as the real numbers or the natural numbers,
   prints in blackboard bold:
   `\reals` prints $\reals$, and `\Nat` prints $\Nat$.
-- Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/functions.html#def-range) of a random variable,
+- Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/chapters/functions.html#def-range) of a random variable,
   prints as a calligraphic capital:
   `\dataset` prints $\dataset$, `\modelfam` prints $\modelfam$, and `\range` prints $\range$.
 

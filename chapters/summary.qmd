@@ -39,7 +39,7 @@ Follow its link for the reasons and the exceptions.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
 - [Link an earlier site's definition instead of defining a concept again](defining-terms.qmd#link-an-earlier-sites-definition):
-  before adding a definition or [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result),
+  before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
   search the same site and earlier sites for it, by name and by meaning.
 - [Put a definition restated in local notation in a recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div):
   a `.recall` div titled "Recall: " and the term, which links the original `#def-` div.
@@ -89,7 +89,7 @@ Follow its link for the reasons and the exceptions.
   and call each a "variable" or a "value" in the words too.
 - [Write each parameter with a Greek letter](notation.qmd#writing-parameters-with-greek-letters),
   such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)'s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), <!-- no-figure: a checklist entry, and the lads hyperplane example draws one -->
-  and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/functions.html#def-function).
+  and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
   A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter,
   even a capital Alpha that prints like a Latin A.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
@@ -126,7 +126,7 @@ Follow its link for the reasons and the exceptions.
 - [Support every claim](citations-evidence.qmd#why-claims-need-support)
   with a citation or with data.
 - [Back every claim that the page does not prove on the spot](citations-evidence.qmd#back-claims-with-examples)
-  with an example or a linked [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result).
+  with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
@@ -304,7 +304,7 @@ Follow its link for the reasons and the exceptions.
   as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](teaching.qmd#choose-unboxed-prose-or-a-div) by its type:
-  a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
+  a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
   and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [State the notation and its alternatives](teaching.qmd#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](teaching.qmd#lead-with-the-simplest-correct-form-of-a-definition).

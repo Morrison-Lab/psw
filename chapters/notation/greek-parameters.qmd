@@ -8,7 +8,7 @@ or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps
 The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space).
 Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$,
 for indices and counts, such as $i$, $n$, and $p$,
-and for [functions](https://morrison-lab.github.io/mcs/functions.html#def-function), such as $f$.
+and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$.
 A reader can then tell from the alphabet which symbols pick out the member
 and which ones vary within it.
 
@@ -18,7 +18,7 @@ and which ones vary within it.
 
 <!-- no-figure: the example compares two ways of writing one definition; the lads hyperplane example it links draws the hyperplane -->
 
-> ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
+> ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 >
 > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 

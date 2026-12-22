@@ -1,4 +1,4 @@
-When a new [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) is a case of a standard one,
+When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) is a case of a standard one,
 state it in the standard result's own words and symbols,
 and cite that result instead of deriving it again.
 Name the object that the standard result is about,

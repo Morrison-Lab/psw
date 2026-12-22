@@ -155,7 +155,7 @@ Follow these principles when introducing new [term](#def-term)s:
   For example, the [precision-recall curve](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve) of a score
   is followed by an example that plots the curve for one score on real data,
   not only a table of the curve's points.
-  For a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of one or two inputs,
+  For a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of one or two inputs,
   the example graphs one specific function that fits the definition,
   in 2D for one input,
   or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section.
@@ -191,7 +191,7 @@ Follow these principles when introducing new [term](#def-term)s:
   such as a set, a number, or a process,
   then says which members of that category the term covers
   (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)).
-  For example, define a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from a first set to a second set
+  For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set
   as a subset of the Cartesian product of the first set with the second
   that holds, for each element of the first set,
   exactly one ordered pair whose first entry is that element.
@@ -207,7 +207,7 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Define a statistical model by its distribution, and derive its other forms:**
   Define a regression model by the distribution of the outcome
   conditional on the covariates,
-  centered on a named mean [function](https://morrison-lab.github.io/mcs/functions.html#def-function).
+  centered on a named mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
   For example, define simple linear regression as
   $Y_i \mid X_i = x_i \sim \text{N}(\mu_i, \sigma^2)$, independently,
   with $\mu_i := \mu(x_i)$ and $\mu(x) := \beta_0 + \beta_x x$.
@@ -352,7 +352,7 @@ Follow these principles when introducing new [term](#def-term)s:
   and the right side expands that object's own definition.
   It does not describe the object in another way,
   because the step from one description to the other is a result.
-  For example, with the conditional expectation [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $\truemean$ and its prediction error $\prederrf{\truemean}$,
+  For example, with the conditional expectation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemean$ and its prediction error $\prederrf{\truemean}$,
   define the residual risk as $\popriskf{\truemean} = \E{\sqf{\prederrf{\truemean}}}$,
   not as $\popriskf{\truemean} = \E{\sqf{\Outvar - \E{\Outvar \mid \Predvar}}}$.
   The second form spells the function $\truemean$ out on the right
@@ -365,7 +365,7 @@ Follow these principles when introducing new [term](#def-term)s:
   every later definition about it uses the same symbols and the same concept.
   Do not coin an alias symbol or a synonym [term](#def-term) for it.
   For example, a theorem that decomposes the squared-error risk
-  and names the minimizing [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $\truemean$
+  and names the minimizing [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemean$
   fixes the residual risk as the risk $\popriskf{\truemean}$ of that function.
   A definition that names the residual risk through a second symbol for the same function
   leaves the reader to check that the two symbols denote one object.
@@ -375,7 +375,7 @@ Follow these principles when introducing new [term](#def-term)s:
   Build on terms that are already defined, and link them,
   instead of spelling out again what they mean.
   For example, define a mode of a distribution as an element of the
-  [argmax](https://morrison-lab.github.io/mds/algebra-basics.html#def-argmax) of its density or mass [function](https://morrison-lab.github.io/mcs/functions.html#def-function),
+  [argmax](https://morrison-lab.github.io/mds/algebra-basics.html#def-argmax) of its density or mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function),
   not by writing out the inequality that the argmax stands for.
   The inequality belongs in the definition of the argmax, which the reader can follow the link to.
   A definition that restates a linked term is longer to read and drifts from the original if either changes.
@@ -398,7 +398,7 @@ Follow these principles when introducing new [term](#def-term)s:
   > ✅ The bias is the expected value of the prediction error.
 
 - **Write a definition with an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) operator where one fits:**
-  When a quantity is a probability-weighted sum, or a probability-weighted integral, of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of a random variable,
+  When a quantity is a probability-weighted sum, or a probability-weighted integral, of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of a random variable,
   define it as the [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) of that function,
   not as the sum, or the integral, written out.
   The expectation operator already stands for the sum when the variable is discrete
@@ -433,12 +433,12 @@ Follow these principles when introducing new [term](#def-term)s:
   $$I(X; Y) \eqdef \entropyf{X} + \entropyf{Y} - \entropyf{X, Y},$$
 
   which is symmetric in $X$ and $Y$ at a glance,
-  and not as $\entropyf{Y} - \entropyf{Y \mid X}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/functions.html#def-function).
+  and not as $\entropyf{Y} - \entropyf{Y \mid X}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
   The other forms are results that follow from the definition.
 
 - **Define a probability distribution by its density or mass function:**
   Define a named distribution directly,
-  by its probability density [function](https://morrison-lab.github.io/mcs/functions.html#def-function) (pdf) or probability mass function (pmf)
+  by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf)
   and its support.
   State any relationship to other distributions as a theorem
   proved from those definitions.
@@ -1005,7 +1005,7 @@ Follow these principles when introducing new [term](#def-term)s:
   (see *Put only the defining equation in a definition, and state equivalences as results* above).
   A test: if each name has its own natural definition,
   they are two concepts.
-  For example, a loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) defined as the negative log of the predicted probability of the observed class
+  For example, a loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) defined as the negative log of the predicted probability of the observed class
   and a loss function defined as the [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy)
   between two distributions
   each have a natural definition,
@@ -1035,7 +1035,7 @@ Follow these principles when introducing new [term](#def-term)s:
   > ❌ A *function* assigns one output to each input.
   > The mean of a regression model is a function of the predictors.
   >
-  > ✅ The mean of a regression model is a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the predictors.
+  > ✅ The mean of a regression model is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors.
 
 - **Put a definition restated in local notation in a recall div:**
   []{#restate-a-definition-in-a-recall-div}
@@ -1054,14 +1054,14 @@ Follow these principles when introducing new [term](#def-term)s:
   ::: {.recall title="Recall: hyperplane"}
   <!-- no-figure: this example shows recall-div markup; the linked mds definition has the figure -->
   In this page's notation, a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-hyperplane)
-  is the [set](https://morrison-lab.github.io/mcs/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
+  is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
   with a nonzero [normal vector](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-normal-vector) $\vcoef$.
   :::
 
 - **Keep an entrenched misnomer, and clarify it once:**
   Some names the literature has fixed are technically wrong,
   such as "linear regression" for a model with an [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term),
-  whose mean is an [affine](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-affine-function) [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the predictors,
+  whose mean is an [affine](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-affine-function) [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors,
   not a [linear](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-linear-function) one
   (Ezra, 2026-10-28).
   Wherever the wording is yours, use the precise word:
@@ -1153,7 +1153,7 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Tell the [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept) of a function from the [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) of an expression:**
   The two are different objects
   (Ezra, 2026-11-22).
-  The intercept of a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $\truemeanfn$ is one of its values:
+  The intercept of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemeanfn$ is one of its values:
   the number $\truemeanfnf{0}$, where the graph of $\truemeanfn$ crosses the vertical axis.
   The intercept term of an expression is one of its terms:
   the constant term, such as $\intcoef$ in $\intcoef + \coef{\predvar} \predvar$.
@@ -1377,7 +1377,7 @@ $$\text{RSS} = \sum_{i=1}^n r_i^2.$$
 
 For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\intcoef$ and slope $\coef{\predvar}$,
 the [fitted value](notation.qmd#def-fitted-value) of observation $\iobs$ is $\intcoef + \coef{\predvar} \predvar_{\iobs}$,
-so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) of the two coefficients:
+so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 
 $$
 \RSS\paren{\intcoef, \coef{\predvar}} = \sum_{\iobs=1}^{\nobs} \paren{\outvar_{\iobs} - \intcoef - \coef{\predvar} \predvar_{\iobs}}^2.
@@ -1556,7 +1556,7 @@ Examples serve several crucial purposes:
   A mode, kernel, support, maximum, or median belongs to one object,
   and the sentence names that object.
   Name the object whose definition the characteristic is stated for,
-  such as the density [function](https://morrison-lab.github.io/mcs/functions.html#def-function), the distribution, the likelihood function, or the kernel,
+  such as the density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), the distribution, the likelihood function, or the kernel,
   and use "of the distribution" only when the definition is for distributions.
   Where a text moves from a distribution to its density function,
   say so once rather than switching silently.

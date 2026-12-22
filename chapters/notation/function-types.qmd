@@ -1,7 +1,7 @@
-Name the type of every [function](https://morrison-lab.github.io/mcs/functions.html#def-function) and procedure when you define it:
+Name the type of every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) and procedure when you define it:
 
-- the set it takes its argument from (its [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain))
-- the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain))
+- the set it takes its argument from (its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain))
+- the set its values lie in (its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain))
 - for each input and output, what kind of mathematical object it is
 
 Say "function".
@@ -19,7 +19,7 @@ and the arrow gives the symbols that later formulas use.
 Keep the verb "maps" for what the function does to each element,
 <!-- check-literal-math-letters: allow -->
 as in "$f$ maps each $a \in A$ to $f(a)$",
-because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/functions.html#def-function).
+because "maps" names the element-to-value step in the [definition of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 A phrase that uses "mapping" to name the two sets reads as a statement about elements,
 so the reader must work out that it names two sets.
 The textbook *Mathematics for Computer Science* [@lehman2015mathematics] uses the same split:
@@ -76,7 +76,7 @@ so it is not one of the inputs that specify the procedure.
 > ✅ Let $f, g\colon \posints \to \reals$ be functions from the positive integers to the real numbers. <!-- check-term-links: allow: the rule above links the definition of a function -->
 
 The ❌ version uses "mapping", the verb for elements, to name the two sets.
-The ✅ version names the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/functions.html#def-codomain) in words, with "from" and "to",
+The ✅ version names the [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) in words, with "from" and "to",
 and in arrow notation.
 
 :::

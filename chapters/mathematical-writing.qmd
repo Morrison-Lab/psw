@@ -137,7 +137,7 @@ A sentence that runs into a display introduces the symbol its relation words nam
 - "less than" introduces $<$, and "greater than" introduces $>$;
 - "equals" introduces $=$.
 
-A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)'s title names a relation in the same way,
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)'s title names a relation in the same way,
 so the result's math shows it.
 When the formula shows a stronger relation than the sentence names,
 such as an equality the sentence calls a proportionality,
@@ -506,7 +506,7 @@ Delete the symbol, or use it in the statement that needs it.
 
 # Deleting a symbol that is named and never used
 
-> ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/functions.html#def-function) $f$ on a compact space is bounded.
+> ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f$ on a compact space is bounded.
 >
 > ✅ Every continuous real-valued function on a compact space is bounded.
 

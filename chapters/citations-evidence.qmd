@@ -977,7 +977,7 @@ This section is adapted from @zhou2024, used under the MIT License.
 Say what you adapted.
 A credit names the content
 (definitions,
-[result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)s,
+[result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)s,
 examples, data, or wording),
 the structure (the order of topics and the section outline),
 or both.
