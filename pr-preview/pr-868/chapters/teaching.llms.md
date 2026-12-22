@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:34:47 (PST)
+Last modified: 2026-12-22 14:47:12 (PST)
 
 > **NOTE:**
 >
@@ -717,7 +717,7 @@ A chunk that exists for the author and the build is not part of the analysis tha
 Hide a chunk when its only job is one of these:
 
 - **Check the page’s own claims**: a `stopifnot()` call or an `assert` statement that fails the build unless a number quoted in the prose matches the number the code computes, such as an `identical()` or `all.equal()` comparison, or a tolerance for floating-point values.
-- **Check that two versions agree**: a call that fails the build unless the Python tab matches the R tab.
+- **Check that two versions agree**: a check that fails the build unless the Python tab matches the R tab.
 - **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
 
 Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.
