@@ -408,6 +408,37 @@ In the ✅ version, the link takes the reader to the model's definition.
 
 :::
 
+[]{#link-claims-about-earlier-work}
+A sentence saying that the notes already did something,
+such as "these notes have already fit this model" or "we showed earlier that the estimator is unbiased",
+also makes a claim about the notes themselves.
+Link the words that name the work to the place that did it,
+and read that place to confirm that it did what the sentence says
+(Ezra, 2026-11-12).
+If no place did it, the claim is false, and no link can repair it.
+Rewrite the sentence to state the fact or the assumption directly.
+
+::: {#exm-link-claims-about-earlier-work}
+
+# Correcting a claim about a model that no page fits
+
+<!-- no-figure: the example is about whether a sentence is true of the notes; it has no data or results to plot -->
+
+An exercise in the DATA 571 notes on support vector machines opened with this claim:
+
+> ❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
+> A logistic regression on two inputs returned ... <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
+>
+> ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. <!-- check-term-links: allow: quote of the corrected lds exercise -->
+> Suppose a logistic regression fit on two inputs returned ... <!-- check-term-links: allow: quote of the corrected lds exercise -->
+
+No page of the notes fit a model with the coefficients that the exercise went on to list,
+so a reader who went looking for the fit would not find one.
+The ✅ version poses the coefficients as an assumption,
+which is all that the exercise needs (lds#2356).
+
+:::
+
 In [Quarto](https://quarto.org/docs/authoring/cross-references.html),
 use a cross-reference such as `@def-confidence-interval`
 for a definition or result in the same document,
