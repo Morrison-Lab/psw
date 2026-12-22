@@ -95,7 +95,7 @@ the selection of the observations,
 or the process that produced their values.
 Say that the data were "randomly sampled from" a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)
 or a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process),
-and link each term to its definition.
+and link each term to its definition. <!-- check-term-links: allow: "term" here is the ordinary word -->
 For a sample drawn from a population, link [random sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) too.
 
 ::: {#exm-source-of-randomness}
@@ -106,14 +106,14 @@ For a sample drawn from a population, link [random sample](https://morrison-lab.
 
 > ❌ The model is fit to a random training set.
 >
-> ✅ The model is fit to a training set randomly sampled from a population.
+> ✅ The model is fit to a training set randomly sampled from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population).
 
 > ❌ The simulated outcomes are random.
 >
-> ✅ The simulated outcomes are randomly sampled from a data-generating process.
+> ✅ The simulated outcomes are randomly sampled from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process).
 
 The ❌ versions do not say what varies from one dataset to the next.
 The ✅ versions name the source,
-so a reader can tell which distribution the random variables describe.
+so a reader can tell which [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) the [random variables](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) describe.
 
 :::
