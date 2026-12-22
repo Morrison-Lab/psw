@@ -185,6 +185,25 @@ Follow these principles when introducing new [term](#def-term)s:
   A reader who looks up a term should find the term first,
   and the definition then reads as one statement about that term.
 
+- **Define a term by what it is, not by what it does:**
+  []{#define-by-what-it-is}
+  After the term, the defining sentence names the category of what the term refers to,
+  such as a set, a number, or a process,
+  then says which members of that category the term covers
+  (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)).
+  For example, define a [function](https://morrison-lab.github.io/mcs/functions.html#def-function) from a first set to a second set
+  as a subset of the Cartesian product of the first set with the second
+  that holds, for each element of the first set,
+  exactly one ordered pair whose first entry is that element.
+  Do not define it as something that "assigns to each element of the first set exactly one element of the second":
+  that sentence says what a function does,
+  and leaves the reader to guess what kind of object a function is.
+  Put what the term does, such as "a function maps each input to one output,"
+  in a remark after the definition.
+  The definition of a term for an activity says which activity it is,
+  as in "*Estimation* is the computation of a value for a parameter from a sample"
+  (@exm-activity-quality-estimation).
+
 - **Define a statistical model by its distribution, and derive its other forms:**
   Define a regression model by the distribution of the outcome
   conditional on the covariates,
