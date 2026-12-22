@@ -410,7 +410,7 @@ In the ✅ version, the link takes the reader to the model's definition.
 
 []{#link-claims-about-earlier-work}
 A sentence saying that the notes already did something,
-such as "these notes have already fit this model" or "we showed earlier that the estimator is unbiased",
+such as "these notes have already fit this model" or "we showed earlier that the [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) is unbiased",
 also makes a claim about the notes themselves.
 Link the words that name the work to the place that did it,
 and read that place to confirm that it did what the sentence says
@@ -432,7 +432,7 @@ An exercise in the DATA 571 notes on support vector machines opened with this cl
 > ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. <!-- check-term-links: allow: quote of the corrected lds exercise -->
 > Suppose a logistic regression fit on two inputs returned ... <!-- check-term-links: allow: quote of the corrected lds exercise -->
 
-No page of the notes fit a model with the coefficients that the exercise went on to list,
+No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) that the exercise went on to list,
 so a reader who went looking for the fit would not find one.
 The ✅ version poses the coefficients as an assumption,
 which is all that the exercise needs (lds#2356).
