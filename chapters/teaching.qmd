@@ -298,7 +298,7 @@ or speaks to the reader about something else.
 
 - A remark (`#rem-`) holds commentary on the definition, result, or example just before it,
   such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.
-  A synonym stays in the div of the term it names,
+  A synonym stays in the div of the [term](defining-terms.qmd#def-term) it names,
   as the "Name the synonyms" guideline in the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section says.
 - A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
   - `.callout-warning` holds a common mistake the reader might make.
