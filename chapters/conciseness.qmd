@@ -38,6 +38,8 @@ do so.
   - "make a decision" → "decide"
   - "give consideration to" → "consider"
   - "is able to" → "can"
+  - "the standardization of feature $i$" → "standardizing feature $i$"
+    (see [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs))
 
 Remember: concise writing is not about making every sentence as short as possible,
 but about removing words that do not contribute to meaning or clarity.
@@ -103,6 +105,8 @@ Passive voice is the right choice in a few cases:
 - The actor would be a vague "someone" or "one", and no real person or group acts.
 
 When none of these applies, rewrite the sentence with an active verb.
+Also [rewrite hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs),
+as in "the decomposition of the matrix" for "decomposing the matrix".
 
 # Write about the ideas, not the document
 
