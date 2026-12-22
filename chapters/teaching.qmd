@@ -1074,7 +1074,7 @@ End such a chunk with an expression that shows its result:
 - **A result that the next chunk displays**: merge the two chunks,
   rather than printing the result twice.
 
-A chunk hidden with `#| include: false` is exempt,
+A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is exempt,
 because the reader never sees its code.
 
 ::: {#exm-visible-chunk-result}
