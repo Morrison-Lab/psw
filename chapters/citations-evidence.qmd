@@ -11,6 +11,8 @@ format:
     output-file: citations-evidence.docx
 ---
 
+<!-- check-page-figures: allow: this page gives rules for citing and crediting sources, and no figure shows an idea of it -->
+
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments.
 This principle is fundamental to maintaining credibility,
 enabling verification,
