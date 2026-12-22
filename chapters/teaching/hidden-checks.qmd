@@ -2,9 +2,9 @@ A chunk that exists for the author and the build is not part of the analysis tha
 Hide it with `#| include: false`.
 Textbooks do not print the checks that guard their own prose against their numbers
 (Ezra, 2026-11-14, on Morrison-Lab/lds#2513's thread:
-"have you ever seen a textbook put results checks like the ones you wrote in reader facing content?").
-<!-- check-term-links: allow: "results" here is a verbatim quotation, not a use of the defined term -->
-
+"have you ever seen a textbook put
+results checks like the ones <!-- check-term-links: allow: quotation -->
+you wrote in reader facing content?").
 
 Hide a chunk when its only job is one of these:
 
