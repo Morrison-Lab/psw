@@ -2,7 +2,7 @@ In teaching notes,
 a claim about what a method does is an empirical or a theoretical claim like any other.
 Back it on the page:
 add an example that shows the behavior on real data,
-or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) whose proof establishes it,
+or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) whose proof establishes it,
 and link the claim's words to that example or result,
 as the [Link the words, not a trailing citation](#link-the-words) section asks.
 A claim with nothing behind it asks the reader to take the method's behavior on trust,
@@ -11,7 +11,7 @@ or recognize it in their own data.
 
 The same holds for every mathematical or statistical claim
 that the page does not prove right after stating it (Ezra, 2026-12-03).
-Link the claim's words to the [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) that proves it,
+Link the claim's words to the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that proves it,
 wherever that result is:
 on the same page,
 on another page of the same site,

@@ -3,7 +3,7 @@ Put every block that has a type in a div or callout of that type,
 and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks
 (Ezra, 2026-10-02: "the div structure helps with reading").
 The frame of a div tells the reader what kind of block they are about to read,
-so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) finds it by its frame.
+so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame.
 A frame around every paragraph tells the reader nothing.
 
 Give a block a div or a callout when it is one of these:

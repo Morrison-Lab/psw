@@ -311,7 +311,7 @@ because it speaks to the reader.
 
 # Moving a software tip out of a remark
 
-> ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function),
+> ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function),
 > a remark says: "R's `plogis()` computes this function."
 >
 > ✅ That sentence goes in a `.callout-tip` after the definition.
@@ -373,7 +373,7 @@ For teaching materials, four further rules keep definitions findable.
   so nothing can link to it.
 - Never nest one theorem-type div inside another.
   The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`.
-  A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/functions.html#def-function), <!-- check-term-links: allow -->
+  A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), <!-- check-term-links: allow -->
   gets its own div after the general case, and the two link to each other.
 - Keep only the definition in a `#def-` div.
   Put the properties of the defined object, such as the symmetry and idempotence of a matrix,
@@ -526,7 +526,7 @@ The same method then applies to a [data set](https://morrison-lab.github.io/sds/
 # Showing the data at first mention
 
 > ❌ Slides 3 to 9 discuss the spam data's 57 predictors, its class imbalance,
-> and the loss [function](https://morrison-lab.github.io/mcs/functions.html#def-function) we will minimize.
+> and the loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) we will minimize.
 > Slide 10 shows a table of the first rows.
 >
 > ✅ Slide 3 introduces the spam data and shows a table of its first rows
@@ -1063,7 +1063,7 @@ End such a chunk with an expression that shows its result:
 - **Loaded data**: show its first rows, such as `hers |> head()`,
   which stays short whether the object is a tibble or a data frame.
 - **A computed value**: print it.
-- **A defined [function](https://morrison-lab.github.io/mcs/functions.html#def-function)**: call it once on a small example.
+- **A defined [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)**: call it once on a small example.
   If the call draws random numbers,
   check that a later chunk sets its own seed before the next random draw,
   so that the extra call does not change later results.
@@ -1258,7 +1258,7 @@ does the prose mention the code?
 
 - `#| code-fold: show` when the prose mentions the code.
   The choice of `show` holds whether the code produces output outside the chunk or not,
-  and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/functions.html#def-function)s or objects that later chunks use.
+  and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)s or objects that later chunks use.
   Such a chunk still ends by showing what it defined
   (see [Make every visible code chunk show a result](#make-every-visible-code-chunk-show-a-result)).
   The code starts open, and a reader who wants to focus on the output can hide it.
@@ -1400,7 +1400,7 @@ where it can only list two.
 Once the material spans several pages,
 open each page with a list of its prerequisites
 (Ezra, 2026-12-03, on lds#3653):
-the definitions and [results](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) on other pages that the page uses.
+the definitions and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) on other pages that the page uses.
 A reader who arrives from a search or a link
 can then see what to review before reading on.
 

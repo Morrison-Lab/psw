@@ -1,4 +1,4 @@
-A [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result) holds only under its hypotheses.
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses.
 A statement that leaves one out is false,
 even when every case that its author had in mind meets the missing hypothesis.
 Before you state a result,

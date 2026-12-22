@@ -15,7 +15,7 @@ Ball notation is easier to read for three reasons:
   instead of a computation that the reader must interpret.
 - It names the set,
   so the same symbol can serve as the set that a [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) runs over,
-  the [domain](https://morrison-lab.github.io/mcs/functions.html#def-domain) of a function,
+  the [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) of a function,
   or a set to compare with another.
 - It extends the [double inequality](#def-double-inequality) rule.
   On the real line,

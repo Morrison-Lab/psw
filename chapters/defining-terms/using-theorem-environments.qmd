@@ -38,7 +38,7 @@ When more than one name fits,
 test the names in the order corollary, lemma, theorem, proposition,
 and use the first one that fits.
 For example, on a page about [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression),
-the symmetry of the [logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function),
+the symmetry of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function),
 $\sigmoidf{-\logodds} = 1 - \sigmoidf{\logodds}$,
 is a proposition.
 The identity is elementary,
