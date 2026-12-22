@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 14:03:27 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 14:27:18 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -867,7 +867,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Generate the figure from code, such as R, Graphviz, or Mermaid, so that it changes when the example changes.</p></li>
 <li><p>Writers: before finishing a page or section, list the objects it defines or computes, and draw each one that has a standard picture.</p></li>
-<li><p>Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a <code>&lt;!-- no-figure: reason --&gt;</code> comment that says why no figure fits. The checks in this section each read one div or one claim, so none of them reports a page that has no figure at all, and only a human reviewer reads that comment at the page level (<a href="https://github.com/Morrison-Lab/gha/issues/2477">gha#2477</a> proposes a check for it).</p></li>
+<li><p>Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a <code>&lt;!-- no-figure: reason --&gt;</code> comment that says why no figure fits. The checks in this section each read one div or one claim. <!-- removed-content-ok: reworded because check-page-figures now reports pages with no figure --> gha’s <a href="https://github.com/Morrison-Lab/gha/issues/2477"><code>check-page-figures</code></a> reports a page that holds three or more definition and example divs and no figure. A page that has no figure and fewer divs than that gets no report, so a human reviewer reads its <code>&lt;!-- no-figure: reason --&gt;</code> comment. A page that the check reports takes <code>&lt;!-- check-page-figures: allow: reason --&gt;</code> instead.</p></li>
 <li><p>Prerequisite notes follow the same rule as course lectures. A prerequisite page that is only definitions and algebra needs an applied example and a figure.</p></li>
 <li><p>Place each figure directly after the sentence that first refers to it. Do not refer to a figure, table, or result that appears later in the document, because the reader encounters the reference before the thing it points to. This rule is for teaching materials, which are reading copies. A journal submission may collect its figures at the end, as <a href="../chapters/paper-organization.html#figures-and-tables">Figures and tables</a> describes.</p></li>
 <li><p>Make each figure follow the accessibility rules below.</p></li>
@@ -1127,7 +1127,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with <code>#| include: false</code>. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones <!-- check-term-links: allow: quotation --> you wrote in reader facing content?”).</p>
 <p>Hide a chunk when its only job is one of these:</p>
 <ul>
-<li><strong>Check the page’s own claims</strong>: a <code>stopifnot()</code>, <code>assert</code>, or <code>identical()</code> call that fails the build unless a number quoted in the prose matches the number the code computes.</li>
+<li><strong>Check the page’s own claims</strong>: a <code>stopifnot()</code> or <code>assert</code> call that fails the build unless a number quoted in the prose matches the number the code computes, with <code>identical()</code> or <code>all.equal()</code> as the comparison inside it.</li>
 <li><strong>Check that two versions agree</strong>: a call that fails the build unless the Python tab matches the R tab.</li>
 <li><strong>Compute values for inline prose</strong>: the values that <code>`r`</code> or <code>`{python}`</code> inline code reads.</li>
 </ul>

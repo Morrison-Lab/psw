@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:03:27 (PST)
+Last modified: 2026-12-22 14:27:18 (PST)
 
 > **NOTE:**
 >
@@ -468,7 +468,7 @@ Connecting an abstract idea to a concrete case, and pairing words with a figure,
 
 - Writers: before finishing a page or section, list the objects it defines or computes, and draw each one that has a standard picture.
 
-- Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits. The checks in this section each read one div or one claim, so none of them reports a page that has no figure at all, and only a human reviewer reads that comment at the page level ([gha#2477](https://github.com/Morrison-Lab/gha/issues/2477) proposes a check for it).
+- Reviewers: for each page or section that a pull request changes and that has no figure, name a figure that would show its idea, or ask the writer for a `<!-- no-figure: reason -->` comment that says why no figure fits. The checks in this section each read one div or one claim. gha’s [`check-page-figures`](https://github.com/Morrison-Lab/gha/issues/2477) reports a page that holds three or more definition and example divs and no figure. A page that has no figure and fewer divs than that gets no report, so a human reviewer reads its `<!-- no-figure: reason -->` comment. A page that the check reports takes `<!-- check-page-figures: allow: reason -->` instead.
 
 - Prerequisite notes follow the same rule as course lectures. A prerequisite page that is only definitions and algebra needs an applied example and a figure.
 
@@ -716,7 +716,7 @@ A chunk that exists for the author and the build is not part of the analysis tha
 
 Hide a chunk when its only job is one of these:
 
-- **Check the page’s own claims**: a `stopifnot()`, `assert`, or `identical()` call that fails the build unless a number quoted in the prose matches the number the code computes.
+- **Check the page’s own claims**: a `stopifnot()` or `assert` call that fails the build unless a number quoted in the prose matches the number the code computes, with `identical()` or `all.equal()` as the comparison inside it.
 - **Check that two versions agree**: a call that fails the build unless the Python tab matches the R tab.
 - **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
 
