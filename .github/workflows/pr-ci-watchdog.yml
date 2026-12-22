@@ -1,0 +1,36 @@
+# Starts the CI that never started on an open pull request's head (psw#750,
+# gha#2293).
+# GitHub sometimes delivers no `pull_request` event for a push,
+# and a run that does not exist cannot be re-run.
+# Name only workflows that run on every pull request,
+# have no path filters,
+# and declare a `workflow_dispatch` input `pr_number`
+# that makes a dispatched run check the PR as its `pull_request` run does.
+# content-checks.yml diffs against the PR's base,
+# so it joins this list once the gha workflow takes a PR number.
+name: PR CI watchdog
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pr-ci-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    permissions:
+      actions: write
+      issues: write
+      checks: read
+      pull-requests: read
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/pr-ci-watchdog.yml@v3
+    with:
+      workflows: check-spelling.yaml
+      # min-age-minutes: 20
+      # dry-run: true

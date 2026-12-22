@@ -14,6 +14,16 @@ on:
   pull_request:
     branches:
       - main
+  # Lets pr-ci-watchdog.yml start this check on a PR head whose
+  # pull_request run never started (psw#750).
+  # The run checks out the PR's branch and reads the whole tree,
+  # so the number only tells the run which PR it was started for.
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Number of the pull request whose branch this run checks.
+        required: false
+        type: number
 
 jobs:
   check:
