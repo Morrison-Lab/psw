@@ -319,7 +319,7 @@ as a gerund or a plain verb.
 >
 > ✅ We multiplied the two matrices. <!-- check-term-links: allow: example sentence -->
 
-A suffix such as -tion, -sion, -ment, -ance, or -al only suggests a hidden verb.
+A noun ending, such as -tion, -sion, -ance, or -al, only suggests a hidden verb.
 The test is whether a verb of the same root,
 such as "standardize", "decompose", or "multiply",
 says the same without adding words.
