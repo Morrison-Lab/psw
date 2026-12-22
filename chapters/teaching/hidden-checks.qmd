@@ -8,8 +8,9 @@ you wrote in reader facing content?").
 
 Hide a chunk when its only job is one of these:
 
-- **Check the page's own claims**: a `stopifnot()`, `assert`, or `identical()` call
-  that fails the build unless a number quoted in the prose matches the number the code computes.
+- **Check the page's own claims**: a `stopifnot()` or `assert` call
+  that fails the build unless a number quoted in the prose matches the number the code computes,
+  with `identical()` or `all.equal()` as the comparison inside it.
 - **Check that two versions agree**: a call that fails the build unless the Python tab matches the R tab.
 - **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
 
