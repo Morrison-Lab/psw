@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 12:45:10 (PST)
+Last modified: 2026-12-22 13:02:24 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -551,7 +551,7 @@ This section is adapted from @zhou2024, used under the MIT License.
 :::
 ```
 
-Say what you adapted. A credit names the content (definitions, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)s, examples, data, or wording), the structure (the order of topics and the section outline), or both. “Adapted from” alone does not tell a reader which parts follow the source, and a license that limits adaptation, such as ShareAlike or NonCommercial, applies differently to each. When the adaptation differs from the source in a way a reader would want to know, say how in one clause.
+Say what you adapted. A credit names the content (definitions, [result](https://morrison-lab.github.io/mcs/proof-writing.html#def-result)s, examples, data, or wording), the structure (the order of topics and the section outline), or both. “Adapted from” alone does not tell a reader which parts follow the source, and a license that limits adaptation, such as ShareAlike or NonCommercial, applies differently to each. When the adaptation differs from the source in a way a reader would want to know, say how in a few words.
 
 ❌ A credit that does not say what was adapted:
 
