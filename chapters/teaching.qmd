@@ -13,6 +13,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the examples are paired text rules about writing, with no data or model to plot -->
+
 Lecture notes, slides, and problem sets teach rather than report.
 The general rules for scientific writing in the other chapters still apply.
 This chapter adds the rules that apply to teaching materials in particular.
