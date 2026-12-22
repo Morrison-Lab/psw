@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-21 19:15:08 (PST)
+Last modified: 2026-12-21 21:24:55 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -261,6 +261,20 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 In [Quarto](https://quarto.org/docs/authoring/cross-references.html), use a cross-reference such as `@def-confidence-interval` for a definition or result in the same document, so the link updates when numbering changes (see [Defining terms clearly](../chapters/defining-terms.llms.md)). For a target on another page, use an ordinary link to that page’s anchor.
 
+A sentence saying that the notes already did something, such as “these notes have already fit this model” or “we showed earlier that the [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) is unbiased”, makes a claim about the notes themselves. Link the words that name the work to the place that did it, and read that place to confirm that it did what the sentence says (Ezra, 2026-11-12). If no place did it, the claim is false, and no link can repair it. Rewrite the sentence to state the fact or the assumption directly.
+
+> **NOTE:**
+>
+> **Example 6 (Correcting a claim about a model that no page fits)**  
+>
+> An [exercise in the DATA 571 notes on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) opened with this claim:
+>
+> > ❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. A logistic regression on two inputs returned …
+> >
+> > ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. Suppose a logistic regression fit on two inputs returned …
+>
+> No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) that the exercise went on to list, so a reader who went looking for the fit would not find one. The ✅ version poses the coefficients as an assumption, which is all that the exercise needs (lds#2356).
+
 Leave a link out only for a reason such as one of the following:
 
 - the target is private, such as a repository of graded homework;
@@ -269,7 +283,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 6 (Adding links a reader would use)**  
+> **Example 7 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -279,7 +293,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 7 (Linking a prerequisite course)**  
+> **Example 8 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -293,7 +307,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 8 (Ordering a Further reading list on additive models)**  
+> **Example 9 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -310,7 +324,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 9 (Linking a term that no notes site covers)**  
+> **Example 10 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -331,7 +345,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 10 (Citing a definition’s Wikipedia article)**  
+> **Example 11 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -347,7 +361,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 11 (Linking a named theorem to its Wikipedia article)**  
+> **Example 12 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -357,7 +371,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 12 (Linking the claim instead of pointing to it)**  
+> **Example 13 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -369,7 +383,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 13 (Crediting one section of another course’s syllabus)**  
+> **Example 14 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -387,7 +401,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 14 (Citing the figure that a layout follows)**  
+> **Example 15 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -401,7 +415,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 15 (Placing a citation after a definition)**  
+> **Example 16 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -415,7 +429,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 16 (Citing one source once in a definition)**  
+> **Example 17 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
 > >
@@ -497,7 +511,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 17 (Crediting Chebyshev’s inequality)**  
+> **Example 18 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -583,7 +597,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 18 (Naming the author who uses a word)**  
+> **Example 19 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -608,7 +622,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 19 (Dating a claim about a package)**  
+> **Example 20 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
