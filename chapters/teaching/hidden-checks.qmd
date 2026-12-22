@@ -1,3 +1,5 @@
+<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
 A chunk that exists for the author and the build is not part of the analysis that the reader learns from.
 Hide it with `#| include: false`.
 Ezra put the case as a question
