@@ -311,9 +311,9 @@ such as "perform", "carry out", "make", or "conduct".
 Use the verb that shares the noun's root,
 as a gerund or a plain verb.
 
-> ❌ The decomposition of the matrix reveals its rank. <!-- check-term-links: allow: example sentence -->
+> ❌ The decomposition of the matrix took several steps. <!-- check-term-links: allow: example sentence -->
 >
-> ✅ Decomposing the matrix reveals its rank. <!-- check-term-links: allow: example sentence -->
+> ✅ Decomposing the matrix took several steps. <!-- check-term-links: allow: example sentence -->
 
 > ❌ We carried out a multiplication of the two matrices. <!-- check-term-links: allow: example sentence -->
 >

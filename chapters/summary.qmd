@@ -247,7 +247,7 @@ Follow its link for the reasons and the exceptions.
 - [Write positive statements](inclusive-writing.qmd#write-positive-statements),
   and [avoid double negatives](conciseness.qmd#avoid-double-negatives).
 - [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs), <!-- check-title-references: allow -->
-  including "the standardization of X" for "standardizing X".
+  including "the standardization of X" → "standardizing X".
 - [Put one idea in each sentence](inclusive-writing.qmd#put-one-idea-in-each-sentence).
 - [State every step and every point](inclusive-writing.qmd#state-every-step-and-every-point).
 - [Say what numbers and symbols mean](inclusive-writing.qmd#say-what-numbers-and-symbols-mean).

@@ -106,7 +106,7 @@ Passive voice is the right choice in a few cases:
 
 When none of these applies, rewrite the sentence with an active verb.
 Also [rewrite hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs),
-as in "the decomposition of the matrix" for "decomposing the matrix". <!-- check-term-links: allow: example phrase, not a use of the term -->
+as in "the decomposition of the matrix" → "decomposing the matrix". <!-- check-term-links: allow: example phrase, not a use of the term -->
 
 # Write about the ideas, not the document
 
