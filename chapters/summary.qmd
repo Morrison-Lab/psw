@@ -436,7 +436,7 @@ Follow its link for the reasons and the exceptions.
 - [Fix the parts of a project that the rubric grades](teaching.qmd#limit-a-project-so-that-one-rubric-fits),
   and let students choose the question.
 - [Turn a rubric into a peer-review checklist](teaching.qmd#turn-a-rubric-into-a-peer-review-checklist)
-  by removing the points and any item that gives away an answer.
+  by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
 - [Pair every question with an objective](assessment.qmd#match-each-question-to-an-objective)
   and with practice that the course gave.
   Add a question for an objective that no assessment tests,
