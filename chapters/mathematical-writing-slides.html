@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:31:34 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 13:01:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -378,14 +378,14 @@
 <p>❌ Delta of <span class="math inline">\(\vx\)</span> and <span class="math inline">\(\vecf{\mean}\)</span>, squared, is the sum from <span class="math inline">\(i\)</span> equals 1 to <span class="math inline">\(p\)</span> of <span class="math inline">\(\vq_i\)</span> transpose times <span class="math inline">\(\vx\)</span> minus <span class="math inline">\(\vecf{\mean}\)</span>, squared, over <span class="math inline">\(\eigval_i\)</span>.</p>
 <p>✅ The squared Mahalanobis distance from <span class="math inline">\(\vx\)</span> to <span class="math inline">\(\vecf{\mean}\)</span> is a sum over the orthonormal eigenvectors <span class="math inline">\(\vq_1, \ldots, \vq_p\)</span> of <span class="math inline">\(\covmat\)</span>. Each eigenvector contributes the squared <a href="https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates">coordinate</a> of <span class="math inline">\(\devof{\vx}{\vecf{\mean}}\)</span> along it, divided by its eigenvalue.</p>
 </blockquote>
-<p>The ❌ sentence pronounces the symbols. A reader who cannot read the formula cannot read that sentence either. The sentence is also ambiguous: its second “squared” could apply to <span class="math inline">\(\vecf{\mean}\)</span> alone or to the whole product.</p>
+<p>The ❌ sentence pronounces the symbols. A reader who cannot read the formula gains little from that sentence. The sentence is also ambiguous: its second “squared” could apply to <span class="math inline">\(\vecf{\mean}\)</span> alone or to the whole product.</p>
 <p>The ✅ version names the distance, the eigenvectors, the coordinates, and the eigenvalues. It lets the reader see what the formula implies: a difference along an eigenvector with a large eigenvalue adds less to the squared distance than an equal difference along an eigenvector with a small eigenvalue. The <a href="https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#thm-mahalanobis-eigen">theorem that states this formula</a> gives it in both forms.</p>
 </div>
 </div>
 <p>To turn a sentence into a formula:</p>
 <ol type="1">
 <li>Restate the sentence as a comparison of two quantities, with a verb that names the relation: “is”, “exceeds”, or “is at most”.</li>
-<li>Define a symbol for each quantity. A symbol for a count stands for the number, not for the objects that are counted.</li>
+<li>Define a symbol for each quantity that the comparison is built from. A symbol for a count stands for the number, not for the objects that are counted.</li>
 <li>Put the symbol for the relation between the two quantities.</li>
 <li>Apply the operations in the order that the meaning requires. That order can differ from the order of the words: “the mean of the squares” squares first, and “the square of the mean” squares last.</li>
 <li>Test the formula with numbers that make the sentence true.</li>
@@ -411,7 +411,7 @@
 <li>Turn your version into the other form.</li>
 <li>Compare the result with the original. <!-- check-term-links: allow: here the result is the output of step 2, not a mathematical result --></li>
 </ol>
-<p>Look for a condition that one form leaves out. Look also for an operation that the two forms apply in a different order. The <a href="#/check-the-finished-pair-symbol-by-symbol">Check the finished pair symbol by symbol</a> section gives the next check. No check can tell whether a translation keeps the meaning, so reviewers apply this rule by reading each pair.</p>
+<p>Look for a condition that one form leaves out. Look also for an operation that the two forms apply in a different order. The <a href="#/check-the-finished-pair-symbol-by-symbol">Check the finished pair symbol by symbol</a> section gives the next check. No automated check can tell whether a translation keeps the meaning, so reviewers apply this rule by reading each pair.</p>
 <h4 id="check-the-finished-pair-symbol-by-symbol">Check the finished pair symbol by symbol</h4>
 <p>Check every <a href="../chapters/defining-terms.html#def-term">term</a> in the sentence against the formula, symbol by symbol. The words and the symbols must name the same quantity, the same data, and the same kind of average. When you change one, change the other in the same edit.</p>
 <div id="exm-prose-matches-math" class="theorem example">

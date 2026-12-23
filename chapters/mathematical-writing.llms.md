@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 11:31:34 (PST)
+Last modified: 2026-12-23 13:01:41 (PST)
 
 > **NOTE:**
 >
@@ -98,14 +98,14 @@ To turn a formula into a sentence:
 > >
 > > ✅ The squared Mahalanobis distance from $\vx$ to $\vecf{\mean}$ is a sum over the orthonormal eigenvectors $\vq_1, \ldots, \vq_p$ of $\covmat$. Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\devof{\vx}{\vecf{\mean}}$ along it, divided by its eigenvalue.
 >
-> The ❌ sentence pronounces the symbols. A reader who cannot read the formula cannot read that sentence either. The sentence is also ambiguous: its second “squared” could apply to $\vecf{\mean}$ alone or to the whole product.
+> The ❌ sentence pronounces the symbols. A reader who cannot read the formula gains little from that sentence. The sentence is also ambiguous: its second “squared” could apply to $\vecf{\mean}$ alone or to the whole product.
 >
 > The ✅ version names the distance, the eigenvectors, the coordinates, and the eigenvalues. It lets the reader see what the formula implies: a difference along an eigenvector with a large eigenvalue adds less to the squared distance than an equal difference along an eigenvector with a small eigenvalue. The [theorem that states this formula](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#thm-mahalanobis-eigen) gives it in both forms.
 
 To turn a sentence into a formula:
 
 1.  Restate the sentence as a comparison of two quantities, with a verb that names the relation: “is”, “exceeds”, or “is at most”.
-2.  Define a symbol for each quantity. A symbol for a count stands for the number, not for the objects that are counted.
+2.  Define a symbol for each quantity that the comparison is built from. A symbol for a count stands for the number, not for the objects that are counted.
 3.  Put the symbol for the relation between the two quantities.
 4.  Apply the operations in the order that the meaning requires. That order can differ from the order of the words: “the mean of the squares” squares first, and “the square of the mean” squares last.
 5.  Test the formula with numbers that make the sentence true.
@@ -134,7 +134,7 @@ After either translation, translate back:
 2.  Turn your version into the other form.
 3.  Compare the result with the original.
 
-Look for a condition that one form leaves out. Look also for an operation that the two forms apply in a different order. The [Check the finished pair symbol by symbol](#check-the-finished-pair-symbol-by-symbol) section gives the next check. No check can tell whether a translation keeps the meaning, so reviewers apply this rule by reading each pair.
+Look for a condition that one form leaves out. Look also for an operation that the two forms apply in a different order. The [Check the finished pair symbol by symbol](#check-the-finished-pair-symbol-by-symbol) section gives the next check. No automated check can tell whether a translation keeps the meaning, so reviewers apply this rule by reading each pair.
 
 ### 1.6.2 Check the finished pair symbol by symbol
 
