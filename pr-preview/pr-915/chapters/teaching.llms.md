@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 09:33:35 (PST)
+Last modified: 2026-12-23 09:46:57 (PST)
 
 > **NOTE:**
 >
@@ -166,9 +166,9 @@ Before writing the pages of a data analysis course, choose its first lesson, dat
 
 In the first lesson, have students answer one real question from start to finish:
 
-- load a dataset;
-- keep the rows that the question needs;
-- plot the answer.
+1.  load a dataset;
+2.  keep the rows that the question needs;
+3.  plot the answer.
 
 Students cannot write this code yet, so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution). Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.
 
@@ -185,7 +185,7 @@ To plan the first lesson:
 >
 > > ❌ Lessons 1 to 3 cover data types, vectors, and lists. Students draw their first plot in lesson 4.
 >
-> > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), which hold one row per day from May to September 1973 ([Chambers et al. 1983](#ref-chambers1983graphical)). The ozone readings come from the New York State Department of Conservation. They keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.
+> > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), which hold one row per day from May to September 1973 ([Chambers et al. 1983](#ref-chambers1983graphical)). The ozone readings come from the New York State Department of Conservation. Students keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.
 >
 > In the ✅ version, students meet the code for choosing rows as one step toward an answer, so lesson 2 explains something they have already used.
 

@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 09:33:35 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 09:46:57 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -526,18 +526,18 @@
 </div>
 <h3 data-number="2.3" id="plan-the-lessons-before-writing-the-pages"><span class="header-section-number">2.3</span> Plan the lessons before writing the pages</h3>
 </section>
-<section class="slide level2">
+<section class="slide level2 scrollable">
 
 <!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 <!-- check-page-figures: allow: the examples show how to plan a lesson, and a figure of their data would not show the planning rule -->
 <p>Before writing the pages of a data analysis course, choose its first lesson, datasets, exercises, and project.</p>
 <h4 id="start-the-course-with-a-whole-analysis">Start the course with a whole analysis</h4>
 <p>In the first lesson, have students answer one real question from start to finish:</p>
-<ul>
+<ol type="1">
 <li>load a dataset;</li>
 <li>keep the rows that the question needs;</li>
 <li>plot the answer.</li>
-</ul>
+</ol>
 <p>Students cannot write this code yet, so the first lesson is an exception to the <a href="#/pair-each-exercise-with-its-solution">rule that code belongs in the solution</a>. Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.</p>
 <p>To plan the first lesson:</p>
 <ul>
@@ -553,7 +553,7 @@
 <p>❌ Lessons 1 to 3 cover data types, vectors, and lists. Students draw their first plot in lesson 4.</p>
 </blockquote>
 <blockquote>
-<p>✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a>, which hold one row per day from May to September 1973 <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. The ozone readings come from the New York State Department of Conservation. They keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.</p>
+<p>✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a>, which hold one row per day from May to September 1973 <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. The ozone readings come from the New York State Department of Conservation. Students keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.</p>
 </blockquote>
 <p>In the ✅ version, students meet the code for choosing rows as one step toward an answer, so lesson 2 explains something they have already used.</p>
 </div>
