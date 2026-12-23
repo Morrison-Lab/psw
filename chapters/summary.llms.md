@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 11:07:46 (PST)
+Last modified: 2026-12-23 11:17:36 (PST)
 
 > **NOTE:**
 >
@@ -121,6 +121,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
 - [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
+- [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
+- [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.

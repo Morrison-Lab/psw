@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 11:07:46 (PST)
+Last modified: 2026-12-23 11:17:36 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -367,6 +367,68 @@ When you cannot trace a passage, do one of these:
 >
 > The ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.
 
+## 7.4 Compare a draft with its sources before sharing it
+
+Before you share a draft, compare it with every source that you used, including web pages. Look for wording that you copied without noticing. For a short draft, read each passage beside its source. For a longer draft, use text-matching software, which lists the wording that a draft shares with other documents. Your university may provide such software, so ask your library which program you can use.
+
+Read each match yourself, and decide what it needs:
+
+- **Copied wording that you can replace:** explain the idea again [in your own sentences](#paraphrase-in-your-own-structure), with a citation.
+- **Copied wording that must stay exact:** [quote it](#quote-the-original), with a citation.
+- **A passage that is already quoted, with a citation:** leave it.
+- **Wording that any author would use, such as a method’s name:** leave it.
+
+Do not make a match disappear by swapping words. The reworded sentence is still the source’s sentence, and the software no longer warns you about it.
+
+Do not judge a draft by its similarity percentage. Software finds similar text, but it cannot determine whether the text is plagiarized. In a test of 15 web-based programs, some programs helped to find plagiarism, but they missed some of it and sometimes flagged text that was not plagiarized ([Foltýnek et al. 2020](#ref-foltynek2020), Abstract).
+
+A report with no matches does not show that a draft is original. A program can match only the documents that it searches, and it can miss a close paraphrase ([Foltýnek et al. 2020](#ref-foltynek2020), Disguising technique-based coverage). To check whether a program searches one of your sources, copy a sentence from the body of that source into a test file, and submit the file. A sentence from the abstract is a weaker test, because abstracts are often public when the full text is not. If the program does not match the sentence to that source, compare your draft with the source by hand. Repeat the test for each of your main sources.
+
+A service can store the documents that it receives and share them with others ([Foltýnek et al. 2020, Conclusions and recommendations](#ref-foltynek2020)). Before you upload an unpublished draft, read the service’s storage policy and ask your coauthors whether they agree to the upload.
+
+> **NOTE:**
+>
+> **Example 10 (Reading a similarity report)**  
+>
+> An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
+>
+> 1.  The draft says “The paper reports on a collaborative test of 15 web-based text-matching systems”, with a citation but no quotation marks.
+> 2.  The draft quotes the words “clearly do not find all plagiarism”, with quotation marks and a citation.
+> 3.  The draft uses the phrase “plagiarism detection”, which is in the paper’s title.
+>
+> Two authors respond to the report:
+>
+> > ❌ The similarity is only 2%, so I changed nothing.
+> >
+> > ✅ I rewrote the first passage as “To learn how much copying the software would report, the authors ran documents in eight languages through 15 text-matching programs”, and I kept its citation. I left the second passage, which is a marked quotation. I left the third, which is the usual name of the topic.
+>
+> The ❌ response relies on the percentage, so a copied sentence stays in the draft. The ✅ response gives a decision for each match.
+
+## 7.5 Check bulk-drafted text before the rest of a draft
+
+Some drafts contain long stretches of text that no current author wrote and that nobody has checked sentence by sentence. Examples are a chapter from an AI writing assistant, a set of old notes merged into a new document, and a section inherited from an earlier project. Check such text before the passages that you wrote yourself, because nobody on the team can say from memory where its wording came from. Finish the check before you build on the text.
+
+To find such text, look in the document’s version history for long passages that were added all at once, and ask your coauthors how they drafted each section. For each passage:
+
+1.  [Compare it with its likely sources](#compare-with-sources). If you do not know its sources, search the web for a few distinctive sentences in quotation marks.
+2.  [Trace it to its origin](#trace-every-passage), even when the comparison finds no match.
+3.  Rewrite copied wording, or quote it. Cite the source either way. A citation alone [does not make copied wording acceptable](#paraphrase-in-your-own-structure).
+4.  Tell your coauthors about each copied passage that you found. Name the passage, its source, and how it entered the draft. Say which related text you have not checked yet.
+
+The last step lets your coauthors look for other text with the same origin. If you already published a document that contains the copied passage, correct the published version too, and say there what you corrected. For a journal article, ask the editor to publish a correction.
+
+> **NOTE:**
+>
+> **Example 11 (Reporting a copied passage to coauthors)**  
+>
+> One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
+>
+> > ❌ I cleaned up the background section.
+> >
+> > ✅ Paragraph 2 of the background section repeated two sentences from Foltýnek et al. ([2020](#ref-foltynek2020), Abstract) without quotation marks. The sentences came from the meeting notes that we merged in March. I rewrote the paragraph from the paper and cited it. Paragraphs 3 to 5 came from the same notes, and I have not checked them yet.
+>
+> The ❌ message hides the copying, so nobody knows to check the other paragraphs. The ✅ message names the passage, the source, and the origin, and it says which paragraphs still need a check.
+
 # 8 Link liberally
 
 A link lets a reader check a claim or learn more without searching for the source themselves. When in doubt, add the link; leave one out only for a specific reason. Link these things whenever they appear:
@@ -386,7 +448,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 10 (Linking a reference back to earlier content)**  
+> **Example 12 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -400,7 +462,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 11 (Correcting a claim about a model that no page fits)**  
+> **Example 13 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -418,7 +480,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 12 (Adding links a reader would use)**  
+> **Example 14 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -428,7 +490,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 13 (Linking a prerequisite course)**  
+> **Example 15 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -440,7 +502,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 14 (Linking the name of a set of notes)**  
+> **Example 16 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -456,7 +518,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 15 (Ordering a Further reading list on additive models)**  
+> **Example 17 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -473,7 +535,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 16 (Linking a term that no notes site covers)**  
+> **Example 18 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -494,7 +556,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 17 (Citing a definition’s Wikipedia article)**  
+> **Example 19 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -510,7 +572,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 18 (Linking a named theorem to its Wikipedia article)**  
+> **Example 20 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -520,7 +582,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 19 (Linking the claim instead of pointing to it)**  
+> **Example 21 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -532,7 +594,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 20 (Crediting one section of another course’s syllabus)**  
+> **Example 22 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -550,7 +612,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 21 (Citing the figure that a layout follows)**  
+> **Example 23 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -564,7 +626,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 22 (Placing a citation after a definition)**  
+> **Example 24 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -580,7 +642,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 23 (Citing one source once in a definition)**  
+> **Example 25 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -594,7 +656,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 24 (Crediting the source of a definition)**  
+> **Example 26 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -652,7 +714,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 24](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 26](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -678,7 +740,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 25 (Crediting Chebyshev’s inequality)**  
+> **Example 27 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -780,7 +842,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 26 (Naming the author who uses a word)**  
+> **Example 28 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -805,7 +867,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 27 (Dating a claim about a package)**  
+> **Example 29 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -869,6 +931,8 @@ Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découver
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
 
 Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. “Extracting Training Data from Large Language Models.” *30th USENIX Security Symposium (USENIX Security 21)*, 2633–50. <https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting>.
+
+Foltýnek, Tomáš, Dita Dlabolová, Alla Anohina-Naumeca, et al. 2020. “Testing of Support Tools for Plagiarism Detection.” *International Journal of Educational Technology in Higher Education* 17 (1): 46. <https://doi.org/10.1186/s41239-020-00192-4>.
 
 Hawkins, Douglas M. 2004. “The Problem of Overfitting.” *Journal of Chemical Information and Computer Sciences* 44 (1): 1–12. <https://doi.org/10.1021/ci0342472>.
 
