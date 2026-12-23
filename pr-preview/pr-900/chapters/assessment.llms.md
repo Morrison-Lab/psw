@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-23 00:48:02 (PST)
+Last modified: 2026-12-23 05:11:22 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
 An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too. The [Writing for teaching](../chapters/teaching.llms.md) chapter covers the notes and exercises that prepare students for the exam.
 
@@ -159,7 +159,7 @@ Guidelines for writing questions also warn about these flaws ([Rush et al. 2016]
 
 The same guidelines warn that other flaws can make a question harder without testing the objective:
 
-- **The question is negative.** “Which statement is not true?” is an example. Ask a specific question instead, such as “What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 say about two cars whose speeds differ by 1 mile per hour?”.
+- **The question is negative.** “Which statement is not true?” is an example. Ask a specific question instead, such as “What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 feet per mile per hour say about the predicted stopping distances of two cars whose speeds differ by 1 mile per hour?”.
 - **The question is only a fragment.** State the question in full, so a prepared student can answer it before reading the options.
 - **The question holds information that no option needs.** Cut it, unless choosing the relevant information is the objective.
 
