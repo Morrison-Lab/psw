@@ -37,7 +37,7 @@ so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebr
 The cube function is not convex,
 so the ✅ statement does not apply to it.
 The two statements differ only in the convexity hypothesis.
-[mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the mathematics prerequisites,
+[mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the [mathematics prerequisites site](https://morrison-lab.github.io/mds/),
 with this counterexample in a remark after it.
 The symbols $f$, $c$, and $x$ are generic,
 because no shared macro names an arbitrary function or point.
