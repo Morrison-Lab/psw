@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:17:36 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:31:34 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -747,7 +747,7 @@
 </section>
 <section class="slide level2">
 
-<p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say <a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">what it is needed for</a>. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</p>
 <div id="exm-state-every-hypothesis" class="theorem example">
 <p><span class="theorem-title"><strong>Example 23 (Adding convexity to the one-sided derivative test)</strong></span> &nbsp;</p>
 <!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
@@ -758,7 +758,17 @@
 </blockquote>
 <p>The cube function, <span class="math inline">\(f(x) = x^3\)</span>, meets every hypothesis of the ❌ statement at <span class="math inline">\(c = 0\)</span>, because both of its one-sided derivatives there are <span class="math inline">\(0\)</span>. Yet <span class="math inline">\(f(x) &lt; f(0)\)</span> for every negative <span class="math inline">\(x\)</span>, so <span class="math inline">\(0\)</span> is not even a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer">local minimizer</a>. The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. <a href="https://github.com/Morrison-Lab/mds/pull/950">mds#950</a> adds the ✅ version to the <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a>, with this counterexample in a remark after it. The symbols <span class="math inline">\(f\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(x\)</span> are generic, because no shared macro names an arbitrary function or point.</p>
 </div>
-<p>No check can tell that a statement is missing a hypothesis, so this stays a writing rule that review enforces.</p>
+<div id="exm-title-a-counterexample-remark" class="theorem example">
+<p><span class="theorem-title"><strong>Example 24 (Titling a remark about graphs with loops)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two titles, so there is no data, model, or result to plot -->
+<p>The <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths">theorem on tree paths</a> covers only graphs with no loops. <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops">A remark after it</a> gives the counterexample: a graph with one vertex and one loop.</p>
+<blockquote>
+<p>❌ The condition of no loops is needed</p>
+<p>✅ A graph with a loop can have unique paths without being a tree</p>
+</blockquote>
+<p>The ❌ title leaves the reader to ask what the condition is needed for. The ✅ title states what the counterexample shows, so it makes sense in a list of titles.</p>
+</div>
+<p>No check can tell that a statement is missing a hypothesis, or that a title leaves out what the hypothesis is for, so these stay writing rules that review enforces.</p>
 </section>
 <section id="rules-that-other-chapters-cover" class="slide level2" data-number="15">
 <h2><span class="header-section-number">15</span> Rules that other chapters cover</h2>

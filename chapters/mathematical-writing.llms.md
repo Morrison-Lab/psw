@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 11:17:36 (PST)
+Last modified: 2026-12-23 11:31:34 (PST)
 
 > **NOTE:**
 >
@@ -494,7 +494,7 @@ The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/
 
 ## 14.2 State every hypothesis that the result needs
 
-A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say [what it is needed for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for). When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
 
 > **NOTE:**
 >
@@ -506,7 +506,19 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 >
 > The cube function, $f(x) = x^3$, meets every hypothesis of the ❌ statement at $c = 0$, because both of its one-sided derivatives there are $0$. Yet $f(x) < f(0)$ for every negative $x$, so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer). The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. [mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the [mathematics prerequisites site](https://morrison-lab.github.io/mds/), with this counterexample in a remark after it. The symbols $f$, $c$, and $x$ are generic, because no shared macro names an arbitrary function or point.
 
-No check can tell that a statement is missing a hypothesis, so this stays a writing rule that review enforces.
+> **NOTE:**
+>
+> **Example 24 (Titling a remark about graphs with loops)**  
+>
+> The [theorem on tree paths](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths) covers only graphs with no loops. [A remark after it](https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops) gives the counterexample: a graph with one vertex and one loop.
+>
+> > ❌ The condition of no loops is needed
+> >
+> > ✅ A graph with a loop can have unique paths without being a tree
+>
+> The ❌ title leaves the reader to ask what the condition is needed for. The ✅ title states what the counterexample shows, so it makes sense in a list of titles.
+
+No check can tell that a statement is missing a hypothesis, or that a title leaves out what the hypothesis is for, so these stay writing rules that review enforces.
 
 # 15 Rules that other chapters cover
 
