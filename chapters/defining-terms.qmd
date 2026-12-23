@@ -204,6 +204,29 @@ Follow these principles when introducing new [term](#def-term)s:
   as in "*Estimation* is the computation of a value for a parameter from a sample"
   (@exm-activity-quality-estimation).
 
+- **Name a function's inputs as arguments, and make the analyst's choice the subject:**
+  []{#definition-arguments-and-choices}
+  Do not say that a function's inputs "vary".
+  The word suggests that they are random variables
+  (Ezra, 2026-11-19, on [lds#3003](https://github.com/Morrison-Lab/lds/pull/3003)).
+  Do not call the data "fixed" or "held fixed" either,
+  because that is idiom and not a term.
+  Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead.
+  When the analyst picks the object being defined,
+  such as an objective, a loss, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior),
+  open the definition with that choice,
+  and say "optimizes" in place of "minimizes or maximizes."
+  For example, write
+  "An objective function is a function of a model's parameters
+  that we choose, and that training then optimizes.
+  Its only arguments are the parameters,
+  although its defining expression can use the data."
+  Do not write "the quantity training optimizes as the parameters vary
+  while the data are fixed."
+  That sentence hides the analyst's choice,
+  makes the parameters sound random,
+  and leaves the reader to guess what "fixed" means.
+
 - **Define a statistical model by its distribution, and derive its other forms:**
   Define a regression model by the distribution of the outcome
   conditional on the covariates,
