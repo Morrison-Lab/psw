@@ -88,9 +88,11 @@ Pose each task as an exercise, give students time to try it, and then show the s
   `<!-- restated-ok: reason -->` in the solution exempts a result that is stated elsewhere.
   A restated theorem passes review only when it meets these four conditions:
 
-  - **The proof stands alone.**
+  - **The proof is complete.**
     It derives the result step by step, or cites earlier results,
-    and does not only point back at the solution that first derived it.
+    or says only `By @sol-x.`,
+    where `@sol-x` derives this result just before the theorem (Ezra, 2026-12-23).
+    The [Cite results, not solutions](mathematical-writing.qmd#cite-results-not-solutions) section says when that citation is enough.
   - **The statement uses only defined symbols.**
     Every symbol in it is defined in the statement itself or in an earlier div.
   - **The first use of each [term](defining-terms.qmd#def-term) is linked** to the div that defines it.
