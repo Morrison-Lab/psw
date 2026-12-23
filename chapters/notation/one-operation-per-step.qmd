@@ -185,7 +185,7 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 ::: {.content-visible when-format="docx"}
 
 > ✅ Word output cannot render a link inside math,
-> so this is the source of the display.
+> so this block shows the source of the display.
 > It states each reason once, as a link at its step.
 >
 > ```latex
