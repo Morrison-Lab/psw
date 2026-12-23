@@ -8,7 +8,8 @@ say when a reader needs both forms.
 
 Translate the meaning of the whole claim.
 Do not replace one symbol or one word at a time.
-A symbol-by-symbol reading only pronounces the formula, and it does not say what the formula means.
+A symbol-by-symbol reading only pronounces the formula.
+It does not say what the formula means.
 A word-by-word transcription of a sentence can give a false equation.
 
 To turn a formula into a sentence:
@@ -45,7 +46,7 @@ $$ {#eq-translate-mahalanobis}
 > ❌ Delta of $\vx$ and $\vecf{\mean}$, squared, is the sum from $i$ equals 1 to $p$ of $\vq_i$ transpose times $\vx$ minus $\vecf{\mean}$, squared, over $\eigval_i$.
 >
 > ✅ The squared Mahalanobis distance from $\vx$ to $\vecf{\mean}$ is a sum over the orthonormal eigenvectors $\vq_1, \ldots, \vq_p$ of $\covmat$.
-> Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\vx - \vecf{\mean}$ along it, divided by its eigenvalue.
+> Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\devof{\vx}{\vecf{\mean}}$ along it, divided by its eigenvalue.
 
 The ❌ sentence pronounces the symbols.
 A reader who cannot read the formula cannot read that sentence either.
@@ -71,7 +72,8 @@ To turn a sentence into a formula:
 3. Put the symbol for the relation between the two quantities.
 4. Apply the operations in the order that the meaning requires.
    That order can differ from the order of the words:
-   "the mean of the squares" squares first, and "the square of the mean" squares last.
+   "the mean of the squares" squares first,
+   and "the square of the mean" squares last.
 5. Test the formula with numbers that make the sentence true.
 
 Word-by-word translation can reverse an equation.
@@ -90,7 +92,8 @@ The sentence to translate describes the sample of a [case-control study](https:/
 :::: {.notation}
 
 Restated as a comparison, the sentence says that the number of controls is four times the number of cases.
-Let $n_0$ be the number of controls, and let $n_1$ be the number of cases.
+Let $n_0$ be the number of controls.
+Let $n_1$ be the number of cases.
 
 > ❌ $4 n_0 = n_1$
 >
@@ -101,8 +104,10 @@ The ✅ equation follows the restated comparison.
 
 A test with numbers finds the error.
 A study with 100 cases has 400 controls.
-The ✅ equation gives $400 = 4 \times 100$, which is true.
-The ❌ equation gives $4 \times 400 = 100$, which is false.
+The ✅ equation gives $400 = 4 \times 100$,
+which is true.
+The ❌ equation gives $4 \times 400 = 100$,
+which is false.
 
 ::::
 
