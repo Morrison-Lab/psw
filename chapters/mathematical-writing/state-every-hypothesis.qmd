@@ -19,6 +19,8 @@ as the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-definin
 
 ### Adding convexity to the one-sided derivative test
 
+<!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
+
 > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist.
 > If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$)
 > and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$),
