@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 15:39:39 (PST)
+Last modified: 2026-12-22 17:18:01 (PST)
 
 > **NOTE:**
 >
@@ -349,7 +349,7 @@ Every alternative name for the same concept stays in the div of the term it name
 
 # 8 State the notation and its alternatives
 
-When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so write $\mathbb{N}_0$ or $\mathbb{N}^+$ to make the choice explicit.
+When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
 
 # 9 Lead with the simplest correct form of a definition
 

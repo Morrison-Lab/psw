@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 15:39:39 (PST)
+Last modified: 2026-12-22 17:18:01 (PST)
 
 > **NOTE:**
 >
@@ -944,19 +944,21 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 ## 6.1 Writing out notational shorthands
 
-A notational shorthand drops part of an expression that the writer expects the reader to fill in. The commonest case is leaving the limits off a sum, product, or integral, as in $\sum_x f(x)$. In permanent writing (notes, papers, and published slides), write the full form instead: $\sum_{x \in \mathcal{R}(X)} f(x)$, where $\mathcal{R}(X)$ is the set of values that $X$ can take.
+A notational shorthand drops part of an expression that the writer expects the reader to fill in. The commonest case is leaving the limits off a sum, product, or integral, as in $\sum_x f(x)$. In permanent writing (notes, papers, and published slides), write the full form instead: $\sum_{x \in \rangef{X}} f(x)$, where $\rangef{X}$ is the set of values that $X$ can take.
 
-The full form costs the writer a few characters and saves every reader a guess. A reader who sees $\sum_x$ has to work out which values of $x$ the sum runs over, and readers who work out different answers will disagree about what the expression means. The full form also exposes mistakes. If a count variable takes only non-negative values, a sum written as $\sum_{x \in \mathbb{Z}}$ shows the wrong set at a glance, while $\sum_x$ hides the same mistake.
+The full form costs the writer a few characters and saves every reader a guess. A reader who sees $\sum_x$ has to work out which values of $x$ the sum runs over, and readers who work out different answers will disagree about what the expression means. The full form also exposes mistakes. If a count variable takes only non-negative values, a sum written as $\sum_{x \in \bbZ}$ shows the wrong set at a glance, while $\sum_x$ hides the same mistake.
 
 Give the limits of every sum, product, and integral, and state the set that any other index runs over. Board work during a lecture is often less complete, but it should still aim for the full form. The [notation page of the *Math for Data Science* notes](https://morrison-lab.github.io/mds/algebra-sums.html#sec-notational-shorthands) catalogs common shorthands and their full forms.
 
 > **NOTE:**
 >
-> **Example 43 (Writing out the limits of a sum and the range of an index)** For a discrete random variable $X$:
+> **Example 43 (Writing out the limits of a sum and the range of an index)**  
+>
+> For a discrete random variable $X$:
 >
 > > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 > >
-> > ✅ $\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)$
+> > ✅ $\text{E}[X] = \sum_{x \in \rangef{X}} x \Pr(X = x)$
 >
 > For the likelihood [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of $n$ independent observations $x_1, \ldots, x_n$:
 >
