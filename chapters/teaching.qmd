@@ -18,6 +18,7 @@ format:
 Lecture notes, slides, and problem sets teach rather than report.
 The general rules for scientific writing in the other chapters still apply.
 This chapter adds the rules that apply to teaching materials in particular.
+<!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, which no figure shows -->
 
 # Teaching writing and writing for peers
 
@@ -948,6 +949,10 @@ in every course and every teaching repository, not only to one course.
   Either keep both exercises,
   or keep the replaced one as an outtake:
   leave its file in place and stop including it.
+- Make a lab section's exercises apply the method in its heading (Ezra, 2026-11-12).
+  A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it.
+  Loading and exploring the data come before those exercises, not instead of them.
+  A lab section whose exercises never use its method gives the reader no practice with that method.
 - Tell students where to get the data.
 - Point students only to places they can open.
   Students read a course's published site, not its repository,
