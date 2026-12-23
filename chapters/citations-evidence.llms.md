@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 13:01:41 (PST)
+Last modified: 2026-12-23 13:08:09 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -157,6 +157,56 @@ To test an argument for [begging the question](#def-begging-the-question), ask w
 
 Write “so” or “therefore” only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The [binary outcome example](../chapters/defining-terms.llms.md#exm-deductive-connective) shows a “so” that fails this test. The name [*non sequitur*](#def-non-sequitur) also has a second sense, a sentence that changes the topic with no link. [Another rule](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.
 
+## 2.7 Check each summary against the text it summarizes
+
+A summary restates a document, or part of one, in fewer words. Common summaries are:
+
+- an abstract;
+- a list of key points;
+- a heading or a slide title that states a finding;
+- the first sentence of a figure caption;
+- a concluding paragraph.
+
+Treat each summary as a new claim, even when you wrote it from text that you have already checked. To save words, a summary leaves out details, and those details often limit the claim. Without them, the short version can say more than the text does.
+
+The abstract is the section of a research article that readers are most likely to read, but it does not always match the rest of the article ([Pitkin et al. 1999](#ref-pitkin1999accuracy), Abstract). The study that reported this problem sampled abstracts that six medical journals published in 1996 and 1997. Some abstracts gave data that disagreed with the article or did not appear in it. The percentage of such abstracts differed among the journals, from 18% at one journal to 68% at another.
+
+To check a summary, read it beside the passage that it summarizes, and compare:
+
+- **What was studied:** the summary describes the same group, place, and period as the text. A finding about a group need not hold in a larger group, or in one part of the group.
+- **Strength:** “may” has not become “does”, and an association has not become an effect.
+- **Numbers:** each number matches the text, and each percentage or count still refers to the same total.
+- **Limitations:** the summary does not claim anything that a stated limitation leaves in doubt. If the text says that an unmeasured cause could explain the association between a treatment and an improvement, the summary does not say that the treatment caused the improvement.
+- **New words:** the text supports each “all”, “only”, “first”, and “most” that the summary adds.
+
+When the full claim does not fit, make a weaker claim that is true without the missing detail. Do not keep the strong claim and drop its limits.
+
+When you correct the text, reread every summary of it. A summary does not change when its source does.
+
+The same comparison applies when you summarize someone else’s work: [claim no more than the cited source shows](#what-makes-a-citation-relevant).
+
+> **NOTE:**
+>
+> **Example 6 (Summarizing a finding about trial reports)**  
+>
+> A review article contains this passage:
+>
+> > One study appraised 72 reports, published in December 2006, of randomized trials whose primary result was not statistically significant. In 42 of the reports (58%), the Conclusions section of the abstract stressed a benefit of the treatment or drew attention away from the nonsignificant result ([Boutron et al. 2010](#ref-boutron2010reporting), Abstract).
+>
+> The author then writes a key point for the first page of the review:
+>
+> > ❌ Most abstracts of randomized trials exaggerate the benefit of the treatment.
+> >
+> > ✅ Of 72 reports from December 2006 of randomized trials with a nonsignificant primary result, 42 had abstract Conclusions that stressed a benefit of the treatment or drew attention away from that result.
+>
+> The ❌ key point claims more than the passage does:
+>
+> - It covers every kind of randomized trial. The passage describes trials with a nonsignificant primary result.
+> - It reads as a statement about trials today. The reports are from December 2006.
+> - It mentions only abstracts that exaggerate a benefit. The passage also counts abstracts that drew attention away from the nonsignificant result.
+>
+> The ✅ key point keeps the kind of trial, the date, and both kinds of wording. It leaves out the percentage and the citation, and it is still true without them.
+
 # 3 Explain every arbitrary analysis choice
 
 An analysis choice is arbitrary when the data do not force it and another defensible value exists. Common arbitrary choices include:
@@ -179,7 +229,7 @@ If you cannot give a reason for a choice, remove the choice.
 
 > **NOTE:**
 >
-> **Example 6 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
+> **Example 7 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
 >
 > > ❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59.
 >
@@ -214,7 +264,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 
 > **NOTE:**
 >
-> **Example 7 (Replacing an appeal to familiarity)**  
+> **Example 8 (Replacing an appeal to familiarity)**  
 >
 > > ❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.
 > >
@@ -327,7 +377,7 @@ Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term
 
 > **NOTE:**
 >
-> **Example 8 (Paraphrasing a sentence about plagiarism)**  
+> **Example 9 (Paraphrasing a sentence about plagiarism)**  
 >
 > Suppose that two writers need the claim in this quotation:
 >
@@ -355,7 +405,7 @@ When you cannot trace a passage, do one of these:
 
 > **NOTE:**
 >
-> **Example 9 (Replacing a claim that nobody can trace)**  
+> **Example 10 (Replacing a claim that nobody can trace)**  
 >
 > A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
 >
@@ -388,7 +438,7 @@ A service can store the documents that it receives and share them with others ([
 
 > **NOTE:**
 >
-> **Example 10 (Reading a similarity report)**  
+> **Example 11 (Reading a similarity report)**  
 >
 > An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
 >
@@ -419,7 +469,7 @@ The last step lets your coauthors look for other text with the same origin. If y
 
 > **NOTE:**
 >
-> **Example 11 (Reporting a copied passage to coauthors)**  
+> **Example 12 (Reporting a copied passage to coauthors)**  
 >
 > One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
 >
@@ -448,7 +498,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 12 (Linking a reference back to earlier content)**  
+> **Example 13 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -462,7 +512,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 13 (Correcting a claim about a model that no page fits)**  
+> **Example 14 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -480,7 +530,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 14 (Adding links a reader would use)**  
+> **Example 15 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -490,7 +540,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 15 (Linking a prerequisite course)**  
+> **Example 16 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -502,7 +552,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 16 (Linking the name of a set of notes)**  
+> **Example 17 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -518,7 +568,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 17 (Ordering a Further reading list on additive models)**  
+> **Example 18 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -535,7 +585,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 18 (Linking a term that no notes site covers)**  
+> **Example 19 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -556,7 +606,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 19 (Citing a definition’s Wikipedia article)**  
+> **Example 20 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -572,7 +622,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 20 (Linking a named theorem to its Wikipedia article)**  
+> **Example 21 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -582,7 +632,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 21 (Linking the claim instead of pointing to it)**  
+> **Example 22 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -594,7 +644,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 22 (Crediting one section of another course’s syllabus)**  
+> **Example 23 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -612,7 +662,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 23 (Citing the figure that a layout follows)**  
+> **Example 24 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -626,7 +676,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 24 (Placing a citation after a definition)**  
+> **Example 25 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -642,7 +692,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 25 (Citing one source once in a definition)**  
+> **Example 26 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -656,7 +706,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 26 (Crediting the source of a definition)**  
+> **Example 27 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -714,7 +764,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 26](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 27](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -740,7 +790,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 27 (Crediting Chebyshev’s inequality)**  
+> **Example 28 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -842,7 +892,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 28 (Naming the author who uses a word)**  
+> **Example 29 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -867,7 +917,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 29 (Dating a claim about a package)**  
+> **Example 30 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -930,6 +980,8 @@ Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découver
 
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
 
+Boutron, Isabelle, Susan Dutton, Philippe Ravaud, and Douglas G. Altman. 2010. “Reporting and Interpretation of Randomized Controlled Trials with Statistically Nonsignificant Results for Primary Outcomes.” *JAMA* 303 (20): 2058–64. <https://doi.org/10.1001/jama.2010.651>.
+
 Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. “Extracting Training Data from Large Language Models.” *30th USENIX Security Symposium (USENIX Security 21)*, 2633–50. <https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting>.
 
 Foltýnek, Tomáš, Dita Dlabolová, Alla Anohina-Naumeca, et al. 2020. “Testing of Support Tools for Plagiarism Detection.” *International Journal of Educational Technology in Higher Education* 17 (1): 46. <https://doi.org/10.1186/s41239-020-00192-4>.
@@ -941,6 +993,8 @@ James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An I
 Knuth, Donald E. 1984. “Literate Programming.” *Comput. J.* (USA) 27 (2): 97–111. <https://doi.org/10.1093/comjnl/27.2.97>.
 
 Mitchell, Tom M. 1997. *Machine Learning*. McGraw-Hill.
+
+Pitkin, R. M., M. A. Branagan, and L. F. Burmeister. 1999. “Accuracy of Data in Abstracts of Published Research Articles.” *JAMA* 281 (12): 1110–11. <https://doi.org/10.1001/jama.281.12.1110>.
 
 Stack Overflow. 2024. *Stack Overflow Developer Survey 2024*. <https://survey.stackoverflow.co/2024/>.
 
