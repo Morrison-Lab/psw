@@ -101,7 +101,8 @@ Follow its link for the reasons and the exceptions.
   A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter,
   even a capital Alpha that prints like a Latin A.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
-  and keep the pairing the same everywhere.
+  keep the pairing the same everywhere,
+  and show in a definition's display the quantity that its name describes.
 - [Give each quantity](notation.qmd#give-each-quantity-its-own-symbol) its own symbol:
   never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
