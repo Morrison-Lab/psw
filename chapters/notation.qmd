@@ -28,6 +28,10 @@ that make quantitative writing easier to read.
 
 {{< include notation/balls-not-inequalities.qmd >}}
 
+## Writing a minimizer with arg min
+
+{{< include notation/arg-min.qmd >}}
+
 ## Parenthesizing to show precedence
 
 {{< include notation/precedence-parentheses.qmd >}}

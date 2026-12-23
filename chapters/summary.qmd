@@ -67,6 +67,8 @@ Follow its link for the reasons and the exceptions.
   state a choice or a further assumption as a claim of its own.
 - [Prefer interval notation to a double inequality](notation.qmd#avoiding-double-inequalities):
   $x \in (a, b)$ rather than $a < x < b$.
+- [Write a minimizer with arg min, and use "$\in$" unless it is unique](notation.qmd#writing-a-minimizer-with-arg-min):
+  $\evcoef \in \amin_{\vcoef} \RSS(\vcoef)$, not an inequality over every $\vcoef$.
 - [Parenthesize to show precedence](notation.qmd#parenthesizing-to-show-precedence):
   $(x \in A) \lor (x \in B)$ rather than $x \in A \lor x \in B$. <!-- check-precedence-parens: allow -->
 - [Abstract each sub-expression you are not manipulating](notation.qmd#abstract-unused-subexpressions)
