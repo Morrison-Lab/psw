@@ -1,9 +1,9 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
 <!-- check-page-figures: allow: the examples show wording, which a figure cannot show -->
 
-A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) supports its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion)
+A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) gives a reader a reason to accept its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion)
 only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true
-and they support the conclusion.
+and the conclusion follows from them.
 Before you publish an argument, check it for a [fallacy](#def-fallacy).
 
 <!-- check-example-placement: allow: each of the next three subsections gives an example of one fallacy -->
@@ -12,7 +12,8 @@ Before you publish an argument, check it for a [fallacy](#def-fallacy).
 #### Fallacy
 
 A **fallacy** is a flaw in reasoning
-that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
+that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)
+without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
 
 :::
 
@@ -39,15 +40,19 @@ as if both senses were the same [@wiktionary_equivocation].
 
 A [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification) flags the men who are likely to have heart disease.
 
-> ❌ The classifier's predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next, so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
-> Because it has high precision, most of the men it flags have heart disease. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> ❌ The classifier's predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next,
+> so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> Because it has high precision, <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> most of the men it flags have heart disease.
 >
 > ✅ The classifier's predicted probabilities vary little from one training set to the next.
-> Of the 856 men it flags, 126 have heart disease, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
+> Of the 856 men it flags, 126 have heart disease,
+> so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
 
 In the first ❌ sentence, "precision" means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision).
 In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision).
-A classifier can flag the wrong men after every training set,
+A classifier's probabilities can vary little between training sets
+while it flags mostly men without heart disease,
 so the first sentence does not support the second.
 The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes,
 and the claim that the probabilities vary little is made up for this example.
@@ -82,7 +87,8 @@ A line predicts a car's fuel economy from its number of cylinders.
 
 > ❌ At four cylinders, the line's estimated [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected) is 34.18,
 > so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error.
-> Its estimated squared bias is only 0.32, so its variance makes up most of the error.
+> Its estimated squared bias is only 0.32,
+> so its variance makes up most of the error.
 >
 > ✅ At four cylinders, the line's estimated expected squared error is 34.18.
 > Its estimated squared bias is 0.32 and its estimated variance is 1.86.
@@ -121,14 +127,20 @@ of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rul
 <!-- no-figure: the example is about wording -->
 
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-> ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer.
-> Then it holds for the next integer too, so it holds for every positive integer.
+> ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$,
+> assume that the formula holds for every positive integer.
+> Then it holds for the next integer too,
+> so it holds for every positive integer.
 >
 > ✅ The formula holds for 1, because both sides equal 1.
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-> Assume that it holds for an arbitrary positive integer $k$.
+> Let $k$ be an arbitrary positive integer,
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-> Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
+> and assume that the formula holds for $k$.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> so the formula holds for $k + 1$ too.
 > By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
 
 The ❌ version assumes the whole claim in its first sentence.
@@ -148,8 +160,17 @@ by using a word to explain itself.
 
 ### Draw only conclusions that follow {#avoid-non-sequiturs}
 
-A [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) do not support is a *non sequitur*.
-Write "so" or "therefore" only when the premises [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the conclusion,
-as the [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows.
-A sentence that changes the topic with no link is a *non sequitur* too,
+<!-- check-example-placement: allow: the text after this definition links its example -->
+::: {#def-non-sequitur}
+
+#### Non sequitur
+
+A ***non sequitur*** is a [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion)
+that does not follow from its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_non_sequitur].
+
+:::
+
+Write "so" or "therefore" only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
+The [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows a "so" that fails this test.
+A sentence that changes the topic with no link is also called a [*non sequitur*](#def-non-sequitur),
 and [another rule](conciseness.qmd#connect-each-sentence-to-the-one-before) shows how to connect it.
