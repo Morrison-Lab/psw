@@ -152,7 +152,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
     Run `NLB_BASE_REF=origin/main NLB_GLOBS='*.md *.qmd' python3 ../gha/check-new-line-breaks/check-new-line-breaks.py` on a committed tree.
   - **Avoided words**: three rules of `check-avoided-words` always fail the PR, and its other rules only warn.
     The three are the vague noun for an unnamed item (the singular and the plural),
-    vague attribution such as an unnamed group of experts or a claim that studies show something,
+    vague attribution, which cites an unnamed group of experts or unnamed studies,
     and a parenthetical reference to a definition or a "see" link that repeats the words before it.
     Name the item, as in "State three conditions", name the source, and put the link on the term.
     The warnings fail the PR too, as the previous bullet says.
