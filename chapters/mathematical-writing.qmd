@@ -196,7 +196,7 @@ the first states the result in words, and the second states it as a displayed fo
 
 []{#name-predicates-in-formulas}
 The same holds inside a formula:
-write a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) in a formula as a named symbol, not as a phrase in words (Ezra, 2026-12-23).
+write a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) in a formula as a named symbol, not as a phrase in words.
 <!-- check-literal-math-letters: allow -->
 Name it in a sentence first, as in "Let $E(n)$ be the predicate "$n$ is even"",
 and then use the name.
