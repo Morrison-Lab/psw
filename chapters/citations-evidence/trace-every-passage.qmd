@@ -2,14 +2,14 @@
 
 For every passage in your draft,
 be able to say where it came from:
-your own reasoning, your own data, a source you can name,
+your own reasoning, your own data, a source that you can name,
 or [common knowledge](#common-knowledge) in your field.
 A passage that you can neither derive nor trace is a warning sign.
 The passage may be another author's sentence
 that you copied into old notes without a citation.
 
 Text from an AI writing assistant may also contain another author's sentences.
-A language model can memorize parts of the text it was trained on:
+A language model can memorize parts of the text that it was trained on:
 by querying one model, GPT-2, in a deliberate attack,
 researchers extracted hundreds of verbatim text sequences from its training data
 [@carlini2021, Abstract].
@@ -18,8 +18,10 @@ with nothing to show that the sentence is a copy.
 
 When you cannot trace a passage, do one of these:
 
-- find the source, read it, and rewrite the passage from it with a citation;
-- derive the claim yourself, and show the [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) or the data;
+- find the source, read it,
+  and rewrite the passage from it with a citation;
+- derive the claim yourself,
+  and show the [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) or the data;
 - cut the passage.
 
 ::: {#exm-trace-every-passage}
@@ -34,13 +36,14 @@ contains a sentence that no coauthor remembers writing:
 > ❌ A sample size of 30 is large enough for the usual [confidence interval](defining-terms.qmd#def-confidence-interval) for a mean.
 
 The authors cannot find where the sentence came from,
-so they test the claim with a simulation and share the code:
+so they test the claim with a simulation:
 
 > ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential),
 > chosen because it is strongly skewed, like our waiting times.
 > The 95% t interval for the mean contained the true mean in 93% of the samples
 > (simulation standard error 0.3 percentage points), <!-- check-term-links: allow: percentage points are units, not points in a space -->
 > so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage.
+> The code and its random seed are in Supplement S1.
 
 The ❌ sentence sounds familiar, but familiarity is not a source.
 The ✅ sentences report what the authors did,
