@@ -204,6 +204,10 @@ before they see the formal definition.
 
 {{< include teaching/page-arc.qmd >}}
 
+## Plan the lessons before writing the pages
+
+{{< include teaching/lesson-plan.qmd >}}
+
 # Build every unit from smaller atomic units
 
 Make every unit of analysis as concise and minimal as possible.
@@ -1760,6 +1764,13 @@ and two graders reconstruct different items.
   so a course that withholds solutions from students withholds the rubric too.
 - Use another structure when a question has no separable criteria,
   such as a single holistic judgment of a proof's rigor.
+- []{#turn-a-rubric-into-a-peer-review-checklist}Turn the rubric of a report or project into a checklist for peer review
+  [@timbers2026ten, rule 8].
+  Remove the points,
+  and remove any item that gives away an answer.
+  Ask each reviewer to check the items that the draft meets
+  and to write a comment on each item left unchecked.
+  The checklist tells a new reviewer what to look for.
 
 ::: {#exm-rubric-checklist}
 
