@@ -814,8 +814,7 @@ The second one is shorter, and its citation sits beside the claim that the artic
 
 This rule covers a citation that only credits a source.
 A page that adapts another course's material still credits it in a collapsed "Source" callout,
-as the [Credit another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
-Change an existing `Source:` line when an edit touches it, not in a separate sweep.
+as the [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
 
 # Best practices
 
