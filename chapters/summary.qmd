@@ -73,7 +73,7 @@ Follow its link for the reasons and the exceptions.
   to a symbol, such as $\mu$ for $\E{X}$.
 - [Do one operation per step](notation.qmd#one-operation-per-step)
   in a derivation, and justify each step.
-- In a derivation, link each reason inside the math, as in
+- In a derivation, link each reason that names a definition or a result inside the math, as in
   the [Link each reason inside the math](notation.qmd#link-each-reason-inside-the-math) section,
   and do not also list the reasons in prose.
 - [Start a derivation from the side that simplifies](defining-terms.qmd#start-from-the-side-that-simplifies),
