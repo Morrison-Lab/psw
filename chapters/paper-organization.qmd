@@ -11,6 +11,7 @@ format:
     output-file: paper-organization.docx
 ---
 
+<!-- check-page-figures: allow: the examples are paired text rules about organizing a paper, with no data or model to plot -->
 Effective organization helps readers navigate your scientific paper
 and understand your findings.
 The structure of your paper should guide readers logically
@@ -257,6 +258,10 @@ fails a pull request that adds a heading or div title breaking these rules.
 ## Give each heading one topic {#and-in-headings}
 
 {{< include paper-organization/and-in-headings.qmd >}}
+
+## Give each page one topic {#one-topic-per-page}
+
+{{< include paper-organization/one-topic-per-page.qmd >}}
 
 # Heading levels
 

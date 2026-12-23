@@ -1,0 +1,45 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+A page covers one topic,
+so a reader who wants that topic knows which page to open.
+Three signs show that a page holds two:
+
+- **A title that joins two nouns with "and", where neither depends on the other.**
+  "Definite matrices and determinants" names two subjects that a reader looks up separately. <!-- check-term-links: allow: quoted title, not a use of the term -->
+- **A vague catch-all title.**
+  A title such as "Miscellaneous" or "Other topics" names no subject,
+  so nothing in it says what the page is for.
+- **Top-level sections that do not build on each other.**
+  If you could reorder the sections, or delete one, without the others noticing,
+  each section is a page.
+
+Split the page when one of these signs holds,
+and give each new page a title that names its own topic.
+
+Keep a page whose title joins two nouns
+when one is a special case of the other.
+"Variance and covariance" is one topic under a compound name, <!-- check-term-links: allow: quoted title, not a use of the term -->
+because the variance of a variable is its covariance with itself. <!-- check-term-links: allow: a quoted title and its gloss, not a use of the term -->
+
+::: {#exm-one-topic-per-page}
+# Splitting a page that holds two topics
+<!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
+The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled "Definite matrices and determinants". <!-- check-term-links: allow: quoted title, not a use of the term -->
+Definiteness and the determinant are separate subjects,
+so determinants moved to a page of their own.
+The outlines below are a sketch of the split, not the page's exact sections.
+
+> ❌ One page, "Definite matrices and determinants", <!-- check-term-links: allow: quoted title, not a use of the term -->
+> with the sections "Positive definite matrices," "The determinant," and "Cofactor expansion". <!-- check-term-links: allow: quoted title, not a use of the term -->
+>
+> ✅ Two pages:
+> "Definite matrices," with the section "Positive definite matrices," <!-- check-term-links: allow: quoted title, not a use of the term -->
+> and "Determinants," with the sections "The determinant" and "Cofactor expansion".
+
+In the ❌ outline, the title names two subjects,
+and the sections fall into two groups that do not build on each other.
+In the ✅ outline, each title names one subject,
+and each page's sections build on its title.
+:::
+
+When you split a page, keep each moved section's `{#sec-...}` id,
+and check that no link or cross-reference still points at the old page. <!-- check-term-links: allow: "points" is a verb here, not the term -->
