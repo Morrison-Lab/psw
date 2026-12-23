@@ -1,14 +1,20 @@
 <!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 <!-- check-page-figures: allow: the examples show how to plan a lesson, and a figure of their data would not show the planning rule -->
 
-Settle these choices before writing the pages of a data analysis course.
-They decide which datasets, exercises, and projects the pages need.
+Before writing the pages of a data analysis course,
+choose its first lesson, datasets, exercises, and project.
 
 ### Start the course with a whole analysis
 
 In the first lesson,
 have students answer one real question from start to finish:
-load a dataset, keep the rows that the question needs, and plot the answer.
+
+- load a dataset;
+- keep the rows that the question needs;
+- plot the answer.
+
+Students cannot write this code yet,
+so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution).
 Supply the code,
 and explain only as much of it as the question needs.
 Later lessons return to each step in detail.
@@ -31,12 +37,13 @@ asks students to learn the tools before they have seen what the tools are for.
 > ❌ Lessons 1 to 3 cover data types, vectors, and lists.
 > Students draw their first plot in lesson 4.
 
-> ✅ Lesson 1 asks whether hotter days in New York had more ozone in the air.
+> ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air.
 > Students load R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html),
 > which hold one row per day from May to September 1973.
-> They keep the 31 days of July
+> They keep the 31 days of July,
+> drop the 5 days with no ozone reading,
 > and plot ozone against temperature.
-> Then they change the month and run the code again.
+> Then they change the month to August and run the code again.
 > Lesson 2 returns to the line that kept the July rows.
 
 In the ✅ version,
@@ -47,13 +54,22 @@ so lesson 2 explains something they have already used.
 
 ### Choose data that every student can picture
 
-Students should quickly see what one row is, what each column records, and why someone would ask the question.
+Students should quickly see:
+
+- what one row is;
+- what each column records;
+- why someone would ask the question.
+
 If they cannot,
 they spend the lesson on the background of the data
 instead of on the method that the lesson teaches.
 Data from your own research are a common trap,
 because they look simple to you after years in the field.
 
+- Start from the dataset that the [reference texts](#match-datasets-and-assignments-to-the-reference-texts) use.
+  If students cannot picture its rows,
+  replace it,
+  and give that as the reason.
 - Ask someone outside your field to look at the first rows
   and say what one row is.
 - Prefer topics that students know from daily life, such as weather, travel, or housing.
@@ -73,6 +89,8 @@ because they look simple to you after years in the field.
 > ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf).
 > Each row is one hour of rentals from Capital Bikeshare in Washington, DC,
 > and the columns record the weather and the number of people who rented a bike.
+> The data hold a rescaled temperature,
+> so the lesson first converts it back to degrees Celsius.
 
 A student who has never studied regression can already guess that rain lowers the count,
 and can compare that guess with the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model).
@@ -99,7 +117,8 @@ For example, exercises on choosing rows can ask for these cases:
 Give feedback while the student is still working on the exercise.
 Where code can check an answer,
 supply the check with the exercise.
-[learnr](https://rstudio.github.io/learnr/) checks answers in R tutorials,
+[learnr](https://rstudio.github.io/learnr/) runs coding exercises in R tutorials
+and checks them with code that you supply,
 and [Otter Grader](https://otter-grader.readthedocs.io/) checks notebooks in Python or R.
 Write each failure message to say what the check expected and where to look,
 without giving the answer.
@@ -107,9 +126,10 @@ without giving the answer.
 ### Explain the odd parts of a tool
 
 Some features of a language look like mistakes to a newcomer.
-Say what problem the feature solved for its designers.
-Students who know the reason can predict what the feature does in a new case,
-and are less likely to give up on the tool.
+Say what the feature makes easier,
+or what problem it solved for its designers.
+A student who knows the reason is less likely to be frustrated by the feature
+or to avoid the tool.
 
 - Look up the reason,
   and cite where you found it.
@@ -138,7 +158,8 @@ The ✅ version replaces a fact to memorize with a property that students can us
 
 ### Prepare the notes for live coding
 
-In class, type the code and say why you write each line,
+In class, pose the task as an exercise first.
+Then type its solution and say why you write each line,
 while students type it too.
 A slide of finished code hides the order in which you wrote it
 and the errors you fixed on the way.
@@ -174,7 +195,7 @@ Fix some parts of the project and leave the others to the student.
 > ❌ Analyze any dataset with any method, and write a report.
 
 > ✅ Choose one dataset from the course list.
-> Pose a question whose outcome is yes or no.
+> Pose a question about an outcome variable with two values, such as yes and no.
 > Answer it with a [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression),
 > and report the answer in at most four pages.
 
