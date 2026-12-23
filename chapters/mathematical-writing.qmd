@@ -206,7 +206,7 @@ and then use the name.
 > <!-- check-literal-math-letters: allow -->
 > ✅ $\all n \in \bbZ, (\neg E(n) \Rightarrow O(n))$, where $O(n)$ is the predicate "$n$ is odd".
 
-A condition in set-builder notation, as in "the set of integers that are even", is a different case, which this rule leaves alone.
+A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set-builder) notation, as in "the set of integers that are even", is a different case, which this rule leaves alone.
 
 ::: {#exm-no-hybrid-sentences}
 
