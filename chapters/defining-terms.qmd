@@ -11,6 +11,8 @@ format:
     output-file: defining-terms.docx
 ---
 
+<!-- check-page-figures: allow: the examples are paired text rules about wording definitions, with no data or model to plot -->
+
 ::: {.content-visible when-format="docx"}
 
 {{< include ../latex-macros/macros.qmd >}}
