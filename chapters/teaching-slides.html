@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 17:18:01 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 17:25:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -356,7 +356,7 @@
 </div>
 </div>
 <!-- check-page-figures: allow: the examples are paired text rules about writing, with no data or model to plot -->
-<p>Lecture notes, slides, and problem sets teach rather than report. The general rules for scientific writing in the other chapters still apply. This chapter adds the rules that apply to teaching materials in particular.</p>
+<p>Lecture notes, slides, and problem sets teach rather than report. The general rules for scientific writing in the other chapters still apply. This chapter adds the rules that apply to teaching materials in particular. <!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, which no figure shows --></p>
 </section>
 <section id="teaching-writing-and-writing-for-peers" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Teaching writing and writing for peers</h2>
@@ -567,7 +567,7 @@
 
 <p>A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.</p>
 <ul>
-<li>A remark (<code>#rem-</code>) holds commentary on the definition, result, or example just before it, such as a synonym or an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.</li>
+<li>A remark (<code>#rem-</code>) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the <a href="../chapters/defining-terms.html#def-term">term</a> it names, as the “Name the synonyms” guideline in the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</li>
 <li>A callout (<code>.callout-*</code>) holds guidance to the reader that is not part of the mathematical development:
 <ul>
 <li><code>.callout-warning</code> holds a common mistake the reader might make.</li>
@@ -578,9 +578,10 @@
 <p>A limit on what a result says is a remark, because it is about the math. A mistake that readers often make when they apply the result is a callout, because it speaks to the reader.</p>
 <div id="exm-remark-or-callout" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6 (Moving a software tip out of a remark)</strong></span> &nbsp;</p>
+<!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
 <blockquote>
 <p>❌ After the definition of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function">logistic function</a>, a remark says: “R’s <code>plogis()</code> computes this function.”</p>
-<p>✅ That sentence goes in a <code>.callout-tip</code> after the definition. A remark after the definition says that some texts call the function the sigmoid or the expit.</p>
+<p>✅ That sentence goes in a <code>.callout-tip</code> after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.</p>
 </blockquote>
 <p>The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.</p>
 </div>
@@ -1014,6 +1015,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Write the R code with <a href="https://www.tidymodels.org/">tidymodels</a>, or show tidymodels and base R side by side. Do not give base R alone. <a href="https://github.com/Morrison-Lab/ISLR-tidymodels-labs">ISLR-tidymodels-labs</a> shows the style.</li>
 <li>When a lab follows a textbook’s lab, use the book’s exercises, data and fitting functions, <!-- check-term-links: allow --> in the book’s order. For the ISL labs, fit Python models with <code>statsmodels</code>’ <code>sm.OLS</code>, as <a href="https://github.com/intro-stat-learning/ISLP_labs">ISLP_labs</a> does. If an exercise departs from the book, say why in the lab.</li>
 <li>Never throw away an exercise you replace. Either keep both exercises, or keep the replaced one as an outtake: leave its file in place and stop including it.</li>
+<li>Make a lab section’s exercises apply the method in its heading (Ezra, 2026-11-12). A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it. Loading and exploring the data come before those exercises, not instead of them. A lab section whose exercises never use its method gives the reader no practice with that method.</li>
 <li>Tell students where to get the data.</li>
 <li>Point students only to places they can open. Students read a course’s published site, not its repository, which is often private. So never send them to a file in the repository, to a <code>github.com</code> link into a private repository, or to “the copy in this repository”. Link a data file from the published site, from a public repository or package, or from the data’s original public source.</li>
 <li>Do not assume that students own a laptop. Assume only that they can use some computer, so setup steps must work on a shared or hosted machine.</li>

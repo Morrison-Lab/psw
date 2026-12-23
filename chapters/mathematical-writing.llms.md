@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:18:01 (PST)
+Last modified: 2026-12-22 17:25:32 (PST)
 
 > **NOTE:**
 >
@@ -434,7 +434,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 > >
 > > ✅ Let $f$ be a [convex function](https://morrison-lab.github.io/mds/algebra-convexity.html#def-convex-function), and let $c$ be a point where both one-sided derivatives of $f$ exist. If the left-hand derivative is nonpositive ($f'_-(c) \le 0$) and the right-hand derivative is nonnegative ($f'_+(c) \ge 0$), then $c$ is a global minimizer of $f$.
 >
-> The cube function, $f(x) = x^3$, meets every hypothesis of the ❌ statement at $c = 0$, because both of its one-sided derivatives there are $0$. Yet $f(x) < f(0)$ for every negative $x$, so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer). The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. [mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the mathematics prerequisites, with this counterexample in a remark after it. The symbols $f$, $c$, and $x$ are generic, because no shared macro names an arbitrary function or point.
+> The cube function, $f(x) = x^3$, meets every hypothesis of the ❌ statement at $c = 0$, because both of its one-sided derivatives there are $0$. Yet $f(x) < f(0)$ for every negative $x$, so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer). The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. [mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the [mathematics prerequisites site](https://morrison-lab.github.io/mds/), with this counterexample in a remark after it. The symbols $f$, $c$, and $x$ are generic, because no shared macro names an arbitrary function or point.
 
 No check can tell that a statement is missing a hypothesis, so this stays a writing rule that review enforces.
 

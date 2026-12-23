@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:18:01 (PST)
+Last modified: 2026-12-22 17:25:32 (PST)
 
 > **NOTE:**
 >
@@ -205,6 +205,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Leave a step to the reader only as an exercise](../chapters/teaching.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
 - [Revisit earlier units in later exercises](../chapters/teaching.llms.md#revisit-earlier-units-in-later-exercises).
+- [Make a lab section’s exercises apply the method in its heading](../chapters/teaching.llms.md#write-labs-for-both-languages-and-any-computer): fit and interpret the model that the heading names, after any data loading and exploration.
 - [Write labs in both R and Python](../chapters/teaching.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching.llms.md#keep-expository-content-out-of-labs) section explains.
 - Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching.llms.md#hide-a-chunk-that-checks-the-page) section).
