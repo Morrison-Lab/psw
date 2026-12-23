@@ -9,7 +9,7 @@ The rule holds for any quantity that later steps use:
 - a gradient,
 - a Hessian,
 - a derivative, and
-- a mean [function](https://morrison-lab.github.io/mds/functions.html#def-function).
+- a mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 ::: {#exm-symbol-on-the-left}
 

@@ -67,7 +67,7 @@ so every page that uses the macro changes at once.
 > and let $\varepsilon_i$ be the error of the prediction for observation $i$. <!-- check-term-links: allow: counter-example wording -->
 
 The noise is a property of the [population](defining-terms.qmd#def-population),
-while a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model),
+while a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model),
 but the ❌ version writes both with the same letter.
 The lab's macros name the two quantities separately, as `\noise` and `\prederr`,
 so one edit to the definition of `\prederr` gives every error on every page its own glyph
