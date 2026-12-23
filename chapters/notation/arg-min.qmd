@@ -1,4 +1,4 @@
-Write a minimizer, or a maximizer, with arg min, or arg max.
+Express a minimizer, or a maximizer, with arg min, or arg max.
 Do not compare it with every other point in an inequality.
 Then write "$\in$" between the minimizer and the arg min,
 unless a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) you can cite shows that the minimizer is unique.
@@ -31,7 +31,7 @@ since then many values of $\vcoef$ give the same minimum.
 
 :::
 
-Write "$:=$" or "$=$" before arg min
+Put "$:=$" or "$=$" before arg min
 only where a cited result shows that the arg min has exactly one element,
 and link that result.
 Otherwise write "a minimizer", not "the minimizer".

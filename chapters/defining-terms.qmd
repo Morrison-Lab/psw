@@ -126,7 +126,7 @@ Follow these principles when introducing new [term](#def-term)s:
   the formula makes it exact and lets later derivations cite it.
   For example, define the ordinary least squares estimate
   of a parameter vector $\vec{\theta}$
-  as "a value of $\vec{\theta}$ that minimizes
+  as "a value of $\vec{\theta}$ that minimizes <!-- removed-content-ok: "the value" became "a value" because arg min is a set, not one value -->
   the [residual sum of squares](#def-rss)"
   *and* as
 
