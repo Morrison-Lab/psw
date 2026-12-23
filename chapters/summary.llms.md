@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 07:26:05 (PST)
+Last modified: 2026-12-23 07:38:33 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Define a term by what it is, not by what it does](../chapters/defining-terms.llms.md#define-by-what-it-is): name the category of what the term refers to, say which members of that category it covers, and put what it does in a remark after the definition.
 
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
+
+- [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
 
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/defining-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
