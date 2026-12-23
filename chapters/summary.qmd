@@ -361,7 +361,8 @@ Follow its link for the reasons and the exceptions.
 - [Choose data whose rows, columns, and question](teaching.qmd#choose-data-that-every-student-can-picture) every student quickly understands.
 - [Give several exercises on each skill](teaching.qmd#vary-the-practice-on-one-skill),
   each with a case that changes what the student must do.
-  Where code can check an answer, supply the check.
+  Where code can check an answer,
+  supply the check.
 - [Give the reason for an odd feature of a tool](teaching.qmd#explain-the-odd-parts-of-a-tool),
   with a source.
 - [Type code live in class](teaching.qmd#prepare-the-notes-for-live-coding),

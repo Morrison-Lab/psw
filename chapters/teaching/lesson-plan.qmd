@@ -111,9 +111,11 @@ Say what problem the feature solved for its designers.
 Students who know the reason can predict what the feature does in a new case,
 and are less likely to give up on the tool.
 
-- Look up the reason, and cite where you found it.
+- Look up the reason,
+  and cite where you found it.
 - If you find no source for the reason,
-  say what the feature does and do not guess why.
+  say what the feature does,
+  and do not guess why.
 
 ::: {#exm-python-slice-reason}
 
@@ -147,7 +149,8 @@ Typing also slows you to a pace that students can follow.
   so a student who falls behind can copy it and catch up.
 - Bring a short list of steps, not a script to read aloud.
 - When you make a mistake,
-  read the error message aloud and fix the code in front of the class.
+  read the error message aloud,
+  and fix the code in front of the class.
 
 ### Limit a project so that one rubric fits
 
@@ -182,5 +185,5 @@ but one rubric can grade how each report fits, checks, and interprets its model.
 
 ::: {.callout-note collapse="true" title="Source"}
 Content adapted from rules 1, 2, 3, 5, 6, and 10 of @timbers2026ten.
-The examples are new, and the source's structure is not adapted.
+The examples are new.
 :::
