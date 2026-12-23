@@ -760,6 +760,8 @@ so the citation follows the definition rather than interrupting it after the [te
 
 # Cite a source once per passage {#cite-once-per-passage}
 
+## Cite once, at the claim {#cite-once-at-claim}
+
 Cite a source once in each div or passage, at the claim it supports.
 A second citation of the same source in the same div adds a number that the reader must look up again
 and tells them nothing new.
@@ -779,13 +781,13 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 > [@wikipedia_poisson_distribution].
 
 Both versions credit the same article.
-The second one does it once, at the end of the sentence that the article supports.
+The second one does it once, at the end of the sentence that the article supports. <!-- removed-content-ok: the source line is replaced by a citation at the end of the sentence -->
 
 :::
 
-# Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
+## Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
 
-When a citation only credits the source of a definition or a result,
+When a citation only credits the source of a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
 put it at the end of the sentence that it supports, as `[@key]`.
 Do not move it to a separate `Source: @key.` line.
 The line restates what the citation already does,
