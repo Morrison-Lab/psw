@@ -269,7 +269,7 @@ When a unit still looks long, ask what could be named and moved out.
 >
 > ✅ Three divs: a definition of the penalty, a definition of the ridge estimator that links to the penalty, and a theorem on shrinkage that links to both.
 
-The ✅ version lets a later chapter link to the penalty alone,
+The ✅ version lets a later chapter link to the penalty function alone,
 and each piece fits on a slide.
 
 :::
