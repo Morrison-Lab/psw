@@ -11,7 +11,7 @@ who had an infection on one day.
 That proportion is a [prevalence](@sds:def-prevalence),
 so the study does not support the sentence about incidence.
 "The prevalence was high" is precise,
-and the study can support it.
+and the study can support that sentence.
 
 An edit meant to change only the wording can therefore add an error.
 Treat the new sentence as a new claim,
@@ -34,8 +34,8 @@ or replace it with one that you can support.
 Do not return to a vague phrase that hides what you measured.
 A general statement is acceptable
 when it is true,
-the reader can tell what it covers,
-and [an example follows it](#follow-an-abstract-statement-with-an-example).
+the reader can tell what the statement covers,
+and [an example follows the statement](#follow-an-abstract-statement-with-an-example).
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-recheck-precise-sentences}
