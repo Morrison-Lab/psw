@@ -38,10 +38,10 @@ as if both senses were the same [@wiktionary_equivocation].
 <!-- no-figure: the example is about wording -->
 
 > ❌ The classifier's predicted probabilities vary little from one training set to the next, so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
-> Because it has high precision, most of its positive [predictions](https://morrison-lab.github.io/sds/prediction.html#def-prediction) are correct.
+> Because it has high precision, most of its positive [predictions](https://morrison-lab.github.io/sds/prediction.html#def-prediction) are correct. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
 >
 > ✅ The classifier's predicted probabilities vary little from one training set to the next.
-> On the test set, 9 of its 10 positive predictions are correct, so its estimated precision is 0.9.
+> On the test set, 9 of its 10 positive predictions are correct, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is 0.9.
 
 In the first ❌ sentence, "precision" means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision).
 In the second, it means [the fraction of positive predictions that are correct](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision).
@@ -53,7 +53,7 @@ The machine learning notes [keep the two senses apart](https://morrison-lab.gith
 
 To test an argument for [equivocation](#def-equivocation),
 replace each repeated technical word with its definition.
-If one definition does not fit every use, the argument changed the subject partway through.
+If one definition does not fit every use, the argument switched senses partway through.
 The [Give a technical word one meaning](word-choice.qmd#give-a-technical-word-one-meaning) section prevents the problem at its root,
 by giving each concept its own name.
 
@@ -124,7 +124,7 @@ and give evidence about each one separately.
 
 The ❌ version assumes the whole claim in its first sentence.
 The ✅ version assumes the claim for one integer only,
-and does the work of reaching the next one.
+and then shows that it holds for the next one.
 The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
 
 :::
