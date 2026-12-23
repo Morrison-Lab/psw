@@ -12,11 +12,11 @@ Before you publish an argument, check it for a [fallacy](#def-fallacy).
 #### Fallacy
 
 A **fallacy** is a flaw in reasoning
-that leaves an argument without support for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
+that leaves an [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
 
 :::
 
-The four sections that follow cover [fallacies](#def-fallacy) that turn up in technical prose.
+Four [fallacies](#def-fallacy) turn up often enough in technical prose to check for by name.
 A reviewer who finds one should quote the sentence where the reasoning breaks,
 and name the word, option, or premise at fault.
 
@@ -26,7 +26,7 @@ and name the word, option, or premise at fault.
 
 #### Equivocation
 
-**Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one argument,
+**Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument),
 as if both senses were the same [@wiktionary_equivocation].
 
 :::
@@ -37,17 +37,19 @@ as if both senses were the same [@wiktionary_equivocation].
 
 <!-- no-figure: the example is about wording -->
 
-> ❌ The classifier's predicted probabilities vary little from one training set to the next, so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
-> Because it has high precision, most of its positive [predictions](https://morrison-lab.github.io/sds/prediction.html#def-prediction) are correct. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> ❌ The [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification)'s predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next, so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> Because it has high precision, most of the men it flags have heart disease. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
 >
 > ✅ The classifier's predicted probabilities vary little from one training set to the next.
-> On the test set, 9 of its 10 positive predictions are correct, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is 0.9.
+> Of the 856 men it flags, 126 have heart disease, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
 
 In the first ❌ sentence, "precision" means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision).
-In the second, it means [the fraction of positive predictions that are correct](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision).
-A classifier can give nearly the same wrong predictions after every training set,
+In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision).
+A classifier can flag the wrong men after every training set,
 so the first sentence does not support the second.
-The machine learning notes [keep the two senses apart](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification) in a remark.
+The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes,
+and the claim that the probabilities vary little is made up for this example.
+The notes also [keep the two senses apart](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification) in a remark.
 
 :::
 
@@ -63,8 +65,8 @@ by giving each concept its own name.
 
 #### False dichotomy
 
-A **false dichotomy** is the [fallacy](#def-fallacy) of assuming that exactly one of two options holds,
-when both or neither could hold [@wiktionary_false_dichotomy].
+A **false dichotomy** is the [fallacy](#def-fallacy) of treating two options as the only ones, or as unable to hold together,
+when a third option exists or both could hold [@wiktionary_false_dichotomy].
 
 :::
 
@@ -74,9 +76,9 @@ when both or neither could hold [@wiktionary_false_dichotomy].
 
 <!-- no-figure: the example is about wording -->
 
-> ❌ At four cylinders, the line's expected squared error is 34.18,
-> so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) is large.
-> Its squared bias is only 0.32, so its variance is large.
+> ❌ At four cylinders, the line's [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-squared-prediction-error) is 34.18,
+> so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error.
+> Its squared bias is only 0.32, so its variance makes up most of the error.
 >
 > ✅ At four cylinders, the line's expected squared error is 34.18.
 > Its squared bias is 0.32 and its variance is 1.86.
@@ -85,8 +87,8 @@ when both or neither could hold [@wiktionary_false_dichotomy].
 These numbers come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes,
 where a line predicts a car's fuel economy from its number of cylinders.
 The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition),
-so the squared bias and the variance can both be large, or both be small.
-The ❌ version leaves out the noise,
+so the squared bias and the variance can both be small parts of it.
+The ❌ version leaves out the noise, which is most of the error,
 and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
 
 :::
@@ -95,7 +97,7 @@ Before you write "either ... or",
 ask whether both options could hold at once,
 and whether some third option could hold instead.
 If the answer to either question is yes,
-state the options without the "either",
+name every option that could hold,
 and give evidence about each one separately.
 
 ### Support a conclusion with something other than itself {#avoid-begging-the-question}
@@ -104,7 +106,8 @@ and give evidence about each one separately.
 
 #### Begging the question
 
-**Begging the question** is the [fallacy](#def-fallacy) of assuming an argument's [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_begging_the_question].
+**Begging the question** is the [fallacy](#def-fallacy)
+of assuming an [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)'s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_begging_the_question].
 
 :::
 
@@ -114,18 +117,22 @@ and give evidence about each one separately.
 
 <!-- no-figure: the example is about wording -->
 
-> ❌ Assume that the summation formula holds for every positive integer.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer.
 > Then it holds for the next integer too, so it holds for every positive integer.
 >
-> ✅ The summation formula holds for 1.
-> Assume that it holds for one particular positive integer.
-> Adding the next term to both sides shows that it holds for the next integer too. <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
+> ✅ The formula holds for 1, because both sides equal 1.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> Assume that it holds for an arbitrary positive integer $k$.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
 > By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
 
 The ❌ version assumes the whole claim in its first sentence.
-The ✅ version assumes the claim for one integer only,
+The ✅ version assumes the claim for one arbitrary integer,
 and then shows that it holds for the next one.
-The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
+The formula is [an example](https://morrison-lab.github.io/mcs/chapters/induction.html#exm-induction-sum) in the mathematics notes,
+which list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
 
 :::
 
@@ -133,16 +140,16 @@ To test an argument for [begging the question](#def-begging-the-question),
 ask whether a reader who doubts the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) could still accept every [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise).
 A premise can hide the conclusion by rewording it:
 "squared error is the right loss here because it is the appropriate one" gives no reason at all.
-A [circular definition](defining-terms.qmd#common-pitfalls-to-avoid) makes the same mistake,
+A [circular definition](defining-terms.qmd#common-pitfalls-to-avoid) makes a similar mistake,
 by using a word to explain itself.
 
 ### Draw only conclusions that follow {#avoid-non-sequiturs}
 
-A *non sequitur* is a sentence that does not follow from what came before it.
-Two rules elsewhere in this book cover the two ways that a sentence can fail to follow:
+A [*non sequitur*](conciseness.qmd#connect-each-sentence-to-the-one-before) has no visible link to what came before it.
+Two rules elsewhere in this book help you check for one:
 
 - **The [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) is not entailed:**
-  write "so" or "therefore" only before a claim that the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) make true,
+  write "so" or "therefore" only before an [entailment](defining-terms.qmd#def-entailment) of the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise),
   as the [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows.
 - **The topic is not connected:**
   open each sentence with an idea that the reader already has,
