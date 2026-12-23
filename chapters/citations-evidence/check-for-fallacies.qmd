@@ -152,8 +152,7 @@ of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rul
 The ❌ version assumes the whole claim in its first sentence.
 The ✅ version assumes the claim for one arbitrary integer,
 and then shows that it holds for the next one.
-The formula is [an example](https://morrison-lab.github.io/mcs/chapters/induction.html#exm-induction-sum) in the mathematics notes,
-which list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
+The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
 
 :::
 
