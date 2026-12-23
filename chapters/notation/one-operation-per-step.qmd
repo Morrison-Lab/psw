@@ -166,19 +166,39 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > &= a \E{X} + b && \text{(constant)}
 > \end{aligned}
 > $$ {#eq-reasons-listed-twice}
->
-> ✅ The display states each reason once, as a link at its step.
-> The source is below, since Word output cannot render a link inside math.
 
-```latex
-\begin{aligned}
-\E{aX + b}
-&= \E{aX} + \E{b}
-&& \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
-&= a \E{X} + b
-&& \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
-\end{aligned}
-```
+::: {.content-hidden when-format="docx"}
+
+> ✅
+> $$
+> \begin{aligned}
+> \E{aX + b}
+> &= \E{aX} + \E{b}
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+> &= a \E{X} + b
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
+> \end{aligned}
+> $$ {#eq-reasons-linked-in-math}
+
+:::
+
+::: {.content-visible when-format="docx"}
+
+> ✅ Word output cannot render a link inside math,
+> so this is the source of the display.
+> It states each reason once, as a link at its step.
+>
+> ```latex
+> \begin{aligned}
+> \E{aX + b}
+> &= \E{aX} + \E{b}
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+> &= a \E{X} + b
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
+> \end{aligned}
+> ```
+
+:::
 
 The ❌ version states each reason in the sentence and again in the display.
 The ✅ version states each reason once, as a link at its step.
