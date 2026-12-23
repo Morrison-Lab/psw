@@ -2,11 +2,11 @@
 
 []{#recheck-precise-sentences}
 **Check a sentence again after you make it more precise.**
-A precise sentence usually claims more than the vague sentence that it replaces.
+A precise sentence usually claims more than a vague sentence does.
 "Infection pressure was high" does not say what was measured.
 "The incidence rate was high" says that the study measured
 [new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29).
-Suppose that the study instead measured the proportion of its participants
+Suppose that the study instead measured the proportion of participants
 who had an infection on one day.
 That proportion is a [prevalence](@sds:def-prevalence),
 so the study does not support the sentence about incidence.
@@ -65,7 +65,7 @@ They differ in what that probability describes:
 
 - The ❌ revision says that 3% is the probability that the null hypothesis is true.
   A p-value is computed as if the null hypothesis were true,
-  so it [is not that probability](@sds:rem-p-value-not-posterior).
+  so the p-value [is not that probability](@sds:rem-p-value-not-posterior).
   The word "exactly" makes the false claim sound more careful.
 - The ✅ revision says that 3% is a probability about the test statistic,
   and the revision states the condition under which that probability was computed.
