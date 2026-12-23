@@ -1,0 +1,44 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+The [Pair each exercise with its solution](teaching.qmd#pair-each-exercise-with-its-solution) section
+splits a multipart exercise into separate exercises.
+An exam question may keep its parts,
+but give each part one task.
+A part that asks a student to "fit the model, interpret it, and check its assumptions"
+earns one score for three skills,
+so the score does not show which skill the student lacks.
+Split it into three parts, each with its own points. <!-- check-term-links: allow: points here are exam credit, not geometric points -->
+
+- **State the points beside each part**, <!-- check-term-links: allow: points here are exam credit, not geometric points -->
+  so students can divide their time.
+- **Avoid chains of dependent parts.**
+  When part (b) needs the number from part (a),
+  supply a different number to use in part (b),
+  such as "Suppose instead that the [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) is 2.5".
+  Then one early mistake does not cost the student both parts,
+  and part (b) does not give away the answer to part (a).
+- **Say what form the answer takes**,
+  such as one number with its units, one sentence, or a sketch.
+- **Write the solution and its rubric with the question.**
+  The [Write grading rubrics as checklists](teaching.qmd#write-grading-rubrics-as-checklists) section gives the form.
+
+## Match the space to the answer
+
+Give each question room for a complete answer.
+
+- Start each question on its own page by default (Ezra, 2026-12-01).
+- Use less room only for a short answer.
+  Leave at least 2 inches, and at least 1.5 times the length of the answer in the key,
+  because handwriting takes more room than type.
+- Check the room in the rendered student PDF, not in the source.
+  LaTeX drops the space from an ordinary `\vspace` at a page break,
+  so a length in the source does not show what was printed.
+
+## Work the exam as a student
+
+Work the whole exam from the student copy, without the key,
+before you give it.
+Working it can reveal missing information, ambiguous wording, and wrong numbers
+while you can still fix them.
+Compare your answers with the key
+when you finish.

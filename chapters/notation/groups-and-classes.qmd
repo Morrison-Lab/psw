@@ -1,7 +1,7 @@
 A classification problem can have categories in two places:
 the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate),
 such as the group attribute $A$ of a fairness criterion,
-and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\est{\Outvar}$.
+and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\est{\Outvar}$.
 Name them with different words,
 and say which word goes with which variable where both first appear.
 Call a category of the covariate a *group*,
@@ -21,7 +21,7 @@ and "the predicted class *female*" for a value of $\est{\Outvar}$.
 
 ### Naming the categories in demographic parity
 
-A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity)
+A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity)
 when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
 
 > ❌ The classifier predicts category $1$ for the same fraction of every category.
