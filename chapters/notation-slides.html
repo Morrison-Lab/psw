@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 22:15:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 22:23:37 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -370,7 +370,7 @@
 <p>Express a minimizer, or a maximizer, with arg min, or arg max. Do not compare it with every other point in an inequality. Then write “<span class="math inline">\(\in\)</span>” between the minimizer and the arg min, unless a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> you can cite shows that the minimizer is unique.</p>
 <p>The arg min form helps the reader in two ways:</p>
 <ul>
-<li>It names the objective once, as one <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression">expression</a> the reader can find, and it matches the word “minimizes” in the prose.</li>
+<li>It names the objective function once, as one <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression">expression</a> the reader can find, and it matches the word “minimizes” in the prose.</li>
 <li>It is a set, so it does not claim that the minimizer exists or is unique. A sentence about “the minimizer” claims both, as the <a href="../chapters/defining-terms.html#the-claims-uniqueness">uniqueness rule</a> says.</li>
 </ul>
 <div id="exm-write-a-minimizer" class="theorem example">
@@ -381,7 +381,7 @@
 <p>❌ <span class="math inline">\(\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, as if <span class="math inline">\(\mX\)</span> had a unique solution.</p>
 <p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, so <span class="math inline">\(\evcoef\)</span> is a minimizer of the sum of the squares of the entries of <span class="math inline">\(\vy - \mX\vcoef\)</span>.</p>
 </blockquote>
-<p>The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of <span class="math inline">\(\mX\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
+<p>The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of <span class="math inline">\(\mX\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
 </div>
 <p>Put “<span class="math inline">\(:=\)</span>” or “<span class="math inline">\(=\)</span>” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.</p>
 <p>Keep the inequality in the definition of a minimizer, and in the definition of arg min itself, as in the definition of a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">global minimizer</a>, since arg min is built from that inequality.</p>

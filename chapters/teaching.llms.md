@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 22:15:00 (PST)
+Last modified: 2026-12-22 22:23:37 (PST)
 
 > **NOTE:**
 >
@@ -179,11 +179,11 @@ When a unit still looks long, ask what could be named and moved out.
 >
 > **Example 4 (Splitting one long definition)**  
 >
-> > ❌ One div defines the ridge estimator, defines its penalty, and proves that it shrinks the coefficients.
+> > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
 > >
-> > ✅ Three divs: a definition of the penalty, a definition of the ridge estimator that links to the penalty, and a theorem on shrinkage that links to both.
+> > ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both.
 >
-> The ✅ version lets a later chapter link to the penalty alone, and each piece fits on a slide.
+> The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.
 
 > **NOTE:**
 >

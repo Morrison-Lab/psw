@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 22:15:00 (PST)
+Last modified: 2026-12-22 22:23:37 (PST)
 
 > **NOTE:**
 >
@@ -91,7 +91,7 @@ Express a minimizer, or a maximizer, with arg min, or arg max. Do not compare it
 
 The arg min form helps the reader in two ways:
 
-- It names the objective once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find, and it matches the word “minimizes” in the prose.
+- It names the objective function once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find, and it matches the word “minimizes” in the prose.
 - It is a set, so it does not claim that the minimizer exists or is unique. A sentence about “the minimizer” claims both, as the [uniqueness rule](../chapters/defining-terms.llms.md#the-claims-uniqueness) says.
 
 > **NOTE:**
@@ -104,7 +104,7 @@ The arg min form helps the reader in two ways:
 > >
 > > ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
 >
-> The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of $\mX$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
+> The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of $\mX$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
 
 Put “$:=$” or “$=$” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.
 
