@@ -706,8 +706,8 @@ both help students learn [@pashler2007, recommendations 3 and 4].
   suppresses the report for a shared figure
   ([gha#1378](https://github.com/Morrison-Lab/gha/pull/1378)).
 - Pair every geometric claim with a figure nearby (Ezra, 2026-11-16).
-  A claim such as "the loss has elliptical contours"
-  or "the penalty has circular contours centered at the origin"
+  A claim such as "the loss function has elliptical contours"
+  or "the penalty function has circular contours centered at the origin"
   asks the reader to see a shape,
   so show the shape in a plot or diagram within a few lines of the claim,
   and cite it with `@fig-id`.
