@@ -13,8 +13,8 @@ A language model can memorize parts of the text that it was trained on:
 by querying one model, GPT-2, in a deliberate attack,
 researchers extracted hundreds of verbatim text sequences from its training data
 [@carlini2021, Abstract].
-A model could also return a memorized sentence in ordinary use,
-with nothing to show that the sentence is a copy.
+If a model returns a memorized sentence to you,
+the sentence itself does not show that it is a copy.
 
 When you cannot trace a passage, do one of these:
 
