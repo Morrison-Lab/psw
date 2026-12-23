@@ -38,7 +38,7 @@ whether the source is a paper, a book, or another course.
 
 <!-- no-figure: the example compares the wording of sentences; it has no data or results to plot -->
 
-The abstract of a [study of unintentional plagiarism](https://doi.org/10.1128/jmbe.v20i2.1751) opens with this sentence:
+A study of unintentional plagiarism opens its abstract with this sentence:
 
 > Unintentional plagiarism frequently occurs in undergraduate writing assignments
 > because students are unaware of the complexity of correct paraphrasing and citation rules.
