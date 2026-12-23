@@ -32,6 +32,12 @@ Follow its link for the reasons and the exceptions.
 - [Name a function's inputs as arguments, and make the analyst's choice the subject](defining-terms.qmd#definition-arguments-and-choices):
   never say that inputs "vary" or that data are "fixed",
   and open the definition of a chosen object with the choice.
+- [Name the synonyms](defining-terms.qmd#guidelines-for-defining-terms):
+  list every name of a concept in its `#def-` div title, separated by commas, with the primary name first,
+  bold each name where it first appears in the definition,
+  and say which one the document uses.
+  Name each near-synonym in the definition block or in a callout beside it,
+  and state how it differs.
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](defining-terms.qmd#cite-defined-name-entries)
   as an ordinary `[@key]` citation at the end of the defining sentence,
   never as a link on the bolded name,
