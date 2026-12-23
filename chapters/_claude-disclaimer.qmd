@@ -1,0 +1,6 @@
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Claude, an AI model made by Anthropic, drafted this chapter.
+The author reviews each change to the chapter before it is published.
+:::

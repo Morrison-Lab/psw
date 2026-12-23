@@ -11,7 +11,7 @@ format:
     output-file: assessment.docx
 ---
 
-{{< include _copilot-disclaimer.qmd >}}
+{{< include _claude-disclaimer.qmd >}}
 
 <!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
 <!-- check-page-figures: allow: the examples compare the wording of exam questions, which no figure shows -->
