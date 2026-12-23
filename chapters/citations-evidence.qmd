@@ -775,13 +775,41 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 > [@wikipedia_poisson_distribution].
 > Source: @wikipedia_poisson_distribution.
 >
-> ✅ A *Poisson random variable* counts events in a fixed interval.
-> Source: @wikipedia_poisson_distribution.
+> ✅ A *Poisson random variable* counts events in a fixed interval
+> [@wikipedia_poisson_distribution].
 
 Both versions credit the same article.
-The second one does it once, in the source line that closes the div.
+The second one does it once, at the end of the sentence that the article supports.
 
 :::
+
+# Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
+
+When a citation only credits the source of a definition or a result,
+put it at the end of the sentence that it supports, as `[@key]`.
+Do not move it to a separate `Source: @key.` line.
+The line restates what the citation already does,
+and it makes a reader ask why the source is credited twice.
+
+::: {#exm-cite-at-sentence-end}
+
+# Crediting the source of a definition
+
+> ❌ A *theorem* is a statement that has been proved.
+> Source: @wikipedia_theorem.
+>
+> ✅ A *theorem* is a statement that has been proved
+> [@wikipedia_theorem].
+
+Both versions credit the same article.
+The second one is shorter, and its citation sits beside the claim that the article supports.
+
+:::
+
+This rule covers a citation that only credits a source.
+A page that adapts another course's material still credits it in a collapsed "Source" callout,
+as the [Credit another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
+Change an existing `Source:` line when an edit touches it, not in a separate sweep.
 
 # Best practices
 
