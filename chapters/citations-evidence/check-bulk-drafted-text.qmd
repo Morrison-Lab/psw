@@ -28,7 +28,7 @@ For each passage:
    Say which related text you have not checked yet.
 
 The last step lets your coauthors look for other text with the same origin.
-If the copied passage is already published,
+If you already published a document that contains the copied passage,
 correct the published version too,
 and say there what you corrected.
 For a journal article,
@@ -49,7 +49,7 @@ and then writes to the team:
 > ❌ I cleaned up the background section.
 >
 > ✅ Paragraph 2 of the background section repeated two sentences
-> from the abstract of @foltynek2020 without quotation marks.
+> from @foltynek2020 [Abstract] without quotation marks.
 > The sentences came from the meeting notes that we merged in March.
 > I rewrote the paragraph from the paper and cited it.
 > Paragraphs 3 to 5 came from the same notes,
