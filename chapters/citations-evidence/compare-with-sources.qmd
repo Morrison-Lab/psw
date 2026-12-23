@@ -1,0 +1,90 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+Before you share a draft,
+compare it with every source that you used, including web pages.
+Look for wording that you copied without noticing.
+For a short draft, read each passage beside its source.
+For a longer draft, use text-matching software,
+which lists the wording that a draft shares with other documents.
+Your university may provide such software,
+so ask your library which program you can use.
+
+Read each match yourself,
+and decide what it needs:
+
+- **Copied wording that you can replace:**
+  explain the idea again [in your own sentences](#paraphrase-in-your-own-structure), with a citation.
+- **Copied wording that must stay exact:**
+  [quote it](#quote-the-original), with a citation.
+- **A passage that is already quoted, with a citation:**
+  leave it.
+- **Wording that any author would use, such as a method's name:**
+  leave it.
+
+Do not make a match disappear by swapping words.
+The reworded sentence is still the source's sentence,
+and the software no longer warns you about it.
+
+Do not judge a draft by its similarity percentage.
+Software finds similar text,
+but it cannot determine whether the text is plagiarized.
+In a test of 15 web-based programs,
+some programs helped to find plagiarism,
+but they missed some of it
+and sometimes flagged text that was not plagiarized
+[@foltynek2020, Abstract].
+
+A report with no matches does not show that a draft is original.
+A program can match only the documents that it searches,
+and it can miss a close paraphrase
+[@foltynek2020, Disguising technique-based coverage].
+To check whether a program searches one of your sources,
+copy a sentence from the body of that source into a test file,
+and submit the file.
+A sentence from the abstract is a weaker test,
+because abstracts are often public when the full text is not.
+If the program does not match the sentence to that source,
+compare your draft with the source by hand.
+Repeat the test for each of your main sources.
+
+A service can store the documents that it receives
+and share them with others [@foltynek2020, {Conclusions and recommendations}].
+Before you upload an unpublished draft,
+read the service's storage policy
+and ask your coauthors whether they agree to the upload.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-compare-with-sources}
+
+### Reading a similarity report
+
+<!-- no-figure: the example is about the wording of three short passages; it has no data to plot -->
+
+An author submits a draft about plagiarism software to a text-matching program.
+The program's report gives a similarity of 2%,
+and it lists three matches with @foltynek2020:
+
+1. The draft says "The paper reports on a collaborative test of 15 web-based text-matching systems",
+   with a citation but no quotation marks.
+2. The draft quotes the words "clearly do not find all plagiarism",
+   with quotation marks and a citation.
+3. The draft uses the phrase "plagiarism detection",
+   which is in the paper's title.
+
+Two authors respond to the report:
+
+> ❌ The similarity is only 2%,
+> so I changed nothing.
+>
+> ✅ I rewrote the first passage as
+> "To learn how much copying the software would report,
+> the authors ran documents in eight languages through 15 text-matching programs",
+> and I kept its citation.
+> I left the second passage, which is a marked quotation.
+> I left the third, which is the usual name of the topic.
+
+The ❌ response relies on the percentage,
+so a copied sentence stays in the draft.
+The ✅ response gives a decision for each match.
+
+:::

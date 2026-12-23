@@ -370,6 +370,14 @@ this keeps a single source of truth and improves concision.
 
 {{< include citations-evidence/trace-every-passage.qmd >}}
 
+## Compare a draft with its sources before sharing it {#compare-with-sources}
+
+{{< include citations-evidence/compare-with-sources.qmd >}}
+
+## Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
+
+{{< include citations-evidence/check-bulk-drafted-text.qmd >}}
+
 # Link liberally
 
 A link lets a reader check a claim or learn more

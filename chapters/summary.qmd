@@ -170,6 +170,13 @@ Follow its link for the reasons and the exceptions.
   your own reasoning, your own data, a source that you can name,
   or common knowledge in your field.
   Cut a passage that you can neither derive nor trace.
+- [Compare a draft with its sources](citations-evidence.qmd#compare-with-sources) before you share it.
+  Read each match yourself.
+  Rewrite or quote copied wording.
+  Do not judge the draft by a similarity percentage.
+- [Check bulk-drafted text](citations-evidence.qmd#check-bulk-drafted-text) before the rest of a draft.
+  Examples are a chapter from an AI writing assistant and a set of merged notes.
+  Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),
   not on a separate `Source:` line.
