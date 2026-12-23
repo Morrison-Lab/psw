@@ -20,8 +20,9 @@ even if you have already checked the old one:
 - List each detail that the edit added,
   such as a quantity, a group, a period, a direction, or a cause.
 - Check each added detail against the data, the [derivation](@mcs:def-derivation), or the source.
-- Look for words that claim an exact match:
-  "exactly", "precisely", "identical", "equivalent", "the same", and "is" in place of "is related to".
+- Look for words that claim an exact match,
+  such as "exactly", "precisely", "identical", "equivalent", or "the same".
+  Look also for a plain "is" where the evidence shows only "is related to".
   Keep such a word
   only when the match holds without exception.
 - Do the check after every such edit,
