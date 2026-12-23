@@ -71,8 +71,8 @@ because they look simple to you after years in the field.
 > Students must learn what a mass-to-charge ratio is before they can read a column name.
 
 > ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf).
-> Each row is one hour in Washington, DC,
-> and the columns record the weather and the number of bikes rented.
+> Each row is one hour of rentals from Capital Bikeshare in Washington, DC,
+> and the columns record the weather and the number of people who rented a bike.
 
 A student who has never studied regression can already guess that rain lowers the count,
 and can compare that guess with the fitted model.
