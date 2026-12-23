@@ -1,11 +1,11 @@
 Write a minimizer, or a maximizer, with arg min, or arg max.
 Do not compare it with every other point in an inequality.
 Then write "$\in$" between the minimizer and the arg min,
-unless a result you can cite shows that the minimizer is unique.
+unless a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) you can cite shows that the minimizer is unique.
 
 The arg min form helps the reader in two ways:
 
-- It names the objective once, as one expression the reader can find,
+- It names the objective once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find,
   and it matches the word "minimizes" in the prose.
 - It is a set,
   so it does not claim that the minimizer exists or is unique.
