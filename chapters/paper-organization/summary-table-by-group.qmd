@@ -25,7 +25,7 @@ The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold 
 | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
 
 Mean bill length and depth of the Palmer penguins, by species.
-Two of the 344 penguins, one Adelie and one Gentoo, have no bill measurements.
+One Adelie penguin and one Gentoo penguin have no bill measurements.
 
 :::
 
