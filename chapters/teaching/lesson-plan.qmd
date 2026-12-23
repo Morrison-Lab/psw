@@ -41,7 +41,8 @@ To plan the first lesson:
 
 > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air.
 > Students load R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html),
-> which hold one row per day from May to September 1973.
+> which hold one row per day from May to September 1973 [@chambers1983graphical].
+> The ozone readings come from the New York State Department of Conservation.
 > They keep the 31 days of July,
 > drop the 5 days with no ozone reading,
 > and plot ozone against temperature.
@@ -91,7 +92,7 @@ To choose a dataset:
 > ❌ The first regression lesson uses peak intensities from a mass spectrometer.
 > Students must learn what a mass-to-charge ratio is before they can read a column name.
 
-> ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf).
+> ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) [@james2021islr2].
 > Each row is one hour of rentals from Capital Bikeshare in Washington, DC,
 > and the columns record the weather and the number of people who rented a bike.
 > The data hold a rescaled temperature,
@@ -218,5 +219,6 @@ but one rubric can grade how each report fits, checks, and interprets its model.
 
 ::: {.callout-note collapse="true" title="Source"}
 Content adapted from rules 1, 2, 3, 5, 6, and 10 of @timbers2026ten.
-The examples are new.
+The source's structure is not adapted,
+and the examples are new.
 :::
