@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:41:41 (PST)
+Last modified: 2026-12-22 21:53:27 (PST)
 
 > **NOTE:**
 >
@@ -377,10 +377,10 @@ Check the reference text itself before naming its datasets. Open the chapter and
 > **NOTE:**
 >
 > **Definition 1 (Toy example)** A **toy example** is an example whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world ([Wiktionary contributors 2026b](#ref-wiktionary_toy), [2026a](#ref-wiktionary_example)).
+
+> **NOTE:**
 >
-> > **NOTE:**
-> >
-> > Content adapted from Wikipedia contributors ([2026](#ref-wikipedia_toy_problem)), reworded for data analysis. The source’s structure is not adapted.
+> Content adapted from Wikipedia contributors ([2026](#ref-wikipedia_toy_problem)), reworded for data analysis. The source’s structure is not adapted.
 
 > **NOTE:**
 >
