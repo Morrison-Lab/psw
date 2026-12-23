@@ -153,6 +153,10 @@ Follow its link for the reasons and the exceptions.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
+- [Link the name of a set of notes, a book, or a website](citations-evidence.qmd#link-named-sites)
+  to its home page,
+  even when the same sentence links to one of its pages,
+  and put a word between the two links.
 - When a sentence says that the notes already did something,
   [link the words that name the work](citations-evidence.qmd#link-claims-about-earlier-work)
   to the place that did it,
