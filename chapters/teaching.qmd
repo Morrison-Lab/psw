@@ -267,9 +267,9 @@ When a unit still looks long, ask what could be named and moved out.
 
 <!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
 
-> ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
+> ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients. <!-- check-term-links: allow: the quoted counter-example shows the wording to avoid, and the terms are not the point -->
 >
-> ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both.
+> ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both. <!-- check-term-links: allow: the quoted example names the estimator without defining it -->
 
 The ✅ version lets a later chapter link to the penalty function alone,
 and each piece fits on a slide.
