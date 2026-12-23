@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:11:22 (PST)
+Last modified: 2026-12-23 07:26:52 (PST)
 
 > **NOTE:**
 >
@@ -98,13 +98,15 @@ The arg min form helps the reader in two ways:
 >
 > **Example 4 (Writing a least squares solution)**  
 >
-> > ❌ $\evcoef$ satisfies $\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
-> >
-> > ❌ $\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
-> >
-> > ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> With [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
 >
-> The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of $\mX$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
+> > ❌ $\evcoef$ satisfies $\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}$ for every $\vcoef$.
+> >
+> > ❌ $\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, as if $\design$ had a unique solution.
+> >
+> > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, so $\evcoef$ is a [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of the sum of the squares of the entries of $\vy - \design\vcoef$.
+>
+> The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of the design matrix $\design$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
 
 Put “$:=$” or “$=$” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.
 
@@ -504,6 +506,8 @@ Say where the randomness comes from. Do not call a dataset or a training set “
 
 A name and its notation must describe the same object. When you name a quantity in words and also show it in symbols, use the symbols that go with that name. A reader who sees the name “dot product” expects to see the notation for a dot product. If the symbols look like a different operation, the reader has to work out whether the name or the symbols is wrong.
 
+When a [term](../chapters/defining-terms.llms.md#def-term)’s name describes a quantity, such as [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) or [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse), show that quantity in the definition’s display, even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s or the same value. When that other expression is the useful one, state the equivalence as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) after the definition.
+
 Keep the pairing the same everywhere the quantity appears. Notes, assignments, solutions and slides in one course should use one name and one notation for each quantity. When two fields call one idea by different names, choose one name, list the other names where you define the idea, and use only the chosen name afterward (see [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms)).
 
 > **NOTE:**
@@ -523,6 +527,14 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 > > ✅ Consider the mean function $\mu(x) = \beta_0 + \beta_x x$.
 >
 > The ❌ version names the same quantity as the rest of the course with a different word and different symbols. A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\beta_0$.
+>
+> In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution, with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
+>
+> > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}$.
+> >
+> > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, where $\normsq{\vy - \design\vcoef}$ is the sum of the squares of the entries of $\vy - \design\vcoef$.
+>
+> The ❌ version has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s, but its formula has no square, so the reader cannot see where the name comes from.
 
 Before you release a document that reuses a quantity from another one, search both for its name and its symbols, and make them agree.
 

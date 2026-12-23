@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:11:22 (PST)
+Last modified: 2026-12-23 07:26:52 (PST)
 
 > **NOTE:**
 >
@@ -151,7 +151,7 @@ Guidelines for writing questions also warn about these flaws ([Rush et al. 2016]
 >
 > > ❌ What is the median of 9, 3, 8, 1, and 4?
 > >
-> > - −200
+> > - $-200$
 > > - 1,000
 > > - 4, because it is the middle value once the list is sorted from smallest to largest
 >

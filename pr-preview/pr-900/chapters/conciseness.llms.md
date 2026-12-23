@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:11:22 (PST)
+Last modified: 2026-12-23 07:26:52 (PST)
 
 > **NOTE:**
 >
@@ -272,13 +272,48 @@ Each one makes the reader read a sentence before reaching the content it promise
 >
 > In the last pair, “short enough to quote” praises the list’s length, and the reader sees the length at once. The rewrite names the list and gives it.
 
+A block that only points somewhere else says nothing about its subject. A remark whose whole body is “(see Figure 1)” makes the reader look at the figure without learning what to look for.
+
+To test a remark, a callout, or a section, delete its pointers, such as “see Figure 1” or “details are in Section 4”. If no statement about the subject is left, use one of these two fixes:
+
+- say what the reader should learn from the target, and cite the target in that statement;
+- delete the block, and link the target from the phrase that names it (see the [Link the words, not a trailing citation](../chapters/citations-evidence.llms.md#link-the-words) section).
+
+The test does not apply to a block whose purpose is to point:
+
+- a list of further readings or a note that links a video;
+- a source credit;
+- a hint that sends students to the sections an exercise uses.
+
+A caption has a stricter rule, in the [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures) section: its first sentence says what the figure or table shows.
+
+> **NOTE:**
+>
+> **Example 6 (Replacing blocks that only point elsewhere)**  
+>
+> [A figure in the pds notes](https://morrison-lab.github.io/pds/distributions.html#fig-pois-pmf) graphs the probabilities of several [Poisson distribution](https://morrison-lab.github.io/pds/distributions.html#def-poisson)s, with one panel for each mean. Compare two versions of a remark beside that figure:
+>
+> > ❌ **Remark.** (see Figure 1)
+> >
+> > ✅ **Remark.** As the mean of a Poisson distribution grows, its probabilities spread over more counts and become more symmetric around the mean (Figure 1).
+>
+> The rewrite says what the figure shows, so the reader knows what to compare across its panels.
+>
+> > ❌ We filled in the missing blood pressures by multiple imputation.
+> >
+> > **Note.** See Wikipedia’s section on multiple imputation for details.
+> >
+> > ✅ We filled in the missing blood pressures by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation).
+>
+> The note had nothing to add, so the rewrite deletes it and links the target from the phrase that names it.
+
 # 14 Let a self-describing link stand alone
 
 A URL often shows the name of what it points to and where that thing lives. When it does, do not also spell out that name or host around the link. The reader would read the same facts twice.
 
 > **NOTE:**
 >
-> **Example 6 (Dropping prose that repeats a URL)**  
+> **Example 7 (Dropping prose that repeats a URL)**  
 >
 > > ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub (<https://github.com/Morrison-Lab/sds>).
 > >
@@ -294,7 +329,7 @@ Mention yourself only where a sentence needs an actor, such as a request, an off
 
 > **NOTE:**
 >
-> **Example 7 (Moving the focus from the writer to the subject)**  
+> **Example 8 (Moving the focus from the writer to the subject)**  
 >
 > > ❌ I tested this in a small private project, and I found that CI works well.
 > >
@@ -312,7 +347,7 @@ Say what the reader needs, and stop. Cut a qualifier, a restatement or a reason 
 
 > **NOTE:**
 >
-> **Example 8 (Cutting a clause the term already implies)**  
+> **Example 9 (Cutting a clause the term already implies)**  
 >
 > > ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
 > >
@@ -324,7 +359,7 @@ A sentence that announces what a page covers is overexplaining too, when the pag
 
 > **NOTE:**
 >
-> **Example 9 (Cutting a sentence that announces a page’s scope)**  
+> **Example 10 (Cutting a sentence that announces a page’s scope)**  
 >
 > > ❌ This page treats one input; the additive models page treats several. The examples on this page fit the wages of workers against their ages.
 > >
@@ -338,7 +373,7 @@ A list of three or more phrases, written inline and separated by commas, makes t
 
 A run of parallel sentences is a list too, even with only two items. The common case is a set of resources, such as videos or readings, where each sentence names one resource and links to it. Put each sentence in its own bullet, so the reader sees how many resources there are and where each one starts.
 
-A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 14](#exm-colon-series)).
+A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 15](#exm-colon-series)).
 
 A case analysis is a parallel run too. Write one bullet per case, and begin each with a bold label that names the case.
 
@@ -346,7 +381,7 @@ Say whether a list is exhaustive or exemplary. Ezra Morrison stated the rule on 
 
 > always specify whether a list is exhaustive (with a lead-in like “X consists of the following categories:”) versus exemplary (lead in with “for example:”, “including:”, end with “etc”, or similar).
 
-Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 15](#exm-exhaustive-exemplary)).
+Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 16](#exm-exhaustive-exemplary)).
 
 Bullet lists matter most on slides, where a reader scans a list rather than reading it as a sentence. The rule is one case of a broader preference for more structure: when content has a shape, show that shape in the markup.
 
@@ -358,7 +393,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 10 (Turning an inline list into bullet points)**  
+> **Example 11 (Turning an inline list into bullet points)**  
 >
 > > ❌ Machine learning combines data to learn from, statistics to say what a finite sample of data supports, and optimization to find the model that fits the data best.
 > >
@@ -372,7 +407,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 11 (Turning a run of resource sentences into bullet points)**  
+> **Example 12 (Turning a run of resource sentences into bullet points)**  
 >
 > > ❌ Hastie and Tibshirani [extend least squares to several predictors](https://www.youtube.com/watch?v=o9hoLdylWKo). Starmer explains [multiple regression](https://www.youtube.com/watch?v=zITIFTsivN8).
 > >
@@ -385,7 +420,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 12 (Turning inline steps into a numbered list)**  
+> **Example 13 (Turning inline steps into a numbered list)**  
 >
 > > ❌ k-means starts with $k$ group centers, assigns each point to its nearest center, moves each center to the mean of its points, and repeats until the assignments stop changing.
 > >
@@ -398,7 +433,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 13 (Turning a paragraph of cases into bullet points)**  
+> **Example 14 (Turning a paragraph of cases into bullet points)**  
 >
 > > ❌ At $z = 0$ the slope is $\dexpitf{0} = 1/4$. At $z = 2$ it is $\dexpitf{2} \approx 0.105$. At $z = -2$ it is $\dexpitf{-2} \approx 0.105$.
 > >
@@ -412,7 +447,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 14 (Turning a colon series with math into bullet points)**  
+> **Example 15 (Turning a colon series with math into bullet points)**  
 >
 > > ❌ Derive the other two formulations: minimizing the negative log-likelihood $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$, and empirical risk minimization $\argmin_{\vcoef}\empriskf{\vcoef}$ with $\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}$.
 > >
@@ -425,7 +460,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 15 (Marking a list as exhaustive or exemplary)**  
+> **Example 16 (Marking a list as exhaustive or exemplary)**  
 >
 > > ❌ The metrics computed from a confusion matrix are:
 > >
@@ -460,7 +495,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 
 > **NOTE:**
 >
-> **Example 16 (Rewriting a sentence written to sound formal)**  
+> **Example 17 (Rewriting a sentence written to sound formal)**  
 >
 > > ❌ It is imperative to acknowledge that, notwithstanding the methodological constraints that were encountered in the course of the study, the findings that were obtained are indicative of a substantial association between the exposure and the outcome.
 > >

@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 05:11:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 07:26:52 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -308,7 +308,7 @@
 <li><p><a href="../chapters/notation.html#random-variables-and-their-values">Distinguish a random variable from its value</a>: <span class="math inline">\(Y_i\)</span> before the data, <span class="math inline">\(y_i\)</span> after, and call each a “variable” or a “value” in the words too.</p></li>
 <li><p><a href="../chapters/notation.html#say-where-the-randomness-comes-from">Say where the randomness comes from</a>: write “<a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample">randomly sampled</a> from a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a>” or “from a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process">data-generating process</a>”, not a bare “random” dataset.</p></li>
 <li><p><a href="../chapters/notation.html#writing-parameters-with-greek-letters">Write each parameter with a Greek letter</a>, such as <span class="math inline">\(\vcoef\)</span> and <span class="math inline">\(\intcoef\)</span> for a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a>’s <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector">normal vector</a> and <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a>, <!-- no-figure: a checklist entry, and the lads hyperplane example draws one --> and keep Latin letters for variables, indices, and <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">functions</a>. A <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix">matrix</a> that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.</p></li>
-<li><p><a href="../chapters/notation.html#matching-names-and-notation">Use the notation that matches a quantity’s name</a>, and keep the pairing the same everywhere.</p></li>
+<li><p><a href="../chapters/notation.html#matching-names-and-notation">Use the notation that matches a quantity’s name</a>, keep the pairing the same everywhere, and show in a definition’s display the quantity that its name describes.</p></li>
 <li><p><a href="../chapters/notation.html#give-each-quantity-its-own-symbol">Give each quantity</a> its own symbol: never write two different quantities with one glyph.</p></li>
 <li><p><a href="../chapters/notation.html#using-shared-macros">Write each symbol through a shared macro</a>.</p></li>
 <li><p><a href="../chapters/notation.html#defining-a-group-variable-from-several-attributes">Define a group variable from several attributes</a>: say which attributes define the groups and how they combine.</p></li>
@@ -333,12 +333,20 @@
 <li><a href="../chapters/citations-evidence.html#why-claims-need-support">Support every claim</a> with a citation or with data.</li>
 <li><a href="../chapters/citations-evidence.html#back-claims-with-examples">Back every claim that the page does not prove on the spot</a> with an example or a linked <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>.</li>
 <li><a href="../chapters/citations-evidence.html#do-not-substitute-flippancy-for-support">Do not substitute flippancy for support</a>, such as calling a step “trivial”.</li>
+<li><a href="../chapters/citations-evidence.html#check-for-fallacies">Check each argument for reasoning errors</a>:
+<ul>
+<li>a <a href="../chapters/citations-evidence.html#avoid-equivocation">word used in two senses</a></li>
+<li>an <a href="../chapters/citations-evidence.html#avoid-false-dichotomies">“either … or”</a> whose options can both hold, or both fail</li>
+<li>a <a href="../chapters/citations-evidence.html#avoid-begging-the-question">conclusion assumed in a premise</a></li>
+<li>a <a href="../chapters/citations-evidence.html#avoid-non-sequiturs">conclusion that does not follow</a></li>
+</ul></li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Cite a relevant source</a> that is <a href="../chapters/citations-evidence.html#what-makes-a-source-trustworthy">trustworthy</a>.</li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Claim no more than the cited source shows</a>: weaken the claim, or find a source for the stronger one.</li>
 <li><a href="../chapters/citations-evidence.html#copy-paste-with-caution">Copy exact wording with caution</a>, even from your own earlier work.</li>
 <li><a href="../chapters/citations-evidence.html#cite-once-per-passage">Cite a source once per passage</a>.</li>
 <li><a href="../chapters/citations-evidence.html#cite-at-sentence-end">Cite a source at the end of the sentence it supports</a>, not on a separate <code>Source:</code> line.</li>
 <li><a href="../chapters/citations-evidence.html#link-liberally">Link liberally</a> to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.</li>
+<li><a href="../chapters/citations-evidence.html#link-named-sites">Link the name of a set of notes, a book, or a website</a> to its home page, even when the same sentence links to one of its pages, and put a word between the two links.</li>
 <li>When a sentence says that the notes already did something, <a href="../chapters/citations-evidence.html#link-claims-about-earlier-work">link the words that name the work</a> to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.</li>
 <li><a href="../chapters/citations-evidence.html#link-the-words">Link the words that name a theorem, method, or dataset</a> to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.</li>
 <li><a href="../chapters/citations-evidence.html#link-the-part">Link the part of the page you drew on</a>, through its heading id, not the top of the page.</li>
@@ -432,11 +440,12 @@
 <li><a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">State what a necessity word is for</a>: <!-- check-title-references: allow --> next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.</li>
 <li><a href="../chapters/conciseness.html#lead-with-the-subject">Lead with the subject</a>.</li>
 <li><a href="../chapters/conciseness.html#start-a-sentence-from-what-the-reader-already-knows">Start a sentence from what the reader already knows</a>, and end it with the new information.</li>
-<li><a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">Connect each sentence to the one before it</a>: a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.</li>
+<li><a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">Connect each sentence to the one before it</a>: a sentence that shares nothing with the text before it is a <a href="../chapters/citations-evidence.html#avoid-non-sequiturs">non sequitur</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> so link it or move it.</li>
 <li><a href="../chapters/conciseness.html#make-every-word-tell">Make every word tell</a>: cut words that carry no meaning, but keep detail that does.</li>
 <li><a href="../chapters/conciseness.html#limit-complex-sentence-structures">Limit complex sentence structures</a>.</li>
 <li><a href="../chapters/conciseness.html#do-not-rule-out-readings-no-reader-would-make">Do not rule out readings that no reader would make</a>: when you keep a contrast, say who holds the other reading and cite a source.</li>
 <li><a href="../chapters/conciseness.html#write-about-the-subject-not-about-the-text">Write about the subject rather than the text</a>, and give quoted or listed material without first describing it.</li>
+<li><a href="../chapters/conciseness.html#say-something-in-every-block">Say something in every block</a>: a remark, callout, or section that only points elsewhere, such as “(see Figure 1)”, has no content. <!-- check-term-links: allow: "points" is a verb here, not the defined term --> State what the target shows, or delete the block and link the target from the phrase that names it.</li>
 <li><a href="../chapters/conciseness.html#put-lists-in-bullet-points">Put a list of three or more phrases in bullet points</a>.</li>
 <li><a href="../chapters/conciseness.html#write-to-communicate-not-to-impress">Write to communicate, not to impress</a>: use the plainest form that still carries the full meaning.</li>
 </ul>
@@ -498,9 +507,10 @@
 <li><a href="../chapters/assessment.html#match-the-space-to-the-answer">Leave room for a complete answer</a>, and check it in the rendered student PDF. Start each question on its own page by default.</li>
 <li><a href="../chapters/assessment.html#work-the-exam-as-a-student">Work the exam from the student copy</a> before you give it, then compare your answers with the key.</li>
 <li><a href="../chapters/assessment.html#give-each-wrong-option-a-specific-error">Tie each wrong option to a mistake</a> that students make. Two good wrong options are enough.</li>
-<li><a href="../chapters/assessment.html#remove-clues-to-the-answer">Remove wording that gives the answer away</a>, such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, or “always”.</li>
+<li><a href="../chapters/assessment.html#remove-clues-to-the-answer">Remove wording that gives the answer away</a>, such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, “always”, or “never”.</li>
 <li><a href="../chapters/assessment.html#remove-clues-to-the-answer">Ask each multiple-choice question in full</a>, without a negative such as “not true” and without information that no option needs.</li>
 <li><a href="../chapters/assessment.html#learn-from-the-wrong-answers">Count how often students chose each option</a>, then explain common mistakes in class and in the notes. Replace a wrong option that almost no one chose, or drop it. Check the key, and then the wording, of a question that strong students missed as often as the others did.</li>
+<li><a href="../chapters/assessment.html#learn-from-the-wrong-answers">Compare the alignment plan with the course</a> when most students missed every question on one objective.</li>
 </ul>
 </section>
 <section id="software-text" class="slide level2" data-number="8">
