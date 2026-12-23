@@ -138,7 +138,7 @@ The ✅ version shows the definition on its own line.
 
 #### Link each reason inside the math
 
-When a step's justification names a definition or a result,
+When a step's justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
 link the justification itself, inside the math,
 as in `\href{url}{\text{linearity of expectation}}`.
 Do not also list the reasons in a sentence before or after the display:
@@ -149,10 +149,13 @@ and one list cannot drift out of step with the other.
 
 ### Linking a step's reason in the display
 
-Suppose a derivation needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
+Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation)
+needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 
-> ❌ The first step uses linearity of expectation,
-> and the second uses the expectation of a constant.
+<!-- markdownlint-disable MD034 -->
+
+> ❌ The first step uses linearity of expectation, <!-- check-term-links: allow: the example's subject -->
+> and the second uses the expectation of a constant. <!-- check-term-links: allow: the example's subject -->
 > $$
 > \begin{aligned}
 > \E{aX + b}
@@ -171,6 +174,8 @@ Suppose a derivation needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > \end{aligned}
 > $$ {#eq-reasons-linked-in-math}
+
+<!-- markdownlint-enable MD034 -->
 
 The ❌ version states each reason in the sentence and again in the display.
 The ✅ version states each reason once, as a link at its step.
