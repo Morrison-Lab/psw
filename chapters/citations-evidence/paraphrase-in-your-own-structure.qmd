@@ -38,13 +38,13 @@ whether the source is a paper, a book, or another course.
 
 <!-- no-figure: the example compares the wording of sentences; it has no data or results to plot -->
 
-A study of unintentional plagiarism opens its abstract with this sentence:
+Suppose that two writers need the claim in this quotation:
 
 > Unintentional plagiarism frequently occurs in undergraduate writing assignments
 > because students are unaware of the complexity of correct paraphrasing and citation rules.
 > [@zwick2019, Abstract]
 
-Two writers restate the sentence, and both cite the abstract
+Each writer restates the sentence and cites the abstract
 (this example leaves out the repeated citations):
 
 > ❌ Accidental plagiarism often happens in college writing assignments
@@ -55,7 +55,7 @@ Two writers restate the sentence, and both cite the abstract
 
 The ❌ version replaces words one at a time
 and keeps the order of every phrase in the source.
-The ✅ version makes the same claim in sentences of its own,
+The ✅ version makes the same claim in a sentence of its own,
 starting from the students instead of the plagiarism.
 
 :::
