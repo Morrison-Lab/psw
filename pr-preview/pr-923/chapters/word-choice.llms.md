@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 13:18:45 (PST)
+Last modified: 2026-12-23 13:35:55 (PST)
 
 > **NOTE:**
 >
@@ -96,7 +96,7 @@ The `check-avoided-words` check in gha warns on a [domain](https://morrison-lab.
 
 Some single words cause a different problem. Words such as “obviously”, “clearly” and “trivially” can assert that a claim needs no support instead of supplying any. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) says when those words are a problem and what to write instead.
 
-**Check a sentence again after you make it more precise.** A precise sentence usually claims more than the vague sentence that it replaces. “Infection pressure was high” does not say what was measured. “The incidence rate was high” says that the study measured [new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29). Suppose that the study instead measured the proportion of its participants who had an infection on one day. That proportion is a [prevalence](https://morrison-lab.github.io/sds/classification.html#def-prevalence), so the study does not support the sentence about incidence. “The prevalence was high” is precise, and the study can support it.
+**Check a sentence again after you make it more precise.** A precise sentence usually claims more than the vague sentence that it replaces. “Infection pressure was high” does not say what was measured. “The incidence rate was high” says that the study measured [new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29). Suppose that the study instead measured the proportion of its participants who had an infection on one day. That proportion is a [prevalence](https://morrison-lab.github.io/sds/classification.html#def-prevalence), so the study does not support the sentence about incidence. “The prevalence was high” is precise, and the study can support that sentence.
 
 An edit meant to change only the wording can therefore add an error. Treat the new sentence as a new claim, even if you have already checked the old one:
 
@@ -105,7 +105,7 @@ An edit meant to change only the wording can therefore add an error. Treat the n
 - Look for words that claim an exact match, such as “exactly”, “precisely”, “identical”, “equivalent”, or “the same”. Look also for a plain “is” where the evidence shows only “is related to”. Keep such a word only when the match holds without exception.
 - Do the check after every such edit, including the last one before you submit.
 
-When you cannot support an added detail, remove it, or replace it with one that you can support. Do not return to a vague phrase that hides what you measured. A general statement is acceptable when it is true, the reader can tell what it covers, and [an example follows it](#follow-an-abstract-statement-with-an-example).
+When you cannot support an added detail, remove it, or replace it with one that you can support. Do not return to a vague phrase that hides what you measured. A general statement is acceptable when it is true, the reader can tell what the statement covers, and [an example follows the statement](#follow-an-abstract-statement-with-an-example).
 
 > **NOTE:**
 >
