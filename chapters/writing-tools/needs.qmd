@@ -4,9 +4,9 @@ Answer three questions before you pick a tool:
 
 - **What does the journal accept?**
   Read its author instructions first.
-  For example, [PLOS One](https://journals.plos.org/plosone/s/submission-guidelines) takes a Word file,
-  and takes a LaTeX paper as a PDF
-  until the paper is accepted.
+  For example, [PLOS One](https://journals.plos.org/plosone/s/submission-guidelines) takes a Word file or a PDF made from LaTeX,
+  and asks for the LaTeX source file
+  after the paper is accepted.
 - **What do your coauthors use?**
   A coauthor who cannot open or edit the draft cannot revise it.
 - **Do the numbers come from code?**
