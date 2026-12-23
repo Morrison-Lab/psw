@@ -760,6 +760,8 @@ so the citation follows the definition rather than interrupting it after the [te
 
 # Cite a source once per passage {#cite-once-per-passage}
 
+## Cite once, at the claim {#cite-once-at-claim}
+
 Cite a source once in each div or passage, at the claim it supports.
 A second citation of the same source in the same div adds a number that the reader must look up again
 and tells them nothing new.
@@ -771,17 +773,52 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 
 # Citing one source once in a definition
 
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
+
 > ❌ A *Poisson random variable* counts events in a fixed interval
 > [@wikipedia_poisson_distribution].
 > Source: @wikipedia_poisson_distribution.
->
-> ✅ A *Poisson random variable* counts events in a fixed interval.
-> Source: @wikipedia_poisson_distribution.
 
-Both versions credit the same article.
-The second one does it once, in the source line that closes the div.
+::: {}
+
+> ✅ A *Poisson random variable* counts events in a fixed interval <!-- check-term-links: allow: a quoted example, not running prose, and the extra div only separates the two versions for the citation check -->
+> [@wikipedia_poisson_distribution].
 
 :::
+
+Both versions credit the same article.
+The second one does it once, at the end of the sentence that the article supports. <!-- removed-content-ok: the source line is replaced by a citation at the end of the sentence -->
+
+:::
+
+## Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
+
+When a citation only credits the source of a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
+put it at the end of the sentence that it supports, as `[@key]`.
+Do not move it to a separate `Source: @key.` line.
+The line restates what the citation already does,
+and it makes a reader ask why the source is credited twice.
+
+::: {#exm-cite-at-sentence-end}
+
+# Crediting the source of a definition
+
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
+
+> ❌ A *theorem* is a statement that has been proved.
+> Source: @wikipedia_theorem.
+>
+> ✅ A *theorem* is a statement that has been proved
+> [@wikipedia_theorem].
+
+Both versions credit the same article.
+The second one is shorter, and its citation sits beside the claim that the article supports.
+
+:::
+
+This rule covers a citation that only credits a source.
+A page that adapts another course's material still credits it in a collapsed "Source" callout,
+as the [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
 
 # Best practices
 
@@ -867,7 +904,8 @@ and credits its authors.
 The textbook is where a student will actually learn it.
 
 When the credit is only a citation,
-end the definition or theorem div with a line `Source: @key [locator]`.
+end the last sentence of the definition or theorem with the citation `[@key, locator]`,
+as in @exm-cite-at-sentence-end.
 A reference adds no commentary to the statement,
 and a separate remark that holds only a citation is clutter.
 When the credit needs substantial prose about the source or history of the content,
