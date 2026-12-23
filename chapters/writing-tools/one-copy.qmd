@@ -1,0 +1,29 @@
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+
+Keep one copy of the draft that holds the current text,
+and tell every coauthor which copy it is.
+When two people edit copies that they got by email,
+someone must combine the changes by hand,
+and edits can get lost.
+
+Pick the way of sharing that fits the tool:
+
+- **Word**: store the file in OneDrive or SharePoint,
+  where [several people can edit it at once](https://support.microsoft.com/en-us/word/training/collaborate-on-word-documents-with-real-time-co-authoring),
+  and turn on [Track Changes](https://support.microsoft.com/en-us/word/training/track-changes-in-word).
+- **Google Docs**: ask coauthors to use [suggesting mode](https://support.google.com/docs/answer/6033474),
+  so that you can accept or reject each edit.
+- **LaTeX**: share an Overleaf project.
+  Check [Overleaf's current plans](https://www.overleaf.com/user/subscription/plans) first,
+  since the number of coauthors and the [track changes](https://docs.overleaf.com/collaborating/track-changes) feature depend on the project owner's plan.
+- **Quarto or LaTeX files on your own computer**: keep them in a Git repository.
+  Each coauthor works on a separate copy,
+  and Git combines the changes.
+  Review each change as a pull request.
+
+Some coauthors will want a Word file of a Quarto paper.
+Send them the Word output for comments,
+and make each change that you accept in the Quarto source.
+Never edit the output itself:
+the next build overwrites it,
+as the [Rendering and layout in Quarto](manuscript-submission.qmd#rendering-and-layout-in-quarto) section says.

@@ -121,6 +121,7 @@ and the other chapters in four groups:
   - [Paper organization](paper-organization.qmd)
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
   - [Slides, posters, and figures](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  - [Choosing writing tools](writing-tools.qmd) <!-- check-title-references: allow -->
 - Other kinds of writing:
   - [Writing for teaching](teaching.qmd)
   - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->

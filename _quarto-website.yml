@@ -29,6 +29,7 @@ project:
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/teaching/"
+    - "!chapters/writing-tools/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
 
@@ -92,6 +93,7 @@ website:
           - chapters/paper-organization.qmd
           - chapters/manuscript-submission.qmd
           - chapters/slides-posters-figures.qmd
+          - chapters/writing-tools.qmd
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd

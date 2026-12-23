@@ -1,0 +1,47 @@
+---
+title: "Choosing writing tools"
+format:
+  html: default
+  revealjs:
+    output-file: writing-tools-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: writing-tools-handout.pdf
+  docx:
+    output-file: writing-tools.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+
+A paper can be written in a word processor, in LaTeX, in Quarto, or in a notebook.
+Each tool suits some jobs better than others.
+This chapter compares the tools by the jobs that a scientific document needs done.
+It then covers reference managers,
+which work beside any of them.
+The facts about each program are as of December 2026.
+
+# Start from what the document needs
+
+{{< include writing-tools/needs.qmd >}}
+
+# Compare the tools by job {#compare-the-tools}
+
+{{< include writing-tools/compare.qmd >}}
+
+# Let code write the numbers
+
+{{< include writing-tools/numbers-from-code.qmd >}}
+
+# Keep one copy that everyone edits
+
+{{< include writing-tools/one-copy.qmd >}}
+
+# Test every conversion early
+
+{{< include writing-tools/conversions.qmd >}}
+
+# Keep references in a reference manager {#keep-references-in-a-manager}
+
+{{< include writing-tools/references.qmd >}}
