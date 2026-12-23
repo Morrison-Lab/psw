@@ -1079,7 +1079,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
   ::: {.recall title="Recall: hyperplane"}
   <!-- no-figure: this example shows recall-div markup; the linked lads definition has the figure -->
-  In this page's notation, a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)
+  In this page's notation, a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) <!-- check-self-reference: allow: a recall div restates a definition in the page's own notation, which this example shows -->
   is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
   with a nonzero [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) $\vcoef$.
   :::
