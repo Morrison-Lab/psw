@@ -35,7 +35,8 @@ the predicted stopping distance of the faster car is about 39 feet longer.
 :::
 
 A question that is not [aligned](#def-aligned-question) grades students on work
-that the course did not name as an objective, or did not let them practice.
+that the course did not name as an objective
+or did not let them practice.
 So compare the kind of work in the question with the kind of work in the objective, not only the topics.
 
 Make a table with one row per [learning objective](#def-learning-objective),
@@ -54,6 +55,8 @@ Each row follows one learning objective from the practice that students get to t
 Read the table in both directions.
 
 - **From objective to question**: an objective with no question on any assessment is never tested,
-  so add a question or drop the objective.
+  so add a question
+  or drop the objective.
 - **From question to objective**: a question with no objective tests something the course did not promise,
-  so add the objective and its practice, or cut the question.
+  so add the objective and its practice,
+  or cut the question.

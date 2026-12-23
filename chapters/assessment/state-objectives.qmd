@@ -39,4 +39,5 @@ The ✅ version names what the student may use, what the student does, and what 
 
 @wilson2019teaching [chapter 6] keeps the name *learning outcome* for what students actually learned.
 If your course uses that name for its objectives instead,
-say so once and use the name in one meaning only.
+say so once
+and use the name in one meaning only.
