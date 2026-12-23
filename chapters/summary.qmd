@@ -382,6 +382,7 @@ Follow its link for the reasons and the exceptions.
   and put the finished code in the notes.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
+  A proof that only [cites the solution just before the theorem](mathematical-writing.qmd#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](teaching.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
