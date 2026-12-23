@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:58:58 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:07:46 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -473,6 +473,11 @@
 <li>“Fitting the model in R”</li>
 </ul>
 <p>The check <a href="https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd"><code>check-heading-titles</code></a> fails a pull request that adds a heading or div title breaking these rules.</p>
+<p><span id="no-links-in-div-titles"></span>Do not put a hyperlink in the title of a div, such as a definition, a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, an example, an exercise, a remark, or a callout (Ezra, 2026-12-23). The title names what the div holds, and the body explains it, so leave the title’s words plain and link them where the body uses them. This covers a Markdown link, a bare URL, a cross-reference such as <code>@thm-x</code>, and a link that Quarto or an extension adds to code when the page renders.</p>
+<blockquote>
+<p>❌ <code>#### The [chain rule](calculus.qmd#thm-chain-rule) for vectors</code></p>
+<p>✅ <code>#### The chain rule for vectors</code></p>
+</blockquote>
 <h3 data-number="5.2" id="and-in-headings"><span class="header-section-number">5.2</span> Give each heading one topic</h3>
 </section>
 <section class="slide level2">

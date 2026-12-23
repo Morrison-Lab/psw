@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:58:58 (PST)
+Last modified: 2026-12-23 11:07:46 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -201,6 +201,12 @@ These rules hold for the title of an example, exercise, or remark div too. A def
 - “Fitting the model in R”
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd) fails a pull request that adds a heading or div title breaking these rules.
+
+Do not put a hyperlink in the title of a div, such as a definition, a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), an example, an exercise, a remark, or a callout (Ezra, 2026-12-23). The title names what the div holds, and the body explains it, so leave the title’s words plain and link them where the body uses them. This covers a Markdown link, a bare URL, a cross-reference such as `@thm-x`, and a link that Quarto or an extension adds to code when the page renders.
+
+> ❌ `#### The [chain rule](calculus.qmd#thm-chain-rule) for vectors`
+>
+> ✅ `#### The chain rule for vectors`
 
 ## 5.2 Give each heading one topic
 
