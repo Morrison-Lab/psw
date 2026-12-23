@@ -505,7 +505,7 @@ because two links side by side look like one.
 
 ::: {#exm-link-named-sites}
 
-# Linking a set of notes and one of its pages
+# Linking the name of a set of notes
 
 <!-- no-figure: the example is about where links go in a sentence; it has no data or results to plot -->
 
