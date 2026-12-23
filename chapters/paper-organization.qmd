@@ -11,6 +11,7 @@ format:
     output-file: paper-organization.docx
 ---
 
+<!-- check-page-figures: allow: the examples are paired text rules about organizing a paper, with no data or model to plot -->
 Effective organization helps readers navigate your scientific paper
 and understand your findings.
 The structure of your paper should guide readers logically
