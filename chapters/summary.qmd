@@ -120,7 +120,8 @@ Follow its link for the reasons and the exceptions.
 - [Put words between formulas, and start a sentence with a word](mathematical-writing.qmd#keep-formulas-inside-sentences),
   not a symbol.
 - [Name each predicate inside a formula](mathematical-writing.qmd#name-predicates-in-formulas),
-  as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words. <!-- check-literal-math-letters: allow: E and n are the example's own names -->
+  <!-- check-literal-math-letters: allow -->
+  as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
 - [Put each quantifier before the statement it governs](mathematical-writing.qmd#put-quantifiers-first)
   when the statement has two quantifiers or a trailing one could attach to more than one clause.
 - [Punctuate a displayed formula as part of its sentence](mathematical-writing.qmd#punctuate-displayed-formulas):
