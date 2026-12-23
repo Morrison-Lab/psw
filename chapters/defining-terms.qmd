@@ -477,6 +477,7 @@ Follow these principles when introducing new [term](#def-term)s:
   has this distribution.
   <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
   The density function is defined for every real $k > 0$.
+  <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
   The theorem covers only integer $k$.
   Defining the chi-square distribution as that sum
   turns a result into a definition,
