@@ -502,12 +502,16 @@ Follow these principles when introducing new [term](#def-term)s:
   A concept has primary objects, the parts it is made of,
   and a definition says what the concept is in those objects.
   A relationship to another concept is a fact about the concept, and it belongs in a result.
-  For example, the [concentration matrix](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix) of a random vector is the matrix whose diagonal entries are the [precisions](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of its elements
-  and whose off-diagonal entries are their coprecisions.
-  Many sources call it the precision matrix.
-  That it is the inverse of the covariance matrix is a theorem.
-  Defining it as that inverse makes the reader define the covariance matrix first,
-  and hides what its entries are.
+  For example, let $\vX$ be a [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) whose elements have finite, positive variances.
+  The correlation [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) of $\vX$ has one row and one column for each element, in the order of the elements, <!-- check-term-links: allow: this use is part of the name being defined, and the first use on its own is linked on the next line -->
+  and each entry is the [correlation](https://morrison-lab.github.io/pds/variance-covariance.html#def-correlation) between its row's element and its column's element.
+  Dividing each element of $\vX$ by that element's [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd) gives a rescaled vector $\vZ$.
+  The [covariance matrix](https://morrison-lab.github.io/pds/variance-covariance.html#def-cov-vec-x) of $\vZ$ equals the correlation matrix of $\vX$,
+  because rescaling the elements divides each covariance by both standard deviations,
+  which gives a correlation.
+  That equality is a theorem. <!-- removed-content-ok: the concentration matrix example was false when the elements are correlated, so a correlation matrix example replaces it (psw#897) -->
+  Defining the correlation matrix as the covariance matrix of $\vZ$ makes the reader define $\vZ$ and its covariance matrix first,
+  and hides what the entries of the correlation matrix are.
   The definition div then holds the definition and nothing else:
 
   - **Commentary:** a sentence that says how the concept extends or resembles another concept goes in a remark after the definition.
