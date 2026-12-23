@@ -12,7 +12,7 @@ Before you publish an argument, check it for a [fallacy](#def-fallacy).
 #### Fallacy
 
 A **fallacy** is a flaw in reasoning
-that leaves an [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
+that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
 
 :::
 
@@ -26,7 +26,7 @@ and name the word, option, or premise at fault.
 
 #### Equivocation
 
-**Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument),
+**Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument),
 as if both senses were the same [@wiktionary_equivocation].
 
 :::
@@ -107,7 +107,7 @@ and give evidence about each one separately.
 #### Begging the question
 
 **Begging the question** is the [fallacy](#def-fallacy)
-of assuming an [argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)'s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_begging_the_question].
+of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)'s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_begging_the_question].
 
 :::
 
