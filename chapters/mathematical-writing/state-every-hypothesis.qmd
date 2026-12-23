@@ -19,6 +19,9 @@ as the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-definin
 
 ### Adding convexity to the one-sided derivative test
 
+<!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
+<!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
+
 > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist.
 > If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$)
 > and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$),
@@ -37,7 +40,7 @@ so $0$ is not even a [local minimizer](https://morrison-lab.github.io/mds/algebr
 The cube function is not convex,
 so the ✅ statement does not apply to it.
 The two statements differ only in the convexity hypothesis.
-[mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the mathematics prerequisites,
+[mds#950](https://github.com/Morrison-Lab/mds/pull/950) adds the ✅ version to the [mathematics prerequisites site](https://morrison-lab.github.io/mds/),
 with this counterexample in a remark after it.
 The symbols $f$, $c$, and $x$ are generic,
 because no shared macro names an arbitrary function or point.
