@@ -18,7 +18,7 @@ that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rul
 
 Four [fallacies](#def-fallacy) turn up often enough in technical prose to check for by name.
 A reviewer who finds one should quote the sentence where the reasoning breaks,
-and name the word, option, or premise at fault.
+and name the word, option, premise, or missing step at fault.
 
 ### Keep each word in one sense {#avoid-equivocation}
 
@@ -49,7 +49,7 @@ A classifier can flag the wrong men after every training set,
 so the first sentence does not support the second.
 The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes,
 and the claim that the probabilities vary little is made up for this example.
-The notes also [keep the two senses apart](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification) in a remark.
+The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
 
 :::
 
@@ -87,7 +87,7 @@ when a third option exists or both could hold [@wiktionary_false_dichotomy].
 These numbers come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes,
 where a line predicts a car's fuel economy from its number of cylinders.
 The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition),
-so the squared bias and the variance can both be small parts of it.
+so the squared bias and the variance can both be small parts of that sum.
 The ❌ version leaves out the noise, which is most of the error,
 and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
 
@@ -97,7 +97,7 @@ Before you write "either ... or",
 ask whether both options could hold at once,
 and whether some third option could hold instead.
 If the answer to either question is yes,
-name every option that could hold,
+name each plausible option,
 and give evidence about each one separately.
 
 ### Support a conclusion with something other than itself {#avoid-begging-the-question}
@@ -138,15 +138,14 @@ which list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.
 
 To test an argument for [begging the question](#def-begging-the-question),
 ask whether a reader who doubts the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) could still accept every [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise).
-A premise can hide the conclusion by rewording it:
-"squared error is the right loss here because it is the appropriate one" gives no reason at all.
 A [circular definition](defining-terms.qmd#common-pitfalls-to-avoid) makes a similar mistake,
 by using a word to explain itself.
 
 ### Draw only conclusions that follow {#avoid-non-sequiturs}
 
-A [*non sequitur*](conciseness.qmd#connect-each-sentence-to-the-one-before) has no visible link to what came before it.
-Two rules elsewhere in this book help you check for one:
+A [*non sequitur*](conciseness.qmd#connect-each-sentence-to-the-one-before) does not follow from what came before it.
+The gap can be in the reasoning or in the topic,
+and another rule in this book covers each:
 
 - **The [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) is not entailed:**
   write "so" or "therefore" only before an [entailment](defining-terms.qmd#def-entailment) of the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise),
