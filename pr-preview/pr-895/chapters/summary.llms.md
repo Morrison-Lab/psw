@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 22:45:06 (PST)
+Last modified: 2026-12-22 23:04:17 (PST)
 
 > **NOTE:**
 >
@@ -191,7 +191,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
-- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
+- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/citations-evidence.llms.md#avoid-non-sequiturs), so link it or move it.
 - [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.

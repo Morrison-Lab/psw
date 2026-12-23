@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 22:45:06 (PST)
+Last modified: 2026-12-22 23:04:17 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -83,7 +83,7 @@ The same holds for every mathematical or statistical claim that the page does no
 
 ## 2.6 Check each argument for a fallacy
 
-A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) supports its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true and they support the conclusion. Before you publish an argument, check it for a [fallacy](#def-fallacy).
+A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) gives a reader a reason to accept its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true and the conclusion follows from them. Before you publish an argument, check it for a [fallacy](#def-fallacy).
 
 > **NOTE:**
 >
@@ -107,9 +107,9 @@ Four [fallacies](#def-fallacy) turn up often enough in technical prose to check 
 > >
 > > ✅ The classifier’s predicted probabilities vary little from one training set to the next. Of the 856 men it flags, 126 have heart disease, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
 >
-> In the first ❌ sentence, “precision” means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision). In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision). A classifier can flag the wrong men after every training set, so the first sentence does not support the second. The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes, and the claim that the probabilities vary little is made up for this example. The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
+> In the first ❌ sentence, “precision” means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision). In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision). A classifier’s probabilities can vary little between training sets while it flags mostly men without heart disease, so the first sentence does not support the second. The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes, and the claim that the probabilities vary little is made up for this example. The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
 
-To test an argument for [equivocation](#def-equivocation), replace each repeated technical word with its definition. If one definition does not fit every use, the argument switched senses partway through. The [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning) section prevents the problem at its root, by giving each concept its own name.
+To test an argument for [equivocation](#def-equivocation), replace each use of a repeated technical word with the word’s definition. If no single definition fits every use, the argument switched senses partway through. The [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning) section prevents the problem at its root, by giving each concept its own name.
 
 ### 2.6.2 Do not force a choice between two options
 
@@ -125,7 +125,7 @@ To test an argument for [equivocation](#def-equivocation), replace each repeated
 >
 > > ❌ At four cylinders, the line’s estimated [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected) is 34.18, so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error. Its estimated squared bias is only 0.32, so its variance makes up most of the error.
 > >
-> > ✅ At four cylinders, the line’s estimated expected squared error is 34.18. Its estimated squared bias is 0.32 and its estimated variance is 1.86. The rest, about 32, is the variance of the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
+> > ✅ At four cylinders, the line’s estimated expected squared error is 34.18. Its estimated squared bias is 0.32, and its estimated variance is 1.86. The rest, about 32, is the variance of the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
 >
 > These estimates come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes. The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition), so the squared bias and the variance can both be small parts of that sum. The ❌ version leaves out the noise, which is most of the error, and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
 
@@ -143,7 +143,7 @@ Before you write “either … or”, ask whether both options could hold at onc
 >
 > > ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
 > >
-> > ✅ The formula holds for 1, because both sides equal 1. Assume that it holds for an arbitrary positive integer $k$. Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
+> > ✅ The formula holds for 1, because both sides equal 1. Let $k$ be an arbitrary positive integer, and assume that the formula holds for $k$. Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
 >
 > The ❌ version assumes the whole claim in its first sentence. The ✅ version assumes the claim for one arbitrary integer, and then shows that it holds for the next one. The formula is [an example](https://morrison-lab.github.io/mcs/chapters/induction.html#exm-induction-sum) in the mathematics notes, which list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
 
@@ -151,7 +151,11 @@ To test an argument for [begging the question](#def-begging-the-question), ask w
 
 ### 2.6.4 Draw only conclusions that follow
 
-A [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) do not support is a *non sequitur*. Write “so” or “therefore” only when the premises [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the conclusion, as the [binary outcome example](../chapters/defining-terms.llms.md#exm-deductive-connective) shows. A sentence that changes the topic with no link is a *non sequitur* too, and [another rule](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) shows how to connect it.
+> **NOTE:**
+>
+> **Definition 5 (Non sequitur)** A ***non sequitur*** is a [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that does not follow from its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) ([Wiktionary contributors 2026e](#ref-wiktionary_non_sequitur)).
+
+Write “so” or “therefore” only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The [binary outcome example](../chapters/defining-terms.llms.md#exm-deductive-connective) shows a “so” that fails this test. The name [*non sequitur*](#def-non-sequitur) also has a second sense, a sentence that changes the topic with no link. [Another rule](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.
 
 # 3 Explain every arbitrary analysis choice
 
@@ -816,3 +820,5 @@ Wiktionary contributors. 2026b. *Equivocation — Wiktionary, the Free Dictionar
 Wiktionary contributors. 2026c. *Fallacy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/fallacy>.
 
 Wiktionary contributors. 2026d. *False Dichotomy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/false_dichotomy>.
+
+Wiktionary contributors. 2026e. *Non Sequitur — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/non_sequitur>.
