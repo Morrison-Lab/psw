@@ -32,9 +32,12 @@ Guidelines for writing questions also warn about these flaws [@rush2016impact, B
 >
 > - −200
 > - 1,000
-> - 4, because it is the middle value once the list is sorted from smallest to largest
+> - 4,
+>   because it is the middle value
+>   once the list is sorted from smallest to largest
 
-The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9, so no student would compute them.
+The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9,
+so no student would compute them.
 The correct option is also the only one with an explanation.
 A student who has never heard of a median can still choose it.
 The options in @exm-distractor remove both clues.
@@ -45,8 +48,11 @@ The same guidelines warn that other flaws can make a question harder without tes
 
 - **The question is negative.**
   "Which statement is not true?" is an example.
-  Ask a specific question instead, such as "What does the [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) estimate?".
+  Ask a specific question instead, such as "What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 say about two cars whose speeds differ by 1 mile per hour?".
 - **The question is only a fragment.**
-  State the question in full, so a prepared student can answer it before reading the options.
+  State the question in full,
+  so a prepared student can answer it
+  before reading the options.
 - **The question holds information that no option needs.**
-  Cut it, unless choosing the relevant information is the objective.
+  Cut it,
+  unless choosing the relevant information is the objective.

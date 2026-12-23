@@ -27,7 +27,8 @@ R includes them as the [`cars` dataset](https://search.r-project.org/R/refmans/d
 > In one sentence with units, compare the predicted stopping distances of two cars
 > whose speeds differ by 10 miles per hour.
 
-The ❌ version is on the right topic, but it tests whether students memorized a formula.
+The ❌ version is on the right topic,
+but it tests whether students memorized a formula.
 The ✅ version tests the objective:
 the predicted stopping distance of the faster car is about 39 feet longer.
 
@@ -37,7 +38,9 @@ A question that is not [aligned](#def-aligned-question) grades students on work
 that the course did not name as an objective, or did not let them practice.
 So compare the kind of work in the question with the kind of work in the objective, not only the topics.
 
-Make a table with one row per [learning objective](#def-learning-objective), and fill it in before you write the exam.
+Make a table with one row per [learning objective](#def-learning-objective),
+and fill it in
+before you write the exam.
 @tbl-alignment-plan shows two rows for a unit on simple [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression).
 
 | Learning objective | Practice in the course | Exam question |

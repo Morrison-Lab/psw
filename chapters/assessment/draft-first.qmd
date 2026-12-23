@@ -1,6 +1,7 @@
 <!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 
-Draft the exam or project that ends a unit before you write the unit's notes.
+Draft the exam or project that ends a unit
+before you write the unit's notes.
 A finished question settles what the objective means,
 because it shows the exact task that the student has to do.
 The notes then need only what prepares students for that task [@wilson2019lesson, tip 3].

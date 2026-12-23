@@ -28,19 +28,24 @@ A student who picks 8 took the middle value without sorting the list first.
 
 :::
 
-A [distractor](#def-distractor) is useful when a student with a particular misunderstanding would choose it,
+A [distractor](#def-distractor) is useful
+when a student with a particular misunderstanding would choose it,
 because the choice then tells you what to explain again [@wilson2019teaching, chapter 2].
-Before you keep a distractor, write down the mistake that leads to it.
-If you cannot name one, replace the distractor.
+Before you keep a distractor,
+write down the mistake that leads to it.
+If you cannot name one,
+replace the distractor.
 
 The same chapter suggests where to look for mistakes:
 
 - questions that students asked in earlier terms, <!-- check-term-links: allow: an academic term, not a technical term -->
 - wrong answers to open-ended questions that you ask in class,
-- mistakes that you made when you learned the topic,
+- mistakes that you made
+  when you learned the topic,
 - mistakes that other instructors of the course have seen.
 
-Two good distractors are enough, and questions on one exam can have different numbers of options.
+Two good distractors are enough,
+and questions on one exam can have different numbers of options.
 A literature review found that questions with three options were of similar quality to questions with four or five,
 and took less time to write and to answer [@vyas2008multiple].
 A later study of exams written by veterinary faculty found no gain from a fourth distractor:
