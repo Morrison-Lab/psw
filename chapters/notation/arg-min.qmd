@@ -5,7 +5,7 @@ unless a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#
 
 The arg min form helps the reader in two ways:
 
-- It names the objective once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find,
+- It names the objective function once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find,
   and it matches the word "minimizes" in the prose.
 - It is a set,
   so it does not claim that the minimizer exists or is unique.
@@ -24,7 +24,7 @@ The arg min form helps the reader in two ways:
 > ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$,
 > so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
 
-The first ❌ version repeats the objective on both sides of an inequality.
+The first ❌ version repeats the objective function on both sides of an inequality.
 The second ❌ version treats a set as a single value,
 which is wrong when the columns of $\mX$ are linearly dependent,
 since then many values of $\vcoef$ give the same minimum.
