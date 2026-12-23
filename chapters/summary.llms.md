@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:59:48 (PST)
+Last modified: 2026-12-22 18:08:09 (PST)
 
 > **NOTE:**
 >
@@ -125,6 +125,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Terms and evidence”.
+- [Give each page one topic](../chapters/paper-organization.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](../chapters/paper-organization.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.

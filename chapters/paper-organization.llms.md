@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:59:48 (PST)
+Last modified: 2026-12-22 18:08:09 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -225,6 +225,32 @@ How the “and” joins its parts says how likely the pair is one unit.
 
 The advisory check `check-and-in-titles` lists each heading and div title that a pull request adds with an “and” in it, strong cases first. It reports notices and never fails a pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to mute it.
 
+## 5.3 Give each page one topic
+
+A page covers one topic, so a reader who wants that topic knows which page to open. Three signs show that a page holds two:
+
+- **A title that joins two nouns with “and”, where neither depends on the other.** “Definite matrices and determinants” names two subjects that a reader looks up separately.
+- **A vague catch-all title.** A title such as “Miscellaneous” or “Other topics” names no subject, so nothing in it says what the page is for.
+- **Top-level sections that do not build on each other.** If you could reorder the sections, or delete one, without the others noticing, each section is a page.
+
+Split the page when one of these signs holds, and give each new page a title that names its own topic.
+
+Keep a page whose title joins two nouns when one is a special case of the other. “Variance and covariance” is one topic under a compound name, because the variance of a variable is its covariance with itself.
+
+> **NOTE:**
+>
+> **Example 2 (Splitting a page that holds two topics)**  
+>
+> The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled “Definite matrices and determinants”. Definiteness and the determinant are separate subjects, so determinants moved to a page of their own. The outlines below are a sketch of the split, not the page’s exact sections.
+>
+> > ❌ One page, “Definite matrices and determinants”, with the sections “Positive definite matrices,” “The determinant,” and “Cofactor expansion”.
+> >
+> > ✅ Two pages: “Definite matrices,” with the section “Positive definite matrices,” and “Determinants,” with the sections “The determinant” and “Cofactor expansion”.
+>
+> In the ❌ outline, the title names two subjects, and the sections fall into two groups that do not build on each other. In the ✅ outline, each title names one subject, and each page’s sections build on its title.
+
+When you split a page, keep each moved section’s `{#sec-...}` id, and check that no link or cross-reference still points at the old page.
+
 # 6 Heading levels
 
 A page’s title is not a numbered level, so the sections of the page start at level 1. A page whose sections start at level 2 numbers them 0.1, 0.2 and so on under `number-sections: true`. Each heading is at most one level deeper than the heading before it. Four mistakes break this outline:
@@ -238,7 +264,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 2 (Dropping a heading that wraps the whole page)**  
+> **Example 3 (Dropping a heading that wraps the whole page)**  
 >
 > The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until [mds#11](https://github.com/Morrison-Lab/mds/pull/11) removed that heading.
 >
@@ -250,7 +276,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 3 (Adding siblings beside a lone subsection)**  
+> **Example 4 (Adding siblings beside a lone subsection)**  
 >
 > The [bias-variance page](https://morrison-lab.github.io/lds/chapters/bias-variance.html) of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) and [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) of a prediction, and the decomposition itself sat untitled above it.
 >
@@ -290,7 +316,7 @@ When there is no good way to reorder the material, because every order would bre
 
 > **NOTE:**
 >
-> **Example 4 (Removing a forward reference)**  
+> **Example 5 (Removing a forward reference)**  
 >
 > > ❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.
 > >
@@ -323,7 +349,7 @@ Fix the passage by reordering it, not by softening the retraction. State first, 
 
 > **NOTE:**
 >
-> **Example 5 (Stating what a script does first)**  
+> **Example 6 (Stating what a script does first)**  
 >
 > > ❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.
 > >
@@ -348,7 +374,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 6 (Anchoring an example whose result moved away)**  
+> **Example 7 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -373,7 +399,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 7 (Saying what question a dataset answers)**  
+> **Example 8 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -387,7 +413,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 8 (Placing an exercise after the table it needs)**  
+> **Example 9 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -399,7 +425,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 9 (Stating the question that a figure answers)**  
+> **Example 10 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >

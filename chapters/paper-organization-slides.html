@@ -272,10 +272,11 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 17:59:48 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 18:08:09 (PST)</p>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the examples are paired text rules about organizing a paper, with no data or model to plot -->
 <p>Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.</p>
 </section>
 <section id="write-to-clarify-your-thinking" class="slide level2" data-number="1">
@@ -495,6 +496,30 @@
 <li>“Say why each change was made”, since the answer to why also says what changed</li>
 </ul>
 <p>The advisory check <code>check-and-in-titles</code> lists each heading and div title that a pull request adds with an “and” in it, strong cases first. It reports notices and never fails a pull request, because only you can tell whether a pair is one unit. Put <code>&lt;!-- check-and-in-titles: allow: &lt;reason&gt; --&gt;</code> on the heading’s line to mute it.</p>
+<h3 data-number="5.3" id="one-topic-per-page"><span class="header-section-number">5.3</span> Give each page one topic</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+<p>A page covers one topic, so a reader who wants that topic knows which page to open. Three signs show that a page holds two:</p>
+<ul>
+<li><strong>A title that joins two nouns with “and”, where neither depends on the other.</strong> “Definite matrices and determinants” names two subjects that a reader looks up separately. <!-- check-term-links: allow: quoted title, not a use of the term --></li>
+<li><strong>A vague catch-all title.</strong> A title such as “Miscellaneous” or “Other topics” names no subject, so nothing in it says what the page is for.</li>
+<li><strong>Top-level sections that do not build on each other.</strong> If you could reorder the sections, or delete one, without the others noticing, each section is a page.</li>
+</ul>
+<p>Split the page when one of these signs holds, and give each new page a title that names its own topic.</p>
+<p>Keep a page whose title joins two nouns when one is a special case of the other. “Variance and covariance” is one topic under a compound name, <!-- check-term-links: allow: quoted title, not a use of the term --> because the variance of a variable is its covariance with itself. <!-- check-term-links: allow: a quoted title and its gloss, not a use of the term --></p>
+<div id="exm-one-topic-per-page" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Splitting a page that holds two topics)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
+<p>The <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once had a page titled “Definite matrices and determinants”. <!-- check-term-links: allow: quoted title, not a use of the term --> Definiteness and the determinant are separate subjects, so determinants moved to a page of their own. The outlines below are a sketch of the split, not the page’s exact sections.</p>
+<blockquote>
+<p>❌ One page, “Definite matrices and determinants”, <!-- check-term-links: allow: quoted title, not a use of the term --> with the sections “Positive definite matrices,” “The determinant,” and “Cofactor expansion”. <!-- check-term-links: allow: quoted title, not a use of the term --></p>
+<p>✅ Two pages: “Definite matrices,” with the section “Positive definite matrices,” <!-- check-term-links: allow: quoted title, not a use of the term --> and “Determinants,” with the sections “The determinant” and “Cofactor expansion”.</p>
+</blockquote>
+<p>In the ❌ outline, the title names two subjects, and the sections fall into two groups that do not build on each other. In the ✅ outline, each title names one subject, and each page’s sections build on its title.</p>
+</div>
+<p>When you split a page, keep each moved section’s <code>{#sec-...}</code> id, and check that no link or cross-reference still points at the old page. <!-- check-term-links: allow: "points" is a verb here, not the term --></p>
 </section>
 <section id="heading-levels" class="slide level2" data-number="6">
 <h2><span class="header-section-number">6</span> Heading levels</h2>
@@ -510,7 +535,7 @@
 </ul>
 <p>The <code>####</code> title of a definition, example or exercise div is not a heading in this sense.</p>
 <div id="exm-lone-heading" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until <a href="https://github.com/Morrison-Lab/mds/pull/11">mds#11</a> removed that heading.</p>
 <blockquote>
@@ -520,7 +545,7 @@
 <p>In the ❌ outline, the table of contents has one entry, which restates the title, and the sections that divide the topic sit one level below it. In the ✅ outline, those sections are the entries of the table of contents.</p>
 </div>
 <div id="exm-lone-subsection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html">bias-variance page</a> of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias">bias</a> and <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance">variance</a> of a prediction, and the decomposition itself sat untitled above it.</p>
 <blockquote>
@@ -559,7 +584,7 @@
 <p>Fix a forward reference by moving the content ahead of the pointer, so that each definition or result precedes the sentences that use it. Then change “below” to “above”, or delete the directional word. Do not fix a forward reference by removing the hyperlink to the later definition or theorem while leaving the term in the sentence: the sentence still uses a concept the reader has not encountered, and the reader also loses the link to its definition.</p>
 <p>When there is no good way to reorder the material, because every order would break the argument or split a group the reader needs together, keep the forward reference, and make it a working link. A linked forward reference is better than no link at all. Say what the link points to and where it is, as in “Table 2 (later in this section)”, with “Table 2” linked to the table. Do not delete the link and leave only the name. The reader then loses both the warning and the jump.</p>
 <div id="exm-forward-reference" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Removing a forward reference)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Removing a forward reference)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.</p>
 <p>✅ The adjustment uses age and sex. The adjusted estimates differ from the crude estimates.</p>
@@ -588,7 +613,7 @@
 <p>This order comes naturally when you learn the facts in that order. You started from the simple version, found the correction, and the prose retraces your path. The reader did not take that path and does not need to.</p>
 <p>Fix the passage by reordering it, not by softening the retraction. State first, in full, what the method, program, or system does. Then present the simpler version or the earlier approach as an alternative, and the planned work as future work.</p>
 <div id="exm-lead-with-what-is-true" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Stating what a script does first)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Stating what a script does first)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.</p>
 <p>✅ The script reads every file in the data folder whose name does not start with an underscore.</p>
@@ -610,7 +635,7 @@
 </ul>
 <p>A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page.</p>
 <div id="exm-anchor-example-after-move" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to word an edit; the hyperplane is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 <p>A page of machine learning notes finds a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a> of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that a hyperplane with a nonzero <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a> misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.</p>
 <blockquote>
@@ -633,7 +658,7 @@
 <p>The same order holds across the pages of a site and the chapters of a book. Put content on the earliest page, in reading order, that needs it, not on a later page whose topic it fits better. For a term, the <a href="../chapters/defining-terms.html#define-in-the-earliest-document">guidance on defining terms</a> already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page that it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.</p>
 <p>To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">section on keeping the narrative intact</a> describes.</p>
 <div id="exm-flow-dataset-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of paragraphs; a plot of the cohort's data would not show the writing rule -->
 <blockquote>
 <p>❌ A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule">classification rule</a> splits the set of all <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector">feature vectors</a> into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.</p>
@@ -646,7 +671,7 @@
 <p>In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question that such a rule answers about one man, says what data would show how well the rule answers it, and only then brings in the study that has that data.</p>
 </div>
 <div id="exm-flow-exercise-after-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of an exercise and a table; the table itself is described in the quoted text -->
 <p>A page of machine learning notes asks students to translate a sentence into the words that statisticians use.</p>
 <blockquote>
@@ -658,7 +683,7 @@
 <p>In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.</p>
 </div>
 <div id="exm-flow-state-the-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
 <blockquote>
 <p>❌ Figure 6 asks an inference question about four inputs of the <code>Auto</code> data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.</p>
