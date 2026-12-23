@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:27:49 (PST)
+Last modified: 2026-12-23 10:45:27 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Active learning, in which students work through tasks themselves during class, i
 
 ## 2.1 Pair each exercise with its solution
 
-- Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards.
+- Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards. The [first lesson](#start-the-course-with-a-whole-analysis) is an exception, because students cannot write the code yet.
 
 - Pose every calculation, derivation, or proof as an exercise, and put the worked steps in the solution.
 
@@ -158,6 +158,131 @@ Those parts alone should read as one argument. A section whose opening paragraph
 >
 > In the ❌ version, the second section starts a new topic, and the reader has to guess why the odds ratio comes next. In the ✅ version, the first section ends on what its fitted coefficient cannot show, and the second section opens with the question that the odds ratio answers.
 
+## 2.3 Plan the lessons before writing the pages
+
+Before writing the pages of a data analysis course, choose its first lesson, datasets, exercises, and project.
+
+### 2.3.1 Start the course with a whole analysis
+
+In the first lesson, have students answer one real question from start to finish:
+
+1.  load a dataset;
+2.  keep the rows that the question needs;
+3.  plot the answer.
+
+Students cannot write this code yet, so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution). Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.
+
+To plan the first lesson:
+
+- Choose a question that one plot or one short table answers.
+- Keep the code to a few lines that a beginner can run.
+- Ask students to change one part of the code, such as the month or the variable, and to say what changed in the plot.
+- List what the first lesson leaves unexplained, and check that a later lesson explains each item.
+
+> **NOTE:**
+>
+> **Example 4 (Answering a question in the first lesson)**  
+>
+> > ❌ Lessons 1 to 3 cover data types, vectors, and lists. Students draw their first plot in lesson 4.
+>
+> > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), which hold one row per day from May to September 1973 ([Chambers et al. 1983](#ref-chambers1983graphical)). The ozone readings come from the New York State Department of Conservation. Students keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.
+>
+> In the ✅ version, students meet the code for choosing rows as one step toward an answer, so lesson 2 explains something they have already used.
+
+### 2.3.2 Choose data that every student can picture
+
+Students should quickly see:
+
+- what one row is;
+- what each column records;
+- why someone would ask the question.
+
+If they cannot, they spend the lesson on the background of the data instead of on the method that the lesson teaches. Data from your own research look simple to you after years in the field, so you may skip the background that students need.
+
+To choose a dataset:
+
+- Start from the dataset that the [reference texts](#match-datasets-and-assignments-to-the-reference-texts) use. If students cannot picture its rows, replace it, and give that as the reason.
+- Ask someone outside your field to look at the first rows and say what one row is.
+- Prefer topics that students know from daily life, such as weather, travel, or housing.
+- Look for data about the students’ own region, or about a current event.
+- If the course needs specialist data, teach the background in a step of its own before the method.
+
+> **NOTE:**
+>
+> **Example 5 (Replacing specialist data in a regression lesson)**  
+>
+> > ❌ The first regression lesson uses peak intensities from a mass spectrometer. Students must learn what a mass-to-charge ratio is before they can read a column name.
+>
+> > ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) ([James et al. 2021](#ref-james2021islr2)). Each row is one hour of rentals from Capital Bikeshare in Washington, DC, and the columns record the weather and the number of people who rented a bike. The data hold a rescaled temperature, so the lesson first converts it back to degrees Celsius.
+>
+> A student who has never studied regression can already guess that rain lowers the count, and can compare that guess with the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model).
+
+### 2.3.3 Vary the practice on one skill
+
+Give several exercises on each skill, and change the case each time in a way that changes what the student must do. A student can finish ten copies of one exercise by repeating the first answer. Spread the exercises over class, lab, and homework, as the [rule to revisit earlier units](#revisit-earlier-units-in-later-exercises) asks for whole units.
+
+For example, exercises on choosing rows can ask for these cases:
+
+- the rows that equal one value;
+- the rows inside a range;
+- the rows that meet two conditions at once;
+- the rows where the variable is missing;
+- a condition that no row meets.
+
+Give feedback while the student is still working on the exercise. Where code can check an answer, supply the check with the exercise. [learnr](https://rstudio.github.io/learnr/) runs coding exercises in R tutorials and checks them with code that you supply, and [Otter Grader](https://otter-grader.readthedocs.io/) checks notebooks in Python or R. Write each failure message to say what the check expected and where to look, without giving the answer.
+
+### 2.3.4 Explain the odd parts of a tool
+
+Some features of a language look like mistakes to a newcomer. Say what the feature makes easier, or what problem it solved for its designers. A student who knows the reason is less likely to be frustrated by the feature or to avoid the tool.
+
+To explain a feature:
+
+- Look up the reason, and cite where you found it.
+- If you find no source for the reason, say what the feature does, and do not guess why.
+
+> **NOTE:**
+>
+> **Example 6 (Giving the reason for Python’s slices)**  
+>
+> > ❌ In Python, `x[0:3]` leaves out item 3. Remember to add one to the end.
+>
+> > ✅ In Python, `x[0:3]` stops before item 3. This choice makes `x[:3] + x[3:]` equal to `x`, as the [Python tutorial](https://docs.python.org/3/tutorial/introduction.html#text) points out. So you can split a list at any position without repeating or losing an item.
+>
+> The ✅ version replaces a fact to memorize with a property that students can use and test.
+
+### 2.3.5 Prepare the notes for live coding
+
+In class, pose the task as an exercise first. Then type its solution, and say why you write each line, while students type it too. A slide of finished code hides the order in which you wrote it and the errors you fixed on the way. Typing also slows you to a pace that students can follow.
+
+To prepare for the class:
+
+- Give students a starting file that loads the packages and the data.
+- Put the finished code in the notes, so a student who falls behind can copy it and catch up.
+- Bring a short list of steps, not a script to read aloud.
+- When you make a mistake, read the error message aloud, and fix the code in front of the class.
+
+### 2.3.6 Limit a project so that one rubric fits
+
+A project lets students carry one analysis from raw data to a report. A class of open-ended projects is slow to grade, because each one needs its own standard. Fix some parts of the project, and leave the others to the student:
+
+- Fix the parts that the rubric grades, such as the method, the language, or the length.
+- Let students choose the question. Let them choose the dataset too, from a list or from their own research.
+- Have students add to the project as the course goes on, applying each new method to their own data soon after they learn it.
+
+> **NOTE:**
+>
+> **Example 7 (Limiting a final project)**  
+>
+> > ❌ Analyze any dataset with any method, and write a report.
+>
+> > ✅ Choose one dataset from the course list. Pose a question about an outcome variable with two values, such as yes and no. Answer it with a [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression), and report the answer in at most four pages.
+>
+> Under the ✅ prompt, students still ask different questions, but one rubric can grade how each report fits, checks, and interprets its model.
+
+> **NOTE:**
+>
+> Content adapted from rules 2, 3, 4, 6, 7, and 9 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The advice to add to a project as the course goes on is adapted from rule 10 of the paper’s [preprint](https://arxiv.org/abs/2602.02874), which numbers the rules differently. The order of topics and the examples are new.
+
 # 3 Build every unit from smaller atomic units
 
 Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.
@@ -177,7 +302,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 4 (Splitting one long definition)**  
+> **Example 8 (Splitting one long definition)**  
 >
 > > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
 > >
@@ -187,7 +312,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 5 (Splitting a remark that makes two points)**  
+> **Example 9 (Splitting a remark that makes two points)**  
 >
 > > ❌ One remark says that the prediction error of a [fitted value](../chapters/notation.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
 > >
@@ -209,7 +334,7 @@ A limit on what a result says is a remark, because it is about the math. A mista
 
 > **NOTE:**
 >
-> **Example 6 (Moving a software tip out of a remark)**  
+> **Example 10 (Moving a software tip out of a remark)**  
 >
 > > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
 > >
@@ -248,7 +373,7 @@ Give each box one type. A paragraph that states a definition and then warns abou
 
 > **NOTE:**
 >
-> **Example 7 (Leaving a course overview unboxed)**  
+> **Example 11 (Leaving a course overview unboxed)**  
 >
 > A course page on machine learning opens with an overview that compares the field with statistics.
 >
@@ -272,7 +397,7 @@ Give each box one type. A paragraph that states a definition and then warns abou
 
 > **NOTE:**
 >
-> **Example 8 (Moving a definition out of an opening paragraph)**  
+> **Example 12 (Moving a definition out of an opening paragraph)**  
 >
 > > ❌
 > >
@@ -296,7 +421,7 @@ Give each box one type. A paragraph that states a definition and then warns abou
 
 > **NOTE:**
 >
-> **Example 9 (Taking a transition out of a remark)**  
+> **Example 13 (Taking a transition out of a remark)**  
 >
 > > ❌
 > >
@@ -322,7 +447,7 @@ Follow a “Yes” or “No” with what the answer means in the words of the qu
 
 > **NOTE:**
 >
-> **Example 10 (Saying what a “No” means)**  
+> **Example 14 (Saying what a “No” means)**  
 >
 > > ❌ No. The irreducible error is a lower bound on the expected squared prediction error.
 > >
@@ -384,7 +509,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 11 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+> **Example 15 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
 
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
@@ -397,7 +522,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 12 (Showing the data at first mention)**  
+> **Example 16 (Showing the data at first mention)**  
 >
 > > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
 > >
@@ -407,7 +532,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 13 (Showing a toy dataset as a table)**  
+> **Example 17 (Showing a toy dataset as a table)**  
 >
 > > ❌ The dataset has one input: $x = 0, 1$ with $y = 0$, and $x = 3, 4$ with $y = 1$.
 > >
@@ -498,7 +623,7 @@ Reading a worked example is passive. A reader who has just seen one method appli
 
 > **NOTE:**
 >
-> **Example 14 (An example followed by a practice exercise)**  
+> **Example 18 (An example followed by a practice exercise)**  
 >
 > > ✅
 > >
@@ -530,7 +655,7 @@ A worked example shows what a definition or a result says in one concrete case. 
 
 > **NOTE:**
 >
-> **Example 15 (A hand-worked exercise followed by its real-data version)**  
+> **Example 19 (A hand-worked exercise followed by its real-data version)**  
 >
 > > ❌
 > >
@@ -573,7 +698,7 @@ Within a unit, give the reader less of each successive solution. A novice who so
 
 > **NOTE:**
 >
-> **Example 16 (Fading three cases of one method)**  
+> **Example 20 (Fading three cases of one method)**  
 >
 > > ✅
 > >
@@ -696,7 +821,7 @@ A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is
 
 > **NOTE:**
 >
-> **Example 17 (Showing the data that a chunk loads)**  
+> **Example 21 (Showing the data that a chunk loads)**  
 >
 > > ❌
 > >
@@ -729,7 +854,7 @@ Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure
 
 > **NOTE:**
 >
-> **Example 18 (Hiding a check of the page’s own claim)**  
+> **Example 22 (Hiding a check of the page’s own claim)**  
 >
 > > ❌
 > >
@@ -764,7 +889,7 @@ Rendered code shows its output and nothing else. A reader should never see a lin
 
 > **NOTE:**
 >
-> **Example 19 (Removing the message under a fitted line)**  
+> **Example 23 (Removing the message under a fitted line)**  
 >
 > > ❌
 > >
@@ -856,7 +981,7 @@ This rule applies to all teaching materials that name commands, in every course 
 
 > **NOTE:**
 >
-> **Example 20 (Moving an install command out of a sentence)**  
+> **Example 24 (Moving an install command out of a sentence)**  
 >
 > > ❌ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`: `install.packages(c("readr", "dplyr", "ggplot2", "purrr"))`.
 > >
@@ -958,7 +1083,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 21 (Splitting a merged row)**  
+> **Example 25 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -980,7 +1105,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 22 (Reordering a gradient descent table)**  
+> **Example 26 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -1024,7 +1149,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 23 (Refuting a misreading of the p-value)**  
+> **Example 27 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -1050,10 +1175,11 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 - List an acceptable alternative answer as a sub-bullet without points under the item it also satisfies, so the items still sum to the question’s points. Do not put the alternative in a separate paragraph.
 - Keep the rubric in the solution, after the answer, so a course that withholds solutions from students withholds the rubric too.
 - Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.
+- Turn the rubric of a report or project into a checklist for peer review ([Timbers and Çetinkaya-Rundel 2026](#ref-timbers2026ten), rule 8). Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.
 
 > **NOTE:**
 >
-> **Example 24 (A rubric as a checklist)**  
+> **Example 28 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >
@@ -1105,6 +1231,8 @@ Back to top
 
 Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000. “Learning from Examples: Instructional Principles from the Worked Examples Research.” *Review of Educational Research* 70 (2): 181–214. <https://doi.org/10.3102/00346543070002181>.
 
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. “Improving Students’ Learning with Effective Learning Techniques.” *Psychological Science in the Public Interest* 14 (1): 4–58. <https://doi.org/10.1177/1529100612453266>.
 
 Freeman, Scott, Sarah L. Eddy, Miles McDonough, et al. 2014. “Active Learning Increases Student Performance in Science, Engineering, and Mathematics.” *Proceedings of the National Academy of Sciences* 111 (23): 8410–15. <https://doi.org/10.1073/pnas.1319030111>.
@@ -1120,6 +1248,8 @@ McNamara, Danielle S., Eileen Kintsch, Nancy Butler Songer, and Walter Kintsch. 
 Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. *Organizing Instruction and Study to Improve Student Learning*. {IES} Practice Guide NCER 2007-2004. National Center for Education Research, Institute of Education Sciences, U.S. Department of Education. <https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf>.
 
 Sweller, John. 1988. “Cognitive Load During Problem Solving: Effects on Learning.” *Cognitive Science* 12 (2): 257–85. <https://doi.org/10.1207/s15516709cog1202_4>.
+
+Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. “Ten Simple Rules for Teaching Data Science.” *PLOS Computational Biology* 22 (6): e1014338. <https://doi.org/10.1371/journal.pcbi.1014338>.
 
 Tippett, Christine D. 2010. “Refutation Text in Science Education: A Review of Two Decades of Research.” *International Journal of Science and Mathematics Education* 8 (6): 951–70. <https://doi.org/10.1007/s10763-010-9203-x>.
 
