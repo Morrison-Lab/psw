@@ -190,6 +190,8 @@ Follow its link for the reasons and the exceptions.
   an "and" in a heading or div title that joins unlike parts means two topics,
   so split the section or name the concept that covers both.
   Keep an "and" that joins one unit, such as "Terms and evidence". <!-- check-term-links: allow: quoted title, not a use of the term -->
+- [Give each page one topic](paper-organization.qmd#one-topic-per-page):
+  split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
 - [Keep heading levels in order](paper-organization.qmd#heading-levels):
   skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](paper-organization.qmd#navigation-groups):

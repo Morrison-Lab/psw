@@ -1,0 +1,41 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+A page covers one topic, so a reader who wants that topic knows which page to open.
+Three signs show that a page holds two:
+
+- **A title that joins two nouns with "and", where neither depends on the other.**
+  "Definite matrices and determinants" names two subjects that a reader looks up separately.
+- **A vague catch-all title.**
+  A title such as "Miscellaneous" or "Other topics" names no subject,
+  so nothing in it says what the page is for.
+- **Top-level sections that do not build on each other.**
+  If you could reorder the sections, or delete one, without the others noticing,
+  each section is a page.
+
+Split the page when one of these signs holds,
+and give each new page a title that names its own topic.
+
+Keep a page whose title joins two nouns when one is a special case of the other.
+"Variance and covariance" is one topic under a compound name,
+because the variance of a variable is its covariance with itself.
+
+::: {#exm-one-topic-per-page}
+# Splitting a page that holds two topics
+<!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
+The mathematics prerequisites site once had a page titled "Definite matrices and determinants".
+Its sections on definiteness never used the determinant,
+and its sections on the determinant never used definiteness.
+Determinants moved to a page of their own.
+
+> ❌ One page, "Definite matrices and determinants",
+> with the sections "Positive definite matrices," "The determinant," and "Cofactor expansion".
+>
+> ✅ Two pages:
+> "Definite matrices," with the section "Positive definite matrices,"
+> and "Determinants," with the sections "The determinant" and "Cofactor expansion".
+
+In the ❌ outline, the title names two subjects and the sections fall into two groups that do not build on each other.
+In the ✅ outline, each title names one subject, and each page's sections build on its title.
+:::
+
+When you split a page, keep each moved section's `{#sec-...}` id,
+and check that no link or cross-reference still points at the old page.

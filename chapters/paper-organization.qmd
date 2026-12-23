@@ -258,6 +258,10 @@ fails a pull request that adds a heading or div title breaking these rules.
 
 {{< include paper-organization/and-in-headings.qmd >}}
 
+## Give each page one topic {#one-topic-per-page}
+
+{{< include paper-organization/one-topic-per-page.qmd >}}
+
 # Heading levels
 
 A page's title is not a numbered level, so the sections of the page start at level 1.
