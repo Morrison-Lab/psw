@@ -148,8 +148,8 @@ by using a word to explain itself.
 
 ### Draw only conclusions that follow {#avoid-non-sequiturs}
 
-A conclusion that its premises do not support is a *non sequitur*.
-Write "so" or "therefore" only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion),
+A [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) do not support is a *non sequitur*.
+Write "so" or "therefore" only when the premises [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the conclusion,
 as the [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows.
 A sentence that changes the topic with no link is a *non sequitur* too,
 and [another rule](conciseness.qmd#connect-each-sentence-to-the-one-before) shows how to connect it.
