@@ -149,6 +149,11 @@ and one list cannot drift out of step with the other.
 
 ### Linking a step's reason in the display
 
+<!-- no-figure: a derivation display has no data to plot -->
+<!-- check-page-figures: allow: the page shows derivation layout, which a figure cannot illustrate -->
+
+::: {.notation}
+
 Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation)
 needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 
@@ -179,6 +184,8 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 
 The ❌ version states each reason in the sentence and again in the display.
 The ✅ version states each reason once, as a link at its step.
+
+:::
 
 :::
 
