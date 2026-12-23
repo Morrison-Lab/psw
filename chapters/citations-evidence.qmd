@@ -904,7 +904,8 @@ and credits its authors.
 The textbook is where a student will actually learn it.
 
 When the credit is only a citation,
-end the definition or theorem div with a line `Source: @key [locator]`.
+end the last sentence of the definition or theorem with the citation `[@key, locator]`,
+as in [Cite at the end of the sentence](citations-evidence.qmd#cite-at-sentence-end).
 A reference adds no commentary to the statement,
 and a separate remark that holds only a citation is clutter.
 When the credit needs substantial prose about the source or history of the content,
