@@ -157,12 +157,13 @@ and one list cannot drift out of step with the other.
 Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation)
 needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 
-> ❌ The first step uses linearity of expectation, <!-- check-term-links: allow: the example's subject -->
-> and the second uses the expectation of a constant. <!-- check-term-links: allow: the example's subject -->
+> ❌ The first two steps use linearity of expectation, <!-- check-term-links: allow: the example's subject -->
+> and the third uses the expectation of a constant. <!-- check-term-links: allow: the example's subject -->
 > $$
 > \begin{aligned}
 > \E{aX + b}
 > &= \E{aX} + \E{b} && \text{(linearity)}\\
+> &= a \E{X} + \E{b} && \text{(linearity)}\\
 > &= a \E{X} + b && \text{(constant)}
 > \end{aligned}
 > $$ {#eq-reasons-listed-twice}
@@ -174,7 +175,9 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > \begin{aligned}
 > \E{aX + b}
 > &= \E{aX} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> &= a \E{X} + \E{b}
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
 > &= a \E{X} + b
 > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > \end{aligned}
@@ -192,7 +195,9 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > \begin{aligned}
 > \E{aX + b}
 > &= \E{aX} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> &= a \E{X} + \E{b}
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
 > &= a \E{X} + b
 > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > \end{aligned}
