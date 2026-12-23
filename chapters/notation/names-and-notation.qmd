@@ -52,7 +52,8 @@ A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\bet
 
 In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution,
 with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$,
-[design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, and coefficient estimate $\evcoef$:
+[design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$,
+and coefficient vector $\vcoef$:
 
 > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}$.
 >
