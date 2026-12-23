@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 07:39:34 (PST)
+Last modified: 2026-12-23 08:19:35 (PST)
 
 > **NOTE:**
 >
@@ -70,7 +70,7 @@ Money words are idioms too when no money is involved. “Costs us”, “buys us
 
 > ❌ That trade is the whole bargain of gradient descent.
 >
-> ✅ Gradient descent decreases the objective function only when each step is small enough for the [linear approximation](https://morrison-lab.github.io/mds/calculus.html#def-linear-approximation) to hold.
+> ✅ Gradient descent decreases the objective function only when each step is small enough for the [linear approximation](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-linear-approximation) to hold.
 
 Do not give a mathematical object a mind. A derivative does not “recommend” a direction, a model does not “know” or “want” anything, and an approximation is not “trustworthy”. Each such phrase hides a precise claim, and the reader needs that claim stated plainly. State the condition under which the claim holds, with the inequality or the order of the error, and display it when it is a key equation.
 
@@ -154,7 +154,7 @@ For example, *hypothesis* means a statistical hypothesis: a claim about a [popul
 
 The definition of the prediction function family can then say that machine-learning texts call it a *hypothesis class* or *hypothesis space*.
 
-Likewise, call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix), not the *precision matrix* (Ezra, 2026-11-28). In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric: the fraction of a classifier’s positive predictions that are correct. A reader who meets “precision matrix” beside that metric must stop and work out which precision the sentence means.
+Likewise, call the inverse of a covariance matrix the [*concentration matrix*](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision-matrix), not the *precision matrix* (Ezra, 2026-11-28). In a machine-learning course, [*precision*](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) already names a classification metric: the fraction of a classifier’s positive predictions that are correct. A reader who meets “precision matrix” beside that metric must stop and work out which precision the sentence means.
 
 > ❌ The graphical lasso estimates a sparse precision matrix.
 >

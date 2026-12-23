@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 07:39:34 (PST)
+Last modified: 2026-12-23 08:19:35 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -337,7 +337,7 @@ Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term
 >
 > > ❌ Accidental plagiarism often happens in college writing assignments because students do not know how complicated proper paraphrasing and citation rules are.
 > >
-> > ✅ Many undergraduates do not realize how intricate the rules for paraphrasing and citing are, so their coursework often contains plagiarism that they did not intend.
+> > ✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet, so their coursework often contains plagiarism that they did not intend.
 >
 > The ❌ version replaces words one at a time and keeps the order of every phrase in the source. The ✅ version makes the same claim in a sentence of its own, starting from the students instead of the plagiarism.
 
