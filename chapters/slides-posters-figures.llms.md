@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:23:53 (PST)
+Last modified: 2026-12-22 21:32:12 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -120,7 +120,9 @@ Use Quarto layout by default. Quarto gives each panel its own label, subcaption,
 - Each panel’s `fig-alt` describes that panel alone, so a screen reader user hears the panels one at a time.
 - Each panel keeps its own interactive widget in HTML and its own static version in PDF and Word, so a static fallback can be drawn panel by panel.
 
-Combine the panels in code instead when they share something that Quarto layout cannot give them:
+In PDF output, a subfigure inside a parent figure div must be a single plot. A chunk that draws several plots with a `fig-subcap` list is a figure of its own, and LaTeX stops with `Package caption Error: figure inside subfigure` when that figure sits inside a parent div. When one subfigure needs several panels, draw them as one image in code (`withr::with_par(list(mfrow = c(1, 2)), ...)` in base R, or patchwork), or drop the parent div and make the whole figure one chunk with a `fig-subcap` list.
+
+Whether or not a subfigure forces it, combine the panels in code when they share something that Quarto layout cannot give them:
 
 - **A shared axis**: the panels must line up on one scale, such as one y-axis across panels, so a reader can compare heights across them. Separate subfigures each get their own axis limits and plot margins, so their axes line up only by chance.
 - **A shared legend**: several panels use the same colors or line types, and one legend for all of them, collected with patchwork’s `guides = "collect"`, saves repeating it.

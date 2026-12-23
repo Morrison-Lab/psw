@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 21:23:53 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 21:32:12 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -455,7 +455,8 @@
 <li>Each panel’s <code>fig-alt</code> describes that panel alone, so a screen reader user hears the panels one at a time.</li>
 <li>Each panel keeps its own interactive widget in HTML and its own static version in PDF and Word, so a static fallback can be drawn panel by panel.</li>
 </ul>
-<p>Combine the panels in code instead when they share something that Quarto layout cannot give them:</p>
+<p>In PDF output, a subfigure inside a parent figure div must be a single plot. A chunk that draws several plots with a <code>fig-subcap</code> list is a figure of its own, and LaTeX stops with <code>Package caption Error: figure inside subfigure</code> when that figure sits inside a parent div. When one subfigure needs several panels, draw them as one image in code (<code>withr::with_par(list(mfrow = c(1, 2)), ...)</code> in base R, or patchwork), or drop the parent div and make the whole figure one chunk with a <code>fig-subcap</code> list.</p>
+<p>Whether or not a subfigure forces it, combine the panels in code when they share something that Quarto layout cannot give them:</p>
 <ul>
 <li><strong>A shared axis</strong>: the panels must line up on one scale, such as one y-axis across panels, so a reader can compare heights across them. Separate subfigures each get their own axis limits and plot margins, so their axes line up only by chance.</li>
 <li><strong>A shared legend</strong>: several panels use the same colors or line types, and one legend for all of them, collected with patchwork’s <code>guides = "collect"</code>, saves repeating it.</li>

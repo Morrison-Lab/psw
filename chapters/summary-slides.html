@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 21:23:53 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 21:32:12 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -294,6 +294,7 @@
 <li><p><a href="../chapters/defining-terms.html#the-claims-uniqueness">Write “the” in mathematics only for an object shown to be unique</a>: “a minimizer” until there is exactly one, “the minimizer” after.</p></li>
 <li><p><a href="../chapters/defining-terms.html#exm-deductive-connective">Write “so” or “therefore” only before an entailment</a> of the claims before it; state a choice or a further assumption as a claim of its own.</p></li>
 <li><p><a href="../chapters/notation.html#avoiding-double-inequalities">Prefer interval notation to a double inequality</a>: <span class="math inline">\(x \in (a, b)\)</span> rather than <span class="math inline">\(a &lt; x &lt; b\)</span>.</p></li>
+<li><p><a href="../chapters/notation.html#writing-a-minimizer-with-arg-min">Write a minimizer with arg min, and use “<span class="math inline">\(\in\)</span>” unless it is unique</a>: <span class="math inline">\(\evcoef \in \amin_{\vcoef} \RSS(\vcoef)\)</span>, not an inequality over every <span class="math inline">\(\vcoef\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#parenthesizing-to-show-precedence">Parenthesize to show precedence</a>: <span class="math inline">\((x \in A) \lor (x \in B)\)</span> rather than <span class="math inline">\(x \in A \lor x \in B\)</span>. <!-- check-precedence-parens: allow --></p></li>
 <li><p><a href="../chapters/notation.html#abstract-unused-subexpressions">Abstract each sub-expression you are not manipulating</a> to a symbol, such as <span class="math inline">\(\mu\)</span> for <span class="math inline">\(\E{X}\)</span>.</p></li>
 <li><p><a href="../chapters/notation.html#one-operation-per-step">Do one operation per step</a> in a derivation, and justify each step.</p></li>
@@ -468,6 +469,7 @@
 <li>Hide a chunk that checks the page’s own claims with <code>#| include: false</code>, and show the analysis itself (the <a href="../chapters/teaching.html#hide-a-chunk-that-checks-the-page">Hide a chunk that checks the page</a> section).</li>
 <li><a href="../chapters/teaching.html#make-figures-accessible">Make figures accessible</a>.</li>
 <li><a href="../chapters/slides-posters-figures.html#sec-3d-graphs">Pair a contour or level-set plot with a 3D plot of its function</a>, and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example --></li>
+<li><a href="../chapters/slides-posters-figures.html#sec-combine-panels">Make each subfigure in a parent figure div one plot</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> since a chunk with a <code>fig-subcap</code> list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure --></li>
 <li><a href="../chapters/slides-posters-figures.html#key-every-encoding">Key every style a figure uses</a>, diagrams included: say on the figure or in its caption what each line type, color, and weight means.</li>
 <li><a href="../chapters/teaching.html#split-a-page-before-it-grows-too-long">Split a page</a> before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.</li>
 <li><a href="../chapters/teaching.html#open-each-page-with-its-prerequisites">Open each page with a list of its prerequisites</a>, each linked to the div that states it.</li>
