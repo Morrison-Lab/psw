@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:12:53 (PST)
+Last modified: 2026-12-23 06:54:47 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -81,6 +81,82 @@ The same holds for every mathematical or statistical claim that the page does no
 >
 > The machine learning notes’ [gradient descent page](https://morrison-lab.github.io/lds/chapters/gradient-descent.html) stated the ❌ claim in a remark and proved it nowhere on the page. The math notes prove it as a theorem, so the ✅ version links the claim’s words to that theorem. The first half of the sentence needs no link: the update rule of Newton’s method has no step size in it.
 
+## 2.6 Check each argument for a fallacy
+
+A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) gives a reader a reason to accept its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true and the conclusion follows from them. Before you publish an argument, check it for a [fallacy](#def-fallacy).
+
+> **NOTE:**
+>
+> **Definition 1 (Fallacy)** A **fallacy** is a flaw in reasoning that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) ([Wiktionary contributors 2026c](#ref-wiktionary_fallacy)).
+
+Four [fallacies](#def-fallacy) turn up often enough in technical prose to check for by name. A reviewer who finds one should quote the sentence where the reasoning breaks, and name the word, option, premise, or missing step at fault.
+
+### 2.6.1 Keep each word in one sense
+
+> **NOTE:**
+>
+> **Definition 2 (Equivocation)** **Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument), as if both senses were the same ([Wiktionary contributors 2026b](#ref-wiktionary_equivocation)).
+
+> **NOTE:**
+>
+> **Example 3 (Two senses of “precision”)**  
+>
+> A [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification) flags the men who are likely to have heart disease.
+>
+> > ❌ The classifier’s predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next, so it has high precision. Because it has high precision, most of the men it flags have heart disease.
+> >
+> > ✅ The classifier’s predicted probabilities vary little from one training set to the next. Of the 856 men it flags, 126 have heart disease, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
+>
+> In the first ❌ sentence, “precision” means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision). In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision). A classifier’s probabilities can vary little between training sets while it flags mostly men without heart disease, so the first sentence does not support the second. The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes, and the claim that the probabilities vary little is made up for this example. The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
+
+To test an argument for [equivocation](#def-equivocation), replace each use of a repeated technical word with the word’s definition. If no single definition fits every use, the argument switched senses partway through. The [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning) section prevents the problem at its root, by giving each concept its own name.
+
+### 2.6.2 Do not force a choice between two options
+
+> **NOTE:**
+>
+> **Definition 3 (False dichotomy)** A **false dichotomy** is the [fallacy](#def-fallacy) of treating two options as the only ones, or as unable to hold together, when a third option exists or both could hold ([Wiktionary contributors 2026d](#ref-wiktionary_false_dichotomy)).
+
+> **NOTE:**
+>
+> **Example 4 (Explaining a large prediction error)**  
+>
+> A line predicts a car’s fuel economy from its number of cylinders.
+>
+> > ❌ At four cylinders, the line’s estimated [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected) is 34.18, so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error. Its estimated squared bias is only 0.32, so its variance makes up most of the error.
+> >
+> > ✅ At four cylinders, the line’s estimated expected squared error is 34.18. Its estimated squared bias is 0.32, and its estimated variance is 1.86. The rest, about 32, is the variance of the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
+>
+> These estimates come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes. The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition), so the squared bias and the variance can both be small parts of that sum. The ❌ version leaves out the noise, which is most of the error, and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
+
+Before you write “either … or”, ask whether both options could hold at once, and whether some third option could hold instead. If the answer to either question is yes, name each plausible option, and give evidence about each one separately.
+
+### 2.6.3 Support a conclusion with something other than itself
+
+> **NOTE:**
+>
+> **Definition 4 (Begging the question)** **Begging the question** is the [fallacy](#def-fallacy) of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)’s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) ([Wiktionary contributors 2026a](#ref-wiktionary_begging_the_question)).
+
+> **NOTE:**
+>
+> **Example 5 (Assuming the claim in a proof by induction)**  
+>
+> > ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
+> >
+> > ✅ The formula holds for 1, because both sides equal 1. Let $k$ be an arbitrary positive integer, and assume that the formula holds for $k$. Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
+>
+> The ❌ version assumes the whole claim in its first sentence. The ✅ version assumes the claim for one arbitrary integer, and then shows that it holds for the next one. The formula is [an example](https://morrison-lab.github.io/mcs/chapters/induction.html#exm-induction-sum) in the mathematics notes, which list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
+
+To test an argument for [begging the question](#def-begging-the-question), ask what reason a reader has to accept each [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise). If the only reason for a premise is the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) itself, the argument begs the question. A [circular definition](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid) makes a similar mistake, by using a word to explain itself.
+
+### 2.6.4 Draw only conclusions that follow
+
+> **NOTE:**
+>
+> **Definition 5 (Non sequitur)** A ***non sequitur*** is a [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that does not follow from its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) ([Wiktionary contributors 2026e](#ref-wiktionary_non_sequitur)).
+
+Write “so” or “therefore” only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The [binary outcome example](../chapters/defining-terms.llms.md#exm-deductive-connective) shows a “so” that fails this test. The name [*non sequitur*](#def-non-sequitur) also has a second sense, a sentence that changes the topic with no link. [Another rule](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.
+
 # 3 Explain every arbitrary analysis choice
 
 An analysis choice is arbitrary when the data do not force it and another defensible value exists. Common arbitrary choices include:
@@ -103,7 +179,7 @@ If you cannot give a reason for a choice, remove the choice.
 
 > **NOTE:**
 >
-> **Example 3 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
+> **Example 6 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
 >
 > > ❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59.
 >
@@ -138,7 +214,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 
 > **NOTE:**
 >
-> **Example 4 (Replacing an appeal to familiarity)**  
+> **Example 7 (Replacing an appeal to familiarity)**  
 >
 > > ❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.
 > >
@@ -251,7 +327,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 5 (Linking a reference back to earlier content)**  
+> **Example 8 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -265,7 +341,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 6 (Correcting a claim about a model that no page fits)**  
+> **Example 9 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise in the DATA 571 notes on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) opened with this claim:
 >
@@ -283,7 +359,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 7 (Adding links a reader would use)**  
+> **Example 10 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -293,7 +369,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 8 (Linking a prerequisite course)**  
+> **Example 11 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -307,7 +383,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 9 (Ordering a Further reading list on additive models)**  
+> **Example 12 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -324,7 +400,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 10 (Linking a term that no notes site covers)**  
+> **Example 13 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -345,7 +421,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 11 (Citing a definition’s Wikipedia article)**  
+> **Example 14 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -361,7 +437,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 12 (Linking a named theorem to its Wikipedia article)**  
+> **Example 15 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -371,7 +447,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 13 (Linking the claim instead of pointing to it)**  
+> **Example 16 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -383,7 +459,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 14 (Crediting one section of another course’s syllabus)**  
+> **Example 17 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -401,7 +477,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 15 (Citing the figure that a layout follows)**  
+> **Example 18 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -415,7 +491,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 16 (Placing a citation after a definition)**  
+> **Example 19 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -431,7 +507,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 17 (Citing one source once in a definition)**  
+> **Example 20 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -445,7 +521,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 18 (Crediting the source of a definition)**  
+> **Example 21 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -503,7 +579,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 18](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 21](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -529,7 +605,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 19 (Crediting Chebyshev’s inequality)**  
+> **Example 22 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -631,7 +707,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 20 (Naming the author who uses a word)**  
+> **Example 23 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -656,7 +732,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 21 (Dating a claim about a package)**  
+> **Example 24 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -736,3 +812,13 @@ Vapnik, Vladimir N. 1998. *Statistical Learning Theory*. Wiley. <https://www.wil
 Wikipedia contributors. 2026a. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
 
 Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+
+Wiktionary contributors. 2026a. *Begging the Question — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/begging_the_question>.
+
+Wiktionary contributors. 2026b. *Equivocation — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/equivocation>.
+
+Wiktionary contributors. 2026c. *Fallacy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/fallacy>.
+
+Wiktionary contributors. 2026d. *False Dichotomy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/false_dichotomy>.
+
+Wiktionary contributors. 2026e. *Non Sequitur — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/non_sequitur>.
