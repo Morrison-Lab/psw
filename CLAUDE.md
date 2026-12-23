@@ -142,8 +142,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
   `CAW_BASE_REF=origin/main CAW_GLOBS='*.qmd *.md' python3 ../gha/check-avoided-words/check-avoided-words.py`
   (psw#709 cost two pushes on one filler word, 2026-11-24).
   Quoting a flagged word, even in a note about the check, trips it too.
-- **Prose slips that cost first pushes**: three gha checks fail a PR on a line it adds.
-  Every push reruns the review, so check the added lines for each before the first push
+- **Prose slips that cost first pushes**: four gha checks fail a PR on a line it adds.
+  Every push reruns the review.
+  So check the added lines for each before the first push
   (psw#628 took three pushes to fix a vague noun, a missing serial comma, and a packed line).
   - **One sentence per line**: `check-new-line-breaks` fails a line that holds two sentences,
     and a line of 80 or more visible characters with a semicolon inside it.
@@ -154,7 +155,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
     The three are the vague noun for an unnamed item (the singular and the plural),
     vague attribution, which cites an unnamed group of experts or unnamed studies,
     and a parenthetical reference to a definition or a "see" link that repeats the words before it.
-    Name the item, as in "State three conditions", name the source, and put the link on the term.
+    Name the item, as in "State three conditions".
+    Name the source.
+    Put the link on the term.
     The warnings fail the PR too, as the previous bullet says.
   - **No credit to the lab's own sites**: `check-self-credits` fails credit phrases such as "adapted from", "source", or "courtesy of"
     in the same sentence as a lab site or a lab repository name (the list is `.github/own-works.yml`).
