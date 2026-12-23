@@ -216,7 +216,6 @@ Follow these principles when introducing new [term](#def-term)s:
   Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead.
   When the analyst picks the object being defined,
   such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), <!-- removed-content-ok: the clipped names objective and loss became objective function and loss function -->
-
   open the definition with that choice,
   and say "optimizes" in place of "minimizes or maximizes."
   For example, write
