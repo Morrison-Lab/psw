@@ -1,0 +1,56 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+::: {#def-aligned-question}
+
+# Aligned question
+
+An assessment question is **aligned** with a course
+when it asks for a task that a [learning objective](#def-learning-objective) names
+and that the course let students practice [@biggs1996enhancing].
+
+:::
+
+::: {#exm-aligned-question}
+
+# A question on the right topic that tests another skill
+
+<!-- no-figure: the example compares the wording of two exam questions -->
+<!-- The slope in the quoted question is coef(lm(dist ~ speed, data = cars))[["speed"]] in R, rounded to 3.93 -->
+
+One objective asks students to interpret a [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) in the units of the data.
+The data are the speeds and stopping distances of 50 cars, recorded in the 1920s [@ezekiel1930methods].
+R includes them as the [`cars` dataset](https://search.r-project.org/R/refmans/datasets/html/cars.html).
+
+> ❌ State the formula for the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) estimate of the slope.
+>
+> ✅ A line fitted to stopping distance (feet) against speed (miles per hour) has slope 3.93.
+> In one sentence with units, compare the predicted stopping distances of two cars
+> whose speeds differ by 10 miles per hour.
+
+The ❌ version is on the right topic, but it tests whether students memorized a formula.
+The ✅ version tests the objective:
+the predicted stopping distance of the faster car is about 39 feet longer.
+
+:::
+
+A question that is not [aligned](#def-aligned-question) grades students on work
+that the course did not name as an objective, or did not let them practice.
+So compare the kind of work in the question with the kind of work in the objective, not only the topics.
+
+Make a table with one row per [learning objective](#def-learning-objective), and fill it in before you write the exam.
+@tbl-alignment-plan shows two rows for a unit on simple [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression).
+
+| Learning objective | Practice in the course | Exam question |
+|---|---|---|
+| Interpret a [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) in the units of the data. | Interpret the slope in three examples, each with different units. | Interpret the slope of a line fitted to data not used in class. |
+| Say whether a straight line fits the data in a [residual plot](https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot), and name the feature that shows it. | Judge four residual plots, one of which shows no problem. | Judge a residual plot not used in class, and name the feature. |
+
+: Alignment plan for a unit on simple linear regression.
+Each row follows one learning objective from the practice that students get to the exam question that tests it. {#tbl-alignment-plan}
+
+Read the table in both directions.
+
+- **From objective to question**: an objective with no question on any assessment is never tested,
+  so add a question or drop the objective.
+- **From question to objective**: a question with no objective tests something the course did not promise,
+  so add the objective and its practice, or cut the question.

@@ -1,0 +1,40 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+Start an assessment from what the student should be able to do.
+
+::: {#def-learning-objective}
+
+# Learning objective
+
+A **learning objective** is a description of something
+that a student should be able to do by the end of a course or lesson
+[@wiktionary_learning_objective; @wilson2019teaching, chapter 6].
+Another name for a learning objective is *learning outcome*.
+
+:::
+
+::: {#exm-learning-objective}
+
+# Two objectives for one topic
+
+<!-- no-figure: the example compares two sentences, and there is no data to plot -->
+
+> ❌ Students will know about [residual plot](https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot)s.
+>
+> ✅ Given a [residual plot](https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot), students will say without notes whether a straight line fits the data,
+> and name the feature of the plot that shows it.
+
+No one can grade "know about" until a student does something that shows it [@wilson2019lesson, tip 3],
+so the ❌ version leaves open what to ask on the exam.
+The ✅ version names what the student may use, what the student does, and what a correct answer contains.
+
+:::
+
+- Open the objective with a verb for something that you can see and grade,
+  such as "interpret", "compute", "sketch", or "choose".
+- Say what counts as an acceptable performance [@wilson2019teaching, chapter 6].
+  In @exm-learning-objective, a "yes" or "no" is not enough, because the answer must also name a feature of the plot.
+- Say what the student may use, such as software output, a note sheet, or a calculator.
+
+@wilson2019teaching [chapter 6] keeps the name *learning outcome* for what students actually learned.
+Choose one meaning for each name, and use it throughout the course.

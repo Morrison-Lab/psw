@@ -1,0 +1,17 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+Count how many students chose each option, or missed each rubric item, before you return the exam.
+The counts show what to teach again and which questions to revise.
+
+- **Many students chose the same wrong option.**
+  Explain that mistake in class.
+  Then add the correction to the notes,
+  as the [Refute common misconceptions](teaching.qmd#refute-common-misconceptions) section describes.
+- **Almost no one chose one of the wrong options.**
+  Replace that [distractor](#def-distractor) with a mistake that students do make, or drop it.
+  @rush2016impact count a distractor as implausible when fewer than 5% of students choose it.
+- **Students who did well on the rest of the exam missed the question as often as the others did.**
+  Check the key first, then the wording [@rush2016impact, Background].
+- **Most students missed every question on one objective.**
+  Compare the row for that objective in your alignment plan with what the course did,
+  since the practice may not have matched the question.
