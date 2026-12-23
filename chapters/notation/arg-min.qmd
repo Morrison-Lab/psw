@@ -17,6 +17,9 @@ The arg min form helps the reader in two ways:
 ### Writing a least squares solution
 
 <!-- no-figure: the example rewrites one condition in prose and notation, and a figure would add nothing -->
+With [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$,
+[design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, and coefficient estimate $\evcoef$:
+
 > ❌ $\evcoef$ satisfies $\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}$ for every $\vcoef$.
 >
 > ❌ $\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, as if $\design$ had a unique solution.
@@ -26,7 +29,7 @@ The arg min form helps the reader in two ways:
 
 The first ❌ version repeats the objective on both sides of an inequality.
 The second ❌ version treats a set as a single value,
-which is wrong when the columns of $\design$ are linearly dependent,
+which is wrong when the columns of the design matrix $\design$ are linearly dependent,
 since then many values of $\vcoef$ give the same minimum.
 
 :::
