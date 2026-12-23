@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 07:40:06 (PST)
+Last modified: 2026-12-23 08:04:56 (PST)
 
 > **NOTE:**
 >
@@ -48,7 +48,7 @@ When nothing else decides the choice, use Quarto for a document with computed re
 
 A number that you paste into a draft stays the same after the data change. Enter the number as inline code instead, in a tool that runs the code while it builds the document. The number then changes with the data. The [Statistics and numbers](../chapters/manuscript-submission.llms.md#statistics-and-numbers) section asks for numbers from code in every manuscript.
 
-Quarto runs code in R, Python, Julia, and Observable JavaScript, and one source file can produce HTML, PDF, and Word output. It also has [templates for some journals](https://quarto.org/docs/journals/). If the project stores its output with Quarto’s `freeze` or `cache` option, Quarto does not notice when only the data change, so [force a new run](https://quarto.org/docs/projects/code-execution.html) before you submit.
+Quarto runs code in R, Python, Julia, and Observable JavaScript, and one source file can produce HTML, PDF, and Word output. It also has [templates for some journals](https://quarto.org/docs/journals/). If the project stores its output with Quarto’s `freeze` or `cache` option, Quarto does not notice a change in the data alone. [Force a new run](https://quarto.org/docs/projects/code-execution.html) before you submit.
 
 A Jupyter notebook also keeps code and output together, but it saves whatever each cell printed last. You can edit a cell without running it again, or run the cells out of order. The saved output can then disagree with the code in the same cell. In a study of notebooks shared on GitHub, the authors made 863,878 attempts to run a notebook that stated its Python version and cell order. Only 24% of the attempts finished without an error, and 4% gave the same results as the saved ones ([Pimentel et al. 2019](#ref-pimentel2019notebooks)).
 
