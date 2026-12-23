@@ -15,6 +15,7 @@ and write the macro everywhere the chunk appears.
 ::: {#exm-concise-expression}
 
 ### Naming a repeated chunk
+<!-- no-figure: the example compares two ways of writing one formula, so there is no data or result to plot -->
 
 > ❌ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 >

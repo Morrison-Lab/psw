@@ -215,7 +215,8 @@ Follow these principles when introducing new [term](#def-term)s:
   because that is idiom and not a term.
   Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead.
   When the analyst picks the object being defined,
-  such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior),
+  such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), <!-- removed-content-ok: the clipped names objective and loss became objective function and loss function -->
+
   open the definition with that choice,
   and say "optimizes" in place of "minimizes or maximizes."
   For example, write
@@ -475,6 +476,7 @@ Follow these principles when introducing new [term](#def-term)s:
   and state as a theorem that, for a positive integer $k$,
   the sum of the squares of $k$ independent standard normal random variables
   has this distribution.
+  <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
   The density function is defined for every real $k > 0$;
   the theorem covers only integer $k$.
   Defining the chi-square distribution as that sum
