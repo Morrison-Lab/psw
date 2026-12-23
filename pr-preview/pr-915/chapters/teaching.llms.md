@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 09:46:57 (PST)
+Last modified: 2026-12-23 10:02:37 (PST)
 
 > **NOTE:**
 >
@@ -281,7 +281,7 @@ A project lets students carry one analysis from raw data to a report. A class of
 
 > **NOTE:**
 >
-> Content adapted from rules 1, 2, 3, 5, 6, and 10 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The source’s structure is not adapted, and the examples are new.
+> Content adapted from rules 2, 3, 4, 6, 7, and 9 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The advice to add to a project as the course goes on is adapted from rule 10 of the paper’s [preprint](https://arxiv.org/abs/2602.02874), which numbers the rules differently. The order of topics and the examples are new.
 
 # 3 Build every unit from smaller atomic units
 
@@ -1249,7 +1249,7 @@ Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. *Organizing Inst
 
 Sweller, John. 1988. “Cognitive Load During Problem Solving: Effects on Learning.” *Cognitive Science* 12 (2): 257–85. <https://doi.org/10.1207/s15516709cog1202_4>.
 
-Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. *Ten Simple Rules for Teaching Data Science*. <https://arxiv.org/abs/2602.02874>.
+Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. “Ten Simple Rules for Teaching Data Science.” *PLOS Computational Biology* 22 (6): e1014338. <https://doi.org/10.1371/journal.pcbi.1014338>.
 
 Tippett, Christine D. 2010. “Refutation Text in Science Education: A Review of Two Decades of Research.” *International Journal of Science and Mathematics Education* 8 (6): 951–70. <https://doi.org/10.1007/s10763-010-9203-x>.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 09:46:57 (PST)
+Last modified: 2026-12-23 10:02:37 (PST)
 
 > **NOTE:**
 >
@@ -221,7 +221,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
 - Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
 - [Start the course with one whole analysis](../chapters/teaching.llms.md#start-the-course-with-a-whole-analysis) that answers a real question in the first lesson.
-- [Choose data whose rows, columns, and question](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture) every student quickly understands.
+- [Choose data that every student quickly understands](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture): its rows, its columns, and its question.
 - [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
