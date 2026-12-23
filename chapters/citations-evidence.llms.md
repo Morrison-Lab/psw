@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 08:18:35 (PST)
+Last modified: 2026-12-23 08:40:50 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -551,7 +551,7 @@ This rule covers a citation that only credits a source. A page that adapts anoth
 To effectively support your claims:
 
 1.  **Cite as you write**: Add citations immediately when making claims, rather than planning to “add references later”
-2.  **Use citation management tools**: Software like Zotero, Mendeley, or BibTeX helps organize and format references correctly
+2.  **Use citation management tools**: Zotero and Mendeley store your sources and format your citations, and BibTeX formats references for LaTeX, as the [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager) section explains
 3.  **Check your citations**: Before submitting, verify that every citation supports its associated claim
 4.  **Provide context**: Help readers understand why a source is relevant (for example, “Smith et al. (2020) demonstrated that…” rather than just “(Smith et al., 2020)”)
 5.  **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background

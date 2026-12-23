@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 08:18:35 (PST)
+Last modified: 2026-12-23 08:40:50 (PST)
 
 > **NOTE:**
 >
@@ -72,6 +72,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Paper organization](../chapters/paper-organization.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
   - [Slides, posters, and figures](../chapters/slides-posters-figures.llms.md)
+  - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)
