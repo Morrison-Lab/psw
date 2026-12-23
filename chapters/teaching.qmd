@@ -71,6 +71,8 @@ Pose each task as an exercise, give students time to try it, and then show the s
 - Pose every data manipulation or analysis as an exercise,
   and show the code in the solution.
   Do not show the code first and explain it afterwards.
+  The [first lesson](#start-the-course-with-a-whole-analysis) is an exception,
+  because students cannot write the code yet.
 - Pose every calculation, derivation, or proof as an exercise,
   and put the worked steps in the solution.
 - []{#ask-before-defining}Ask the question that a definition or theorem answers before stating it.
@@ -203,6 +205,10 @@ before they see the formal definition.
 ## Order each page from its problem to its answer
 
 {{< include teaching/page-arc.qmd >}}
+
+## Plan the lessons before writing the pages
+
+{{< include teaching/lesson-plan.qmd >}}
 
 # Build every unit from smaller atomic units
 
@@ -1760,6 +1766,13 @@ and two graders reconstruct different items.
   so a course that withholds solutions from students withholds the rubric too.
 - Use another structure when a question has no separable criteria,
   such as a single holistic judgment of a proof's rigor.
+- []{#turn-a-rubric-into-a-peer-review-checklist}Turn the rubric of a report or project into a checklist for peer review
+  [@timbers2026ten, rule 8].
+  Remove the points,
+  and remove any item that gives away an answer.
+  Ask each reviewer to check the items that the draft meets
+  and to write a comment on each item left unchecked.
+  The checklist tells a new reviewer what to look for.
 
 ::: {#exm-rubric-checklist}
 

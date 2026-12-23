@@ -368,6 +368,18 @@ Follow its link for the reasons and the exceptions.
   Carry one running example through the page.
   Go from the concrete case to the general idea and back.
   Close the page by answering the motivating problem, not with a recap.
+- [Start the course with one whole analysis](teaching.qmd#start-the-course-with-a-whole-analysis)
+  that answers a real question in the first lesson.
+- [Choose data that every student quickly understands](teaching.qmd#choose-data-that-every-student-can-picture):
+  its rows, its columns, and its question.
+- [Give several exercises on each skill](teaching.qmd#vary-the-practice-on-one-skill),
+  each with a case that changes what the student must do.
+  Where code can check an answer,
+  supply the check.
+- [Give the reason for an odd feature of a tool](teaching.qmd#explain-the-odd-parts-of-a-tool),
+  with a source.
+- [Type code live in class](teaching.qmd#prepare-the-notes-for-live-coding),
+  and put the finished code in the notes.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
@@ -435,6 +447,10 @@ Follow its link for the reasons and the exceptions.
   then plan practice that builds toward its questions,
   and add only the notes that the practice needs.
   Give a short check of understanding every 10 to 15 minutes of class.
+- [Fix the parts of a project that the rubric grades](teaching.qmd#limit-a-project-so-that-one-rubric-fits),
+  and let students choose the question.
+- [Turn a rubric into a peer-review checklist](teaching.qmd#turn-a-rubric-into-a-peer-review-checklist)
+  by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
 - [Pair every question with an objective](assessment.qmd#match-each-question-to-an-objective)
   and with practice that the course gave.
   Add a question for an objective that no assessment tests,

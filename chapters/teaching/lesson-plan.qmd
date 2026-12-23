@@ -1,0 +1,225 @@
+<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+<!-- check-page-figures: allow: the examples show how to plan a lesson, and a figure of their data would not show the planning rule -->
+
+Before writing the pages of a data analysis course,
+choose its first lesson, datasets, exercises, and project.
+
+### Start the course with a whole analysis
+
+In the first lesson,
+have students answer one real question from start to finish:
+
+1. load a dataset;
+2. keep the rows that the question needs;
+3. plot the answer.
+
+Students cannot write this code yet,
+so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution).
+Supply the code,
+and explain only as much of it as the question needs.
+Later lessons return to each step in detail.
+A course that opens with several weeks of syntax
+asks students to learn the tools before they have seen what the tools are for.
+
+To plan the first lesson:
+
+- Choose a question that one plot or one short table answers.
+- Keep the code to a few lines that a beginner can run.
+- Ask students to change one part of the code, such as the month or the variable,
+  and to say what changed in the plot.
+- List what the first lesson leaves unexplained,
+  and check that a later lesson explains each item.
+
+::: {#exm-first-lesson-analysis}
+
+# Answering a question in the first lesson
+
+<!-- no-figure: the example compares two lesson plans; the plot belongs to the lesson, not to the rule -->
+
+> ❌ Lessons 1 to 3 cover data types, vectors, and lists.
+> Students draw their first plot in lesson 4.
+
+> ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air.
+> Students load R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html),
+> which hold one row per day from May to September 1973 [@chambers1983graphical].
+> The ozone readings come from the New York State Department of Conservation.
+> Students keep the 31 days of July,
+> drop the 5 days with no ozone reading,
+> and plot ozone against temperature.
+> Then they change the month to August
+> and run the code again.
+> Lesson 2 returns to the line that kept the July rows.
+
+In the ✅ version,
+students meet the code for choosing rows as one step toward an answer,
+so lesson 2 explains something they have already used.
+
+:::
+
+### Choose data that every student can picture
+
+Students should quickly see:
+
+- what one row is;
+- what each column records;
+- why someone would ask the question.
+
+If they cannot,
+they spend the lesson on the background of the data
+instead of on the method that the lesson teaches.
+Data from your own research look simple to you after years in the field,
+so you may skip the background that students need.
+
+To choose a dataset:
+
+- Start from the dataset that the [reference texts](#match-datasets-and-assignments-to-the-reference-texts) use.
+  If students cannot picture its rows,
+  replace it,
+  and give that as the reason.
+- Ask someone outside your field to look at the first rows
+  and say what one row is.
+- Prefer topics that students know from daily life, such as weather, travel, or housing.
+- Look for data about the students' own region, or about a current event.
+- If the course needs specialist data,
+  teach the background in a step of its own before the method.
+
+::: {#exm-data-students-can-picture}
+
+# Replacing specialist data in a regression lesson
+
+<!-- no-figure: the example compares two choices of dataset; a plot of either would not show the rule -->
+
+> ❌ The first regression lesson uses peak intensities from a mass spectrometer.
+> Students must learn what a mass-to-charge ratio is before they can read a column name.
+
+> ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) [@james2021islr2].
+> Each row is one hour of rentals from Capital Bikeshare in Washington, DC,
+> and the columns record the weather and the number of people who rented a bike.
+> The data hold a rescaled temperature,
+> so the lesson first converts it back to degrees Celsius.
+
+A student who has never studied regression can already guess that rain lowers the count,
+and can compare that guess with the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model).
+
+:::
+
+### Vary the practice on one skill
+
+Give several exercises on each skill,
+and change the case each time in a way that changes what the student must do.
+A student can finish ten copies of one exercise
+by repeating the first answer.
+Spread the exercises over class, lab, and homework,
+as the [rule to revisit earlier units](#revisit-earlier-units-in-later-exercises) asks for whole units.
+
+For example, exercises on choosing rows can ask for these cases:
+
+- the rows that equal one value;
+- the rows inside a range; <!-- check-term-links: allow: this range is an interval of values, not the range of a function -->
+- the rows that meet two conditions at once;
+- the rows where the variable is missing;
+- a condition that no row meets.
+
+Give feedback while the student is still working on the exercise.
+Where code can check an answer,
+supply the check with the exercise.
+[learnr](https://rstudio.github.io/learnr/) runs coding exercises in R tutorials
+and checks them with code that you supply,
+and [Otter Grader](https://otter-grader.readthedocs.io/) checks notebooks in Python or R.
+Write each failure message to say what the check expected and where to look,
+without giving the answer.
+
+### Explain the odd parts of a tool
+
+Some features of a language look like mistakes to a newcomer.
+Say what the feature makes easier,
+or what problem it solved for its designers.
+A student who knows the reason is less likely to be frustrated by the feature
+or to avoid the tool.
+
+To explain a feature:
+
+- Look up the reason,
+  and cite where you found it.
+- If you find no source for the reason,
+  say what the feature does,
+  and do not guess why.
+
+::: {#exm-python-slice-reason}
+
+# Giving the reason for Python's slices
+
+<!-- no-figure: the example compares two sentences of explanation, and there is no quantity to plot -->
+
+> ❌ In Python, `x[0:3]` leaves out item 3.
+> Remember to add one to the end.
+
+> ✅ In Python, `x[0:3]` stops before item 3.
+> This choice makes `x[:3] + x[3:]` equal to `x`,
+> as the [Python tutorial](https://docs.python.org/3/tutorial/introduction.html#text) points out. <!-- check-term-links: allow: points is a verb here -->
+> So you can split a list at any position
+> without repeating or losing an item.
+
+The ✅ version replaces a fact to memorize with a property that students can use and test.
+
+:::
+
+### Prepare the notes for live coding
+
+In class, pose the task as an exercise first.
+Then type its solution,
+and say why you write each line,
+while students type it too.
+A slide of finished code hides the order in which you wrote it
+and the errors you fixed on the way.
+Typing also slows you to a pace that students can follow.
+
+To prepare for the class:
+
+- Give students a starting file that loads the packages and the data.
+- Put the finished code in the notes,
+  so a student who falls behind can copy it
+  and catch up.
+- Bring a short list of steps, not a script to read aloud.
+- When you make a mistake,
+  read the error message aloud,
+  and fix the code in front of the class.
+
+### Limit a project so that one rubric fits
+
+A project lets students carry one analysis from raw data to a report.
+A class of open-ended projects is slow to grade,
+because each one needs its own standard.
+Fix some parts of the project,
+and leave the others to the student:
+
+- Fix the parts that the rubric grades, such as the method, the language, or the length.
+- Let students choose the question.
+  Let them choose the dataset too, from a list or from their own research.
+- Have students add to the project as the course goes on,
+  applying each new method to their own data soon after they learn it.
+
+::: {#exm-limited-project}
+
+# Limiting a final project
+
+<!-- no-figure: the example compares two assignment prompts, and there is no quantity to plot -->
+
+> ❌ Analyze any dataset with any method, and write a report.
+
+> ✅ Choose one dataset from the course list.
+> Pose a question about an outcome variable with two values, such as yes and no.
+> Answer it with a [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression),
+> and report the answer in at most four pages.
+
+Under the ✅ prompt, students still ask different questions,
+but one rubric can grade how each report fits, checks, and interprets its model.
+
+:::
+
+::: {.callout-note collapse="true" title="Source"}
+Content adapted from rules 2, 3, 4, 6, 7, and 9 of @timbers2026ten.
+The advice to add to a project as the course goes on is adapted from rule 10 of the paper's [preprint](https://arxiv.org/abs/2602.02874),
+which numbers the rules differently.
+The order of topics and the examples are new.
+:::
