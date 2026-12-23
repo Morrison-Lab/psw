@@ -465,8 +465,13 @@ A **toy example** is an example
 whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough
 that a reader can check every number in it by hand,
 and that is chosen to show how a method works
-rather than for what its answer says about the world
-[adapted from @wikipedia_toy_problem].
+rather than for what its answer says about the world.
+
+::: {.callout-note collapse="true" title="Source"}
+This definition adapts the content of the Wikipedia article on toy problems [@wikipedia_toy_problem],
+reworded for data analysis.
+It does not follow the article's structure.
+:::
 
 :::
 
