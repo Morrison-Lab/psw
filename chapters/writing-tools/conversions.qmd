@@ -1,0 +1,16 @@
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+
+Moving a document between tools can change it.
+Equations, tables, figures, cross-references, citations, and tracked changes are the parts to check.
+LibreOffice's help says that [converted Word files need some manual reformatting](https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_import_export_limitations.html),
+and it lists revision marks, tables, and frames among the parts that cause trouble.
+
+Test the whole route in the first week of writing:
+
+1. Make a one-page draft with an equation, a table, a figure, a cross-reference, a citation, and a tracked change.
+2. Convert the draft to the format that the journal or a coauthor needs.
+3. Open the converted file in the program that the journal or the coauthor uses.
+4. Check each of those parts.
+
+A problem is easier to find on one page than in a finished paper,
+and you still have time to pick another route.

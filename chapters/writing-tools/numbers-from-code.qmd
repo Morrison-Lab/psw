@@ -1,0 +1,35 @@
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+
+A number that you paste into a draft stays the same
+after the data change.
+Enter the number as inline code instead,
+in a tool that runs the code while it builds the document.
+The number then changes with the data.
+The [Statistics and numbers](manuscript-submission.qmd#statistics-and-numbers) section asks for numbers from code in every manuscript.
+
+Quarto runs code in R, Python, Julia, and Observable JavaScript,
+and one source file can produce HTML, PDF, and Word output.
+It also has [templates for some journals](https://quarto.org/docs/journals/).
+If the project stores its output with Quarto's `freeze` or `cache` option,
+Quarto does not notice when only the data change,
+so [force a new run](https://quarto.org/docs/projects/code-execution.html) before you submit.
+
+A Jupyter notebook also keeps code and output together,
+but it saves whatever each cell printed last.
+You can edit a cell without running it again,
+or run the cells out of order.
+The saved output can then disagree with the code in the same cell.
+In a study of notebooks shared on GitHub,
+the authors tried to run 863,878 of them.
+Only 24% finished without an error,
+and 4% gave the same results as the saved ones [@pimentel2019notebooks]. <!-- check-term-links: allow: computed output, not a mathematical result -->
+
+Before you share a notebook or copy a number from it:
+
+1. Restart the kernel, which clears every stored variable.
+2. Run all the cells from top to bottom.
+3. Check that the results still match your text. <!-- check-term-links: allow: computed output, not a mathematical result -->
+
+Quarto can also turn a notebook into a paper.
+By default it [does not run the cells](https://quarto.org/docs/tools/jupyter-lab.html) of an `.ipynb` file,
+so add the `--execute` flag to `quarto render`.

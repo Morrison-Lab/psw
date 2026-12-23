@@ -229,6 +229,19 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
+  and whether the numbers come from code.
+- [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)
+  before you share it or copy a number from it.
+- [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers) before you submit.
+- [Keep one current copy of a draft](writing-tools.qmd#keep-one-copy-that-everyone-edits),
+  and make accepted changes in the source, not in the output.
+- [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)
+  to the format that the journal or a coauthor needs,
+  in the first week of writing.
+- [Keep references in a reference manager](writing-tools.qmd#keep-references-in-a-manager), <!-- check-title-references: allow: the entry states the rule itself -->
+  check each imported entry against its source,
+  and let one person at a time insert citations in a shared document.
 
 # Words
 
