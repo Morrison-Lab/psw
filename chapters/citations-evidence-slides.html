@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 06:54:47 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 07:16:51 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -677,6 +677,7 @@
 <li>software, packages and datasets to their documentation or home page;</li>
 <li>a person named in the text, such as an instructor, an author, or the originator of a method, to their faculty or personal page, or to their <a href="https://www.wikipedia.org/">Wikipedia</a> article when they have no page of their own, on the first mention in each page (Ezra, 2026-12-03);</li>
 <li>a mention of another course, such as a prerequisite in a syllabus, to that course’s page in a course catalog or course explorer (Ezra, 2026-11-12);</li>
+<li>a set of notes, a book, or a website named in the text, such as “the CSCI 481 notes”, to its home page, even when the same sentence links to one of its pages;</li>
 <li>a related section elsewhere in the document, instead of repeating its content;</li>
 <li>a back-reference, such as “as defined above” or “the model from the previous section”, to the content that it points back to.</li>
 </ul>
@@ -694,7 +695,7 @@
 <div id="exm-link-claims-about-earlier-work" class="theorem example">
 <p><span class="theorem-title"><strong>Example 9 (Correcting a claim about a model that no page fits)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about whether a sentence is true of the notes; it has no data or results to plot -->
-<p>An <a href="https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher">exercise in the DATA 571 notes on support vector machines</a> opened with this claim:</p>
+<p>An <a href="https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher">exercise on support vector machines</a> in the <a href="https://morrison-lab.github.io/lds/">DATA 571 notes</a> opened with this claim:</p>
 <blockquote>
 <p>❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. <!-- check-term-links: allow: verbatim quote of the old lds exercise --> A logistic regression on two inputs returned … <!-- check-term-links: allow: verbatim quote of the old lds exercise --></p>
 <p>✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. <!-- check-term-links: allow: quote of the corrected lds exercise --> Suppose a logistic regression fit on two inputs returned … <!-- check-term-links: allow: quote of the corrected lds exercise --></p>
@@ -723,10 +724,21 @@
 </blockquote>
 <p>A student who has not taken a listed course can see what it covers and when it is offered before deciding whether to enroll.</p>
 </div>
+<p><span id="link-named-sites"></span> A link to one page of a site does not show readers where the whole site starts. So link the site’s name to its home page, and link the page’s title to the page. When the two links would touch, put a word between them, because two links side by side look like one.</p>
+<div id="exm-link-named-sites" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Linking the name of a set of notes)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about where links go in a sentence; it has no data or results to plot -->
+<blockquote>
+<p>❌ The CSCI 481 notes explain vanishing gradients in the chapter <a href="https://morrison-lab.github.io/dds/chapters/training-deep-networks.html">Training Deep Networks</a>.</p>
+<p>❌ The <a href="https://morrison-lab.github.io/dds/">CSCI 481 notes</a> <a href="https://morrison-lab.github.io/dds/chapters/training-deep-networks.html">Training Deep Networks</a> chapter explains vanishing gradients.</p>
+<p>✅ The <a href="https://morrison-lab.github.io/dds/">CSCI 481 notes</a> explain vanishing gradients in the chapter <a href="https://morrison-lab.github.io/dds/chapters/training-deep-networks.html">Training Deep Networks</a>.</p>
+</blockquote>
+<p>The first ❌ version names the notes and gives no link to them. In the second, the two links touch, so a reader cannot see that they lead to different places.</p>
+</div>
 <p><span id="list-related-courses-at-your-institution"></span> In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.</p>
 <p><span id="order-reference-lists-by-difficulty"></span> Order each list of resources from the most introductory item to the most advanced (Ezra, 2026-12-19, psw#860). The rule covers every Further reading section. It also covers every other list of books, videos, courses, or similar resources. A reader often stops partway down such a list, so the first item should be the one that most readers can use next. Judge each item’s level by the background it assumes. Neither an item’s fame nor its publication date sets its place. No script can tell which of two books is harder, so writers and reviewers check the order by reading each item.</p>
 <div id="exm-order-reference-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Ordering a Further reading list on additive models)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Ordering a Further reading list on additive models)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is the order of a list of books, which has no data, model or results to plot -->
 <blockquote>
 <p>❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.</p>
@@ -741,7 +753,7 @@
 </ul>
 <p>Leaving the phrase without a link is not a third choice. When you start a new page for the topic, link the phrase to that page in the same change.</p>
 <div id="exm-link-out-of-scope" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Linking a term that no notes site covers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Linking a term that no notes site covers)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.</p>
 <p>✅ Every Ubuntu download mirror publishes a file listing the <a href="https://en.wikipedia.org/wiki/SHA-2">SHA-256 hash</a> of each installer file.</p>
@@ -763,7 +775,7 @@
 <li>Cite an article once where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, not at every use; later uses link to your own definition.</li>
 </ul>
 <div id="exm-link-wikipedia" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
@@ -779,7 +791,7 @@
 <p>When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page, hyperlink the words themselves to that page. The name of a concept that a definition defines is the exception: cite its sources normally, at the end of the defining sentence, as the <a href="../chapters/defining-terms.html#cite-defined-name-entries">Cite the Wiktionary or Wikipedia entries for a defined name</a> rule describes (Ezra, 2026-12-16). Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as [3] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as <code>(see the Wikipedia article)</code> has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in <code>Use the [`Smarket` data](#dat-smarket).</code>, not <code>Use the `Smarket` data (@dat-smarket).</code>, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.</p>
 <p>Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See <code>@sec-x</code> for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Keep the numbered <code>[@key]</code> citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as <code>p. 5</code>. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry.</p>
 <div id="exm-link-the-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Linking a named theorem to its Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Linking a named theorem to its Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.</code></p>
 <p>✅ By the <a href="https://en.wikipedia.org/wiki/Central_limit_theorem">central limit theorem</a>, the <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> is approximately normal.</p>
@@ -787,7 +799,7 @@
 <p>The second version gives the reader the article from the word they were already reading. <!-- no-figure: a citation-style example about prose, with no data, model or results to plot --></p>
 </div>
 <div id="exm-link-not-pointer" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>Bias and variance trade off against each other. See the Wikipedia article for more.</code></p>
 <p>✅ <a href="https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff">Bias and variance trade off against each other</a>.</p>
@@ -796,7 +808,7 @@
 </div>
 <p><span id="link-the-part"></span> When a link credits or supports one part of a long web page, such as a section of a syllabus, link that part’s anchor, not the top of the page (Ezra, 2026-12-15). A link to the top of the page leaves the reader to search for what you used, which is the job a locator does for a printed source. Put the link on the words that name the part, so the anchor and its name stay together. Prefer the page’s own heading id, such as <code>#grading</code>, to a text fragment, such as <code>#:~:text=...</code>. A heading id survives edits to the passage’s wording, while a text fragment that no longer matches drops the reader at the top of the page with no warning. Use a text fragment only when the page gives the passage no id.</p>
 <div id="exm-link-the-part" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Crediting one section of another course’s syllabus)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Crediting one section of another course’s syllabus)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two link targets in prose; it has no data, model or results to plot -->
 <blockquote>
 <p>❌ <code>(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)</code></p>
@@ -819,7 +831,7 @@
 
 <p>Keep a citation short, and let its markup print what it can. An in-text citation, <code>@key</code>, prints the author names, so do not also type them in the sentence around it, and do not add “a figure in” or “the book by” to point to the source. To point to a part of the source, put a locator in brackets after the key, such as <code>@key [Figure 6.7]</code> or <code>@key [p. 18]</code>.</p>
 <div id="exm-citation-names-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].</code></p>
 <p>✅ <code>The figure follows the layout of @james2021islr2 [Figure 6.7].</code></p>
@@ -834,7 +846,7 @@
 
 <p>Place citations immediately after the claim or claims they support. A citation at the end of a sentence reads as support for the whole sentence, so when it supports only one claim in it, put it beside that claim. When one source supports every claim in a sentence, the end of the sentence is right after the claims.</p>
 <div id="exm-place-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Placing a citation after a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Placing a citation after a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
@@ -853,7 +865,7 @@
 
 <p>Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as <code>[@key, p. 5]</code>. The rule to cite a Wikipedia article once, where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, is a case of this one.</p>
 <div id="exm-cite-once" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Citing one source once in a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Citing one source once in a definition)</strong></span> &nbsp;</p>
 <!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026a</a>)</span>.</p>
@@ -871,7 +883,7 @@
 
 <p>When a citation only credits the source of a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, put it at the end of the sentence that it supports, as <code>[@key]</code>. Do not move it to a separate <code>Source: @key.</code> line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.</p>
 <div id="exm-cite-at-sentence-end" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Crediting the source of a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Crediting the source of a definition)</strong></span> &nbsp;</p>
 <!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 <blockquote>
 <p>❌ A <em>theorem</em> is a statement that has been proved. Source: <span class="citation" data-cites="wikipedia_theorem">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026b</a>)</span>.</p>
@@ -945,7 +957,7 @@
 <section class="slide level2">
 
 <p>When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.</p>
-<p>When the credit is only a citation, end the last sentence of the definition or theorem with the citation <code>[@key, locator]</code>, as in <a href="#/exm-cite-at-sentence-end" class="quarto-xref">Example&nbsp;21</a>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
+<p>When the credit is only a citation, end the last sentence of the definition or theorem with the citation <code>[@key, locator]</code>, as in <a href="#/exm-cite-at-sentence-end" class="quarto-xref">Example&nbsp;22</a>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
 <p>Apply the rule to:</p>
 <ul>
 <li>named theorems, inequalities, and algorithms;</li>
@@ -967,7 +979,7 @@
 </ul>
 <p>Never cite an unauthorized copy, and never fill in a title, volume, or page number from memory.</p>
 <div id="exm-cite-original" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Chebyshev’s inequality bounds the probability that …</p>
 <p>✅ Chebyshev’s inequality bounds the probability that … Bienaymé derived the bound <span class="citation" data-cites="bienayme1853">(<a href="#/references" role="doc-biblioref" onclick="">Bienaymé 1853</a>)</span>, and Tchébychef proved a more general form <span class="citation" data-cites="tchebichef1867">(<a href="#/references" role="doc-biblioref" onclick="">Tchébychef 1867</a>)</span>. A modern treatment is in <span class="citation" data-cites="blitzstein2019introduction">Blitzstein and Hwang (<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span>.</p>
@@ -1049,7 +1061,7 @@
 <p>When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or <a href="../chapters/avoid-cliches.html#def-hedge">hedge</a> it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.</p>
 <p>If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.</p>
 <div id="exm-name-the-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Naming the author who uses a word)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (Naming the author who uses a word)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Some authors call the part of the error that no model can remove “irreducible”.</p>
 <p>✅ <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, 18</a>)</span> call the part of the error that no model can remove the “irreducible error”.</p>
@@ -1073,7 +1085,7 @@
 <p>Write the date itself, not a word relative to the time of writing, as <a href="../chapters/word-choice.html#give-a-date-or-a-version-instead-of-a-time-relative-word">Give a date or a version instead of a time-relative word</a> explains.</p>
 <p>A claim that cannot change needs no date. A mathematical identity, a definition, a statement about a named version of a language or package, and the date of a past event stay true. A vendor’s distinction between two of its own features is not in this group: the vendor can merge or rename the features in any release.</p>
 <div id="exm-date-volatile-claims" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Dating a claim about a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 25 (Dating a claim about a package)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The package is not on CRAN, so install it from GitHub.</p>
 <p>✅ The package was not on CRAN as of 2026-03-01, so install it from GitHub.</p>
