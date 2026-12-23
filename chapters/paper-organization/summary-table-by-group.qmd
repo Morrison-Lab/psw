@@ -6,26 +6,27 @@ A table with only the overall column hides the differences that the text goes on
 The overall column describes the whole sample,
 so a reader can compare it with other samples.
 
-Show the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) in each column's heading.
+Show the number of [observations](@sds:def-observation) in each column's heading.
 Give the table its own label and caption,
 even when it sits beside the description of the data,
 so the text can cite it by number.
 
-::: {#exm-summary-table-by-group}
-
-# Summarizing the penguins by species
-
 The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
 
-> ❌ One column: the mean bill depth of the 344 penguins is 17.2 mm.
+> ❌ The mean bill depth of the 344 penguins is 17.2 mm.
 >
-> ✅ A column for each species, and one for all of them:
->
-> | Mean (mm) | Overall (n = 344) | Adelie (n = 152) | Chinstrap (n = 68) | Gentoo (n = 124) |
-> | --- | --- | --- | --- | --- |
-> | Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
-> | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
+> ✅ @tbl-penguins-by-species summarizes the bills of each species, and of all the penguins together.
 
-Only the second version shows that Gentoo penguins have shallower bills than the other two species.
+::: {#tbl-penguins-by-species}
+
+| Mean (mm) | Overall (n = 344) | Adelie (n = 152) | Chinstrap (n = 68) | Gentoo (n = 124) |
+| --- | --- | --- | --- | --- |
+| Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
+| Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
+
+Mean bill length and depth of the Palmer penguins, by species.
+Two of the 344 penguins, one Adelie and one Gentoo, have no bill measurements.
 
 :::
+
+Only the table shows that Gentoo penguins have shallower bills than the other two species.
