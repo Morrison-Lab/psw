@@ -147,6 +147,11 @@ Follow its link for the reasons and the exceptions.
   weaken the claim, or find a source for the stronger one.
 - [Copy exact wording with caution](citations-evidence.qmd#copy-paste-with-caution),
   even from your own earlier work.
+- [Build a paraphrase from your own sentences](citations-evidence.qmd#paraphrase-in-your-own-structure).
+  Swapping synonyms into a source's sentence is still copying, even with a citation.
+- [Know where each passage came from](citations-evidence.qmd#trace-every-passage):
+  your own reasoning, your own data, or a source you can name.
+  Cut a passage that you can neither derive nor trace.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),
   not on a separate `Source:` line.
