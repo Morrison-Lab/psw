@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 02:33:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 08:26:17 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -376,12 +376,13 @@
 <div id="exm-write-a-minimizer" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Writing a least squares solution)</strong></span> &nbsp;</p>
 <!-- no-figure: the example rewrites one condition in prose and notation, and a figure would add nothing -->
+<p>With <a href="https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector">outcome vector</a> <span class="math inline">\(\vy\)</span>, <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix">design matrix</a> <span class="math inline">\(\design\)</span>, coefficient estimate <span class="math inline">\(\evcoef\)</span>, and coefficient vector <span class="math inline">\(\vcoef\)</span>:</p>
 <blockquote>
-<p>❌ <span class="math inline">\(\evcoef\)</span> satisfies <span class="math inline">\(\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2\)</span> for every <span class="math inline">\(\vcoef\)</span>.</p>
-<p>❌ <span class="math inline">\(\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, as if <span class="math inline">\(\mX\)</span> had a unique solution.</p>
-<p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, so <span class="math inline">\(\evcoef\)</span> is a minimizer of the sum of the squares of the entries of <span class="math inline">\(\vy - \mX\vcoef\)</span>.</p>
+<p>❌ <span class="math inline">\(\evcoef\)</span> satisfies <span class="math inline">\(\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}\)</span> for every <span class="math inline">\(\vcoef\)</span>.</p>
+<p>❌ <span class="math inline">\(\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, as if <span class="math inline">\(\design\)</span> had a unique solution.</p>
+<p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, so <span class="math inline">\(\evcoef\)</span> is a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">minimizer</a> of the sum of the squares of the entries of <span class="math inline">\(\vy - \design\vcoef\)</span>.</p>
 </blockquote>
-<p>The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of <span class="math inline">\(\mX\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
+<p>The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of the design matrix <span class="math inline">\(\design\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
 </div>
 <p>Put “<span class="math inline">\(:=\)</span>” or “<span class="math inline">\(=\)</span>” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.</p>
 <p>Keep the inequality in the definition of a minimizer, and in the definition of arg min itself, as in the definition of a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">global minimizer</a>, since arg min is built from that inequality.</p>
@@ -750,10 +751,13 @@
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the rules on names and symbols have nothing a figure would illustrate -->
 <p>A name and its notation must describe the same object. When you name a quantity in words and also show it in symbols, use the symbols that go with that name. A reader who sees the name “dot product” expects to see the notation for a dot product. If the symbols look like a different operation, the reader has to work out whether the name or the symbols is wrong.</p>
+<p>When a <a href="../chapters/defining-terms.html#def-term">term</a>’s name describes a quantity, such as <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least squares</a> or <a href="https://morrison-lab.github.io/sds/estimation.html#def-mse">mean squared error</a>, show that quantity in the definition’s display, even where a different <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression">expression</a> has the same <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">minimizer</a>s or the same value. When that other expression is the useful one, state the equivalence as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> after the definition.</p>
 <p>Keep the pairing the same everywhere the quantity appears. Notes, assignments, solutions and slides in one course should use one name and one notation for each quantity. When two fields call one idea by different names, choose one name, list the other names where you define the idea, and use only the chosen name afterward (see <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Name the synonyms</a>).</p>
 <div id="exm-name-matches-notation" class="theorem example">
 <p><span class="theorem-title"><strong>Example 19 (Matching a name to its notation)</strong></span> &nbsp;</p>
+<!-- no-figure: the example rewrites names and symbols, and a figure would add nothing -->
 <blockquote>
 <p>❌ Compute the dot product <span class="math inline">\(\tilde{a}' \tilde{b}\)</span>.</p>
 <p>✅ Compute the dot product <span class="math inline">\(\tilde{a} \cdot \tilde{b}\)</span>.</p>
@@ -765,6 +769,12 @@
 <p>✅ Consider the mean function <span class="math inline">\(\mu(x) = \beta_0 + \beta_x x\)</span>. <!-- check-term-links: allow --></p>
 </blockquote>
 <p>The ❌ version names the same quantity as the rest of the course with a different word and different symbols. A student then has to learn that <span class="math inline">\(h\)</span>, <span class="math inline">\(w\)</span> and <span class="math inline">\(b\)</span> are <span class="math inline">\(\mu\)</span>, <span class="math inline">\(\beta_x\)</span> and <span class="math inline">\(\beta_0\)</span>.</p>
+<p>In a definition of the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least squares</a> solution, with <a href="https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector">outcome vector</a> <span class="math inline">\(\vy\)</span>, <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix">design matrix</a> <span class="math inline">\(\design\)</span>, coefficient estimate <span class="math inline">\(\evcoef\)</span>, and coefficient vector <span class="math inline">\(\vcoef\)</span>:</p>
+<blockquote>
+<p>❌ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}\)</span>.</p>
+<p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, where <span class="math inline">\(\normsq{\vy - \design\vcoef}\)</span> is the sum of the squares of the entries of <span class="math inline">\(\vy - \design\vcoef\)</span>.</p>
+</blockquote>
+<p>The ❌ version has the same <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">minimizer</a>s, but its formula has no square, so the reader cannot see where the name comes from.</p>
 </div>
 <p>Before you release a document that reuses a quantity from another one, search both for its name and its symbols, and make them agree.</p>
 <h3 data-number="2.5" id="give-each-quantity-its-own-symbol"><span class="header-section-number">2.5</span> Give each quantity its own symbol</h3>
@@ -777,7 +787,7 @@
 <blockquote>
 <p>❌ Let <span class="math inline">\(\varepsilon\)</span> be the noise in the outcome, and let <span class="math inline">\(\varepsilon_i\)</span> be the error of the prediction for observation <span class="math inline">\(i\)</span>. <!-- check-term-links: allow: counter-example wording --></p>
 </blockquote>
-<p>The noise is a property of the <a href="../chapters/defining-terms.html#def-population">population</a>, while a <a href="https://morrison-lab.github.io/sds/prediction.html#def-prediction">prediction</a> error depends on the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted model</a>, but the ❌ version writes both with the same letter. The lab’s macros name the two quantities separately, as <code>\noise</code> and <code>\prederr</code>, so one edit to the definition of <code>\prederr</code> gives every error on every page its own glyph (macros#465 makes that edit).</p>
+<p>The noise is a property of the <a href="../chapters/defining-terms.html#def-population">population</a>, while a <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value">prediction</a> error depends on the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted model</a>, but the ❌ version writes both with the same letter. The lab’s macros name the two quantities separately, as <code>\noise</code> and <code>\prederr</code>, so one edit to the definition of <code>\prederr</code> gives every error on every page its own glyph (macros#465 makes that edit).</p>
 </div>
 <h3 data-number="2.6" id="label-every-inline-symbol"><span class="header-section-number">2.6</span> Label every inline symbol</h3>
 </section>
@@ -796,12 +806,12 @@
 </section>
 <section class="slide level2">
 
-<p>Write a quantity’s argument as the object that the quantity is computed from. A property of a <a href="https://morrison-lab.github.io/sds/prediction.html#def-prediction">prediction</a>, an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a>, or a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-random-variable">random variable</a> takes that object as its argument, even when the object itself depends on a simpler index, such as an input value. The argument then tells the reader what the quantity measures, and the same notation works for any other object of the same kind. The shared macros already follow this rule for an estimator: <span class="math inline">\(\Bias{\hparam}\)</span> denotes its <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a>, and <span class="math inline">\(\Var{\hparam}\)</span> denotes its <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a>. The notation names the estimator, not the sample size, although both quantities can change with the sample size.</p>
+<p>Write a quantity’s argument as the object that the quantity is computed from. A property of a <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value">prediction</a>, an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a>, or a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-random-variable">random variable</a> takes that object as its argument, even when the object itself depends on a simpler index, such as an input value. The argument then tells the reader what the quantity measures, and the same notation works for any other object of the same kind. The shared macros already follow this rule for an estimator: <span class="math inline">\(\Bias{\hparam}\)</span> denotes its <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a>, and <span class="math inline">\(\Var{\hparam}\)</span> denotes its <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a>. The notation names the estimator, not the sample size, although both quantities can change with the sample size.</p>
 <div id="exm-argument-shows-dependence" class="theorem example">
 <p><span class="theorem-title"><strong>Example 22 (Writing the expected squared error of a prediction)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The expected squared error at the input value <span class="math inline">\(\predvar\)</span> is <span class="math inline">\(\ESE{\predvar}\)</span>.</p>
-<p>✅ The expected squared error of the <a href="https://morrison-lab.github.io/sds/prediction.html#def-prediction">prediction</a> <span class="math inline">\(\predvalf{\predvar}\)</span> at the input value <span class="math inline">\(\predvar\)</span> is <span class="math inline">\(\ESE{\predvalf{\predvar}}\)</span>.</p>
+<p>✅ The expected squared error of the <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value">prediction</a> <span class="math inline">\(\predvalf{\predvar}\)</span> at the input value <span class="math inline">\(\predvar\)</span> is <span class="math inline">\(\ESE{\predvalf{\predvar}}\)</span>.</p>
 </blockquote>
 <p>The expected squared error averages the squared difference between a new outcome at the input value <span class="math inline">\(\predvar\)</span> and the prediction <span class="math inline">\(\predvalf{\predvar}\)</span>. It depends on the prediction, and on the input value through the distribution of the new outcome there. The ❌ notation names only the input value, so it has no way to write the expected squared error of another prediction at the same input value. The ✅ argument <span class="math inline">\(\predvalf{\predvar}\)</span> names both the prediction and the input value, so the same symbol gives the expected squared error of the <a href="../chapters/defining-terms.html#def-population">population</a> mean at <span class="math inline">\(\predvar\)</span> as <span class="math inline">\(\ESE{\truemeanf{\predvar}}\)</span>. As of 2026-12-01, the <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise">bias-variance decomposition theorem</a> in the machine learning notes writes the ❌ form, while the decomposition’s own split of <span class="math inline">\(\ESE{\predvar}\)</span> already writes the expected squared estimation error with the prediction as its argument, <span class="math inline">\(\ESEE{\predval}\)</span>.</p>
 </div>
@@ -822,7 +832,7 @@
 </ul>
 <p>A comparison of single attributes can hide a gap between cells. The error rate of a classifier on all women is a weighted average of its error rates on the cells of women, with each cell weighted by its share of the women, so a high error rate in one cell is averaged with lower rates in the other cells. <span class="citation" data-cites="buolamwini2018gender">Buolamwini and Gebru (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span> audited three commercial gender classifiers on faces grouped by skin type and gender. Error rates reached 34.7% for darker-skinned women, and were at most 0.8% for lighter-skinned men.</p>
 <div id="exm-group-as-cell" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Defining the group variable in a fairness criterion)</strong></span> On 2026-12-03, the definition of <a href="https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity">demographic parity</a> in the DATA 571 notes opened with the ❌ line.</p>
+<p><span class="theorem-title"><strong>Example 23 (Defining the group variable in a fairness criterion)</strong></span> On 2026-12-03, the definition of <a href="https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity">demographic parity</a> in the DATA 571 notes opened with the ❌ line.</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(A\)</span> be the group of a randomly chosen individual, such as the individual’s race.</p>
 <p>✅ Let <span class="math inline">\(A\)</span> be the cell of a randomly chosen individual in the cross-classification of race by sex, where the race of an individual who marks several races is the set of races that they mark.</p>
@@ -833,10 +843,10 @@
 </section>
 <section class="slide level2">
 
-<p>A classification problem can have categories in two places: the categories of a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a>, such as the group attribute <span class="math inline">\(A\)</span> of a fairness criterion, and the categories of the outcome <span class="math inline">\(\Outvar\)</span> or of the <a href="https://morrison-lab.github.io/sds/prediction.html#def-prediction">prediction</a> <span class="math inline">\(\est{\Outvar}\)</span>. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a <em>group</em>, and a category of the outcome or the prediction a <a href="https://morrison-lab.github.io/sds/classification.html#def-class"><em>class</em></a>. A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.</p>
+<p>A classification problem can have categories in two places: the categories of a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariate</a>, such as the group attribute <span class="math inline">\(A\)</span> of a fairness criterion, and the categories of the outcome <span class="math inline">\(\Outvar\)</span> or of the <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value">prediction</a> <span class="math inline">\(\est{\Outvar}\)</span>. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a <em>group</em>, and a category of the outcome or the prediction a <a href="https://morrison-lab.github.io/sds/classification.html#def-class"><em>class</em></a>. A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.</p>
 <p>One attribute can supply both. In the audit of gender classifiers by <span class="citation" data-cites="buolamwini2018gender">Buolamwini and Gebru (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span>, gender is the outcome that each classifier predicts, and gender is also half of each skin-type-by-gender group. Then name the variable as well as the word, as in “the group of women” for a value of <span class="math inline">\(A\)</span> and “the predicted class <em>female</em>” for a value of <span class="math inline">\(\est{\Outvar}\)</span>.</p>
 <div id="exm-groups-and-classes" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Naming the categories in demographic parity)</strong></span> A classifier satisfies <a href="https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity">demographic parity</a> when the probability that it predicts <span class="math inline">\(\est{\Outvar} = 1\)</span> is the same for every value of <span class="math inline">\(A\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 24 (Naming the categories in demographic parity)</strong></span> A classifier satisfies <a href="https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity">demographic parity</a> when the probability that it predicts <span class="math inline">\(\est{\Outvar} = 1\)</span> is the same for every value of <span class="math inline">\(A\)</span>.</p>
 <blockquote>
 <p>❌ The classifier predicts category <span class="math inline">\(1\)</span> for the same fraction of every category.</p>
 <p>✅ The classifier predicts class <span class="math inline">\(1\)</span> for the same fraction of every group, where a group is a value of <span class="math inline">\(A\)</span> and a class is a value of <span class="math inline">\(\est{\Outvar}\)</span>.</p>
@@ -1174,9 +1184,9 @@
 </blockquote>
 <p>In the ✅ version, the coefficient <span class="math inline">\(\coef{A}\)</span> multiplies the gestational age <span class="math inline">\(a\)</span>, so a reader sees at once that <span class="math inline">\(\coef{A}\)</span> is the difference in mean birthweight per week of gestational age, holding sex fixed.</p>
 </div>
-<p>The same letters label the fitted coefficients and the coefficient of an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction">interaction term</a>. Write the estimate of <span class="math inline">\(\coef{a}\)</span> as <code>\hcoef{a}</code>, which prints <span class="math inline">\(\hcoef{a}\)</span>, not as <span class="math inline">\(\hcoef{1}\)</span>. Subscript the coefficient of a product of covariates with the letters of its factors, as <span class="math inline">\(\coef{wa}\)</span> for the product <span class="math inline">\(w a\)</span>.</p>
+<p>The same letters label the fitted coefficients and the coefficient of an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction">interaction term</a>. Write the estimate of <span class="math inline">\(\coef{a}\)</span> as <code>\hcoef{a}</code>, which prints <span class="math inline">\(\hcoef{a}\)</span>, not as <span class="math inline">\(\hcoef{1}\)</span>. Subscript the coefficient of a product of covariates with the letters of its factors, as <span class="math inline">\(\coef{wa}\)</span> for the product <span class="math inline">\(w a\)</span>.</p>
 <div id="exm-covariate-symbols-interaction" class="theorem example">
-<p><span class="theorem-title"><strong>Example 43 (Coefficients of an interaction model named by their covariates)</strong></span> Consider the <code>Auto</code> data of <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, sec. 2.3.4</a>)</span>: the fuel economy, the weight, and the region of origin of a set of cars. Let <span class="math inline">\(w\)</span> be a car’s weight, and let <span class="math inline">\(a\)</span> indicate a car built in America. A model with an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction">interaction term</a> gives American cars their own slope in weight.</p>
+<p><span class="theorem-title"><strong>Example 43 (Coefficients of an interaction model named by their covariates)</strong></span> Consider the <code>Auto</code> data of <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, sec. 2.3.4</a>)</span>: the fuel economy, the weight, and the region of origin of a set of cars. Let <span class="math inline">\(w\)</span> be a car’s weight, and let <span class="math inline">\(a\)</span> indicate a car built in America. A model with an <a href="https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction">interaction term</a> gives American cars their own slope in weight.</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a\)</span>.</p>
 <p>✅ <span class="math inline">\(\predvalf{w, a} = \hintcoef + \hcoef{w} w + \hcoef{a} a + \hcoef{wa} \, w a\)</span>.</p>
@@ -1349,7 +1359,7 @@ f(x) - f(2)
 <ul>
 <li>the definitions,</li>
 <li>the given data,</li>
-<li>the given <a href="https://morrison-lab.github.io/mds/functions.html#def-function">function</a>, and</li>
+<li>the given <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, and</li>
 <li>the quantities computed from them, such as a gradient.</li>
 </ul>
 <p>A conclusion is a statement that the framing implies.</p>
@@ -1376,7 +1386,7 @@ f(x) - f(2)
 <li>a gradient,</li>
 <li>a Hessian,</li>
 <li>a derivative, and</li>
-<li>a mean <a href="https://morrison-lab.github.io/mds/functions.html#def-function">function</a>.</li>
+<li>a mean <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>.</li>
 </ul>
 <div id="exm-symbol-on-the-left" class="theorem example">
 <p><span class="theorem-title"><strong>Example 53 (Writing the gradient with its symbol)</strong></span> &nbsp;</p>

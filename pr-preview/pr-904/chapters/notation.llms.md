@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 02:33:07 (PST)
+Last modified: 2026-12-23 08:26:17 (PST)
 
 > **NOTE:**
 >
@@ -98,13 +98,15 @@ The arg min form helps the reader in two ways:
 >
 > **Example 4 (Writing a least squares solution)**  
 >
-> > ❌ $\evcoef$ satisfies $\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
-> >
-> > ❌ $\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
-> >
-> > ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> With [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
 >
-> The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of $\mX$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
+> > ❌ $\evcoef$ satisfies $\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}$ for every $\vcoef$.
+> >
+> > ❌ $\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, as if $\design$ had a unique solution.
+> >
+> > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, so $\evcoef$ is a [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of the sum of the squares of the entries of $\vy - \design\vcoef$.
+>
+> The first ❌ version repeats the objective function on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of the design matrix $\design$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
 
 Put “$:=$” or “$=$” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.
 
@@ -504,6 +506,8 @@ Say where the randomness comes from. Do not call a dataset or a training set “
 
 A name and its notation must describe the same object. When you name a quantity in words and also show it in symbols, use the symbols that go with that name. A reader who sees the name “dot product” expects to see the notation for a dot product. If the symbols look like a different operation, the reader has to work out whether the name or the symbols is wrong.
 
+When a [term](../chapters/defining-terms.llms.md#def-term)’s name describes a quantity, such as [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) or [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse), show that quantity in the definition’s display, even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s or the same value. When that other expression is the useful one, state the equivalence as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) after the definition.
+
 Keep the pairing the same everywhere the quantity appears. Notes, assignments, solutions and slides in one course should use one name and one notation for each quantity. When two fields call one idea by different names, choose one name, list the other names where you define the idea, and use only the chosen name afterward (see [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms)).
 
 > **NOTE:**
@@ -523,6 +527,14 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 > > ✅ Consider the mean function $\mu(x) = \beta_0 + \beta_x x$.
 >
 > The ❌ version names the same quantity as the rest of the course with a different word and different symbols. A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\beta_0$.
+>
+> In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution, with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
+>
+> > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}$.
+> >
+> > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, where $\normsq{\vy - \design\vcoef}$ is the sum of the squares of the entries of $\vy - \design\vcoef$.
+>
+> The ❌ version has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s, but its formula has no square, so the reader cannot see where the name comes from.
 
 Before you release a document that reuses a quantity from another one, search both for its name and its symbols, and make them agree.
 
@@ -536,7 +548,7 @@ Write two different quantities with two different symbols, in every document tha
 >
 > > ❌ Let $\varepsilon$ be the noise in the outcome, and let $\varepsilon_i$ be the error of the prediction for observation $i$.
 >
-> The noise is a property of the [population](../chapters/defining-terms.llms.md#def-population), while a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model), but the ❌ version writes both with the same letter. The lab’s macros name the two quantities separately, as `\noise` and `\prederr`, so one edit to the definition of `\prederr` gives every error on every page its own glyph (macros#465 makes that edit).
+> The noise is a property of the [population](../chapters/defining-terms.llms.md#def-population), while a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) error depends on the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model), but the ❌ version writes both with the same letter. The lab’s macros name the two quantities separately, as `\noise` and `\prederr`, so one edit to the definition of `\prederr` gives every error on every page its own glyph (macros#465 makes that edit).
 
 ## 2.6 Label every inline symbol
 
@@ -554,7 +566,7 @@ In prose, write a text label next to every inline math symbol. The label tells t
 
 ## 2.7 Writing a quantity’s argument as what it depends on
 
-Write a quantity’s argument as the object that the quantity is computed from. A property of a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction), an [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator), or a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) takes that object as its argument, even when the object itself depends on a simpler index, such as an input value. The argument then tells the reader what the quantity measures, and the same notation works for any other object of the same kind. The shared macros already follow this rule for an estimator: $\Bias{\hparam}$ denotes its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), and $\Var{\hparam}$ denotes its [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance). The notation names the estimator, not the sample size, although both quantities can change with the sample size.
+Write a quantity’s argument as the object that the quantity is computed from. A property of a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value), an [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator), or a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) takes that object as its argument, even when the object itself depends on a simpler index, such as an input value. The argument then tells the reader what the quantity measures, and the same notation works for any other object of the same kind. The shared macros already follow this rule for an estimator: $\Bias{\hparam}$ denotes its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), and $\Var{\hparam}$ denotes its [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance). The notation names the estimator, not the sample size, although both quantities can change with the sample size.
 
 > **NOTE:**
 >
@@ -562,7 +574,7 @@ Write a quantity’s argument as the object that the quantity is computed from. 
 >
 > > ❌ The expected squared error at the input value $\predvar$ is $\ESE{\predvar}$.
 > >
-> > ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
+> > ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
 >
 > The expected squared error averages the squared difference between a new outcome at the input value $\predvar$ and the prediction $\predvalf{\predvar}$. It depends on the prediction, and on the input value through the distribution of the new outcome there. The ❌ notation names only the input value, so it has no way to write the expected squared error of another prediction at the same input value. The ✅ argument $\predvalf{\predvar}$ names both the prediction and the input value, so the same symbol gives the expected squared error of the [population](../chapters/defining-terms.llms.md#def-population) mean at $\predvar$ as $\ESE{\truemeanf{\predvar}}$. As of 2026-12-01, the [bias-variance decomposition theorem](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise) in the machine learning notes writes the ❌ form, while the decomposition’s own split of $\ESE{\predvar}$ already writes the expected squared estimation error with the prediction as its argument, $\ESEE{\predval}$.
 
@@ -579,7 +591,7 @@ A comparison of single attributes can hide a gap between cells. The error rate o
 
 > **NOTE:**
 >
-> **Example 23 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
+> **Example 23 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
 >
 > > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual’s race.
 > >
@@ -589,13 +601,13 @@ A comparison of single attributes can hide a gap between cells. The error rate o
 
 ## 3.2 Naming covariate groups and outcome classes
 
-A classification problem can have categories in two places: the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate), such as the group attribute $A$ of a fairness criterion, and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\est{\Outvar}$. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a *group*, and a category of the outcome or the prediction a [*class*](https://morrison-lab.github.io/sds/classification.html#def-class). A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.
+A classification problem can have categories in two places: the categories of a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate), such as the group attribute $A$ of a fairness criterion, and the categories of the outcome $\Outvar$ or of the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\est{\Outvar}$. Name them with different words, and say which word goes with which variable where both first appear. Call a category of the covariate a *group*, and a category of the outcome or the prediction a [*class*](https://morrison-lab.github.io/sds/classification.html#def-class). A sentence that calls both “categories” or both “groups” makes the reader work out which variable each one belongs to.
 
 One attribute can supply both. In the audit of gender classifiers by Buolamwini and Gebru ([2018](#ref-buolamwini2018gender)), gender is the outcome that each classifier predicts, and gender is also half of each skin-type-by-gender group. Then name the variable as well as the word, as in “the group of women” for a value of $A$ and “the predicted class *female*” for a value of $\est{\Outvar}$.
 
 > **NOTE:**
 >
-> **Example 24 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
+> **Example 24 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
 >
 > > ❌ The classifier predicts category $1$ for the same fraction of every category.
 > >
@@ -972,11 +984,11 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 >
 > In the ✅ version, the coefficient $\coef{A}$ multiplies the gestational age $a$, so a reader sees at once that $\coef{A}$ is the difference in mean birthweight per week of gestational age, holding sex fixed.
 
-The same letters label the fitted coefficients and the coefficient of an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction). Write the estimate of $\coef{a}$ as `\hcoef{a}`, which prints $\hcoef{a}$, not as $\hcoef{1}$. Subscript the coefficient of a product of covariates with the letters of its factors, as $\coef{wa}$ for the product $w a$.
+The same letters label the fitted coefficients and the coefficient of an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction). Write the estimate of $\coef{a}$ as `\hcoef{a}`, which prints $\hcoef{a}$, not as $\hcoef{1}$. Subscript the coefficient of a product of covariates with the letters of its factors, as $\coef{wa}$ for the product $w a$.
 
 > **NOTE:**
 >
-> **Example 43 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
+> **Example 43 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction) gives American cars their own slope in weight.
 >
 > > ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
 > >
@@ -1156,7 +1168,7 @@ Put the framing in one paragraph and the conclusions drawn from it in the next. 
 
 - the definitions,
 - the given data,
-- the given [function](https://morrison-lab.github.io/mds/functions.html#def-function), and
+- the given [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and
 - the quantities computed from them, such as a gradient.
 
 A conclusion is a statement that the framing implies.
@@ -1186,7 +1198,7 @@ The rule holds for any quantity that later steps use:
 - a gradient,
 - a Hessian,
 - a derivative, and
-- a mean [function](https://morrison-lab.github.io/mds/functions.html#def-function).
+- a mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 > **NOTE:**
 >
