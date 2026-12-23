@@ -268,6 +268,15 @@ and those keep working in every output format:
 - Each panel keeps its own interactive widget in HTML and its own static version in PDF and Word,
   so a static fallback can be drawn panel by panel.
 
+In PDF output, a subfigure inside a parent figure div must be a single plot.
+A chunk that draws several plots with a `fig-subcap` list is a figure of its own,
+and LaTeX stops with `Package caption Error: figure inside subfigure`
+when that figure sits inside a parent div.
+When one subfigure needs several panels,
+draw them as one image in code
+(`withr::with_par(list(mfrow = c(1, 2)), ...)` in base R, or patchwork),
+or drop the parent div and make the whole figure one chunk with a `fig-subcap` list.
+
 Combine the panels in code instead when they share something that Quarto layout cannot give them:
 
 - **A shared axis**: the panels must line up on one scale, such as one y-axis across panels,

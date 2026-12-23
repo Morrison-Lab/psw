@@ -347,6 +347,8 @@ Follow its link for the reasons and the exceptions.
 - [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
   and in the 3D plot draw the plane at the level,
   so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
+- [Make each subfigure in a parent figure div one plot](slides-posters-figures.qmd#sec-combine-panels),
+  since a chunk with a `fig-subcap` list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure -->
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
