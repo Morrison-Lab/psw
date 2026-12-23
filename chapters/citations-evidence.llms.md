@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 08:57:06 (PST)
+Last modified: 2026-12-23 09:04:07 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -301,6 +301,8 @@ Some sources typically lack the rigor needed for scientific writing:
 
 Copying exact wording — whether from another writer or from your own earlier work, and even with a citation — can cause problems: plagiarism, if the wording is not clearly marked as a quotation, and a shift in voice that makes the text harder to read.
 
+## 7.1 Decide whether to copy
+
 A few rules of thumb:
 
 - **Do not copy-paste prose from anyone who is not a coauthor** of the document you are currently writing. If you must reproduce someone else’s exact words, mark them as a direct quotation and cite the source.
@@ -308,6 +310,62 @@ A few rules of thumb:
 - **Do not recycle your own published text without thought.** Reusing passages from your earlier papers (self-plagiarism) can violate journal policies; cite the earlier work instead of repeating it.
 
 A related case is repetition *within* your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.
+
+## 7.2 Paraphrase in your own sentence structure
+
+Rewording a source sentence by sentence is still copying. A sentence that keeps the source’s structure and trades its words for synonyms is the source’s sentence, not yours. A citation does not make the copy acceptable: the citation credits the idea, and readers still take the wording to be your own. Copying of this kind can go unrecognized. In a study of 262 students, tested before a class activity on plagiarism, only about one in five recognized a reworded copy with a correct citation as plagiarism ([Zwick et al. 2019](#ref-zwick2019), Evidence of student learning).
+
+To paraphrase a source:
+
+1.  Read the passage until you can explain it without looking at it.
+2.  Close the source.
+3.  Explain the idea from your notes, the mathematics, or the data, in sentences that you build yourself.
+4.  Reopen the source. Check that your version keeps the meaning and does not repeat the wording.
+5.  Cite the source, with a locator such as a section or page number.
+
+Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term)s. A near-synonym for a technical term can change the claim. When the source’s exact words matter, [quote them](#quote-the-original) instead. Quote only the words that matter, and explain the rest yourself. When a passage follows the source’s order of ideas for more than a sentence, say so in a [source note](#adapting-another-courses-material), whether the source is a paper, a book, or another course.
+
+> **NOTE:**
+>
+> **Example 8 (Paraphrasing a sentence about plagiarism)**  
+>
+> Suppose that two writers need the claim in this quotation:
+>
+> > Unintentional plagiarism frequently occurs in undergraduate writing assignments because students are unaware of the complexity of correct paraphrasing and citation rules. ([Zwick et al. 2019](#ref-zwick2019), Abstract)
+>
+> Each writer restates the sentence and cites the abstract (this example leaves out the repeated citations):
+>
+> > ❌ Accidental plagiarism often happens in college writing assignments because students do not know how complicated proper paraphrasing and citation rules are.
+> >
+> > ✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet, so their coursework often contains plagiarism that they did not intend.
+>
+> The ❌ version replaces words one at a time and keeps the order of every phrase in the source. The ✅ version makes the same claim in a sentence of its own, starting from the students instead of the plagiarism.
+
+## 7.3 Trace every passage to its origin
+
+For every passage in your draft, be able to say where it came from: your own reasoning, your own data, a source that you can name, or [common knowledge](#common-knowledge) in your field. A passage that you can neither derive nor trace is a warning sign. The passage may be another author’s sentence that you copied into old notes without a citation.
+
+Text from an AI writing assistant may also contain another author’s sentences. A language model can memorize parts of the text that it was trained on: by querying one model, GPT-2, in a deliberate attack, researchers extracted hundreds of verbatim text sequences from its training data ([Carlini et al. 2021](#ref-carlini2021), Abstract). If a model returns a memorized sentence to you, the sentence itself does not show that it is a copy.
+
+When you cannot trace a passage, do one of these:
+
+- find the source, read it, and rewrite the passage from it with a citation;
+- derive the claim yourself, and show the [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) or the data;
+- cut the passage.
+
+> **NOTE:**
+>
+> **Example 9 (Replacing a claim that nobody can trace)**  
+>
+> A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
+>
+> > ❌ A sample size of 30 is large enough for the usual [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) for a mean.
+>
+> The authors cannot find where the sentence came from, so they test the claim with a simulation:
+>
+> > ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential), chosen because it is strongly skewed, like our waiting times. The 95% t interval for the mean contained the true mean in 93% of the samples (simulation standard error 0.3 percentage points), so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage. The code and its random seed are in Supplement S1.
+>
+> The ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.
 
 # 8 Link liberally
 
@@ -328,7 +386,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 8 (Linking a reference back to earlier content)**  
+> **Example 10 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -342,7 +400,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 9 (Correcting a claim about a model that no page fits)**  
+> **Example 11 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -360,7 +418,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 10 (Adding links a reader would use)**  
+> **Example 12 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -370,7 +428,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 11 (Linking a prerequisite course)**  
+> **Example 13 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -382,7 +440,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 12 (Linking the name of a set of notes)**  
+> **Example 14 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -398,7 +456,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 13 (Ordering a Further reading list on additive models)**  
+> **Example 15 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -415,7 +473,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 14 (Linking a term that no notes site covers)**  
+> **Example 16 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -436,7 +494,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 15 (Citing a definition’s Wikipedia article)**  
+> **Example 17 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -452,7 +510,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 16 (Linking a named theorem to its Wikipedia article)**  
+> **Example 18 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -462,7 +520,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 17 (Linking the claim instead of pointing to it)**  
+> **Example 19 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -474,7 +532,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 18 (Crediting one section of another course’s syllabus)**  
+> **Example 20 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -492,7 +550,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 19 (Citing the figure that a layout follows)**  
+> **Example 21 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -506,7 +564,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 20 (Placing a citation after a definition)**  
+> **Example 22 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -522,7 +580,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 21 (Citing one source once in a definition)**  
+> **Example 23 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -536,7 +594,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 22 (Crediting the source of a definition)**  
+> **Example 24 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -594,7 +652,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 22](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 24](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -620,7 +678,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 23 (Crediting Chebyshev’s inequality)**  
+> **Example 25 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -722,7 +780,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 24 (Naming the author who uses a word)**  
+> **Example 26 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -747,7 +805,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 25 (Dating a claim about a package)**  
+> **Example 27 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -810,6 +868,8 @@ Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découver
 
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
 
+Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. “Extracting Training Data from Large Language Models.” *30th USENIX Security Symposium (USENIX Security 21)*, 2633–50. <https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting>.
+
 Hawkins, Douglas M. 2004. “The Problem of Overfitting.” *Journal of Chemical Information and Computer Sciences* 44 (1): 1–12. <https://doi.org/10.1021/ci0342472>.
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
@@ -837,3 +897,5 @@ Wiktionary contributors. 2026c. *Fallacy — Wiktionary, the Free Dictionary*. <
 Wiktionary contributors. 2026d. *False Dichotomy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/false_dichotomy>.
 
 Wiktionary contributors. 2026e. *Non Sequitur — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/non_sequitur>.
+
+Zwick, Melissa, Melanie L. Springer, Julia K. Guerrero, Daniella DiVentura, and Karen P. York. 2019. “An Activity to Promote Recognition of Unintentional Plagiarism in Scientific Writing in Undergraduate Biology Courses.” *Journal of Microbiology & Biology Education* 20 (2): 70. <https://doi.org/10.1128/jmbe.v20i2.1751>.

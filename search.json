@@ -827,11 +827,47 @@
     ]
   },
   {
+    "objectID": "chapters/citations-evidence.html#decide-whether-to-copy",
+    "href": "chapters/citations-evidence.html#decide-whether-to-copy",
+    "title": "Citations and evidence",
+    "section": "7.1 Decide whether to copy",
+    "text": "7.1 Decide whether to copy\nA few rules of thumb:\n\nDo not copy-paste prose from anyone who is not a coauthor of the document you are currently writing. If you must reproduce someone else’s exact words, mark them as a direct quotation and cite the source.\nPrefer paraphrasing over quoting. Restating an idea in your own words, with a citation, usually reads better than a block quotation, and it shows that you understand the idea.\nDo not recycle your own published text without thought. Reusing passages from your earlier papers (self-plagiarism) can violate journal policies; cite the earlier work instead of repeating it.\n\nA related case is repetition within your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.",
+    "crumbs": [
+      "Home",
+      "Terms, notation, and evidence",
+      "Citations and evidence"
+    ]
+  },
+  {
+    "objectID": "chapters/citations-evidence.html#paraphrase-in-your-own-structure",
+    "href": "chapters/citations-evidence.html#paraphrase-in-your-own-structure",
+    "title": "Citations and evidence",
+    "section": "7.2 Paraphrase in your own sentence structure",
+    "text": "7.2 Paraphrase in your own sentence structure\n\nRewording a source sentence by sentence is still copying. A sentence that keeps the source’s structure and trades its words for synonyms is the source’s sentence, not yours. A citation does not make the copy acceptable: the citation credits the idea, and readers still take the wording to be your own. Copying of this kind can go unrecognized. In a study of 262 students, tested before a class activity on plagiarism, only about one in five recognized a reworded copy with a correct citation as plagiarism (Zwick et al. 2019, Evidence of student learning).\nTo paraphrase a source:\n\nRead the passage until you can explain it without looking at it.\nClose the source.\nExplain the idea from your notes, the mathematics, or the data, in sentences that you build yourself.\nReopen the source. Check that your version keeps the meaning and does not repeat the wording.\nCite the source, with a locator such as a section or page number.\n\nKeep the source’s technical terms. A near-synonym for a technical term can change the claim. When the source’s exact words matter, quote them instead. Quote only the words that matter, and explain the rest yourself. When a passage follows the source’s order of ideas for more than a sentence, say so in a source note, whether the source is a paper, a book, or another course.\n\n\n\n\n\n\n\nExample 8 (Paraphrasing a sentence about plagiarism)  \n\nSuppose that two writers need the claim in this quotation:\n\nUnintentional plagiarism frequently occurs in undergraduate writing assignments because students are unaware of the complexity of correct paraphrasing and citation rules. (Zwick et al. 2019, Abstract)\n\nEach writer restates the sentence and cites the abstract (this example leaves out the repeated citations):\n\n❌ Accidental plagiarism often happens in college writing assignments because students do not know how complicated proper paraphrasing and citation rules are.\n✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet, so their coursework often contains plagiarism that they did not intend.\n\nThe ❌ version replaces words one at a time and keeps the order of every phrase in the source. The ✅ version makes the same claim in a sentence of its own, starting from the students instead of the plagiarism.",
+    "crumbs": [
+      "Home",
+      "Terms, notation, and evidence",
+      "Citations and evidence"
+    ]
+  },
+  {
+    "objectID": "chapters/citations-evidence.html#trace-every-passage",
+    "href": "chapters/citations-evidence.html#trace-every-passage",
+    "title": "Citations and evidence",
+    "section": "7.3 Trace every passage to its origin",
+    "text": "7.3 Trace every passage to its origin\n\nFor every passage in your draft, be able to say where it came from: your own reasoning, your own data, a source that you can name, or common knowledge in your field. A passage that you can neither derive nor trace is a warning sign. The passage may be another author’s sentence that you copied into old notes without a citation.\nText from an AI writing assistant may also contain another author’s sentences. A language model can memorize parts of the text that it was trained on: by querying one model, GPT-2, in a deliberate attack, researchers extracted hundreds of verbatim text sequences from its training data (Carlini et al. 2021, Abstract). If a model returns a memorized sentence to you, the sentence itself does not show that it is a copy.\nWhen you cannot trace a passage, do one of these:\n\nfind the source, read it, and rewrite the passage from it with a citation;\nderive the claim yourself, and show the derivation or the data;\ncut the passage.\n\n\n\n\n\n\n\n\nExample 9 (Replacing a claim that nobody can trace)  \n\nA draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:\n\n❌ A sample size of 30 is large enough for the usual confidence interval for a mean.\n\nThe authors cannot find where the sentence came from, so they test the claim with a simulation:\n\n✅ We simulated 10,000 samples of size 30 from an exponential distribution, chosen because it is strongly skewed, like our waiting times. The 95% t interval for the mean contained the true mean in 93% of the samples (simulation standard error 0.3 percentage points),  so for data this skewed, 30 observations give slightly less than the stated coverage. The code and its random seed are in Supplement S1.\n\nThe ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.",
+    "crumbs": [
+      "Home",
+      "Terms, notation, and evidence",
+      "Citations and evidence"
+    ]
+  },
+  {
     "objectID": "chapters/citations-evidence.html#cite-once-at-claim",
     "href": "chapters/citations-evidence.html#cite-once-at-claim",
     "title": "Citations and evidence",
     "section": "14.1 Cite once, at the claim",
-    "text": "14.1 Cite once, at the claim\nCite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as [@key, p. 5]. The rule to cite a Wikipedia article once, where its term is defined, is a case of this one.\n\n\n\n\n\n\n\nExample 21 (Citing one source once in a definition)  \n\n\n❌ A Poisson random variable counts events in a fixed interval (Wikipedia contributors 2026a). Source: Wikipedia contributors (2026a).\n\n\n\n✅ A Poisson random variable counts events in a fixed interval  (Wikipedia contributors 2026a).\n\n\nBoth versions credit the same article. The second one does it once, at the end of the sentence that the article supports.",
+    "text": "14.1 Cite once, at the claim\nCite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as [@key, p. 5]. The rule to cite a Wikipedia article once, where its term is defined, is a case of this one.\n\n\n\n\n\n\n\nExample 23 (Citing one source once in a definition)  \n\n\n❌ A Poisson random variable counts events in a fixed interval (Wikipedia contributors 2026a). Source: Wikipedia contributors (2026a).\n\n\n\n✅ A Poisson random variable counts events in a fixed interval  (Wikipedia contributors 2026a).\n\n\nBoth versions credit the same article. The second one does it once, at the end of the sentence that the article supports.",
     "crumbs": [
       "Home",
       "Terms, notation, and evidence",
@@ -843,7 +879,7 @@
     "href": "chapters/citations-evidence.html#cite-at-sentence-end",
     "title": "Citations and evidence",
     "section": "14.2 Cite at the end of the sentence, not in a “Source:” line",
-    "text": "14.2 Cite at the end of the sentence, not in a “Source:” line\nWhen a citation only credits the source of a definition or a result, put it at the end of the sentence that it supports, as [@key]. Do not move it to a separate Source: @key. line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.\n\n\n\n\n\n\n\nExample 22 (Crediting the source of a definition)  \n\n\n❌ A theorem is a statement that has been proved. Source: Wikipedia contributors (2026b).\n✅ A theorem is a statement that has been proved (Wikipedia contributors 2026b).\n\nBoth versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.\n\n\n\n\nThis rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the Adapting another course’s material section asks.",
+    "text": "14.2 Cite at the end of the sentence, not in a “Source:” line\nWhen a citation only credits the source of a definition or a result, put it at the end of the sentence that it supports, as [@key]. Do not move it to a separate Source: @key. line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.\n\n\n\n\n\n\n\nExample 24 (Crediting the source of a definition)  \n\n\n❌ A theorem is a statement that has been proved. Source: Wikipedia contributors (2026b).\n✅ A theorem is a statement that has been proved (Wikipedia contributors 2026b).\n\nBoth versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.\n\n\n\n\nThis rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the Adapting another course’s material section asks.",
     "crumbs": [
       "Home",
       "Terms, notation, and evidence",
