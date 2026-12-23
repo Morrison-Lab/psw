@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 20:46:21 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 20:56:55 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -477,10 +477,11 @@
 <div class="notation">
 <p>Suppose a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation">derivation</a> needs <span class="math inline">\(\E{aX + b}\)</span> for a constant <span class="math inline">\(a\)</span> and a constant <span class="math inline">\(b\)</span>.</p>
 <blockquote>
-<p>❌ The first step uses linearity of expectation, <!-- check-term-links: allow: the example's subject --> and the second uses the expectation of a constant. <!-- check-term-links: allow: the example's subject --> <span id="eq-reasons-listed-twice"><span class="math display">\[
+<p>❌ The first two steps use linearity of expectation, <!-- check-term-links: allow: the example's subject --> and the third uses the expectation of a constant. <!-- check-term-links: allow: the example's subject --> <span id="eq-reasons-listed-twice"><span class="math display">\[
 \begin{aligned}
 \E{aX + b}
 &amp;= \E{aX} + \E{b} &amp;&amp; \text{(linearity)}\\
+&amp;= a \E{X} + \E{b} &amp;&amp; \text{(linearity)}\\
 &amp;= a \E{X} + b &amp;&amp; \text{(constant)}
 \end{aligned}
 \tag{1}\]</span></span></p>
@@ -490,7 +491,9 @@
 \begin{aligned}
 \E{aX + b}
 &amp;= \E{aX} + \E{b}
-&amp;&amp; \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+&amp;&amp; \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+&amp;= a \E{X} + \E{b}
+&amp;&amp; \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
 &amp;= a \E{X} + b
 &amp;&amp; \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 \end{aligned}

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 20:46:21 (PST)
+Last modified: 2026-12-22 20:56:55 (PST)
 
 > **NOTE:**
 >
@@ -204,9 +204,10 @@ When a step’s justification names a definition or a [result](https://morrison-
 >
 > Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 >
-> > ❌ The first step uses linearity of expectation, and the second uses the expectation of a constant. $$\begin{aligned}
+> > ❌ The first two steps use linearity of expectation, and the third uses the expectation of a constant. $$\begin{aligned}
 > > \E{aX + b}
 > > &= \E{aX} + \E{b} && \text{(linearity)}\\
+> > &= a \E{X} + \E{b} && \text{(linearity)}\\
 > > &= a \E{X} + b && \text{(constant)}
 > > \end{aligned}
 > > \tag{1}$$
@@ -214,7 +215,9 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > ✅ $$\begin{aligned}
 > > \E{aX + b}
 > > &= \E{aX} + \E{b}
-> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{linearity of expectation}}\\
+> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> > &= a \E{X} + \E{b}
+> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
 > > &= a \E{X} + b
 > > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > > \end{aligned}
