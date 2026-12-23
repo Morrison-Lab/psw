@@ -175,9 +175,9 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > \begin{aligned}
 > \E{aX + b}
 > &= \E{aX} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > &= a \E{X} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > &= a \E{X} + b
 > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > \end{aligned}
@@ -195,9 +195,9 @@ needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 > \begin{aligned}
 > \E{aX + b}
 > &= \E{aX} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > &= a \E{X} + \E{b}
-> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > &= a \E{X} + b
 > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > \end{aligned}

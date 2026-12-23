@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 20:56:55 (PST)
+Last modified: 2026-12-22 21:08:22 (PST)
 
 > **NOTE:**
 >
@@ -215,9 +215,9 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > ✅ $$\begin{aligned}
 > > \E{aX + b}
 > > &= \E{aX} + \E{b}
-> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a sum}}\\
+> > && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > > &= a \E{X} + \E{b}
-> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant multiple}}\\
+> > && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
 > > &= a \E{X} + b
 > > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > > \end{aligned}

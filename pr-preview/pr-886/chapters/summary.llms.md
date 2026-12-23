@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 20:56:55 (PST)
+Last modified: 2026-12-22 21:08:22 (PST)
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Do one operation per step](../chapters/notation.llms.md#one-operation-per-step) in a derivation, and justify each step.
 
-- In a derivation, link each reason inside the math, as in the [Link each reason inside the math](../chapters/notation.llms.md#link-each-reason-inside-the-math) section, and do not also list the reasons in prose.
+- In a derivation, link each reason that names a definition or a result inside the math, as in the [Link each reason inside the math](../chapters/notation.llms.md#link-each-reason-inside-the-math) section, and do not also list the reasons in prose.
 
 - [Start a derivation from the side that simplifies](../chapters/defining-terms.llms.md#start-from-the-side-that-simplifies), instead of bringing in a term from nowhere.
 
