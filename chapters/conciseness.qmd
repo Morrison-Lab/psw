@@ -510,13 +510,13 @@ so the reader knows what to compare across its panels.
 > ❌ We filled in the missing blood pressures by multiple imputation.
 >
 > **Note.**
-> See Section 4 for details.
+> See Wikipedia's section on multiple imputation for details.
 >
-> ✅ `We filled in the missing blood pressures by [multiple imputation](#sec-imputation).`
+> ✅ We filled in the missing blood pressures by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation).
 
 The note had nothing to add,
 so the rewrite deletes it
-and links Section 4 from the phrase that names its topic.
+and links the target from the phrase that names it.
 
 :::
 
