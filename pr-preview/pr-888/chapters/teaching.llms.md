@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:30:07 (PST)
+Last modified: 2026-12-22 21:41:41 (PST)
 
 > **NOTE:**
 >
@@ -376,11 +376,11 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Definition 1 (Toy example)** A **toy example** is an example whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world.
+> **Definition 1 (Toy example)** A **toy example** is an example whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world ([Wiktionary contributors 2026b](#ref-wiktionary_toy), [2026a](#ref-wiktionary_example)).
 >
 > > **NOTE:**
 > >
-> > Content adapted from a Wikipedia article on toy problems ([Wikipedia contributors 2026](#ref-wikipedia_toy_problem)), reworded for data analysis. The source’s structure is not adapted.
+> > Content adapted from Wikipedia contributors ([2026](#ref-wikipedia_toy_problem)), reworded for data analysis. The source’s structure is not adapted.
 
 > **NOTE:**
 >
@@ -1124,3 +1124,7 @@ Sweller, John. 1988. “Cognitive Load During Problem Solving: Effects on Learni
 Tippett, Christine D. 2010. “Refutation Text in Science Education: A Review of Two Decades of Research.” *International Journal of Science and Mathematics Education* 8 (6): 951–70. <https://doi.org/10.1007/s10763-010-9203-x>.
 
 Wikipedia contributors. 2026. *Toy Problem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Toy_problem>.
+
+Wiktionary contributors. 2026a. *Example — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/example>.
+
+Wiktionary contributors. 2026b. *Toy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/toy>.
