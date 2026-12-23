@@ -150,6 +150,10 @@ Its number is typed by hand,
 so it falls out of step with the real numbering
 when figures are added, removed, or reordered.
 
+## Give a summary table one column per group {#summary-table-by-group}
+
+{{< include paper-organization/summary-table-by-group.qmd >}}
+
 ## Manuscript layout for journal submission {#sec-submission-layout}
 
 Many journals ask for figures and tables

@@ -1,0 +1,31 @@
+When the text compares groups,
+such as treatment arms or species,
+give the table that summarizes the data one column for each group,
+and one more column for all the groups together.
+A table with only the overall column hides the differences that the text goes on to discuss.
+The overall column describes the whole sample,
+so a reader can compare it with other samples.
+
+Show the number of observations in each column's heading.
+Give the table its own label and caption,
+even when it sits beside the description of the data,
+so the text can cite it by number.
+
+::: {#exm-summary-table-by-group}
+
+# Summarizing the penguins by species
+
+The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
+
+> ❌ One column: the mean bill depth of the 344 penguins is 17.2 mm.
+>
+> ✅ A column for each species, and one for all of them:
+>
+> | Mean (mm) | Overall (n = 344) | Adelie (n = 152) | Chinstrap (n = 68) | Gentoo (n = 124) |
+> | --- | --- | --- | --- | --- |
+> | Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
+> | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
+
+Only the second version shows that Gentoo penguins have shallower bills than the other two species.
+
+:::
