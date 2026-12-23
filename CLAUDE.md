@@ -154,7 +154,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
     so name the item, as in "State three conditions".
     Its other words only warn, but warnings fail the PR (see the previous bullets).
     Quoting a flagged word in prose trips it too.
-  - **No credit to the lab's own sites**: `check-self-credits` fails "adapted from", "source", "courtesy of" and similar phrases
+  - **No credit to the lab's own sites**: `check-self-credits` fails credit phrases such as "adapted from", "source", or "courtesy of"
     in the same sentence as a lab site or a lab repository name (the list is `.github/own-works.yml`).
     A link to a lab page is fine as further reading, so write "see the chapter on ethics in lds", with a link on the chapter title, not "adapted from lds".
     Run `RC_BASE_REF=origin/main python3 ../gha/check-self-credits/check-self-credits.py` before the first push.
