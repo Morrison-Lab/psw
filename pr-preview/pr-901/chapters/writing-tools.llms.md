@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-23 01:34:51 (PST)
+Last modified: 2026-12-23 05:11:01 (PST)
 
 > **NOTE:**
 >
-> Claude, an AI model made by Anthropic, drafted this chapter from a list of topics that the author gave. The author reviews each change to the chapter before it is published.
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
 A paper can be written in a word processor, in LaTeX, in Quarto, or in a notebook. Each tool suits some jobs better than others. This chapter compares the tools by the jobs that a scientific document needs done. It then covers reference managers, which work beside any of them. The facts about each program are as of December 2026.
 
@@ -16,7 +16,7 @@ A paper can be written in a word processor, in LaTeX, in Quarto, or in a noteboo
 
 Answer three questions before you pick a tool:
 
-- **What does the journal accept?** Read its author instructions first. For example, [PLOS One](https://journals.plos.org/plosone/s/submission-guidelines) takes a Word file, and takes a LaTeX paper as a PDF until the paper is accepted.
+- **What does the journal accept?** Read its author instructions first. For example, [PLOS One](https://journals.plos.org/plosone/s/submission-guidelines) takes a Word file or a PDF made from LaTeX, and asks for the LaTeX source file after the paper is accepted.
 - **What do your coauthors use?** A coauthor who cannot open or edit the draft cannot revise it.
 - **Do the numbers come from code?** A document with many computed numbers, tables, and figures needs a tool that can run the code.
 
