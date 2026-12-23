@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:52:00 (PST)
+Last modified: 2026-12-22 22:04:39 (PST)
 
 > **NOTE:**
 >
@@ -98,13 +98,15 @@ The arg min form helps the reader in two ways:
 >
 > **Example 4 (Writing a least squares solution)**  
 >
-> > ❌ $\evcoef$ satisfies $\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
-> >
-> > ❌ $\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
-> >
-> > ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> With [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
 >
-> The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of $\mX$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
+> > ❌ $\evcoef$ satisfies $\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}$ for every $\vcoef$.
+> >
+> > ❌ $\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, as if $\design$ had a unique solution.
+> >
+> > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, so $\evcoef$ is a [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of the sum of the squares of the entries of $\vy - \design\vcoef$.
+>
+> The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of the design matrix $\design$ are linearly dependent, since then many values of $\vcoef$ give the same minimum.
 
 Put “$:=$” or “$=$” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.
 
@@ -526,7 +528,7 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 >
 > The ❌ version names the same quantity as the rest of the course with a different word and different symbols. A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\beta_0$.
 >
-> In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution, with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, and coefficient estimate $\evcoef$:
+> In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution, with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
 >
 > > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}$.
 > >
@@ -761,9 +763,9 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 >
 > **Example 33 (Naming a repeated chunk)**  
 >
-> > ❌ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
+> > ❌ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
-> > ✅ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.`
+> > ✅ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.`
 >
 > Both versions print the same quantities. The ❌ version writes the difference `\eoutvar_i - \outvar_i` out twice. The ✅ version names it once, as the prediction error, and each formula shows at a glance what it is built from.
 

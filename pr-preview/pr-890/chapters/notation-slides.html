@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 21:52:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 22:04:39 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -376,12 +376,13 @@
 <div id="exm-write-a-minimizer" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Writing a least squares solution)</strong></span> &nbsp;</p>
 <!-- no-figure: the example rewrites one condition in prose and notation, and a figure would add nothing -->
+<p>With <a href="https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector">outcome vector</a> <span class="math inline">\(\vy\)</span>, <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix">design matrix</a> <span class="math inline">\(\design\)</span>, coefficient estimate <span class="math inline">\(\evcoef\)</span>, and coefficient vector <span class="math inline">\(\vcoef\)</span>:</p>
 <blockquote>
-<p>❌ <span class="math inline">\(\evcoef\)</span> satisfies <span class="math inline">\(\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2\)</span> for every <span class="math inline">\(\vcoef\)</span>.</p>
-<p>❌ <span class="math inline">\(\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, as if <span class="math inline">\(\mX\)</span> had a unique solution.</p>
-<p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2\)</span>, so <span class="math inline">\(\evcoef\)</span> is a minimizer of the sum of the squares of the entries of <span class="math inline">\(\vy - \mX\vcoef\)</span>.</p>
+<p>❌ <span class="math inline">\(\evcoef\)</span> satisfies <span class="math inline">\(\normsq{\vy - \design\evcoef} \le \normsq{\vy - \design\vcoef}\)</span> for every <span class="math inline">\(\vcoef\)</span>.</p>
+<p>❌ <span class="math inline">\(\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, as if <span class="math inline">\(\design\)</span> had a unique solution.</p>
+<p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, so <span class="math inline">\(\evcoef\)</span> is a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">minimizer</a> of the sum of the squares of the entries of <span class="math inline">\(\vy - \design\vcoef\)</span>.</p>
 </blockquote>
-<p>The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of <span class="math inline">\(\mX\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
+<p>The first ❌ version repeats the objective on both sides of an inequality. The second ❌ version treats a set as a single value, which is wrong when the columns of the design matrix <span class="math inline">\(\design\)</span> are linearly dependent, since then many values of <span class="math inline">\(\vcoef\)</span> give the same minimum.</p>
 </div>
 <p>Put “<span class="math inline">\(:=\)</span>” or “<span class="math inline">\(=\)</span>” before arg min only where a cited result shows that the arg min has exactly one element, and link that result. Otherwise write “a minimizer”, not “the minimizer”.</p>
 <p>Keep the inequality in the definition of a minimizer, and in the definition of arg min itself, as in the definition of a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">global minimizer</a>, since arg min is built from that inequality.</p>
@@ -768,7 +769,7 @@
 <p>✅ Consider the mean function <span class="math inline">\(\mu(x) = \beta_0 + \beta_x x\)</span>. <!-- check-term-links: allow --></p>
 </blockquote>
 <p>The ❌ version names the same quantity as the rest of the course with a different word and different symbols. A student then has to learn that <span class="math inline">\(h\)</span>, <span class="math inline">\(w\)</span> and <span class="math inline">\(b\)</span> are <span class="math inline">\(\mu\)</span>, <span class="math inline">\(\beta_x\)</span> and <span class="math inline">\(\beta_0\)</span>.</p>
-<p>In a definition of the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least squares</a> solution, with <a href="https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector">outcome vector</a> <span class="math inline">\(\vy\)</span>, <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix">design matrix</a> <span class="math inline">\(\design\)</span>, and coefficient estimate <span class="math inline">\(\evcoef\)</span>:</p>
+<p>In a definition of the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least squares</a> solution, with <a href="https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector">outcome vector</a> <span class="math inline">\(\vy\)</span>, <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix">design matrix</a> <span class="math inline">\(\design\)</span>, coefficient estimate <span class="math inline">\(\evcoef\)</span>, and coefficient vector <span class="math inline">\(\vcoef\)</span>:</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}\)</span>.</p>
 <p>✅ <span class="math inline">\(\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}\)</span>, where <span class="math inline">\(\normsq{\vy - \design\vcoef}\)</span> is the sum of the squares of the entries of <span class="math inline">\(\vy - \design\vcoef\)</span>.</p>
@@ -974,9 +975,10 @@
 <p>Before you finish a definition, theorem or proof, scan it for a sub-expression that is written out in full more than once, or that is a conceptually coherent chunk even if it appears only once, such as the prediction error (the <a href="#/def-fitted-value">fitted value</a> minus the outcome) or the loss of a prediction on one observation. Give the chunk a name and a macro, and write the macro everywhere the chunk appears.</p>
 <div id="exm-concise-expression" class="theorem example">
 <p><span class="theorem-title"><strong>Example 33 (Naming a repeated chunk)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two ways of writing one formula, so there is no data or result to plot -->
 <blockquote>
-<p>❌ Source: <code>The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.</code></p>
-<p>✅ Source: <code>The loss is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.</code></p>
+<p>❌ Source: <code>The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.</code></p>
+<p>✅ Source: <code>The loss function is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.</code></p>
 </blockquote>
 <p>Both versions print the same quantities. The ❌ version writes the difference <code>\eoutvar_i - \outvar_i</code> out twice. The ✅ version names it once, as the prediction error, and each formula shows at a glance what it is built from.</p>
 </div>
