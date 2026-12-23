@@ -13,6 +13,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the page is about word choice, and no figure shows it -->
+
 I recommend trying to replace Latin-derived words and phrases 
 with Old English-derived equivalents (["Anglish"](https://anglish.org/wiki/Anglish) words) 
 where possible; 
@@ -236,6 +238,8 @@ instead of supplying any.
 [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support)
 says when those words are a problem
 and what to write instead.
+
+{{< include word-choice/recheck-precise-sentences.qmd >}}
 
 # Follow an abstract statement with an example
 

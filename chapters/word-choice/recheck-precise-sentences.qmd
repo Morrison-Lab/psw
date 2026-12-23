@@ -1,0 +1,76 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+[]{#recheck-precise-sentences}
+**Check a sentence again after you make it more precise.**
+A precise sentence usually claims more than the vague sentence that it replaces.
+"Infection pressure was high" does not say what was measured.
+"The incidence rate was high" says that the study measured
+[new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29).
+Suppose that the study instead measured the proportion of its participants
+who had an infection on one day.
+That proportion is a [prevalence](@sds:def-prevalence),
+so the study does not support the sentence about incidence.
+"The prevalence was high" is precise,
+and the study can support it.
+
+An edit meant to change only the wording can therefore add an error.
+Treat the new sentence as a new claim,
+even if you have already checked the old one:
+
+- List each detail that the edit added,
+  such as a quantity, a group, a period, a direction, or a cause.
+- Check each added detail against the data, the [derivation](@mcs:def-derivation), or the source.
+- Look for words that claim an exact match:
+  "exactly", "precisely", "identical", "equivalent", "the same", and "is" in place of "is related to".
+  Keep such a word
+  only when the match holds without exception.
+- Do the check after every such edit,
+  including the last one before you submit.
+
+When you cannot support an added detail,
+remove it,
+or replace it with one that you can support.
+Do not return to a vague phrase that hides what you measured.
+A general statement is acceptable
+when it is true,
+the reader can tell what it covers,
+and [an example follows it](#follow-an-abstract-statement-with-an-example).
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-recheck-precise-sentences}
+
+### Making a statement about a p-value more precise
+
+<!-- no-figure: the example compares the wording of three sentences, and a plot would not show the difference -->
+
+A study tests a [null hypothesis](@sds:def-null-hypothesis)
+that gives the [test statistic](@sds:def-test-statistic) a single [distribution](@pds:def-distribution).
+The [p-value](@sds:def-p-value) is 0.03.
+The first draft says:
+
+> The p-value is small, so the data are evidence against the null hypothesis.
+
+The author wants to say what the number 0.03 means:
+
+> ❌ The p-value is 0.03, so the probability that the null hypothesis is true is exactly 3%.
+>
+> ✅ The p-value is 0.03:
+> if the null hypothesis is true,
+> the probability of a test statistic at least as extreme as the observed one is 3%.
+
+The first draft does not explain the number.
+Both revisions add a probability of 3%.
+They differ in what that probability describes:
+
+- The ❌ revision says that 3% is the probability that the null hypothesis is true.
+  A p-value is computed as if the null hypothesis were true,
+  so it [is not that probability](@sds:rem-p-value-not-posterior).
+  The word "exactly" makes the false claim sound more careful.
+- The ✅ revision says that 3% is a probability about the test statistic,
+  and the revision states the condition under which that probability was computed.
+  Each added detail matches the definition of a p-value.
+
+:::
+
+The same check applies when the claim rests on a source that you cite:
+[claim no more than the source shows](citations-evidence.qmd#what-makes-a-citation-relevant).
