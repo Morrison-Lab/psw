@@ -1,0 +1,121 @@
+<!-- check-sources-record: allow: this file is a section of the mathematical-writing page, not a page of its own -->
+<!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
+
+A sentence and a formula that make the same claim are translations of each other.
+The [Give every relationship stated in words a formal expression](#give-every-relationship-stated-in-words-a-formal-expression) section
+and the [Give a defined quantity its expression and its prose reading](defining-terms.qmd#give-a-defined-quantity-its-expression-and-its-prose-reading) section
+say when a reader needs both forms.
+
+Translate the meaning of the whole claim.
+Do not replace one symbol or one word at a time.
+A symbol-by-symbol reading only pronounces the formula, and it does not say what the formula means.
+A word-by-word transcription of a sentence can give a false equation.
+
+To turn a formula into a sentence:
+
+1. Name the quantity on the left-hand side by what it measures.
+   Its symbol goes beside that name, not in place of it.
+2. Name the relation, such as "is", "is at most", or "is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to".
+3. Find the operation on the right-hand side that is done last.
+   The description of that side opens with that operation, such as "the sum of", "the ratio of", or "the largest of".
+4. Name the objects that a sum, a product, or a maximum ranges over, such as "over the patients". <!-- check-term-links: allow: here ranges is an ordinary verb, not the range of a function or a sample -->
+   Do not read out its index and its limits.
+5. Name each remaining piece by its role in the problem.
+6. State every condition that the formula carries, such as "for every dose" or "among patients of the same age".
+
+::: {#exm-formula-to-sentence}
+
+#### Reading a sum by its meaning
+
+<!-- no-figure: the example compares two readings of one formula, so there is no data, model, or result to plot -->
+
+:::: {.notation}
+
+Let $\covmat$ be a $p \times p$ [positive definite](https://morrison-lab.github.io/lads/linear-algebra-definite-matrices.html#def-positive-definite) covariance [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix)
+whose [eigendecomposition](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigendecomposition)
+has the [orthonormal](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-orthonormal-vectors) [eigenvector](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvector)s $\vq_1, \ldots, \vq_p$
+and the [eigenvalue](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvalue)s $\eigval_1, \ldots, \eigval_p$.
+Let $\mahal(\vx, \vecf{\mean})$ be the [Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis) from $\vx$ to $\vecf{\mean}$ under $\covmat$.
+The formula to translate gives the [squared Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis-squared):
+
+$$
+\mahal(\vx, \vecf{\mean})^2 = \sumip \frac{\sqf{\tprod{\vq_i}{\devof{\vx}{\vecf{\mean}}}}}{\eigval_i}.
+$$ {#eq-translate-mahalanobis}
+
+> ❌ Delta of $\vx$ and $\vecf{\mean}$, squared, is the sum from $i$ equals 1 to $p$ of $\vq_i$ transpose times $\vx$ minus $\vecf{\mean}$, squared, over $\eigval_i$.
+>
+> ✅ The squared Mahalanobis distance from $\vx$ to $\vecf{\mean}$ is a sum over the orthonormal eigenvectors $\vq_1, \ldots, \vq_p$ of $\covmat$.
+> Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\vx - \vecf{\mean}$ along it, divided by its eigenvalue.
+
+The ❌ sentence pronounces the symbols.
+A reader who cannot read the formula cannot read that sentence either.
+The sentence is also ambiguous:
+its second "squared" could apply to $\vecf{\mean}$ alone or to the whole product.
+
+The ✅ sentence names the distance, the eigenvectors, the coordinates, and the eigenvalues.
+It lets the reader see what the formula implies:
+a difference along an eigenvector with a large eigenvalue adds less to the squared distance
+than an equal difference along an eigenvector with a small eigenvalue.
+The [theorem that states this formula](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#thm-mahalanobis-eigen) gives it in both forms.
+
+::::
+
+:::
+
+To turn a sentence into a formula:
+
+1. Restate the sentence as a comparison of two quantities, with a verb that names the relation:
+   "is", "exceeds", or "is at most".
+2. Define a symbol for each quantity.
+   A symbol for a count stands for the number, not for the objects that are counted.
+3. Put the symbol for the relation between the two quantities.
+4. Apply the operations in the order that the meaning requires.
+   That order can differ from the order of the words:
+   "the mean of the squares" squares first, and "the square of the mean" squares last.
+5. Test the formula with numbers that make the sentence true.
+
+Word-by-word translation can reverse an equation.
+In a study of college students in the sciences,
+one of the two main sources of reversed equations was matching the order of the symbols to the order of the words [@clement1982algebra].
+
+::: {#exm-sentence-to-formula}
+
+#### Turning a sampling ratio into an equation
+
+<!-- no-figure: the example compares two equations for one sentence, so there is no data, model, or result to plot -->
+
+The sentence to translate describes the sample of a [case-control study](https://morrison-lab.github.io/sds/categorical-tests.html#def-case-control-study):
+"There are four controls for each case."
+
+:::: {.notation}
+
+Restated as a comparison, the sentence says that the number of controls is four times the number of cases.
+Let $n_0$ be the number of controls, and let $n_1$ be the number of cases.
+
+> ❌ $4 n_0 = n_1$
+>
+> ✅ $n_0 = 4 n_1$
+
+The ❌ equation keeps the order of the words: four, controls, case.
+The ✅ equation follows the restated comparison.
+
+A test with numbers finds the error.
+A study with 100 cases has 400 controls.
+The ✅ equation gives $400 = 4 \times 100$, which is true.
+The ❌ equation gives $4 \times 400 = 100$, which is false.
+
+::::
+
+:::
+
+After either translation, translate back:
+
+1. Cover the original.
+2. Turn your version into the other form.
+3. Compare the result with the original. <!-- check-term-links: allow: here the result is the output of step 2, not a mathematical result -->
+
+Look for a condition that one form leaves out.
+Look also for an operation that the two forms apply in a different order.
+The [Check the finished pair symbol by symbol](#check-the-finished-pair-symbol-by-symbol) section gives the next check.
+No check can tell whether a translation keeps the meaning,
+so reviewers apply this rule by reading each pair.

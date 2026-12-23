@@ -113,6 +113,13 @@ where the argument is going, and the bare formula does not.
 ## Make the prose say what the formula says
 
 The sentence that introduces or interprets a formula must describe that formula.
+
+### Translate by meaning, not symbol by symbol
+
+{{< include mathematical-writing/translate-by-meaning.qmd >}}
+
+### Check the finished pair symbol by symbol
+
 Check every [term](defining-terms.qmd#def-term) in the sentence against the formula, symbol by symbol.
 The words and the symbols must name the same quantity, the same data, and the same kind of average.
 When you change one, change the other in the same edit.
