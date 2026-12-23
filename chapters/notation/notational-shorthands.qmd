@@ -4,8 +4,8 @@ The commonest case is leaving the limits off a sum, product, or integral,
 as in $\sum_x f(x)$.
 In permanent writing (notes, papers, and published slides),
 write the full form instead:
-$\sum_{x \in \mathcal{R}(X)} f(x)$,
-where $\mathcal{R}(X)$ is the set of values that $X$ can take.
+$\sum_{x \in \rangef{X}} f(x)$,
+where $\rangef{X}$ is the set of values that $X$ can take.
 
 The full form costs the writer a few characters
 and saves every reader a guess.
@@ -14,7 +14,7 @@ and readers who work out different answers
 will disagree about what the expression means.
 The full form also exposes mistakes.
 If a count variable takes only non-negative values,
-a sum written as $\sum_{x \in \mathbb{Z}}$ shows the wrong set at a glance,
+a sum written as $\sum_{x \in \bbZ}$ shows the wrong set at a glance,
 while $\sum_x$ hides the same mistake.
 
 Give the limits of every sum, product, and integral,
@@ -32,7 +32,7 @@ For a discrete random variable $X$:
 
 > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 >
-> ✅ $\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)$
+> ✅ $\text{E}[X] = \sum_{x \in \rangef{X}} x \Pr(X = x)$
 
 For the likelihood [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of $n$ independent observations $x_1, \ldots, x_n$:
 

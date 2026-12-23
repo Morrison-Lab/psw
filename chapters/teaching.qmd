@@ -407,7 +407,7 @@ When a symbol or convention has more than one common form,
 state the one the notes use and name the others a reader will encounter elsewhere.
 Put the alternatives in the definition div or in a callout beside it.
 For example, some sources include 0 in the natural numbers and others exclude it,
-so write $\mathbb{N}_0$ or $\mathbb{N}^+$ to make the choice explicit.
+so write $\nonnegints$ or $\posints$ to make the choice explicit.
 
 # Lead with the simplest correct form of a definition
 
