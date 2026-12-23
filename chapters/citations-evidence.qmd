@@ -773,6 +773,8 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 
 # Citing one source once in a definition
 
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
+
 > ❌ A *Poisson random variable* counts events in a fixed interval
 > [@wikipedia_poisson_distribution].
 > Source: @wikipedia_poisson_distribution.
@@ -796,6 +798,8 @@ and it makes a reader ask why the source is credited twice.
 ::: {#exm-cite-at-sentence-end}
 
 # Crediting the source of a definition
+
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 
 > ❌ A *theorem* is a statement that has been proved.
 > Source: @wikipedia_theorem.
