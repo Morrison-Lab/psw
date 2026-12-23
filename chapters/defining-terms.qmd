@@ -215,7 +215,7 @@ Follow these principles when introducing new [term](#def-term)s:
   because that is idiom and not a term.
   Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead.
   When the analyst picks the object being defined,
-  such as an objective, a loss, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior),
+  such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), <!-- removed-content-ok: the clipped names objective and loss became objective function and loss function -->
   open the definition with that choice,
   and say "optimizes" in place of "minimizes or maximizes."
   For example, write
@@ -475,8 +475,10 @@ Follow these principles when introducing new [term](#def-term)s:
   and state as a theorem that, for a positive integer $k$,
   the sum of the squares of $k$ independent standard normal random variables
   has this distribution.
-  The density is defined for every real $k > 0$;
-  the theorem covers only integer $k$.
+  <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
+  The density function is defined for every real $k > 0$.
+  <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
+  The theorem covers only integer $k$.
   Defining the chi-square distribution as that sum
   turns a result into a definition,
   and leaves the reader without the density function <!-- check-term-links: allow -->
@@ -737,7 +739,7 @@ Follow these principles when introducing new [term](#def-term)s:
   In a mathematical statement,
   "the" also claims that exactly one such object exists,
   as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic.
-  Write "a minimizer of the loss $\loss$" until the text has shown that $\loss$ has exactly one minimizer,
+  Write "a minimizer of the loss function $\loss$" until the text has shown that $\loss$ has exactly one minimizer,
   and "the minimizer of $\loss$" only after the proof of uniqueness.
   A loss function with two minimizers has no "the minimizer",
   so a sentence about "the minimizer" claims a fact that is false for that loss.
