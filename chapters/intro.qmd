@@ -23,13 +23,15 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Four chapters cover one kind of document:
+Five chapters cover one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
   cover research papers.
 - [Writing for teaching](teaching.qmd)
   covers lecture notes, slides, and problem sets.
+- [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
+  covers exam questions, including multiple-choice questions.
 - [Writing for code review and software](software-text.qmd)
   covers pull requests, issues, commit messages, READMEs, code comments, and release notes.
 
@@ -121,6 +123,7 @@ and the other chapters in four groups:
   - [Slides, posters, and figures](slides-posters-figures.qmd) <!-- check-title-references: allow -->
 - Other kinds of writing:
   - [Writing for teaching](teaching.qmd)
+  - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
   - [Writing for code review and software](software-text.qmd)
   - [Writing to clarify your thinking](writing-to-think.qmd)
 
