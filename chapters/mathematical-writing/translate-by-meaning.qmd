@@ -15,7 +15,7 @@ A word-by-word transcription of a sentence can give a false equation.
 To turn a formula into a sentence:
 
 1. Name the quantity on the left-hand side by what it measures.
-   Its symbol goes beside that name, not in place of it.
+   Its symbol can go beside that name, but not in place of it.
 2. Name the relation, such as "is", "is at most", or "is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to".
 3. Find the operation on the right-hand side that is done last.
    The description of that side opens with that operation, such as "the sum of", "the ratio of", or "the largest of".
