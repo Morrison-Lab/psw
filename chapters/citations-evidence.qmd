@@ -340,6 +340,8 @@ can cause problems:
 plagiarism, if the wording is not clearly marked as a quotation,
 and a shift in voice that makes the text harder to read.
 
+## Decide whether to copy {#decide-whether-to-copy}
+
 A few rules of thumb:
 
 - **Do not copy-paste prose from anyone who is not a coauthor**
@@ -359,6 +361,14 @@ A related case is repetition *within* your own document.
 When a passage you are tempted to copy already appears elsewhere,
 cross-reference it instead of repeating it:
 this keeps a single source of truth and improves concision.
+
+## Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
+
+{{< include citations-evidence/paraphrase-in-your-own-structure.qmd >}}
+
+## Trace every passage to its origin {#trace-every-passage}
+
+{{< include citations-evidence/trace-every-passage.qmd >}}
 
 # Link liberally
 

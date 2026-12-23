@@ -1,0 +1,61 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+Rewording a source sentence by sentence is still copying.
+A sentence that keeps the source's structure
+and trades its words for synonyms
+is the source's sentence, not yours.
+A citation does not make the copy acceptable:
+the citation credits the idea,
+and readers still take the wording to be your own.
+Copying of this kind can go unrecognized.
+In a study of 262 students, tested before a class activity on plagiarism,
+only about one in five recognized a reworded copy with a correct citation as plagiarism
+[@zwick2019, Evidence of student learning].
+
+To paraphrase a source:
+
+1. Read the passage until you can explain it without looking at it.
+2. Close the source.
+3. Explain the idea from your notes, the mathematics, or the data,
+   in sentences that you build yourself.
+4. Reopen the source.
+   Check that your version keeps the meaning and does not repeat the wording.
+5. Cite the source, with a locator such as a section or page number.
+
+Keep the source's technical [term](defining-terms.qmd#def-term)s.
+A near-synonym for a technical term can change the claim.
+When the source's exact words matter,
+[quote them](#quote-the-original) instead.
+Quote only the words that matter,
+and explain the rest yourself.
+When a passage follows the source's order of ideas for more than a sentence,
+say so in a [source note](#adapting-another-courses-material),
+whether the source is a paper, a book, or another course.
+
+::: {#exm-paraphrase-in-your-own-structure}
+
+### Paraphrasing a sentence about plagiarism
+
+<!-- no-figure: the example compares the wording of sentences; it has no data or results to plot -->
+
+Suppose that two writers need the claim in this quotation:
+
+> Unintentional plagiarism frequently occurs in undergraduate writing assignments
+> because students are unaware of the complexity of correct paraphrasing and citation rules.
+> [@zwick2019, Abstract]
+
+Each writer restates the sentence and cites the abstract
+(this example leaves out the repeated citations):
+
+> ❌ Accidental plagiarism often happens in college writing assignments
+> because students do not know how complicated proper paraphrasing and citation rules are.
+>
+> ✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet,
+> so their coursework often contains plagiarism that they did not intend.
+
+The ❌ version replaces words one at a time
+and keeps the order of every phrase in the source.
+The ✅ version makes the same claim in a sentence of its own,
+starting from the students instead of the plagiarism.
+
+:::
