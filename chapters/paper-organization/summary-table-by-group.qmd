@@ -13,9 +13,20 @@ so the text can cite it by number.
 
 The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
 
-> ❌ The mean bill depth of the 342 penguins with bill measurements is 17.2 mm.
->
-> ✅ @tbl-penguins-by-species summarizes the bills of each species, and of all the penguins together.
+❌ @tbl-penguins-overall has only the overall column.
+
+::: {#tbl-penguins-overall}
+
+| Mean (mm) | Overall (n = 342) |
+| --- | --- |
+| Bill length | 43.9 |
+| Bill depth | 17.2 |
+
+Mean bill length and depth of the Palmer penguins with bill measurements.
+
+:::
+
+✅ @tbl-penguins-by-species adds one column for each species.
 
 ::: {#tbl-penguins-by-species}
 
@@ -28,4 +39,5 @@ Mean bill length and depth of the Palmer penguins with bill measurements, by spe
 
 :::
 
-Only the table shows that Gentoo penguins have shallower bills than the other two species.
+The species columns show that Gentoo penguins have shallower bills than the other two species.
+The overall mean of 17.2 mm hides that difference.
