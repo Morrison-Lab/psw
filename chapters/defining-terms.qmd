@@ -130,7 +130,7 @@ Follow these principles when introducing new [term](#def-term)s:
   the [residual sum of squares](#def-rss)"
   *and* as
 
-  $$\hvparam \in \argmin_{\vparam} \RSS(\vparam),$$ {#eq-ols-estimate-example}
+  $$\evparam \in \amin_{\vparam} \RSS(\vparam),$$ {#eq-ols-estimate-example}
 
   not with only one of the two.
   Build the formula from terms already defined,

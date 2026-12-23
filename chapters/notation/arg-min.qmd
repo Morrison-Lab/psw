@@ -17,12 +17,12 @@ The arg min form helps the reader in two ways:
 ### Writing a least squares solution
 
 <!-- no-figure: the example rewrites one condition in prose and notation, and a figure would add nothing -->
-> ❌ $\hvcoef$ satisfies $\norm{\vy - \mX\hvcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
+> ❌ $\evcoef$ satisfies $\norm{\vy - \mX\evcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
 >
-> ❌ $\hvcoef := \argmin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
+> ❌ $\evcoef := \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
 >
-> ✅ $\hvcoef \in \argmin_{\vcoef} \norm{\vy - \mX\vcoef}^2$,
-> so $\hvcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$,
+> so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
 
 The first ❌ version repeats the objective on both sides of an inequality.
 The second ❌ version treats a set as a single value,
