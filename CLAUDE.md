@@ -142,6 +142,23 @@ callouts (config + color palette live in `_quarto-website.yml`).
   `CAW_BASE_REF=origin/main CAW_GLOBS='*.qmd *.md' python3 ../gha/check-avoided-words/check-avoided-words.py`
   (psw#709 cost two pushes on one filler word, 2026-11-24).
   Quoting a flagged word, even in a note about the check, trips it too.
+- **Prose slips that cost first pushes**: three gha checks fail a PR on a line it adds,
+  and every push reruns the review, so check the added lines for each before the first push
+  (psw#628 took three pushes to fix a vague noun, a missing serial comma, and a packed line).
+  - **One sentence per line**: `check-new-line-breaks` fails a line that holds two sentences,
+    and a line of 80 or more visible characters with a semicolon inside it.
+    The reviewer also flags a line that holds a main clause and a "when" or "because" clause,
+    so break before the subordinate clause.
+    Run `NLB_BASE_REF=origin/main NLB_GLOBS='*.md *.qmd' python3 ../gha/check-new-line-breaks/check-new-line-breaks.py` on a committed tree.
+  - **Avoided words**: `check-avoided-words` always fails the vague noun for an unnamed item (the singular and the plural),
+    so name the item, as in "State three conditions".
+    Its other words only warn, but warnings fail the PR (see the previous bullets).
+    Quoting a flagged word in prose trips it too.
+  - **No credit to the lab's own sites**: `check-self-credits` fails "adapted from", "source", "courtesy of" and similar phrases
+    in the same sentence as a lab site or a lab repository name (the list is `.github/own-works.yml`).
+    A link to a lab page is fine as further reading, so write "see the [title](url) chapter of lds", not "adapted from lds".
+    Run `RC_BASE_REF=origin/main python3 ../gha/check-self-credits/check-self-credits.py` before the first push.
+  The serial comma has its own bullet above, and a quotation that must keep its own list style takes `<!-- check-serial-comma: allow: <reason> -->`.
 - **Equation labels**: gha's `check-equation-labels` fails a `$$ ... $$` display a PR adds with no `{#eq-...}` after its closing `$$`,
   a display inside a blockquoted ❌ or ✅ example included (psw#736 cost a push, 2026-12-02).
   Run `CEL_BASE_REF=origin/main python3 ../gha/check-equation-labels/check-equation-labels.py` before the first push of math.
