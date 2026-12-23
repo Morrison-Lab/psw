@@ -265,6 +265,8 @@ When a unit still looks long, ask what could be named and moved out.
 
 # Splitting one long definition
 
+<!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
+
 > ❌ One div defines the ridge estimator, defines its penalty, and proves that it shrinks the coefficients.
 >
 > ✅ Three divs: a definition of the penalty, a definition of the ridge estimator that links to the penalty, and a theorem on shrinkage that links to both.
