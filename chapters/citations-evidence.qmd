@@ -79,6 +79,10 @@ provide a citation—over-citing is preferable to under-citing.
 
 {{< include citations-evidence/back-claims-with-examples.qmd >}}
 
+## Check each argument for a fallacy {#check-for-fallacies}
+
+{{< include citations-evidence/check-for-fallacies.qmd >}}
+
 # Explain every arbitrary analysis choice {#explain-analysis-choices}
 
 An analysis choice is arbitrary
