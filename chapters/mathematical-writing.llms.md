@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 08:40:50 (PST)
+Last modified: 2026-12-23 08:57:06 (PST)
 
 > **NOTE:**
 >
@@ -68,11 +68,81 @@ A list of formulas with no words between them is the style of a homework paper. 
 
 ## 1.6 Make the prose say what the formula says
 
-The sentence that introduces or interprets a formula must describe that formula. Check every [term](../chapters/defining-terms.llms.md#def-term) in the sentence against the formula, symbol by symbol. The words and the symbols must name the same quantity, the same data, and the same kind of average. When you change one, change the other in the same edit.
+The sentence that introduces or interprets a formula must describe that formula.
+
+### 1.6.1 Translate by meaning, not symbol by symbol
+
+A sentence and a formula that make the same claim are translations of each other. The [Give every relationship stated in words a formal expression](#give-every-relationship-stated-in-words-a-formal-expression) section and the [Give a defined quantity its expression and its prose reading](../chapters/defining-terms.llms.md#give-a-defined-quantity-its-expression-and-its-prose-reading) section say when a reader needs both forms.
+
+Translate the meaning of the whole claim. Do not replace one symbol or one word at a time. A symbol-by-symbol reading only pronounces the formula. It does not say what the formula means. A word-by-word transcription of a sentence can give a false equation.
+
+To turn a formula into a sentence:
+
+1.  Name the quantity on the left-hand side by what it measures. Its symbol can go beside that name, but not in place of it.
+2.  Name the relation, such as “is”, “is at most”, or “is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to”.
+3.  Find the operation on the right-hand side that is done last. The description of that side opens with that operation, such as “the sum of”, “the ratio of”, or “the largest of”.
+4.  Name the objects that a sum, a product, or a maximum ranges over, such as “over the patients”. Do not read out its index and its limits.
+5.  Name each remaining piece by its role in the problem.
+6.  State every condition that the formula carries, such as “for every dose” or “among patients of the same age”.
 
 > **NOTE:**
 >
-> **Example 4 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
+> **Example 4 (Reading a sum by its meaning)**  
+>
+> Let $\covmat$ be a $p \times p$ [positive definite](https://morrison-lab.github.io/lads/linear-algebra-definite-matrices.html#def-positive-definite) covariance [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) whose [eigendecomposition](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigendecomposition) has the [orthonormal](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-orthonormal-vectors) [eigenvector](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvector)s $\vq_1, \ldots, \vq_p$ and the [eigenvalue](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvalue)s $\eigval_1, \ldots, \eigval_p$. Let $\mahal(\vx, \vecf{\mean})$ be the [Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis) from $\vx$ to $\vecf{\mean}$ under $\covmat$. The formula to translate gives the [squared Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis-squared):
+>
+> $$\mahal(\vx, \vecf{\mean})^2 = \sumip \frac{\sqf{\tprod{\vq_i}{\devof{\vx}{\vecf{\mean}}}}}{\eigval_i}.
+> \tag{1}$$
+>
+> > ❌ Delta of $\vx$ and $\vecf{\mean}$, squared, is the sum from $i$ equals 1 to $p$ of $\vq_i$ transpose times $\vx$ minus $\vecf{\mean}$, squared, over $\eigval_i$.
+> >
+> > ✅ The squared Mahalanobis distance from $\vx$ to $\vecf{\mean}$ is a sum over the orthonormal eigenvectors $\vq_1, \ldots, \vq_p$ of $\covmat$. Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\devof{\vx}{\vecf{\mean}}$ along it, divided by its eigenvalue.
+>
+> The ❌ sentence pronounces the symbols. A reader who cannot read the formula cannot read that sentence either. The sentence is also ambiguous: its second “squared” could apply to $\vecf{\mean}$ alone or to the whole product.
+>
+> The ✅ version names the distance, the eigenvectors, the coordinates, and the eigenvalues. It lets the reader see what the formula implies: a difference along an eigenvector with a large eigenvalue adds less to the squared distance than an equal difference along an eigenvector with a small eigenvalue. The [theorem that states this formula](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#thm-mahalanobis-eigen) gives it in both forms.
+
+To turn a sentence into a formula:
+
+1.  Restate the sentence as a comparison of two quantities, with a verb that names the relation: “is”, “exceeds”, or “is at most”.
+2.  Define a symbol for each quantity. A symbol for a count stands for the number, not for the objects that are counted.
+3.  Put the symbol for the relation between the two quantities.
+4.  Apply the operations in the order that the meaning requires. That order can differ from the order of the words: “the mean of the squares” squares first, and “the square of the mean” squares last.
+5.  Test the formula with numbers that make the sentence true.
+
+Word-by-word translation can reverse an equation. In a study of college students in the sciences, one of the two main sources of reversed equations was matching the order of the symbols to the order of the words ([Clement 1982](#ref-clement1982algebra)).
+
+> **NOTE:**
+>
+> **Example 5 (Turning a sampling ratio into an equation)**  
+>
+> The sentence to translate describes the sample of a [case-control study](https://morrison-lab.github.io/sds/categorical-tests.html#def-case-control-study): “There are four controls for each case.”
+>
+> Restated as a comparison, the sentence says that the number of controls is four times the number of cases. Let $n_0$ be the number of controls. Let $n_1$ be the number of cases.
+>
+> > ❌ $4 n_0 = n_1$
+> >
+> > ✅ $n_0 = 4 n_1$
+>
+> The ❌ equation keeps the order of the words: four, controls, case. The ✅ equation follows the restated comparison.
+>
+> A test with numbers finds the error. A study with 100 cases has 400 controls. The ✅ equation gives $400 = 4 \times 100$, which is true. The ❌ equation gives $4 \times 400 = 100$, which is false.
+
+After either translation, translate back:
+
+1.  Cover the original.
+2.  Turn your version into the other form.
+3.  Compare the result with the original.
+
+Look for a condition that one form leaves out. Look also for an operation that the two forms apply in a different order. The [Check the finished pair symbol by symbol](#check-the-finished-pair-symbol-by-symbol) section gives the next check. No check can tell whether a translation keeps the meaning, so reviewers apply this rule by reading each pair.
+
+### 1.6.2 Check the finished pair symbol by symbol
+
+Check every [term](../chapters/defining-terms.llms.md#def-term) in the sentence against the formula, symbol by symbol. The words and the symbols must name the same quantity, the same data, and the same kind of average. When you change one, change the other in the same edit.
+
+> **NOTE:**
+>
+> **Example 6 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
 
 The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:
 
@@ -86,15 +156,15 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 5 (A sentence that names the wrong relation)**  
+> **Example 7 (A sentence that names the wrong relation)**  
 >
 > > ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
 > >
-> > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{1}$$
+> > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{2}$$
 > >
 > > ✅ The posterior probability of class $k$ is proportional to its prior $\pi_k$ times its class density $f_k(\vx)$:
 > >
-> > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{2}$$
+> > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{3}$$
 >
 > The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on $k$. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.
 
@@ -108,7 +178,7 @@ A sentence is either entirely in words or entirely in math. A single inline expr
 
 > **NOTE:**
 >
-> **Example 6 (Splitting a hybrid sentence)**  
+> **Example 8 (Splitting a hybrid sentence)**  
 >
 > > ❌ The reducible risk is zero if and only if $\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0$.
 > >
@@ -136,7 +206,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 
 > **NOTE:**
 >
-> **Example 7 (Adding the formula to a prose relationship)**  
+> **Example 9 (Adding the formula to a prose relationship)**  
 >
 > > ❌ If random variables $X$ and $Y$ are independent, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of their sum is the sum of their variances.
 > >
@@ -152,7 +222,7 @@ The line before a theorem, lemma or algorithm should be a complete sentence, or 
 
 > **NOTE:**
 >
-> **Example 8 (Introducing a theorem)**  
+> **Example 10 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -184,13 +254,13 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 9 (Displaying the normal equations)**  
+> **Example 11 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
 > > ✅ Setting the gradient to zero yields the normal equations:
 > >
-> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{3}$$
+> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{4}$$
 >
 > In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.
 
@@ -198,17 +268,17 @@ A displayed formula is part of the sentence around it, so it ends with the punct
 
 > **NOTE:**
 >
-> **Example 10 (Punctuating a display)**  
+> **Example 12 (Punctuating a display)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) of the outcomes is:
 > >
-> > $$\smean{\outvar} = \avgin \outvari \tag{4}$$
+> > $$\smean{\outvar} = \avgin \outvari \tag{5}$$
 > >
 > > where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
 > >
 > > ✅ The sample mean of the outcomes is
 > >
-> > $$\smean{\outvar} = \avgin \outvari, \tag{5}$$
+> > $$\smean{\outvar} = \avgin \outvari, \tag{6}$$
 > >
 > > where $\nobs$ is the number of observations.
 >
@@ -240,7 +310,7 @@ A proof, or any derivation that supports a result, never cites a solution to an 
 
 > **NOTE:**
 >
-> **Example 11 (Citing a result div)**  
+> **Example 13 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -262,7 +332,7 @@ Every result div states one result and every solution div answers one exercise, 
 
 > **NOTE:**
 >
-> **Example 12 (Citing a step instead of deriving it)**  
+> **Example 14 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -280,7 +350,7 @@ When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.htm
 
 > **NOTE:**
 >
-> **Example 13 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+> **Example 15 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
@@ -296,7 +366,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 
 > **NOTE:**
 >
-> **Example 14 (Deleting a symbol that is named and never used)**  
+> **Example 16 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -308,7 +378,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 15 (Naming the relation instead of tagging it)**  
+> **Example 17 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -324,7 +394,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 16 (Defining the lasso in the words of the ridge definition)**  
+> **Example 18 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -342,7 +412,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 17 (Moving an aside out of a statement)**  
+> **Example 19 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -364,7 +434,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 18 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 20 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -384,7 +454,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 19 (The logistic derivative in words and in symbols)**  
+> **Example 21 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -406,17 +476,17 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 > **NOTE:**
 >
-> **Example 20 (Markov’s inequality with its hypotheses in words)**  
+> **Example 22 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{6}$$
+> > \tag{7}$$
 > >
 > > ✅ Let $X$ be a nonnegative random variable ($X \ge 0$) with a finite expected value ($\E{X} < \infty$), and let $a$ be a positive number ($a > 0$). Then the probability that $X$ is at least $a$ is at most $\E{X}$ divided by $a$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{7}$$
+> > \tag{8}$$
 >
 > The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.
 
@@ -428,7 +498,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 21 (Adding convexity to the one-sided derivative test)**  
+> **Example 23 (Adding convexity to the one-sided derivative test)**  
 >
 > > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist. If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$) and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$), then $c$ is a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of $f$.
 > >
@@ -459,6 +529,8 @@ Table 1: Rules from the course that other chapters of this book cover
 Back to top
 
 ## References
+
+Clement, John. 1982. “Algebra Word Problem Solutions: Thought Processes Underlying a Common Misconception.” *Journal for Research in Mathematics Education* 13 (1): 16–30. <https://doi.org/10.2307/748434>.
 
 Halmos, Paul R. 1970. “How to Write Mathematics.” *L’Enseignement Mathématique* 16. <https://doi.org/10.5169/seals-43857>.
 

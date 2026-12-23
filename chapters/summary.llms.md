@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 08:40:50 (PST)
+Last modified: 2026-12-23 08:57:06 (PST)
 
 > **NOTE:**
 >
@@ -99,6 +99,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Use the present tense](../chapters/mathematical-writing.llms.md#use-the-present-tense) for what the text states, defines, and shows: “we show”, not “we will show”.
 
 - [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
+
+- [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
 
