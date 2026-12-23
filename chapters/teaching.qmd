@@ -466,8 +466,14 @@ whose [data set](https://morrison-lab.github.io/sds/model-validation.html#def-da
 that a reader can check every number in it by hand,
 and that is chosen to show how a method works
 rather than for what its answer says about the world
-[adapted from @wikipedia_toy_problem].
+[@wiktionary_toy; @wiktionary_example].
 
+:::
+
+::: {.callout-note collapse="true" title="Source"}
+Content adapted from @wikipedia_toy_problem,
+reworded for data analysis.
+The source's structure is not adapted.
 :::
 
 ::: {#exm-toy-example}
