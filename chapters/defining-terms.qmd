@@ -269,11 +269,11 @@ Follow these principles when introducing new [term](#def-term)s:
   so define integers $a$ and $b$ to be congruent modulo $n$
   when they leave the same remainder on division by $n$,
   and state as a theorem that the congruence holds exactly when $n \divides (a - b)$.
-  As of 2026-12-09, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) by remainders. <!-- removed-content-ok: mcs has since moved its definition from the divisibility form to the remainder form -->
   The divisibility form is shorter and is easier to use in proofs,
   but it does not say in what way $a$ and $b$ agree.
-  The name then tells the reader what the definition says,
+  With the remainder form, the name tells the reader what the definition says, <!-- removed-content-ok: reworded so "the name" points at the remainder form -->
   and each other form comes with the proof that it describes the same concept.
+  As of 2026-12-22, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) by remainders. <!-- removed-content-ok: mcs has since moved its definition from the divisibility form to the remainder form -->
   When the name's meaning does not pick one form,
   for example because the name is a person's name,
   choose by the rule for equivalent defining expressions under *Write the defining expression with the highest-level macros available* below.
@@ -1087,8 +1087,8 @@ Follow these principles when introducing new [term](#def-term)s:
 - **Keep an entrenched misnomer, and clarify it once:**
   Some names the literature has fixed are technically wrong,
   such as "linear regression" for a model with an [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term),
-  whose mean is an [affine](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-affine-function) [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors,
-  not a [linear](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-linear-function) one
+  whose mean is an [affine](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map) [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors,
+  not a [linear](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-linear-map) one
   (Ezra, 2026-10-28).
   Wherever the wording is yours, use the precise word:
   write "affine in the predictors" for a function with an intercept term,
