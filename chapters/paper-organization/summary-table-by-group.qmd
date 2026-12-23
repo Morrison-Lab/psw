@@ -22,7 +22,8 @@ The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold 
 | Bill length | 43.9 |
 | Bill depth | 17.2 |
 
-Mean bill length and depth of the Palmer penguins with bill measurements.
+Mean bill length and depth of the penguins with bill measurements,
+Palmer Archipelago, Antarctica, 2007 to 2009.
 
 :::
 
@@ -35,7 +36,8 @@ Mean bill length and depth of the Palmer penguins with bill measurements.
 | Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
 | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
 
-Mean bill length and depth of the Palmer penguins with bill measurements, by species.
+Mean bill length and depth of the penguins with bill measurements, by species,
+Palmer Archipelago, Antarctica, 2007 to 2009.
 
 :::
 
