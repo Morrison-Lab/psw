@@ -48,7 +48,7 @@ The same guidelines warn that other flaws can make a question harder without tes
 
 - **The question is negative.**
   "Which statement is not true?" is an example.
-  Ask a specific question instead, such as "What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 say about two cars whose speeds differ by 1 mile per hour?".
+  Ask a specific question instead, such as "What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 feet per mile per hour say about the predicted stopping distances of two cars whose speeds differ by 1 mile per hour?".
 - **The question is only a fragment.**
   State the question in full,
   so a prepared student can answer it
