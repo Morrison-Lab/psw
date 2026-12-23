@@ -113,6 +113,8 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 - The Conclusions follow from the results and match the design.
   Use causal language only when the identification strategy supports it,
   and name that strategy.
+- [Check the abstract](citations-evidence.qmd#check-summaries) against the main text,
+  and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations,
   and references to tables or figures.
 - Give 3 to 6 keywords,
