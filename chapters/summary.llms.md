@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:52:27 (PST)
+Last modified: 2026-12-22 17:59:48 (PST)
 
 > **NOTE:**
 >
@@ -155,7 +155,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
 - [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
 - [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
-- [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs).
+- [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.
 - [Put one idea in each sentence](../chapters/inclusive-writing.llms.md#put-one-idea-in-each-sentence).
 - [State every step and every point](../chapters/inclusive-writing.llms.md#state-every-step-and-every-point).
 - [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean).

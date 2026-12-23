@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:52:27 (PST)
+Last modified: 2026-12-22 17:59:48 (PST)
 
 > **NOTE:**
 >
@@ -156,6 +156,24 @@ A noun string is a row of nouns that act as adjectives, such as “test set erro
 > ❌ We performed an evaluation of the model’s prediction accuracy.
 >
 > ✅ We evaluated how accurately the model predicts.
+
+A hidden verb also appears as “the action noun of object”, often as the subject of a sentence. It pairs with a light verb that adds no meaning of its own, such as “perform”, “carry out”, “make”, or “conduct”. Use the verb that shares the noun’s root, as a gerund or a plain verb.
+
+> ❌ The decomposition of the matrix took several steps.
+>
+> ✅ Decomposing the matrix took several steps.
+
+> ❌ We carried out a multiplication of the two matrices.
+>
+> ✅ We multiplied the two matrices.
+
+A noun ending, such as -tion, -sion, -ance, or -al, only suggests a hidden verb. The test is whether a verb of the same root, such as “standardize”, “decompose”, or “multiply”, says the same without adding words. Keep the noun in these cases:
+
+- The noun names a quantity, object, or result rather than an action, as in “the variance of the outcome”, “the probability of default”, or “the moments of a distribution”.
+- The sentence is a definition that begins with the term. Keep the term as a noun and rewrite the rest, as in “Standardization of a feature means replacing each of its values with …”.
+- Later text refers back to the noun (“this decomposition”), or the verb would need a tense or agent that a gerund cannot carry, as in “the convergence of the algorithm”.
+
+In a review, flag an action noun used as a subject or object where its verb would do. Quote the line and give the verb rewrite. Do not flag a noun that fits one of these cases.
 
 # 8 Put one idea in each sentence
 

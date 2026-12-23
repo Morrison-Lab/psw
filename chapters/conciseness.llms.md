@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 17:52:27 (PST)
+Last modified: 2026-12-22 17:59:48 (PST)
 
 > **NOTE:**
 >
@@ -27,6 +27,7 @@ Concise writing conveys ideas efficiently, using only the words necessary to com
   - “make a decision” → “decide”
   - “give consideration to” → “consider”
   - “is able to” → “can”
+  - “the standardization of each feature” → “standardizing each feature” (see the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section)
 
 Remember: concise writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/avoid-cliches.llms.md#def-hedge) with false confidence.
 
@@ -68,7 +69,7 @@ Passive voice is the right choice in a few cases:
 - The receiver of the action is the topic of the paragraph, and the sentence is easier to follow with it as the subject.
 - The actor would be a vague “someone” or “one”, and no real person or group acts.
 
-When none of these applies, rewrite the sentence with an active verb.
+When none of these applies, rewrite the sentence with an active verb. Also [rewrite hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), as in “the decomposition of the matrix” → “decomposing the matrix”.
 
 # 4 Write about the ideas, not the document
 
