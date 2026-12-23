@@ -30,7 +30,7 @@ Guidelines for writing questions also warn about these flaws [@rush2016impact, B
 
 > ❌ What is the median of 9, 3, 8, 1, and 4?
 >
-> - −200
+> - $-200$
 > - 1,000
 > - 4,
 >   because it is the middle value

@@ -411,7 +411,7 @@ Follow its link for the reasons and the exceptions.
 - [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
   such as a correct option that is longer than the others,
   an option that does not fit the grammar of the question,
-  "all of the above", or "always".
+  "all of the above", "always", or "never".
 - [Ask each multiple-choice question in full](assessment.qmd#remove-clues-to-the-answer),
   without a negative such as "not true" and without information that no option needs.
 - [Count how often students chose each option](assessment.qmd#learn-from-the-wrong-answers),
@@ -419,6 +419,8 @@ Follow its link for the reasons and the exceptions.
   Replace a wrong option that almost no one chose,
   or drop it.
   Check the key, and then the wording, of a question that strong students missed as often as the others did.
+- [Compare the alignment plan with the course](assessment.qmd#learn-from-the-wrong-answers)
+  when most students missed every question on one objective.
 
 # Software text
 
