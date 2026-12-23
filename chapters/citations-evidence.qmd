@@ -781,7 +781,7 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 
 ::: {}
 
-> ✅ A *Poisson random variable* counts events in a fixed interval
+> ✅ A *Poisson random variable* counts events in a fixed interval <!-- check-term-links: allow: a quoted example, not running prose, and the extra div only separates the two versions for the citation check -->
 > [@wikipedia_poisson_distribution].
 
 :::
