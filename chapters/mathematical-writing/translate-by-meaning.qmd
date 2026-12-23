@@ -49,7 +49,7 @@ $$ {#eq-translate-mahalanobis}
 > Each eigenvector contributes the squared [coordinate](https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates) of $\devof{\vx}{\vecf{\mean}}$ along it, divided by its eigenvalue.
 
 The ❌ sentence pronounces the symbols.
-A reader who cannot read the formula cannot read that sentence either.
+A reader who cannot read the formula gains little from that sentence.
 The sentence is also ambiguous:
 its second "squared" could apply to $\vecf{\mean}$ alone or to the whole product.
 
@@ -67,7 +67,7 @@ To turn a sentence into a formula:
 
 1. Restate the sentence as a comparison of two quantities, with a verb that names the relation:
    "is", "exceeds", or "is at most".
-2. Define a symbol for each quantity.
+2. Define a symbol for each quantity that the comparison is built from.
    A symbol for a count stands for the number, not for the objects that are counted.
 3. Put the symbol for the relation between the two quantities.
 4. Apply the operations in the order that the meaning requires.
@@ -122,5 +122,5 @@ After either translation, translate back:
 Look for a condition that one form leaves out.
 Look also for an operation that the two forms apply in a different order.
 The [Check the finished pair symbol by symbol](#check-the-finished-pair-symbol-by-symbol) section gives the next check.
-No check can tell whether a translation keeps the meaning,
+No automated check can tell whether a translation keeps the meaning,
 so reviewers apply this rule by reading each pair.
