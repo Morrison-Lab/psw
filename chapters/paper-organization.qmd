@@ -258,7 +258,8 @@ fails a pull request that adds a heading or div title breaking these rules.
 []{#no-links-in-div-titles}Do not put a hyperlink in the title of a div,
 such as a definition, a result, an example, an exercise, a remark, or a callout
 (Ezra, 2026-12-23).
-The title names the item, and the body explains it,
+The title names the item,
+and the body explains it,
 so leave the title's words plain and link them where the body uses them.
 This covers a Markdown link, a bare URL, a cross-reference such as `@thm-x`,
 and a link that an extension adds to code when the page renders.
