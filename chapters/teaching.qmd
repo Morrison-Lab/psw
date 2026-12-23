@@ -71,8 +71,8 @@ Pose each task as an exercise, give students time to try it, and then show the s
 - Pose every data manipulation or analysis as an exercise,
   and show the code in the solution.
   Do not show the code first and explain it afterwards.
-The [first lesson](#start-the-course-with-a-whole-analysis) is an exception,
-because students cannot write the code yet.
+  The [first lesson](#start-the-course-with-a-whole-analysis) is an exception,
+  because students cannot write the code yet.
 - Pose every calculation, derivation, or proof as an exercise,
   and put the worked steps in the solution.
 - []{#ask-before-defining}Ask the question that a definition or theorem answers before stating it.
