@@ -56,8 +56,8 @@ with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#d
 
 > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}$.
 >
-> ✅ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}^2$,
-> where $\norm{\vy - \mX\vcoef}^2$ is the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \mX\vcoef}$,
+> where $\normsq{\vy - \mX\vcoef}$ is the sum of the squares of the entries of $\vy - \mX\vcoef$.
 
 The ❌ version has the same [minimizers](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer),
 but its formula has no square,
