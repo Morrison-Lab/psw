@@ -50,7 +50,7 @@ Each writer restates the sentence and cites the abstract
 > ❌ Accidental plagiarism often happens in college writing assignments
 > because students do not know how complicated proper paraphrasing and citation rules are.
 >
-> ✅ Many undergraduates do not realize how intricate the rules for paraphrasing and citing are,
+> ✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet,
 > so their coursework often contains plagiarism that they did not intend.
 
 The ❌ version replaces words one at a time
