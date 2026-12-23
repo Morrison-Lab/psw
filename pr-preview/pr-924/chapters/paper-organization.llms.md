@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 13:41:59 (PST)
+Last modified: 2026-12-23 14:11:25 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -152,7 +152,7 @@ A heading posing as a caption usually appears in the table of contents, takes on
 
 When the text compares groups, such as treatment arms or species, give the table that summarizes the data one column for each group, and one more column for all the groups together. A table with only the overall column hides the differences that the text goes on to discuss. The overall column describes the whole sample, so a reader can compare it with other samples.
 
-Show the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) in each column’s heading. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.
+Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.
 
 The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
 
