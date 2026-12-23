@@ -22,7 +22,7 @@ The arg min form helps the reader in two ways:
 > ❌ $\evcoef := \amin_{\vcoef} \normsq{\vy - \design\vcoef}$, as if $\design$ had a unique solution.
 >
 > ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$,
-> so $\evcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \design\vcoef$.
+> so $\evcoef$ is a [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of the sum of the squares of the entries of $\vy - \design\vcoef$.
 
 The first ❌ version repeats the objective on both sides of an inequality.
 The second ❌ version treats a set as a single value,
