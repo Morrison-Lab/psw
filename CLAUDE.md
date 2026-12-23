@@ -156,7 +156,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
     Quoting a flagged word in prose trips it too.
   - **No credit to the lab's own sites**: `check-self-credits` fails "adapted from", "source", "courtesy of" and similar phrases
     in the same sentence as a lab site or a lab repository name (the list is `.github/own-works.yml`).
-    A link to a lab page is fine as further reading, so write "see the [title](url) chapter of lds", not "adapted from lds".
+    A link to a lab page is fine as further reading, so write "see the chapter on ethics in lds", with a link on the chapter title, not "adapted from lds".
     Run `RC_BASE_REF=origin/main python3 ../gha/check-self-credits/check-self-credits.py` before the first push.
   The serial comma has its own bullet above, and a quotation that must keep its own list style takes `<!-- check-serial-comma: allow: <reason> -->`.
 - **Equation labels**: gha's `check-equation-labels` fails a `$$ ... $$` display a PR adds with no `{#eq-...}` after its closing `$$`,
