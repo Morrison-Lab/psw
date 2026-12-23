@@ -19,6 +19,7 @@ as the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-definin
 
 ### Adding convexity to the one-sided derivative test
 
+<!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
 <!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
 
 > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist.
