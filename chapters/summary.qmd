@@ -141,6 +141,11 @@ Follow its link for the reasons and the exceptions.
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
+- [Check each argument for reasoning errors](citations-evidence.qmd#check-for-fallacies):
+  - a [word used in two senses](citations-evidence.qmd#avoid-equivocation)
+  - an ["either ... or"](citations-evidence.qmd#avoid-false-dichotomies) whose options can both hold, or both fail
+  - a [conclusion assumed in a premise](citations-evidence.qmd#avoid-begging-the-question)
+  - a [conclusion that does not follow](citations-evidence.qmd#avoid-non-sequiturs)
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
@@ -297,7 +302,8 @@ Follow its link for the reasons and the exceptions.
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
 - [Connect each sentence to the one before it](conciseness.qmd#connect-each-sentence-to-the-one-before):
-  a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
+  a sentence that shares nothing with the text before it is a [non sequitur](citations-evidence.qmd#avoid-non-sequiturs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  so link it or move it.
 - [Make every word tell](conciseness.qmd#make-every-word-tell):
   cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
