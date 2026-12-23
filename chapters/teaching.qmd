@@ -468,9 +468,9 @@ and that is chosen to show how a method works
 rather than for what its answer says about the world.
 
 ::: {.callout-note collapse="true" title="Source"}
-This definition adapts the content of the Wikipedia article on toy problems [@wikipedia_toy_problem],
+Content adapted from a Wikipedia article on toy problems [@wikipedia_toy_problem],
 reworded for data analysis.
-It does not follow the article's structure.
+The source's structure is not adapted.
 :::
 
 :::
