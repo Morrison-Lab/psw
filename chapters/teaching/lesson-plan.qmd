@@ -218,7 +218,8 @@ but one rubric can grade how each report fits, checks, and interprets its model.
 :::
 
 ::: {.callout-note collapse="true" title="Source"}
-Content adapted from rules 1, 2, 3, 5, 6, and 10 of @timbers2026ten.
-The source's structure is not adapted,
-and the examples are new.
+Content adapted from rules 2, 3, 4, 6, 7, and 9 of @timbers2026ten.
+The advice to add to a project as the course goes on is adapted from rule 10 of the paper's [preprint](https://arxiv.org/abs/2602.02874),
+which numbers the rules differently.
+The order of topics and the examples are new.
 :::
