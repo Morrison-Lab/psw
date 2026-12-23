@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:48:44 (PST)
+Last modified: 2026-12-22 22:03:33 (PST)
 
 > **NOTE:**
 >
@@ -751,9 +751,9 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 >
 > **Example 33 (Naming a repeated chunk)**  
 >
-> > ❌ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
+> > ❌ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
-> > ✅ Source: `The loss is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.`
+> > ✅ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \prederri{i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \prederri{i} \predvar_i$.`
 >
 > Both versions print the same quantities. The ❌ version writes the difference `\eoutvar_i - \outvar_i` out twice. The ✅ version names it once, as the prediction error, and each formula shows at a glance what it is built from.
 
