@@ -2,16 +2,19 @@
 
 For every passage in your draft,
 be able to say where it came from:
-your own reasoning, your own data, or a source you can name.
+your own reasoning, your own data, a source you can name,
+or [common knowledge](#common-knowledge) in your field.
 A passage that you can neither derive nor trace is a warning sign.
-It may be another author's sentence
+The passage may be another author's sentence
 that you copied into old notes without a citation.
 
-Text from an AI writing assistant carries the same risk.
-A language model can reproduce sentences from the text it was trained on:
-researchers recovered hundreds of verbatim passages from the training data of one model, GPT-2
+Text from an AI writing assistant may also contain another author's sentences.
+A language model can memorize parts of the text it was trained on:
+by querying one model, GPT-2, in a deliberate attack,
+researchers extracted hundreds of verbatim text sequences from its training data
 [@carlini2021, Abstract].
-Such a sentence can arrive with no sign that it is a copy.
+Ordinary use is not an attack,
+but a model that has memorized a sentence can return it without naming the source.
 
 When you cannot trace a passage, do one of these:
 
@@ -25,17 +28,22 @@ When you cannot trace a passage, do one of these:
 
 <!-- no-figure: the example is about where a sentence came from; its one result is a single percentage -->
 
-A draft contains a sentence that no coauthor remembers writing:
+A draft about hospital waiting times, which are strongly skewed,
+contains a sentence that no coauthor remembers writing:
 
-> ❌ A sample size of 30 is large enough for the usual [confidence interval](https://morrison-lab.github.io/sds/inference.html#def-confidence-interval) for a mean.
+> ❌ A sample size of 30 is large enough for the usual [confidence interval](defining-terms.qmd#def-confidence-interval) for a mean.
 
 The authors cannot find where the sentence came from,
-so they test the claim with a simulation of skewed data like theirs:
+so they test the claim with a simulation and share the code:
 
-> ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential).
-> The 95% t interval for the mean contained the true mean in 93% of them.
+> ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential),
+> chosen because it is strongly skewed, like our waiting times.
+> The 95% t interval for the mean contained the true mean in 93% of the samples
+> (simulation standard error 0.3 percentage points),
+> so for data this skewed, 30 observations give slightly less than the stated coverage.
 
 The ❌ sentence sounds familiar, but familiarity is not a source.
-The ✅ sentences report something that the authors did and that a reader can repeat.
+The ✅ sentences report what the authors did,
+and the shared code lets a reader repeat it.
 
 :::
