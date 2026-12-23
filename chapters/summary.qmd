@@ -150,7 +150,8 @@ Follow its link for the reasons and the exceptions.
 - [Build a paraphrase from your own sentences](citations-evidence.qmd#paraphrase-in-your-own-structure).
   Swapping synonyms into a source's sentence is still copying, even with a citation.
 - [Know where each passage came from](citations-evidence.qmd#trace-every-passage):
-  your own reasoning, your own data, or a source you can name.
+  your own reasoning, your own data, a source you can name,
+  or common knowledge in your field.
   Cut a passage that you can neither derive nor trace.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),

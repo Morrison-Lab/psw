@@ -8,9 +8,8 @@ A citation does not make the copy acceptable:
 the citation credits the idea,
 and readers still take the wording to be your own.
 Copying of this kind can go unrecognized.
-In a study of 262 undergraduates,
+In a study of 262 undergraduates who had not yet had a lesson on paraphrasing,
 only about one in five recognized a reworded copy with a correct citation as plagiarism
-before a lesson on paraphrasing
 [@zwick2019, Evidence of student learning].
 
 To paraphrase a source:
@@ -50,8 +49,8 @@ Two writers restate the sentence, and both cite the abstract
 > ❌ Accidental plagiarism often happens in college writing assignments
 > because students do not know how complicated proper paraphrasing and citation rules are.
 >
-> ✅ Many undergraduates do not realize how intricate the rules for paraphrasing and citing are.
-> As a result, their coursework often contains plagiarism that they did not intend.
+> ✅ Many undergraduates do not realize how intricate the rules for paraphrasing and citing are,
+> so their coursework often contains plagiarism that they did not intend.
 
 The ❌ version replaces words one at a time
 and keeps the order of every phrase in the source.
