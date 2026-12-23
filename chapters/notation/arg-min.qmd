@@ -1,0 +1,42 @@
+Write a minimizer, or a maximizer, with arg min, or arg max.
+Do not compare it with every other point in an inequality.
+Then write "$\in$" between the minimizer and the arg min,
+unless a result you can cite shows that the minimizer is unique.
+
+The arg min form helps the reader in two ways:
+
+- It names the objective once, as one expression the reader can find,
+  and it matches the word "minimizes" in the prose.
+- It is a set,
+  so it does not claim that the minimizer exists or is unique.
+  A sentence about "the minimizer" claims both,
+  as the [uniqueness rule](defining-terms.qmd#the-claims-uniqueness) says.
+
+::: {#exm-write-a-minimizer}
+
+### Writing a least squares solution
+
+<!-- no-figure: the example rewrites one condition in prose and notation, and a figure would add nothing -->
+> ❌ $\hvcoef$ satisfies $\norm{\vy - \mX\hvcoef}^2 \le \norm{\vy - \mX\vcoef}^2$ for every $\vcoef$.
+>
+> ❌ $\hvcoef := \argmin_{\vcoef} \norm{\vy - \mX\vcoef}^2$, as if $\mX$ had a unique solution.
+>
+> ✅ $\hvcoef \in \argmin_{\vcoef} \norm{\vy - \mX\vcoef}^2$,
+> so $\hvcoef$ is a minimizer of the sum of the squares of the entries of $\vy - \mX\vcoef$.
+
+The first ❌ version repeats the objective on both sides of an inequality.
+The second ❌ version treats a set as a single value,
+which is wrong when the columns of $\mX$ are linearly dependent,
+since then many values of $\vcoef$ give the same minimum.
+
+:::
+
+Write "$:=$" or "$=$" before arg min
+only where a cited result shows that the arg min has exactly one element,
+and link that result.
+Otherwise write "a minimizer", not "the minimizer".
+
+Keep the inequality in the definition of a minimizer,
+and in the definition of arg min itself,
+as in the definition of a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer),
+since arg min is built from that inequality.

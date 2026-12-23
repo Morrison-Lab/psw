@@ -126,11 +126,11 @@ Follow these principles when introducing new [term](#def-term)s:
   the formula makes it exact and lets later derivations cite it.
   For example, define the ordinary least squares estimate
   of a parameter vector $\vec{\theta}$
-  as "the value of $\vec{\theta}$ that minimizes
+  as "a value of $\vec{\theta}$ that minimizes
   the [residual sum of squares](#def-rss)"
   *and* as
 
-  $$\hat{\vec{\theta}} := \arg\min_{\vec{\theta}} \text{RSS}(\vec{\theta}),$$
+  $$\hvparam \in \argmin_{\vparam} \RSS(\vparam),$$ {#eq-ols-estimate-example}
 
   not with only one of the two.
   Build the formula from terms already defined,
