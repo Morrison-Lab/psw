@@ -197,12 +197,12 @@ the first states the result in words, and the second states it as a displayed fo
 []{#name-predicates-in-formulas}
 The same holds inside a formula:
 write a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) in a formula as a named symbol, not as a phrase in words (Ezra, 2026-12-23).
-Name it in a sentence first, as in "Let $E(n)$ be the predicate "$n$ is even"",
+Name it in a sentence first, as in "Let $E(n)$ be the predicate "$n$ is even"", <!-- check-literal-math-letters: allow: E, O and n are the example's own names -->
 and then use the name.
 
 > ❌ $\forall n \in \mathbb{Z}, (\neg (n \text{ is even}) \Rightarrow n \text{ is odd})$
 >
-> ✅ $\all n \in \bbZ, (\neg E(n) \Rightarrow O(n))$, where $O(n)$ is the predicate "$n$ is odd".
+> ✅ $\all n \in \bbZ, (\neg E(n) \Rightarrow O(n))$, where $O(n)$ is the predicate "$n$ is odd". <!-- check-literal-math-letters: allow: E, O and n are the example's own names -->
 
 A condition in set-builder notation, as in "the set of integers that are even", is a different case, which this rule leaves alone.
 
