@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:41:16 (PST)
+Last modified: 2026-12-22 21:51:07 (PST)
 
 > **NOTE:**
 >
@@ -111,6 +111,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
+- [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
 - When a sentence says that the notes already did something, [link the words that name the work](../chapters/citations-evidence.llms.md#link-claims-about-earlier-work) to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.
 - [Link the words that name a theorem, method, or dataset](../chapters/citations-evidence.llms.md#link-the-words) to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.

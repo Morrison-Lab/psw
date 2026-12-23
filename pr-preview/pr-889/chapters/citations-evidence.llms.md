@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:41:16 (PST)
+Last modified: 2026-12-22 21:51:07 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -349,7 +349,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
 >
 > A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.
 
@@ -417,13 +417,15 @@ Place citations immediately after the claim or claims they support. A citation a
 >
 > **Example 16 (Placing a citation after a definition)**  
 >
-> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
+> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
 >
 > The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the [term](../chapters/defining-terms.llms.md#def-term).
 
 # 14 Cite a source once per passage
+
+## 14.1 Cite once, at the claim
 
 Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as `[@key, p. 5]`. The rule to cite a Wikipedia article once, where its [term](../chapters/defining-terms.llms.md#def-term) is defined, is a case of this one.
 
@@ -431,11 +433,27 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 >
 > **Example 17 (Citing one source once in a definition)**  
 >
-> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
-> >
-> > ✅ A *Poisson random variable* counts events in a fixed interval. Source: Wikipedia contributors ([2026](#ref-wikipedia_poisson_distribution)).
+> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
-> Both versions credit the same article. The second one does it once, in the source line that closes the div.
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
+>
+> Both versions credit the same article. The second one does it once, at the end of the sentence that the article supports.
+
+## 14.2 Cite at the end of the sentence, not in a “Source:” line
+
+When a citation only credits the source of a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), put it at the end of the sentence that it supports, as `[@key]`. Do not move it to a separate `Source: @key.` line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.
+
+> **NOTE:**
+>
+> **Example 18 (Crediting the source of a definition)**  
+>
+> > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
+> >
+> > ✅ A *theorem* is a statement that has been proved ([Wikipedia contributors 2026b](#ref-wikipedia_theorem)).
+>
+> Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.
+
+This rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) section asks.
 
 # 15 Best practices
 
@@ -485,7 +503,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the definition or theorem div with a line `Source: @key [locator]`. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 18](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -511,7 +529,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 18 (Crediting Chebyshev’s inequality)**  
+> **Example 19 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -613,7 +631,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 19 (Naming the author who uses a word)**  
+> **Example 20 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -638,7 +656,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 20 (Dating a claim about a package)**  
+> **Example 21 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -715,4 +733,6 @@ Tchébychef, P. L. 1867. “Des Valeurs Moyennes.” *Journal de Mathématiques 
 
 Vapnik, Vladimir N. 1998. *Statistical Learning Theory*. Wiley. <https://www.wiley.com/en-us/Statistical+Learning+Theory-p-9780471030034>.
 
-Wikipedia contributors. 2026. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+Wikipedia contributors. 2026a. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+
+Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.

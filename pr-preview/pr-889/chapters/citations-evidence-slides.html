@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 21:41:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 21:51:07 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -703,7 +703,7 @@
 <p><span class="theorem-title"><strong>Example 11 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval.</p>
-<p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
+<p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
 </blockquote>
 <p>A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.</p>
 </div>
@@ -773,8 +773,8 @@
 <div id="exm-place-citation" class="theorem example">
 <p><span class="theorem-title"><strong>Example 16 (Placing a citation after a definition)</strong></span> &nbsp;</p>
 <blockquote>
-<p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
-<p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>.</p>
+<p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
+<p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
 </blockquote>
 <p>The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the <a href="../chapters/defining-terms.html#def-term">term</a>.</p>
 </div>
@@ -784,15 +784,39 @@
 </section>
 <section class="slide level2">
 
+<h3 data-number="14.1" id="cite-once-at-claim"><span class="header-section-number">14.1</span> Cite once, at the claim</h3>
+</section>
+<section class="slide level2">
+
 <p>Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as <code>[@key, p. 5]</code>. The rule to cite a Wikipedia article once, where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, is a case of this one.</p>
 <div id="exm-cite-once" class="theorem example">
 <p><span class="theorem-title"><strong>Example 17 (Citing one source once in a definition)</strong></span> &nbsp;</p>
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 <blockquote>
-<p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
-<p>✅ A <em>Poisson random variable</em> counts events in a fixed interval. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>.</p>
+<p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026a</a>)</span>.</p>
 </blockquote>
-<p>Both versions credit the same article. The second one does it once, in the source line that closes the div.</p>
+<div>
+<blockquote>
+<p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <!-- check-term-links: allow: a quoted example, not running prose, and the extra div only separates the two versions for the citation check --> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
+</blockquote>
 </div>
+<p>Both versions credit the same article. The second one does it once, at the end of the sentence that the article supports. <!-- removed-content-ok: the source line is replaced by a citation at the end of the sentence --></p>
+</div>
+<h3 data-number="14.2" id="cite-at-sentence-end"><span class="header-section-number">14.2</span> Cite at the end of the sentence, not in a “Source:” line</h3>
+</section>
+<section class="slide level2">
+
+<p>When a citation only credits the source of a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, put it at the end of the sentence that it supports, as <code>[@key]</code>. Do not move it to a separate <code>Source: @key.</code> line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.</p>
+<div id="exm-cite-at-sentence-end" class="theorem example">
+<p><span class="theorem-title"><strong>Example 18 (Crediting the source of a definition)</strong></span> &nbsp;</p>
+<!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
+<blockquote>
+<p>❌ A <em>theorem</em> is a statement that has been proved. Source: <span class="citation" data-cites="wikipedia_theorem">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026b</a>)</span>.</p>
+<p>✅ A <em>theorem</em> is a statement that has been proved <span class="citation" data-cites="wikipedia_theorem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span>.</p>
+</blockquote>
+<p>Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.</p>
+</div>
+<p>This rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the <a href="../chapters/citations-evidence.html#adapting-another-courses-material">Adapting another course’s material</a> section asks.</p>
 </section>
 <section id="best-practices" class="slide level2" data-number="15">
 <h2><span class="header-section-number">15</span> Best practices</h2>
@@ -858,7 +882,7 @@
 <section class="slide level2">
 
 <p>When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.</p>
-<p>When the credit is only a citation, end the definition or theorem div with a line <code>Source: @key [locator]</code>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
+<p>When the credit is only a citation, end the last sentence of the definition or theorem with the citation <code>[@key, locator]</code>, as in <a href="#/exm-cite-at-sentence-end" class="quarto-xref">Example&nbsp;18</a>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
 <p>Apply the rule to:</p>
 <ul>
 <li>named theorems, inequalities, and algorithms;</li>
@@ -880,7 +904,7 @@
 </ul>
 <p>Never cite an unauthorized copy, and never fill in a title, volume, or page number from memory.</p>
 <div id="exm-cite-original" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Chebyshev’s inequality bounds the probability that …</p>
 <p>✅ Chebyshev’s inequality bounds the probability that … Bienaymé derived the bound <span class="citation" data-cites="bienayme1853">(<a href="#/references" role="doc-biblioref" onclick="">Bienaymé 1853</a>)</span>, and Tchébychef proved a more general form <span class="citation" data-cites="tchebichef1867">(<a href="#/references" role="doc-biblioref" onclick="">Tchébychef 1867</a>)</span>. A modern treatment is in <span class="citation" data-cites="blitzstein2019introduction">Blitzstein and Hwang (<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span>.</p>
@@ -962,7 +986,7 @@
 <p>When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or <a href="../chapters/avoid-cliches.html#def-hedge">hedge</a> it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.</p>
 <p>If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.</p>
 <div id="exm-name-the-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Naming the author who uses a word)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Naming the author who uses a word)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Some authors call the part of the error that no model can remove “irreducible”.</p>
 <p>✅ <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, 18</a>)</span> call the part of the error that no model can remove the “irreducible error”.</p>
@@ -986,7 +1010,7 @@
 <p>Write the date itself, not a word relative to the time of writing, as <a href="../chapters/word-choice.html#give-a-date-or-a-version-instead-of-a-time-relative-word">Give a date or a version instead of a time-relative word</a> explains.</p>
 <p>A claim that cannot change needs no date. A mathematical identity, a definition, a statement about a named version of a language or package, and the date of a past event stay true. A vendor’s distinction between two of its own features is not in this group: the vendor can merge or rename the features in any release.</p>
 <div id="exm-date-volatile-claims" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Dating a claim about a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Dating a claim about a package)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The package is not on CRAN, so install it from GitHub.</p>
 <p>✅ The package was not on CRAN as of 2026-03-01, so install it from GitHub.</p>
@@ -1484,7 +1508,10 @@ Tchébychef, P. L. 1867. <span>“Des Valeurs Moyennes.”</span> <em>Journal de
 Vapnik, Vladimir N. 1998. <em>Statistical Learning Theory</em>. Wiley. <a href="https://www.wiley.com/en-us/Statistical+Learning+Theory-p-9780471030034">https://www.wiley.com/en-us/Statistical+Learning+Theory-p-9780471030034</a>.
 </div>
 <div id="ref-wikipedia_poisson_distribution" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026. <em>Poisson Distribution — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Poisson_distribution">https://en.wikipedia.org/wiki/Poisson_distribution</a>.
+Wikipedia contributors. 2026a. <em>Poisson Distribution — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Poisson_distribution">https://en.wikipedia.org/wiki/Poisson_distribution</a>.
+</div>
+<div id="ref-wikipedia_theorem" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026b. <em>Theorem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theorem#Terminology">https://en.wikipedia.org/wiki/Theorem#Terminology</a>.
 </div>
 </div>
 </section>
