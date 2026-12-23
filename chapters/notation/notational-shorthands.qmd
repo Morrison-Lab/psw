@@ -4,8 +4,10 @@ The commonest case is leaving the limits off a sum, product, or integral,
 as in $\sum_x f(x)$.
 In permanent writing (notes, papers, and published slides),
 write the full form instead:
-$\sum_{x \in \mathcal{R}(X)} f(x)$,
-where $\mathcal{R}(X)$ is the set of values that $X$ can take.
+<!-- check-literal-math-letters: allow: generic notation example, not a predictor -->
+$\sum_{x \in \rangef{X}} f(x)$,
+<!-- check-literal-math-letters: allow: generic notation example, not a predictor -->
+where $\rangef{X}$ is the set of values that $X$ can take.
 
 The full form costs the writer a few characters
 and saves every reader a guess.
@@ -14,7 +16,8 @@ and readers who work out different answers
 will disagree about what the expression means.
 The full form also exposes mistakes.
 If a count variable takes only non-negative values,
-a sum written as $\sum_{x \in \mathbb{Z}}$ shows the wrong set at a glance,
+<!-- check-literal-math-letters: allow: generic notation example, not a predictor -->
+a sum written as $\sum_{x \in \bbZ}$ shows the wrong set at a glance,
 while $\sum_x$ hides the same mistake.
 
 Give the limits of every sum, product, and integral,
@@ -27,12 +30,14 @@ catalogs common shorthands and their full forms.
 ::: {#exm-notational-shorthand}
 
 ### Writing out the limits of a sum and the range of an index
+<!-- no-figure: a notation example with no data, model, or result to plot -->
 
 For a discrete random variable $X$:
 
 > ❌ $\text{E}[X] = \sum_x x \Pr(X = x)$
 >
-> ✅ $\text{E}[X] = \sum_{x \in \mathcal{R}(X)} x \Pr(X = x)$
+> <!-- check-literal-math-letters: allow: generic notation example, not a predictor -->
+> ✅ $\text{E}[X] = \sum_{x \in \rangef{X}} x \Pr(X = x)$
 
 For the likelihood [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of $n$ independent observations $x_1, \ldots, x_n$:
 

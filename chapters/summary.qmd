@@ -330,6 +330,8 @@ Follow its link for the reasons and the exceptions.
 - [Refute common misconceptions](teaching.qmd#refute-common-misconceptions)
   where the concept is defined or first used.
 - [Revisit earlier units in later exercises](teaching.qmd#revisit-earlier-units-in-later-exercises).
+- [Make a lab section's exercises apply the method in its heading](teaching.qmd#write-labs-for-both-languages-and-any-computer):
+  fit and interpret the model that the heading names, after any data loading and exploration.
 - [Write labs in both R and Python](teaching.qmd#write-labs-for-both-languages-and-any-computer)
   that run on any computer.
 - Keep definitions and results out of labs:

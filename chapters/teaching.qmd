@@ -18,6 +18,7 @@ format:
 Lecture notes, slides, and problem sets teach rather than report.
 The general rules for scientific writing in the other chapters still apply.
 This chapter adds the rules that apply to teaching materials in particular.
+<!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, which no figure shows -->
 
 # Teaching writing and writing for peers
 
@@ -297,7 +298,9 @@ whether a block belongs to the mathematical development
 or speaks to the reader about something else.
 
 - A remark (`#rem-`) holds commentary on the definition, result, or example just before it,
-  such as a synonym or an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.
+  such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.
+  A synonym stays in the div of the [term](defining-terms.qmd#def-term) it names,
+  as the "Name the synonyms" guideline in the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section says.
 - A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
   - `.callout-warning` holds a common mistake the reader might make.
   - `.callout-tip` holds study or software advice, such as an R idiom.
@@ -313,11 +316,13 @@ because it speaks to the reader.
 
 # Moving a software tip out of a remark
 
+<!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
+
 > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function),
 > a remark says: "R's `plogis()` computes this function."
 >
 > ✅ That sentence goes in a `.callout-tip` after the definition.
-> A remark after the definition says that some texts call the function the sigmoid or the expit.
+> A remark after the definition says that some texts denote the function by the Greek letter sigma.
 
 The ✅ version keeps the remark about the definition itself
 and puts the advice on using R where a reader looks for advice.
@@ -407,7 +412,7 @@ When a symbol or convention has more than one common form,
 state the one the notes use and name the others a reader will encounter elsewhere.
 Put the alternatives in the definition div or in a callout beside it.
 For example, some sources include 0 in the natural numbers and others exclude it,
-so write $\mathbb{N}_0$ or $\mathbb{N}^+$ to make the choice explicit.
+so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
 
 # Lead with the simplest correct form of a definition
 
@@ -944,6 +949,10 @@ in every course and every teaching repository, not only to one course.
   Either keep both exercises,
   or keep the replaced one as an outtake:
   leave its file in place and stop including it.
+- Make a lab section's exercises apply the method in its heading (Ezra, 2026-11-12).
+  A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it.
+  Loading and exploring the data come before those exercises, not instead of them.
+  A lab section whose exercises never use its method gives the reader no practice with that method.
 - Tell students where to get the data.
 - Point students only to places they can open.
   Students read a course's published site, not its repository,
