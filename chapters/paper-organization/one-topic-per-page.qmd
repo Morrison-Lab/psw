@@ -21,7 +21,7 @@ because the variance of a variable is its covariance with itself. <!-- check-ter
 ::: {#exm-one-topic-per-page}
 # Splitting a page that holds two topics
 <!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
-The mathematics prerequisites site once had a page titled "Definite matrices and determinants". <!-- check-term-links: allow: quoted title, not a use of the term -->
+The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled "Definite matrices and determinants". <!-- check-term-links: allow: quoted title, not a use of the term -->
 Its sections on definiteness never used the determinant,
 and its sections on the determinant never used definiteness.
 Determinants moved to a page of their own.
