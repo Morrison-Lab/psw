@@ -136,6 +136,86 @@ The ✅ version shows the definition on its own line.
 
 :::
 
+#### Link each reason inside the math
+
+When a step's justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
+link the justification itself, inside the math,
+as in `\href{url}{\text{linearity of expectation}}`.
+Do not also list the reasons in a sentence before or after the display:
+the reader then meets each reason once, at the step that uses it,
+and one list cannot drift out of step with the other.
+
+::: {#exm-link-reason-inside-math}
+
+### Linking a step's reason in the display
+
+<!-- no-figure: a derivation display has no data to plot -->
+<!-- check-page-figures: allow: the page shows derivation layout, which a figure cannot illustrate -->
+
+::: {.notation}
+
+Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation)
+needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
+
+> ❌ The first two steps use linearity of expectation, <!-- check-term-links: allow: the example's subject -->
+> and the third uses the expectation of a constant. <!-- check-term-links: allow: the example's subject -->
+> $$
+> \begin{aligned}
+> \E{aX + b}
+> &= \E{aX} + \E{b} && \text{(linearity)}\\
+> &= a \E{X} + \E{b} && \text{(linearity)}\\
+> &= a \E{X} + b && \text{(constant)}
+> \end{aligned}
+> $$ {#eq-reasons-listed-twice}
+
+::: {.content-hidden when-format="docx"}
+
+> ✅
+> $$
+> \begin{aligned}
+> \E{aX + b}
+> &= \E{aX} + \E{b}
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> &= a \E{X} + \E{b}
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> &= a \E{X} + b
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
+> \end{aligned}
+> $$ {#eq-reasons-linked-in-math}
+
+:::
+
+::: {.content-visible when-format="docx"}
+
+> ✅ Word output cannot render a link inside math,
+> so this block shows the source of the display.
+> It states each reason once, as a link at its step.
+>
+> ```latex
+> \begin{aligned}
+> \E{aX + b}
+> &= \E{aX} + \E{b}
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> &= a \E{X} + \E{b}
+> && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> &= a \E{X} + b
+> && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
+> \end{aligned}
+> ```
+
+:::
+
+The ❌ version states each reason in the sentence and again in the display.
+The ✅ version states each reason once, as a link at its step.
+
+:::
+
+:::
+
+A bare `#` in the link target works in HTML output.
+In PDF output, a target inside a theorem or proof box needs `\#`,
+so a notes repository with PDF output escapes it in a filter before using a fragment link.
+
 #### Have a checker read every step
 
 In a notes repository,
