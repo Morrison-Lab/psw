@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 14:37:19 (PST)
+Last modified: 2026-12-23 14:56:30 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -152,22 +152,29 @@ A heading posing as a caption usually appears in the table of contents, takes on
 
 When the text compares groups, such as treatment arms or species, give the table that summarizes the data one column for each group, and one more column for all the groups together. A table with only the overall column hides the differences that the text goes on to discuss. The overall column describes the whole sample, so a reader can compare it with other samples.
 
-Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.
+Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, as the [Tables](../chapters/manuscript-submission.llms.md#tables) section suggests. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.
 
 The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
 
-> ❌ The mean bill depth of the 342 penguins with bill measurements is 17.2 mm.
->
-> ✅ [Table 1](#tbl-penguins-by-species) summarizes the bills of each species, and of all the penguins together.
+❌ [Table 1](#tbl-penguins-overall) has only the overall column.
+
+| Mean (mm)   | Overall (n = 342) |
+|-------------|-------------------|
+| Bill length | 43.9              |
+| Bill depth  | 17.2              |
+
+Table 1: Mean bill length and depth of the penguins with bill measurements, Palmer Archipelago, Antarctica, 2007 to 2009.
+
+✅ [Table 2](#tbl-penguins-by-species) adds one column for each species.
 
 | Mean (mm) | Overall (n = 342) | Adelie (n = 151) | Chinstrap (n = 68) | Gentoo (n = 123) |
 |----|----|----|----|----|
 | Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
 | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
 
-Table 1: Mean bill length and depth of the Palmer penguins with bill measurements, by species.
+Table 2: Mean bill length and depth of the penguins with bill measurements, by species, Palmer Archipelago, Antarctica, 2007 to 2009.
 
-Only the table shows that Gentoo penguins have shallower bills than the other two species.
+The species columns show that Gentoo penguins have shallower bills than the other two species. The overall mean of 17.2 mm hides that difference.
 
 ## 4.4 Manuscript layout for journal submission
 
