@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 09:03:06 (PST)
+Last modified: 2026-12-23 09:16:34 (PST)
 
 > **NOTE:**
 >
@@ -172,6 +172,8 @@ In the first lesson, have students answer one real question from start to finish
 
 Students cannot write this code yet, so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution). Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.
 
+To plan the first lesson:
+
 - Choose a question that one plot or one short table answers.
 - Keep the code to a few lines that a beginner can run.
 - Ask students to change one part of the code, such as the month or the variable, and to say what changed in the plot.
@@ -195,7 +197,9 @@ Students should quickly see:
 - what each column records;
 - why someone would ask the question.
 
-If they cannot, they spend the lesson on the background of the data instead of on the method that the lesson teaches. Data from your own research are a common trap, because they look simple to you after years in the field.
+If they cannot, they spend the lesson on the background of the data instead of on the method that the lesson teaches. Data from your own research look simple to you after years in the field, so you may skip the background that students need.
+
+To choose a dataset:
 
 - Start from the dataset that the [reference texts](#match-datasets-and-assignments-to-the-reference-texts) use. If students cannot picture its rows, replace it, and give that as the reason.
 - Ask someone outside your field to look at the first rows and say what one row is.
@@ -231,6 +235,8 @@ Give feedback while the student is still working on the exercise. Where code can
 
 Some features of a language look like mistakes to a newcomer. Say what the feature makes easier, or what problem it solved for its designers. A student who knows the reason is less likely to be frustrated by the feature or to avoid the tool.
 
+To explain a feature:
+
 - Look up the reason, and cite where you found it.
 - If you find no source for the reason, say what the feature does, and do not guess why.
 
@@ -246,7 +252,9 @@ Some features of a language look like mistakes to a newcomer. Say what the featu
 
 ### 2.3.5 Prepare the notes for live coding
 
-In class, pose the task as an exercise first. Then type its solution and say why you write each line, while students type it too. A slide of finished code hides the order in which you wrote it and the errors you fixed on the way. Typing also slows you to a pace that students can follow.
+In class, pose the task as an exercise first. Then type its solution, and say why you write each line, while students type it too. A slide of finished code hides the order in which you wrote it and the errors you fixed on the way. Typing also slows you to a pace that students can follow.
+
+To prepare for the class:
 
 - Give students a starting file that loads the packages and the data.
 - Put the finished code in the notes, so a student who falls behind can copy it and catch up.
@@ -255,7 +263,7 @@ In class, pose the task as an exercise first. Then type its solution and say why
 
 ### 2.3.6 Limit a project so that one rubric fits
 
-A project lets students carry one analysis from raw data to a report. A class of open-ended projects is slow to grade, because each one needs its own standard. Fix some parts of the project and leave the others to the student.
+A project lets students carry one analysis from raw data to a report. A class of open-ended projects is slow to grade, because each one needs its own standard. Fix some parts of the project, and leave the others to the student:
 
 - Fix the parts that the rubric grades, such as the method, the language, or the length.
 - Let students choose the question. Let them choose the dataset too, from a list or from their own research.
