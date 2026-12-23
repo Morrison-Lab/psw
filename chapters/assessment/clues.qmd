@@ -1,0 +1,58 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+A multiple-choice question should be hard only for a student who has not learned the objective.
+A clue in the wording lets a student find the answer without that knowledge.
+In the study of veterinary exams,
+questions with an implausible [distractor](#def-distractor) were easier
+and separated strong students from weak ones less well [@rush2016impact, Results].
+
+Guidelines for writing questions also warn about these flaws [@rush2016impact, Background]:
+
+- **The correct option is the longest.**
+  Writers add qualifications to make the correct option exactly right.
+  Give every option a similar length and level of detail.
+- **An option does not fit the grammar of the question.**
+  Read each option as a completion of the question.
+- **The correct option repeats a word from the question.**
+  Use the word in every option or in none.
+- **An option is "all of the above".**
+  A student who recognizes two correct options can choose it without judging the rest.
+  List only specific options.
+- **An option contains "always" or "never".**
+  Students learn that such options are usually false.
+  Reword the option without the absolute word.
+
+::: {#exm-option-clues}
+
+# Options that give the answer away
+
+<!-- no-figure: the example is a multiple-choice question about five numbers -->
+
+> ❌ What is the median of 9, 3, 8, 1, and 4?
+>
+> - $-200$
+> - 1,000
+> - 4,
+>   because it is the middle value
+>   once the list is sorted from smallest to largest
+
+The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9,
+so no student would compute them.
+The correct option is also the only one with an explanation.
+A student who has never heard of a median can still choose it.
+The options in @exm-distractor remove both clues.
+
+:::
+
+The same guidelines warn that other flaws can make a question harder without testing the objective:
+
+- **The question is negative.**
+  "Which statement is not true?" is an example.
+  Ask a specific question instead, such as "What does a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of 3.93 feet per mile per hour say about the predicted stopping distances of two cars whose speeds differ by 1 mile per hour?".
+- **The question is only a fragment.**
+  State the question in full,
+  so a prepared student can answer it
+  before reading the options.
+- **The question holds information that no option needs.**
+  Cut it,
+  unless choosing the relevant information is the objective.

@@ -32,6 +32,12 @@ Follow its link for the reasons and the exceptions.
 - [Name a function's inputs as arguments, and make the analyst's choice the subject](defining-terms.qmd#definition-arguments-and-choices):
   never say that inputs "vary" or that data are "fixed",
   and open the definition of a chosen object with the choice.
+- [Name the synonyms](defining-terms.qmd#guidelines-for-defining-terms):
+  list every name of a concept in its `#def-` div title, separated by commas, with the primary name first,
+  bold each name where it first appears in the definition,
+  and say which one the document uses.
+  Name each near-synonym in the definition block or in a callout beside it,
+  and state how it differs.
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](defining-terms.qmd#cite-defined-name-entries)
   as an ordinary `[@key]` citation at the end of the defining sentence,
   never as a link on the bolded name,
@@ -104,7 +110,8 @@ Follow its link for the reasons and the exceptions.
   A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter,
   even a capital Alpha that prints like a Latin A.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
-  and keep the pairing the same everywhere.
+  keep the pairing the same everywhere,
+  and show in a definition's display the quantity that its name describes.
 - [Give each quantity](notation.qmd#give-each-quantity-its-own-symbol) its own symbol:
   never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
@@ -146,6 +153,11 @@ Follow its link for the reasons and the exceptions.
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
+- [Check each argument for reasoning errors](citations-evidence.qmd#check-for-fallacies):
+  - a [word used in two senses](citations-evidence.qmd#avoid-equivocation)
+  - an ["either ... or"](citations-evidence.qmd#avoid-false-dichotomies) whose options can both hold, or both fail
+  - a [conclusion assumed in a premise](citations-evidence.qmd#avoid-begging-the-question)
+  - a [conclusion that does not follow](citations-evidence.qmd#avoid-non-sequiturs)
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
@@ -158,6 +170,10 @@ Follow its link for the reasons and the exceptions.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
+- [Link the name of a set of notes, a book, or a website](citations-evidence.qmd#link-named-sites)
+  to its home page,
+  even when the same sentence links to one of its pages,
+  and put a word between the two links.
 - When a sentence says that the notes already did something,
   [link the words that name the work](citations-evidence.qmd#link-claims-about-earlier-work)
   to the place that did it,
@@ -302,7 +318,8 @@ Follow its link for the reasons and the exceptions.
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
 - [Connect each sentence to the one before it](conciseness.qmd#connect-each-sentence-to-the-one-before):
-  a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
+  a sentence that shares nothing with the text before it is a [non sequitur](citations-evidence.qmd#avoid-non-sequiturs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  so link it or move it.
 - [Make every word tell](conciseness.qmd#make-every-word-tell):
   cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
@@ -310,11 +327,16 @@ Follow its link for the reasons and the exceptions.
   when you keep a contrast, say who holds the other reading and cite a source.
 - [Write about the subject rather than the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
   and give quoted or listed material without first describing it.
+- [Say something in every block](conciseness.qmd#say-something-in-every-block):
+  a remark, callout, or section that only points elsewhere, such as "(see Figure 1)", has no content. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
+  State what the target shows, or delete the block and link the target from the phrase that names it.
 - [Put a list of three or more phrases in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.
 
 # Teaching materials
+
+## Notes for students
 
 - [Build the lecture from exercises and solutions](teaching.qmd#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](teaching.qmd#exm-exercise-before-definition).
@@ -384,6 +406,47 @@ Follow its link for the reasons and the exceptions.
   the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](citations-evidence.qmd#material-from-your-own-work),
   and remove any existing credit to your own work, but keep what that work itself credits.
+
+## Assessments
+
+- [Name a task that you can see and grade](assessment.qmd#state-each-learning-objective-as-a-task) in every objective.
+  Say what counts as an acceptable answer, and what the student may use.
+- [Draft the exam or project first](assessment.qmd#draft-the-final-questions-before-the-lesson),
+  then plan practice that builds toward its questions,
+  and add only the notes that the practice needs.
+  Give a short check of understanding every 10 to 15 minutes of class.
+- [Pair every question with an objective](assessment.qmd#match-each-question-to-an-objective)
+  and with practice that the course gave.
+  Add a question for an objective that no assessment tests,
+  or drop the objective.
+  Cut a question that has no objective,
+  or add the objective and its practice.
+- [Give each question part one task](assessment.qmd#ask-for-one-task-per-question) and its own points, <!-- check-term-links: allow: points here are exam credit, not geometric points -->
+  and say what form the answer takes.
+- [Supply a new number](assessment.qmd#ask-for-one-task-per-question)
+  when one part needs the answer to an earlier part.
+- [Write the solution and its rubric](assessment.qmd#ask-for-one-task-per-question) with the question.
+- [Leave room for a complete answer](assessment.qmd#match-the-space-to-the-answer),
+  and check it in the rendered student PDF.
+  Start each question on its own page by default.
+- [Work the exam from the student copy](assessment.qmd#work-the-exam-as-a-student)
+  before you give it,
+  then compare your answers with the key.
+- [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
+  Two good wrong options are enough.
+- [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
+  such as a correct option that is longer than the others,
+  an option that does not fit the grammar of the question,
+  "all of the above", "always", or "never".
+- [Ask each multiple-choice question in full](assessment.qmd#remove-clues-to-the-answer),
+  without a negative such as "not true" and without information that no option needs.
+- [Count how often students chose each option](assessment.qmd#learn-from-the-wrong-answers),
+  then explain common mistakes in class and in the notes.
+  Replace a wrong option that almost no one chose,
+  or drop it.
+  Check the key, and then the wording, of a question that strong students missed as often as the others did.
+- [Compare the alignment plan with the course](assessment.qmd#learn-from-the-wrong-answers)
+  when most students missed every question on one objective.
 
 # Software text
 

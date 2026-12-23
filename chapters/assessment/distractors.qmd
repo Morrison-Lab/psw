@@ -1,0 +1,54 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+::: {#def-distractor}
+
+# Distractor
+
+<!-- check-informal-definitions: allow: no other word here is a defined technical term, and "question" matches only the title "Aligned question" -->
+A **distractor** is an incorrect option in a multiple-choice question [@wiktionary_distractor].
+
+:::
+
+::: {#exm-distractor}
+
+# Distractors that each show one mistake
+
+<!-- no-figure: the example is a multiple-choice question about five numbers -->
+
+> ✅ What is the median of 9, 3, 8, 1, and 4?
+>
+> - 4
+> - 5
+> - 8
+
+The correct option is 4, the middle value of 1, 3, 4, 8, and 9.
+The other two options are [distractor](#def-distractor)s.
+A student who picks 5 computed the mean, 25/5.
+A student who picks 8 took the middle value without sorting the list first.
+
+:::
+
+A [distractor](#def-distractor) is useful
+when a student with a particular misunderstanding would choose it,
+because the choice then tells you what to explain again [@wilson2019teaching, chapter 2].
+Before you keep a distractor,
+write down the mistake that leads to it.
+If you cannot name one,
+replace the distractor.
+
+The same chapter suggests where to look for mistakes:
+
+- questions that students asked in earlier terms, <!-- check-term-links: allow: an academic term, not a technical term -->
+- wrong answers to open-ended questions that you ask in class,
+- mistakes that you made
+  when you learned the topic,
+- mistakes that other instructors of the course have seen.
+
+Two good distractors are enough,
+and questions on one exam can have different numbers of options.
+A literature review found that questions with three options were of similar quality to questions with four or five,
+and took less time to write and to answer [@vyas2008multiple].
+A later study of exams written by veterinary faculty found no gain from a fourth distractor:
+questions with four were neither harder than questions with three
+nor better at separating strong students from weak ones [@rush2016impact].
+Do not add a distractor that no student would choose, only to reach four or five options.

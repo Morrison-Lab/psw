@@ -105,6 +105,9 @@ callouts (config + color palette live in `_quarto-website.yml`).
 - **New chapters**: add the page under `chapters/`, link it under its group in the sidebar in
   `_quarto-website.yml`, and add it to the same group in the "How the book is organized" list in
   `chapters/intro.qmd`.
+  Include the AI-authorship notice that names the tool that drafted the chapter:
+  `_claude-disclaimer.qmd` for Claude, `_copilot-disclaimer.qmd` for GitHub Copilot (psw#902).
+  Reviewers check that the notice is true.
 - **Spell check**: two checks read psw's prose, each on its own files. <!-- removed-content-ok: the old spell-check bullet is reworded into the two sub-bullets below, with the WORDLIST steps kept under Root pages -->
   Fix the cause or extend the check's word list rather than disabling either check.
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.

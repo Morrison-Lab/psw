@@ -411,7 +411,9 @@ This workflow enables a hybrid editing process where collaborators can make edit
 ## AI-Assisted Authorship Disclaimer
 
 **When creating new chapters**, always include the AI-assisted authorship disclaimer immediately after the chapter heading.
-Use the Quarto include shortcode to include the disclaimer from the shared file:
+Include the disclaimer that names the tool that drafted the chapter:
+`_copilot-disclaimer.qmd` for GitHub Copilot, or `_claude-disclaimer.qmd` for Claude.
+Use the Quarto include shortcode, as in this chapter that Copilot drafted:
 
 ```markdown
 # Chapter Title
@@ -421,5 +423,5 @@ Use the Quarto include shortcode to include the disclaimer from the shared file:
 Chapter content starts here...
 ```
 
-The disclaimer file (`_copilot-disclaimer.qmd`) is located in the root directory of the book and contains a standard notice that the chapter was written with GitHub Copilot assistance.
-This disclaimer should be added to all new chapters to maintain transparency about the use of AI tools in writing the book.
+Both disclaimer files are in `chapters/`.
+Check that the notice is true of the chapter before you open the pull request.
