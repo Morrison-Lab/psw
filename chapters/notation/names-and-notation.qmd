@@ -10,7 +10,7 @@ the reader has to work out whether the name or the symbols is wrong.
 When a [term](defining-terms.qmd#def-term)'s name describes a quantity,
 such as [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) or [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse),
 show that quantity in the definition's display,
-even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same minimizers or the same value.
+even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same [minimizers](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) or the same value.
 When that other expression is the useful one,
 state the equivalence as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) after the definition.
 
@@ -50,7 +50,8 @@ The ❌ version names the same quantity as the rest of the course
 with a different word and different symbols.
 A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\beta_0$.
 
-In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution:
+In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution,
+with outcome vector $\vy$, design matrix $\mX$ and coefficient estimate $\evcoef$:
 
 > ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}$.
 >
@@ -58,7 +59,7 @@ In a definition of the [least squares](https://morrison-lab.github.io/lads/linea
 > where $\norm{\vy - \mX\vcoef}^2$ is the sum of the squares of the entries of $\vy - \mX\vcoef$.
 
 The ❌ version has the same minimizers,
-but no squares appear in its display,
+but its formula has no square,
 so the reader cannot see where the name comes from.
 
 :::
