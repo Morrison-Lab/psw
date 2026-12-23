@@ -511,12 +511,6 @@ Follow these principles when introducing new [term](#def-term)s:
   That equality is a theorem. <!-- removed-content-ok: the concentration matrix example was false when the elements are correlated, so a correlation matrix example replaces it (psw#897) -->
   Defining the correlation matrix as the covariance matrix of $\vZ$ makes the reader define $\vZ$ and its covariance matrix first,
   and hides what the entries of the correlation matrix are.
-  For example, the [concentration matrix](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision-matrix) of a random vector is the matrix whose diagonal entries are the [precisions](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of its elements
-  and whose off-diagonal entries are their coprecisions.
-  Many sources call it the precision matrix.
-  That it is the inverse of the covariance matrix is a theorem.
-  Defining it as that inverse makes the reader define the covariance matrix first,
-  and hides what its entries are.
   The definition div then holds the definition and nothing else:
 
   - **Commentary:** a sentence that says how the concept extends or resembles another concept goes in a remark after the definition.
