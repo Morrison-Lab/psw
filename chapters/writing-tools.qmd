@@ -18,7 +18,8 @@ format:
 A paper can be written in a word processor, in LaTeX, in Quarto, or in a notebook.
 Each tool suits some jobs better than others.
 This chapter compares the tools by the jobs that a scientific document needs done.
-It then covers reference managers, which work beside any of them.
+It then covers reference managers,
+which work beside any of them.
 The facts about each program are as of December 2026.
 
 # Start from what the document needs

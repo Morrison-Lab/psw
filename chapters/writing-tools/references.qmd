@@ -10,8 +10,8 @@ when you submit to a journal with another style.
   and it exports BibTeX files.
   It also [warns you about retracted papers](https://www.zotero.org/blog/retracted-item-notifications/) in your library,
   if they have a DOI or a PubMed ID.
-- [Mendeley](https://www.mendeley.com/) is made by the publisher Elsevier and has a free plan.
-  Its [citation add-in](https://www.mendeley.com/reference-management/mendeley-cite) works in Word.
+- Mendeley is made by the publisher Elsevier and has a free plan.
+  Its [citation add-in](https://www.elsevier.support/mendeley/answer/how-do-i-insert-citations-into-my-document-using-mendeley) works in Word.
   It exports BibTeX files too,
   but [it does not keep an exported file up to date](https://www.elsevier.support/mendeley/news/how-do-i-migrate-from-the-original-mendeley-desktop-to-mendeley-reference-manager).
 - [BibTeX](https://ctan.org/pkg/bibtex) is a different kind of tool.

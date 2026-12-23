@@ -20,13 +20,14 @@ You can edit a cell without running it again,
 or run the cells out of order.
 The saved output can then disagree with the code in the same cell.
 In a study of notebooks shared on GitHub,
-the authors tried to run 863,878 of them.
-Only 24% finished without an error,
+the authors made 863,878 attempts to run a notebook that stated its Python version and cell order.
+Only 24% of the attempts finished without an error,
 and 4% gave the same results as the saved ones [@pimentel2019notebooks]. <!-- check-term-links: allow: computed output, not a mathematical result -->
 
 Before you share a notebook or copy a number from it:
 
-1. Restart the kernel, which clears every stored variable.
+1. Restart the kernel,
+   which clears every stored variable.
 2. Run all the cells from top to bottom.
 3. Check that the results still match your text. <!-- check-term-links: allow: computed output, not a mathematical result -->
 
