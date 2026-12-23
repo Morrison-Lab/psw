@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 22:23:37 (PST)
+Last modified: 2026-12-23 05:12:53 (PST)
 
 > **NOTE:**
 >
@@ -74,7 +74,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
 
-- [Use the notation that matches a quantity’s name](../chapters/notation.llms.md#matching-names-and-notation), and keep the pairing the same everywhere.
+- [Use the notation that matches a quantity’s name](../chapters/notation.llms.md#matching-names-and-notation), keep the pairing the same everywhere, and show in a definition’s display the quantity that its name describes.
 
 - [Give each quantity](../chapters/notation.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
 
