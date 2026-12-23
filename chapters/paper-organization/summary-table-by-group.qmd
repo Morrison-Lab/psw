@@ -6,7 +6,7 @@ A table with only the overall column hides the differences that the text goes on
 The overall column describes the whole sample,
 so a reader can compare it with other samples.
 
-Show the number of [observations](@sds:def-observation) in each column's heading.
+Show the number of [observation](@sds:def-observation)s in each column's heading.
 Give the table its own label and caption,
 even when it sits beside the description of the data,
 so the text can cite it by number.
