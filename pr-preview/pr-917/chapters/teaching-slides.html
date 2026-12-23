@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:40:44 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 10:56:52 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -425,7 +425,7 @@
 <section class="slide level2">
 
 <ul>
-<li><p>Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards.</p></li>
+<li><p>Pose every data manipulation or analysis as an exercise, and show the code in the solution. Do not show the code first and explain it afterwards. The <a href="#/start-the-course-with-a-whole-analysis">first lesson</a> is an exception, because students cannot write the code yet.</p></li>
 <li><p>Pose every calculation, derivation, or proof as an exercise, and put the worked steps in the solution.</p></li>
 <li><p><span id="ask-before-defining"></span>Ask the question that a definition or theorem answers before stating it. The solution answers informally, in plain words, and the formal <code>#def-</code> or <code>#thm-</code> div follows the solution div.</p></li>
 <li><p>Restate every result that a solution first derives in its own theorem-type div (<code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code> or <code>#prp-</code>) after the exercise (Ezra, 2026-10-29). The solution shows the working, and the theorem div states the result by itself, so a reader can find and cite it. The <code>check-restated-results</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> warns about a derivation solution that a pull request edits and that no theorem-type div follows (<a href="https://github.com/Morrison-Lab/gha/issues/1309">gha#1309</a>). The check never sweeps existing content: restate the result when you edit the passage anyway. <code>&lt;!-- restated-ok: reason --&gt;</code> in the solution exempts a result that is stated elsewhere. A restated theorem passes review only when it meets these four conditions:</p>
@@ -524,6 +524,135 @@
 </blockquote>
 <p>In the ❌ version, the second section starts a new topic, and the reader has to guess why the odds ratio comes next. In the ✅ version, the first section ends on what its fitted coefficient cannot show, and the second section opens with the question that the odds ratio answers.</p>
 </div>
+<h3 data-number="2.3" id="plan-the-lessons-before-writing-the-pages"><span class="header-section-number">2.3</span> Plan the lessons before writing the pages</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+<!-- check-page-figures: allow: the examples show how to plan a lesson, and a figure of their data would not show the planning rule -->
+<p>Before writing the pages of a data analysis course, choose its first lesson, datasets, exercises, and project.</p>
+<h4 id="start-the-course-with-a-whole-analysis">Start the course with a whole analysis</h4>
+<p>In the first lesson, have students answer one real question from start to finish:</p>
+<ol type="1">
+<li>load a dataset;</li>
+<li>keep the rows that the question needs;</li>
+<li>plot the answer.</li>
+</ol>
+<p>Students cannot write this code yet, so the first lesson is an exception to the <a href="#/pair-each-exercise-with-its-solution">rule that code belongs in the solution</a>. Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.</p>
+<p>To plan the first lesson:</p>
+<ul>
+<li>Choose a question that one plot or one short table answers.</li>
+<li>Keep the code to a few lines that a beginner can run.</li>
+<li>Ask students to change one part of the code, such as the month or the variable, and to say what changed in the plot.</li>
+<li>List what the first lesson leaves unexplained, and check that a later lesson explains each item.</li>
+</ul>
+<div id="exm-first-lesson-analysis" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Answering a question in the first lesson)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two lesson plans; the plot belongs to the lesson, not to the rule -->
+<blockquote>
+<p>❌ Lessons 1 to 3 cover data types, vectors, and lists. Students draw their first plot in lesson 4.</p>
+</blockquote>
+<blockquote>
+<p>✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a>, which hold one row per day from May to September 1973 <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. The ozone readings come from the New York State Department of Conservation. Students keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.</p>
+</blockquote>
+<p>In the ✅ version, students meet the code for choosing rows as one step toward an answer, so lesson 2 explains something they have already used.</p>
+</div>
+<h4 id="choose-data-that-every-student-can-picture">Choose data that every student can picture</h4>
+<p>Students should quickly see:</p>
+<ul>
+<li>what one row is;</li>
+<li>what each column records;</li>
+<li>why someone would ask the question.</li>
+</ul>
+<p>If they cannot, they spend the lesson on the background of the data instead of on the method that the lesson teaches. Data from your own research look simple to you after years in the field, so you may skip the background that students need.</p>
+<p>To choose a dataset:</p>
+<ul>
+<li>Start from the dataset that the <a href="#/match-datasets-and-assignments-to-the-reference-texts">reference texts</a> use. If students cannot picture its rows, replace it, and give that as the reason.</li>
+<li>Ask someone outside your field to look at the first rows and say what one row is.</li>
+<li>Prefer topics that students know from daily life, such as weather, travel, or housing.</li>
+<li>Look for data about the students’ own region, or about a current event.</li>
+<li>If the course needs specialist data, teach the background in a step of its own before the method.</li>
+</ul>
+<div id="exm-data-students-can-picture" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Replacing specialist data in a regression lesson)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two choices of dataset; a plot of either would not show the rule -->
+<blockquote>
+<p>❌ The first regression lesson uses peak intensities from a mass spectrometer. Students must learn what a mass-to-charge ratio is before they can read a column name.</p>
+</blockquote>
+<blockquote>
+<p>✅ The first regression lesson uses the <code>Bikeshare</code> data from the <a href="https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf">ISLR2 package</a> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021</a>)</span>. Each row is one hour of rentals from Capital Bikeshare in Washington, DC, and the columns record the weather and the number of people who rented a bike. The data hold a rescaled temperature, so the lesson first converts it back to degrees Celsius.</p>
+</blockquote>
+<p>A student who has never studied regression can already guess that rain lowers the count, and can compare that guess with the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted model</a>.</p>
+</div>
+<h4 id="vary-the-practice-on-one-skill">Vary the practice on one skill</h4>
+<p>Give several exercises on each skill, and change the case each time in a way that changes what the student must do. A student can finish ten copies of one exercise by repeating the first answer. Spread the exercises over class, lab, and homework, as the <a href="#/revisit-earlier-units-in-later-exercises">rule to revisit earlier units</a> asks for whole units.</p>
+<p>For example, exercises on choosing rows can ask for these cases:</p>
+<ul>
+<li>the rows that equal one value;</li>
+<li>the rows inside a range; <!-- check-term-links: allow: this range is an interval of values, not the range of a function --></li>
+<li>the rows that meet two conditions at once;</li>
+<li>the rows where the variable is missing;</li>
+<li>a condition that no row meets.</li>
+</ul>
+<p>Give feedback while the student is still working on the exercise. Where code can check an answer, supply the check with the exercise. <a href="https://rstudio.github.io/learnr/">learnr</a> runs coding exercises in R tutorials and checks them with code that you supply, and <a href="https://otter-grader.readthedocs.io/">Otter Grader</a> checks notebooks in Python or R. Write each failure message to say what the check expected and where to look, without giving the answer.</p>
+<h4 id="explain-the-odd-parts-of-a-tool">Explain the odd parts of a tool</h4>
+<p>Some features of a language look like mistakes to a newcomer. Say what the feature makes easier, or what problem it solved for its designers. A student who knows the reason is less likely to be frustrated by the feature or to avoid the tool.</p>
+<p>To explain a feature:</p>
+<ul>
+<li>Look up the reason, and cite where you found it.</li>
+<li>If you find no source for the reason, say what the feature does, and do not guess why.</li>
+</ul>
+<div id="exm-python-slice-reason" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Giving the reason for Python’s slices)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two sentences of explanation, and there is no quantity to plot -->
+<blockquote>
+<p>❌ In Python, <code>x[0:3]</code> leaves out item 3. Remember to add one to the end.</p>
+</blockquote>
+<blockquote>
+<p>✅ In Python, <code>x[0:3]</code> stops before item 3. This choice makes <code>x[:3] + x[3:]</code> equal to <code>x</code>, as the <a href="https://docs.python.org/3/tutorial/introduction.html#text">Python tutorial</a> points out. <!-- check-term-links: allow: points is a verb here --> So you can split a list at any position without repeating or losing an item.</p>
+</blockquote>
+<p>The ✅ version replaces a fact to memorize with a property that students can use and test.</p>
+</div>
+<h4 id="prepare-the-notes-for-live-coding">Prepare the notes for live coding</h4>
+<p>In class, pose the task as an exercise first. Then type its solution, and say why you write each line, while students type it too. A slide of finished code hides the order in which you wrote it and the errors you fixed on the way. Typing also slows you to a pace that students can follow.</p>
+<p>To prepare for the class:</p>
+<ul>
+<li>Give students a starting file that loads the packages and the data.</li>
+<li>Put the finished code in the notes, so a student who falls behind can copy it and catch up.</li>
+<li>Bring a short list of steps, not a script to read aloud.</li>
+<li>When you make a mistake, read the error message aloud, and fix the code in front of the class.</li>
+</ul>
+<h4 id="limit-a-project-so-that-one-rubric-fits">Limit a project so that one rubric fits</h4>
+<p>A project lets students carry one analysis from raw data to a report. A class of open-ended projects is slow to grade, because each one needs its own standard. Fix some parts of the project, and leave the others to the student:</p>
+<ul>
+<li>Fix the parts that the rubric grades, such as the method, the language, or the length.</li>
+<li>Let students choose the question. Let them choose the dataset too, from a list or from their own research.</li>
+<li>Have students add to the project as the course goes on, applying each new method to their own data soon after they learn it.</li>
+</ul>
+<div id="exm-limited-project" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Limiting a final project)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two assignment prompts, and there is no quantity to plot -->
+<blockquote>
+<p>❌ Analyze any dataset with any method, and write a report.</p>
+</blockquote>
+<blockquote>
+<p>✅ Choose one dataset from the course list. Pose a question about an outcome variable with two values, such as yes and no. Answer it with a <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression">logistic regression</a>, and report the answer in at most four pages.</p>
+</blockquote>
+<p>Under the ✅ prompt, students still ask different questions, but one rubric can grade how each report fits, checks, and interprets its model.</p>
+</div>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Source</strong></p>
+</div>
+<div class="callout-content">
+<p>Content adapted from rules 2, 3, 4, 6, 7, and 9 of <span class="citation" data-cites="timbers2026ten">Timbers and Çetinkaya-Rundel (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span>. The advice to add to a project as the course goes on is adapted from rule 10 of the paper’s <a href="https://arxiv.org/abs/2602.02874">preprint</a>, which numbers the rules differently. The order of topics and the examples are new.</p>
+</div>
+</div>
+</div>
 </section>
 <section id="build-every-unit-from-smaller-atomic-units" class="slide level2" data-number="3">
 <h2><span class="header-section-number">3</span> Build every unit from smaller atomic units</h2>
@@ -544,7 +673,7 @@
 </ul>
 <p>When a unit still looks long, ask what could be named and moved out.</p>
 <div id="exm-atomic-units" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Splitting one long definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Splitting one long definition)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
 <blockquote>
 <p>❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients. <!-- check-term-links: allow: the quoted counter-example shows the wording to avoid, and the terms are not the point --></p>
@@ -553,7 +682,7 @@
 <p>The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.</p>
 </div>
 <div id="exm-one-point-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Splitting a remark that makes two points)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Splitting a remark that makes two points)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ One remark says that the prediction error of a <a href="../chapters/notation.html#def-fitted-value">fitted value</a> is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.</p>
 <p>✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.</p>
@@ -578,7 +707,7 @@
 </ul>
 <p>A limit on what a result says is a remark, because it is about the math. A mistake that readers often make when they apply the result is a callout, because it speaks to the reader.</p>
 <div id="exm-remark-or-callout" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Moving a software tip out of a remark)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Moving a software tip out of a remark)</strong></span> &nbsp;</p>
 <!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
 <blockquote>
 <p>❌ After the definition of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function">logistic function</a>, a remark says: “R’s <code>plogis()</code> computes this function.”</p>
@@ -615,7 +744,7 @@
 </ul>
 <p>Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a <code>#def-</code> div followed by a <code>.callout-warning</code>. Two checks catch parts of this rule: <code>check-def-commentary</code> flags commentary inside a definition div, and <code>check-results-in-remarks</code> flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.</p>
 <div id="exm-course-overview-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Leaving a course overview unboxed)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Leaving a course overview unboxed)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the markup of two versions of one paragraph -->
 <p>A course page on machine learning opens with an overview that compares the field with statistics.</p>
 <blockquote>
@@ -631,7 +760,7 @@
 <p>The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a <a href="../chapters/defining-terms.html#def-term">term</a> in bold, such as <strong>supervised learning</strong>, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term --> that term would move to its own <code>#def-</code> div after the paragraph.</p>
 </div>
 <div id="exm-definition-out-of-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Moving a definition out of an opening paragraph)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Moving a definition out of an opening paragraph)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the markup of two versions of one passage -->
 <blockquote>
 <p>❌</p>
@@ -648,7 +777,7 @@
 <p>The first sentence opens the section, so it stays unboxed. The second sentence defines a <a href="../chapters/defining-terms.html#def-term">term</a> that later blocks use, so it moves to a <code>#def-</code> div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the <a href="#/build-the-lecture-from-exercises-and-solutions">Build the lecture from exercises and solutions</a> section requires.</p>
 </div>
 <div id="exm-transition-out-of-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Taking a transition out of a remark)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Taking a transition out of a remark)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the markup of two versions of one sentence -->
 <blockquote>
 <p>❌</p>
@@ -670,7 +799,7 @@
 
 <p>Follow a “Yes” or “No” with what the answer means in the words of the question, as in “No: it’s not possible that the advanced network has a test error of 0.25,” not a bare “No.” (Ezra, 2026-10-28). A reader who sees only the first line then still knows what the answer claims, and a bare “No.” leaves open what is being denied. The rule covers solutions, worked examples and any other answer to a question.</p>
 <div id="exm-yes-no-conclusion" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Saying what a “No” means)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Saying what a “No” means)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ No.&nbsp;The irreducible error is a lower bound on the expected squared prediction error.</p>
 <p>✅ No: it’s not possible that the advanced network has a test error of 0.25. The irreducible error is a lower bound on the expected squared prediction error.</p>
@@ -758,7 +887,7 @@
 </div>
 </div>
 <div id="exm-toy-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
+<p><span class="theorem-title"><strong>Example 15 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
 </div>
 <ul>
 <li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.</li>
@@ -771,7 +900,7 @@
 <li>Never type or paste output. The page shows what the code printed when the page was rendered, and each number in the prose comes from inline code. A number typed into prose goes stale when the data or the code changes.</li>
 </ul>
 <div id="exm-show-data-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Showing the data at first mention)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Showing the data at first mention)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> we will minimize. Slide 10 shows a table of the first rows.</p>
 <p>✅ Slide 3 introduces the spam data and shows a table of its first rows and a plot of one predictor by class. Slides 4 to 10 discuss the predictors, the class imbalance, and the loss function, and refer back to that table and plot.</p>
@@ -779,7 +908,7 @@
 <p>The ✅ version lets every later slide refer to something the reader has already seen.</p>
 </div>
 <div id="exm-toy-data-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The dataset has one input: <span class="math inline">\(x = 0, 1\)</span> with <span class="math inline">\(y = 0\)</span>, and <span class="math inline">\(x = 3, 4\)</span> with <span class="math inline">\(y = 1\)</span>.</p>
 <p>✅ <a href="#/tbl-toy-dataset" class="quarto-xref">Table&nbsp;1</a> shows the toy dataset, which has one input.</p>
@@ -905,7 +1034,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Give the practice exercise its own slug and follow the numbering and slide-break rules above.</li>
 </ul>
 <div id="exm-practice-after-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (An example followed by a practice exercise)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb8-1"><a aria-label="1"></a>::: {#exm-sample-mean}</span>
@@ -937,7 +1066,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.</li>
 </ul>
 <div id="exm-toy-then-real-exercise" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb9-1"><a aria-label="1"></a>::: {#exm-slope-three-points}</span>
@@ -978,7 +1107,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>In a later unit that uses the method again, link to the first worked example instead of working it again.</li>
 </ul>
 <div id="exm-faded-examples" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Fading three cases of one method)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Fading three cases of one method)</strong></span> &nbsp;</p>
 <blockquote>
 <p>✅</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb11-1"><a aria-label="1"></a>::: {#exm-mean-height}</span>
@@ -1124,7 +1253,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>A chunk <a href="#/hide-a-chunk-that-checks-the-page">hidden</a> with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
 <div id="exm-visible-chunk-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
@@ -1150,7 +1279,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.</p>
 <div id="exm-hidden-check" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Hiding a check of the page’s own claim)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Hiding a check of the page’s own claim)</strong></span> &nbsp;</p>
 <!-- no-figure: the example contrasts two code chunks, and there is no data to plot -->
 <blockquote>
 <p>❌</p>
@@ -1180,7 +1309,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Never hide a message or warning that you have not read</strong>, whether by a chunk option or by a wrapper such as <code>suppressWarnings()</code> or <code>warnings.filterwarnings("ignore")</code>, because that hides a defect from the author as well as from the reader.</li>
 </ul>
 <div id="exm-no-code-messages" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
@@ -1287,7 +1416,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.</li>
 </ul>
 <div id="exm-command-block" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
 <p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
@@ -1412,7 +1541,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 25 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1435,7 +1564,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 26 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1493,7 +1622,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 27 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1526,9 +1655,10 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>List an acceptable alternative answer as a sub-bullet without points under the item it also satisfies, so the items still sum to the question’s points. Do not put the alternative in a separate paragraph.</li>
 <li>Keep the rubric in the solution, after the answer, so a course that withholds solutions from students withholds the rubric too.</li>
 <li>Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.</li>
+<li><span id="turn-a-rubric-into-a-peer-review-checklist"></span>Turn the rubric of a report or project into a checklist for peer review <span class="citation" data-cites="timbers2026ten">(<a href="#/references" role="doc-biblioref" onclick="">Timbers and Çetinkaya-Rundel 2026</a>, rule 8)</span>. Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 28 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
@@ -1981,6 +2111,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 <div id="ref-atkinson2000" class="csl-entry" role="listitem">
 Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000. <span>“Learning from Examples: Instructional Principles from the Worked Examples Research.”</span> <em>Review of Educational Research</em> 70 (2): 181–214. <a href="https://doi.org/10.3102/00346543070002181">https://doi.org/10.3102/00346543070002181</a>.
 </div>
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
 <div id="ref-dunlosky2013" class="csl-entry" role="listitem">
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. <span>“Improving Students’ Learning with Effective Learning Techniques.”</span> <em>Psychological Science in the Public Interest</em> 14 (1): 4–58. <a href="https://doi.org/10.1177/1529100612453266">https://doi.org/10.1177/1529100612453266</a>.
 </div>
@@ -2004,6 +2137,9 @@ Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. <em>Organizing I
 </div>
 <div id="ref-sweller1988" class="csl-entry" role="listitem">
 Sweller, John. 1988. <span>“Cognitive Load During Problem Solving: Effects on Learning.”</span> <em>Cognitive Science</em> 12 (2): 257–85. <a href="https://doi.org/10.1207/s15516709cog1202_4">https://doi.org/10.1207/s15516709cog1202_4</a>.
+</div>
+<div id="ref-timbers2026ten" class="csl-entry" role="listitem">
+Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. <span>“Ten Simple Rules for Teaching Data Science.”</span> <em>PLOS Computational Biology</em> 22 (6): e1014338. <a href="https://doi.org/10.1371/journal.pcbi.1014338">https://doi.org/10.1371/journal.pcbi.1014338</a>.
 </div>
 <div id="ref-tippett2010" class="csl-entry" role="listitem">
 Tippett, Christine D. 2010. <span>“Refutation Text in Science Education: A Review of Two Decades of Research.”</span> <em>International Journal of Science and Mathematics Education</em> 8 (6): 951–70. <a href="https://doi.org/10.1007/s10763-010-9203-x">https://doi.org/10.1007/s10763-010-9203-x</a>.

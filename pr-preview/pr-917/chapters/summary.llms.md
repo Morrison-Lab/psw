@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:40:44 (PST)
+Last modified: 2026-12-23 10:56:52 (PST)
 
 > **NOTE:**
 >
@@ -121,7 +121,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
 - [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
-- [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage.
+- [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
 - [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
@@ -222,6 +222,11 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Build the lecture from exercises and solutions](../chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
 - Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
+- [Start the course with one whole analysis](../chapters/teaching.llms.md#start-the-course-with-a-whole-analysis) that answers a real question in the first lesson.
+- [Choose data that every student quickly understands](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture): its rows, its columns, and its question.
+- [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
+- [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
+- [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
@@ -256,6 +261,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Name a task that you can see and grade](../chapters/assessment.llms.md#state-each-learning-objective-as-a-task) in every objective. Say what counts as an acceptable answer, and what the student may use.
 - [Draft the exam or project first](../chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson), then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.
+- [Fix the parts of a project that the rubric grades](../chapters/teaching.llms.md#limit-a-project-so-that-one-rubric-fits), and let students choose the question.
+- [Turn a rubric into a peer-review checklist](../chapters/teaching.llms.md#turn-a-rubric-into-a-peer-review-checklist) by removing the points and any item that gives away an answer.
 - [Pair every question with an objective](../chapters/assessment.llms.md#match-each-question-to-an-objective) and with practice that the course gave. Add a question for an objective that no assessment tests, or drop the objective. Cut a question that has no objective, or add the objective and its practice.
 - [Give each question part one task](../chapters/assessment.llms.md#ask-for-one-task-per-question) and its own points, and say what form the answer takes.
 - [Supply a new number](../chapters/assessment.llms.md#ask-for-one-task-per-question) when one part needs the answer to an earlier part.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:40:44 (PST)
+Last modified: 2026-12-23 10:56:52 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -415,7 +415,7 @@ To find such text, look in the document’s version history for long passages th
 3.  Rewrite copied wording, or quote it. Cite the source either way. A citation alone [does not make copied wording acceptable](#paraphrase-in-your-own-structure).
 4.  Tell your coauthors about each copied passage that you found. Name the passage, its source, and how it entered the draft. Say which related text you have not checked yet.
 
-The last step lets your coauthors look for other text with the same origin. If the copied passage is already published, correct the published version too, and say there what you corrected. For a journal article, ask the editor to publish a correction.
+The last step lets your coauthors look for other text with the same origin. If you already published a document that contains the copied passage, correct the published version too, and say there what you corrected. For a journal article, ask the editor to publish a correction.
 
 > **NOTE:**
 >
@@ -425,7 +425,7 @@ The last step lets your coauthors look for other text with the same origin. If t
 >
 > > ❌ I cleaned up the background section.
 > >
-> > ✅ Paragraph 2 of the background section repeated two sentences from the abstract of Foltýnek et al. ([2020](#ref-foltynek2020)) without quotation marks. The sentences came from the meeting notes that we merged in March. I rewrote the paragraph from the paper and cited it. Paragraphs 3 to 5 came from the same notes, and I have not checked them yet.
+> > ✅ Paragraph 2 of the background section repeated two sentences from Foltýnek et al. ([2020](#ref-foltynek2020), Abstract) without quotation marks. The sentences came from the meeting notes that we merged in March. I rewrote the paragraph from the paper and cited it. Paragraphs 3 to 5 came from the same notes, and I have not checked them yet.
 >
 > The ❌ message hides the copying, so nobody knows to check the other paragraphs. The ✅ message names the passage, the source, and the origin, and it says which paragraphs still need a check.
 
