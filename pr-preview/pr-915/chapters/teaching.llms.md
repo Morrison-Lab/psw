@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 09:16:34 (PST)
+Last modified: 2026-12-23 09:33:35 (PST)
 
 > **NOTE:**
 >
@@ -185,7 +185,7 @@ To plan the first lesson:
 >
 > > ❌ Lessons 1 to 3 cover data types, vectors, and lists. Students draw their first plot in lesson 4.
 >
-> > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), which hold one row per day from May to September 1973. They keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.
+> > ✅ Lesson 1 asks whether the hotter days of July 1973 in New York had more ozone in the air. Students load R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), which hold one row per day from May to September 1973 ([Chambers et al. 1983](#ref-chambers1983graphical)). The ozone readings come from the New York State Department of Conservation. They keep the 31 days of July, drop the 5 days with no ozone reading, and plot ozone against temperature. Then they change the month to August and run the code again. Lesson 2 returns to the line that kept the July rows.
 >
 > In the ✅ version, students meet the code for choosing rows as one step toward an answer, so lesson 2 explains something they have already used.
 
@@ -213,7 +213,7 @@ To choose a dataset:
 >
 > > ❌ The first regression lesson uses peak intensities from a mass spectrometer. Students must learn what a mass-to-charge ratio is before they can read a column name.
 >
-> > ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf). Each row is one hour of rentals from Capital Bikeshare in Washington, DC, and the columns record the weather and the number of people who rented a bike. The data hold a rescaled temperature, so the lesson first converts it back to degrees Celsius.
+> > ✅ The first regression lesson uses the `Bikeshare` data from the [ISLR2 package](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) ([James et al. 2021](#ref-james2021islr2)). Each row is one hour of rentals from Capital Bikeshare in Washington, DC, and the columns record the weather and the number of people who rented a bike. The data hold a rescaled temperature, so the lesson first converts it back to degrees Celsius.
 >
 > A student who has never studied regression can already guess that rain lowers the count, and can compare that guess with the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model).
 
@@ -281,7 +281,7 @@ A project lets students carry one analysis from raw data to a report. A class of
 
 > **NOTE:**
 >
-> Content adapted from rules 1, 2, 3, 5, 6, and 10 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The examples are new.
+> Content adapted from rules 1, 2, 3, 5, 6, and 10 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The source’s structure is not adapted, and the examples are new.
 
 # 3 Build every unit from smaller atomic units
 
@@ -1230,6 +1230,8 @@ Back to top
 ## References
 
 Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000. “Learning from Examples: Instructional Principles from the Worked Examples Research.” *Review of Educational Research* 70 (2): 181–214. <https://doi.org/10.3102/00346543070002181>.
+
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
 
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. “Improving Students’ Learning with Effective Learning Techniques.” *Psychological Science in the Public Interest* 14 (1): 4–58. <https://doi.org/10.1177/1529100612453266>.
 
