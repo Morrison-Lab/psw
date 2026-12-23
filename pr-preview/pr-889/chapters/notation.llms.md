@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 21:31:58 (PST)
+Last modified: 2026-12-22 21:41:16 (PST)
 
 > **NOTE:**
 >
@@ -219,6 +219,39 @@ Replacing a named quantity with its definition is one of the most important step
 >
 > The ❌ version applies the definition of $\tilde{e}$ and the rule for a difference in one line, and its justification names only the rule. The ✅ version shows the definition on its own line.
 
+#### Link each reason inside the math
+
+When a step’s justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), link the justification itself, inside the math, as in `\href{url}{\text{linearity of expectation}}`. Do not also list the reasons in a sentence before or after the display: the reader then meets each reason once, at the step that uses it, and one list cannot drift out of step with the other.
+
+> **NOTE:**
+>
+> **Example 9 (Linking a step’s reason in the display)**  
+>
+> Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
+>
+> > ❌ The first two steps use linearity of expectation, and the third uses the expectation of a constant. $$\begin{aligned}
+> > \E{aX + b}
+> > &= \E{aX} + \E{b} && \text{(linearity)}\\
+> > &= a \E{X} + \E{b} && \text{(linearity)}\\
+> > &= a \E{X} + b && \text{(constant)}
+> > \end{aligned}
+> > \tag{1}$$
+>
+> > ✅ $$\begin{aligned}
+> > \E{aX + b}
+> > &= \E{aX} + \E{b}
+> > && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> > &= a \E{X} + \E{b}
+> > && \href{https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation}{\text{linearity of expectation}}\\
+> > &= a \E{X} + b
+> > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
+> > \end{aligned}
+> > \tag{2}$$
+>
+> The ❌ version states each reason in the sentence and again in the display. The ✅ version states each reason once, as a link at its step.
+
+A bare `#` in the link target works in HTML output. In PDF output, a target inside a theorem or proof box needs `\#`, so a notes repository with PDF output escapes it in a filter before using a fragment link.
+
 #### Have a checker read every step
 
 In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
@@ -254,7 +287,7 @@ State the color key in words at the start of the derivation, so the derivation i
 
 > **NOTE:**
 >
-> **Example 9 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
+> **Example 10 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
 >
 > $$\frac{\partial}{\partial \tilde{\beta}} \text{MSE}(\tilde{\beta})
 > = \textcolor{blue}{\left(\frac{\partial}{\partial \tilde{\beta}} \tilde{e}\right)}
@@ -270,7 +303,7 @@ A chain such as $a = b = c$ on one line asks the reader to find where each step 
 
 > **NOTE:**
 >
-> **Example 10 (Splitting a chain into rows)**  
+> **Example 11 (Splitting a chain into rows)**  
 >
 > > ❌ $$\hat{B} = \arg\min_B \|Y - X B\|_F^2 = \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2$$
 > >
@@ -292,7 +325,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 
 > **NOTE:**
 >
-> **Example 11 (Setting a run of equations as a display)**  
+> **Example 12 (Setting a run of equations as a display)**  
 >
 > > ❌ The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$, $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$. So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 > >
@@ -307,7 +340,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 > > &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 > > &= 81
 > > \end{aligned}
-> > \tag{1}$$
+> > \tag{3}$$
 >
 > The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
 
@@ -319,7 +352,7 @@ A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-func
 
 > **NOTE:**
 >
-> **Example 12 (Saying where a function is evaluated)**  
+> **Example 13 (Saying where a function is evaluated)**  
 >
 > > ❌ Each outcome is centered on the value of a mean function $\mu(x)$ at its own covariate values.
 > >
@@ -345,7 +378,7 @@ Show the argument on both sides of an equation between values (Ezra, 2026-12-02,
 
 > **NOTE:**
 >
-> **Example 13 (Showing the input on both sides)**  
+> **Example 14 (Showing the input on both sides)**  
 >
 > > ❌ $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$
 > >
@@ -379,7 +412,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 14**  
+> **Example 15**  
 >
 > ### 2.2.1 Typing a procedure’s inputs and output
 >
@@ -418,7 +451,7 @@ State the convention where you first use the symbols. Keep it in every later sec
 
 > **NOTE:**
 >
-> **Example 15 (Writing a random variable and its value)**  
+> **Example 16 (Writing a random variable and its value)**  
 >
 > > ❌ The probability that $y_i$ exceeds 3 is $0.2$.
 > >
@@ -441,7 +474,7 @@ Name the kind of object in the words, too, not only in the symbol. Call a random
 
 > **NOTE:**
 >
-> **Example 16 (Naming a variable and its value in the words)**  
+> **Example 17 (Naming a variable and its value in the words)**  
 >
 > > ❌ Fix an input $\predvar$, and let $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -455,7 +488,7 @@ Say where the randomness comes from. Do not call a dataset or a training set “
 
 > **NOTE:**
 >
-> **Example 17 (Naming the source of the randomness)**  
+> **Example 18 (Naming the source of the randomness)**  
 >
 > > ❌ The model is fit to a random training set.
 > >
@@ -475,7 +508,7 @@ Keep the pairing the same everywhere the quantity appears. Notes, assignments, s
 
 > **NOTE:**
 >
-> **Example 18 (Matching a name to its notation)**  
+> **Example 19 (Matching a name to its notation)**  
 >
 > > ❌ Compute the dot product $\tilde{a}' \tilde{b}$.
 > >
@@ -499,7 +532,7 @@ Write two different quantities with two different symbols, in every document tha
 
 > **NOTE:**
 >
-> **Example 19 (Writing the noise and an error with different glyphs)**  
+> **Example 20 (Writing the noise and an error with different glyphs)**  
 >
 > > ❌ Let $\varepsilon$ be the noise in the outcome, and let $\varepsilon_i$ be the error of the prediction for observation $i$.
 >
@@ -511,7 +544,7 @@ In prose, write a text label next to every inline math symbol. The label tells t
 
 > **NOTE:**
 >
-> **Example 20 (Labeling a symbol in a list of quantities)**  
+> **Example 21 (Labeling a symbol in a list of quantities)**  
 >
 > > ❌ Which of the three quantities (squared bias, variance of $\hat{y}$, $\sigma^2$) can a better prediction method reduce?
 > >
@@ -525,7 +558,7 @@ Write a quantity’s argument as the object that the quantity is computed from. 
 
 > **NOTE:**
 >
-> **Example 21 (Writing the expected squared error of a prediction)**  
+> **Example 22 (Writing the expected squared error of a prediction)**  
 >
 > > ❌ The expected squared error at the input value $\predvar$ is $\ESE{\predvar}$.
 > >
@@ -546,7 +579,7 @@ A comparison of single attributes can hide a gap between cells. The error rate o
 
 > **NOTE:**
 >
-> **Example 22 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
+> **Example 23 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
 >
 > > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual’s race.
 > >
@@ -562,7 +595,7 @@ One attribute can supply both. In the audit of gender classifiers by Buolamwini 
 
 > **NOTE:**
 >
-> **Example 23 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
+> **Example 24 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
 >
 > > ❌ The classifier predicts category $1$ for the same fraction of every category.
 > >
@@ -572,7 +605,7 @@ One attribute can supply both. In the audit of gender classifiers by Buolamwini 
 >
 > $$\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
 > \quad \text{for all groups } a \text{ and } b,
-> \tag{2}$$
+> \tag{4}$$
 >
 > where $a$ and $b$ are groups, and $1$ is a class.
 
@@ -586,7 +619,7 @@ Before you write any symbol, search the group’s shared macro file for the conc
 
 > **NOTE:**
 >
-> **Example 24 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
+> **Example 25 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
 >
 > > ❌ Source: `Let $\beta_1$ be the slope and write the sum as $\sum_{i=1}^n$.`
 > >
@@ -609,7 +642,7 @@ Name a macro for what the symbol means, not for the letter it prints. A macro su
 
 > **NOTE:**
 >
-> **Example 25 (Naming a macro for its meaning)**  
+> **Example 26 (Naming a macro for its meaning)**  
 >
 > > ❌ Source: `The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.`
 > >
@@ -623,7 +656,7 @@ The same reasoning applies to decorators. A hat, a tilde or a bar says how a sym
 
 > **NOTE:**
 >
-> **Example 26 (Naming a decorator for its meaning)**  
+> **Example 27 (Naming a decorator for its meaning)**  
 >
 > > ❌ Source: `The estimate $\hat{\mean}$ is close to $\mean$.`
 > >
@@ -635,7 +668,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 
 > **NOTE:**
 >
-> **Example 27 (Naming a set for its meaning)**  
+> **Example 28 (Naming a set for its meaning)**  
 >
 > > ❌ Source: `The function maps $\mathbb{R}$ to $\mathbb{R}$.`
 > >
@@ -664,7 +697,7 @@ For an observation used to fit the model, the residual is the negative of the pr
 
 > **NOTE:**
 >
-> **Example 28 (Naming a variable for its role)**  
+> **Example 29 (Naming a variable for its role)**  
 >
 > > ❌ Source: `The residual is $e_i = y_i - \hat{y}_i$.`
 > >
@@ -676,7 +709,7 @@ Once a quantity has a name and a macro, write the macro instead of the expressio
 
 > **NOTE:**
 >
-> **Example 29 (Writing a named quantity by its name)**  
+> **Example 30 (Writing a named quantity by its name)**  
 >
 > > ❌ Source: `The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.`
 > >
@@ -688,7 +721,7 @@ Delimiters follow the same rule. Manual sizing commands, such as `\big` and `\le
 
 > **NOTE:**
 >
-> **Example 30 (Letting the macro size the bracket)**  
+> **Example 31 (Letting the macro size the bracket)**  
 >
 > > ❌ Source: `The mean is $\E{\left( X - \mu \right)^2}$.`
 > >
@@ -700,7 +733,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 
 > **NOTE:**
 >
-> **Example 31 (Describing the symbol, not the macro)**  
+> **Example 32 (Describing the symbol, not the macro)**  
 >
 > > ❌ Source: `The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.`
 > >
@@ -716,7 +749,7 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 
 > **NOTE:**
 >
-> **Example 32 (Naming a repeated chunk)**  
+> **Example 33 (Naming a repeated chunk)**  
 >
 > > ❌ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
@@ -740,7 +773,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 
 > **NOTE:**
 >
-> **Example 33 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
+> **Example 34 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
 >
 > > ❌ $$\begin{aligned}
 > > \E{\paren{X - \E{X}}^2}
@@ -778,16 +811,16 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 
 > **NOTE:**
 >
-> **Example 34 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+> **Example 35 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
-> > \tag{3}$$
+> > \tag{5}$$
 > >
 > > ✅ Write $\inv{\covmat}$ in vermillion, $\vm_1$ in blue, and $\vm_0$ in violet: $$\bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
 > > - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
 > > - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
-> > \tag{4}$$
+> > \tag{6}$$
 >
 > In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once, and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
 
@@ -816,7 +849,7 @@ Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.htm
 
 > **NOTE:**
 >
-> **Example 35 (The parameters of a hyperplane)**  
+> **Example 36 (The parameters of a hyperplane)**  
 >
 > > ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 > >
@@ -836,7 +869,7 @@ When two vectors multiply to give a number, write the product as a dot product, 
 
 > **NOTE:**
 >
-> **Example 36 (Writing a dot product)**  
+> **Example 37 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -865,7 +898,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 37 (Predictor matrix and design matrix)**  
+> **Example 38 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -883,7 +916,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 38 (Writing a matrix element)**  
+> **Example 39 (Writing a matrix element)**  
 >
 > > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
 > >
@@ -897,7 +930,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 > **NOTE:**
 >
-> **Example 39 (Stating the chain rule)**  
+> **Example 40 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -915,7 +948,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 40 (Mean function and fitted prediction function)**  
+> **Example 41 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -931,7 +964,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 41 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 42 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -943,7 +976,7 @@ The same letters label the fitted coefficients and the coefficient of an [intera
 
 > **NOTE:**
 >
-> **Example 42 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
+> **Example 43 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-inference.html#def-interaction) gives American cars their own slope in weight.
 >
 > > ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
 > >
@@ -957,7 +990,7 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 > **NOTE:**
 >
-> **Example 43 (Argument of the logistic function)**  
+> **Example 44 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -977,7 +1010,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 44 (Writing out the limits of a sum and the range of an index)**  
+> **Example 45 (Writing out the limits of a sum and the range of an index)**  
 >
 > For a discrete random variable $X$:
 >
@@ -1017,7 +1050,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 45 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 46 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -1038,7 +1071,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 46 (Writing several assumptions as one list)**  
+> **Example 47 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -1052,7 +1085,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 47 (Writing several names as one list)**  
+> **Example 48 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -1066,7 +1099,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 48 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 49 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -1095,7 +1128,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 49 (Stating a consequence with “by”)**  
+> **Example 50 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -1107,7 +1140,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 50 (Naming notation with “denote”)**  
+> **Example 51 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -1132,7 +1165,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 51 (Separating the function and its gradient from the stationary point)**  
+> **Example 52 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -1157,7 +1190,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 52 (Writing the gradient with its symbol)**  
+> **Example 53 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1193,7 +1226,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 53 (A characteristic with its own symbol)**  
+> **Example 54 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
