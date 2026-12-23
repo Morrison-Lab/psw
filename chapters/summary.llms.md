@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:44:24 (PST)
+Last modified: 2026-12-23 10:58:58 (PST)
 
 > **NOTE:**
 >
@@ -225,7 +225,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
-- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
+- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [State the notation and its alternatives](../chapters/teaching.llms.md#state-the-notation-and-its-alternatives).

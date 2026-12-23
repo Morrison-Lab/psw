@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 10:44:24 (PST)
+Last modified: 2026-12-23 10:58:58 (PST)
 
 > **NOTE:**
 >
@@ -48,7 +48,7 @@ Active learning, in which students work through tasks themselves during class, i
 
 - Restate every result that a solution first derives in its own theorem-type div (`#thm-`, `#lem-`, `#cor-` or `#prp-`) after the exercise (Ezra, 2026-10-29). The solution shows the working, and the theorem div states the result by itself, so a reader can find and cite it. The `check-restated-results` workflow in [`gha`](https://github.com/Morrison-Lab/gha) warns about a derivation solution that a pull request edits and that no theorem-type div follows ([gha#1309](https://github.com/Morrison-Lab/gha/issues/1309)). The check never sweeps existing content: restate the result when you edit the passage anyway. `<!-- restated-ok: reason -->` in the solution exempts a result that is stated elsewhere. A restated theorem passes review only when it meets these four conditions:
 
-  - **The proof stands alone.** It derives the result step by step, or cites earlier results, and does not only point back at the solution that first derived it.
+  - **The proof is complete.** It derives the result step by step, or cites earlier results, or says only `By @sol-x.`, where `@sol-x` derives this result just before the theorem (Ezra, 2026-12-23). The [Cite results, not solutions](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) section says when that citation is enough.
   - **The statement uses only defined symbols.** Every symbol in it is defined in the statement itself or in an earlier div.
   - **The first use of each [term](../chapters/defining-terms.llms.md#def-term) is linked** to the div that defines it.
   - **Each source line holds one clause**, as the semantic line break rule requires.
