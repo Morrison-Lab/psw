@@ -166,6 +166,10 @@ Follow its link for the reasons and the exceptions.
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
   weaken the claim, or find a source for the stronger one.
+- [Check each summary](citations-evidence.qmd#check-summaries) against the text that it summarizes.
+  Examples are an abstract and a list of key points. <!-- check-term-links: allow: a key point is an item in a list, not a point in a space -->
+  A summary claims no more than the text that it summarizes.
+  Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](citations-evidence.qmd#copy-paste-with-caution),
   even from your own earlier work.
 - [Build a paraphrase from your own sentences](citations-evidence.qmd#paraphrase-in-your-own-structure).

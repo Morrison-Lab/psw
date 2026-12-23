@@ -83,6 +83,10 @@ provide a citation—over-citing is preferable to under-citing.
 
 {{< include citations-evidence/check-for-fallacies.qmd >}}
 
+## Check each summary against the text it summarizes {#check-summaries}
+
+{{< include citations-evidence/check-summaries.qmd >}}
+
 # Explain every arbitrary analysis choice {#explain-analysis-choices}
 
 An analysis choice is arbitrary
