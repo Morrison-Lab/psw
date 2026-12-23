@@ -304,6 +304,9 @@ Follow its link for the reasons and the exceptions.
   when you keep a contrast, say who holds the other reading and cite a source.
 - [Write about the subject rather than the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
   and give quoted or listed material without first describing it.
+- [Say something in every block](conciseness.qmd#say-something-in-every-block):
+  a remark, callout, or section that only points elsewhere, such as "(see Figure 1)", has no content. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
+  State what the target shows, or delete the block and link the target from the phrase that names it.
 - [Put a list of three or more phrases in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.

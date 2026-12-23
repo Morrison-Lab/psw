@@ -461,6 +461,65 @@ The rewrite names the list and gives it.
 
 :::
 
+[]{#say-something-in-every-block}
+A block that only points somewhere else says nothing about its subject. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
+A remark whose whole body is "(see Figure 1)" makes the reader look at the figure
+without learning what to look for.
+
+To test a remark, a callout, or a section,
+delete its pointers, such as "see Figure 1" or "details are in Section 4".
+If no statement about the subject is left,
+use one of these two fixes:
+
+- say what the reader should learn from the target, and cite the target in that statement;
+- delete the block, and link the target from the phrase that names it
+  (see the [Link the words, not a trailing citation](citations-evidence.qmd#link-the-words) section).
+
+The test does not apply to a block whose purpose is to point:
+
+- a list of further readings or a note that links a video;
+- a source credit;
+- a hint that sends students to the sections an exercise uses.
+
+A caption has a stricter rule,
+in the [Scientific figures](slides-posters-figures.qmd#sec-scientific-figures) section: <!-- check-forward-crossrefs: allow: the linked section holds the caption rule, and nothing here depends on it -->
+its first sentence says what the figure or table shows.
+
+::: {#exm-pointer-only-block}
+
+# Replacing blocks that only point elsewhere
+
+<!-- no-figure: the example is about the wording of a remark, and the quoted figure is on another site -->
+
+[A figure in the pds notes](https://morrison-lab.github.io/pds/distributions.html#fig-pois-pmf)
+graphs the probabilities of several [Poisson distribution](https://morrison-lab.github.io/pds/distributions.html#def-poisson)s,
+with one panel for each mean.
+Compare two versions of a remark beside that figure:
+
+> ❌ **Remark.**
+> (see Figure 1)
+>
+> ✅ **Remark.**
+> As the mean of a Poisson distribution grows,
+> its probabilities spread over more counts
+> and become more symmetric around the mean (Figure 1).
+
+The rewrite says what the figure shows,
+so the reader knows what to compare across its panels.
+
+> ❌ We filled in the missing blood pressures by multiple imputation.
+>
+> **Note.**
+> See Section 4 for details.
+>
+> ✅ `We filled in the missing blood pressures by [multiple imputation](#sec-imputation).`
+
+The note had nothing to add,
+so the rewrite deletes it
+and links Section 4 from the phrase that names its topic.
+
+:::
+
 # Let a self-describing link stand alone
 
 A URL often shows the name of what it points to and where that thing lives.
