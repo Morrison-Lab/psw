@@ -778,9 +778,13 @@ The rule to cite a Wikipedia article once, where its [term](defining-terms.qmd#d
 > ❌ A *Poisson random variable* counts events in a fixed interval
 > [@wikipedia_poisson_distribution].
 > Source: @wikipedia_poisson_distribution.
->
+
+::: {}
+
 > ✅ A *Poisson random variable* counts events in a fixed interval
 > [@wikipedia_poisson_distribution].
+
+:::
 
 Both versions credit the same article.
 The second one does it once, at the end of the sentence that the article supports. <!-- removed-content-ok: the source line is replaced by a citation at the end of the sentence -->
