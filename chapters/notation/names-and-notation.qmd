@@ -10,7 +10,7 @@ the reader has to work out whether the name or the symbols is wrong.
 When a [term](defining-terms.qmd#def-term)'s name describes a quantity,
 such as [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) or [mean squared error](https://morrison-lab.github.io/sds/estimation.html#def-mse),
 show that quantity in the definition's display,
-even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same [minimizers](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) or the same value.
+even where a different [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s or the same value.
 When that other expression is the useful one,
 state the equivalence as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) after the definition.
 
@@ -52,14 +52,14 @@ A student then has to learn that $h$, $w$ and $b$ are $\mu$, $\beta_x$ and $\bet
 
 In a definition of the [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) solution,
 with [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$,
-[design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\mX$, and coefficient estimate $\evcoef$:
+[design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, and coefficient estimate $\evcoef$:
 
-> ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \mX\vcoef}$.
+> ❌ $\evcoef \in \amin_{\vcoef} \norm{\vy - \design\vcoef}$.
 >
-> ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \mX\vcoef}$,
-> where $\normsq{\vy - \mX\vcoef}$ is the sum of the squares of the entries of $\vy - \mX\vcoef$.
+> ✅ $\evcoef \in \amin_{\vcoef} \normsq{\vy - \design\vcoef}$,
+> where $\normsq{\vy - \design\vcoef}$ is the sum of the squares of the entries of $\vy - \design\vcoef$.
 
-The ❌ version has the same [minimizers](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer),
+The ❌ version has the same [minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer)s,
 but its formula has no square,
 so the reader cannot see where the name comes from.
 
