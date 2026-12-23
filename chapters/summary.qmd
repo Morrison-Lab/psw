@@ -131,7 +131,8 @@ Follow its link for the reasons and the exceptions.
   name each quantity by what it measures.
   Apply the operations in the order that the meaning requires.
   Test the formula with numbers that make the sentence true.
-  Translate the formula back, and compare that sentence with the original.
+  Translate the result back.
+  Compare that translation with the original.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
   not a fragment that reads as a label.
 - [Spell out a number used as an adjective](mathematical-writing.qmd#write-numbers-according-to-how-they-are-used),

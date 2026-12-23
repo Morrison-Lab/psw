@@ -52,7 +52,7 @@ A reader who cannot read the formula cannot read that sentence either.
 The sentence is also ambiguous:
 its second "squared" could apply to $\vecf{\mean}$ alone or to the whole product.
 
-The ✅ sentence names the distance, the eigenvectors, the coordinates, and the eigenvalues.
+The ✅ version names the distance, the eigenvectors, the coordinates, and the eigenvalues.
 It lets the reader see what the formula implies:
 a difference along an eigenvector with a large eigenvalue adds less to the squared distance
 than an equal difference along an eigenvector with a small eigenvalue.
