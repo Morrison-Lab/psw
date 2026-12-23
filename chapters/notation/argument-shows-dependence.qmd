@@ -1,5 +1,5 @@
 Write a quantity's argument as the object that the quantity is computed from.
-A property of a [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction),
+A property of a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value),
 an [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator),
 or a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) takes that object as its argument,
 even when the object itself depends on a simpler index, such as an input value.
@@ -18,7 +18,7 @@ although both quantities can change with the sample size.
 
 > ❌ The expected squared error at the input value $\predvar$ is $\ESE{\predvar}$.
 >
-> ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/sds/prediction.html#def-prediction) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
+> ✅ The expected squared error of the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$ at the input value $\predvar$ is $\ESE{\predvalf{\predvar}}$.
 
 The expected squared error averages the squared difference between a new outcome at the input value $\predvar$
 and the prediction $\predvalf{\predvar}$.

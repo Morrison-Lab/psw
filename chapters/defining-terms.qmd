@@ -269,12 +269,11 @@ Follow these principles when introducing new [term](#def-term)s:
   so define integers $a$ and $b$ to be congruent modulo $n$
   when they leave the same remainder on division by $n$,
   and state as a theorem that the congruence holds exactly when $n \divides (a - b)$.
-  As of 2026-12-09, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) by divisibility,
-  and a follow-up there moves it to the remainder form under this rule.
   The divisibility form is shorter and is easier to use in proofs,
   but it does not say in what way $a$ and $b$ agree.
-  The name then tells the reader what the definition says,
+  With the remainder form, the name tells the reader what the definition says, <!-- removed-content-ok: reworded so "the name" points at the remainder form -->
   and each other form comes with the proof that it describes the same concept.
+  As of 2026-12-22, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) by remainders. <!-- removed-content-ok: mcs has since moved its definition from the divisibility form to the remainder form -->
   When the name's meaning does not pick one form,
   for example because the name is a person's name,
   choose by the rule for equivalent defining expressions under *Write the defining expression with the highest-level macros available* below.
@@ -502,7 +501,7 @@ Follow these principles when introducing new [term](#def-term)s:
   A concept has primary objects, the parts it is made of,
   and a definition says what the concept is in those objects.
   A relationship to another concept is a fact about the concept, and it belongs in a result.
-  For example, the [concentration matrix](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-precision-matrix) of a random vector is the matrix whose diagonal entries are the [precisions](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of its elements
+  For example, the [concentration matrix](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision-matrix) of a random vector is the matrix whose diagonal entries are the [precisions](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of its elements
   and whose off-diagonal entries are their coprecisions.
   Many sources call it the precision matrix.
   That it is the inverse of the covariance matrix is a theorem.
@@ -1033,7 +1032,7 @@ Follow these principles when introducing new [term](#def-term)s:
   A test: if each name has its own natural definition,
   they are two concepts.
   For example, a loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) defined as the negative log of the predicted probability of the observed class
-  and a loss function defined as the [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy)
+  and a loss function defined as the [cross-entropy](https://morrison-lab.github.io/pds/entropy.html#def-cross-entropy)
   between two distributions
   each have a natural definition,
   so give each its own div and state that they agree as a theorem,
@@ -1079,17 +1078,17 @@ Follow these principles when introducing new [term](#def-term)s:
   that adds or edits a recall div with no link to a `#def-` id.
 
   ::: {.recall title="Recall: hyperplane"}
-  <!-- no-figure: this example shows recall-div markup; the linked mds definition has the figure -->
-  In this page's notation, a [hyperplane](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-hyperplane)
+  <!-- no-figure: this example shows recall-div markup; the linked lads definition has the figure -->
+  In this page's notation, a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) <!-- check-self-reference: allow: a recall div restates a definition in the page's own notation, which this example shows -->
   is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
-  with a nonzero [normal vector](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-normal-vector) $\vcoef$.
+  with a nonzero [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) $\vcoef$.
   :::
 
 - **Keep an entrenched misnomer, and clarify it once:**
   Some names the literature has fixed are technically wrong,
   such as "linear regression" for a model with an [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term),
-  whose mean is an [affine](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-affine-function) [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors,
-  not a [linear](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-linear-function) one
+  whose mean is an [affine](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map) [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the predictors,
+  not a [linear](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-linear-map) one
   (Ezra, 2026-10-28).
   Wherever the wording is yours, use the precise word:
   write "affine in the predictors" for a function with an intercept term,
