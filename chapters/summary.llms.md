@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 18:17:15 (PST)
+Last modified: 2026-12-22 21:23:53 (PST)
 
 > **NOTE:**
 >
@@ -145,6 +145,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
 - [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
+- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
 - [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](../chapters/avoid-cliches.llms.md), which make prose seem generic or machine-drafted.
 - [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
