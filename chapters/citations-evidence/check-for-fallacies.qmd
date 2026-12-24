@@ -131,19 +131,19 @@ of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rul
 <!-- no-figure: the example is about wording -->
 
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-> ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$,
+> ❌ To prove that $2 + 5 + \dots + (3n - 1) = n(3n + 1)/2$ for every positive integer $n$,
 > assume that the formula holds for every positive integer.
 > Then it holds for the next integer too,
 > so it holds for every positive integer.
 >
 > ✅ The formula holds for 1,
-> because both sides equal 1.
+> because both sides equal 2.
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
 > Let $k$ be an arbitrary positive integer,
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
 > and assume that the formula holds for $k$.
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-> Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
+> Adding the next term, $3k + 2$, to both sides gives $(k + 1)(3k + 4)/2$ on the right, <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
 > <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
 > so the formula holds for $k + 1$ too.
 > By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
