@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 01:43:04 (PST)
+Last modified: 2026-12-24 05:43:30 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -141,9 +141,9 @@ Before you write “either … or”, ask whether both options could hold at onc
 >
 > **Example 5 (Assuming the claim in a proof by induction)**  
 >
-> > ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
+> > ❌ To prove that $2 + 5 + \dots + (3n - 1) = n(3n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
 > >
-> > ✅ The formula holds for 1, because both sides equal 1. Let $k$ be an arbitrary positive integer, and assume that the formula holds for $k$. Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
+> > ✅ The formula holds for 1, because both sides equal 2. Let $k$ be an arbitrary positive integer, and assume that the formula holds for $k$. Adding the next term, $3k + 2$, to both sides gives $(k + 1)(3k + 4)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
 >
 > The ❌ version assumes the whole claim in its first sentence. The ✅ version assumes the claim for one arbitrary integer, and then shows that it holds for the next one. The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
 
