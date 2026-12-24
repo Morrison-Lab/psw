@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the examples are derivations laid out as aligned equations, which a figure would only repeat -->
+
 In teaching material,
 present a derivation as one or more exercises,
 each followed by its solution,
@@ -120,7 +122,7 @@ $$\sum_{i=1}^n (x_i - \xbar) = 0.$$
 :::
 
 ::: proof
-@exr-sum-deviations derives this result.
+@sol-sum-deviations derives this [result](@mcs:def-result).
 :::
 
 ::: {#exm-derivation-direction}
