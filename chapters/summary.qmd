@@ -305,6 +305,8 @@ Follow its link for the reasons and the exceptions.
 - [Prefer plain words to Latin-derived ones](word-choice.qmd)
   where a plain word says the same thing.
 - [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language).
+- [Check a sentence again after you make it more precise](word-choice.qmd#recheck-precise-sentences).
+  Each detail that the edit added is a new claim.
 - [Follow an abstract statement with an example](word-choice.qmd#follow-an-abstract-statement-with-an-example).
 - [Replace the word "thing"](word-choice.qmd#say-which-thing)
   with the object, quantity, step, or idea that it stands for.
