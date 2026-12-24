@@ -147,7 +147,7 @@ Follow its link for the reasons and the exceptions.
   Test the formula with numbers that make the sentence true.
   Translate the result back.
   Compare that translation with the original.
-- [Keep the formula when you reword the passage](mathematical-writing.qmd#keep-the-formula-when-you-reword-the-passage):
+- [Keep every formula](mathematical-writing.qmd#keep-the-formula-when-you-reword-the-passage) when you reword a passage:
   change a symbol that is out of date, and leave the rest of the formula as it was.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
   not a fragment that reads as a label.
