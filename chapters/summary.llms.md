@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 05:43:30 (PST)
+Last modified: 2026-12-24 05:53:45 (PST)
 
 > **NOTE:**
 >
@@ -186,7 +186,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 # 5 Writing for every reader
 
-- [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language).
+- [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language). In place of “rule of thumb”, write “guideline”, “convention”, or “approximation”, or say what the method does.
 - [Use common words, and define technical ones](../chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones).
 - [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
 - [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.

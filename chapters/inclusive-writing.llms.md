@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 05:43:30 (PST)
+Last modified: 2026-12-24 05:53:45 (PST)
 
 > **NOTE:**
 >
@@ -68,6 +68,10 @@ The word “lean” in the first version is an idiom. The second version asks th
 | as Theorem 2 says, the estimator is unbiased | by Theorem 2, the estimator is unbiased |
 | the table reads as a list of errors | the table seems to be a list of errors |
 | the formula comes across as a definition | the formula seems to be a definition |
+| the elbow is a rule of thumb for choosing the number of clusters | we choose the number of clusters where the within-cluster sum of squares stops falling steeply |
+| a few rules of thumb for citing sources | a few guidelines for citing sources |
+| the rule of thumb is a significance level of 0.05 | the convention is a significance level of 0.05 |
+| by the rule of thumb, a 95% interval spans two standard errors on each side | as an approximation, a 95% interval spans two standard errors on each side |
 
 Table 1: Idioms, clichés and slang, with literal alternatives
 
@@ -79,6 +83,15 @@ Mathematical writing has idioms too. In an exercise, “Write the bias of an est
 - “express” for a rewrite in terms of other quantities;
 - “state” for a result the reader recalls;
 - “give” for a value the reader reads off.
+
+“Rule of thumb” is an idiom too. Replace it with the word for what the sentence means:
+
+- “guideline” for a recommended practice;
+- “convention” for a customary cutoff or practice;
+- “approximation” for a numeric shortcut;
+- a description of what the method does for an approximate method, as in the elbow row of [Table 1](#tbl-idioms-literal).
+
+Keep the phrase only inside a direct quotation or the title of a source.
 
 Idioms are a kind of metaphor, so [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) applies to them too, and gives more examples.
 

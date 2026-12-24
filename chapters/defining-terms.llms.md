@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 05:43:30 (PST)
+Last modified: 2026-12-24 05:53:45 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -555,7 +555,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> *Proof*. [Exercise 1](#exr-sum-deviations) derives this result.
+> *Proof*. [Solution 1](#sol-sum-deviations) derives this [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 
 > **NOTE:**
 >
