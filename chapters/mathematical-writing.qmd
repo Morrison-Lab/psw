@@ -272,7 +272,7 @@ with the independence condition inside the formula.
 
 :::
 
-### Keep the formula when you reword the passage
+## Keep the formula when you reword the passage
 
 When you revise a passage, keep every formula that the old version had.
 If only the notation changed, change the symbols and leave the rest of the formula as it was.
@@ -286,14 +286,14 @@ Plot labels, figure captions, and code comments follow the same rule.
 
 ::: {.notation}
 
-A code comment writes $\Lambda$ for the [cumulative hazard](@pds:def-cuhaz),
-and the rest of the document writes $H$.
+A code comment denotes the [cumulative hazard](@pds:def-cuhaz) by $\Lambda$,
+and the rest of the document denotes it by $H$.
 
-> Before: plot the cumulative hazard $\Lambda(t) = -\logf{S(t)}$ against time.
+> Before: plot the cumulative hazard $\Lambda(t) = -\logf{\survf{t}}$ against time.
 >
 > ❌ After: plot the cumulative hazard against time.
 >
-> ✅ After: plot the cumulative hazard $H(t) = -\logf{S(t)}$ against time.
+> ✅ After: plot the cumulative hazard $H(t) = -\logf{\survf{t}}$ against time.
 
 The ❌ revision removes the old letter by removing the whole formula,
 so the reader no longer learns how the plotted values come from the survival curve.
