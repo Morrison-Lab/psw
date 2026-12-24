@@ -166,6 +166,22 @@ Before you share a figure:
   Wrap a long y-axis title onto two lines
   so that it stays horizontal and readable,
   rather than rotating it or shortening it to a symbol.
+- Plot a quantity that depends on another variable against that variable (Ezra, 2026-12-24).
+  []{#plot-against-the-input}
+  A conditional mean, a [fitted value](notation.qmd#def-fitted-value), or a predicted probability is a function of its input,
+  so put the input on an axis,
+  or on facets or colors when it takes only a few values.
+  A plot of the values alone, such as a strip or histogram of their realizations,
+  hides which input produced each value and what shape the dependence has.
+  When the figure also shows the outcome, as in a conditional mean beside the observed outcomes,
+  plot both against the same input.
+  When the spread of the values is the point, as in a histogram of residuals,
+  a plot with one axis is fine.
+
+  - **Writer**: for each quantity a figure plots, name the variables it depends on.
+    Then check that each one appears on an axis, a facet, or a legend.
+  - **Reviewer**: read only the rendered figure and its caption.
+    Report each plotted quantity whose caption or label says it depends on a variable the figure does not show.
 - Use panel labels when a figure has several subplots.
 - Include enough tick marks and tick labels.
 - Put the ticks in the original measurement scale of each variable,
