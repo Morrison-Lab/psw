@@ -170,6 +170,7 @@ See [Quarto Cross-References documentation](https://quarto.org/docs/authoring/cr
 ```{{r}}
 #| label: fig-plot-name
 #| fig-cap: "Caption text"
+#| fig-alt: "What the figure shows, for a reader who cannot see it"
 
 # R code to generate plot
 ```
