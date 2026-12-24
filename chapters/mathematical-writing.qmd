@@ -272,6 +272,38 @@ with the independence condition inside the formula.
 
 :::
 
+### Keep the formula when you reword the passage
+
+When you revise a passage, keep every formula that the old version had.
+If only the notation changed, change the symbols and leave the rest of the formula as it was.
+Take a formula out only when it is wrong or when it moves to another place,
+and in the second case link to its new place.
+Plot labels, figure captions, and code comments follow the same rule.
+
+::: {#exm-keep-formula-when-rewording}
+
+# Changing a symbol without losing the formula
+
+A code comment writes $\Lambda$ for the [cumulative hazard](https://morrison-lab.github.io/pds/random-variables.html#def-cuhaz),
+and the rest of the document writes $H$.
+
+> Before: plot the cumulative hazard $\Lambda(t) = -\logf{S(t)}$ against time.
+>
+> ❌ After: plot the cumulative hazard against time.
+>
+> ✅ After: plot the cumulative hazard $H(t) = -\logf{S(t)}$ against time.
+
+The ❌ revision removes the old letter by removing the whole formula,
+so the reader no longer learns how the plotted values come from the survival curve.
+The ✅ revision changes one letter and keeps the relationship.
+
+<!-- no-figure: the wording of a comment has nothing to plot -->
+
+:::
+
+When you review a revision, look at each formula on the removed lines,
+and find it again on the added lines or at the place the passage now links to.
+
 # Introduce a theorem with a sentence
 
 The line before a theorem, lemma or algorithm should be a complete sentence,
