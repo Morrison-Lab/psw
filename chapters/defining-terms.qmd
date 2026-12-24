@@ -832,9 +832,8 @@ Follow these principles when introducing new [term](#def-term)s:
 
   <!-- no-figure: the example is about the wording of one sentence -->
 
-  The ifp notes have a section titled
-  ["Previewing functional programming"](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#what-functional-programming-is),
-  which used to open with the ❌ sentence:
+  ["Previewing functional programming"](@ifp:what-functional-programming-is),
+  a section of the ifp notes, opened with the ❌ sentence on 2026-12-24:
 
   > ❌ This section previews the whole style.
   >
