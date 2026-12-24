@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 08:52:49 (PST)
+Last modified: 2026-12-24 09:38:44 (PST)
 
 > **NOTE:**
 >
@@ -172,7 +172,11 @@ When you review a document, read each sentence that introduces a display, and ea
 
 Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover [using one notation for one thing](../chapters/notation.llms.md#matching-names-and-notation) and [defining every variable when you introduce it](../chapters/defining-terms.llms.md#guidelines-for-defining-terms).
 
-## 1.7 Write each sentence in words or in math, not both
+## 1.7 Pair words with formulas
+
+The sentence and the formula each state the whole [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+
+### 1.7.1 Write each sentence in words or in math, not both
 
 A sentence is either entirely in words or entirely in math. A single inline expression inside a word sentence is fine, as in “the prediction function $\predfn$ equals the conditional mean”. A sentence that states one condition in words and a second condition as a relation between expressions is a hybrid. Split it into two complete sentences: the first states the result in words, and the second states it as a displayed formula.
 
@@ -200,7 +204,7 @@ A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.ht
 >
 > The ❌ version puts the first condition in words and the second in math. The ✅ version says the result once in words and once in math.
 
-## 1.8 Give every relationship stated in words a formal expression
+### 1.7.2 Give every relationship stated in words a formal expression
 
 When a sentence states a mathematical relationship, also write that relationship as a formal expression. A relationship is any claim that links quantities, such as:
 
@@ -224,7 +228,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 >
 > The ❌ version leaves the reader to reconstruct the formula and its condition. The ✅ version keeps the sentence and adds the relationship in math, with the independence condition inside the formula.
 
-## 1.9 Keep the formula when you reword the passage
+### 1.7.3 Keep the formula when you reword the passage
 
 When you revise a passage, keep every formula that the old version had. If only the notation changed, change the symbols and leave the rest of the formula as it was. Take a formula out only when it is wrong or when it moves to another place, and in the second case link to its new place. Plot labels, figure captions, and code comments follow the same rule.
 
