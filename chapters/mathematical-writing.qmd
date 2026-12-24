@@ -192,7 +192,7 @@ Do the same after every edit to either one.
 Related rules cover [using one notation for one thing](notation.qmd#matching-names-and-notation)
 and [defining every variable when you introduce it](defining-terms.qmd#guidelines-for-defining-terms).
 
-## Give a result both in words and in math
+## Pair words with formulas
 
 The sentence and the formula each state the whole [result](@mcs:def-result).
 
