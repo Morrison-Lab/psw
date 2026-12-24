@@ -33,7 +33,7 @@ and were at most 0.8% for lighter-skinned men.
 
 ### Defining the group variable in a fairness criterion
 
-On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/ethics.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
+On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
 
 > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual's race.
 >

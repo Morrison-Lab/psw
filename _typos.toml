@@ -14,5 +14,7 @@ stard = "stard"
 sampl = "sampl"
 # Claus O. Wilke, author of "Fundamentals of Data Visualization".
 claus = "claus"
+# "Not statistically significant"; the suggested "insignificant" also means "unimportant".
+nonsignificant = "nonsignificant"
 # The NoDerivatives term of the CC BY-NC-ND license.
 nd = "nd"

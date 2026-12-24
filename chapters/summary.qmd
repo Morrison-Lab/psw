@@ -32,6 +32,12 @@ Follow its link for the reasons and the exceptions.
 - [Name a function's inputs as arguments, and make the analyst's choice the subject](defining-terms.qmd#definition-arguments-and-choices):
   never say that inputs "vary" or that data are "fixed",
   and open the definition of a chosen object with the choice.
+- [Name the synonyms](defining-terms.qmd#guidelines-for-defining-terms):
+  list every name of a concept in its `#def-` div title, separated by commas, with the primary name first,
+  bold each name where it first appears in the definition,
+  and say which one the document uses.
+  Name each near-synonym in the definition block or in a callout beside it,
+  and state how it differs.
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](defining-terms.qmd#cite-defined-name-entries)
   as an ordinary `[@key]` citation at the end of the defining sentence,
   never as a link on the bolded name,
@@ -104,7 +110,8 @@ Follow its link for the reasons and the exceptions.
   A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter,
   even a capital Alpha that prints like a Latin A.
 - [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
-  and keep the pairing the same everywhere.
+  keep the pairing the same everywhere,
+  and show in a definition's display the quantity that its name describes.
 - [Give each quantity](notation.qmd#give-each-quantity-its-own-symbol) its own symbol:
   never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
@@ -130,6 +137,16 @@ Follow its link for the reasons and the exceptions.
   for what the text states, defines, and shows: "we show", not "we will show".
 - [Introduce a theorem with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence),
   and state it so that it stands alone.
+- [State every hypothesis that the result needs](mathematical-writing.qmd#state-every-hypothesis-that-the-result-needs), <!-- check-title-references: allow: the entry states the rule itself -->
+  and give the counterexample that shows why in a remark.
+  Title the remark with what can happen without the hypothesis,
+  not with "the condition is needed".
+- [Translate between a formula and a sentence by meaning](mathematical-writing.qmd#translate-by-meaning-not-symbol-by-symbol):
+  name each quantity by what it measures.
+  Apply the operations in the order that the meaning requires.
+  Test the formula with numbers that make the sentence true.
+  Translate the result back.
+  Compare that translation with the original.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
   not a fragment that reads as a label.
 - [Spell out a number used as an adjective](mathematical-writing.qmd#write-numbers-according-to-how-they-are-used),
@@ -143,18 +160,47 @@ Follow its link for the reasons and the exceptions.
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
+- [Check each argument for reasoning errors](citations-evidence.qmd#check-for-fallacies):
+  - a [word used in two senses](citations-evidence.qmd#avoid-equivocation)
+  - an ["either ... or"](citations-evidence.qmd#avoid-false-dichotomies) whose options can both hold, or both fail
+  - a [conclusion assumed in a premise](citations-evidence.qmd#avoid-begging-the-question)
+  - a [conclusion that does not follow](citations-evidence.qmd#avoid-non-sequiturs)
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
   weaken the claim, or find a source for the stronger one.
+- [Check each summary](citations-evidence.qmd#check-summaries) against the text that it summarizes.
+  Examples are an abstract and a list of key points. <!-- check-term-links: allow: a key point is an item in a list, not a point in a space -->
+  A summary claims no more than the text that it summarizes.
+  Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](citations-evidence.qmd#copy-paste-with-caution),
   even from your own earlier work.
+- [Build a paraphrase from your own sentences](citations-evidence.qmd#paraphrase-in-your-own-structure).
+  Swapping synonyms into a source's sentence is still copying, even with a citation.
+- [Know where each passage came from](citations-evidence.qmd#trace-every-passage):
+  your own reasoning, your own data, a source that you can name,
+  or common knowledge in your field.
+  Cut a passage that you can neither derive nor trace.
+- [Compare a draft with its sources](citations-evidence.qmd#compare-with-sources) before you share it.
+  Read each match yourself.
+  Rewrite or quote copied wording.
+  Do not judge the draft by a similarity percentage.
+  Before you upload an unpublished draft to a text-matching service,
+  read the service's storage policy
+  and ask your coauthors whether they agree.
+- [Check bulk-drafted text](citations-evidence.qmd#check-bulk-drafted-text) before the rest of a draft.
+  Examples are a chapter from an AI writing assistant and a set of merged notes.
+  Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),
   not on a separate `Source:` line.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
+- [Link the name of a set of notes, a book, or a website](citations-evidence.qmd#link-named-sites)
+  to its home page,
+  even when the same sentence links to one of its pages,
+  and put a word between the two links.
 - When a sentence says that the notes already did something,
   [link the words that name the work](citations-evidence.qmd#link-claims-about-earlier-work)
   to the place that did it,
@@ -195,10 +241,17 @@ Follow its link for the reasons and the exceptions.
   to fit the design of the study.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)
   in figures and tables.
+- [Give a summary table one column per group](paper-organization.qmd#summary-table-by-group), <!-- check-title-references: allow -->
+  and one for all the groups together,
+  when the text compares the groups.
+  Show the number of [observation](@sds:def-observation)s in each column's heading,
+  and give the table its own label and caption.
 - [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
   write a verb phrase or a statement of the result.
   Never write a question or a bare prepositional phrase,
   in a heading or in a div title.
+- [Keep hyperlinks out of div titles](paper-organization.qmd#no-links-in-div-titles):
+  link the title's words where the body uses them.
 - [Give each heading one topic](paper-organization.qmd#and-in-headings): <!-- check-title-references: allow -->
   an "and" in a heading or div title that joins unlike parts means two topics,
   so split the section or name the concept that covers both.
@@ -232,6 +285,20 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
+  and whether the numbers come from code.
+- [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)
+  before you share it or copy a number from it.
+- [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers)
+  before you submit.
+- [Keep one current copy of a draft](writing-tools.qmd#keep-one-copy-that-everyone-edits),
+  and make accepted changes in the source, not in the output.
+- [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)
+  to the format that the journal or a coauthor needs,
+  in the first week of writing.
+- [Keep references in a reference manager](writing-tools.qmd#keep-references-in-a-manager), <!-- check-title-references: allow: the entry states the rule itself -->
+  check each imported entry against its source,
+  and let one person at a time insert citations in a shared document.
 
 # Words
 
@@ -299,7 +366,8 @@ Follow its link for the reasons and the exceptions.
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
 - [Connect each sentence to the one before it](conciseness.qmd#connect-each-sentence-to-the-one-before):
-  a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
+  a sentence that shares nothing with the text before it is a [non sequitur](citations-evidence.qmd#avoid-non-sequiturs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  so link it or move it.
 - [Make every word tell](conciseness.qmd#make-every-word-tell):
   cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
@@ -307,11 +375,16 @@ Follow its link for the reasons and the exceptions.
   when you keep a contrast, say who holds the other reading and cite a source.
 - [Write about the subject rather than the text](conciseness.qmd#write-about-the-subject-not-about-the-text),
   and give quoted or listed material without first describing it.
+- [Say something in every block](conciseness.qmd#say-something-in-every-block):
+  a remark, callout, or section that only points elsewhere, such as "(see Figure 1)", has no content. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
+  State what the target shows, or delete the block and link the target from the phrase that names it.
 - [Put a list of three or more phrases in bullet points](conciseness.qmd#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.
 
 # Teaching materials
+
+## Notes for students
 
 - [Build the lecture from exercises and solutions](teaching.qmd#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](teaching.qmd#exm-exercise-before-definition).
@@ -323,8 +396,21 @@ Follow its link for the reasons and the exceptions.
   Carry one running example through the page.
   Go from the concrete case to the general idea and back.
   Close the page by answering the motivating problem, not with a recap.
+- [Start the course with one whole analysis](teaching.qmd#start-the-course-with-a-whole-analysis)
+  that answers a real question in the first lesson.
+- [Choose data that every student quickly understands](teaching.qmd#choose-data-that-every-student-can-picture):
+  its rows, its columns, and its question.
+- [Give several exercises on each skill](teaching.qmd#vary-the-practice-on-one-skill),
+  each with a case that changes what the student must do.
+  Where code can check an answer,
+  supply the check.
+- [Give the reason for an odd feature of a tool](teaching.qmd#explain-the-odd-parts-of-a-tool),
+  with a source.
+- [Type code live in class](teaching.qmd#prepare-the-notes-for-live-coding),
+  and put the finished code in the notes.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
+  A proof that only [cites the solution just before the theorem](mathematical-writing.qmd#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](teaching.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
@@ -381,6 +467,51 @@ Follow its link for the reasons and the exceptions.
   the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](citations-evidence.qmd#material-from-your-own-work),
   and remove any existing credit to your own work, but keep what that work itself credits.
+
+## Assessments
+
+- [Name a task that you can see and grade](assessment.qmd#state-each-learning-objective-as-a-task) in every objective.
+  Say what counts as an acceptable answer, and what the student may use.
+- [Draft the exam or project first](assessment.qmd#draft-the-final-questions-before-the-lesson),
+  then plan practice that builds toward its questions,
+  and add only the notes that the practice needs.
+  Give a short check of understanding every 10 to 15 minutes of class.
+- [Fix the parts of a project that the rubric grades](teaching.qmd#limit-a-project-so-that-one-rubric-fits),
+  and let students choose the question.
+- [Turn a rubric into a peer-review checklist](teaching.qmd#turn-a-rubric-into-a-peer-review-checklist)
+  by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
+- [Pair every question with an objective](assessment.qmd#match-each-question-to-an-objective)
+  and with practice that the course gave.
+  Add a question for an objective that no assessment tests,
+  or drop the objective.
+  Cut a question that has no objective,
+  or add the objective and its practice.
+- [Give each question part one task](assessment.qmd#ask-for-one-task-per-question) and its own points, <!-- check-term-links: allow: points here are exam credit, not geometric points -->
+  and say what form the answer takes.
+- [Supply a new number](assessment.qmd#ask-for-one-task-per-question)
+  when one part needs the answer to an earlier part.
+- [Write the solution and its rubric](assessment.qmd#ask-for-one-task-per-question) with the question.
+- [Leave room for a complete answer](assessment.qmd#match-the-space-to-the-answer),
+  and check it in the rendered student PDF.
+  Start each question on its own page by default.
+- [Work the exam from the student copy](assessment.qmd#work-the-exam-as-a-student)
+  before you give it,
+  then compare your answers with the key.
+- [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
+  Two good wrong options are enough.
+- [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
+  such as a correct option that is longer than the others,
+  an option that does not fit the grammar of the question,
+  "all of the above", "always", or "never".
+- [Ask each multiple-choice question in full](assessment.qmd#remove-clues-to-the-answer),
+  without a negative such as "not true" and without information that no option needs.
+- [Count how often students chose each option](assessment.qmd#learn-from-the-wrong-answers),
+  then explain common mistakes in class and in the notes.
+  Replace a wrong option that almost no one chose,
+  or drop it.
+  Check the key, and then the wording, of a question that strong students missed as often as the others did.
+- [Compare the alignment plan with the course](assessment.qmd#learn-from-the-wrong-answers)
+  when most students missed every question on one objective.
 
 # Software text
 

@@ -1,0 +1,28 @@
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+
+@tbl-writing-tools lists the common tools.
+
+| Tool | Suits | Drawbacks |
+|---|---|---|
+| [Quarto](https://quarto.org/), written in Markdown | A document with computed results, or one that needs several output formats <!-- check-term-links: allow: computed output, not a mathematical result --> | Coauthors must edit plain text, and layout is set through options |
+| [LaTeX](https://www.latex-project.org/) | Heavy mathematics, or a journal that supplies a LaTeX template | Coauthors must learn its commands, and it does not run analysis code by itself |
+| [Microsoft Word](https://support.microsoft.com/en-us/word) | Coauthors who comment and track changes, or a journal that asks for a Word file | Numbers are usually pasted in by hand, so they can go stale |
+| [LibreOffice](https://www.libreoffice.org/) Writer | The same jobs as Word, with free software | Complex Word files can change when it opens or saves them |
+| [Google Docs](https://support.google.com/docs) | Several people drafting text at the same time | Less control over the layout of a finished paper |
+| [Jupyter notebook](https://jupyter.org/) | Exploring data, with the code beside its output | Cells can run out of order, and the file is hard to compare between versions |
+
+: Common writing tools, the documents that each suits, and the drawbacks of each {#tbl-writing-tools}
+
+Two more programs do the same jobs as tools in the table:
+
+- [Overleaf](https://www.overleaf.com/) is a website where coauthors edit the same LaTeX project.
+- [Apache OpenOffice](https://www.openoffice.org/) does the same jobs as LibreOffice.
+  Choose LibreOffice of the two:
+  Apache's own [July 2026 board minutes](https://apache.org/foundation/records/minutes/2026/board_minutes_2026_07_15.txt) rate the health of the OpenOffice project "red",
+  because several security issues had been open for more than 365 days.
+  The minutes add that the issues are not severe enough to stop distributing the program.
+
+When nothing else decides the choice,
+use Quarto for a document with computed results. <!-- check-term-links: allow: computed output, not a mathematical result -->
+For any other document,
+use the word processor that your coauthors already have.

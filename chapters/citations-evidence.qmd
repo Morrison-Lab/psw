@@ -79,6 +79,14 @@ provide a citation—over-citing is preferable to under-citing.
 
 {{< include citations-evidence/back-claims-with-examples.qmd >}}
 
+## Check each argument for a fallacy {#check-for-fallacies}
+
+{{< include citations-evidence/check-for-fallacies.qmd >}}
+
+## Check each summary against the text it summarizes {#check-summaries}
+
+{{< include citations-evidence/check-summaries.qmd >}}
+
 # Explain every arbitrary analysis choice {#explain-analysis-choices}
 
 An analysis choice is arbitrary
@@ -336,6 +344,8 @@ can cause problems:
 plagiarism, if the wording is not clearly marked as a quotation,
 and a shift in voice that makes the text harder to read.
 
+## Decide whether to copy {#decide-whether-to-copy}
+
 A few rules of thumb:
 
 - **Do not copy-paste prose from anyone who is not a coauthor**
@@ -355,6 +365,22 @@ A related case is repetition *within* your own document.
 When a passage you are tempted to copy already appears elsewhere,
 cross-reference it instead of repeating it:
 this keeps a single source of truth and improves concision.
+
+## Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
+
+{{< include citations-evidence/paraphrase-in-your-own-structure.qmd >}}
+
+## Trace every passage to its origin {#trace-every-passage}
+
+{{< include citations-evidence/trace-every-passage.qmd >}}
+
+## Compare a draft with its sources before sharing it {#compare-with-sources}
+
+{{< include citations-evidence/compare-with-sources.qmd >}}
+
+## Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
+
+{{< include citations-evidence/check-bulk-drafted-text.qmd >}}
 
 # Link liberally
 
@@ -380,6 +406,10 @@ Link these things whenever they appear:
 - a mention of another course, such as a prerequisite in a syllabus,
   to that course's page in a course catalog or course explorer
   (Ezra, 2026-11-12);
+- a set of notes, a book, or a website named in the text,
+  such as "the CSCI 481 notes",
+  to its home page,
+  even when the same sentence links to one of its pages;
 - a related section elsewhere in the document,
   instead of repeating its content;
 - a back-reference,
@@ -436,7 +466,8 @@ Rewrite the sentence to state the fact or the assumption directly.
 
 <!-- no-figure: the example is about whether a sentence is true of the notes; it has no data or results to plot -->
 
-An [exercise in the DATA 571 notes on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) opened with this claim:
+An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher)
+in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 
 > ❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
 > A logistic regression on two inputs returned ... <!-- check-term-links: allow: verbatim quote of the old lds exercise -->
@@ -487,6 +518,32 @@ can now follow the link instead of searching.
 A student who has not taken a listed course can see what it covers
 and when it is offered
 before deciding whether to enroll.
+
+:::
+
+[]{#link-named-sites}
+A link to one page of a site does not show readers where the whole site starts.
+So link the site's name to its home page,
+and link the page's title to the page.
+When the two links would touch,
+put a word between them,
+because two links side by side look like one.
+
+::: {#exm-link-named-sites}
+
+# Linking the name of a set of notes
+
+<!-- no-figure: the example is about where links go in a sentence; it has no data or results to plot -->
+
+> ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
+>
+> ❌ The [CSCI 481 notes](https://morrison-lab.github.io/dds/) [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html) chapter explains vanishing gradients.
+>
+> ✅ The [CSCI 481 notes](https://morrison-lab.github.io/dds/) explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
+
+The first ❌ version names the notes and gives no link to them.
+In the second, the two links touch,
+so a reader cannot see that they lead to different places.
 
 :::
 
@@ -825,7 +882,9 @@ as the [Adapting another course's material](citations-evidence.qmd#adapting-anot
 To effectively support your claims:
 
 1. **Cite as you write**: Add citations immediately when making claims, rather than planning to "add references later"
-2. **Use citation management tools**: Software like Zotero, Mendeley, or BibTeX helps organize and format references correctly
+2. **Use citation management tools**: Zotero and Mendeley store your sources and format your citations,
+   and BibTeX formats references for LaTeX,
+   as the [Keep references in a reference manager](writing-tools.qmd#keep-references-in-a-manager) section explains
 3. **Check your citations**: Before submitting, verify that every citation supports its associated claim
 4. **Provide context**: Help readers understand why a source is relevant (for example, "Smith et al. (2020) demonstrated that..." rather than just "(Smith et al., 2020)")
 5. **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background

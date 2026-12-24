@@ -1,0 +1,54 @@
+---
+title: "Designing assessments"
+format:
+  html: default
+  revealjs:
+    output-file: assessment-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: assessment-handout.pdf
+  docx:
+    output-file: assessment.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of exam questions, which no figure shows -->
+
+An exam question is technical writing for a reader under time pressure.
+A student has to understand it on the first reading,
+and the answer has to show whether the student learned what the course set out to teach.
+So settle what each question should show
+before you word it.
+Most rules in this chapter are about exam questions,
+and the first three sections apply to projects too.
+The [Writing for teaching](teaching.qmd) chapter covers the notes and exercises that prepare students for the exam.
+
+# State each learning objective as a task
+
+{{< include assessment/state-objectives.qmd >}}
+
+# Draft the final questions before the lesson
+
+{{< include assessment/draft-first.qmd >}}
+
+# Match each question to an objective
+
+{{< include assessment/alignment.qmd >}}
+
+# Ask for one task per question
+
+{{< include assessment/one-ask.qmd >}}
+
+# Give each wrong option a specific error
+
+{{< include assessment/distractors.qmd >}}
+
+# Remove clues to the answer
+
+{{< include assessment/clues.qmd >}}
+
+# Learn from the wrong answers
+
+{{< include assessment/use-results.qmd >}}

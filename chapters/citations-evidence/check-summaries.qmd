@@ -1,0 +1,99 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+A summary restates a document, or part of one, in fewer words.
+Common summaries are:
+
+- an abstract;
+- a list of key points; <!-- check-term-links: allow: a key point is an item in a list, not a point in a space -->
+- a heading or a slide title that states a finding;
+- the first sentence of a figure caption;
+- a concluding paragraph.
+
+Treat each summary as a new claim,
+even when you wrote it from text that you have already checked.
+To save words, a summary leaves out details,
+and those details often limit the claim.
+Without them, the short version can say more than the text does.
+
+The abstract is the section of a research article that readers are most likely to read,
+but it does not always match the rest of the article
+[@pitkin1999accuracy, Abstract].
+The study that reported this problem sampled abstracts
+that six medical journals published in 1996 and 1997.
+Some abstracts gave data
+that disagreed with the article or did not appear in it.
+The percentage of such abstracts differed among the journals,
+from 18% at one journal to 68% at another.
+
+To check a summary, read it beside the passage that it summarizes,
+and compare:
+
+- **What was studied:**
+  the summary describes the same group, place, and period as the text.
+  A finding about a group need not hold in a larger group,
+  or in one part of the group.
+- **Strength:**
+  "may" has not become "does",
+  and an association has not become an effect.
+- **Numbers:**
+  each number matches the text,
+  and each percentage or count still refers to the same total.
+- **Limitations:**
+  the summary does not claim anything that a stated limitation leaves in doubt.
+  If the text says that an unmeasured cause could explain the association
+  between a treatment and an improvement,
+  the summary does not say that the treatment caused the improvement.
+- **New words:**
+  the text supports each "all", "only", "first", and "most" that the summary adds.
+
+When the full claim does not fit,
+make a weaker claim that is true without the missing detail.
+Do not keep the strong claim and drop its limits.
+
+When you correct the text,
+reread every summary of it.
+A summary does not change when its source does.
+
+The same comparison applies when you summarize someone else's work:
+[claim no more than the cited source shows](#what-makes-a-citation-relevant).
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-check-summaries}
+
+### Summarizing a finding about trial reports
+
+<!-- no-figure: the example compares the wording of two short summaries, and a plot would not show the difference -->
+
+A review article contains this passage:
+
+> One study appraised 72 reports, published in December 2006,
+> of randomized trials whose primary result was not statistically significant. <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+> In 42 of the reports (58%),
+> the Conclusions section of the abstract stressed a benefit of the treatment <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
+> or drew attention away from the nonsignificant result <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+> [@boutron2010reporting, Abstract].
+
+The author then writes a key point for the first page of the review:
+
+> ❌ Most abstracts of randomized trials exaggerate the benefit of the treatment.
+>
+> ✅ Of 72 reports from December 2006
+> of randomized trials with a nonsignificant primary result, <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+> 42 had abstract Conclusions that stressed a benefit of the treatment <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
+> or drew attention away from that result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+
+The ❌ key point claims more than the passage does:
+
+- It covers every kind of randomized trial.
+  The passage describes trials with a nonsignificant primary result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+- It reads as a statement about trials today.
+  The reports are from December 2006.
+- It mentions only abstracts that exaggerate a benefit.
+  The passage also counts abstracts
+  that drew attention away from the nonsignificant result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result -->
+
+The ✅ key point keeps the kind of trial, the date, and both kinds of wording.
+It leaves out the percentage and the citation,
+and it is still true without them.
+
+:::

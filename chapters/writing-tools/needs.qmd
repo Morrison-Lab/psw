@@ -1,0 +1,17 @@
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+
+Answer three questions before you pick a tool:
+
+- **What does the journal accept?**
+  Read its author instructions first.
+  For example, [PLOS One](https://journals.plos.org/plosone/s/submission-guidelines) takes a Word file or a PDF made from LaTeX,
+  and asks for the LaTeX source file
+  after the paper is accepted.
+- **What do your coauthors use?**
+  A coauthor who cannot open or edit the draft cannot revise it.
+- **Do the numbers come from code?**
+  A document with many computed numbers, tables, and figures needs a tool that can run the code.
+
+When the answers conflict,
+let the journal and the coauthors decide the format of the file that they receive.
+You can still write in another tool that produces that format.

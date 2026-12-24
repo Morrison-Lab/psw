@@ -20,6 +20,7 @@ project:
     # standalone pages, so don't render them directly.
     # A new partial directory needs its own line here, or the site build fails
     # renaming '{stem}-slides.html' (2026-12-02: two partial directories had none).
+    - "!chapters/assessment/"
     - "!chapters/citations-evidence/"
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
@@ -28,6 +29,7 @@ project:
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/teaching/"
+    - "!chapters/writing-tools/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
 
@@ -91,9 +93,11 @@ website:
           - chapters/paper-organization.qmd
           - chapters/manuscript-submission.qmd
           - chapters/slides-posters-figures.qmd
+          - chapters/writing-tools.qmd
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/assessment.qmd
           - chapters/software-text.qmd
           - chapters/writing-to-think.qmd
       - text: "References"

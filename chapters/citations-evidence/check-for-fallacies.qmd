@@ -1,0 +1,183 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the examples show wording, which a figure cannot show -->
+
+A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) gives a reader a reason to accept its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion)
+only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true
+and the conclusion follows from them.
+Before you publish an argument, check it for a [fallacy](#def-fallacy).
+
+<!-- check-example-placement: allow: each of the next three subsections gives an example of one fallacy -->
+::: {#def-fallacy}
+
+#### Fallacy
+
+A **fallacy** is a flaw in reasoning
+that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)
+without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) [@wiktionary_fallacy].
+
+:::
+
+Four [fallacies](#def-fallacy) turn up often enough in technical prose to check for by name.
+A reviewer who finds one should quote the sentence where the reasoning breaks,
+and name the word, option, premise, or missing step at fault.
+
+### Keep each word in one sense {#avoid-equivocation}
+
+::: {#def-equivocation}
+
+#### Equivocation
+
+**Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument),
+as if both senses were the same [@wiktionary_equivocation].
+
+:::
+
+::: {#exm-equivocation}
+
+#### Two senses of "precision"
+
+<!-- no-figure: the example is about wording -->
+
+A [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification) flags the men
+who are likely to have heart disease.
+
+> ❌ The classifier's predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next,
+> so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> Because it has high precision, <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both -->
+> most of the men it flags have heart disease.
+>
+> ✅ The classifier's predicted probabilities vary little from one training set to the next.
+> Of the 856 men it flags, 126 have heart disease,
+> so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
+
+In the first ❌ sentence, "precision" means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision).
+In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision).
+A classifier's probabilities can vary little between training sets
+while it flags mostly men without heart disease,
+so the first sentence does not support the second.
+The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes,
+and the claim that the probabilities vary little is made up for this example.
+The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
+
+:::
+
+To test an argument for [equivocation](#def-equivocation),
+replace each use of a repeated technical word with the word's definition.
+If no single definition fits every use,
+the argument switched senses partway through.
+The [Give a technical word one meaning](word-choice.qmd#give-a-technical-word-one-meaning) section prevents the problem at its root,
+by giving each concept its own name.
+
+### Do not force a choice between two options {#avoid-false-dichotomies}
+
+::: {#def-false-dichotomy}
+
+#### False dichotomy
+
+A **false dichotomy** is the [fallacy](#def-fallacy) of treating two options as the only ones,
+or as unable to hold together,
+when a third option exists or both could hold [@wiktionary_false_dichotomy].
+
+:::
+
+::: {#exm-false-dichotomy}
+
+#### Explaining a large prediction error
+
+<!-- no-figure: the example is about wording -->
+
+A line predicts a car's fuel economy from its number of cylinders.
+
+> ❌ At four cylinders, the line's estimated [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected) is 34.18,
+> so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error.
+> Its estimated squared bias is only 0.32,
+> so its variance makes up most of the error.
+>
+> ✅ At four cylinders, the line's estimated expected squared error is 34.18.
+> Its estimated squared bias is 0.32,
+> and its estimated variance is 1.86.
+> The rest, about 32, is the variance of the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
+
+These estimates come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes.
+The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition),
+so the squared bias and the variance can both be small parts of that sum.
+The ❌ version leaves out the noise, which is most of the error,
+and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
+
+:::
+
+Before you write "either ... or",
+ask whether both options could hold at once,
+and whether some third option could hold instead.
+If the answer to either question is yes,
+name each plausible option,
+and give evidence about each one separately.
+
+### Support a conclusion with something other than itself {#avoid-begging-the-question}
+
+::: {#def-begging-the-question}
+
+#### Begging the question
+
+**Begging the question** is the [fallacy](#def-fallacy)
+of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)'s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_begging_the_question].
+
+:::
+
+::: {#exm-begging-the-question}
+
+#### Assuming the claim in a proof by induction
+
+<!-- no-figure: the example is about wording -->
+
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$,
+> assume that the formula holds for every positive integer.
+> Then it holds for the next integer too,
+> so it holds for every positive integer.
+>
+> ✅ The formula holds for 1,
+> because both sides equal 1.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> Let $k$ be an arbitrary positive integer,
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> and assume that the formula holds for $k$.
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition -->
+> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
+> so the formula holds for $k + 1$ too.
+> By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
+> it holds for every positive integer.
+
+The ❌ version assumes the whole claim in its first sentence.
+The ✅ version assumes the claim for one arbitrary integer,
+and then shows that it holds for the next one.
+The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
+
+:::
+
+To test an argument for [begging the question](#def-begging-the-question),
+ask what reason a reader has to accept each [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise).
+If the only reason for a premise is the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) itself,
+the argument begs the question.
+A [circular definition](defining-terms.qmd#common-pitfalls-to-avoid) makes a similar mistake,
+by using a word to explain itself.
+
+### Draw only conclusions that follow {#avoid-non-sequiturs}
+
+<!-- check-example-placement: allow: the text after this definition links its example -->
+::: {#def-non-sequitur}
+
+#### Non sequitur
+
+A ***non sequitur*** is a [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion)
+that does not follow from its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [@wiktionary_non_sequitur].
+
+:::
+
+Write "so" or "therefore"
+only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
+The [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows a "so" that fails this test.
+The name [*non sequitur*](#def-non-sequitur) also has a second sense,
+a sentence that changes the topic with no link.
+[Another rule](conciseness.qmd#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.

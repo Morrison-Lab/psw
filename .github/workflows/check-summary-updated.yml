@@ -28,6 +28,7 @@ jobs:
         :(glob)chapters/**/*.qmd
         :(exclude)chapters/summary.qmd
         :(exclude)chapters/_copilot-disclaimer.qmd
+        :(exclude)chapters/_claude-disclaimer.qmd
       required-paths: 'chapters/summary.qmd'
       skip-label: 'no-rule-change'
       message: >-
