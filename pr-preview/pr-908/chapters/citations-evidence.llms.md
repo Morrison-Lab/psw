@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:15:38 (PST)
+Last modified: 2026-12-24 01:18:24 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -81,6 +81,132 @@ The same holds for every mathematical or statistical claim that the page does no
 >
 > The machine learning notes’ [gradient descent page](https://morrison-lab.github.io/lds/chapters/gradient-descent.html) stated the ❌ claim in a remark and proved it nowhere on the page. The math notes prove it as a theorem, so the ✅ version links the claim’s words to that theorem. The first half of the sentence needs no link: the update rule of Newton’s method has no step size in it.
 
+## 2.6 Check each argument for a fallacy
+
+A [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) gives a reader a reason to accept its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) only if its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) are true and the conclusion follows from them. Before you publish an argument, check it for a [fallacy](#def-fallacy).
+
+> **NOTE:**
+>
+> **Definition 1 (Fallacy)** A **fallacy** is a flaw in reasoning that leaves a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) without the support it claims for its [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) ([Wiktionary contributors 2026c](#ref-wiktionary_fallacy)).
+
+Four [fallacies](#def-fallacy) turn up often enough in technical prose to check for by name. A reviewer who finds one should quote the sentence where the reasoning breaks, and name the word, option, premise, or missing step at fault.
+
+### 2.6.1 Keep each word in one sense
+
+> **NOTE:**
+>
+> **Definition 2 (Equivocation)** **Equivocation** is the [fallacy](#def-fallacy) of using one word in two senses within one [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument), as if both senses were the same ([Wiktionary contributors 2026b](#ref-wiktionary_equivocation)).
+
+> **NOTE:**
+>
+> **Example 3 (Two senses of “precision”)**  
+>
+> A [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification) flags the men who are likely to have heart disease.
+>
+> > ❌ The classifier’s predicted probabilities vary little from one [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set) to the next, so it has high precision. Because it has high precision, most of the men it flags have heart disease.
+> >
+> > ✅ The classifier’s predicted probabilities vary little from one training set to the next. Of the 856 men it flags, 126 have heart disease, so its estimated [precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) is about 0.15.
+>
+> In the first ❌ sentence, “precision” means [the reciprocal of a variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision). In the second, it means [the fraction of flagged cases that are truly positive](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision). A classifier’s probabilities can vary little between training sets while it flags mostly men without heart disease, so the first sentence does not support the second. The counts come from [a figure](https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision) in the machine learning notes, and the claim that the probabilities vary little is made up for this example. The same notes warn about [the two senses](https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification).
+
+To test an argument for [equivocation](#def-equivocation), replace each use of a repeated technical word with the word’s definition. If no single definition fits every use, the argument switched senses partway through. The [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning) section prevents the problem at its root, by giving each concept its own name.
+
+### 2.6.2 Do not force a choice between two options
+
+> **NOTE:**
+>
+> **Definition 3 (False dichotomy)** A **false dichotomy** is the [fallacy](#def-fallacy) of treating two options as the only ones, or as unable to hold together, when a third option exists or both could hold ([Wiktionary contributors 2026d](#ref-wiktionary_false_dichotomy)).
+
+> **NOTE:**
+>
+> **Example 4 (Explaining a large prediction error)**  
+>
+> A line predicts a car’s fuel economy from its number of cylinders.
+>
+> > ❌ At four cylinders, the line’s estimated [expected squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected) is 34.18, so either its squared [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) or its [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) makes up most of the error. Its estimated squared bias is only 0.32, so its variance makes up most of the error.
+> >
+> > ✅ At four cylinders, the line’s estimated expected squared error is 34.18. Its estimated squared bias is 0.32, and its estimated variance is 1.86. The rest, about 32, is the variance of the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
+>
+> These estimates come from [an example](https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition) in the machine learning notes. The expected squared error is [the sum of three terms](https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition), so the squared bias and the variance can both be small parts of that sum. The ❌ version leaves out the noise, which is most of the error, and reaches a false [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
+
+Before you write “either … or”, ask whether both options could hold at once, and whether some third option could hold instead. If the answer to either question is yes, name each plausible option, and give evidence about each one separately.
+
+### 2.6.3 Support a conclusion with something other than itself
+
+> **NOTE:**
+>
+> **Definition 4 (Begging the question)** **Begging the question** is the [fallacy](#def-fallacy) of assuming a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument)’s [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) in one of its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) ([Wiktionary contributors 2026a](#ref-wiktionary_begging_the_question)).
+
+> **NOTE:**
+>
+> **Example 5 (Assuming the claim in a proof by induction)**  
+>
+> > ❌ To prove that $1 + \dots + n = n(n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
+> >
+> > ✅ The formula holds for 1, because both sides equal 1. Let $k$ be an arbitrary positive integer, and assume that the formula holds for $k$. Adding the next term, $k + 1$, to both sides gives $(k + 1)(k + 2)/2$ on the right, so the formula holds for $k + 1$ too. By [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), it holds for every positive integer.
+>
+> The ❌ version assumes the whole claim in its first sentence. The ✅ version assumes the claim for one arbitrary integer, and then shows that it holds for the next one. The mathematics notes list [this mistake](https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes) among the common ones in proofs by induction.
+
+To test an argument for [begging the question](#def-begging-the-question), ask what reason a reader has to accept each [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise). If the only reason for a premise is the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) itself, the argument begs the question. A [circular definition](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid) makes a similar mistake, by using a word to explain itself.
+
+### 2.6.4 Draw only conclusions that follow
+
+> **NOTE:**
+>
+> **Definition 5 (Non sequitur)** A ***non sequitur*** is a [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion) that does not follow from its [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) ([Wiktionary contributors 2026e](#ref-wiktionary_non_sequitur)).
+
+Write “so” or “therefore” only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The [binary outcome example](../chapters/defining-terms.llms.md#exm-deductive-connective) shows a “so” that fails this test. The name [*non sequitur*](#def-non-sequitur) also has a second sense, a sentence that changes the topic with no link. [Another rule](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.
+
+## 2.7 Check each summary against the text it summarizes
+
+A summary restates a document, or part of one, in fewer words. Common summaries are:
+
+- an abstract;
+- a list of key points;
+- a heading or a slide title that states a finding;
+- the first sentence of a figure caption;
+- a concluding paragraph.
+
+Treat each summary as a new claim, even when you wrote it from text that you have already checked. To save words, a summary leaves out details, and those details often limit the claim. Without them, the short version can say more than the text does.
+
+The abstract is the section of a research article that readers are most likely to read, but it does not always match the rest of the article ([Pitkin et al. 1999](#ref-pitkin1999accuracy), Abstract). The study that reported this problem sampled abstracts that six medical journals published in 1996 and 1997. Some abstracts gave data that disagreed with the article or did not appear in it. The percentage of such abstracts differed among the journals, from 18% at one journal to 68% at another.
+
+To check a summary, read it beside the passage that it summarizes, and compare:
+
+- **What was studied:** the summary describes the same group, place, and period as the text. A finding about a group need not hold in a larger group, or in one part of the group.
+- **Strength:** “may” has not become “does”, and an association has not become an effect.
+- **Numbers:** each number matches the text, and each percentage or count still refers to the same total.
+- **Limitations:** the summary does not claim anything that a stated limitation leaves in doubt. If the text says that an unmeasured cause could explain the association between a treatment and an improvement, the summary does not say that the treatment caused the improvement.
+- **New words:** the text supports each “all”, “only”, “first”, and “most” that the summary adds.
+
+When the full claim does not fit, make a weaker claim that is true without the missing detail. Do not keep the strong claim and drop its limits.
+
+When you correct the text, reread every summary of it. A summary does not change when its source does.
+
+The same comparison applies when you summarize someone else’s work: [claim no more than the cited source shows](#what-makes-a-citation-relevant).
+
+> **NOTE:**
+>
+> **Example 6 (Summarizing a finding about trial reports)**  
+>
+> A review article contains this passage:
+>
+> > One study appraised 72 reports, published in December 2006, of randomized trials whose primary result was not statistically significant. In 42 of the reports (58%), the Conclusions section of the abstract stressed a benefit of the treatment or drew attention away from the nonsignificant result ([Boutron et al. 2010](#ref-boutron2010reporting), Abstract).
+>
+> The author then writes a key point for the first page of the review:
+>
+> > ❌ Most abstracts of randomized trials exaggerate the benefit of the treatment.
+> >
+> > ✅ Of 72 reports from December 2006 of randomized trials with a nonsignificant primary result, 42 had abstract Conclusions that stressed a benefit of the treatment or drew attention away from that result.
+>
+> The ❌ key point claims more than the passage does:
+>
+> - It covers every kind of randomized trial. The passage describes trials with a nonsignificant primary result.
+> - It reads as a statement about trials today. The reports are from December 2006.
+> - It mentions only abstracts that exaggerate a benefit. The passage also counts abstracts that drew attention away from the nonsignificant result.
+>
+> The ✅ key point keeps the kind of trial, the date, and both kinds of wording. It leaves out the percentage and the citation, and it is still true without them.
+
 # 3 Explain every arbitrary analysis choice
 
 An analysis choice is arbitrary when the data do not force it and another defensible value exists. Common arbitrary choices include:
@@ -103,7 +229,7 @@ If you cannot give a reason for a choice, remove the choice.
 
 > **NOTE:**
 >
-> **Example 3 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
+> **Example 7 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
 >
 > > ❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59.
 >
@@ -138,7 +264,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 
 > **NOTE:**
 >
-> **Example 4 (Replacing an appeal to familiarity)**  
+> **Example 8 (Replacing an appeal to familiarity)**  
 >
 > > ❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.
 > >
@@ -225,6 +351,8 @@ Some sources typically lack the rigor needed for scientific writing:
 
 Copying exact wording — whether from another writer or from your own earlier work, and even with a citation — can cause problems: plagiarism, if the wording is not clearly marked as a quotation, and a shift in voice that makes the text harder to read.
 
+## 7.1 Decide whether to copy
+
 A few rules of thumb:
 
 - **Do not copy-paste prose from anyone who is not a coauthor** of the document you are currently writing. If you must reproduce someone else’s exact words, mark them as a direct quotation and cite the source.
@@ -232,6 +360,124 @@ A few rules of thumb:
 - **Do not recycle your own published text without thought.** Reusing passages from your earlier papers (self-plagiarism) can violate journal policies; cite the earlier work instead of repeating it.
 
 A related case is repetition *within* your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.
+
+## 7.2 Paraphrase in your own sentence structure
+
+Rewording a source sentence by sentence is still copying. A sentence that keeps the source’s structure and trades its words for synonyms is the source’s sentence, not yours. A citation does not make the copy acceptable: the citation credits the idea, and readers still take the wording to be your own. Copying of this kind can go unrecognized. In a study of 262 students, tested before a class activity on plagiarism, only about one in five recognized a reworded copy with a correct citation as plagiarism ([Zwick et al. 2019](#ref-zwick2019), Evidence of student learning).
+
+To paraphrase a source:
+
+1.  Read the passage until you can explain it without looking at it.
+2.  Close the source.
+3.  Explain the idea from your notes, the mathematics, or the data, in sentences that you build yourself.
+4.  Reopen the source. Check that your version keeps the meaning and does not repeat the wording.
+5.  Cite the source, with a locator such as a section or page number.
+
+Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term)s. A near-synonym for a technical term can change the claim. When the source’s exact words matter, [quote them](#quote-the-original) instead. Quote only the words that matter, and explain the rest yourself. When a passage follows the source’s order of ideas for more than a sentence, say so in a [source note](#adapting-another-courses-material), whether the source is a paper, a book, or another course.
+
+> **NOTE:**
+>
+> **Example 9 (Paraphrasing a sentence about plagiarism)**  
+>
+> Suppose that two writers need the claim in this quotation:
+>
+> > Unintentional plagiarism frequently occurs in undergraduate writing assignments because students are unaware of the complexity of correct paraphrasing and citation rules. ([Zwick et al. 2019](#ref-zwick2019), Abstract)
+>
+> Each writer restates the sentence and cites the abstract (this example leaves out the repeated citations):
+>
+> > ❌ Accidental plagiarism often happens in college writing assignments because students do not know how complicated proper paraphrasing and citation rules are.
+> >
+> > ✅ Many undergraduates do not realize how many conditions a correct paraphrase or citation must meet, so their coursework often contains plagiarism that they did not intend.
+>
+> The ❌ version replaces words one at a time and keeps the order of every phrase in the source. The ✅ version makes the same claim in a sentence of its own, starting from the students instead of the plagiarism.
+
+## 7.3 Trace every passage to its origin
+
+For every passage in your draft, be able to say where it came from: your own reasoning, your own data, a source that you can name, or [common knowledge](#common-knowledge) in your field. A passage that you can neither derive nor trace is a warning sign. The passage may be another author’s sentence that you copied into old notes without a citation.
+
+Text from an AI writing assistant may also contain another author’s sentences. A language model can memorize parts of the text that it was trained on: by querying one model, GPT-2, in a deliberate attack, researchers extracted hundreds of verbatim text sequences from its training data ([Carlini et al. 2021](#ref-carlini2021), Abstract). If a model returns a memorized sentence to you, the sentence itself does not show that it is a copy.
+
+When you cannot trace a passage, do one of these:
+
+- find the source, read it, and rewrite the passage from it with a citation;
+- derive the claim yourself, and show the [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) or the data;
+- cut the passage.
+
+> **NOTE:**
+>
+> **Example 10 (Replacing a claim that nobody can trace)**  
+>
+> A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
+>
+> > ❌ A sample size of 30 is large enough for the usual [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) for a mean.
+>
+> The authors cannot find where the sentence came from, so they test the claim with a simulation:
+>
+> > ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential), chosen because it is strongly skewed, like our waiting times. The 95% t interval for the mean contained the true mean in 93% of the samples (simulation standard error 0.3 percentage points), so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage. The code and its random seed are in Supplement S1.
+>
+> The ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.
+
+## 7.4 Compare a draft with its sources before sharing it
+
+Before you share a draft, compare it with every source that you used, including web pages. Look for wording that you copied without noticing. For a short draft, read each passage beside its source. For a longer draft, use text-matching software, which lists the wording that a draft shares with other documents. Your university may provide such software, so ask your library which program you can use.
+
+Read each match yourself, and decide what it needs:
+
+- **Copied wording that you can replace:** explain the idea again [in your own sentences](#paraphrase-in-your-own-structure), with a citation.
+- **Copied wording that must stay exact:** [quote it](#quote-the-original), with a citation.
+- **A passage that is already quoted, with a citation:** leave it.
+- **Wording that any author would use, such as a method’s name:** leave it.
+
+Do not make a match disappear by swapping words. The reworded sentence is still the source’s sentence, and the software no longer warns you about it.
+
+Do not judge a draft by its similarity percentage. Software finds similar text, but it cannot determine whether the text is plagiarized. In a test of 15 web-based programs, some programs helped to find plagiarism, but they missed some of it and sometimes flagged text that was not plagiarized ([Foltýnek et al. 2020](#ref-foltynek2020), Abstract).
+
+A report with no matches does not show that a draft is original. A program can match only the documents that it searches, and it can miss a close paraphrase ([Foltýnek et al. 2020](#ref-foltynek2020), Disguising technique-based coverage). To check whether a program searches one of your sources, copy a sentence from the body of that source into a test file, and submit the file. A sentence from the abstract is a weaker test, because abstracts are often public when the full text is not. If the program does not match the sentence to that source, compare your draft with the source by hand. Repeat the test for each of your main sources.
+
+A service can store the documents that it receives and share them with others ([Foltýnek et al. 2020, Conclusions and recommendations](#ref-foltynek2020)). Before you upload an unpublished draft, read the service’s storage policy and ask your coauthors whether they agree to the upload.
+
+> **NOTE:**
+>
+> **Example 11 (Reading a similarity report)**  
+>
+> An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
+>
+> 1.  The draft says “The paper reports on a collaborative test of 15 web-based text-matching systems”, with a citation but no quotation marks.
+> 2.  The draft quotes the words “clearly do not find all plagiarism”, with quotation marks and a citation.
+> 3.  The draft uses the phrase “plagiarism detection”, which is in the paper’s title.
+>
+> Two authors respond to the report:
+>
+> > ❌ The similarity is only 2%, so I changed nothing.
+> >
+> > ✅ I rewrote the first passage as “To learn how much copying the software would report, the authors ran documents in eight languages through 15 text-matching programs”, and I kept its citation. I left the second passage, which is a marked quotation. I left the third, which is the usual name of the topic.
+>
+> The ❌ response relies on the percentage, so a copied sentence stays in the draft. The ✅ response gives a decision for each match.
+
+## 7.5 Check bulk-drafted text before the rest of a draft
+
+Some drafts contain long stretches of text that no current author wrote and that nobody has checked sentence by sentence. Examples are a chapter from an AI writing assistant, a set of old notes merged into a new document, and a section inherited from an earlier project. Check such text before the passages that you wrote yourself, because nobody on the team can say from memory where its wording came from. Finish the check before you build on the text.
+
+To find such text, look in the document’s version history for long passages that were added all at once, and ask your coauthors how they drafted each section. For each passage:
+
+1.  [Compare it with its likely sources](#compare-with-sources). If you do not know its sources, search the web for a few distinctive sentences in quotation marks.
+2.  [Trace it to its origin](#trace-every-passage), even when the comparison finds no match.
+3.  Rewrite copied wording, or quote it. Cite the source either way. A citation alone [does not make copied wording acceptable](#paraphrase-in-your-own-structure).
+4.  Tell your coauthors about each copied passage that you found. Name the passage, its source, and how it entered the draft. Say which related text you have not checked yet.
+
+The last step lets your coauthors look for other text with the same origin. If you already published a document that contains the copied passage, correct the published version too, and say there what you corrected. For a journal article, ask the editor to publish a correction.
+
+> **NOTE:**
+>
+> **Example 12 (Reporting a copied passage to coauthors)**  
+>
+> One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
+>
+> > ❌ I cleaned up the background section.
+> >
+> > ✅ Paragraph 2 of the background section repeated two sentences from Foltýnek et al. ([2020](#ref-foltynek2020), Abstract) without quotation marks. The sentences came from the meeting notes that we merged in March. I rewrote the paragraph from the paper and cited it. Paragraphs 3 to 5 came from the same notes, and I have not checked them yet.
+>
+> The ❌ message hides the copying, so nobody knows to check the other paragraphs. The ✅ message names the passage, the source, and the origin, and it says which paragraphs still need a check.
 
 # 8 Link liberally
 
@@ -244,6 +490,7 @@ A link lets a reader check a claim or learn more without searching for the sourc
 - software, packages and datasets to their documentation or home page;
 - a person named in the text, such as an instructor, an author, or the originator of a method, to their faculty or personal page, or to their [Wikipedia](https://www.wikipedia.org/) article when they have no page of their own, on the first mention in each page (Ezra, 2026-12-03);
 - a mention of another course, such as a prerequisite in a syllabus, to that course’s page in a course catalog or course explorer (Ezra, 2026-11-12);
+- a set of notes, a book, or a website named in the text, such as “the CSCI 481 notes”, to its home page, even when the same sentence links to one of its pages;
 - a related section elsewhere in the document, instead of repeating its content;
 - a back-reference, such as “as defined above” or “the model from the previous section”, to the content that it points back to.
 
@@ -251,7 +498,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 5 (Linking a reference back to earlier content)**  
+> **Example 13 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -265,9 +512,9 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 6 (Correcting a claim about a model that no page fits)**  
+> **Example 14 (Correcting a claim about a model that no page fits)**  
 >
-> An [exercise in the DATA 571 notes on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) opened with this claim:
+> An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
 > > ❌ Everything in this lecture is built on a linear (strictly, affine) classifier these notes have already fit. A logistic regression on two inputs returned …
 > >
@@ -283,7 +530,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 7 (Adding links a reader would use)**  
+> **Example 15 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -293,7 +540,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 8 (Linking a prerequisite course)**  
+> **Example 16 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -301,13 +548,27 @@ Leave a link out only for a reason such as one of the following:
 >
 > A student who has not taken a listed course can see what it covers and when it is offered before deciding whether to enroll.
 
+A link to one page of a site does not show readers where the whole site starts. So link the site’s name to its home page, and link the page’s title to the page. When the two links would touch, put a word between them, because two links side by side look like one.
+
+> **NOTE:**
+>
+> **Example 17 (Linking the name of a set of notes)**  
+>
+> > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
+> >
+> > ❌ The [CSCI 481 notes](https://morrison-lab.github.io/dds/) [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html) chapter explains vanishing gradients.
+> >
+> > ✅ The [CSCI 481 notes](https://morrison-lab.github.io/dds/) explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
+>
+> The first ❌ version names the notes and gives no link to them. In the second, the two links touch, so a reader cannot see that they lead to different places.
+
 In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.
 
 Order each list of resources from the most introductory item to the most advanced (Ezra, 2026-12-19, psw#860). The rule covers every Further reading section. It also covers every other list of books, videos, courses, or similar resources. A reader often stops partway down such a list, so the first item should be the one that most readers can use next. Judge each item’s level by the background it assumes. Neither an item’s fame nor its publication date sets its place. No script can tell which of two books is harder, so writers and reviewers check the order by reading each item.
 
 > **NOTE:**
 >
-> **Example 9 (Ordering a Further reading list on additive models)**  
+> **Example 18 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -324,7 +585,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 10 (Linking a term that no notes site covers)**  
+> **Example 19 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -345,7 +606,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 11 (Citing a definition’s Wikipedia article)**  
+> **Example 20 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -361,7 +622,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 12 (Linking a named theorem to its Wikipedia article)**  
+> **Example 21 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -371,7 +632,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 13 (Linking the claim instead of pointing to it)**  
+> **Example 22 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -383,7 +644,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 14 (Crediting one section of another course’s syllabus)**  
+> **Example 23 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -401,7 +662,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 15 (Citing the figure that a layout follows)**  
+> **Example 24 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -415,7 +676,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 16 (Placing a citation after a definition)**  
+> **Example 25 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -431,7 +692,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 17 (Citing one source once in a definition)**  
+> **Example 26 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -445,7 +706,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 18 (Crediting the source of a definition)**  
+> **Example 27 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -460,7 +721,7 @@ This rule covers a citation that only credits a source. A page that adapts anoth
 To effectively support your claims:
 
 1.  **Cite as you write**: Add citations immediately when making claims, rather than planning to “add references later”
-2.  **Use citation management tools**: Software like Zotero, Mendeley, or BibTeX helps organize and format references correctly
+2.  **Use citation management tools**: Zotero and Mendeley store your sources and format your citations, and BibTeX formats references for LaTeX, as the [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager) section explains
 3.  **Check your citations**: Before submitting, verify that every citation supports its associated claim
 4.  **Provide context**: Help readers understand why a source is relevant (for example, “Smith et al. (2020) demonstrated that…” rather than just “(Smith et al., 2020)”)
 5.  **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background
@@ -503,7 +764,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 18](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 27](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -529,7 +790,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 19 (Crediting Chebyshev’s inequality)**  
+> **Example 28 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -631,7 +892,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 20 (Naming the author who uses a word)**  
+> **Example 29 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -656,7 +917,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 21 (Dating a claim about a package)**  
+> **Example 30 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -719,6 +980,12 @@ Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découver
 
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
 
+Boutron, Isabelle, Susan Dutton, Philippe Ravaud, and Douglas G. Altman. 2010. “Reporting and Interpretation of Randomized Controlled Trials with Statistically Nonsignificant Results for Primary Outcomes.” *JAMA* 303 (20): 2058–64. <https://doi.org/10.1001/jama.2010.651>.
+
+Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. “Extracting Training Data from Large Language Models.” *30th USENIX Security Symposium (USENIX Security 21)*, 2633–50. <https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting>.
+
+Foltýnek, Tomáš, Dita Dlabolová, Alla Anohina-Naumeca, et al. 2020. “Testing of Support Tools for Plagiarism Detection.” *International Journal of Educational Technology in Higher Education* 17 (1): 46. <https://doi.org/10.1186/s41239-020-00192-4>.
+
 Hawkins, Douglas M. 2004. “The Problem of Overfitting.” *Journal of Chemical Information and Computer Sciences* 44 (1): 1–12. <https://doi.org/10.1021/ci0342472>.
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
@@ -726,6 +993,8 @@ James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An I
 Knuth, Donald E. 1984. “Literate Programming.” *Comput. J.* (USA) 27 (2): 97–111. <https://doi.org/10.1093/comjnl/27.2.97>.
 
 Mitchell, Tom M. 1997. *Machine Learning*. McGraw-Hill.
+
+Pitkin, R. M., M. A. Branagan, and L. F. Burmeister. 1999. “Accuracy of Data in Abstracts of Published Research Articles.” *JAMA* 281 (12): 1110–11. <https://doi.org/10.1001/jama.281.12.1110>.
 
 Stack Overflow. 2024. *Stack Overflow Developer Survey 2024*. <https://survey.stackoverflow.co/2024/>.
 
@@ -736,3 +1005,15 @@ Vapnik, Vladimir N. 1998. *Statistical Learning Theory*. Wiley. <https://www.wil
 Wikipedia contributors. 2026a. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
 
 Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+
+Wiktionary contributors. 2026a. *Begging the Question — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/begging_the_question>.
+
+Wiktionary contributors. 2026b. *Equivocation — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/equivocation>.
+
+Wiktionary contributors. 2026c. *Fallacy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/fallacy>.
+
+Wiktionary contributors. 2026d. *False Dichotomy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/false_dichotomy>.
+
+Wiktionary contributors. 2026e. *Non Sequitur — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/non_sequitur>.
+
+Zwick, Melissa, Melanie L. Springer, Julia K. Guerrero, Daniella DiVentura, and Karen P. York. 2019. “An Activity to Promote Recognition of Unintentional Plagiarism in Scientific Writing in Undergraduate Biology Courses.” *Journal of Microbiology & Biology Education* 20 (2): 70. <https://doi.org/10.1128/jmbe.v20i2.1751>.

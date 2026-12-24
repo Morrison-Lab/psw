@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:15:38 (PST)
+Last modified: 2026-12-24 01:18:24 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Define a term by what it is, not by what it does](../chapters/defining-terms.llms.md#define-by-what-it-is): name the category of what the term refers to, say which members of that category it covers, and put what it does in a remark after the definition.
 
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
+
+- [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
 
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/defining-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
@@ -100,6 +102,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
 
+- [State every hypothesis that the result needs](../chapters/mathematical-writing.llms.md#state-every-hypothesis-that-the-result-needs), and give the counterexample that shows why in a remark. Title the remark with what can happen without the hypothesis, not with “the condition is needed”.
+
+- [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
+
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
 
 - [Spell out a number used as an adjective](../chapters/mathematical-writing.llms.md#write-numbers-according-to-how-they-are-used), and write the numeral for a number used as a name.
@@ -109,12 +115,23 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Support every claim](../chapters/citations-evidence.llms.md#why-claims-need-support) with a citation or with data.
 - [Back every claim that the page does not prove on the spot](../chapters/citations-evidence.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
+- [Check each argument for reasoning errors](../chapters/citations-evidence.llms.md#check-for-fallacies):
+  - a [word used in two senses](../chapters/citations-evidence.llms.md#avoid-equivocation)
+  - an [“either … or”](../chapters/citations-evidence.llms.md#avoid-false-dichotomies) whose options can both hold, or both fail
+  - a [conclusion assumed in a premise](../chapters/citations-evidence.llms.md#avoid-begging-the-question)
+  - a [conclusion that does not follow](../chapters/citations-evidence.llms.md#avoid-non-sequiturs)
 - [Cite a relevant source](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) that is [trustworthy](../chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
+- [Check each summary](../chapters/citations-evidence.llms.md#check-summaries) against the text that it summarizes. Examples are an abstract and a list of key points. A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
+- [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
+- [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
+- [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
+- [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
+- [Link the name of a set of notes, a book, or a website](../chapters/citations-evidence.llms.md#link-named-sites) to its home page, even when the same sentence links to one of its pages, and put a word between the two links.
 - When a sentence says that the notes already did something, [link the words that name the work](../chapters/citations-evidence.llms.md#link-claims-about-earlier-work) to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.
 - [Link the words that name a theorem, method, or dataset](../chapters/citations-evidence.llms.md#link-the-words) to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.
 - [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
@@ -132,7 +149,9 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Keep a road map in step with the document](../chapters/paper-organization.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
+- [Give a summary table one column per group](../chapters/paper-organization.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.
+- [Keep hyperlinks out of div titles](../chapters/paper-organization.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Terms and evidence”.
 - [Give each page one topic](../chapters/paper-organization.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
@@ -143,6 +162,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
+- [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
+- [Restart a notebook and run all its cells](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you share it or copy a number from it.
+- [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
+- [Keep one current copy of a draft](../chapters/writing-tools.llms.md#keep-one-copy-that-everyone-edits), and make accepted changes in the source, not in the output.
+- [Convert a one-page draft](../chapters/writing-tools.llms.md#test-every-conversion-early) to the format that the journal or a coauthor needs, in the first week of writing.
+- [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager), check each imported entry against its source, and let one person at a time insert citations in a shared document.
 
 # 4 Words
 
@@ -188,20 +213,28 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
-- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a non sequitur, so link it or move it.
+- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/citations-evidence.llms.md#avoid-non-sequiturs), so link it or move it.
 - [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.
 - [Write about the subject rather than the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text), and give quoted or listed material without first describing it.
+- [Say something in every block](../chapters/conciseness.llms.md#say-something-in-every-block): a remark, callout, or section that only points elsewhere, such as “(see Figure 1)”, has no content. State what the target shows, or delete the block and link the target from the phrase that names it.
 - [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
 - [Write to communicate, not to impress](../chapters/conciseness.llms.md#write-to-communicate-not-to-impress): use the plainest form that still carries the full meaning.
 
 # 7 Teaching materials
 
+## 7.1 Notes for students
+
 - [Build the lecture from exercises and solutions](../chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions).
 - [Ask the question before giving the definition](../chapters/teaching.llms.md#exm-exercise-before-definition).
 - Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
-- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof.
+- [Start the course with one whole analysis](../chapters/teaching.llms.md#start-the-course-with-a-whole-analysis) that answers a real question in the first lesson.
+- [Choose data that every student quickly understands](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture): its rows, its columns, and its question.
+- [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
+- [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
+- [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
+- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [State the notation and its alternatives](../chapters/teaching.llms.md#state-the-notation-and-its-alternatives).
@@ -230,6 +263,24 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Credit another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
+
+## 7.2 Assessments
+
+- [Name a task that you can see and grade](../chapters/assessment.llms.md#state-each-learning-objective-as-a-task) in every objective. Say what counts as an acceptable answer, and what the student may use.
+- [Draft the exam or project first](../chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson), then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.
+- [Fix the parts of a project that the rubric grades](../chapters/teaching.llms.md#limit-a-project-so-that-one-rubric-fits), and let students choose the question.
+- [Turn a rubric into a peer-review checklist](../chapters/teaching.llms.md#turn-a-rubric-into-a-peer-review-checklist) by removing the points and any item that gives away an answer.
+- [Pair every question with an objective](../chapters/assessment.llms.md#match-each-question-to-an-objective) and with practice that the course gave. Add a question for an objective that no assessment tests, or drop the objective. Cut a question that has no objective, or add the objective and its practice.
+- [Give each question part one task](../chapters/assessment.llms.md#ask-for-one-task-per-question) and its own points, and say what form the answer takes.
+- [Supply a new number](../chapters/assessment.llms.md#ask-for-one-task-per-question) when one part needs the answer to an earlier part.
+- [Write the solution and its rubric](../chapters/assessment.llms.md#ask-for-one-task-per-question) with the question.
+- [Leave room for a complete answer](../chapters/assessment.llms.md#match-the-space-to-the-answer), and check it in the rendered student PDF. Start each question on its own page by default.
+- [Work the exam from the student copy](../chapters/assessment.llms.md#work-the-exam-as-a-student) before you give it, then compare your answers with the key.
+- [Tie each wrong option to a mistake](../chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) that students make. Two good wrong options are enough.
+- [Remove wording that gives the answer away](../chapters/assessment.llms.md#remove-clues-to-the-answer), such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, “always”, or “never”.
+- [Ask each multiple-choice question in full](../chapters/assessment.llms.md#remove-clues-to-the-answer), without a negative such as “not true” and without information that no option needs.
+- [Count how often students chose each option](../chapters/assessment.llms.md#learn-from-the-wrong-answers), then explain common mistakes in class and in the notes. Replace a wrong option that almost no one chose, or drop it. Check the key, and then the wording, of a question that strong students missed as often as the others did.
+- [Compare the alignment plan with the course](../chapters/assessment.llms.md#learn-from-the-wrong-answers) when most students missed every question on one objective.
 
 # 8 Software text
 

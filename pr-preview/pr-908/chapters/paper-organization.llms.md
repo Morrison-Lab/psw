@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:15:38 (PST)
+Last modified: 2026-12-24 01:18:24 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -110,7 +110,7 @@ If your descriptive statistics apply to all outcomes (for example, baseline char
 
 # 4 Figures and tables
 
-In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout ([Section 4.3](#sec-submission-layout)). Either way, number figures and tables sequentially and reference them in the text before they appear.
+In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout ([Section 4.4](#sec-submission-layout)). Either way, number figures and tables sequentially and reference them in the text before they appear.
 
 Each figure and table should have a clear, informative caption that allows readers to understand it without reading the main text.
 
@@ -148,7 +148,35 @@ Attach each caption to its figure or table with your writing tool’s caption fe
 
 A heading posing as a caption usually appears in the table of contents, takes on heading styling, and is not attached to its figure. Its number is typed by hand, so it falls out of step with the real numbering when figures are added, removed, or reordered.
 
-## 4.3 Manuscript layout for journal submission
+## 4.3 Give a summary table one column per group
+
+When the text compares groups, such as treatment arms or species, give the table that summarizes the data one column for each group, and one more column for all the groups together. A table with only the overall column hides the differences that the text goes on to discuss. The overall column describes the whole sample, so a reader can compare it with other samples.
+
+Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, as the [Tables](../chapters/manuscript-submission.llms.md#tables) section suggests. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.
+
+The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold body measurements of three species.
+
+❌ [Table 1](#tbl-penguins-overall) has only the overall column.
+
+| Mean (mm)   | Overall (n = 342) |
+|-------------|-------------------|
+| Bill length | 43.9              |
+| Bill depth  | 17.2              |
+
+Table 1: Mean bill length and depth of the penguins with bill measurements, Palmer Archipelago, Antarctica, 2007 to 2009.
+
+✅ [Table 2](#tbl-penguins-by-species) adds one column for each species.
+
+| Mean (mm) | Overall (n = 342) | Adelie (n = 151) | Chinstrap (n = 68) | Gentoo (n = 123) |
+|----|----|----|----|----|
+| Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
+| Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
+
+Table 2: Mean bill length and depth of the penguins with bill measurements, by species, Palmer Archipelago, Antarctica, 2007 to 2009.
+
+The species columns show that Gentoo penguins have shallower bills than the other two species. The overall mean of 17.2 mm hides that difference.
+
+## 4.4 Manuscript layout for journal submission
 
 Many journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:
 
@@ -158,7 +186,7 @@ Many journals ask for figures and tables to follow the main text of a submitted 
 
 In Quarto, the `{{< pagebreak >}}` shortcode inserts a page break in PDF and Word output, and a `::: {#refs}` div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.
 
-## 4.4 Check the rendered layout
+## 4.5 Check the rendered layout
 
 Captions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:
 
@@ -201,6 +229,12 @@ These rules hold for the title of an example, exercise, or remark div too. A def
 - “Fitting the model in R”
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd) fails a pull request that adds a heading or div title breaking these rules.
+
+Do not put a hyperlink in the title of a div, such as a definition, a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), an example, an exercise, a remark, or a callout (Ezra, 2026-12-23). The title names what the div holds, and the body explains it, so leave the title’s words plain and link them where the body uses them. This covers a Markdown link, a bare URL, a cross-reference such as `@thm-x`, and a link that Quarto or an extension adds to code when the page renders.
+
+> ❌ `#### The [chain rule](calculus.qmd#thm-chain-rule) for vectors`
+>
+> ✅ `#### The chain rule for vectors`
 
 ## 5.2 Give each heading one topic
 

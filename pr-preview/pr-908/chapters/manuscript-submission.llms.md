@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-23 05:15:38 (PST)
+Last modified: 2026-12-24 01:18:24 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -58,6 +58,7 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - Most limits fall between 250 and 350 words.
 - The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
 - The Conclusions follow from the results and match the design. Use causal language only when the identification strategy supports it, and name that strategy.
+- [Check the abstract](../chapters/citations-evidence.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
 
