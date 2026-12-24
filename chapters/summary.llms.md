@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 10:53:52 (PST)
+Last modified: 2026-12-24 13:45:00 (PST)
 
 > **NOTE:**
 >
@@ -259,6 +259,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
+- [Plot a quantity that depends on another variable against that variable](../chapters/slides-posters-figures.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
 - [Split a page](../chapters/teaching.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](../chapters/teaching.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.

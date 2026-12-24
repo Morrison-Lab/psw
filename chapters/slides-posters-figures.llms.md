@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 10:53:52 (PST)
+Last modified: 2026-12-24 13:45:00 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -66,6 +66,11 @@ Lead with a well-labeled figure or table instead of a long paragraph that descri
 A clear figure lets a reader check a result without help from the text. Before you share a figure:
 
 - Label the x-axis and y-axis clearly. Name each quantity in plain words, and add its symbol only as an option: “Probability, $\prob$” and “Log-odds, $\logodds$”, not “$\prob$” or “$\logodds$” alone, and not “f(x)” or “x1”. A reader should not have to look up a symbol to know what an axis shows. Wrap a long y-axis title onto two lines so that it stays horizontal and readable, rather than rotating it or shortening it to a symbol.
+
+- Plot a quantity that depends on another variable against that variable (Ezra, 2026-12-24). A conditional mean, a [fitted value](../chapters/notation.llms.md#def-fitted-value), or a predicted probability is a function of its input, so put the input on an axis, or on facets or colors when it takes only a few values. A strip plot or histogram of the values alone hides which input produced each value and what shape the dependence has. When the figure also shows the outcome, as in a conditional mean beside the observed outcomes, plot both against the same input. Such a figure still shows that the conditional mean varies less than the outcome, so comparing their spreads is no reason to drop the input. When a model has more inputs than a figure can show, plot against the input that the text discusses, or use a diagnostic plot, such as fitted against observed values. A plot with one axis fits only a quantity whose dependence on its input is not the point, as in a histogram of residuals.
+
+  - **Writer**: for each quantity a figure plots, name the variables it depends on. Then check that each one the text discusses appears on an axis, a facet, or a legend.
+  - **Reviewer**: read the rendered figure, its caption, and the text that cites the figure. Report each plotted quantity whose dependence on a variable the caption or that text discusses does not appear in the figure.
 
 - Use panel labels when a figure has several subplots.
 
