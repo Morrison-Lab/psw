@@ -1403,11 +1403,23 @@
     ]
   },
   {
+    "objectID": "chapters/paper-organization.html#summary-table-by-group",
+    "href": "chapters/paper-organization.html#summary-table-by-group",
+    "title": "Paper organization",
+    "section": "4.3 Give a summary table one column per group",
+    "text": "4.3 Give a summary table one column per group\nWhen the text compares groups, such as treatment arms or species, give the table that summarizes the data one column for each group, and one more column for all the groups together. A table with only the overall column hides the differences that the text goes on to discuss. The overall column describes the whole sample, so a reader can compare it with other samples.\nShow the number of observations in each column’s heading, as the Tables section suggests. Give the table its own label and caption, even when it sits beside the description of the data, so the text can cite it by number.\nThe Palmer penguins data hold body measurements of three species.\n❌ Table 1 has only the overall column.\n\n\n\nTable 1: Mean bill length and depth of the penguins with bill measurements, Palmer Archipelago, Antarctica, 2007 to 2009.\n\n\n\n\n\nMean (mm)\nOverall (n = 342)\n\n\n\n\nBill length\n43.9\n\n\nBill depth\n17.2\n\n\n\n\n\n\n✅ Table 2 adds one column for each species.\n\n\n\nTable 2: Mean bill length and depth of the penguins with bill measurements, by species, Palmer Archipelago, Antarctica, 2007 to 2009.\n\n\n\n\n\n\n\n\n\n\n\n\nMean (mm)\nOverall (n = 342)\nAdelie (n = 151)\nChinstrap (n = 68)\nGentoo (n = 123)\n\n\n\n\nBill length\n43.9\n38.8\n48.8\n47.5\n\n\nBill depth\n17.2\n18.3\n18.4\n15.0\n\n\n\n\n\n\nThe species columns show that Gentoo penguins have shallower bills than the other two species. The overall mean of 17.2 mm hides that difference.",
+    "crumbs": [
+      "Home",
+      "Papers and presentations",
+      "Paper organization"
+    ]
+  },
+  {
     "objectID": "chapters/paper-organization.html#sec-submission-layout",
     "href": "chapters/paper-organization.html#sec-submission-layout",
     "title": "Paper organization",
-    "section": "4.3 Manuscript layout for journal submission",
-    "text": "4.3 Manuscript layout for journal submission\nMany journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:\n\nPut all main-text figures and tables at the end of the main manuscript, after the main text and the references, and before the supplementary material. The main text still cites each one by number.\nInsert a page break before the supplementary material header, so the supplement starts on a new page.\nKeep each caption with its figure or table. Insert a page break before the first figure or table and between consecutive ones, so that each one starts on a page where it fits with its caption. Do not let a caption fall on a different page from its figure or table, or split across a page break, unless it cannot be avoided, as when a figure or table and its caption together are taller than a full page.\n\nIn Quarto, the {{&lt; pagebreak &gt;}} shortcode inserts a page break in PDF and Word output, and a ::: {#refs} div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.",
+    "section": "4.4 Manuscript layout for journal submission",
+    "text": "4.4 Manuscript layout for journal submission\nMany journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:\n\nPut all main-text figures and tables at the end of the main manuscript, after the main text and the references, and before the supplementary material. The main text still cites each one by number.\nInsert a page break before the supplementary material header, so the supplement starts on a new page.\nKeep each caption with its figure or table. Insert a page break before the first figure or table and between consecutive ones, so that each one starts on a page where it fits with its caption. Do not let a caption fall on a different page from its figure or table, or split across a page break, unless it cannot be avoided, as when a figure or table and its caption together are taller than a full page.\n\nIn Quarto, the {{&lt; pagebreak &gt;}} shortcode inserts a page break in PDF and Word output, and a ::: {#refs} div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.",
     "crumbs": [
       "Home",
       "Papers and presentations",
@@ -1418,8 +1430,8 @@
     "objectID": "chapters/paper-organization.html#check-the-rendered-layout",
     "href": "chapters/paper-organization.html#check-the-rendered-layout",
     "title": "Paper organization",
-    "section": "4.4 Check the rendered layout",
-    "text": "4.4 Check the rendered layout\nCaptions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:\n\nDoes every figure and table have a numbered caption?\nDoes each caption sit on the same page as its figure or table?\nFor a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?",
+    "section": "4.5 Check the rendered layout",
+    "text": "4.5 Check the rendered layout\nCaptions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:\n\nDoes every figure and table have a numbered caption?\nDoes each caption sit on the same page as its figure or table?\nFor a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?",
     "crumbs": [
       "Home",
       "Papers and presentations",
