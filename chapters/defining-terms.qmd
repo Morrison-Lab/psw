@@ -1202,8 +1202,10 @@ Follow these principles when introducing new [term](#def-term)s:
 
   Writers and reviewers apply the rule in these steps:
 
-  - **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence.
-    If that sentence does not name the estimand with a link to its definition, rewrite it.
+  - **Writer**: before pushing the definition of an estimator or an estimate,
+    read its first sentence.
+    If that sentence does not name the estimand with a link to its definition,
+    rewrite it.
     Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example,
     unless it is one of the three places above.
   - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits,
