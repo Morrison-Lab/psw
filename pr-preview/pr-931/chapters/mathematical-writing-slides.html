@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 08:30:50 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 08:52:49 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -487,16 +487,19 @@
 </blockquote>
 <p>The ❌ version leaves the reader to reconstruct the formula and its condition. The ✅ version keeps the sentence and adds the relationship in math, with the independence condition inside the formula.</p>
 </div>
-<h4 id="keep-the-formula-when-you-reword-the-passage">Keep the formula when you reword the passage</h4>
+<h3 data-number="1.9" id="keep-the-formula-when-you-reword-the-passage"><span class="header-section-number">1.9</span> Keep the formula when you reword the passage</h3>
+</section>
+<section class="slide level2">
+
 <p>When you revise a passage, keep every formula that the old version had. If only the notation changed, change the symbols and leave the rest of the formula as it was. Take a formula out only when it is wrong or when it moves to another place, and in the second case link to its new place. Plot labels, figure captions, and code comments follow the same rule.</p>
 <div id="exm-keep-formula-when-rewording" class="theorem example">
 <p><span class="theorem-title"><strong>Example 10 (Changing a symbol without losing the formula)</strong></span> &nbsp;</p>
 <div class="notation">
-<p>A code comment writes <span class="math inline">\(\Lambda\)</span> for the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz" class="cross-site-xref">cumulative hazard</a>, and the rest of the document writes <span class="math inline">\(H\)</span>.</p>
+<p>A code comment denotes the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz" class="cross-site-xref">cumulative hazard</a> by <span class="math inline">\(\Lambda\)</span>, and the rest of the document denotes it by <span class="math inline">\(H\)</span>.</p>
 <blockquote>
-<p>Before: plot the cumulative hazard <span class="math inline">\(\Lambda(t) = -\logf{S(t)}\)</span> against time.</p>
+<p>Before: plot the cumulative hazard <span class="math inline">\(\Lambda(t) = -\logf{\survf{t}}\)</span> against time.</p>
 <p>❌ After: plot the cumulative hazard against time.</p>
-<p>✅ After: plot the cumulative hazard <span class="math inline">\(H(t) = -\logf{S(t)}\)</span> against time.</p>
+<p>✅ After: plot the cumulative hazard <span class="math inline">\(H(t) = -\logf{\survf{t}}\)</span> against time.</p>
 </blockquote>
 <p>The ❌ revision removes the old letter by removing the whole formula, so the reader no longer learns how the plotted values come from the survival curve. The ✅ revision changes one letter and keeps the relationship.</p>
 </div>

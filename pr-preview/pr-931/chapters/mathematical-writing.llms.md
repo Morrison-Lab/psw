@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 08:30:50 (PST)
+Last modified: 2026-12-24 08:52:49 (PST)
 
 > **NOTE:**
 >
@@ -224,7 +224,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 >
 > The ❌ version leaves the reader to reconstruct the formula and its condition. The ✅ version keeps the sentence and adds the relationship in math, with the independence condition inside the formula.
 
-### 1.8.1 Keep the formula when you reword the passage
+## 1.9 Keep the formula when you reword the passage
 
 When you revise a passage, keep every formula that the old version had. If only the notation changed, change the symbols and leave the rest of the formula as it was. Take a formula out only when it is wrong or when it moves to another place, and in the second case link to its new place. Plot labels, figure captions, and code comments follow the same rule.
 
@@ -232,13 +232,13 @@ When you revise a passage, keep every formula that the old version had. If only 
 >
 > **Example 10 (Changing a symbol without losing the formula)**  
 >
-> A code comment writes $\Lambda$ for the [cumulative hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz), and the rest of the document writes $H$.
+> A code comment denotes the [cumulative hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz) by $\Lambda$, and the rest of the document denotes it by $H$.
 >
-> > Before: plot the cumulative hazard $\Lambda(t) = -\logf{S(t)}$ against time.
+> > Before: plot the cumulative hazard $\Lambda(t) = -\logf{\survf{t}}$ against time.
 > >
 > > ❌ After: plot the cumulative hazard against time.
 > >
-> > ✅ After: plot the cumulative hazard $H(t) = -\logf{S(t)}$ against time.
+> > ✅ After: plot the cumulative hazard $H(t) = -\logf{\survf{t}}$ against time.
 >
 > The ❌ revision removes the old letter by removing the whole formula, so the reader no longer learns how the plotted values come from the survival curve. The ✅ revision changes one letter and keeps the relationship.
 
