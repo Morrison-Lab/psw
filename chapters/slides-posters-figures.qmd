@@ -185,8 +185,9 @@ Before you share a figure:
 
   - **Writer**: for each quantity a figure plots, name the variables it depends on.
     Then check that each one the text discusses appears on an axis, a facet, or a legend.
-  - **Reviewer**: read only the rendered figure and its caption.
-    Report each plotted quantity that depends on a variable the figure does not show.
+  - **Reviewer**: read the rendered figure, its caption, and the text that cites the figure.
+    Report each plotted quantity whose dependence on a variable the caption or that text discusses
+    does not appear in the figure.
 - Use panel labels when a figure has several subplots.
 - Include enough tick marks and tick labels.
 - Put the ticks in the original measurement scale of each variable,
