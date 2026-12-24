@@ -203,7 +203,7 @@ the first states the result in words, and the second states it as a displayed fo
 
 []{#name-predicates-in-formulas}
 The same holds inside a formula:
-write a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) in a formula as a named symbol, not as a phrase in words.
+write a [predicate](@mcs:def-predicate) in a formula as a named symbol, not as a phrase in words.
 <!-- check-literal-math-letters: allow -->
 Name it in a sentence first, as in "Let $E(n)$ be the predicate "$n$ is even"",
 and then use the name.
@@ -213,7 +213,7 @@ and then use the name.
 > <!-- check-literal-math-letters: allow -->
 > ✅ $\all n \in \bbZ, (\neg E(n) \Rightarrow O(n))$, where $O(n)$ is the predicate "$n$ is odd".
 
-A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set-builder) notation, as in "the set of integers that are even", is a different case, which this rule leaves alone.
+A condition in [set-builder](@mcs:def-set-builder) notation, as in "the set of integers that are even", is a different case, which this rule leaves alone.
 
 ::: {#exm-no-hybrid-sentences}
 
