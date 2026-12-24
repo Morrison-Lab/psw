@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 00:40:31 (PST)
+Last modified: 2026-12-24 01:43:04 (PST)
 
 > **NOTE:**
 >
@@ -175,6 +175,14 @@ Before you submit, reread each formula next to the sentence that describes it. D
 ## 1.7 Write each sentence in words or in math, not both
 
 A sentence is either entirely in words or entirely in math. A single inline expression inside a word sentence is fine, as in “the prediction function $\predfn$ equals the conditional mean”. A sentence that states one condition in words and a second condition as a relation between expressions is a hybrid. Split it into two complete sentences: the first states the result in words, and the second states it as a displayed formula.
+
+The same holds inside a formula: write a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) in a formula as a named symbol, not as a phrase in words. Name it in a sentence first, as in “Let $E(n)$ be the predicate”$n$ is even”“, and then use the name.
+
+> ❌ $\forall n \in \mathbb{Z}, (\neg (n \text{ is even}) \Rightarrow n \text{ is odd})$
+>
+> ✅ $\all n \in \bbZ, (\neg E(n) \Rightarrow O(n))$, where $O(n)$ is the predicate “$n$ is odd”.
+
+A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set-builder) notation, as in “the set of integers that are even”, is a different case, which this rule leaves alone.
 
 > **NOTE:**
 >

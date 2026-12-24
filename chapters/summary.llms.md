@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 00:40:31 (PST)
+Last modified: 2026-12-24 01:43:04 (PST)
 
 > **NOTE:**
 >
@@ -91,6 +91,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
+
+- [Name each predicate inside a formula](../chapters/mathematical-writing.llms.md#name-predicates-in-formulas), as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
 
 - [Put each quantifier before the statement it governs](../chapters/mathematical-writing.llms.md#put-quantifiers-first) when the statement has two quantifiers or a trailing one could attach to more than one clause.
 
