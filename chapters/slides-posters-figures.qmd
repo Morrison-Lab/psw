@@ -171,17 +171,22 @@ Before you share a figure:
   A conditional mean, a [fitted value](notation.qmd#def-fitted-value), or a predicted probability is a function of its input,
   so put the input on an axis,
   or on facets or colors when it takes only a few values.
-  A plot of the values alone, such as a strip or histogram of their realizations,
+  A strip plot or histogram of the values alone
   hides which input produced each value and what shape the dependence has.
   When the figure also shows the outcome, as in a conditional mean beside the observed outcomes,
   plot both against the same input.
-  When the spread of the values is the point, as in a histogram of residuals,
-  a plot with one axis is fine.
+  Such a figure still shows that the conditional mean varies less than the outcome,
+  so comparing their spreads is no reason to drop the input.
+  When a model has more inputs than a figure can show,
+  plot against the input that the text discusses,
+  or use a diagnostic plot, such as fitted against observed values.
+  A plot with one axis fits only a quantity whose dependence on its input is not the point,
+  as in a histogram of residuals.
 
   - **Writer**: for each quantity a figure plots, name the variables it depends on.
-    Then check that each one appears on an axis, a facet, or a legend.
+    Then check that each one the text discusses appears on an axis, a facet, or a legend.
   - **Reviewer**: read only the rendered figure and its caption.
-    Report each plotted quantity whose caption or label says it depends on a variable the figure does not show.
+    Report each plotted quantity that depends on a variable the figure does not show.
 - Use panel labels when a figure has several subplots.
 - Include enough tick marks and tick labels.
 - Put the ticks in the original measurement scale of each variable,
