@@ -194,7 +194,7 @@ and [defining every variable when you introduce it](defining-terms.qmd#guideline
 
 ## Give a result both in words and in math
 
-The sentence and the formula each state the whole result.
+The sentence and the formula each state the whole [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 
 ### Write each sentence in words or in math, not both
 
