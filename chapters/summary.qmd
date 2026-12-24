@@ -327,6 +327,7 @@ Follow its link for the reasons and the exceptions.
 # Writing for every reader
 
 - [Use literal language](inclusive-writing.qmd#use-literal-language).
+  In place of "rule of thumb", write "guideline", "convention", or "approximation", or say what the method does. <!-- prose-allow: rule of thumb -->
 - [Use common words, and define technical ones](inclusive-writing.qmd#use-common-words-and-define-technical-ones).
 - [Say when a common word has a technical meaning](inclusive-writing.qmd#say-when-a-common-word-has-a-technical-meaning),
   such as "significant" or "bias".

@@ -346,7 +346,7 @@ and a shift in voice that makes the text harder to read.
 
 ## Decide whether to copy {#decide-whether-to-copy}
 
-A few rules of thumb:
+A few guidelines:
 
 - **Do not copy-paste prose from anyone who is not a coauthor**
   of the document you are currently writing.
