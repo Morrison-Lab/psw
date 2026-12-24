@@ -13,6 +13,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the page is about grammar, and its examples are sentences that no figure shows -->
+
 Clear grammar removes friction between your ideas and your reader.
 This chapter collects a few grammatical habits
 that consistently make scientific writing easier to read.

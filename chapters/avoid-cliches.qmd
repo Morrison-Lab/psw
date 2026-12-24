@@ -15,6 +15,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the page is about wording, and its examples are sentences that no figure shows -->
+
 ::: {#def-cliche}
 
 # Cliché
