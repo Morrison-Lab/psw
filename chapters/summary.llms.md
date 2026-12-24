@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 10:33:33 (PST)
+Last modified: 2026-12-24 10:53:52 (PST)
 
 > **NOTE:**
 >
@@ -105,6 +105,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [State every hypothesis that the result needs](../chapters/mathematical-writing.llms.md#state-every-hypothesis-that-the-result-needs), and give the counterexample that shows why in a remark. Title the remark with what can happen without the hypothesis, not with “the condition is needed”.
 
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
+
+- [Keep every formula](../chapters/mathematical-writing.llms.md#keep-the-formula-when-you-reword-the-passage) when you reword a passage: change a symbol that is out of date, and leave the rest of the formula as it was.
 
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 10:33:33 (PST)
+Last modified: 2026-12-24 10:53:52 (PST)
 
 > **NOTE:**
 >
@@ -172,7 +172,11 @@ When you review a document, read each sentence that introduces a display, and ea
 
 Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover [using one notation for one thing](../chapters/notation.llms.md#matching-names-and-notation) and [defining every variable when you introduce it](../chapters/defining-terms.llms.md#guidelines-for-defining-terms).
 
-## 1.7 Write each sentence in words or in math, not both
+## 1.7 Pair words with formulas
+
+The sentence and the formula each state the whole [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+
+### 1.7.1 Write each sentence in words or in math, not both
 
 A sentence is either entirely in words or entirely in math. A single inline expression inside a word sentence is fine, as in “the prediction function $\predfn$ equals the conditional mean”. A sentence that states one condition in words and a second condition as a relation between expressions is a hybrid. Split it into two complete sentences: the first states the result in words, and the second states it as a displayed formula.
 
@@ -200,7 +204,7 @@ A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.ht
 >
 > The ❌ version puts the first condition in words and the second in math. The ✅ version says the result once in words and once in math.
 
-## 1.8 Give every relationship stated in words a formal expression
+### 1.7.2 Give every relationship stated in words a formal expression
 
 When a sentence states a mathematical relationship, also write that relationship as a formal expression. A relationship is any claim that links quantities, such as:
 
@@ -224,13 +228,33 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 >
 > The ❌ version leaves the reader to reconstruct the formula and its condition. The ✅ version keeps the sentence and adds the relationship in math, with the independence condition inside the formula.
 
+### 1.7.3 Keep the formula when you reword the passage
+
+When you revise a passage, keep every formula that the old version had. If only the notation changed, change the symbols and leave the rest of the formula as it was. Take a formula out only when it is wrong or when it moves to another place, and in the second case link to its new place. Plot labels, figure captions, and code comments follow the same rule.
+
+> **NOTE:**
+>
+> **Example 10 (Changing a symbol without losing the formula)**  
+>
+> A code comment denotes the [cumulative hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz) by $\Lambda$, and the rest of the document denotes it by $H$.
+>
+> > Before: plot the cumulative hazard $\Lambda(t) = -\logf{\survf{t}}$ against time.
+> >
+> > ❌ After: plot the cumulative hazard against time.
+> >
+> > ✅ After: plot the cumulative hazard $H(t) = -\logf{\survf{t}}$ against time.
+>
+> The ❌ revision removes the old letter by removing the whole formula, so the reader no longer learns how the plotted values come from the survival curve. The ✅ revision changes one letter and keeps the relationship.
+
+When you review a revision, look at each formula on the removed lines, and find it again on the added lines or at the place the passage now links to.
+
 # 2 Introduce a theorem with a sentence
 
 The line before a theorem, lemma or algorithm should be a complete sentence, or end with a colon. Do not let a heading such as “Theorem” finish a sentence that began above it.
 
 > **NOTE:**
 >
-> **Example 10 (Introducing a theorem)**  
+> **Example 11 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -262,7 +286,7 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 11 (Displaying the normal equations)**  
+> **Example 12 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
@@ -276,7 +300,7 @@ A displayed formula is part of the sentence around it, so it ends with the punct
 
 > **NOTE:**
 >
-> **Example 12 (Punctuating a display)**  
+> **Example 13 (Punctuating a display)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) of the outcomes is:
 > >
@@ -318,7 +342,7 @@ A proof, or any derivation that supports a result, never cites a solution to an 
 
 > **NOTE:**
 >
-> **Example 13 (Citing a result div)**  
+> **Example 14 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -340,7 +364,7 @@ Every result div states one result and every solution div answers one exercise, 
 
 > **NOTE:**
 >
-> **Example 14 (Citing a step instead of deriving it)**  
+> **Example 15 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -358,7 +382,7 @@ When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.htm
 
 > **NOTE:**
 >
-> **Example 15 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+> **Example 16 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
@@ -374,7 +398,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 
 > **NOTE:**
 >
-> **Example 16 (Deleting a symbol that is named and never used)**  
+> **Example 17 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -386,7 +410,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 17 (Naming the relation instead of tagging it)**  
+> **Example 18 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -402,7 +426,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 18 (Defining the lasso in the words of the ridge definition)**  
+> **Example 19 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -420,7 +444,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 19 (Moving an aside out of a statement)**  
+> **Example 20 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -442,7 +466,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 20 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 21 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -462,7 +486,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 21 (The logistic derivative in words and in symbols)**  
+> **Example 22 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -484,7 +508,7 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 > **NOTE:**
 >
-> **Example 22 (Markov’s inequality with its hypotheses in words)**  
+> **Example 23 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
@@ -506,7 +530,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 23 (Adding convexity to the one-sided derivative test)**  
+> **Example 24 (Adding convexity to the one-sided derivative test)**  
 >
 > > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist. If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$) and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$), then $c$ is a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of $f$.
 > >
@@ -516,7 +540,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 24 (Titling a remark about graphs with loops)**  
+> **Example 25 (Titling a remark about graphs with loops)**  
 >
 > The [theorem on tree paths](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths) covers only graphs with no loops. [A remark after it](https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops) gives the counterexample: a graph with one vertex and one loop.
 >
