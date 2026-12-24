@@ -833,14 +833,14 @@ Follow these principles when introducing new [term](#def-term)s:
   <!-- no-figure: the example is about the wording of one sentence -->
 
   ["Previewing functional programming"](@ifp:what-functional-programming-is),
-  a section of the ifp notes, opened with the ❌ sentence on 2026-12-24:
+  a section of the ifp notes, had this opening sentence as of 2026-12-24, shown with its rewrite:
 
   > ❌ This section previews the whole style.
   >
   > ✅ Functional programming is a style of programming, one of several ways to write a program.
 
   The heading tells the reader what "the whole style" refers to,
-  so a reader can accept the phrase without noticing what it takes for granted.
+  and a reader can accept the phrase without noticing what it takes for granted.
   The phrase has the [presupposition](#def-presupposition) that functional programming is a style,
   which nothing before it says.
   The negation, "This section does not preview the whole style", still takes that for granted.
