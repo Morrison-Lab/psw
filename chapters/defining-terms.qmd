@@ -1209,9 +1209,9 @@ Follow these principles when introducing new [term](#def-term)s:
     Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example,
     unless it is one of the three places above.
   - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits,
-    report a first sentence that does not name the estimand with a link,
-    and report a sentence in the definition, or in a remark right after it, that explains the hat,
-    unless it is one of the three places above.
+    report a first sentence that does not name the estimand with a link.
+    Also report a sentence in the definition, or in a remark right after it, that explains the hat,
+    unless that sentence is in one of the three places above.
 
 - **Name the target of every estimator and predictor:**
   Every estimator has one target estimand, and the definition says which.
