@@ -826,6 +826,31 @@ Follow these principles when introducing new [term](#def-term)s:
 
   :::
 
+  ::: {#exm-presupposition-classification}
+
+  ## Asserting that functional programming is a style
+
+  <!-- no-figure: the example is about the wording of one sentence -->
+
+  ["Previewing functional programming"](@ifp:what-functional-programming-is),
+  a section of the ifp notes, had this opening sentence as of 2026-12-24, shown with its rewrite:
+
+  > ❌ This section previews the whole style.
+  >
+  > ✅ Functional programming is a style of programming, one of several ways to write a program.
+
+  The heading tells the reader what "the whole style" refers to,
+  and a reader can accept the phrase without noticing what it takes for granted.
+  The phrase has the [presupposition](#def-presupposition) that functional programming is a style,
+  which nothing before it says.
+  The negation, "This section does not preview the whole style", still takes that for granted.
+  The ✅ version makes the classification the claim of the sentence,
+  and the phrase "what the style does well", later in the same section, can then rely on it.
+  The ✅ version also drops "This section previews",
+  because a sentence should be [about the subject, not about the text](conciseness.qmd#write-about-the-subject-not-about-the-text).
+
+  :::
+
 - **Use a deductive connective only before an entailment:**
   Write "so", "thus", "therefore", "hence", or "it follows that" before a claim
   only when the claim is an [entailment](#def-entailment) of the claims before it.
