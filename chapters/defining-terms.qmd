@@ -1194,6 +1194,8 @@ Follow these principles when introducing new [term](#def-term)s:
   > ✅ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$,
   > is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
 
+  <!-- The examples write the accuracy as a literal, as the lds definition does, because latex-macros has no accuracy macro yet (Morrison-Lab/macros#583). -->
+
   Three places still explain the hat:
 
   - a page that introduces the hat convention for estimates;
