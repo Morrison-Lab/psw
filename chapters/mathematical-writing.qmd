@@ -192,7 +192,11 @@ Do the same after every edit to either one.
 Related rules cover [using one notation for one thing](notation.qmd#matching-names-and-notation)
 and [defining every variable when you introduce it](defining-terms.qmd#guidelines-for-defining-terms).
 
-## Write each sentence in words or in math, not both
+## Give a result both in words and in math
+
+The sentence and the formula each state the whole result.
+
+### Write each sentence in words or in math, not both
 
 A sentence is either entirely in words or entirely in math.
 A single inline expression inside a word sentence is fine,
@@ -236,7 +240,7 @@ The ✅ version says the result once in words and once in math.
 
 :::
 
-## Give every relationship stated in words a formal expression
+### Give every relationship stated in words a formal expression
 
 When a sentence states a mathematical relationship, also write that relationship as a formal expression.
 A relationship is any claim that links quantities, such as:
@@ -272,7 +276,7 @@ with the independence condition inside the formula.
 
 :::
 
-## Keep the formula when you reword the passage
+### Keep the formula when you reword the passage
 
 When you revise a passage, keep every formula that the old version had.
 If only the notation changed, change the symbols and leave the rest of the formula as it was.
