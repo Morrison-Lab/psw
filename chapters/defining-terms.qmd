@@ -1187,12 +1187,12 @@ Follow these principles when introducing new [term](#def-term)s:
   This answers Ezra's review question "over explaining?" on such a note in lds (2026-12-24).
   Where the estimand is still defined later in the document, move its definition first.
 
-  > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
-  > The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate):
-  > the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
+  > ❌ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
+  > The hat marks it as an [estimate](@sds:def-estimate):
+  > the quantity it estimates is the [probability](@pds:def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
   >
-  > ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) $\mathrm{Acc}$,
-  > is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+  > ✅ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$,
+  > is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
 
   Three places still explain the hat:
 
