@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 05:53:45 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 06:13:14 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -289,6 +289,7 @@
 </div>
 </div>
 </div>
+<!-- check-page-figures: allow: the page is about word choice, and no figure shows it -->
 <p>I recommend trying to replace Latin-derived words and phrases with Old English-derived equivalents (<a href="https://anglish.org/wiki/Anglish">“Anglish”</a> words) where possible; it generally makes writing simpler and easier to read. Latin words <!-- often have elitist overtones, and --> create artificial barriers to understanding. Many Latin-derived words commonly used in scientific writing are composed from roots and affixes which are not commonly used in their basic forms; hence, readers cannot determine the meanings of these words by decomposing them. Instead, they need to memorize the meanings of these words directly. In contrast, the components of composite Anglish words are typically also used individually, so the meanings of the composites can be derived directly. <a href="#/tbl-latin-anglish-synonyms" class="quarto-xref">Table&nbsp;1</a> lists some common Latinate words and phrases and Anglish alternatives.</p>
 <div id="tbl-latin-anglish-synonyms" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl">
@@ -408,6 +409,36 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </blockquote>
 <p>The <code>check-avoided-words</code> check in gha warns on a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain">domain</a>, <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain">codomain</a>, range or sample space named by a bare capital letter or by “some”, <!-- check-term-links: allow --> such as “domain A” or “some range”. It cannot tell whether a specific object exists, so a warning only asks you to check.</p>
 <p>Some single words cause a different problem. Words such as “obviously”, “clearly” and “trivially” can assert that a claim needs no support instead of supplying any. <a href="../chapters/citations-evidence.html#do-not-substitute-flippancy-for-support">Do not substitute flippancy for support</a> says when those words are a problem and what to write instead.</p>
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+<p><span id="recheck-precise-sentences"></span> <strong>Check a sentence again after you make it more precise.</strong> A precise sentence usually claims more than a vague sentence does. “Infection pressure was high” does not say what was measured. “The incidence rate was high” says that the study measured <a href="https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29">new infections per unit of person-time</a>. Suppose that the study instead measured the proportion of participants who had an infection on one day. That proportion is a <a href="https://morrison-lab.github.io/sds/classification.html#def-prevalence" class="cross-site-xref">prevalence</a>, so the study does not support the sentence about incidence. “The prevalence was high” is precise, and the study can support that sentence.</p>
+<p>An edit meant to change only the wording can therefore add an error. Treat the new sentence as a new claim, even if you have already checked the old one:</p>
+<ul>
+<li>List each detail that the edit added, such as a quantity, a group, a period, a direction, or a cause.</li>
+<li>Check each added detail against the data, the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation" class="cross-site-xref">derivation</a>, or the source.</li>
+<li>Look for words that claim an exact match, such as “exactly”, “precisely”, “identical”, “equivalent”, or “the same”. Look also for a plain “is” where the evidence shows only “is related to”. Keep such a word only when the match holds without exception.</li>
+<li>Do the check after every such edit, including the last one before you submit.</li>
+</ul>
+<p>When you cannot support an added detail, remove it, or replace it with one that you can support. Do not return to a vague phrase that hides what you measured. A general statement is acceptable when it is true, the reader can tell what the statement covers, and <a href="#/follow-an-abstract-statement-with-an-example">an example follows the statement</a>.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-recheck-precise-sentences" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Making a statement about a p-value more precise)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of three sentences, and a plot would not show the difference -->
+<p>A study tests a <a href="https://morrison-lab.github.io/sds/inference.html#def-null-hypothesis" class="cross-site-xref">null hypothesis</a> that gives the <a href="https://morrison-lab.github.io/sds/inference.html#def-test-statistic" class="cross-site-xref">test statistic</a> a single <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>. The <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref">p-value</a> is 0.03. The first draft says:</p>
+<blockquote>
+<p>The p-value is small, so the data are evidence against the null hypothesis.</p>
+</blockquote>
+<p>The author wants to say what the number 0.03 means:</p>
+<blockquote>
+<p>❌ The p-value is 0.03, so the probability that the null hypothesis is true is exactly 3%.</p>
+<p>✅ The p-value is 0.03: if the null hypothesis is true, the probability of a test statistic at least as extreme as the observed one is 3%.</p>
+</blockquote>
+<p>The first draft does not explain the number. Both revisions add a probability of 3%. They differ in what that probability describes:</p>
+<ul>
+<li>The ❌ revision says that 3% is the probability that the null hypothesis is true. A p-value is computed as if the null hypothesis were true, so the p-value <a href="https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior" class="cross-site-xref">is not that probability</a>. The word “exactly” makes the false claim sound more careful.</li>
+<li>The ✅ revision says that 3% is a probability about the test statistic, and the revision states the condition under which that probability was computed. Each added detail matches the definition of a p-value.</li>
+</ul>
+</div>
+<p>The same check applies when the claim rests on a source that you cite: <a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">claim no more than the source shows</a>.</p>
 </section>
 <section id="follow-an-abstract-statement-with-an-example" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Follow an abstract statement with an example</h2>
@@ -573,14 +604,14 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>Name the input in the sentence or its context, so the reader can tell a value from the function. <!-- check-term-links: allow --></p>
 <p>The same rule applies to symbols. Write a function with its argument, such as <span class="math inline">\(\truemeanf{\predvar}\)</span>, not the bare function name, unless the sentence is about the function as a whole and the page has said so. A symbol in a sentence should look like the same symbol in the display equation it refers to.</p>
 <div id="exm-full-phrase" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Writing the full phrase and the argument)</strong></span> The display equation is <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 2 (Writing the full phrase and the argument)</strong></span> The display equation is <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
 <blockquote>
 <p>❌ The outcome variable is the true mean function plus noise. <!-- check-term-links: allow --></p>
 <p>✅ The outcome variable is the true mean function of the outcome variable given the input value <span class="math inline">\(\predvar\)</span>, namely <span class="math inline">\(\truemeanf{\predvar}\)</span>, plus noise.</p>
 </blockquote>
 </div>
 <div id="exm-function-named-in-full" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Naming a function in full)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Naming a function in full)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The cost is convex in the parameters.</p>
 <p>✅ The cost <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> is convex in the parameters.</p>
@@ -602,7 +633,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>A preposition states a relationship between two things. Small words such as <em>of</em>, <em>for</em>, <em>with</em> and <em>using</em> are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.</p>
 <p>For each preposition, ask what relationship it states. If you cannot answer in one phrase, replace it with a verb that names the relationship.</p>
 <div id="exm-prepositions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Naming the relationship)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Naming the relationship)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The error of the prediction is large.</p>
 <p>✅ The prediction misses the observed outcome by a large amount.</p>
@@ -623,7 +654,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 
 <p>Do not use “above” or “below” for a position in a document. The same source renders as a web page, a slide deck and a handout, and each format orders and breaks the content differently, so “above” can point at nothing, or at the wrong thing. Style guides advise “earlier” or “preceding” and “later” or “following” for a position in a document <span class="citation" data-cites="google2025style google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “above”; <a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “below”)</span>. Prefer the label of the result, figure, table or section, because a label tells the reader what to find and survives a reordering.</p>
 <div id="exm-position-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Replacing “above” with a label)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Replacing “above” with a label)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The next figure draws the fits behind the table above.</p>
 <p>✅ The next figure draws the fits behind <code>@tbl-fits</code>.</p>
@@ -653,7 +684,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, “Timeless documentation”)</span> and says of “currently”: “Avoid because this word is implied” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “currently”)</span>. Say which date, version or release the statement holds for.</p>
 <p>The guide does not list “recently”, but it fails the same way. In course notes it also fails when pages reorder, because “recently” assumed an order of lectures that the page does not fix.</p>
 <div id="exm-time-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A missing <em>that</em> is a common cause of garden-path sentences, as we recently saw.</p>
 <p>✅ A missing <em>that</em> is a common cause of garden-path sentences, as <a href="../chapters/grammar.html#avoid-garden-path-sentences">Avoid garden-path sentences</a> shows.</p>
@@ -667,7 +698,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 
 <p>The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>, point 9)</span>. So avoid using “this” or “also” in two sentences in a row.</p>
 <div id="exm-sticky-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This model also fits the training data well. This fit also holds on the test set.</p>
 <p>✅ The model also fits the training data well. Its fit carries over to the test set.</p>
@@ -684,7 +715,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>Jargon is vocabulary specific to a field. Some jargon is necessary: a precise technical <a href="../chapters/defining-terms.html#def-term">term</a> can replace a long explanation, and readers in the field expect it. But jargon becomes a barrier when a normal word would work just as well, or when you use a common word with a special, field-specific meaning without defining it.</p>
 <p>Prefer normal words used in their usual sense. When you do need a technical term, define it clearly at first use, then keep using the same term rather than switching between synonyms. When the field itself uses several names for the concept, list them where you define it (see <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Name the synonyms</a>).</p>
 <div id="exm-jargon" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Replacing unnecessary jargon)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Replacing unnecessary jargon)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ We leveraged a bespoke pipeline to operationalize the ingestion of heterogeneous data modalities.</p>
 <p>✅ We wrote a custom program to combine data from several sources.</p>

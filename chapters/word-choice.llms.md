@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 05:53:45 (PST)
+Last modified: 2026-12-24 06:13:14 (PST)
 
 > **NOTE:**
 >
@@ -95,6 +95,38 @@ Be as specific as feasible. When the text has a specific object, name it, and do
 The `check-avoided-words` check in gha warns on a [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain), [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain), range or sample space named by a bare capital letter or by “some”, such as “domain A” or “some range”. It cannot tell whether a specific object exists, so a warning only asks you to check.
 
 Some single words cause a different problem. Words such as “obviously”, “clearly” and “trivially” can assert that a claim needs no support instead of supplying any. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) says when those words are a problem and what to write instead.
+
+**Check a sentence again after you make it more precise.** A precise sentence usually claims more than a vague sentence does. “Infection pressure was high” does not say what was measured. “The incidence rate was high” says that the study measured [new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29). Suppose that the study instead measured the proportion of participants who had an infection on one day. That proportion is a [prevalence](https://morrison-lab.github.io/sds/classification.html#def-prevalence), so the study does not support the sentence about incidence. “The prevalence was high” is precise, and the study can support that sentence.
+
+An edit meant to change only the wording can therefore add an error. Treat the new sentence as a new claim, even if you have already checked the old one:
+
+- List each detail that the edit added, such as a quantity, a group, a period, a direction, or a cause.
+- Check each added detail against the data, the [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), or the source.
+- Look for words that claim an exact match, such as “exactly”, “precisely”, “identical”, “equivalent”, or “the same”. Look also for a plain “is” where the evidence shows only “is related to”. Keep such a word only when the match holds without exception.
+- Do the check after every such edit, including the last one before you submit.
+
+When you cannot support an added detail, remove it, or replace it with one that you can support. Do not return to a vague phrase that hides what you measured. A general statement is acceptable when it is true, the reader can tell what the statement covers, and [an example follows the statement](#follow-an-abstract-statement-with-an-example).
+
+> **NOTE:**
+>
+> **Example 1 (Making a statement about a p-value more precise)**  
+>
+> A study tests a [null hypothesis](https://morrison-lab.github.io/sds/inference.html#def-null-hypothesis) that gives the [test statistic](https://morrison-lab.github.io/sds/inference.html#def-test-statistic) a single [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution). The [p-value](https://morrison-lab.github.io/sds/inference.html#def-p-value) is 0.03. The first draft says:
+>
+> > The p-value is small, so the data are evidence against the null hypothesis.
+>
+> The author wants to say what the number 0.03 means:
+>
+> > ❌ The p-value is 0.03, so the probability that the null hypothesis is true is exactly 3%.
+> >
+> > ✅ The p-value is 0.03: if the null hypothesis is true, the probability of a test statistic at least as extreme as the observed one is 3%.
+>
+> The first draft does not explain the number. Both revisions add a probability of 3%. They differ in what that probability describes:
+>
+> - The ❌ revision says that 3% is the probability that the null hypothesis is true. A p-value is computed as if the null hypothesis were true, so the p-value [is not that probability](https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior). The word “exactly” makes the false claim sound more careful.
+> - The ✅ revision says that 3% is a probability about the test statistic, and the revision states the condition under which that probability was computed. Each added detail matches the definition of a p-value.
+
+The same check applies when the claim rests on a source that you cite: [claim no more than the source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant).
 
 # 2 Follow an abstract statement with an example
 
@@ -252,7 +284,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 1 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
+> **Example 2 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
 >
 > > ❌ The outcome variable is the true mean function plus noise.
 > >
@@ -260,7 +292,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 2 (Naming a function in full)**  
+> **Example 3 (Naming a function in full)**  
 >
 > > ❌ The cost is convex in the parameters.
 > >
@@ -280,7 +312,7 @@ For each preposition, ask what relationship it states. If you cannot answer in o
 
 > **NOTE:**
 >
-> **Example 3 (Naming the relationship)**  
+> **Example 4 (Naming the relationship)**  
 >
 > > ❌ The error of the prediction is large.
 > >
@@ -302,7 +334,7 @@ Do not use “above” or “below” for a position in a document. The same sou
 
 > **NOTE:**
 >
-> **Example 4 (Replacing “above” with a label)**  
+> **Example 5 (Replacing “above” with a label)**  
 >
 > > ❌ The next figure draws the fits behind the table above.
 > >
@@ -332,7 +364,7 @@ The guide does not list “recently”, but it fails the same way. In course not
 
 > **NOTE:**
 >
-> **Example 5 (Replacing “recently” with a pointer)**  
+> **Example 6 (Replacing “recently” with a pointer)**  
 >
 > > ❌ A missing *that* is a common cause of garden-path sentences, as we recently saw.
 > >
@@ -344,7 +376,7 @@ The Stanford course notes on mathematical writing say to “avoid words like ‘
 
 > **NOTE:**
 >
-> **Example 6 (Spacing out “this” and “also”)**  
+> **Example 7 (Spacing out “this” and “also”)**  
 >
 > > ❌ This model also fits the training data well. This fit also holds on the test set.
 > >
@@ -362,7 +394,7 @@ Prefer normal words used in their usual sense. When you do need a technical term
 
 > **NOTE:**
 >
-> **Example 7 (Replacing unnecessary jargon)**  
+> **Example 8 (Replacing unnecessary jargon)**  
 >
 > > ❌ We leveraged a bespoke pipeline to operationalize the ingestion of heterogeneous data modalities.
 > >
