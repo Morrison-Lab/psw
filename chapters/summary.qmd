@@ -61,6 +61,9 @@ Follow its link for the reasons and the exceptions.
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
+- [Name the estimand, with a link, in the first sentence of an estimate's definition](defining-terms.qmd#name-the-estimand-in-the-estimator),
+  and add no sentence there that explains the hat,
+  except on a page that introduces the hat convention.
 - [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
   in the definition div or in a remark right after it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
