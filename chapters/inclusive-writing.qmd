@@ -112,10 +112,10 @@ the noise model says that the errors have mean zero | in the noise model, the er
 as Theorem 2 says, the estimator is unbiased | by Theorem 2, the estimator is unbiased
 the table reads as a list of errors | the table seems to be a list of errors
 the formula comes across as a definition | the formula seems to be a definition
-the elbow is a rule of thumb for choosing the number of clusters | we choose the number of clusters where the within-cluster sum of squares stops falling steeply
+the elbow is a rule of thumb for choosing the number of clusters | we choose the number of clusters where the within-cluster sum of squares stops falling steeply <!-- prose-allow: rule of thumb -->
 a few rules of thumb for citing sources | a few guidelines for citing sources
-the rule of thumb is a significance level of 0.05 | the convention is a significance level of 0.05
-by the rule of thumb, a 95% interval spans two standard errors on each side | as an approximation, a 95% interval spans two standard errors on each side
+the rule of thumb is a significance level of 0.05 | the convention is a significance level of 0.05 <!-- prose-allow: rule of thumb -->
+by the rule of thumb, a 95% interval spans two standard errors on each side | as an approximation, a 95% interval spans two standard errors on each side <!-- prose-allow: rule of thumb -->
 
 Idioms, clichés and slang, with literal alternatives
 
@@ -142,7 +142,7 @@ Name the action instead:
 - "state" for a result the reader recalls;
 - "give" for a value the reader reads off.
 
-"Rule of thumb" is an idiom too.
+"Rule of thumb" is an idiom too. <!-- prose-allow: rule of thumb -->
 Replace it with the word for what the sentence means:
 
 - "guideline" for a recommended practice;
