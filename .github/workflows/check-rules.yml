@@ -1,0 +1,38 @@
+# Fails a PR that adds a rule without a row in data/rules.csv,
+# or that moves or renames a rule and leaves its row behind (psw#592).
+# data/README.md describes the registry.
+name: Check rule registry
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          # The check compares the chapters with the base branch.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+
+      - name: Test the check
+        run: python3 -m unittest discover -s tools/tests
+
+      - name: Check the registry
+        env:
+          BASE: ${{ github.base_ref && format('origin/{0}', github.base_ref) }}
+        run: python3 tools/check_rules.py --base "$BASE"

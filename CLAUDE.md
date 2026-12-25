@@ -27,6 +27,7 @@ output, CI workflows).
   where the cell margins would cut off their right edge
 - `pdf-code-breaks.lua` — lets long inline code break across lines in the PDF handouts
 - `references.bib` — BibTeX bibliography
+- `data/rules.csv`: the rule registry, one row per writing rule, with the checks that enforce it
 - `offwhite.scss` and `theme-picker.html` — the website's theme dropdown (Light, Off-white, Parchment, and Dark), saved under `lds-theme` with `mln-theme` read as a legacy fallback;
   the slides and the other sites on this origin share the choice
 - `styles.css`, `styles-reveal.scss`, `qwt-reveal-toggle.html` — styling, including the slides' matching dropdown
@@ -221,6 +222,11 @@ callouts (config + color palette live in `_quarto-website.yml`).
   `check-summary-updated.yml` enforces it;
   a chapter edit that changes no rule (a typo, a link, an example) takes the `no-rule-change` label,
   and adding the label re-runs the check.
+- **Rule registry**: a PR that adds, moves, or renames a rule also updates that rule's row in `data/rules.csv`.
+  `data/README.md` describes the columns.
+  `check-rules.yml` fails a new section or `[]{#rule-id}` anchor that has no row,
+  a deleted row whose rule remains, and a row whose heading is gone.
+  Run `python3 tools/check_rules.py --base origin/main` before the first push.
 - **Re-running the Claude review**: a `/review` comment does not start one here.
   Run the `claude-code-review.yml` workflow with the PR number
   (`workflow_dispatch` input `pr_number`); a push also starts one.
