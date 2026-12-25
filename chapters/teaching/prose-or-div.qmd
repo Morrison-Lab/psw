@@ -126,8 +126,8 @@ The second sentence defines a [term](defining-terms.qmd#def-term) that later blo
 so it moves to a `#def-` div.
 The excerpt shows only the choice of box:
 in full notes, an exercise comes before the definition and an example follows it,
-as the rules to [ask before defining](exercises.qmd#ask-before-defining)
-and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure), later in this chapter, require. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd -->
+as the rule to [ask before defining](exercises.qmd#ask-before-defining) requires,
+and as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section later in this chapter requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd -->
 
 :::
 
