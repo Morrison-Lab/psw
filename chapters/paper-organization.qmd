@@ -32,6 +32,8 @@ who thinks without writing only thinks that they are thinking [@lamport2019think
 
 # Standard paper structure
 
+## Put the sections in the usual order
+
 Most scientific papers follow the IMRaD structure:
 
 - **Introduction**: Present the research question and background
@@ -56,6 +58,10 @@ or cut it to what does not change,
 as psc's rule to
 [avoid hard-coding data](https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data)
 says of every prose list.
+
+## Build the paper around one contribution {#one-contribution}
+
+{{< include paper-organization/one-contribution.qmd >}}
 
 # Organizing the Results section
 

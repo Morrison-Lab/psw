@@ -66,6 +66,7 @@ The title page carries:
 - A specific, informative **title** that names the [population](defining-terms.qmd#def-population), <!-- check-term-links: allow -->
   the exposure or intervention, the outcome,
   and the design where they fit.
+  State the paper's [one contribution](paper-organization.qmd#one-contribution) in it.
   Avoid abbreviations, questions, and puns,
   and check the character limit.
 - A **running head** (short title), if the journal asks for one. <!-- check-term-links: allow -->
@@ -128,6 +129,11 @@ Three short paragraphs are usually enough:
 what is known, the gap, and the objective or hypothesis.
 End with a sentence that states the aim.
 Do not preview the results.
+The abstract has already given them.
+Advice differs on this point:
+@mensh2017ten [rule 6] advise ending the introduction with a compact summary of the findings.
+If recent articles in your journal do the same,
+follow the journal.
 
 ## Methods
 
