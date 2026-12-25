@@ -46,8 +46,8 @@ The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 >
 > ✅ The students reported their own heights, and we did not measure them.
 > A national survey in 2017--18 did both.
-> In it, Australians aged 18 to 24 [overstated their height by 1.0% on average](https://www.abs.gov.au/articles/self-reported-height-and-weight),
-> and men of all ages overstated theirs by a median of 1.3%.
+> In it, Australians aged 18 to 24 overstated their height by 1.0% on average,
+> and men of all ages overstated theirs by a median of 1.3% [@abs2018selfreported].
 > If our students did the same,
 > our mean of 178.8 cm is about 2 cm too high,
 > which is more than the distance from the mean to either end of its [confidence interval](defining-terms.qmd#def-confidence-interval).
