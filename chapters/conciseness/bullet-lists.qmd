@@ -1,3 +1,4 @@
+<!-- check-page-figures: allow: the examples show how to lay out sentences and lists, which a plot cannot show -->
 A list of three or more phrases,
 written inline and separated by commas,
 makes the reader count commas to find where each item ends.
@@ -127,11 +128,13 @@ and the bullets show that there are three.
 
 ## Turning a colon series with math into bullet points
 
+<!-- no-figure: the example shows how to lay out a sentence, and a plot would not show the layout -->
+
 > ❌ Derive the other two formulations: minimizing the negative log-likelihood $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$, and empirical risk minimization $\argmin_{\vcoef}\empriskf{\vcoef}$ with $\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}$.
 >
 > ✅ Derive the other two formulations:
 >
-> - minimizing the negative log-likelihood, $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$;
+> - minimizing the negative log-likelihood function, $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$;
 > - empirical risk minimization, $\argmin_{\vcoef}\empriskf{\vcoef}$, with
 >   $$\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}.$$
 

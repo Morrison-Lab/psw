@@ -141,7 +141,7 @@ as a noninteractive version of it (Ezra, 2026-11-10).
 A note that sends readers to the HTML version does not replace the figure.
 
 When a definition or example graphs a model whose parameters are chosen rather than fitted to data,
-such as a density with a given mean and covariance,
+such as a density function with a given mean and covariance,
 make the graph interactive in HTML output, slide decks included (Ezra, 2026-11-10).
 Give each parameter a slider, a numeric entry box, or both,
 and redraw the graph as the reader changes them.

@@ -467,7 +467,7 @@ Follow these principles when introducing new [term](#def-term)s:
   State any relationship to other distributions as a theorem
   proved from those definitions.
   For example, define the chi-square distribution with $k$ degrees of freedom
-  by its pdf
+  by its probability density function
 
   $$f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),$$
 
@@ -1664,7 +1664,7 @@ Examples serve several crucial purposes:
   **Correct:**
   "The gamma density function has the kernel $x^{a-1} e^{-x}$, <!-- check-term-links: allow -->
   so maximizing the kernel finds the mode of the density function."
-  A kernel is defined for a density, not for a distribution.
+  A kernel is defined for a density function, not for a distribution.
 
 - **Missing examples:**
   Never leave a definition without at least one example.
