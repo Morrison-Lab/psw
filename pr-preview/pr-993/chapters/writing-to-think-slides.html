@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:42:31 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 07:07:44 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -338,7 +338,7 @@
 <section id="keep-writing-as-the-work-grows" class="slide level2" data-number="4">
 <h2><span class="header-section-number">4</span> Keep writing as the work grows</h2>
 </section>
-<section class="slide level2 smaller scrollable" id="references">
+<section class="slide level2">
 
 <p>Apply the same habit to a whole project. Before you run the analysis, draft:</p>
 <ul>
@@ -347,6 +347,77 @@
 <li>the expected results.</li>
 </ul>
 <p>A draft shows which parts of the plan you cannot yet state clearly, and those parts are where you need to think more.</p>
+</section>
+<section id="analysis-plan" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Write the analysis plan before you see the outcomes</h2>
+</section>
+<section class="slide level2">
+
+<p>An analysis plan says how you will analyze the data. It is part of <a href="#/keep-writing-as-the-work-grows">the draft that you write before the analysis</a>. Finish it before you see how the outcomes turn out. Once you have seen them, you can no longer tell whether you chose a model for a reason that you had before or because of what it showed.</p>
+<p>A guideline for clinical trials lists 55 items for such a plan <span class="citation" data-cites="gamble2017guidelines">(<a href="#/references" role="doc-biblioref" onclick="">Gamble et al. 2017</a>)</span>. For a smaller study, start with these:</p>
+<ul>
+<li>the question, and the quantity that answers it;</li>
+<li>each variable, with its units and how you will code it;</li>
+<li>who is in the analysis, and who you will leave out;</li>
+<li>the model or test;</li>
+<li>what you will do about missing data;</li>
+<li>how you will check the assumptions, and what you will do if one fails;</li>
+<li>which comparisons are the main ones, and which are secondary.</li>
+</ul>
+<p>Then give the plan to a colleague. If the colleague could make a choice that you did not expect, the plan is missing a sentence.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-analysis-plan" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Making an analysis plan specific)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two texts -->
+<p>Suppose a team will study smoking and birth weight with the variables in the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS.</p>
+<blockquote>
+<p>❌ We will use regression to test whether smoking affects birth weight, adjusting for relevant <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate" class="cross-site-xref">covariate</a>s.</p>
+<p>✅</p>
+<ul>
+<li><strong>Question:</strong> Among mothers of the same age, weight, and race, how does the mean birth weight, in grams, differ between those who smoked during pregnancy and those who did not? We will not claim that smoking causes the difference.</li>
+<li><strong>Births:</strong> We will use every birth in the data. If the birth weight, or the mother’s smoking, age, weight, or race, is missing, we will leave the birth out and report how many we left out.</li>
+<li><strong>Model:</strong> We will fit one <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of birth weight on four variables:
+<ul>
+<li>smoking, yes or no;</li>
+<li>age in years, as a straight line;</li>
+<li>weight in pounds at the last menstrual period, as a straight line;</li>
+<li>race, in the three recorded categories.</li>
+</ul></li>
+<li><strong>Check:</strong> We will plot the <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual" class="cross-site-xref">residual</a>s against age and against weight. If either plot shows a curve, we will report it, and add the square of that plot’s variable to the model in a secondary analysis.</li>
+<li><strong>Main finding:</strong> the smoking difference from the first model, with its usual 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>. Every other analysis is secondary.</li>
+</ul>
+</blockquote>
+<p>Two people who follow the ❌ plan could choose different covariates, code them differently, and report different answers. Two people who follow the ✅ plan would report the same interval.</p>
+</div>
+<p>Date the plan, and keep it where a reader can check the date. The project’s version history is one such place, and a public registry is another:</p>
+<!-- check-example-placement: allow: the paragraphs that follow use the term for real studies, which illustrate it -->
+<div id="def-preregistration" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Preregistration)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: a research practice, which has no mathematical form -->
+<p>A <strong>preregistration</strong> is an <a href="#/analysis-plan">analysis plan</a> that its authors file in a public registry, with a date, before they analyze the data <span class="citation" data-cites="wiktionary_preregistration">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026</a>)</span>.</p>
+</div>
+<p>You will sometimes have to depart from the plan. Do so when you have a good reason, and say in the paper what changed and why. <span class="citation" data-cites="claesen2021comparing">Claesen et al. (<a href="#/references" role="doc-biblioref" onclick="">2021</a>)</span> compared 27 studies with their <a href="#/def-preregistration">preregistration</a>s. All were published in <em>Psychological Science</em> from 2015 to 2017. Two of the studies followed the plan. Of the other 25, one disclosed every departure.</p>
+<p>A plan does not make an analysis good, and the evidence that plans change what gets published is mixed. One study compared 193 preregistered psychology studies with 193 similar studies that were not preregistered <span class="citation" data-cites="vandenakker2024preregistration">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">van den Akker et al.</span> 2024</a>)</span>. The preregistered studies had larger samples (median 216 against 116), but the share of positive findings was about the same, at 69% and 68%. Its introduction describes three earlier comparisons that found fewer positive findings among preregistered studies. The plan still helps you before anyone else reads it, because it makes you decide what you want to know.</p>
+</section>
+<section id="revise-in-passes" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Revise in several passes</h2>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
+
+<p>Revise a draft more than once, and give each pass one main job. <span class="citation" data-cites="sommers1980revision">Sommers (<a href="#/references" role="doc-biblioref" onclick="">1980</a>)</span> compared 20 first-year college students with 20 experienced writers. The students mostly changed words. The experienced writers changed the draft at every level, but they looked first for the shape of their argument and worried less about wording until later passes.</p>
+<p>This guide suggests working from the largest parts to the smallest, because a sentence that you polish early may be cut later:</p>
+<ol type="1">
+<li><strong>Argument.</strong> Check that the sections lead to your main point in an order that a new reader can follow (see the <a href="../chapters/paper-organization.html">Paper organization</a> chapter). Move, add, or cut whole sections.</li>
+<li><strong>Paragraphs.</strong> Check that each paragraph makes one point, and cut any point that the argument does not need.</li>
+<li><strong>Sentences.</strong> Check the wording against the chapters on <a href="../chapters/conciseness.html">conciseness</a>, <a href="../chapters/grammar.html">grammar</a>, and <a href="../chapters/word-choice.html">word choice</a>.</li>
+</ol>
+<p>If a later pass shows a problem with the argument, go back to the first pass.</p>
+<p>The novelist Stephen King leaves the first draft of a book for about six weeks before he rereads it, and aims for a second draft that is 10% shorter <span class="citation" data-cites="king2000writing">(<a href="#/references" role="doc-biblioref" onclick="">King 2000</a>)</span>. A break may help you see your own errors, but the evidence is weak:</p>
+<ul>
+<li>In one study, students missed more errors in their own essays than in unfamiliar essays by others. The authors blamed extreme familiarity with the text <span class="citation" data-cites="daneman1993generation">(<a href="#/references" role="doc-biblioref" onclick="">Daneman and Stainton 1993</a>)</span>.</li>
+<li>Two later experiments found no clear difference between the writer’s own essay and another’s, and a one-week delay did not improve proofreading <span class="citation" data-cites="burgoyne2023revisiting">(<a href="#/references" role="doc-biblioref" onclick="">Burgoyne et al. 2023</a>)</span>.</li>
+</ul>
+<p>So take a break if the deadline allows, but do not rely on it. Also ask someone who has not seen the draft to read it, because that reader knows only what the page says.</p>
 
 
 <script>
@@ -741,14 +812,38 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-burgoyne2023revisiting" class="csl-entry" role="listitem">
+Burgoyne, Alexander P., Sari Saba-Sadiya, Lauren Julius Harris, Mark W. Becker, Jan W. Brascamp, and David Z. Hambrick. 2023. <span>“Revisiting the Self-Generation Effect in Proofreading.”</span> <em>Psychological Research</em> 87 (3): 800–815. <a href="https://doi.org/10.1007/s00426-022-01699-3">https://doi.org/10.1007/s00426-022-01699-3</a>.
+</div>
+<div id="ref-claesen2021comparing" class="csl-entry" role="listitem">
+Claesen, Aline, Sara Gomes, Francis Tuerlinckx, and Wolf Vanpaemel. 2021. <span>“Comparing Dream to Reality: An Assessment of Adherence of the First Generation of Preregistered Studies.”</span> <em>Royal Society Open Science</em> 8 (10): 211037. <a href="https://doi.org/10.1098/rsos.211037">https://doi.org/10.1098/rsos.211037</a>.
+</div>
+<div id="ref-daneman1993generation" class="csl-entry" role="listitem">
+Daneman, Meredyth, and Murray Stainton. 1993. <span>“The Generation Effect in Reading and Proofreading: Is It Easier or Harder to Detect Errors in One’s Own Writing?”</span> <em>Reading and Writing</em> 5 (3): 297–313. <a href="https://doi.org/10.1007/BF01027393">https://doi.org/10.1007/BF01027393</a>.
+</div>
 <div id="ref-dunlosky2013" class="csl-entry" role="listitem">
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. <span>“Improving Students’ Learning with Effective Learning Techniques.”</span> <em>Psychological Science in the Public Interest</em> 14 (1): 4–58. <a href="https://doi.org/10.1177/1529100612453266">https://doi.org/10.1177/1529100612453266</a>.
+</div>
+<div id="ref-gamble2017guidelines" class="csl-entry" role="listitem">
+Gamble, Carrol, Ashma Krishan, Deborah Stocken, et al. 2017. <span>“Guidelines for the Content of Statistical Analysis Plans in Clinical Trials.”</span> <em>JAMA</em> 318 (23): 2337–43. <a href="https://doi.org/10.1001/jama.2017.18556">https://doi.org/10.1001/jama.2017.18556</a>.
+</div>
+<div id="ref-king2000writing" class="csl-entry" role="listitem">
+King, Stephen. 2000. <em>On Writing: A Memoir of the Craft</em>. Scribner.
 </div>
 <div id="ref-lamport2019think" class="csl-entry" role="listitem">
 Lamport, Leslie. 2019. <em>Think and Write with <span>Leslie Lamport</span></em>. Podcast interview, Mentors.fm. <a href="https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/">https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/</a>.
 </div>
 <div id="ref-learnchangedo2024highlight" class="csl-entry" role="listitem">
 LearnChangeDo. 2024. <em>The Highlight Color System for Understanding (and Remembering) Everything You Read</em>. Medium. <a href="https://medium.com/@LearnChangeDo/the-highlight-color-system-for-understanding-and-remembering-everything-you-read-26757dfdaf1c">https://medium.com/@LearnChangeDo/the-highlight-color-system-for-understanding-and-remembering-everything-you-read-26757dfdaf1c</a>.
+</div>
+<div id="ref-sommers1980revision" class="csl-entry" role="listitem">
+Sommers, Nancy. 1980. <span>“Revision Strategies of Student Writers and Experienced Adult Writers.”</span> <em>College Composition and Communication</em> 31 (4): 378–88. <a href="https://doi.org/10.2307/356588">https://doi.org/10.2307/356588</a>.
+</div>
+<div id="ref-vandenakker2024preregistration" class="csl-entry" role="listitem">
+<span class="nocase">van den Akker, Olmo R., Marcel A. L. M. van Assen, Marjan Bakker, Mahmoud Elsherif, Tsz Keung Wong, and Jelte M. Wicherts</span>. 2024. <span>“Preregistration in Practice: A Comparison of Preregistered and Non-Preregistered Studies in Psychology.”</span> <em>Behavior Research Methods</em> 56 (6): 5424–33. <a href="https://doi.org/10.3758/s13428-023-02277-0">https://doi.org/10.3758/s13428-023-02277-0</a>.
+</div>
+<div id="ref-wiktionary_preregistration" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026. <em>Preregistration — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/preregistration">https://en.wiktionary.org/wiki/preregistration</a>.
 </div>
 </div>
 </section>

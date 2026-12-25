@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:42:31 (PST)
+Last modified: 2026-12-25 07:07:44 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 A reader understands a text sooner when its words are plain, precise, and used the same way each time.
 
@@ -16,7 +16,7 @@ A reader understands a text sooner when its words are plain, precise, and used t
 
 Use words that your readers already know, that set the tone you want, and that add something to the sentence.
 
-## 1.1 Prefer words from Old English
+## 1.1 Prefer Old English words
 
 I recommend trying to replace Latin-derived words and phrases with Old English-derived equivalents ([“Anglish”](https://anglish.org/wiki/Anglish) words) where possible; it generally makes writing simpler and easier to read. Latin words create artificial barriers to understanding. Many Latin-derived words commonly used in scientific writing are composed from roots and affixes which are not commonly used in their basic forms; hence, readers cannot determine the meanings of these words by decomposing them. Instead, they need to memorize the meanings of these words directly. In contrast, the components of composite Anglish words are typically also used individually, so the meanings of the composites can be derived directly. [Table 1](#tbl-latin-anglish-synonyms) lists some common Latinate words and phrases and Anglish alternatives.
 
