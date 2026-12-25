@@ -539,7 +539,6 @@ Follow its link for the reasons and the exceptions.
 ## Notes for students
 
 - [Build the lecture from exercises and solutions](teaching.qmd#build-the-lecture-from-exercises-and-solutions).
-- [Ask the question before giving the definition](exercises.qmd#exm-exercise-before-definition). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
 - Order each page from its problem to its answer
   (see the [Order each page from its problem to its answer](teaching.qmd#order-each-page-from-its-problem-to-its-answer) section):
   open the page with a real motivating problem as an exercise, before the first section heading.
@@ -552,13 +551,6 @@ Follow its link for the reasons and the exceptions.
   that answers a real question in the first lesson.
 - [Choose data that every student quickly understands](teaching.qmd#choose-data-that-every-student-can-picture):
   its rows, its columns, and its question.
-- [Give several exercises on each skill](teaching.qmd#vary-the-practice-on-one-skill),
-  each with a case that changes what the student must do.
-  Where code can check an answer,
-  supply the check.
-- [Practice a hard step on its own](teaching.qmd#practice-the-hard-step),
-  and then return to the whole analysis.
-  To check understanding, ask for the method on a question from another subject.
 - [Give each group one private Git repository](teaching.qmd#group-repository) for a group project.
   Wait until the second half of the course to teach Git to students who have not programmed before.
 - [Give the reason for an odd feature of a tool](teaching.qmd#explain-the-odd-parts-of-a-tool),
@@ -572,6 +564,14 @@ Follow its link for the reasons and the exceptions.
 - [Put each block in a div or leave it as unboxed prose](note-units.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
   and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+- [Use a remark for commentary on the math](note-units.qmd#choose-a-remark-or-a-callout-by-what-the-block-is-about),
+  and use a callout for guidance to the reader.
+- [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
+  one idea per display, one definition per div, and one point per remark.
+- [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
+  and keep every theorem out of a remark.
+- [Finish every unit that you start](note-units.qmd#finish-each-unit-completely),
+  so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
@@ -579,27 +579,33 @@ Follow its link for the reasons and the exceptions.
 - [Check whether a dataset is simulated](teaching-illustrations.qmd#use-real-data-and-compute-every-number) before presenting it as real,
   and give a classification example an outcome whose classes are recorded in the data,
   not classes cut from a continuous variable.
+- [Show the data where the text first mentions it](teaching-illustrations.qmd#use-real-data-and-compute-every-number),
+  and show a toy dataset as a table.
 - [Pair exploratory data analysis with plots](teaching-illustrations.qmd#pair-exploratory-data-analysis-with-plots).
+- [Use the datasets of the reference texts](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts),
+  and say why when you use a different one.
+- [Describe each dataset once](teaching.qmd#describe-each-dataset-once),
+  in a dataset callout that other passages link.
+- [Keep a list of like items in a data file](teaching.qmd#store-structured-data-in-structured-formats),
+  and build the page's table from that file.
+  A short list that no other page reads can stay as prose.
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) section),
   with one example per div:
   an example that illustrates two divs is split, each half after its own div.
+- [Give nearly every example a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) inside its div.
+  Place each figure directly after the sentence that first refers to it,
+  and say in the prose what the reader should see in it.
 - [Draw each structure](teaching-illustrations.qmd#draw-each-structure) that a definition or example names when it has a standard picture,
   such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
-- [Fade worked examples into exercises](exercises.qmd#fade-worked-examples-into-exercises) within a unit.
-- [Leave a step to the reader only as an exercise](exercises.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](teaching.qmd#refute-common-misconceptions)
   where the concept is defined or first used.
-- [Revisit earlier units in later exercises](exercises.qmd#revisit-earlier-units-in-later-exercises).
-- [Make a lab section's exercises apply the method in its heading](teaching-code.qmd#write-labs-for-both-languages-and-any-computer):
-  fit and interpret the model that the heading names, after any data loading and exploration.
-- [Write labs in both R and Python](teaching-code.qmd#write-labs-for-both-languages-and-any-computer)
-  that run on any computer.
-- Keep definitions and results out of labs:
-  a lab links to the definitions and results that it uses,
-  as the [Keep expository content out of labs](teaching-code.qmd#keep-expository-content-out-of-labs) section explains.
-- Hide a chunk that checks the page's own claims with `#| include: false`,
-  and show the analysis itself
-  (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).
+- [Introduce a particular case as one case](teaching.qmd#introduce-a-specific-case-as-a-specific-case),
+  with "Consider a ..." or "Suppose a ...".
+  Use "a" with a bare verb only for a statement that holds in every case.
+- [State the idea and link its term](teaching.qmd#talk-about-the-ideas-not-the-notes),
+  instead of writing about which notes define it.
+- [Name what a back-reference reuses](teaching.qmd#talk-about-the-ideas-not-the-notes),
+  such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
   and in the 3D plot draw the plane at the level,
@@ -620,21 +626,107 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
-- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
-  and put separate topics on separate pages.
-  Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
-  each linked to the div that states it.
-- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
-  and aim to fit each slide on one screen, even in a deck that can scroll.
-  Do not force it: split, shrink, or trim a slide only where that improves it,
-  and otherwise leave it long, with a reason.
 - [Credit another course's material](citations-evidence.qmd#adapting-another-courses-material)
   in a collapsed "Source" callout, not in running prose.
 - [Say what you adapted](citations-evidence.qmd#adapting-another-courses-material):
   the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](citations-evidence.qmd#material-from-your-own-work),
   and remove any existing credit to your own work, but keep what that work itself credits.
+
+## Exercises for students
+
+- [Ask the question before giving the definition](exercises.qmd#exm-exercise-before-definition). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+- [Pose every calculation, proof, or data analysis as an exercise](exercises.qmd#pair-each-exercise-with-its-solution),
+  and put the steps or the code in the solution.
+- [Give each exercise its own solution](exercises.qmd#pair-each-exercise-with-its-solution),
+  and give each exercise one task.
+- [Give each exercise its background](exercises.qmd#pair-each-exercise-with-its-solution),
+  and say why the reader should care.
+- [Open an instruction with the verb for the task](exercises.qmd#pair-each-exercise-with-its-solution),
+  such as "Derive" or "Compute", and never with "Write the ...".
+- [Give every exercise a hint](exercises.qmd#pair-each-exercise-with-its-solution)
+  that links to the sections it draws on and does not give the answer.
+- [End each exercise with its question or instruction](exercises.qmd#pair-each-exercise-with-its-solution),
+  in a paragraph of its own.
+- [Restate each result that a solution first derives](exercises.qmd#pair-each-exercise-with-its-solution)
+  in a theorem-type div after the exercise.
+- [Say what a "Yes" or "No" means](exercises.qmd#say-what-a-yes-or-no-answer-means)
+  in the words of the question.
+- [Answer each question of a prompt](exercises.qmd#give-each-questions-answer-its-own-paragraph)
+  in its own paragraph.
+- [Put an example only after a definition or result](exercises.qmd#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results),
+  and pose a question for the reader as an exercise.
+- [Give each example a practice exercise](exercises.qmd#follow-every-example-with-an-exercise-and-solution),
+  with its solution, right after the example.
+- [Give several exercises on each skill](teaching.qmd#vary-the-practice-on-one-skill),
+  each with a case that changes what the student must do.
+  Where code can check an answer,
+  supply the check.
+- [Practice a hard step on its own](teaching.qmd#practice-the-hard-step),
+  and then return to the whole analysis.
+  To check understanding, ask for the method on a question from another subject.
+- [Fade worked examples into exercises](exercises.qmd#fade-worked-examples-into-exercises) within a unit.
+- [Leave a step to the reader only as an exercise](exercises.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
+- [Revisit earlier units in later exercises](exercises.qmd#revisit-earlier-units-in-later-exercises).
+
+## Page layout
+
+- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
+  and put separate topics on separate pages.
+  Redirect moved ids instead of leaving stub sections that only say where content went.
+- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
+  each linked to the div that states it.
+- [Aim for about five sibling headings](teaching-layout.qmd#keep-sibling-headings-to-about-five) under one parent heading,
+  and split or group the headings when there are more than seven.
+- [Fold a section of one short paragraph](teaching-layout.qmd#fold-a-one-paragraph-section-into-its-neighbor)
+  into the section that it qualifies or follows.
+- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
+  and aim to fit each slide on one screen, even in a deck that can scroll.
+  Do not force it: split, shrink, or trim a slide only where that improves it,
+  and otherwise leave it long, with a reason.
+- [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
+  and one short label.
+- [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),
+  and put the most atomic row of each table first.
+
+## Code for students
+
+- [Write labs in both R and Python](teaching-code.qmd#write-labs-for-both-languages-and-any-computer)
+  that run on any computer.
+- [Tell students where to get the data](teaching-code.qmd#write-labs-for-both-languages-and-any-computer),
+  and send them only to places that they can open.
+- [Make a lab section's exercises apply the method in its heading](teaching-code.qmd#write-labs-for-both-languages-and-any-computer):
+  fit and interpret the model that the heading names, after any data loading and exploration.
+- Keep definitions and results out of labs:
+  a lab links to the definitions and results that it uses,
+  as the [Keep expository content out of labs](teaching-code.qmd#keep-expository-content-out-of-labs) section explains.
+- [State the condition before an optional step](teaching-code.qmd#phrase-optional-steps-as-conditions),
+  as in "If you use another language, ...".
+- [Write one code chunk for each step](teaching-code.qmd#keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset),
+  and put the R and Python versions of a step in one language tabset.
+- [Show R results with modern packages](teaching-code.qmd#present-r-results-with-modern-packages),
+  such as `parameters` and `ggplot2`, and not with base R output.
+- [Manipulate data frames with `dplyr`](teaching-code.qmd#manipulate-data-with-dplyr-not-base-r),
+  and not with base R indexing.
+- [Keep one source file for repeated code](teaching-code.qmd#include-code-from-files-instead-of-copying-it),
+  and include that file wherever the code is shown.
+- [Comment each code chunk](teaching-code.qmd#comment-every-code-chunk-to-say-what-and-why)
+  with what the code does and why.
+- [Introduce each package function in a primer](teaching-code.qmd#introduce-every-function-in-a-programming-primer)
+  before the course's chapters use it.
+- [End each visible chunk with a result](teaching-code.qmd#show-a-result-from-each-visible-chunk):
+  a figure, a table, or console output.
+- Hide a chunk that checks the page's own claims with `#| include: false`,
+  and show the analysis itself
+  (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).
+- [Fix the cause of a warning or message](teaching-code.qmd#show-output-without-warnings-or-messages),
+  instead of hiding it.
+  Hide a warning only when it is expected and understood.
+  Hide a message only when it cannot be avoided and tells the reader nothing.
+- [Set `code-fold` to `show`](teaching-code.qmd#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it) when the prose mentions the code,
+  and to `true` when it does not.
+- [Give a full command its own code block](teaching-code.qmd#put-a-full-command-in-a-code-block-not-in-inline-code),
+  so the reader can copy it with one click.
 
 ## Assessments
 
@@ -646,8 +738,13 @@ Follow its link for the reasons and the exceptions.
   Give a short check of understanding every 10 to 15 minutes of class.
 - [Fix the parts of a project that the rubric grades](teaching.qmd#limit-a-project-so-that-one-rubric-fits),
   and let students choose the question.
+- [Write a rubric as a checklist](teaching.qmd#write-grading-rubrics-as-checklists),
+  with one item, and its points, for each criterion that a grader can observe. <!-- check-term-links: allow: points here are grading points, not points in space -->
 - [Turn a rubric into a peer-review checklist](teaching.qmd#turn-a-rubric-into-a-peer-review-checklist)
   by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
+- [Hold an assessment that must be secure](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts)
+  in a setting that the instructor controls,
+  because a take-home problem cannot be secure.
 - [Pair every question with an objective](assessment.qmd#match-each-question-to-an-objective)
   and with practice that the course gave.
   Add a question for an objective that no assessment tests,
