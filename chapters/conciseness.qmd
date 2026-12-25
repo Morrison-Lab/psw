@@ -22,7 +22,11 @@ Eliminate redundancy and verbosity.
 When you can express an idea in fewer words without losing meaning,
 do so.
 
-# Common ways to improve conciseness
+# Cut what adds nothing
+
+A word, a sentence, or a disclaimer belongs in the text only when the reader would miss it.
+
+## Common ways to improve conciseness
 
 - Remove redundant phrases
   - "in order to" → "to"
@@ -48,7 +52,9 @@ but about removing words that do not contribute to meaning or clarity.
 Keep a clause or a technical [term](defining-terms.qmd#def-term) when removing it would lose meaning or precision,
 and never replace an honest [hedge](avoid-cliches.qmd#def-hedge) with false confidence.
 
-# Make every word tell
+{{< slidebreak >}}
+
+## Make every word tell
 
 Strunk's rule 13 states the principle:
 "Vigorous writing is concise.
@@ -80,231 +86,47 @@ In experiments on a science lesson,
 adding such *seductive details* reduced what students recalled of the main explanation
 and how well they applied it to new problems [@harp1998].
 
-# Write in the active voice
+{{< slidebreak >}}
 
-Use the [active voice](defining-terms.qmd#def-active-voice) unless you have a specific reason to use the passive.
-An active sentence names who did what, and it is usually shorter.
-A passive sentence can hide the actor, and the reader then has to guess who made the choice.
+## Avoid double negatives
 
-Choose the actor by who did the work:
+A double negative states a claim by denying its opposite,
+as in these phrases:
 
-- Use "I" for what the author did, such as a choice the author made or a step in the author's analysis.
-  With several authors, use "we".
-- Use "we" when the author and the reader work through an argument together, as in "we now compute the gradient".
+- "not uncommon"
+- "not unlikely"
+- "not inconsistent with"
 
-> ❌ The minimum was found exactly, and the model was chosen by eye.
+The reader has to cancel the two negatives to recover the claim,
+and the result is often vaguer than the writer intended.
+State the claim directly.
+If you mean something weaker than the direct claim,
+say what the weaker claim is.
+
+A single negative is fine.
+"We did not reject the null hypothesis" denies one thing,
+and it is the standard wording for a test result.
+
+::: {#exm-double-negative}
+
+# Stating a claim directly
+
+> ❌ The association was not inconsistent with a dose-response relationship.
 >
-> ✅ We found the minimum exactly, and we chose the model by eye.
-> (The author and reader work through the example together.)
+> ✅ The association was consistent with a dose-response relationship.
 >
-> ✅ I chose the model by eye, because the study had five points.
-> (A single author reports a choice.)
+> ✅ The data do not rule out a dose-response relationship, but they do not support one either.
 
-Passive voice is the right choice in a few cases:
-
-- The actor is unknown or does not matter, as in "The samples were contaminated."
-- The receiver of the action is the topic of the paragraph, and the sentence is easier to follow with it as the subject.
-- The actor would be a vague "someone" or "one", and no real person or group acts.
-
-When none of these applies, rewrite the sentence with an active verb.
-Also [rewrite hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs),
-as in "the decomposition of the matrix" → "decomposing the matrix". <!-- check-term-links: allow: example phrase, not a use of the term -->
-
-# Write about the ideas, not the document
-
-A sentence about which part of the document holds a definition adds no content.
-State the idea and link the [term](defining-terms.qmd#def-term), as [Talk about the ideas, not the notes](teaching.qmd#talk-about-the-ideas-not-the-notes) explains.
-The ✅ example below omits the link only because this guide has no page for the term.
-
-> ❌ The statistics notes define the training error as the average loss on the fitted data.
->
-> ✅ The training error is the average loss on the data used to fit the model.
-
-# Lead with the subject
-
-Start a sentence with its subject, not a dependent clause or a fronted phrase.
-A leading clause makes the reader hold a condition
-before knowing what it conditions.
-
-> ❌ When the sample size grows, the estimate becomes more precise.
->
-> ✅ The estimate becomes more precise as the sample size grows.
-
-A fronted phrase delays the subject in the same way.
-Move a phrase such as "in technical writing" or "in this study"
-after the noun it limits,
-unless it sets a scope that the whole paragraph depends on.
-
-> ❌ In technical writing, a common cause of garden-path sentences is a missing *that*.
->
-> ✅ A common cause of garden-path sentences in technical writing is a missing *that*.
-
-[]{#make-the-actor-the-subject-not-a-clause}
-Make the person or the object that acts the subject of the sentence,
-not a whole clause such as "whether the test passed" or "that the model overfits".
-A clause as the subject makes the reader hold it
-until the verb arrives to say what the clause is for.
-It also tends to drop the actor:
-the sentence reports that a question is open
-and does not say who could close it.
-Move the clause after the verb, and name the actor as the subject.
-
-> ❌ Whether the earlier findings are still open is not settled by this review.
->
-> ✅ This review does not check whether the earlier findings are still open.
->
-> ✅ The earlier findings on lines 12 and 40 are fixed.
-> The finding on line 75 is still open.
-
-The second ✅ pair answers the question instead of reporting that it is open.
-Prefer that form
-whenever the writer can settle the question,
-as the [Settle each question you raise](software-text.qmd#settle-each-question-you-raise) section explains.
-
-A clause that sets a condition and ends in a comma,
-as in "Whether or not the test passes, we merge on Friday",
-is not the subject.
-The first rule of this section covers that case.
-
-# Put the emphatic words at the end
-
-The end of a sentence is the position the reader remembers.
-Strunk states the rule as "Place the emphatic words of a sentence at the end"
-[@strunk1920elements, rule 18].
-Put the claim you want the reader to keep last,
-and put the qualifications, the citation and the filler before it.
-Gopen and Swan call the end of a sentence its *stress position* [@gopen1990].
-
-> ❌ The estimate becomes more precise as the sample size grows, in general.
->
-> ✅ In general, the estimate becomes more precise as the sample size grows.
-
-# Start a sentence from what the reader already knows
-
-Open each sentence with information that the reader already has,
-and end it with the new information.
-Readers connect a sentence to the text before it through its opening words.
-They understand a sentence faster
-when its known part clearly matches something already said [@haviland1974].
-Gopen and Swan call the start of a sentence its *topic position*,
-and they advise putting the old information there
-and the new information in the stress position [@gopen1990].
-A sentence that opens with a new idea
-makes the reader hold that idea
-until the words that connect it to the previous sentence arrive.
-
-> ❌ The lasso sets some coefficients exactly to zero.
-> Variable selection is the name for removing predictors from a model in this way.
->
-> ✅ The lasso sets some coefficients exactly to zero.
-> Setting a coefficient to zero removes its predictor from the model,
-> so the lasso also selects variables.
-
-In the ✅ version,
-the second sentence opens with the idea that the first sentence ended on,
-and ends with the new idea, variable selection.
-The subject of a sentence usually carries the known information,
-so this rule and [Lead with the subject](#lead-with-the-subject) work together.
-The new information is usually also the part to emphasize,
-so [Put the emphatic words at the end](#put-the-emphatic-words-at-the-end) applies too.
-
-[]{#connect-each-sentence-to-the-one-before}
-A sentence that shares no known information with the text before it
-is a *non sequitur* ("it does not follow"):
-the reader cannot tell why it is there,
-and reads it as a change of subject or as a stray remark.
-Either connect it,
-by opening with the idea it follows from,
-or move it to the passage it belongs to.
-
-> ❌ Please say whether you used an AI tool, and name it, on each homework.
-> Naming the tool is a request, not a graded rule.
-> I have used AI tools to help prepare some of the course materials.
->
-> ✅ Please say whether you used an AI tool, and name it, on each homework.
-> Naming the tool is a request, not a graded rule.
-> I disclose my own use too:
-> I have used AI tools to help prepare some of the course materials.
-
-In the ❌ version,
-the third sentence turns from the student to the instructor with no link,
-so it reads as an aside.
-The ✅ version opens with the idea it shares with the request before it, disclosure.
-
-# Express coordinate ideas in parallel form
-
-Items that play the same role in a sentence or a list
-take the same grammatical form.
-Strunk calls this parallel construction,
-and states the rule as "Express co-ordinate ideas in similar form"
-[@strunk1920elements, rule 15].
-[Put lists in bullet points](#put-lists-in-bullet-points)
-applies the rule to the items of a list.
-The rule also holds inside one sentence,
-where a series joins verbs, noun phrases or adjectives
-and each item should be the same kind of phrase.
-
-> ❌ The model is fast, accurate and has been validated.
->
-> ✅ The model is fast, accurate and validated.
-
-# Limit complex sentence structures
-
-A sentence with several nested dependent clauses
-forces the reader to hold each unfinished clause in mind
-until the sentence finally resolves.
-Compound sentences joined by coordinating conjunctions
-(*and*, *but*, *or*) are usually fine,
-and an occasional dependent clause is fine too;
-the problem is piling several of them into a single sentence.
-
-When a sentence becomes hard to follow,
-split it into shorter sentences,
-each carrying one main idea.
-
-::: {#exm-nested-clauses}
-
-# Splitting an over-nested sentence
-
-> ❌ Because the assay, which we had validated the previous year using samples that were collected before the outbreak began, produced results that, although noisy, were consistent with prior reports, we proceeded with the analysis.
->
-> ✅ We had validated the assay the previous year, using samples collected before the outbreak began. Its results were noisy but consistent with prior reports, so we proceeded with the analysis.
-
-The revised version breaks one deeply nested sentence into two
-and restores the natural chronological order
-(validation, then results, then decision),
-so the reader can absorb each idea before moving on.
+Writers usually choose "not inconsistent with" to [hedge](avoid-cliches.qmd#def-hedge) "consistent with".
+The first rewrite drops the hedge;
+the second says what the hedge was for.
+Choose the one you mean.
 
 :::
 
-# Do not interrupt a clause with an aside
+{{< slidebreak >}}
 
-Do not put an aside between parts of a clause that belong together,
-whether the aside sits in parentheses or between commas.
-The reader has to hold the unfinished clause open until the aside ends.
-The parts that belong together include:
-
-- a subject and its verb;
-- a verb and its object;
-- two clauses joined by *and* or *so*.
-
-Give the aside a sentence of its own,
-or move it after the clause it explains.
-
-> ❌ The estimator, which assumes the errors are independent, is biased for these data.
->
-> ✅ The estimator is biased for these data, because it assumes the errors are independent.
-
-A long aside widens the gap further.
-
-> ❌ The model has no minimizer (its second derivative is negative, so it decreases without limit as the step grows) and the theorem does not apply.
->
-> ✅ The theorem does not apply, because it requires a positive second derivative.
-> Instead, the model decreases without limit as the step grows, so it has no minimizer.
-
-A short aside that only points to a source, such as "(Figure 2)", can stay where it is.
-
-# Do not rule out readings no reader would make
+## Do not rule out readings no reader would make
 
 A definition says what a [term](defining-terms.qmd#def-term) means.
 It does not need to list the things the term does not mean,
@@ -370,43 +192,319 @@ and leave out what they do.
 A methods section for statisticians does not need to define a p-value;
 a report for clinicians might.
 
-# Avoid double negatives
+{{< slidebreak >}}
 
-A double negative states a claim by denying its opposite,
-as in these phrases:
+## Do not overexplain
 
-- "not uncommon"
-- "not unlikely"
-- "not inconsistent with"
+Say what the reader needs, and stop.
+Cut a qualifier, a restatement or a reason that the words before it already imply.
 
-The reader has to cancel the two negatives to recover the claim,
-and the result is often vaguer than the writer intended.
-State the claim directly.
-If you mean something weaker than the direct claim,
-say what the weaker claim is.
+::: {#exm-overexplain}
 
-A single negative is fine.
-"We did not reject the null hypothesis" denies one thing,
-and it is the standard wording for a test result.
+# Cutting a clause the term already implies
 
-::: {#exm-double-negative}
-
-# Stating a claim directly
-
-> ❌ The association was not inconsistent with a dose-response relationship.
+> ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
 >
-> ✅ The association was consistent with a dose-response relationship.
->
-> ✅ The data do not rule out a dose-response relationship, but they do not support one either.
+> ✅ Estimated mean: the estimated value of the mean.
 
-Writers usually choose "not inconsistent with" to [hedge](avoid-cliches.qmd#def-hedge) "consistent with".
-The first rewrite drops the hedge;
-the second says what the hedge was for.
-Choose the one you mean.
+The first version adds a clause that "the mean" already covers.
+The second is complete.
 
 :::
 
-# Write about the subject, not about the text
+A sentence that announces what a page covers is overexplaining too,
+when the page's title, headings, and first content already show it
+(Ezra, 2026-11-24).
+
+::: {#exm-overexplain-page-scope}
+
+# Cutting a sentence that announces a page's scope
+
+> ❌ This page treats one input;
+> the additive models page treats several.
+> The examples on this page fit the wages of workers against their ages.
+>
+> ✅ *(Cut.)*
+
+The ❌ lines come from a splines page whose list of methods, in the paragraph before them,
+already says that additive models handle several inputs,
+and whose next block is the wage dataset.
+
+:::
+
+{{< slidebreak >}}
+
+## Let a self-describing link stand alone
+
+A URL often shows the name of what it points to and where that thing lives.
+When it does,
+do not also spell out that name or host around the link.
+The reader would read the same facts twice.
+
+::: {#exm-self-describing-link}
+
+# Dropping prose that repeats a URL
+
+> ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub
+> (<https://github.com/Morrison-Lab/sds>).
+>
+> ✅ For an example, see <https://github.com/Morrison-Lab/sds>.
+
+The URL already says that the site is on GitHub
+and that the repository is `Morrison-Lab/sds`.
+
+:::
+
+Keep a descriptive label when the URL does not show what it points to,
+such as a DOI or a shortened link.
+
+# Build sentences that read in one pass
+
+The order and the shape of a sentence decide how much the reader has to hold in mind.
+
+## Write in the active voice
+
+Use the [active voice](defining-terms.qmd#def-active-voice) unless you have a specific reason to use the passive.
+An active sentence names who did what, and it is usually shorter.
+A passive sentence can hide the actor, and the reader then has to guess who made the choice.
+
+Choose the actor by who did the work:
+
+- Use "I" for what the author did, such as a choice the author made or a step in the author's analysis.
+  With several authors, use "we".
+- Use "we" when the author and the reader work through an argument together, as in "we now compute the gradient".
+
+> ❌ The minimum was found exactly, and the model was chosen by eye.
+>
+> ✅ We found the minimum exactly, and we chose the model by eye.
+> (The author and reader work through the example together.)
+>
+> ✅ I chose the model by eye, because the study had five points.
+> (A single author reports a choice.)
+
+Passive voice is the right choice in a few cases:
+
+- The actor is unknown or does not matter, as in "The samples were contaminated."
+- The receiver of the action is the topic of the paragraph, and the sentence is easier to follow with it as the subject.
+- The actor would be a vague "someone" or "one", and no real person or group acts.
+
+When none of these applies, rewrite the sentence with an active verb.
+Also [rewrite hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs),
+as in "the decomposition of the matrix" → "decomposing the matrix". <!-- check-term-links: allow: example phrase, not a use of the term -->
+
+{{< slidebreak >}}
+
+## Lead with the subject
+
+Start a sentence with its subject, not a dependent clause or a fronted phrase.
+A leading clause makes the reader hold a condition
+before knowing what it conditions.
+
+> ❌ When the sample size grows, the estimate becomes more precise.
+>
+> ✅ The estimate becomes more precise as the sample size grows.
+
+A fronted phrase delays the subject in the same way.
+Move a phrase such as "in technical writing" or "in this study"
+after the noun it limits,
+unless it sets a scope that the whole paragraph depends on.
+
+> ❌ In technical writing, a common cause of garden-path sentences is a missing *that*.
+>
+> ✅ A common cause of garden-path sentences in technical writing is a missing *that*.
+
+[]{#make-the-actor-the-subject-not-a-clause}
+Make the person or the object that acts the subject of the sentence,
+not a whole clause such as "whether the test passed" or "that the model overfits".
+A clause as the subject makes the reader hold it
+until the verb arrives to say what the clause is for.
+It also tends to drop the actor:
+the sentence reports that a question is open
+and does not say who could close it.
+Move the clause after the verb, and name the actor as the subject.
+
+> ❌ Whether the earlier findings are still open is not settled by this review.
+>
+> ✅ This review does not check whether the earlier findings are still open.
+>
+> ✅ The earlier findings on lines 12 and 40 are fixed.
+> The finding on line 75 is still open.
+
+The second ✅ pair answers the question instead of reporting that it is open.
+Prefer that form
+whenever the writer can settle the question,
+as the [Settle each question you raise](software-text.qmd#settle-each-question-you-raise) section explains.
+
+A clause that sets a condition and ends in a comma,
+as in "Whether or not the test passes, we merge on Friday",
+is not the subject.
+The first rule of this section covers that case.
+
+{{< slidebreak >}}
+
+## Put the emphatic words at the end
+
+The end of a sentence is the position the reader remembers.
+Strunk states the rule as "Place the emphatic words of a sentence at the end"
+[@strunk1920elements, rule 18].
+Put the claim you want the reader to keep last,
+and put the qualifications, the citation and the filler before it.
+Gopen and Swan call the end of a sentence its *stress position* [@gopen1990].
+
+> ❌ The estimate becomes more precise as the sample size grows, in general.
+>
+> ✅ In general, the estimate becomes more precise as the sample size grows.
+
+{{< slidebreak >}}
+
+## Start a sentence from what the reader already knows
+
+Open each sentence with information that the reader already has,
+and end it with the new information.
+Readers connect a sentence to the text before it through its opening words.
+They understand a sentence faster
+when its known part clearly matches something already said [@haviland1974].
+Gopen and Swan call the start of a sentence its *topic position*,
+and they advise putting the old information there
+and the new information in the stress position [@gopen1990].
+A sentence that opens with a new idea
+makes the reader hold that idea
+until the words that connect it to the previous sentence arrive.
+
+> ❌ The lasso sets some coefficients exactly to zero.
+> Variable selection is the name for removing predictors from a model in this way.
+>
+> ✅ The lasso sets some coefficients exactly to zero.
+> Setting a coefficient to zero removes its predictor from the model,
+> so the lasso also selects variables.
+
+In the ✅ version,
+the second sentence opens with the idea that the first sentence ended on,
+and ends with the new idea, variable selection.
+The subject of a sentence usually carries the known information,
+so this rule and [Lead with the subject](#lead-with-the-subject) work together.
+The new information is usually also the part to emphasize,
+so [Put the emphatic words at the end](#put-the-emphatic-words-at-the-end) applies too.
+
+[]{#connect-each-sentence-to-the-one-before}
+A sentence that shares no known information with the text before it
+is a *non sequitur* ("it does not follow"):
+the reader cannot tell why it is there,
+and reads it as a change of subject or as a stray remark.
+Either connect it,
+by opening with the idea it follows from,
+or move it to the passage it belongs to.
+
+> ❌ Please say whether you used an AI tool, and name it, on each homework.
+> Naming the tool is a request, not a graded rule.
+> I have used AI tools to help prepare some of the course materials.
+>
+> ✅ Please say whether you used an AI tool, and name it, on each homework.
+> Naming the tool is a request, not a graded rule.
+> I disclose my own use too:
+> I have used AI tools to help prepare some of the course materials.
+
+In the ❌ version,
+the third sentence turns from the student to the instructor with no link,
+so it reads as an aside.
+The ✅ version opens with the idea it shares with the request before it, disclosure.
+
+{{< slidebreak >}}
+
+## Express coordinate ideas in parallel form
+
+Items that play the same role in a sentence or a list
+take the same grammatical form.
+Strunk calls this parallel construction,
+and states the rule as "Express co-ordinate ideas in similar form"
+[@strunk1920elements, rule 15].
+[Put lists in bullet points](#put-lists-in-bullet-points)
+applies the rule to the items of a list.
+The rule also holds inside one sentence,
+where a series joins verbs, noun phrases or adjectives
+and each item should be the same kind of phrase.
+
+> ❌ The model is fast, accurate and has been validated.
+>
+> ✅ The model is fast, accurate and validated.
+
+{{< slidebreak >}}
+
+## Limit complex sentence structures
+
+A sentence with several nested dependent clauses
+forces the reader to hold each unfinished clause in mind
+until the sentence finally resolves.
+Compound sentences joined by coordinating conjunctions
+(*and*, *but*, *or*) are usually fine,
+and an occasional dependent clause is fine too;
+the problem is piling several of them into a single sentence.
+
+When a sentence becomes hard to follow,
+split it into shorter sentences,
+each carrying one main idea.
+
+::: {#exm-nested-clauses}
+
+# Splitting an over-nested sentence
+
+> ❌ Because the assay, which we had validated the previous year using samples that were collected before the outbreak began, produced results that, although noisy, were consistent with prior reports, we proceeded with the analysis.
+>
+> ✅ We had validated the assay the previous year, using samples collected before the outbreak began. Its results were noisy but consistent with prior reports, so we proceeded with the analysis.
+
+The revised version breaks one deeply nested sentence into two
+and restores the natural chronological order
+(validation, then results, then decision),
+so the reader can absorb each idea before moving on.
+
+:::
+
+{{< slidebreak >}}
+
+## Do not interrupt a clause with an aside
+
+Do not put an aside between parts of a clause that belong together,
+whether the aside sits in parentheses or between commas.
+The reader has to hold the unfinished clause open until the aside ends.
+The parts that belong together include:
+
+- a subject and its verb;
+- a verb and its object;
+- two clauses joined by *and* or *so*.
+
+Give the aside a sentence of its own,
+or move it after the clause it explains.
+
+> ❌ The estimator, which assumes the errors are independent, is biased for these data.
+>
+> ✅ The estimator is biased for these data, because it assumes the errors are independent.
+
+A long aside widens the gap further.
+
+> ❌ The model has no minimizer (its second derivative is negative, so it decreases without limit as the step grows) and the theorem does not apply.
+>
+> ✅ The theorem does not apply, because it requires a positive second derivative.
+> Instead, the model decreases without limit as the step grows, so it has no minimizer.
+
+A short aside that only points to a source, such as "(Figure 2)", can stay where it is.
+
+# Keep the subject in view
+
+The reader came for the subject, and each mention of the document or its writer competes with it.
+
+## Write about the ideas, not the document
+
+A sentence about which part of the document holds a definition adds no content.
+State the idea and link the [term](defining-terms.qmd#def-term), as [Talk about the ideas, not the notes](teaching.qmd#talk-about-the-ideas-not-the-notes) explains.
+The ✅ example below omits the link only because this guide has no page for the term.
+
+> ❌ The statistics notes define the training error as the average loss on the fitted data.
+>
+> ✅ The training error is the average loss on the data used to fit the model.
+
+{{< slidebreak >}}
+
+## Write about the subject, not about the text
 
 Some sentences describe the document instead of its subject.
 They do one of these things:
@@ -520,31 +618,9 @@ and links the target from the phrase that names it.
 
 :::
 
-# Let a self-describing link stand alone
+{{< slidebreak >}}
 
-A URL often shows the name of what it points to and where that thing lives.
-When it does,
-do not also spell out that name or host around the link.
-The reader would read the same facts twice.
-
-::: {#exm-self-describing-link}
-
-# Dropping prose that repeats a URL
-
-> ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub
-> (<https://github.com/Morrison-Lab/sds>).
->
-> ✅ For an example, see <https://github.com/Morrison-Lab/sds>.
-
-The URL already says that the site is on GitHub
-and that the repository is `Morrison-Lab/sds`.
-
-:::
-
-Keep a descriptive label when the URL does not show what it points to,
-such as a DOI or a shortened link.
-
-# Keep the writer out of the way
+## Keep the writer out of the way
 
 Mention yourself only where a sentence needs an actor,
 such as a request, an offer, or a decision you made.
@@ -570,49 +646,17 @@ keeps "me" because the request is about the writer's runner.
 
 :::
 
-# Do not overexplain
+# Choose the plainest form
 
-Say what the reader needs, and stop.
-Cut a qualifier, a restatement or a reason that the words before it already imply.
+The plainest form that carries the full meaning asks the least of the reader.
 
-::: {#exm-overexplain}
-
-# Cutting a clause the term already implies
-
-> ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
->
-> ✅ Estimated mean: the estimated value of the mean.
-
-The first version adds a clause that "the mean" already covers.
-The second is complete.
-
-:::
-
-A sentence that announces what a page covers is overexplaining too,
-when the page's title, headings, and first content already show it
-(Ezra, 2026-11-24).
-
-::: {#exm-overexplain-page-scope}
-
-# Cutting a sentence that announces a page's scope
-
-> ❌ This page treats one input;
-> the additive models page treats several.
-> The examples on this page fit the wages of workers against their ages.
->
-> ✅ *(Cut.)*
-
-The ❌ lines come from a splines page whose list of methods, in the paragraph before them,
-already says that additive models handle several inputs,
-and whose next block is the wage dataset.
-
-:::
-
-# Put lists in bullet points
+## Put lists in bullet points
 
 {{< include conciseness/bullet-lists.qmd >}}
 
-# Write to communicate, not to impress
+{{< slidebreak >}}
+
+## Write to communicate, not to impress
 
 Many rules in this chapter serve one aim:
 the reader should reach your meaning without extra work.
@@ -656,7 +700,9 @@ and its findings are ones it obtained.
 
 :::
 
-# Examples of concise writing
+{{< slidebreak >}}
+
+## Examples of concise writing
 
 Many effective writers throughout history have exemplified the principle of conciseness.
 
