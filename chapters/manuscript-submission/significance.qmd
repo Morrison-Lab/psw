@@ -21,7 +21,8 @@ and 138 among 11,034 given placebo [@steering1989final].
 > ❌ Aspirin did not increase the risk of ulcer (*P* = .08).
 >
 > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo
-> (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08).
+> (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%;
+> relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08).
 > The interval runs from a 2% lower risk to a 53% higher risk.
 
 The ❌ version reads a *P* value above .05 as proof of no effect,
