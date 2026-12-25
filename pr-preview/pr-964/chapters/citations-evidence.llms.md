@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 19:29:27 (PST)
+Last modified: 2026-12-24 22:13:08 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -19,6 +19,47 @@ Scientific writing aims to convey truthful, verifiable information. Unsupported 
 - **Learning pathway**: Citations provide readers a roadmap to learn more about a topic
 
 When you make a claim, you are asking readers to accept it as true. They deserve to know why they should trust that claim.
+
+**Claim only what the argument needs.** Each step of a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) uses earlier claims to support a new one. A claim that says more than the step uses causes one of two problems:
+
+- If the extra part is false, a reader who notices the error has a reason to reject the whole argument, even when a weaker claim would have supported the same step.
+- If the extra part is true, the reader still has to check that part, and then has to look for a step that uses it.
+
+Words that often add an unused claim include “only”, “always”, “all”, “no”, and “exactly”. To test such a word:
+
+1.  Find the step that uses the claim.
+2.  Delete the word, or replace it with a weaker one.
+3.  Read the step again. If the step still follows, keep the weaker claim.
+
+Keep the stronger claim if a later step uses it. If the stronger claim is a finding that you want to report, state the finding separately, with its own support.
+
+This rule is about the claims that a step uses, not about the statement that you set out to prove. For that statement, the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section gives the opposite advice: state a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) at the generality it holds, no narrower than its argument needs.
+
+> **NOTE:**
+>
+> **Example 1 (Removing a true claim that the proof does not use)**  
+>
+> An author wants to show that a [stationary point](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-stationary-point) need not be a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer). The author’s example is the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f(x) = x^3$ at $x = 0$:
+>
+> > ❌ The derivative $3x^2$ equals zero only at $x = 0$, so $0$ is a stationary point. The value $f(-1) = -1$ is less than $f(0) = 0$, so $0$ is not a global minimizer.
+> >
+> > ✅ The derivative $3x^2$ equals zero at $x = 0$, so $0$ is a stationary point. The value $f(-1) = -1$ is less than $f(0) = 0$, so $0$ is not a global minimizer.
+>
+> The claim with “only” is true. The word adds that the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) is not zero at any other point, and neither sentence of the [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) uses that fact. The word would belong in a proof that the function has no other stationary point.
+
+> **NOTE:**
+>
+> **Example 2 (Removing a false claim that the explanation does not need)**  
+>
+> Suppose that a clinic surveys all of its patients. Its records show that 40% of the patients with diabetes answered, and 60% of the other patients answered. The author explains why the survey gives too low a [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion) of patients with diabetes:
+>
+> > ❌ No patient with diabetes answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.
+> >
+> > ✅ A smaller share of the patients with diabetes than of the other patients answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.
+>
+> Both versions reach the same true [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The ❌ version supports that conclusion with a false claim, because 40% of the patients with diabetes did answer. The conclusion needs only one fact: the share who answered was smaller among the patients with diabetes than among the other patients. The ✅ version claims only that fact.
+
+Later on this page, the [What makes a citation relevant](#what-makes-a-citation-relevant) section limits a claim by its source instead of by its use: claim no more than the cited source shows.
 
 # 2 What constitutes adequate support
 
@@ -63,7 +104,7 @@ The same holds for every mathematical or statistical claim that the page does no
 
 > **NOTE:**
 >
-> **Example 1 (Backing the offsetting-weights claim with an example)**  
+> **Example 3 (Backing the offsetting-weights claim with an example)**  
 >
 > > ❌ Source: `Correlated features, for example, can take large but offsetting weights.`
 > >
@@ -73,7 +114,7 @@ The same holds for every mathematical or statistical claim that the page does no
 
 > **NOTE:**
 >
-> **Example 2 (Linking a stated result to its proof on a prerequisite site)**  
+> **Example 4 (Linking a stated result to its proof on a prerequisite site)**  
 >
 > > ❌ Source: `Newton's method needs no step size, and it reaches the minimizer of a quadratic cost in one step.`
 > >
@@ -99,7 +140,7 @@ Four [fallacies](#def-fallacy) turn up often enough in technical prose to check 
 
 > **NOTE:**
 >
-> **Example 3 (Two senses of “precision”)**  
+> **Example 5 (Two senses of “precision”)**  
 >
 > A [classifier](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification) flags the men who are likely to have heart disease.
 >
@@ -119,7 +160,7 @@ To test an argument for [equivocation](#def-equivocation), replace each use of a
 
 > **NOTE:**
 >
-> **Example 4 (Explaining a large prediction error)**  
+> **Example 6 (Explaining a large prediction error)**  
 >
 > A line predicts a car’s fuel economy from its number of cylinders.
 >
@@ -139,7 +180,7 @@ Before you write “either … or”, ask whether both options could hold at onc
 
 > **NOTE:**
 >
-> **Example 5 (Assuming the claim in a proof by induction)**  
+> **Example 7 (Assuming the claim in a proof by induction)**  
 >
 > > ❌ To prove that $2 + 5 + \dots + (3n - 1) = n(3n + 1)/2$ for every positive integer $n$, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.
 > >
@@ -187,7 +228,7 @@ The same comparison applies when you summarize someone else’s work: [claim no 
 
 > **NOTE:**
 >
-> **Example 6 (Summarizing a finding about trial reports)**  
+> **Example 8 (Summarizing a finding about trial reports)**  
 >
 > A review article contains this passage:
 >
@@ -229,7 +270,7 @@ If you cannot give a reason for a choice, remove the choice.
 
 > **NOTE:**
 >
-> **Example 7 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
+> **Example 9 (Removing an unexplained binning choice)** The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression) in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:
 >
 > > ❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59.
 >
@@ -264,7 +305,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 
 > **NOTE:**
 >
-> **Example 8 (Replacing an appeal to familiarity)**  
+> **Example 10 (Replacing an appeal to familiarity)**  
 >
 > > ❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.
 > >
@@ -377,7 +418,7 @@ Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term
 
 > **NOTE:**
 >
-> **Example 9 (Paraphrasing a sentence about plagiarism)**  
+> **Example 11 (Paraphrasing a sentence about plagiarism)**  
 >
 > Suppose that two writers need the claim in this quotation:
 >
@@ -405,7 +446,7 @@ When you cannot trace a passage, do one of these:
 
 > **NOTE:**
 >
-> **Example 10 (Replacing a claim that nobody can trace)**  
+> **Example 12 (Replacing a claim that nobody can trace)**  
 >
 > A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
 >
@@ -438,7 +479,7 @@ A service can store the documents that it receives and share them with others ([
 
 > **NOTE:**
 >
-> **Example 11 (Reading a similarity report)**  
+> **Example 13 (Reading a similarity report)**  
 >
 > An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
 >
@@ -469,7 +510,7 @@ The last step lets your coauthors look for other text with the same origin. If y
 
 > **NOTE:**
 >
-> **Example 12 (Reporting a copied passage to coauthors)**  
+> **Example 14 (Reporting a copied passage to coauthors)**  
 >
 > One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
 >
@@ -498,7 +539,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 13 (Linking a reference back to earlier content)**  
+> **Example 15 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -512,7 +553,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 14 (Correcting a claim about a model that no page fits)**  
+> **Example 16 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -530,7 +571,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 15 (Adding links a reader would use)**  
+> **Example 17 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -540,7 +581,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 16 (Linking a prerequisite course)**  
+> **Example 18 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -552,7 +593,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 17 (Linking the name of a set of notes)**  
+> **Example 19 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -568,7 +609,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 18 (Ordering a Further reading list on additive models)**  
+> **Example 20 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -585,7 +626,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 19 (Linking a term that no notes site covers)**  
+> **Example 21 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -606,7 +647,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 20 (Citing a definition’s Wikipedia article)**  
+> **Example 22 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -622,7 +663,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 21 (Linking a named theorem to its Wikipedia article)**  
+> **Example 23 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -632,7 +673,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 22 (Linking the claim instead of pointing to it)**  
+> **Example 24 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -644,7 +685,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 23 (Crediting one section of another course’s syllabus)**  
+> **Example 25 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -662,7 +703,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 24 (Citing the figure that a layout follows)**  
+> **Example 26 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -676,7 +717,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 25 (Placing a citation after a definition)**  
+> **Example 27 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -692,7 +733,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 26 (Citing one source once in a definition)**  
+> **Example 28 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -706,7 +747,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 27 (Crediting the source of a definition)**  
+> **Example 29 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -764,7 +805,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 27](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 29](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -790,7 +831,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 28 (Crediting Chebyshev’s inequality)**  
+> **Example 30 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -892,7 +933,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 29 (Naming the author who uses a word)**  
+> **Example 31 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -917,7 +958,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 30 (Dating a claim about a package)**  
+> **Example 32 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
