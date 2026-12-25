@@ -175,13 +175,13 @@ Give enough detail that another analyst could reproduce the analysis:
   in numerical order, at its first relevant mention.
 - Report the [missing data](#missing-data), and whether they change the answer.
 
-## Missing data {#missing-data}
-
-{{< include manuscript-submission/missing-data.qmd >}}
-
 ### Report a regression model for its purpose {#regression-models}
 
 {{< include manuscript-submission/regression-models.qmd >}}
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 ## Discussion
 
