@@ -55,7 +55,7 @@ Put it right before the word or phrase that it limits [@strunk1920elements, rule
 
 ## Placing "only" before what it limits
 
-> ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
+> ❌ The lasso only sets some [coefficients](@lds:def-parameter) to zero.
 >
 > ✅ The lasso sets only some coefficients to zero.
 
