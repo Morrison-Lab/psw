@@ -2,7 +2,8 @@ An association between an exposure and an outcome says
 that the outcome differs between exposed and unexposed people.
 A [causal effect](@rme:def-ate) says
 how the outcome would change if the same people were exposed or not.
-If the study asks about a causal effect, say so,
+If the study asks about a causal effect,
+say so,
 even when the study did not randomize anyone:
 
 - **Title and Introduction.**
@@ -22,7 +23,8 @@ even when the study did not randomize anyone:
 @hernan2018cword recommends causal words in the same sections,
 except that the Results should never say "causal effect". <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result -->
 
-If the question is only descriptive or predictive, say that instead,
+If the question is only descriptive or predictive,
+say that instead,
 and do not end with advice to change the exposure.
 Such advice assumes that the exposure causes the outcome.
 
@@ -67,10 +69,15 @@ but it never states a causal aim or an assumption that a reader could question.
 Published advice about these words disagrees:
 
 - **Keep causal words for experiments.**
-  A manuscript editor's [post for JAMA Network authors](https://amastyleinsider.com/tag/clinical-trial-registration)
-  allows cause-and-effect wording in reports of randomized trials and controlled laboratory experiments.
-  For observational studies, it says to replace all such wording,
+  In 2017, a manuscript editor at the JAMA Network [told authors](https://amastyleinsider.com/2017/09/19/use-cause-effect-language-jama-network-journals/)
+  to replace all cause-and-effect wording in observational studies,
   for example with "association".
+  The reporting requirements that JAMA sent to [Gelman and coauthors in 2026](https://statmodeling.stat.columbia.edu/2026/10/12/jama-rules-of-engagement/)
+  still kept causal language for randomized trials.
+- **Judge the design and its assumptions.**
+  A JAMA editor's note from the same year says
+  that a difference-in-differences study can support a causal conclusion <!-- check-term-links: allow: the finding of a study, not the conclusion of a logical argument -->
+  when its main assumption holds [@dahabreh2026causal].
 - **State the causal aim.**
   @hernan2018cword argues that avoiding the word "causal" makes the question of a study ambiguous.
 
@@ -85,7 +92,9 @@ None of the articles reported a randomized trial.
 
 This guide sides with stating the aim,
 because a reader can question an assumption only after the paper states it.
-The journal's instructions still come first.
+The journal's instructions still come first,
+and they can change,
+so read the current ones.
 If the journal reserves "effect" for trials,
 ask the question in other words,
 such as "Do pupils learn less language in a multi-grade class than they would in a single-grade class?",
