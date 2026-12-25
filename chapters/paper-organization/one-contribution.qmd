@@ -1,9 +1,11 @@
 Choose the one contribution that a reader should remember,
-and state it in the title.
-Papers that present several contributions at once tend to be less convincing about each of them [@mensh2017ten, rule 1].
+and state it in the title [@mensh2017ten, rule 1].
+Each further contribution takes space and attention from the first,
+so readers are less likely to be convinced by any of them.
 To test a draft, ask a reader to give its contribution in one sentence.
 
-Before you draft, write an outline with one sentence for each paragraph that you plan [@mensh2017ten, rule 9].
+Before you draft, write an outline
+with one sentence for each paragraph that you plan [@mensh2017ten, rule 9].
 The sentence says what the paragraph will tell the reader, not only its topic.
 Then read the sentences in order:
 
@@ -23,9 +25,10 @@ Then read the sentences in order:
 
 R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html)
 give the length of the cells that grow teeth in 60 guinea pigs.
-Each animal received vitamin C at one of three doses,
-as orange juice or as ascorbic acid,
-with 10 animals in each of the six groups.
+Each animal received vitamin C at one of three doses (0.5, 1, or 2 mg per day),
+from one of two sources: orange juice or ascorbic acid, which is vitamin C itself.
+There were 10 animals in each of the six groups.
+The help page does not name the unit of length.
 
 > ❌ Title: "Vitamin C and tooth growth in guinea pigs"
 >
@@ -33,7 +36,7 @@ with 10 animals in each of the six groups.
 > 2. Effect of dose
 > 3. Orange juice and ascorbic acid
 >
-> ✅ Title: "Orange juice lengthened tooth-growth cells more than ascorbic acid did, except at the highest dose"
+> ✅ Title: "At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid"
 >
 > 1. The mean cell length was greater at each higher dose, whichever source the animals received.
 > 2. At 0.5 and 1 mg per day, the mean was 5 to 6 units greater with orange juice than with ascorbic acid.
@@ -41,6 +44,8 @@ with 10 animals in each of the six groups.
 
 The ❌ outline lists topics,
 so it does not show what the paper contributes.
-The ✅ outline states the findings in an order that builds up to the title.
+The ✅ outline states findings, and each one supports the title.
+Sentence 1 shows that the mean cell length varied with the dose,
+which is why sentences 2 and 3 compare the two sources one dose at a time.
 
 :::

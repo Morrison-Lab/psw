@@ -130,7 +130,7 @@ End with a sentence that states the aim.
 Do not preview the results.
 The abstract has already given them.
 Advice differs on this point:
-@mensh2017ten [rule 6] end the introduction with a compact summary of the findings.
+@mensh2017ten [rule 6] advise ending the introduction with a compact summary of the findings.
 If recent articles in your journal do the same, follow the journal.
 
 ## Methods
