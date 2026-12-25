@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the examples are paired text rules about where a block goes, which no figure shows -->
+
 What a block is about also decides whether the block gets a box at all.
 Put every block that has a type in a div or callout of that type,
 and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks
@@ -124,7 +126,8 @@ The second sentence defines a [term](defining-terms.qmd#def-term) that later blo
 so it moves to a `#def-` div.
 The excerpt shows only the choice of box:
 in full notes, an exercise comes before the definition and an example follows it,
-as the [Build the lecture from exercises and solutions](#build-the-lecture-from-exercises-and-solutions) section requires.
+as the rules to [ask before defining](exercises.qmd#ask-before-defining)
+and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure), later in this chapter, require. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd -->
 
 :::
 
