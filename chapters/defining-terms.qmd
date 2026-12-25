@@ -1179,6 +1179,42 @@ Follow these principles when introducing new [term](#def-term)s:
   and the population it is used on;
   $\text{TP} / (\text{TP} + \text{FP})$ is one test set's estimate of it.
 
+  []{#name-the-estimand-in-the-estimator}
+  With the estimand defined first,
+  name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition.
+  Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
+  A closing note on the hat tells the reader at length what a few words of the first sentence can say.
+  This answers Ezra's review question "over explaining?" on such a note in lds (2026-12-24).
+  Where the estimand is still defined later in the document, move its definition first.
+
+  > ❌ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
+  > The hat marks it as an [estimate](@sds:def-estimate):
+  > the quantity it estimates is the [probability](@pds:def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
+  >
+  > ✅ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$,
+  > is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
+
+  <!-- The examples write the accuracy as a literal, as the lds definition does, because latex-macros has no accuracy macro yet (Morrison-Lab/macros#583). -->
+
+  Three places still explain the hat:
+
+  - a page that introduces the hat convention for estimates;
+  - an exercise that asks what the hat means;
+  - a note on a clash between the hat and another use of the same mark.
+
+  Writers and reviewers apply the rule in these steps:
+
+  - **Writer**: before pushing the definition of an estimator or an estimate,
+    read its first sentence.
+    If that sentence does not name the estimand with a link to its definition,
+    rewrite it.
+    Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example,
+    unless it is one of the three places above.
+  - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits,
+    report a first sentence that does not name the estimand with a link.
+    Also report a sentence in the definition, or in a remark right after it, that explains the hat,
+    unless that sentence is in one of the three places above.
+
 - **Name the target of every estimator and predictor:**
   Every estimator has one target estimand, and the definition says which.
   A prediction is not an estimator of a mean.
