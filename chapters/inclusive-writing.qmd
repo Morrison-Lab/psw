@@ -50,7 +50,13 @@ Several rules extend sections in other chapters,
 and they link to those sections
 instead of repeating them.
 
-# Use literal language
+# Choose words that every reader can understand
+
+A reader should not have to look up, decode, or guess the meaning of a word.
+
+{{< slidebreak >}}
+
+## Use literal language
 
 Say exactly what you mean.
 Do not use idioms, clichés, slang, jokes or sarcasm.
@@ -158,7 +164,9 @@ so [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metap
 applies to them too,
 and gives more examples.
 
-# Use common words, and define technical ones
+{{< slidebreak >}}
+
+## Use common words, and define technical ones
 
 Use the most common word that is still correct.
 The W3C guidance says to
@@ -181,7 +189,9 @@ Some technical [term](defining-terms.qmd#def-term)s are necessary.
 explains when to keep a technical term
 and how to define it.
 
-# Say when a common word has a technical meaning
+{{< slidebreak >}}
+
+## Say when a common word has a technical meaning
 
 Many statistical [term](defining-terms.qmd#def-term)s are everyday words
 with a different technical meaning.
@@ -219,7 +229,9 @@ if you're referring to the same group"
 > ✅ We split the data into a training set and a test set.
 > We then compute the error on the test set.
 
-# Spell out abbreviations
+{{< slidebreak >}}
+
+## Spell out abbreviations
 
 An acronym or initialism, such as "MSE", is allowed;
 [do not clip a term](#do-not-clip-a-term) covers shortened phrases. <!-- check-term-links: allow -->
@@ -259,7 +271,9 @@ The term "symmetric bilinear form" appears only near its definition,
 so the acronym saves a few words
 and costs the reader a lookup at every use.
 
-# Do not clip a term
+{{< slidebreak >}}
+
+## Do not clip a term
 
 Do not shorten a [term](defining-terms.qmd#def-term) by dropping words, even after introducing the short form.
 This covers clipped phrases,
@@ -278,7 +292,13 @@ only for the value of a function at a specific input.
 > ✅ An *objective function* is the quantity we minimize.
 > The objective function of the parameters is a paraboloid.
 
-# Write positive statements
+# Shape sentences that every reader can follow
+
+A reader follows a sentence best when it states one idea directly.
+
+{{< slidebreak >}}
+
+## Write positive statements
 
 State what is true, not what is not false.
 A double negative makes the reader turn "no" into "yes"
@@ -293,7 +313,9 @@ and the plain language guidelines give the same advice
 >
 > ✅ We reject the null hypothesis when the p-value is 0.05 or less.
 
-# Rewrite noun strings and hidden verbs
+{{< slidebreak >}}
+
+## Rewrite noun strings and hidden verbs
 
 A noun string is a row of nouns that act as adjectives,
 such as "test set error rate estimate".
@@ -353,7 +375,9 @@ In a review, flag an action noun used as a subject or object where its verb woul
 Quote the line and give the verb rewrite.
 Do not flag a noun that fits one of these cases.
 
-# Put one idea in each sentence
+{{< slidebreak >}}
+
+## Put one idea in each sentence
 
 Long sentences with nested clauses
 make the reader hold several unfinished ideas at once.
@@ -394,7 +418,13 @@ Give each fact its own sentence, in the order a reader needs them.
 and [Lead with the subject](conciseness.qmd#lead-with-the-subject)
 give more examples.
 
-# State every step and every point
+# Leave no gap for the reader to fill
+
+A reader should not have to supply a missing step, a missing meaning, or background knowledge.
+
+{{< slidebreak >}}
+
+## State every step and every point
 
 Write every step of an argument or a procedure.
 Do not leave a step for the reader to fill in,
@@ -420,7 +450,9 @@ Words like "obviously" and "clearly" hide a step in the same way;
 [Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support)
 explains what to write instead.
 
-# Say what numbers and symbols mean
+{{< slidebreak >}}
+
+## Say what numbers and symbols mean
 
 Do not leave a number or a formula for the reader to interpret.
 Some readers find numbers hard to process
@@ -455,7 +487,9 @@ and then say what the formula does in a sentence:
 
 The [Mathematical notation](notation.qmd) chapter has more rules for notation.
 
-# Use examples that every reader knows
+{{< slidebreak >}}
+
+## Use examples that every reader knows
 
 Choose examples that do not need a particular culture,
 country, sport or hobby to understand.
@@ -479,7 +513,14 @@ Use "they" for a person whose gender you do not know:
 >
 > ✅ Each student submits their code by Friday.
 
-# Keep a predictable structure
+# Design the whole text for its readers
+
+Readers differ in how they read and learn.
+Plan the whole text for those differences, and check it with a reader.
+
+{{< slidebreak >}}
+
+## Keep a predictable structure
 
 Readers find text easier to follow
 when each part has one purpose,
@@ -524,7 +565,9 @@ and they warn that [paragraphs of equal length](avoid-cliches.qmd#formatting-hab
 and the [Paper organization](paper-organization.qmd) chapter
 cover lists and headings in more detail.
 
-# Present ideas in more than one form
+{{< slidebreak >}}
+
+## Present ideas in more than one form
 
 Readers differ in what helps them understand.
 Universal Design for Learning (UDL)
@@ -549,7 +592,9 @@ or code.
 Each figure also needs a caption and alt text,
 so that a reader who cannot see it gets the same information.
 
-# Test your writing with a reader
+{{< slidebreak >}}
+
+## Test your writing with a reader
 
 You cannot judge your own writing from the reader's side,
 because you already know what you meant.
