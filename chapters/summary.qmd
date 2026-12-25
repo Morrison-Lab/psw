@@ -368,6 +368,8 @@ Follow its link for the reasons and the exceptions.
 - [Say what numbers and symbols mean](inclusive-writing.qmd#say-what-numbers-and-symbols-mean).
 - [Use examples that every reader knows](inclusive-writing.qmd#use-examples-that-every-reader-knows).
 - [Keep a predictable structure](inclusive-writing.qmd#keep-a-predictable-structure).
+- [Aim for at most 150 words in a paragraph](inclusive-writing.qmd#keep-paragraphs-short),
+  and split a paragraph of more than 250 words.
 - [Present ideas in more than one form](inclusive-writing.qmd#present-ideas-in-more-than-one-form).
 - [Test your writing with a reader](inclusive-writing.qmd#test-your-writing-with-a-reader).
 
