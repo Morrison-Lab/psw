@@ -1,6 +1,8 @@
 An *independent clause* has its own subject and verb, and can stand alone as a sentence.
 Do not join two of them with only a comma [@strunk1920elements, rule 5].
-The error is called a *comma splice*.
+Strunk allows only a comma between very short clauses of the same form,
+as in "Man proposes, God disposes."
+Anywhere else, the lone comma is an error called a *comma splice*.
 Repair it in one of three ways:
 
 - Write two sentences.
@@ -19,9 +21,13 @@ Put a period or a semicolon before one that starts an independent clause, and a 
 
 <!-- no-figure: the example is about joining two clauses, and there is nothing to plot -->
 
+These sentences describe R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html),
+which record the weights of 50 chicks as they grew.
+
 > ❌ Chick 18 has only two weighings, we kept it in the analysis.
 >
-> ✅ Chick 18 has only two weighings, but we kept it in the analysis.
+> ✅ Chick 18 has only two weighings,
+> but we kept it in the analysis.
 
 The word "but" says that the two weighings were a reason to leave the chick out.
 The ❌ version leaves the reader to work out that relation.
@@ -29,10 +35,13 @@ The ❌ version leaves the reader to work out that relation.
 :::
 
 The opposite error splits one sentence in two [@strunk1920elements, rule 6].
-A clause that starts with a word such as "although", "because", or "which" cannot stand alone,
-so keep it in the sentence that it belongs to:
+A *dependent clause* has a subject and a verb,
+but cannot stand alone as a sentence.
+It often starts with a word such as "although", "because", or "which".
+Keep it in the sentence that it belongs to:
 
 > ❌ We kept chick 18 in the analysis.
 > Although it has only two weighings.
 >
-> ✅ We kept chick 18 in the analysis, although it has only two weighings.
+> ✅ We kept chick 18 in the analysis,
+> although it has only two weighings.

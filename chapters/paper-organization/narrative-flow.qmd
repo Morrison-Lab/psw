@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the page is about the order of a text, which no figure would show -->
+
 A page reads as one argument
 when each paragraph starts from what the reader already has
 and answers a question that the text before it raised.
@@ -8,7 +10,7 @@ what the reader already knows comes first, and new information comes last.
 - **Open from what the reader has:**
   begin each paragraph with an idea that the reader already has,
   usually one that the text before it ended on,
-  and end the paragraph with the new idea.
+  and move from there to the new idea.
   A paragraph that shares nothing with the one before it is a [non sequitur](conciseness.qmd#connect-each-sentence-to-the-one-before).
 - **Answer the question that the text raised:**
   each paragraph answers a question that the text before it made the reader ask.
