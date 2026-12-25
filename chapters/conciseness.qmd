@@ -50,7 +50,8 @@ and never replace an honest [hedge](avoid-cliches.qmd#def-hedge) with false conf
 
 # Cut what adds nothing
 
-A word, a sentence, or a disclaimer belongs in the text only when the reader would miss it.
+A word, a sentence, or a disclaimer belongs in the text
+only when the reader would miss it.
 
 {{< slidebreak >}}
 
@@ -454,7 +455,9 @@ A short aside that only points to a source, such as "(Figure 2)", can stay where
 
 # Keep the topic in view
 
-The reader came for the topic, so mention the document or its writer only where a sentence needs it.
+The reader came for the topic,
+so mention the document or its writer
+only where a sentence needs it.
 
 {{< slidebreak >}}
 
