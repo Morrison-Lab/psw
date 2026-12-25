@@ -471,18 +471,18 @@ Follow these principles when introducing new terms:
   and its support.
   State any relationship to other distributions as a theorem
   proved from those definitions.
-  For example, define the chi-square distribution with $k$ degrees of freedom
+  For example, define the chi-square distribution with $\df$ degrees of freedom
   by its probability density function
 
-  $$f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),$$
+  $$f(x) := \frac{x^{\df/2 - 1} e^{-x/2}}{2^{\df/2}\,\Gamma(\df/2)}, \quad x \in (0, \infty),$$
 
-  and state as a theorem that, for a positive integer $k$,
-  the sum of the squares of $k$ independent standard normal random variables
+  and state as a theorem that, for a positive integer $\df$,
+  the sum of the squares of $\df$ independent standard normal random variables
   has this distribution.
   <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
-  The density function is defined for every real $k > 0$.
+  The density function is defined for every real $\df > 0$.
   <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
-  The theorem covers only integer $k$.
+  The theorem covers only integer $\df$.
   Defining the chi-square distribution as that sum
   turns a result into a definition,
   and leaves the reader without the density function <!-- check-term-links: allow -->
@@ -996,11 +996,11 @@ Examples serve several crucial purposes:
   not by definition.
 
   **Incorrect:**
-  "The gamma distribution has the kernel $x^{a-1} e^{-x}$,
+  "The gamma distribution has the kernel $x^{\shape-1} e^{-x}$,
   so maximizing it finds the mode."
 
   **Correct:**
-  "The gamma density function has the kernel $x^{a-1} e^{-x}$, <!-- check-term-links: allow -->
+  "The gamma density function has the kernel $x^{\shape-1} e^{-x}$, <!-- check-term-links: allow -->
   so maximizing the kernel finds the mode of the density function."
   A kernel is defined for a density function, not for a distribution.
 

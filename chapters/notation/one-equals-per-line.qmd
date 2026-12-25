@@ -18,17 +18,23 @@ as the [One operation per step](#one-operation-per-step) section asks.
 
 ### Splitting a chain into rows
 
+Consider a linear regression of $\noutvars$ outcomes,
+with outcome matrix $\moutvar$, coefficient matrix $\mcoef$,
+and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$
+of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank),
+so the [least squares solution is unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
+
 > ❌
 > $$
-> \hat{B} = \arg\min_B \|Y - X B\|_F^2 = \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
+> \est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sum_{k=1}^{\noutvars} \normsq{\moutvar_{*,k} - \design \mcoef_{*,k}}
 > $$
 >
 > ✅
 > $$
 > \begin{aligned}
-> \hat{B}
-> &= \arg\min_B \|Y - X B\|_F^2 \\
-> &= \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
+> \est{\mcoef}
+> &= \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} \\
+> &= \amin_{\mcoef} \sum_{k=1}^{\noutvars} \normsq{\moutvar_{*,k} - \design \mcoef_{*,k}}
 > \end{aligned}
 > $$
 
