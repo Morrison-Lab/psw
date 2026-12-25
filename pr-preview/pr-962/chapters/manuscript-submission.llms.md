@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 19:08:01 (PST)
+Last modified: 2026-12-24 22:34:59 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -81,7 +81,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -96,8 +96,37 @@ Give enough detail that another analyst could reproduce the analysis:
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
 
-## 4.4 Discussion
+## 4.4 Missing data
+
+By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
+
+Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
+
+- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
+- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
+
+In the Results, give:
+
+- **How many.** Count the missing values of each variable, and the records that each analysis used.
+- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
+- **Which records.** Say how the records with missing values differ from the complete ones.
+- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting missing ozone readings)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
+> >
+> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.
+>
+> A reader of the ❌ version may assume that every day counted.
+
+## 4.5 Discussion
 
 A standard Discussion runs through:
 
@@ -112,7 +141,7 @@ A standard Discussion runs through:
     - power; and
 5.  implications for practice, policy, or research.
 
-## 4.5 Conclusions
+## 4.6 Conclusions
 
 Write two to four sentences that the data support, with no new results.
 
@@ -268,4 +297,12 @@ Back to top
 
 ## References
 
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.” *BMC Medical Research Methodology* 15: 30. <https://doi.org/10.1186/s12874-015-0022-1>.
+
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework for the Treatment and Reporting of Missing Data in Observational Studies: The Treatment And Reporting of Missing data in Observational Studies Framework.” *Journal of Clinical Epidemiology* 134: 79–88. <https://doi.org/10.1016/j.jclinepi.2021.01.008>.
+
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
+
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ* 338: b2393. <https://doi.org/10.1136/bmj.b2393>.
