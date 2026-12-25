@@ -6,7 +6,8 @@ Make those match the numbers:
   which is a variable whose zero means none of the quantity,
   such as a weight, a count, or a rate.
   The rule holds for bars, lines, and dots alike,
-  and it matters most for bars, whose length stands for the value.
+  and it matters most for bars,
+  whose length stands for the value.
   A logarithmic axis cannot show zero,
   and a variable such as the calendar year has no true zero,
   so the rule does not apply to them.
@@ -69,16 +70,16 @@ mean_template <- numeric(1)
 weight_by_group <- split(births$bwt, births$smoke)
 group_means <- vapply(weight_by_group, mean, mean_template)
 group_labels <- c("No", "Yes")
-weights <- tibble::tibble(smoked = group_labels, mean_weight = group_means)
+weights <- tibble::tibble(
+  `Smoked during pregnancy` = group_labels,
+  `Mean birth weight (g)` = group_means
+)
 no_padding <- c(0, 0)
 
-bars <- ggplot2::ggplot(weights) +
-  ggplot2::aes(x = smoked, y = mean_weight) +
+bars <- weights |>
+  ggplot2::ggplot() +
+  ggplot2::aes(x = `Smoked during pregnancy`, y = `Mean birth weight (g)`) +
   ggplot2::geom_col(fill = "steelblue", width = 0.6) +
-  ggplot2::labs(
-    x = "Smoked during pregnancy",
-    y = "Mean birth weight (g)"
-  ) +
   ggplot2::scale_y_continuous(expand = no_padding) +
   ggplot2::theme_minimal(base_size = 13)
 
