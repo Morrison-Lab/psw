@@ -30,8 +30,7 @@ The same paper checked the tables in published articles:
 The guidance for British official statistics asks for alignment to the right,
 equal decimal places, and commas between thousands [@gaf2022tables].
 
-Ranking the rows has a cost.
-It emphasizes the relative positions of the entries,
+Ranking the rows emphasizes the relative positions of the entries,
 even when random variation largely determines those positions [@gss2018tables, p. 10].
 So when the differences between neighboring rows could be due to chance,
 keep a standard order instead, such as the one that earlier papers on the topic use.
@@ -74,7 +73,8 @@ Estimated populations of the five Pacific states of the US, 1975, in alphabetica
 | Alaska | 365 | 1.3 |
 
 Estimated populations of the five Pacific states of the US, 1975, from largest to smallest. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
-The shares add to 100.1 because each one is rounded.
+The shares add to 100.1
+because each one is rounded.
 
 :::
 
