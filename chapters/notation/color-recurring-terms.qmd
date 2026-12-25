@@ -27,7 +27,7 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 Abstract a long sub-expression into a symbol first,
 then color the symbol if it still recurs.
 To color an intermediate [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) where a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) uses it,
-see the [Color where a result is used](#color-where-a-result-is-used) section.
+see the [Color where a result is used](derivations.qmd#color-where-a-result-is-used) section.
 
 ::: {#exm-color-recurring-terms}
 

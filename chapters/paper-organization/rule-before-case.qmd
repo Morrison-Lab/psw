@@ -25,7 +25,7 @@ state the narrow rule.
 <!-- no-figure: the example compares two openings of a section -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 
-The [Writing a quantity's symbol on the left](notation.qmd#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](@vcods:def-vector-derivative)s.
+The [Writing a quantity's symbol on the left](derivations.qmd#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](@vcods:def-vector-derivative)s.
 A review comment asked for the general principle instead
 ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 
