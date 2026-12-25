@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:12:33 (PST)
+Last modified: 2026-12-24 22:29:03 (PST)
 
 > **NOTE:**
 >
@@ -172,6 +172,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 - [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
+- [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer.
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
