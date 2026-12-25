@@ -47,7 +47,7 @@ with the variables in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel
 >   - age in years, as a straight line;
 >   - weight in pounds at the last menstrual period, as a straight line;
 >   - race, in the three recorded categories.
-> - **Check:** We will plot the [residual](@sds:def-residual)s against age and against weight.
+> - **Check:** We will plot the [residual](@lds:def-residual)s against age and against weight.
 >   If either plot shows a curve,
 >   we will report it, and add a squared term in a secondary analysis. <!-- check-term-links: allow: a summand of the regression model, not a word that names a concept -->
 > - **Main finding:** the smoking difference from the first model,
