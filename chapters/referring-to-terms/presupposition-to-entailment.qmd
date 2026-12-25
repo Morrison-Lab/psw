@@ -10,7 +10,7 @@ A sentence can carry a fact as an [entailment](#def-entailment) or as a [presupp
 
 An **entailment** of a sentence is a [statement](@mcs:def-proposition)
 that must be true if the sentence is true,
-and need not be true if the sentence is false.
+and need not be true if the sentence is false [@wiktionary_entailment].
 
 :::
 
@@ -35,7 +35,7 @@ so the bound need not hold when the sentence is false.
 <!-- def-prose-ok: a relation between sentences, stated in words -->
 
 A **presupposition** of a sentence is a [statement](@mcs:def-proposition)
-that must be true whether the sentence is true or false.
+that must be true whether the sentence is true or false [@wiktionary_presupposition].
 
 :::
 

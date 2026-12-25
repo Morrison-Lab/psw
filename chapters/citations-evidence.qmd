@@ -19,6 +19,9 @@ The [Supporting claims](supporting-claims.qmd) chapter says which claims need su
 # What makes a citation relevant
 
 A relevant citation is one that actually supports the specific claim you are making.
+
+## Match the source to the claim {#match-the-source-to-the-claim}
+
 Common problems with citation relevance include:
 
 - **Citing review papers indiscriminately**: While review papers are valuable for general background, cite the original research when making specific claims about particular findings
@@ -34,12 +37,19 @@ Common problems with citation relevance include:
   or find a source for the stronger claim
   (lds#3728, a review of the ethics chapter's citations, 2026-12-04).
 
+A review of 28 studies of medical journals estimated that
+about one in four references was cited for a statement that it did not fully support [@jergas2015quotation].
+
 To ensure relevance:
 
 - Read the papers you cite (at least the relevant sections)
 - Verify that the cited work actually supports your specific claim
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
+
+## Keep the unit that the source counted {#keep-the-sources-unit}
+
+{{< include citations-evidence/keep-the-sources-unit.qmd >}}
 
 # What makes a source trustworthy
 
@@ -234,7 +244,7 @@ in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this cl
 > ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. <!-- check-term-links: allow: quote of the corrected lds exercise -->
 > Suppose a logistic regression fit on two inputs returned ... <!-- check-term-links: allow: quote of the corrected lds exercise -->
 
-No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) that the exercise went on to list,
+No page of the notes fit a model with the [coefficients](@lds:def-parameter) that the exercise went on to list,
 so a reader who went looking for the fit would not find one.
 The ✅ version poses the coefficients as an assumption,
 which is all that the exercise needs (lds#2356).
@@ -460,6 +470,8 @@ Keep the numbered `[@key]` citation for a claim that no phrase names,
 for a source without a stable page, such as a book, and for a locator such as `p. 5`.
 Where a link replaces the citation, the link is the credit,
 so the page needs no bibliography entry.
+A manuscript for a journal does need one,
+as the [Datasets](manuscript-submission.qmd#cite-datasets) section explains. <!-- check-forward-crossrefs: allow: the exception belongs beside the rule that it limits, and its section is in a later chapter -->
 
 ::: {#exm-link-the-words}
 
@@ -636,6 +648,10 @@ This rule covers a citation that only credits a source.
 A page that adapts another course's material still credits it in a collapsed "Source" callout,
 as the [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
 
+## Find the pages again after you split a cited sentence {#recheck-split-citations}
+
+{{< include citations-evidence/recheck-split-citations.qmd >}}
+
 # Best practices
 
 To effectively support your claims:
@@ -695,6 +711,9 @@ Check each detail of a bibliography entry against an official source.
 Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/),
 check the title, volume, issue and pages against the record,
 and add the DOI.
+Then open the DOI,
+and check that the title and the authors on the page match the entry.
+A DOI can open without an error and still belong to a different work.
 Check a constant in a cited theorem, such as the factors in an inequality,
 against a second free, official source,
 and say in the pull request what you checked against what.

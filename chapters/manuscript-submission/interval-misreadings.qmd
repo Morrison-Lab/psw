@@ -1,0 +1,46 @@
+Do not write a sentence that claims more than a [confidence interval](defining-terms.qmd#def-confidence-interval) shows.
+@greenland2016statistical number the common misreadings.
+Four of them, with their numbers, are:
+
+- **"The true value has a 95% probability of lying in this interval"** (misreading 19).
+  The 95% describes the method:
+  over many valid studies, 95% of the intervals would contain the true value.
+  For a probability statement about the [parameter](@lds:def-parameter) itself,
+  report a [credible interval](@sds:def-credible-interval), which needs a [prior](@sds:def-prior).
+- **"The data rule out every value outside the interval"** (misreading 20).
+  The interval depends on the assumptions of the model
+  and on the choice of 95%.
+- **"The two intervals overlap, so the difference is not significant"** (misreading 21).
+  Two intervals can overlap
+  even though the interval for the difference excludes zero.
+  Estimate the difference and report its own interval.
+  An interval for the difference that includes zero does not show that the groups are the same either
+  (see the [Do not sort results by significance](#significance) section).
+- **"This interval excludes the null value and that one includes it, so this one is more precise"** (misreading 23).
+  The width of an interval shows how much uncertainty the estimate has.
+  Whether the interval includes the null value does not.
+
+::: {#exm-interval-misreadings}
+
+# Comparing two groups whose intervals overlap
+
+<!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
+<!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
+<!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
+
+The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS
+record 189 births at one hospital.
+The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195)
+and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
+
+> ❌ The [confidence interval](defining-terms.qmd#def-confidence-interval)s overlap, so birth weight did not differ by smoking.
+>
+> ✅ Mean birth weight was 284 g lower for the mothers who smoked
+> than for the mothers who did not (95% CI, 79 to 489; Welch's *t* interval).
+
+The two intervals share the values from 2917 to 2925 g,
+but the interval for the difference excludes zero.
+The difference compares the two groups as observed,
+so it does not by itself show that smoking caused the lower weight.
+
+:::

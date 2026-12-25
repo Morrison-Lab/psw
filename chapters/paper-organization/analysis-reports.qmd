@@ -1,0 +1,77 @@
+A data analysis report answers a question for someone who will act on the answer,
+such as a collaborator, a client, or an agency.
+That reader may stop after the first page,
+so a report does not keep the order of a paper:
+
+- **Write down the question first, in the reader's words**:
+  Say what the reader has to decide.
+  If you answered a different question from the one they asked,
+  say so at once.
+- **Answer it on the first page**:
+  Give the main estimate with its uncertainty,
+  what it means for the decision,
+  and what the data cannot settle.
+  As @ehrenberg1982writing puts it, "Never hold back what matters."
+- **Organize the body by question, not by step**:
+  Give each question its own section,
+  with the method, the finding, and its limits together.
+  The handout [*Structure of a Data Analysis Report*](https://homepage.cs.uri.edu/faculty/hamel/courses/2018/spring2018/csc310/paper-structure.pdf) describes a similar "question-oriented" body
+  as one alternative to separate Methods and Results sections. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
+- **Move detail to an appendix**:
+  Put the code, the diagnostic plots, and the full tables there,
+  and point to each one from the sentence that depends on it.
+- **Turn software output into sentences and tables**:
+  Do not paste a printed model summary for the reader to interpret.
+
+::: {#exm-analysis-report-opening}
+
+### Opening a report to a weaving mill
+
+<!-- no-figure: the example compares two opening paragraphs -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R's warpbreaks data, 9 looms for each wool at each tension, with Welch intervals from t.test() within one wool. Wool B: M minus H 10.0 (2.3 to 17.7). Wool A: L minus H 20.0 (5.0 to 35.0); H minus M 0.6 (-9.0 to 10.1). -->
+
+Suppose a mill asks at which tension its looms break the fewest threads.
+R's [`warpbreaks` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/warpbreaks.html) count the breaks on 54 looms,
+9 for each of two wools at each of three tensions.
+
+> ❌ This report describes an analysis of warp breaks.
+> We first checked the data for errors.
+> We then compared several models, which Section 2 describes.
+>
+> ✅ You asked which tension breaks the fewest threads.
+> The answer depends on the wool.
+>
+> - **For wool B, use high tension.**
+>   We estimate 10.0 fewer breaks per loom than at medium tension (95% CI, 2.3 to 17.7).
+> - **For wool A, avoid low tension.**
+>   We estimate 20.0 more breaks per loom than at high tension (95% CI, 5.0 to 35.0).
+>   The data do not settle the choice between medium and high.
+>   We estimate 0.6 more breaks at high tension,
+>   and the interval runs from 9.0 fewer to 10.1 more.
+
+The ❌ version tells the reader what the authors did, in the order that they did it.
+The ✅ version answers the question,
+gives the uncertainty,
+and says what the data leave open.
+It also reports the two wools separately.
+An average over both would have hidden the clear answer for wool B.
+
+:::
+
+Published advice disagrees about two choices:
+
+- **Methods or results first**: <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  @ehrenberg1982writing puts the main results before the methods. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  A [handout for a statistical consulting course](https://ubc-stat.github.io/stat-550/schedule/handouts/report-formatting.html) puts the methods first, after a summary.
+  Both put the main answer near the start, before the methods,
+  so begin there and choose the later order to suit the reader.
+- **Analyses that you tried and dropped**:
+  The same handout says not to mention discarded ideas.
+  The American Statistical Association's statement on [*P* value](@sds:def-p-value)s asks authors to disclose
+  every analysis that they ran and how they chose which ones to report
+  [@wasserstein2016asa, Principle 4].
+  This guide follows the statement:
+  list the dropped analyses in the appendix,
+  and say in the main text how many there were and where the list is.
+  The reader needs that count to judge the *P* values that remain.
