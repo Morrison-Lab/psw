@@ -76,7 +76,7 @@ The word would belong in a proof that the function has no other stationary point
 Suppose that a clinic surveys all of its patients.
 Its records show that 40% of the patients with diabetes answered,
 and 60% of the other patients answered.
-The author explains why the survey gives too low a proportion of patients with diabetes:
+The author explains why the survey gives too low a [proportion](@mds:def-proportion) of patients with diabetes:
 
 > ❌ No patient with diabetes answered the survey,
 > so the proportion with diabetes is lower among the respondents than among all the patients.
