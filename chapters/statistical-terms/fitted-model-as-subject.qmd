@@ -1,4 +1,4 @@
-A prediction, an error, a bias and a [variance](defining-terms.qmd#def-variance-expression-and-prose)
+A prediction, an error, a bias, and a [variance](defining-terms.qmd#def-variance-expression-and-prose)
 are all properties of fitted models, so a sentence about them has a fitted model as its subject,
 and a choice among candidates is a choice among fitted models.
 Write "the fitted model predicts", "the prediction of the fitted model at $\predvar$",

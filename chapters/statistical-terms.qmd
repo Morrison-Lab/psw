@@ -15,7 +15,7 @@ format:
 
 <!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and formulas, which no figure shows -->
 
-Words such as "error", "mean", and "intercept" each name more than one quantity.
+Words such as "error", "mean", and "[intercept](@mds:def-intercept)" each name more than one quantity.
 This chapter gives the rules for saying which one you mean.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for definitions of every kind.
 
@@ -41,7 +41,7 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 # Fitted models and predictions
 
-These rules cover the words and symbols for a fitted model, its parts, and its predictions.
+These rules cover the words and symbols for a [fitted model](@lds:def-fitted-model), its parts, and its [predictions](@lds:def-predicted-value).
 
 ## Make the fitted model the subject, not the fitting procedure
 

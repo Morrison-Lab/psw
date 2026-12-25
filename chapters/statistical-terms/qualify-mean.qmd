@@ -1,16 +1,16 @@
 A bare "mean" or "average" does not say whether it is a quantity of the population
 or a value computed from one sample.
 Write "population mean" for the expected value of a distribution,
-and "sample mean" for the average of the observed values;
-write "population average" and "sample average" in the same way.
+and "sample mean" for the average of the observed values.
+Write "population average" and "sample average" in the same way.
 Prefer "mean" with the qualifier to "average".
 Keep the qualifier in each full term: <!-- check-term-links: allow -->
 "population mean squared error", "sample root mean squared error", "population mean absolute error"
 ([do not clip a term](inclusive-writing.qmd#do-not-clip-a-term)).
 A term that already says which, such as "mean function" or "running mean", needs no extra word,
-and neither does expected value notation such as $\E{Y}$.
+and neither does expected value notation such as $\E{\Outvar}$.
 For example, write "the sample mean of the training outcomes estimates the population mean of the outcome",
 not "the mean estimates the mean".
 Drop the qualifier only when it is completely clear from context,
-such as inside a definition that has just said which one it concerns.
+such as inside a definition that has already said which one it concerns.
 When in doubt, keep it.

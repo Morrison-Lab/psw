@@ -3,13 +3,13 @@ so write it with a predicted-value macro
 and not as the procedure applied to a covariate value and a training set.
 The macro `\predval` takes no argument and prints the predicted value of the outcome
 at the covariate value that the sentence is about.
-The macro `\predvalf{x}` takes a covariate value $x$ and prints the prediction $\fitted\paren{x}$,
+The macro `\predvalf{\predvar}` takes a covariate value $\predvar$ and prints the prediction $\predvalf{\predvar}$,
 a value of the outcome's type.
-The macro `\candpredvalf{l}{x}` takes a candidate index $l$ and a covariate value $x$,
-and prints the prediction of candidate $l$'s fitted model at $x$.
+The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$,
+and prints the prediction of candidate $\icand$'s fitted model at $\predvar$.
 Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere,
 as [Show the argument on both sides](notation.qmd#exm-argument-both-sides) requires,
-and write its population mean over training sets as `\Epredvalf{x}`, not `\Epredval`.
+and write its population mean over training sets as `\Epredvalf{\predvar}`, not `\Epredval`.
 For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$,
 not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
 Write `\predval` only where nothing in the equation or the sentence names the covariate value,
