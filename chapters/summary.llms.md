@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 05:58:19 (PST)
+Last modified: 2026-12-25 06:56:32 (PST)
 
 > **NOTE:**
 >
@@ -288,34 +288,36 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 ## 7.1 Notes for students
 
 - [Build the lecture from exercises and solutions](../chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions).
-- [Ask the question before giving the definition](../chapters/exercises.llms.md#exm-exercise-before-definition).
 - Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
 - [Start the course with one whole analysis](../chapters/teaching.llms.md#start-the-course-with-a-whole-analysis) that answers a real question in the first lesson.
 - [Choose data that every student quickly understands](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture): its rows, its columns, and its question.
-- [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
-- [Practice a hard step on its own](../chapters/teaching.llms.md#practice-the-hard-step), and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.
 - [Give each group one private Git repository](../chapters/teaching.llms.md#group-repository) for a group project. Wait until the second half of the course to teach Git to students who have not programmed before.
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](../chapters/note-units.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+- [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
+- [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark.
+- [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark.
+- [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number).
 - [Check whether a dataset is simulated](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
+- [Show the data where the text first mentions it](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number), and show a toy dataset as a table.
 - [Pair exploratory data analysis with plots](../chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots).
+- [Use the datasets of the reference texts](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts), and say why when you use a different one.
+- [Describe each dataset once](../chapters/teaching.llms.md#describe-each-dataset-once), in a dataset callout that other passages link.
+- [Keep a list of like items in a data file](../chapters/teaching.llms.md#store-structured-data-in-structured-formats), and build the page’s table from that file. A short list that no other page reads can stay as prose.
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
+- [Give nearly every example a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) inside its div. Place each figure directly after the sentence that first refers to it, and say in the prose what the reader should see in it.
 - [Draw each structure](../chapters/teaching-illustrations.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
-- [Fade worked examples into exercises](../chapters/exercises.llms.md#fade-worked-examples-into-exercises) within a unit.
-- [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
-- [Revisit earlier units in later exercises](../chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises).
-- [Make a lab section’s exercises apply the method in its heading](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer): fit and interpret the model that the heading names, after any data loading and exploration.
-- [Write labs in both R and Python](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
-- Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching-code.llms.md#keep-expository-content-out-of-labs) section explains.
-- Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
+- [Introduce a particular case as one case](../chapters/teaching.llms.md#introduce-a-specific-case-as-a-specific-case), with “Consider a …” or “Suppose a …”. Use “a” with a bare verb only for a statement that holds in every case.
+- [State the idea and link its term](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes), instead of writing about which notes define it.
+- [Name what a back-reference reuses](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes), such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
@@ -323,19 +325,67 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Match the lengths, areas, and positions in a figure to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
 - [Pick the kind of color map by the kind of data](../chapters/slides-posters-figures.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
-- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
-- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.
 - [Credit another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
 
-## 7.2 Assessments
+## 7.2 Exercises for students
+
+- [Ask the question before giving the definition](../chapters/exercises.llms.md#exm-exercise-before-definition).
+- [Pose every calculation, proof, or data analysis as an exercise](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), and put the steps or the code in the solution.
+- [Give each exercise its own solution](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), and give each exercise one task.
+- [Give each exercise its background](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), and say why the reader should care.
+- [Open an instruction with the verb for the task](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), such as “Derive” or “Compute”, and never with “Write the …”.
+- [Give every exercise a hint](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) that links to the sections it draws on and does not give the answer.
+- [End each exercise with its question or instruction](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), in a paragraph of its own.
+- [Restate each result that a solution first derives](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) in a theorem-type div after the exercise.
+- [Say what a “Yes” or “No” means](../chapters/exercises.llms.md#say-what-a-yes-or-no-answer-means) in the words of the question.
+- [Answer each question of a prompt](../chapters/exercises.llms.md#give-each-questions-answer-its-own-paragraph) in its own paragraph.
+- [Put an example only after a definition or result](../chapters/exercises.llms.md#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results), and pose a question for the reader as an exercise.
+- [Give each example a practice exercise](../chapters/exercises.llms.md#follow-every-example-with-an-exercise-and-solution), with its solution, right after the example.
+- [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
+- [Practice a hard step on its own](../chapters/teaching.llms.md#practice-the-hard-step), and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.
+- [Fade worked examples into exercises](../chapters/exercises.llms.md#fade-worked-examples-into-exercises) within a unit.
+- [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
+- [Revisit earlier units in later exercises](../chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises).
+
+## 7.3 Page layout
+
+- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
+- [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
+- [Aim for about five sibling headings](../chapters/teaching-layout.llms.md#keep-sibling-headings-to-about-five) under one parent heading, and split or group the headings when there are more than seven.
+- [Fold a section of one short paragraph](../chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) into the section that it qualifies or follows.
+- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.
+- [Give each row of a note sheet one formula](../chapters/teaching-layout.llms.md#give-each-concept-in-a-note-sheet-its-own-row) and one short label.
+- [Put the most complex section of a note sheet first](../chapters/teaching-layout.llms.md#order-a-note-sheet-from-complex-sections-to-atomic-rows), and put the most atomic row of each table first.
+
+## 7.4 Code for students
+
+- [Write labs in both R and Python](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
+- [Tell students where to get the data](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer), and send them only to places that they can open.
+- [Make a lab section’s exercises apply the method in its heading](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer): fit and interpret the model that the heading names, after any data loading and exploration.
+- Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching-code.llms.md#keep-expository-content-out-of-labs) section explains.
+- [State the condition before an optional step](../chapters/teaching-code.llms.md#phrase-optional-steps-as-conditions), as in “If you use another language, …”.
+- [Write one code chunk for each step](../chapters/teaching-code.llms.md#keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset), and put the R and Python versions of a step in one language tabset.
+- [Show R results with modern packages](../chapters/teaching-code.llms.md#present-r-results-with-modern-packages), such as `parameters` and `ggplot2`, and not with base R output.
+- [Manipulate data frames with `dplyr`](../chapters/teaching-code.llms.md#manipulate-data-with-dplyr-not-base-r), and not with base R indexing.
+- [Keep one source file for repeated code](../chapters/teaching-code.llms.md#include-code-from-files-instead-of-copying-it), and include that file wherever the code is shown.
+- [Comment each code chunk](../chapters/teaching-code.llms.md#comment-every-code-chunk-to-say-what-and-why) with what the code does and why.
+- [Introduce each package function in a primer](../chapters/teaching-code.llms.md#introduce-every-function-in-a-programming-primer) before the course’s chapters use it.
+- [End each visible chunk with a result](../chapters/teaching-code.llms.md#show-a-result-from-each-visible-chunk): a figure, a table, or console output.
+- Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
+- [Fix the cause of a warning or message](../chapters/teaching-code.llms.md#show-output-without-warnings-or-messages), instead of hiding it. Hide a warning only when it is expected and understood. Hide a message only when it cannot be avoided and tells the reader nothing.
+- [Set `code-fold` to `show`](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it) when the prose mentions the code, and to `true` when it does not.
+- [Give a full command its own code block](../chapters/teaching-code.llms.md#put-a-full-command-in-a-code-block-not-in-inline-code), so the reader can copy it with one click.
+
+## 7.5 Assessments
 
 - [Name a task that you can see and grade](../chapters/assessment.llms.md#state-each-learning-objective-as-a-task) in every objective. Say what counts as an acceptable answer, and what the student may use.
 - [Draft the exam or project first](../chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson), then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.
 - [Fix the parts of a project that the rubric grades](../chapters/teaching.llms.md#limit-a-project-so-that-one-rubric-fits), and let students choose the question.
+- [Write a rubric as a checklist](../chapters/teaching.llms.md#write-grading-rubrics-as-checklists), with one item, and its points, for each criterion that a grader can observe.
 - [Turn a rubric into a peer-review checklist](../chapters/teaching.llms.md#turn-a-rubric-into-a-peer-review-checklist) by removing the points and any item that gives away an answer.
+- [Hold an assessment that must be secure](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) in a setting that the instructor controls, because a take-home problem cannot be secure.
 - [Pair every question with an objective](../chapters/assessment.llms.md#match-each-question-to-an-objective) and with practice that the course gave. Add a question for an objective that no assessment tests, or drop the objective. Cut a question that has no objective, or add the objective and its practice.
 - [Give each question part one task](../chapters/assessment.llms.md#ask-for-one-task-per-question) and its own points, and say what form the answer takes.
 - [Supply a new number](../chapters/assessment.llms.md#ask-for-one-task-per-question) when one part needs the answer to an earlier part.
