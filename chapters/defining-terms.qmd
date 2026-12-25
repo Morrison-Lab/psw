@@ -475,7 +475,7 @@ Follow these principles when introducing new terms:
   by its probability density function
 
   <!-- check-literal-math-letters: allow: f names the density function being defined, and x is its argument -->
-  $$f(x) \eqdef \frac{x^{\df/2 - 1} \e{-x/2}}{2^{\df/2}\,\gammafn\paren{\df/2}}, \quad x \in (0, \infty),$$ {#eq-chi-square-density-example}
+  $$f(x) := \frac{x^{\df/2 - 1} \e{-x/2}}{2^{\df/2}\,\gammafn\paren{\df/2}}, \quad x \in (0, \infty),$$ {#eq-chi-square-density-example}
 
   and state as a theorem that, for a positive integer $\df$,
   the sum of the squares of $\df$ independent standard Gaussian random variables
