@@ -282,6 +282,11 @@ Follow its link for the reasons and the exceptions.
   If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](citations-evidence.qmd#link-the-part),
   through its heading id, not the top of the page.
+- [Name a theorem, figure, or section in another online document](citations-evidence.qmd#name-outside-results).
+  Do not type its number,
+  which can change
+  when the document's author adds, moves, or removes an item.
+  Give a number only for a fixed version, such as one edition of a book.
 - [List related courses at your institution](citations-evidence.qmd#list-related-courses-at-your-institution)
   in each topic's Further reading, linked to their catalog pages.
 - [Order each list of resources from introductory to advanced](citations-evidence.qmd#order-reference-lists-by-difficulty).
