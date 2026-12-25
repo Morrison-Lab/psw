@@ -339,6 +339,12 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
+  Keep to the length that the journal sets,
+  say why the question matters before what you found,
+  give the main number with its meaning,
+  make the same claim as the paper with the same certainty,
+  and ask someone from outside the field to read it.
 - [Report the missing data](manuscript-submission.qmd#missing-data):
   how many values are missing and why, which records lack them,
   what you did about them, what you assumed,
