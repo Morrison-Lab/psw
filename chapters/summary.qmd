@@ -434,6 +434,11 @@ Follow its link for the reasons and the exceptions.
   each with a case that changes what the student must do.
   Where code can check an answer,
   supply the check.
+- [Practice a hard step on its own](teaching.qmd#practice-the-hard-step),
+  and then return to the whole analysis.
+  To check understanding, ask for the method on a question from another subject.
+- [Give each group one private Git repository](teaching.qmd#group-repository) for a group project.
+  Wait until the second half of the course to teach Git to students who have not programmed before.
 - [Give the reason for an odd feature of a tool](teaching.qmd#explain-the-odd-parts-of-a-tool),
   with a source.
 - [Type code live in class](teaching.qmd#prepare-the-notes-for-live-coding),
