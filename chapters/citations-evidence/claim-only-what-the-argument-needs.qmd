@@ -1,0 +1,98 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the examples show wording, which a figure cannot show -->
+
+[]{#claim-only-what-the-argument-needs}
+**Claim only what the argument needs.**
+Each step of a [logical argument](@mcs:def-logical-argument) uses earlier claims to support a new one.
+A claim that says more than the step uses causes one of two problems:
+
+- If the extra part is false,
+  a reader who notices the error has a reason to reject the whole argument,
+  even when a weaker claim would have supported the same step.
+- If the extra part is true,
+  the reader still has to check that part,
+  and then has to look for a step that uses it.
+
+Words that often add an unused claim include
+"only", "always", "all", "no", and "exactly".
+To test such a word:
+
+1. Find the step that uses the claim.
+2. Delete the word, or replace it with a weaker one.
+3. Read the step again.
+   If the step still follows,
+   keep the weaker claim.
+
+Keep the stronger claim if a later step uses it.
+If the stronger claim is a finding that you want to report,
+state the finding separately, with its own support.
+
+This rule is about the claims that a step uses, not about the statement that you set out to prove.
+For that statement,
+the [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language) section gives the opposite advice:
+state a [result](@mcs:def-result) at the generality it holds,
+no narrower than its argument needs.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-unused-true-claim}
+
+### Removing a true claim that the proof does not use
+
+<!-- no-figure: the example compares the wording of two sentences, and a plot would not show the difference -->
+
+An author wants to show that a [stationary point](@vcods:def-stationary-point)
+need not be a [global minimizer](@mds:def-global-minimizer).
+<!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
+The author's example is the [function](@mcs:def-function) $f(x) = x^3$ at $x = 0$:
+
+> <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
+> ❌ The derivative $3x^2$ equals zero only at $x = 0$,
+> so $0$ is a stationary point.
+> <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
+> The value $f(-1) = -1$ is less than $f(0) = 0$,
+> so $0$ is not a global minimizer.
+>
+> <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
+> ✅ The derivative $3x^2$ equals zero at $x = 0$,
+> so $0$ is a stationary point.
+> <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
+> The value $f(-1) = -1$ is less than $f(0) = 0$,
+> so $0$ is not a global minimizer.
+
+The claim with "only" is true.
+The word adds that the [derivative](@mds:def-derivative) is not zero at any other point,
+and neither sentence of the [proof](@mcs:def-proof) uses that fact.
+The word would belong in a proof that the function has no other stationary point.
+
+:::
+
+<!-- check-example-placement: allow: the example illustrates the same writing rule as the example before it -->
+::: {#exm-unused-false-claim}
+
+### Removing a false claim that the explanation does not need
+
+<!-- no-figure: the example compares the wording of two sentences, and a plot would not show the difference -->
+
+Suppose that a clinic surveys all of its patients.
+Its records show that 40% of the patients with diabetes answered,
+and 60% of the other patients answered.
+The author explains why the survey gives too low a [proportion](@mds:def-proportion) of patients with diabetes:
+
+> ❌ No patient with diabetes answered the survey,
+> so the proportion with diabetes is lower among the respondents than among all the patients.
+>
+> ✅ A smaller share of the patients with diabetes than of the other patients answered the survey,
+> so the proportion with diabetes is lower among the respondents than among all the patients.
+
+Both versions reach the same true [conclusion](@mcs:def-conclusion).
+The ❌ version supports that conclusion with a false claim,
+because 40% of the patients with diabetes did answer.
+The conclusion needs only one fact:
+the share who answered was smaller among the patients with diabetes than among the other patients.
+The ✅ version claims only that fact.
+
+:::
+
+Later on this page,
+the [What makes a citation relevant](#what-makes-a-citation-relevant) section limits a claim by its source instead of by its use:
+claim no more than the cited source shows.
