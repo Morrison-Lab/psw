@@ -77,7 +77,7 @@ Follow its link for the reasons and the exceptions.
   not the fitting procedure.
 - [Write "prediction rule"](statistical-terms.qmd#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor. <!-- prose-allow: prediction rule -->
 - [Write a predicted value](statistical-terms.qmd#write-a-predicted-value-with-the-predicted-value-macro)
-  with `\predvalf` or `\candpredvalf` where the equation or the sentence names the covariate value,
+  with `\predvalf` or `\candpredvalf` where the equation or the sentence names the [covariate](@sds:def-covariate) value,
   and with `\predval` only where neither does.
 - [Apply a function to its argument](statistical-terms.qmd#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro's `f` form.
 - [Write "the intercept term"](statistical-terms.qmd#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression,

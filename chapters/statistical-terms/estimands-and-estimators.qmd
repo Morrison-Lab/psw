@@ -1,6 +1,6 @@
 An *[estimand](@sds:def-estimand)* is the quantity a study is after,
 defined on the [population](defining-terms.qmd#def-population) or the data-generating [distribution](@pds:def-distribution). <!-- check-serial-comma: allow: a sentence with clauses, not a list -->
-An *[estimator](@sds:def-estimator)* is the rule that computes an estimate of it from a sample.
+An *[estimator](@sds:def-estimator)* is the rule that computes an [estimate](@sds:def-estimate) of it from a sample.
 Define a quantity first as its estimand,
 then give the estimator that targets it,
 and keep the two in separate notation (for example, $\param$ and $\eparam$). <!-- check-serial-comma: allow: a sentence with clauses, not a list -->
