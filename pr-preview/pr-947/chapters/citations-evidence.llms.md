@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:15:54 (PST)
+Last modified: 2026-12-24 17:29:30 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -23,7 +23,7 @@ When you make a claim, you are asking readers to accept it as true. They deserve
 **Claim only what the argument needs.** Each step of a [logical argument](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument) uses earlier claims to support a new one. A claim that says more than the step uses causes one of two problems:
 
 - If the extra part is false, a reader who notices the error has a reason to reject the whole argument, even when a weaker claim would have supported the same step.
-- If the extra part is true, the reader still has to check that part, and then looks for a step that uses it.
+- If the extra part is true, the reader still has to check that part, and then has to look for a step that uses it.
 
 Words that often add an unused claim include “only”, “always”, “all”, “no”, and “exactly”. To test such a word:
 
@@ -33,7 +33,7 @@ Words that often add an unused claim include “only”, “always”, “all”
 
 Keep the stronger claim if a later step uses it. If the stronger claim is a finding that you want to report, state the finding separately, with its own support.
 
-This rule is about the claims that a step uses, not about the statement that you set out to prove. [State a result as generally as its proof allows](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language).
+This rule is about the claims that a step uses, not about the statement that you set out to prove. For that statement, the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section gives the opposite advice: state a result at the generality it holds, no narrower than its argument needs.
 
 > **NOTE:**
 >

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:15:54 (PST)
+Last modified: 2026-12-24 17:29:30 (PST)
 
 > **NOTE:**
 >
@@ -90,6 +90,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Give each covariate a letter that suggests what it measures](../chapters/notation.llms.md#naming-covariates-and-their-coefficients), and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters, as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
 
+- [Develop the notation for an analysis from its data and its question](../chapters/notation.llms.md#developing-the-notation-for-one-analysis): index each level of the data, write the question in symbols before you choose a model, and list every symbol in a table with its units and its column.
+
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
@@ -109,6 +111,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 
 - [Keep every formula](../chapters/mathematical-writing.llms.md#keep-the-formula-when-you-reword-the-passage) when you reword a passage: change a symbol that is out of date, and leave the rest of the formula as it was.
+
+- [Give the formula when you ask a person or an AI assistant for code](../chapters/mathematical-writing.llms.md#state-an-analysis-as-a-formula-when-you-ask-for-code): define each symbol, with its units and the name of its column in the data, state each assumption that the formula does not show, and state the quantity to report in terms of the model’s parameters.
 
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
 

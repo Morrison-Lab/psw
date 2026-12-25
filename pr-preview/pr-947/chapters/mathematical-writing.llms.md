@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:15:54 (PST)
+Last modified: 2026-12-24 17:29:30 (PST)
 
 > **NOTE:**
 >
@@ -248,13 +248,51 @@ When you revise a passage, keep every formula that the old version had. If only 
 
 When you review a revision, look at each formula on the removed lines, and find it again on the added lines or at the place the passage now links to.
 
+### 1.7.4 State an analysis as a formula when you ask for code
+
+When you ask a person or an AI assistant to implement an analysis, give the formula as well as the sentence. A phrase such as “adjusting for sex” fits several models, and each model leads to different code. Whoever writes the code picks one of them, and may not tell you that there was a choice. A formula with every symbol defined makes that choice yours. It also gives you a statement to check the code against.
+
+A request for an analysis gives:
+
+- the outcome and each [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate), with its symbol, its units, and the name of its column in the data;
+- the model as a displayed formula;
+- each assumption that the formula does not show, such as which [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s are independent;
+- the quantity to report, as an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in the model’s [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter)s.
+
+> **NOTE:**
+>
+> **Example 11 (Specifying the model in a request for code)**  
+>
+> Example 2.2.2 of Dobson and Barnett ([2018](#ref-dobson4e)) gives the birthweight, the estimated gestational age, and the sex of infants born in one hospital. Suppose that you have stored the data with one row per infant, in columns named `weight`, `age`, and `male`.
+>
+> > ❌ Regress birthweight on gestational age, adjusting for sex, and report the effect of age.
+> >
+> > ✅ Let $\Outvar$ be the birthweight in grams (column `weight`), let $A$ be the estimated gestational age in weeks (column `age`), and let $M$ be 1 for a male infant and 0 for a female infant (column `male`). Fit this [linear regression model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares):
+> >
+> > $$\condE{\Outvar}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a + \coef{MA} \, m a.
+> > \tag{4}$$
+> >
+> > Here $m$ and $a$ are values of $M$ and $A$, and $\intcoef$, $\coef{M}$, $\coef{A}$, and $\coef{MA}$ are the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter)s to estimate. Treat the infants as independent.
+> >
+> > Report the estimated [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) in gestational age for each sex, in grams per week: $\hcoef{A}$ for female infants and $\hcoef{A} + \hcoef{MA}$ for male infants.
+>
+> The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product $m a$ has one slope, and the model in [Equation 4](#eq-math-for-assistants) has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.
+
+Type the LaTeX directly into the request. GitHub [renders LaTeX math](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions) in issues, discussions, pull requests, wikis, and Markdown files, so a collaborator reads the formula in the same issue that an assistant works from. GitHub does not load the [shared macros](../chapters/notation.llms.md#using-shared-macros) of your notes. Write standard LaTeX there:
+
+``` markdown
+$$E[Y \mid M = m, A = a] = \beta_0 + \beta_M m + \beta_A a + \beta_{MA} m a$$
+```
+
+When the code comes back, match each part of the formula to the line that computes it. If a part has no line, or a line has no part, find out why before you use the output.
+
 # 2 Introduce a theorem with a sentence
 
 The line before a theorem, lemma or algorithm should be a complete sentence, or end with a colon. Do not let a heading such as “Theorem” finish a sentence that began above it.
 
 > **NOTE:**
 >
-> **Example 11 (Introducing a theorem)**  
+> **Example 12 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -286,13 +324,13 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 12 (Displaying the normal equations)**  
+> **Example 13 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
 > > ✅ Setting the gradient to zero yields the normal equations:
 > >
-> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{4}$$
+> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{5}$$
 >
 > In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.
 
@@ -300,17 +338,17 @@ A displayed formula is part of the sentence around it, so it ends with the punct
 
 > **NOTE:**
 >
-> **Example 13 (Punctuating a display)**  
+> **Example 14 (Punctuating a display)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) of the outcomes is:
 > >
-> > $$\smean{\outvar} = \avgin \outvari \tag{5}$$
+> > $$\smean{\outvar} = \avgin \outvari \tag{6}$$
 > >
 > > where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
 > >
 > > ✅ The sample mean of the outcomes is
 > >
-> > $$\smean{\outvar} = \avgin \outvari, \tag{6}$$
+> > $$\smean{\outvar} = \avgin \outvari, \tag{7}$$
 > >
 > > where $\nobs$ is the number of observations.
 >
@@ -342,7 +380,7 @@ A proof, or any derivation that supports a result, never cites a solution to an 
 
 > **NOTE:**
 >
-> **Example 14 (Citing a result div)**  
+> **Example 15 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -364,7 +402,7 @@ Every result div states one result and every solution div answers one exercise, 
 
 > **NOTE:**
 >
-> **Example 15 (Citing a step instead of deriving it)**  
+> **Example 16 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -382,7 +420,7 @@ When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.htm
 
 > **NOTE:**
 >
-> **Example 16 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+> **Example 17 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
@@ -398,7 +436,7 @@ Halmos advises “avoid the use of irrelevant symbols” and states the rule in 
 
 > **NOTE:**
 >
-> **Example 17 (Deleting a symbol that is named and never used)**  
+> **Example 18 (Deleting a symbol that is named and never used)**  
 >
 > > ❌ Every continuous real-valued [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f$ on a compact space is bounded.
 > >
@@ -410,7 +448,7 @@ When you apply a displayed relation to a second object, name the relation or res
 
 > **NOTE:**
 >
-> **Example 18 (Naming the relation instead of tagging it)**  
+> **Example 19 (Naming the relation instead of tagging it)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) also satisfies Equation 3.
 > >
@@ -426,7 +464,7 @@ When a later result treats a parallel or more general case, Halmos advises that 
 
 > **NOTE:**
 >
-> **Example 19 (Defining the lasso in the words of the ridge definition)**  
+> **Example 20 (Defining the lasso in the words of the ridge definition)**  
 >
 > > ❌ The ridge estimate minimizes the [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
 > >
@@ -444,7 +482,7 @@ Halmos advises that “the statement of the theorem should consist of one senten
 
 > **NOTE:**
 >
-> **Example 20 (Moving an aside out of a statement)**  
+> **Example 21 (Moving an aside out of a statement)**  
 >
 > > ❌ Without loss of generality, let $x > 0$. Moreover, the sequence converges.
 > >
@@ -466,7 +504,7 @@ The title may leave out hypotheses that the statement gives, such as “if the s
 
 > **NOTE:**
 >
-> **Example 21 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
+> **Example 22 (Turning result titles into sentences)** These titles come from the [machine learning notes](https://morrison-lab.github.io/lds/).
 >
 > > ❌ Derivative of the logistic function
 > >
@@ -486,7 +524,7 @@ The statement of a result says what its title says twice more: once in words, as
 
 > **NOTE:**
 >
-> **Example 22 (The logistic derivative in words and in symbols)**  
+> **Example 23 (The logistic derivative in words and in symbols)**  
 >
 > > ❌ **The derivative of the logistic function is its value times one minus its value**
 > >
@@ -508,17 +546,17 @@ Name every hypothesis of a result in words, and write the condition in math besi
 
 > **NOTE:**
 >
-> **Example 23 (Markov’s inequality with its hypotheses in words)**  
+> **Example 24 (Markov’s inequality with its hypotheses in words)**  
 >
 > > ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$. Then for every $a > 0$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{7}$$
+> > \tag{8}$$
 > >
 > > ✅ Let $X$ be a nonnegative random variable ($X \ge 0$) with a finite expected value ($\E{X} < \infty$), and let $a$ be a positive number ($a > 0$). Then the probability that $X$ is at least $a$ is at most $\E{X}$ divided by $a$:
 > >
 > > $$\Prf{X \ge a} \le \frac{\E{X}}{a}.
-> > \tag{8}$$
+> > \tag{9}$$
 >
 > The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.
 
@@ -530,7 +568,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 24 (Adding convexity to the one-sided derivative test)**  
+> **Example 25 (Adding convexity to the one-sided derivative test)**  
 >
 > > ❌ Let $c$ be a point where both [one-sided derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative)s of $f$ exist. If the [left-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative) is nonpositive ($f'_-(c) \le 0$) and the [right-hand derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative) is nonnegative ($f'_+(c) \ge 0$), then $c$ is a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer) of $f$.
 > >
@@ -540,7 +578,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 25 (Titling a remark about graphs with loops)**  
+> **Example 26 (Titling a remark about graphs with loops)**  
 >
 > The [theorem on tree paths](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths) covers only graphs with no loops. [A remark after it](https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops) gives the counterexample: a graph with one vertex and one loop.
 >
@@ -575,6 +613,8 @@ Back to top
 ## References
 
 Clement, John. 1982. “Algebra Word Problem Solutions: Thought Processes Underlying a Common Misconception.” *Journal for Research in Mathematics Education* 13 (1): 16–30. <https://doi.org/10.2307/748434>.
+
+Dobson, Annette J., and Adrian G. Barnett. 2018. *An Introduction to Generalized Linear Models*. 4th ed. CRC Press. <https://doi.org/10.1201/9781315182780>.
 
 Halmos, Paul R. 1970. “How to Write Mathematics.” *L’Enseignement Mathématique* 16. <https://doi.org/10.5169/seals-43857>.
 
