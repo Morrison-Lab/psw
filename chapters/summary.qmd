@@ -328,6 +328,8 @@ Follow its link for the reasons and the exceptions.
   and no list of the reader's traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](avoid-cliches.qmd),
   which make prose seem generic or machine-drafted.
+- [Picture both images when two metaphors describe the same subject](avoid-cliches.qmd#mixed-metaphors).
+  If no single object could match both, write the literal claim.
 - [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
   understating your own role misleads as much as overstating it.
 - [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
