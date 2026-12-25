@@ -149,7 +149,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -168,6 +168,11 @@ Give enough detail that another analyst could reproduce the analysis:
   Do not restate every cell.
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 ## Discussion
 

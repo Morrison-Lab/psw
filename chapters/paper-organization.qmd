@@ -478,7 +478,7 @@ Four cases are not forward references to fix:
 - A sentence that names a figure or table placed beside it, such as "Table 2 shows the estimates".
   The reader encounters the table at once.
 - An exercise, with its solution, that asks the question that a following definition or theorem answers,
-  as the [rule to ask before defining](teaching.qmd#ask-before-defining) requires.
+  as the [rule to ask before defining](exercises.qmd#ask-before-defining) requires.
   The exercise uses the idea before its name on purpose,
   and the definition or theorem that follows it gives the name.
 

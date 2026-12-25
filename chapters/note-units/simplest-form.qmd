@@ -1,0 +1,8 @@
+Define a quantity in the form that needs the fewest symbols,
+and state the textbook form as a theorem that follows.
+For example, define [variance](defining-terms.qmd#def-variance-expression-and-prose) as the mean squared deviation $\operatorname{E}\left[\operatorname{devn}(X)^2\right]$,
+where $\operatorname{devn}(X) = X - \operatorname{E}[X]$,
+and then prove that it equals $\operatorname{E}[X^2] - (\operatorname{E}[X])^2$.
+
+Parsimony outranks convention when choosing a primary definition.
+The conventional form still appears in the notes, as a named result.
