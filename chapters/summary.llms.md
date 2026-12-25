@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:41:00 (PST)
+Last modified: 2026-12-25 12:58:07 (PST)
 
 > **NOTE:**
 >
@@ -106,19 +106,19 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Put one equals sign on each line](../chapters/derivations.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display. Set three or more equations listed one after another in a sentence as a display, one equation on each row, not as a bullet list unless each equation needs words of its own.
 
-- [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
+- [Distinguish a function from its value](../chapters/functions-variables.llms.md#functions-and-their-values).
 
-- [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/notation.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
+- [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/functions-variables.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
 
-- [Distinguish a random variable from its value](../chapters/notation.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
+- [Distinguish a random variable from its value](../chapters/functions-variables.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 
-- [Say where the randomness comes from](../chapters/notation.llms.md#say-where-the-randomness-comes-from): write “[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)” or “from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)”, not a bare “random” dataset.
+- [Say where the randomness comes from](../chapters/functions-variables.llms.md#say-where-the-randomness-comes-from): write “[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)” or “from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)”, not a bare “random” dataset.
 
 - [Write each parameter with a Greek letter](../chapters/notation.llms.md#writing-parameters-with-greek-letters), such as $\vcoef$ and $\intcoef$ for a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset), and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter, even a capital Alpha that prints like a Latin A.
 
-- [Use the notation that matches a quantity’s name](../chapters/notation.llms.md#matching-names-and-notation), keep the pairing the same everywhere, and show in a definition’s display the quantity that its name describes.
+- [Use the notation that matches a quantity’s name](../chapters/functions-variables.llms.md#matching-names-and-notation), keep the pairing the same everywhere, and show in a definition’s display the quantity that its name describes.
 
-- [Give each quantity](../chapters/notation.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
+- [Give each quantity](../chapters/functions-variables.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
 
 - [Write each symbol through a shared macro](../chapters/notation.llms.md#using-shared-macros).
 

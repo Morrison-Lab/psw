@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:41:00 (PST)
+Last modified: 2026-12-25 12:58:07 (PST)
 
 > **NOTE:**
 >
@@ -174,7 +174,7 @@ When a unit still looks long, ask what could be named and moved out.
 >
 > **Example 6 (Splitting a remark that makes two points)**  
 >
-> > ❌ One remark says that the prediction error of a [fitted value](../chapters/notation.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
+> > ❌ One remark says that the prediction error of a [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
 > >
 > > ✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.
 >

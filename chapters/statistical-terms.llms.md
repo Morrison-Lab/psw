@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:41:00 (PST)
+Last modified: 2026-12-25 12:58:07 (PST)
 
 > **NOTE:**
 >
@@ -79,7 +79,7 @@ Not every fitted model is used to predict outcomes, so “prediction rule” is 
 
 ## 2.3 Write a predicted value with the predicted-value macro
 
-A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro `\predval` takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro `\predvalf{\predvar}` takes a covariate value $\predvar$ and prints the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$, a value of the outcome’s type. The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$, and prints the prediction of candidate $\icand$’s fitted model at $\predvar$. Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere, as [Show the argument on both sides](../chapters/notation.llms.md#exm-argument-both-sides) requires, and write its [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`. For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$, not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$. Write `\predval` only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction $\predval$” in a sentence about predictions in general. Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
+A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro `\predval` takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro `\predvalf{\predvar}` takes a covariate value $\predvar$ and prints the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$, a value of the outcome’s type. The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$, and prints the prediction of candidate $\icand$’s fitted model at $\predvar$. Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere, as [Show the argument on both sides](../chapters/functions-variables.llms.md#exm-argument-both-sides) requires, and write its [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`. For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$, not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$. Write `\predval` only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction $\predval$” in a sentence about predictions in general. Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
 
 ## 2.4 Apply a function to its argument with the macro’s f form
 

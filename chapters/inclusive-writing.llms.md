@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:41:00 (PST)
+Last modified: 2026-12-25 12:58:07 (PST)
 
 > **NOTE:**
 >
@@ -242,7 +242,7 @@ For a formula, say each symbol’s meaning in words at first use, and then say w
 >
 > ✅ Let $X$ be the $n \times p$ matrix of inputs, with linearly independent columns, and let $y$ be the vector of $n$ outcomes. Let $X^\top$ be the transpose of $X$. The least squares estimate of the coefficients is $\hat\beta = (X^\top X)^{-1} X^\top y$. In words, $\hat\beta$ is the coefficient vector that makes the sum of squared prediction errors on the training data as small as possible.
 
-The [Mathematical notation](../chapters/notation.llms.md) chapter has more rules for notation.
+The [Label every inline symbol](../chapters/functions-variables.llms.md#label-every-inline-symbol) section gives the matching rule for one symbol, and the [Mathematical notation](../chapters/notation.llms.md) chapter has more rules for notation.
 
 ## 3.3 Use examples that every reader knows
 

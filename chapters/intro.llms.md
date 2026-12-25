@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:41:00 (PST)
+Last modified: 2026-12-25 12:58:07 (PST)
 
 > **NOTE:**
 >
@@ -68,6 +68,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Naming terms](../chapters/naming-terms.llms.md)
   - [Linking terms and making assumptions explicit](../chapters/referring-to-terms.llms.md)
   - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
+  - [Notation for functions and variables](../chapters/functions-variables.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
