@@ -5,8 +5,8 @@ while you stand beside it.
 Write it for that visitor:
 
 - **Decide what you want from the visitor**:
-  You may want criticism, a collaborator, or a job.
-  Choose the content and the style for that purpose [@erren2007posters].
+  You may want a discussion, a collaborator, or someone to try your method.
+  Choose the content and the style for that purpose [@erren2007posters, Rule 1].
 - **State the main finding in large type**:
   Write one plain sentence that a visitor from another field can follow,
   and make it the largest text on the poster after the title.
@@ -14,15 +14,17 @@ Write it for that visitor:
   Put them in smaller type beside the main finding.
 - **Cut the text**:
   Do not paste in the paper.
-  One careful graph often says more than hundreds of words [@erren2007posters].
+  Replace a paragraph with a graph
+  wherever the graph shows the same finding [@erren2007posters, Rule 8].
 - **Show the reading order**:
   Leave white space between the parts,
-  and number the parts or join them with arrows.
+  and number the parts or join them with arrows [@erren2007posters, Rule 7].
 - **Make the text large enough**:
   Use no type smaller than 24 points, <!-- check-term-links: allow: a unit of type size, not points in a space -->
-  and put the main points at eye level [@erren2007posters]. <!-- check-term-links: allow: the main ideas, not points in a space -->
+  and put the main points at eye level [@erren2007posters, Rule 7]. <!-- check-term-links: allow: the main ideas, not points in a space -->
 - **Make yourself reachable**:
-  Print your email address and one short link to the paper or the poster file.
+  Print your email address
+  and one short link to the paper or the poster file [@erren2007posters, Rule 10].
 
 ::: {#exm-poster-finding}
 
@@ -52,14 +54,16 @@ The geoscientist Martin Trauth [objects](https://www.insidehighered.com/news/201
 that the sentence wastes space that the content needs.
 Two studies compared the design with traditional posters:
 
-- @lewis2025poster randomized 94 people at a medical conference to a traditional poster or a billboard poster with the same content.
-  The two groups scored about the same on a 10-question test
-  (means of 6.8 and 7.3).
+- @lewis2025poster compared 94 people at a medical conference.
+  Each was randomly assigned to read a traditional poster or a billboard poster with the same content.
+  On a 10-question test, the billboard group averaged 7.3 and the traditional group 6.8,
+  a difference that was not statistically significant.
   On the two questions about the main message,
-  the billboard group scored higher (means of 1.5 and 1.8 out of 2),
-  but the authors call that comparison exploratory.
-- @oronje2024billboard surveyed visitors at a conference that had posters of both kinds.
-  Of the 33 visitors who answered,
+  the billboard group averaged 1.8 out of 2 and the traditional group 1.5.
+  The authors call that second comparison exploratory.
+- @oronje2024billboard asked for opinions at two conferences,
+  one of which had posters of both kinds.
+  Of the 33 visitors who answered there,
   82% preferred the billboard design for understanding the main message,
   and 67% preferred the traditional design for understanding the details and the rigor of the study.
   Morrison is an author of this preprint.
