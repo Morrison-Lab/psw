@@ -23,6 +23,8 @@ Separate several values with a space.
 - `scope` is `diff` when the check can limit itself to the lines that a pull request adds, and `whole tree` when it cannot.
 - `result` is `fails` or `warns`.
   It follows the setting in this repository's workflow, or the check's default when this repository sets none.
+  `check-avoided-words` is listed as `warns`, but it always fails on three of its rules:
+  the vague noun for an unnamed item, vague attribution, and a parenthetical link that repeats the words before it.
   This repository's `annotation-gate` check also fails a pull request on a warning.
 - `runs_in_psw` is `no` when only other repositories run the check.
 
@@ -30,10 +32,16 @@ Separate several values with a space.
 
 - **Add a rule:** add its row beside the other rows of its chapter.
 - **Move or rename a rule:** update `title`, `chapter`, and `anchor`, and keep `id`.
-- **Add a section that states no rule:** put `<!-- not-a-rule: the reason -->` on its heading line.
+- **Add a section that states no rule:** put `<!-- not-a-rule: the reason -->` on its heading line, before any `{#id}`.
+  Pandoc drops an id that a comment follows.
+  A heading that only groups other headings needs neither a row nor a comment.
+- **Add an anchor that marks no rule:** put the same comment on the anchor's line.
 - **Add a check for a rule:** name it in `checks`, and give it a row in `checks.csv`.
 
-[`tools/check_rules.py`](../tools/check_rules.py) enforces the rows:
+[`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
+or that names a check with no row in `checks.csv`.
+Reviewers check that the `source`, `maxim`, `fragment`, and `checks` values are true.
+Run it before the first push:
 
 ```bash
 python3 tools/check_rules.py --base origin/main

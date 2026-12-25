@@ -5,27 +5,30 @@
 The registry has one row per writing rule in this guide.
 `data/README.md` describes its columns.
 
-Four findings fail the check:
+These findings fail the check:
 
 - a row is malformed: a missing value, a repeated id or place,
   a maxim that is not one of Grice's four, or a check that `data/checks.csv` does not list;
 - a row points at a chapter or an anchor that does not exist,
   or its title differs from the heading at that anchor;
 - the Summary links a rule that has no row;
-- a pull request adds a section with no row.
-  Only sections that the base branch lacks count, so older ones never block unrelated work.
+- a pull request adds a section, or a `[]{#rule-id}` anchor for a rule inside one, with no row;
+- a pull request changes a row's id, or deletes the row of a rule that is still in its chapter.
 
-A new section that states no rule takes a comment on its heading line,
-`<!-- not-a-rule: the reason -->`.
-A heading that only groups other headings needs no row and no comment.
+The last two compare with the base branch, so older sections never block unrelated work.
+
+A new section or anchor that states no rule takes a comment on its line,
+`<!-- not-a-rule: the reason -->`, before the heading's `{#id}`.
+A heading with other headings under it and no text of its own needs no row and no comment.
 
 Usage: `python3 tools/check_rules.py [--base origin/main]`.
-Without `--base`, the last finding is skipped, since nothing says which sections are new.
+Without `--base`, the comparison with the base branch is skipped.
 """
 
 import argparse
 import csv
 import dataclasses
+import datetime
 import pathlib
 import posixpath
 import re
@@ -55,7 +58,10 @@ HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
 ATTRIBUTES = re.compile(r"\s*\{([^{}]*)\}\s*$")
 COMMENT = re.compile(r"<!--.*?-->")
 NOT_A_RULE = re.compile(r"<!--\s*not-a-rule:\s*\S.*?-->")
-SPAN_ID = re.compile(r"\[\]\{#([\w-]+)[^}]*\}")
+SPAN = re.compile(r"\[\]\{#([\w-]+)[^}]*\}")
+EMPHASIS = re.compile(r"(?<!\w)_(\S(?:.*?\S)?)_(?!\w)")
+# Pandoc prints an `{#id}` that a comment follows, and drops the id.
+ID_BEFORE_COMMENT = re.compile(r"\{#[^{}]*\}\s*<!--")
 LINK = re.compile(r"\[([^\[\]]*)\]\([^()]*\)")
 SUMMARY_LINK = re.compile(r"\]\(([\w-]+\.qmd)#([^()\s]+)\)")
 
@@ -70,8 +76,23 @@ class Section:
     file: str
     line: int
     exempt: bool
-    groups_others: bool = False
+    id_is_lost: bool = False
+    has_text: bool = False
+    has_children: bool = False
     spans: list = dataclasses.field(default_factory=list)
+    exempt_spans: set = dataclasses.field(default_factory=set)
+
+    @property
+    def only_groups(self):
+        """Whether the heading only groups the headings under it."""
+        return self.has_children and not self.has_text
+
+    def add_spans(self, line):
+        """Record the anchors on a line of the section."""
+        anchors = SPAN.findall(line)
+        self.spans += anchors
+        if NOT_A_RULE.search(line):
+            self.exempt_spans.update(anchors)
 
 
 def working_tree(path):
@@ -95,11 +116,17 @@ def expanded_lines(path, read):
     if text is None:
         return
     fence = None
+    in_comment = False
     front_matter = text.startswith("---\n")
     for number, line in enumerate(text.splitlines(), 1):
         if front_matter:
             front_matter = number == 1 or line != "---"
             continue
+        if fence is None:
+            opened = in_comment or "<!--" in COMMENT.sub("", line)
+            was_in_comment, in_comment = in_comment, opened and "-->" not in COMMENT.sub("", line)
+            if was_in_comment:
+                continue
         mark = FENCE.match(line)
         if mark and fence is None:
             fence = mark.group(1)
@@ -115,7 +142,7 @@ def expanded_lines(path, read):
 def plain(title):
     """A heading's text without its comments, links, and code or emphasis marks."""
     title = LINK.sub(r"\1", COMMENT.sub("", title))
-    return " ".join(re.sub(r"[`*]", "", title).split())
+    return " ".join(EMPHASIS.sub(r"\1", re.sub(r"[`*]", "", title)).split())
 
 
 def automatic_anchor(title):
@@ -136,18 +163,20 @@ def sections(path, read):
         heading = HEADING.match(line)
         if depth or not heading:
             if found:
-                found[-1].spans += SPAN_ID.findall(line)
+                found[-1].add_spans(line)
+                found[-1].has_text |= not depth and bool(SPAN.sub("", COMMENT.sub("", line)).strip())
             continue
-        exempt = bool(NOT_A_RULE.search(line))
-        text = COMMENT.sub("", heading.group(2)).strip()
+        text = SPAN.sub("", COMMENT.sub("", heading.group(2))).strip()
         attributes = ATTRIBUTES.search(text)
         explicit = re.search(r"#([^\s}]+)", attributes.group(1)) if attributes else None
         title = plain(ATTRIBUTES.sub("", text))
         level = len(heading.group(1))
         if found and level > found[-1].level:
-            found[-1].groups_others = True
+            found[-1].has_children = True
         anchor = explicit.group(1) if explicit else automatic_anchor(title)
-        found.append(Section(title, anchor, level, file, number, exempt))
+        found.append(Section(title, anchor, level, file, number, bool(NOT_A_RULE.search(line)),
+                             id_is_lost=bool(ID_BEFORE_COMMENT.search(line))))
+        found[-1].add_spans(line)
     return found
 
 
@@ -161,6 +190,19 @@ def chapter_paths(ref=None):
         names = [name for name in listed.stdout.splitlines() if name.endswith(".qmd")]
     return sorted(name for name in names
                   if name not in NOT_CHAPTERS and not name.startswith("chapters/_"))
+
+
+def anchors_of(page):
+    """Every anchor of a page's headings and of the rules inside its sections."""
+    return {anchor for section in page for anchor in [section.anchor, *section.spans]}
+
+
+def is_date(text):
+    """Whether the text is a real date written as 2026-12-25."""
+    try:
+        return datetime.date.fromisoformat(text).isoformat() == text
+    except ValueError:
+        return False
 
 
 def read_table(path, columns, read):
@@ -202,7 +244,7 @@ def check_values(rows, known_checks):
             messages.append(f"the id {row['id']} is used twice")
         if place in places:
             messages.append(f"{row['chapter']}#{row['anchor']} has two rows")
-        if row["added"] and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["added"]):
+        if row["added"] and not is_date(row["added"]):
             messages.append("added must be a date such as 2026-12-25")
         messages += [f"{maxim} is not one of Grice's maxims"
                      for maxim in row["maxim"].split() if maxim not in MAXIMS]
@@ -223,8 +265,7 @@ def check_places(rows, pages):
             problems.append((RULES, row["line"], f"chapters/{row['chapter']} is not a chapter"))
             continue
         titles = {section.anchor: section.title for section in page}
-        spans = {span for section in page for span in section.spans}
-        if row["anchor"] not in titles and row["anchor"] not in spans:
+        if row["anchor"] not in anchors_of(page):
             problems.append((RULES, row["line"],
                              f"{row['chapter']} has no anchor #{row['anchor']}; "
                              "update the row when a rule moves or its heading changes"))
@@ -235,9 +276,17 @@ def check_places(rows, pages):
     return problems
 
 
-def check_summary(rows, read):
+def check_heading_lines(pages):
+    """Headings whose comment makes Pandoc drop their id."""
+    return [(section.file, section.line, "put the comment before the heading's {#id}, not after it")
+            for page in pages.values() for section in page if section.id_is_lost]
+
+
+def check_summary(rows, pages, read):
     """Rules that the Summary links and the registry lacks."""
     listed = {(row["chapter"], row["anchor"]) for row in rows}
+    listed |= {(path.removeprefix("chapters/"), section.anchor)
+               for path, page in pages.items() for section in page if section.only_groups}
     problems = []
     for number, line in enumerate((read(SUMMARY) or "").splitlines(), 1):
         problems += [(SUMMARY, number, f"{chapter}#{anchor} has no row in {RULES}")
@@ -250,26 +299,49 @@ def check_summary(rows, read):
 DIV_PREFIXES = ("exm-", "def-", "fig-", "tbl-", "thm-", "exr-", "sol-", "eq-", "rem-")
 
 
-def check_new_sections(rows, pages, base_pages):
-    """Sections that the base branch lacks and that have no row."""
+def rule_anchors(section):
+    """The anchors of a section that need a row when they are new."""
+    own = [] if section.exempt or section.only_groups else [section.anchor]
+    return own + [span for span in section.spans if span not in section.exempt_spans]
+
+
+def check_new_rules(rows, pages, base_pages):
+    """Sections and anchors that the base branch lacks and that have no row."""
     listed = {(f"chapters/{row['chapter']}", row["anchor"]) for row in rows}
-    # An anchor that moved to another chapter is not new.
-    known = {section.anchor for page in base_pages.values() for section in page}
+    places = {(path, anchor) for path, page in pages.items() for anchor in anchors_of(page)}
+    base = {(path, anchor) for path, page in base_pages.items() for anchor in anchors_of(page)}
+    # An anchor that left its chapter for another one is not new.
+    moved = {anchor for _, anchor in base - places}
     return [
         (section.file, section.line,
-         f"the section \"{section.title}\" has no row in {RULES}. "
-         f"Add one for {path.removeprefix('chapters/')}#{section.anchor}, "
-         "or put `<!-- not-a-rule: the reason -->` on the heading line if it states no rule")
+         f"{path.removeprefix('chapters/')}#{anchor} is new and has no row in {RULES}. "
+         "Add one, or put `<!-- not-a-rule: the reason -->` on its line if it states no rule")
         for path, page in pages.items()
         for section in page
-        if section.anchor not in known
-        and (path, section.anchor) not in listed
-        and not section.exempt
-        and not section.groups_others
+        for anchor in rule_anchors(section)
+        if (path, anchor) not in base | listed and anchor not in moved
     ]
 
 
-def find_problems(read, pages, base_pages=None):
+def check_lost_rows(rows, pages, base_rows):
+    """Rows of the base branch that are gone or have a new id, while their rule remains."""
+    ids = {row["id"] for row in rows}
+    by_place = {(row["chapter"], row["anchor"]): row for row in rows}
+    problems = []
+    for old in base_rows:
+        place = (old["chapter"], old["anchor"])
+        if old["id"] in ids:
+            continue
+        if place in by_place:
+            problems.append((RULES, by_place[place]["line"],
+                             f"the id of this row was {old['id']}; ids never change"))
+        elif old["anchor"] in anchors_of(pages.get(f"chapters/{old['chapter']}", [])):
+            problems.append((RULES, 1, f"the row {old['id']} is gone, "
+                                       f"but {old['chapter']}#{old['anchor']} is still there"))
+    return problems
+
+
+def find_problems(read, pages, base_pages=None, base_rows=()):
     """Every finding, as (file, line, message)."""
     rules, rule_problems = read_table(RULES, RULE_COLUMNS, read)
     checks, check_problems = read_table(CHECKS, CHECK_COLUMNS, read)
@@ -280,9 +352,11 @@ def find_problems(read, pages, base_pages=None):
     problems += check_table(checks)
     problems += check_values(rules, {row["check"] for row in checks})
     problems += check_places(rules, pages)
-    problems += check_summary(rules, read)
+    problems += check_heading_lines(pages)
+    problems += check_summary(rules, pages, read)
     if base_pages is not None:
-        problems += check_new_sections(rules, pages, base_pages)
+        problems += check_new_rules(rules, pages, base_pages)
+        problems += check_lost_rows(rules, pages, base_rows)
     return problems
 
 
@@ -291,11 +365,18 @@ def main():
     parser.add_argument("--base", help="the commit that new sections are counted from")
     base = parser.parse_args().base
     pages = {path: sections(path, working_tree) for path in chapter_paths()}
-    base_pages = None
+    base_pages, base_rows = None, []
     if base:
+        if subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"{base}^{{commit}}"],
+                          cwd=ROOT, stdout=subprocess.DEVNULL).returncode:
+            sys.exit(f"error: git has no commit {base}; fetch it first")
         read_base = at_commit(base)
         base_pages = {path: sections(path, read_base) for path in chapter_paths(base)}
-    problems = find_problems(working_tree, pages, base_pages)
+        # The base branch has no registry until the pull request that adds it merges.
+        base_rows, _ = read_table(RULES, RULE_COLUMNS, read_base)
+    else:
+        print("No --base given, so new and lost rules were not checked.")
+    problems = find_problems(working_tree, pages, base_pages, base_rows)
     for file, line, message in problems:
         print(f"::error file={file},line={line},title=Rule registry::{message}")
     print(f"Read {sum(map(len, pages.values()))} sections in {len(pages)} chapters: "

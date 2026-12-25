@@ -2,28 +2,44 @@
 """Tests for `tools/check_rules.py`. Run: python3 -m unittest discover -s tools/tests"""
 
 import pathlib
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+TOOL = pathlib.Path(__file__).resolve().parent.parent / "check_rules.py"
+sys.path.insert(0, str(TOOL.parent))
 import check_rules  # noqa: E402
 
 PAGE = "chapters/page.qmd"
+OTHER = "chapters/other.qmd"
+PART_FILE = "chapters/page/part.qmd"
 CHAPTER = """---
 title: "Page"
+# A comment in the front matter
 ---
 
 # First rule
 
 Text with an anchor. []{#folded-rule}
 
-::: {#exm-one}
+:::: {#exm-one}
+::: {.panel}
 ## Not a heading of the page
 :::
+## Not a heading of the page either
+::::
 
-```md
-# Not a heading either
+````md
 ```
+# Not a heading in a nested code block
+```
+````
+
+<!--
+# Not a heading in a comment
+-->
 
 # A group
 
@@ -35,113 +51,237 @@ HEADER = "id,title,chapter,anchor,added,source,maxim,fragment,checks\n"
 FIRST = "first,First rule,page.qmd,first-rule,2026-12-25,psw#1,Quality,,check-a\n"
 FOLDED = "folded,A folded rule,page.qmd,folded-rule,2026-12-25,,,,\n"
 NAMED = "named,Name it (always),page.qmd,name-it,2026-12-25,,Quantity Manner,,\n"
+RULES = HEADER + FIRST + FOLDED + NAMED
+GUIDE = {
+    PAGE: CHAPTER,
+    PART_FILE: PART,
+    check_rules.SUMMARY: "- [First](page.qmd#first-rule)\n",
+    check_rules.CHECKS: CHECKS,
+    check_rules.RULES: RULES,
+}
 
 
-def problems(rules=HEADER + FIRST + FOLDED + NAMED, base=None, **changes):
-    """The messages for a small guide, with some of its files replaced."""
-    files = {
-        PAGE: CHAPTER,
-        "chapters/page/part.qmd": PART,
-        check_rules.SUMMARY: "- [First](page.qmd#first-rule)\n",
-        check_rules.CHECKS: CHECKS,
-        check_rules.RULES: rules,
-    }
-    files.update({"page": {PAGE: changes.get("page")},
-                  "summary": {check_rules.SUMMARY: changes.get("summary")},
-                  "checks": {check_rules.CHECKS: changes.get("checks")}}[next(iter(changes))]
-                 if changes else {})
-    pages = {PAGE: check_rules.sections(PAGE, files.get)}
-    base_pages = None if base is None else {PAGE: check_rules.sections(PAGE, {PAGE: base}.get)}
-    found = check_rules.find_problems(files.get, pages, base_pages)
+def changed(changes):
+    """The small guide with some files replaced, or removed when None."""
+    return {path: text for path, text in {**GUIDE, **changes}.items() if text is not None}
+
+
+def read_pages(files):
+    """The sections of each chapter of a guide."""
+    names = [name for name in files if name.count("/") == 1 and name.endswith(".qmd")]
+    return {name: check_rules.sections(name, files.get)
+            for name in names if name not in check_rules.NOT_CHAPTERS}
+
+
+def messages(changes=None, base=None):
+    """The findings for a changed guide, compared with a base guide when there is one."""
+    files = changed(changes or {})
+    base_pages, base_rows = None, []
+    if base is not None:
+        base_files = changed(base)
+        base_pages = read_pages(base_files)
+        base_rows, _ = check_rules.read_table(check_rules.RULES, check_rules.RULE_COLUMNS, base_files.get)
+    found = check_rules.find_problems(files.get, read_pages(files), base_pages, base_rows)
     return [message for _, _, message in found]
 
 
+class Findings(unittest.TestCase):
+    def assert_one(self, found, words):
+        self.assertEqual(len(found), 1, found)
+        self.assertIn(words, found[0])
+
+    def assert_rules(self, rules, words):
+        self.assert_one(messages({check_rules.RULES: rules}), words)
+
+
 class ReadsChapters(unittest.TestCase):
-    def test_reads_headings_through_includes_and_outside_divs_and_code(self):
-        found = check_rules.sections(PAGE, {PAGE: CHAPTER, "chapters/page/part.qmd": PART}.get)
-        self.assertEqual([section.anchor for section in found], ["first-rule", "a-group", "name-it"])
-        self.assertEqual(found[0].spans, ["folded-rule"])
-        self.assertEqual([section.groups_others for section in found], [False, True, False])
+    def test_reads_headings_outside_divs_code_comments_and_front_matter(self):
+        first, group, named = read_pages(GUIDE)[PAGE]
+        self.assertEqual([first.anchor, group.anchor, named.anchor], ["first-rule", "a-group", "name-it"])
+        self.assertEqual((named.title, named.file, named.line), ("Name it (always)", PART_FILE, 1))
+        self.assertEqual(first.spans, ["folded-rule"])
+        self.assertEqual([first.only_groups, group.only_groups, named.only_groups], [False, True, False])
 
     def test_automatic_anchor_matches_pandoc(self):
         for title, anchor in [("Set `code-fold` by what it does", "set-code-fold-by-what-it-does"),
                               ("Restrictive vs. non-restrictive: that", "restrictive-vs.-non-restrictive-that"),
                               ("Keep \u201cthis\u201d and the reader\u2019s place", "keep-this-and-the-readers-place"),
+                              ("Use _exact_ words, not snake_case_names", "use-exact-words-not-snake_case_names"),
                               ("3 rules", "rules")]:
             self.assertEqual(check_rules.automatic_anchor(check_rules.plain(title)), anchor)
 
+    def test_an_empty_span_is_not_the_heading_id(self):
+        section, = check_rules.sections(PAGE, {PAGE: "# Appositive fronting []{#old-name}\n"}.get)
+        self.assertEqual((section.title, section.anchor, section.spans),
+                         ("Appositive fronting", "appositive-fronting", ["old-name"]))
 
-class ChecksRows(unittest.TestCase):
-    def assert_one(self, found, words):
-        self.assertEqual(len(found), 1, found)
-        self.assertIn(words, found[0])
 
+class ChecksRows(Findings):
     def test_a_complete_registry_passes(self):
-        self.assertEqual(problems(base=CHAPTER), [])
+        self.assertEqual(messages(base={}), [])
+
+    def test_missing_file(self):
+        self.assert_one(messages({check_rules.RULES: None}), "the file is missing")
 
     def test_wrong_header(self):
-        self.assert_one(problems(rules="id,title\n" + FIRST), "the header must be")
+        self.assert_rules("id,title\n" + FIRST, "the header must be")
 
     def test_wrong_field_count(self):
-        found = problems(rules=HEADER + FIRST + FOLDED + NAMED + "x,y\n")
-        self.assert_one(found, "must have 9 fields")
+        self.assert_rules(RULES + "x,y\n", "must have 9 fields")
 
     def test_repeated_id(self):
-        self.assert_one(problems(rules=HEADER + FIRST + FOLDED + NAMED.replace("named", "first")),
-                        "used twice")
+        self.assert_rules(HEADER + FIRST + FOLDED + NAMED.replace("named", "first"), "used twice")
 
     def test_repeated_place(self):
-        self.assert_one(problems(rules=HEADER + FIRST + FIRST.replace("first,", "again,") + NAMED),
-                        "has two rows")
+        self.assert_rules(HEADER + FIRST + FIRST.replace("first,", "again,") + NAMED, "has two rows")
 
     def test_missing_value(self):
-        self.assert_one(problems(rules=HEADER + FIRST.replace("first,", ",", 1)), "id is empty")
+        self.assert_rules(HEADER + FIRST.replace("first,", ",", 1), "id is empty")
 
-    def test_bad_date(self):
-        self.assert_one(problems(rules=HEADER + FIRST.replace("2026-12-25", "December")), "must be a date")
+    def test_impossible_date(self):
+        self.assert_rules(HEADER + FIRST.replace("2026-12-25", "2026-99-99"), "must be a date")
 
     def test_unknown_maxim(self):
-        self.assert_one(problems(rules=HEADER + FIRST.replace("Quality", "Brevity")), "Brevity")
+        self.assert_rules(HEADER + FIRST.replace("Quality", "Brevity"), "Brevity")
 
     def test_unknown_check(self):
-        self.assert_one(problems(rules=HEADER + FIRST.replace("check-a", "check-b")), "check-b is not in")
+        self.assert_rules(HEADER + FIRST.replace("check-a", "check-b"), "check-b is not in")
 
     def test_bad_check_value(self):
-        self.assert_one(problems(checks=CHECKS.replace("fails", "blocks")), "result must be one of")
+        self.assert_one(messages({check_rules.CHECKS: CHECKS.replace("fails", "blocks")}), "result must be one of")
+
+    def test_repeated_check(self):
+        self.assert_one(messages({check_rules.CHECKS: CHECKS + "check-a,diff,fails,yes\n"}), "listed twice")
 
     def test_missing_chapter(self):
-        self.assert_one(problems(rules=HEADER + FIRST + NAMED.replace("page.qmd", "gone.qmd")),
-                        "is not a chapter")
+        self.assert_rules(HEADER + FIRST + NAMED.replace("page.qmd", "gone.qmd"), "is not a chapter")
 
     def test_missing_anchor(self):
-        self.assert_one(problems(rules=HEADER + FIRST + NAMED.replace(",name-it", ",old-name")),
-                        "has no anchor #old-name")
+        self.assert_rules(HEADER + FIRST + NAMED.replace(",name-it", ",old-name"), "has no anchor #old-name")
 
     def test_stale_title(self):
-        self.assert_one(problems(rules=HEADER + FIRST.replace("First rule", "Old rule")),
-                        "the heading at #first-rule")
+        self.assert_rules(HEADER + FIRST.replace("First rule", "Old rule"), "the heading at #first-rule")
+
+    def test_a_comment_after_the_heading_id(self):
+        self.assert_one(messages({PART_FILE: PART.strip() + " <!-- not-a-rule: a list -->\n"}),
+                        "put the comment before")
 
 
-class ChecksCompleteness(unittest.TestCase):
-    def test_a_rule_that_the_summary_links(self):
-        found = problems(rules=HEADER + FIRST, summary="- [Name](page.qmd#name-it) and [x](page.qmd#exm-one)\n")
-        self.assertEqual(found, ["page.qmd#name-it has no row in data/rules.csv"])
+class ChecksTheSummary(Findings):
+    def summary(self, target):
+        return messages({check_rules.RULES: HEADER + FIRST, check_rules.SUMMARY: f"- [Rule](page.qmd#{target})\n"})
+
+    def test_a_linked_rule_needs_a_row(self):
+        self.assert_one(self.summary("name-it"), "page.qmd#name-it has no row")
+
+    def test_a_linked_group_or_example_does_not(self):
+        self.assertEqual(self.summary("a-group") + self.summary("exm-one"), [])
+
+
+class ComparesWithTheBase(Findings):
+    def added(self, text):
+        """The findings when a pull request adds text to the end of the page."""
+        return messages({PAGE: CHAPTER + text}, base={})
 
     def test_a_new_section(self):
-        found = problems(rules=HEADER + FIRST, base="# First rule\n")
-        self.assertEqual(len(found), 1, found)
-        self.assertIn("page.qmd#name-it", found[0])
+        self.assert_one(self.added("\n# New rule\n"), "page.qmd#new-rule is new")
 
-    def test_an_old_section_is_not_reported(self):
-        self.assertEqual(problems(rules=HEADER + FIRST, base="# First rule\n\n# Name it\n"), [])
+    def test_a_new_section_with_a_row_passes(self):
+        row = "new,New rule,page.qmd,new-rule,2026-12-25,,,,\n"
+        found = messages({PAGE: CHAPTER + "\n# New rule\n", check_rules.RULES: RULES + row}, base={})
+        self.assertEqual(found, [])
+
+    def test_a_new_anchor_for_a_folded_rule(self):
+        self.assert_one(self.added("\nText. []{#new-rule}\n"), "page.qmd#new-rule is new")
+
+    def test_an_old_section_with_no_row_is_not_reported(self):
+        self.assertEqual(messages({PAGE: CHAPTER + "\n# Old\n"}, base={PAGE: CHAPTER + "\n# Old\n"}), [])
 
     def test_a_section_marked_not_a_rule(self):
-        page = "# First rule\n\n# Reading <!-- not-a-rule: a list of links -->\n"
-        self.assertEqual(problems(rules=HEADER + FIRST, base="# First rule\n", page=page), [])
+        self.assertEqual(self.added("\n# Reading <!-- not-a-rule: a list of links -->\n"), [])
+        self.assertEqual(self.added("\n[]{#spot} <!-- not-a-rule: a link target -->\n"), [])
 
     def test_a_mark_without_a_reason_does_not_count(self):
-        page = "# First rule\n\n# Reading <!-- not-a-rule: -->\n"
-        self.assertEqual(len(problems(rules=HEADER + FIRST, base="# First rule\n", page=page)), 1)
+        self.assert_one(self.added("\n# Reading <!-- not-a-rule: -->\n"), "page.qmd#reading is new")
+
+    def test_a_new_group_needs_no_row_unless_it_has_its_own_text(self):
+        child = "\n## Example <!-- not-a-rule: an example -->\n"
+        self.assertEqual(self.added("\n# New group\n" + child), [])
+        self.assert_one(self.added("\n# New rule\n\nGrade twice.\n" + child), "page.qmd#new-rule is new")
+
+    def test_an_anchor_that_another_chapter_already_has_is_still_new(self):
+        found = messages({OTHER: "# First rule\n"}, base={})
+        self.assert_one(found, "other.qmd#first-rule is new")
+
+    def test_a_section_that_moved_to_another_chapter_is_not_new(self):
+        found = messages({PAGE: CHAPTER, OTHER: "# Old\n"}, base={PAGE: CHAPTER + "\n# Old\n"})
+        self.assertEqual(found, [])
+
+    def test_a_deleted_row(self):
+        self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), "the row named is gone")
+
+    def test_a_deleted_rule_may_lose_its_row(self):
+        self.assertEqual(messages({PART_FILE: "", check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), [])
+
+    def test_a_changed_id(self):
+        self.assert_one(messages({check_rules.RULES: RULES.replace("named,", "renamed,")}, base={}),
+                        "the id of this row was named")
+
+
+class RunsInARepository(unittest.TestCase):
+    """The script itself, in a small Git repository."""
+
+    def setUp(self):
+        self.root = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.root)
+        (self.root / "tools").mkdir()
+        shutil.copy(TOOL, self.root / "tools")
+        for path, text in {**GUIDE, "chapters/intro.qmd": "# About\n"}.items():
+            self.write(path, text)
+        self.git("init", "-q")
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "-qm", "Base")
+
+    def write(self, path, text):
+        file = self.root / path
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(text, encoding="utf-8")
+
+    def git(self, *arguments):
+        subprocess.run(["git", *arguments], cwd=self.root, check=True)
+
+    def run_check(self, base):
+        return subprocess.run([sys.executable, "tools/check_rules.py", "--base", base], cwd=self.root,
+                              capture_output=True, text=True)
+
+    def test_an_unchanged_guide_passes(self):
+        result = self.run_check("HEAD")
+        self.assertEqual((result.returncode, result.stderr), (0, ""), result.stdout)
+        self.assertIn("Read 3 sections in 1 chapters: 0 problem(s).", result.stdout)
+
+    def test_an_old_section_with_no_row_passes(self):
+        self.write(check_rules.RULES, HEADER + FIRST + FOLDED + NAMED)
+        self.write(PAGE, CHAPTER + "\n# Old\n")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "-qam", "Old")
+        self.assertEqual(self.run_check("HEAD").returncode, 0)
+
+    def test_a_new_section_fails_only_against_a_base(self):
+        self.write(PAGE, CHAPTER + "\n# New rule\n")
+        result = self.run_check("HEAD")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn(f"::error file={PAGE},line=", result.stdout)
+        result = self.run_check("")
+        self.assertEqual(result.returncode, 0)
+        self.assertIn("were not checked", result.stdout)
+
+    def test_a_deleted_row_fails(self):
+        self.write(check_rules.RULES, HEADER + FIRST + FOLDED)
+        self.assertEqual(self.run_check("HEAD").returncode, 1)
+
+    def test_a_missing_base_says_so(self):
+        result = self.run_check("origin/nope")
+        self.assertEqual(result.returncode, 1)
+        self.assertEqual(result.stderr.strip(), "error: git has no commit origin/nope; fetch it first")
 
 
 if __name__ == "__main__":

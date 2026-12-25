@@ -54,6 +54,7 @@ check-iterate-subscripts,diff,fails,yes
 check-joined-clauses,diff,warns,yes
 check-key-equations-displayed,diff,fails,yes
 check-lab-exposition,diff,fails,yes
+check-legend-position,diff,fails,yes
 check-literal-math-letters,diff,warns,yes
 check-local-macros,diff,fails,yes
 check-lone-subfloats,diff,fails,yes
@@ -63,6 +64,7 @@ check-mixed-macro-forms,diff,fails,yes
 check-multipart-exercises,diff,fails,yes
 check-nested-resource-callouts,diff,fails,yes
 check-note-sheet-rows,diff,warns,yes
+check-number-sets,diff,fails,yes
 check-one-div-per-subfile,diff,warns,yes
 check-page-figures,diff,warns,yes
 check-page-length,diff,fails,yes
@@ -79,6 +81,7 @@ check-result-definition-links,diff,warns,yes
 check-result-titles,diff,fails,yes
 check-results-in-remarks,diff,warns,yes
 check-rubric-checklists,diff,warns,yes
+check-self-contained-captions,diff,fails,yes
 check-self-credits,diff,fails,yes
 check-self-reference,diff,fails,yes
 check-serial-comma,diff,fails,yes
@@ -87,10 +90,12 @@ check-simulated-data,diff,warns,yes
 check-single-ask-parts,diff,warns,yes
 check-slide-overflow,whole tree,warns,no
 check-solution-citations,diff,fails,yes
+check-source-credits,diff,fails,no
 check-source-overlap,diff,warns,no
 check-split-solutions,diff,fails,yes
 check-static-figures,diff,warns,yes
 check-stub-sections,diff,fails,yes
+check-table-captions,diff,fails,yes
 check-term-links,diff,fails,yes
 check-title-references,diff,warns,yes
 check-tree-lists,diff,fails,yes
@@ -99,4 +104,6 @@ check-undefined-notation,diff,fails,yes
 check-unexplained-choices,diff,fails,yes
 check-unexplained-contrasts,diff,fails,yes
 check-visualization-figures,diff,fails,yes
+check-wikipedia-further-reading,diff,fails,yes
 check-write-idiom,diff,fails,yes
+lint-changed-lines,diff,fails,yes

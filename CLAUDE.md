@@ -217,7 +217,8 @@ callouts (config + color palette live in `_quarto-website.yml`).
   and adding the label re-runs the check.
 - **Rule registry**: a PR that adds, moves, or renames a rule also updates that rule's row in `data/rules.csv`.
   `data/README.md` describes the columns.
-  `check-rules.yml` fails a new section that has no row and a row whose heading is gone.
+  `check-rules.yml` fails a new section or `[]{#rule-id}` anchor that has no row,
+  a deleted row whose rule remains, and a row whose heading is gone.
   Run `python3 tools/check_rules.py --base origin/main` before the first push.
 - **Re-running the Claude review**: a `/review` comment does not start one here.
   Run the `claude-code-review.yml` workflow with the PR number
