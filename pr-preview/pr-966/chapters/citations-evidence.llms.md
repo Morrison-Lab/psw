@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:21:36 (PST)
+Last modified: 2026-12-24 23:59:22 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -561,7 +561,7 @@ A sentence saying that the notes already did something, such as “these notes h
 > >
 > > ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. Suppose a logistic regression fit on two inputs returned …
 >
-> No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) that the exercise went on to list, so a reader who went looking for the fit would not find one. The ✅ version poses the coefficients as an assumption, which is all that the exercise needs (lds#2356).
+> No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) that the exercise went on to list, so a reader who went looking for the fit would not find one. The ✅ version poses the coefficients as an assumption, which is all that the exercise needs (lds#2356).
 
 Leave a link out only for a reason such as one of the following:
 
@@ -659,7 +659,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page, hyperlink the words themselves to that page. The name of a concept that a definition defines is the exception: cite its sources normally, at the end of the defining sentence, as the [Cite the Wiktionary or Wikipedia entries for a defined name](../chapters/defining-terms.llms.md#cite-defined-name-entries) rule describes (Ezra, 2026-12-16). Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as \[3\] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as `(see the Wikipedia article)` has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in `` Use the [`Smarket` data](#dat-smarket). ``, not `` Use the `Smarket` data (@dat-smarket). ``, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.
 
-Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See `@sec-x` for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Keep the numbered `[@key]` citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as `p. 5`. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry.
+Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See `@sec-x` for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Keep the numbered `[@key]` citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as `p. 5`. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry. A manuscript for a journal does need one, as the [Datasets](../chapters/manuscript-submission.llms.md#cite-datasets) section explains.
 
 > **NOTE:**
 >

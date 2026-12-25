@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:21:36 (PST)
+Last modified: 2026-12-24 23:59:22 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 
@@ -70,12 +70,39 @@ Apply the same habit to a whole project. Before you run the analysis, draft:
 
 A draft shows which parts of the plan you cannot yet state clearly, and those parts are where you need to think more.
 
+# 5 Revise in several passes
+
+Revise a draft more than once, and give each pass one main job. Sommers ([1980](#ref-sommers1980revision)) compared 20 first-year college students with 20 experienced writers. The students mostly changed words. The experienced writers changed the draft at every level, but they looked first for the shape of their argument and worried less about wording until later passes.
+
+This guide suggests working from the largest parts to the smallest, because a sentence that you polish early may be cut later:
+
+1.  **Argument.** Check that the sections lead to your main point in an order that a new reader can follow (see the [Paper organization](../chapters/paper-organization.llms.md) chapter). Move, add, or cut whole sections.
+2.  **Paragraphs.** Check that each paragraph makes one point, and cut any point that the argument does not need.
+3.  **Sentences.** Check the wording against the chapters on [conciseness](../chapters/conciseness.llms.md), [grammar](../chapters/grammar.llms.md), and [word choice](../chapters/word-choice.llms.md).
+
+If a later pass shows a problem with the argument, go back to the first pass.
+
+The novelist Stephen King leaves the first draft of a book for about six weeks before he rereads it, and aims for a second draft that is 10% shorter ([King 2000](#ref-king2000writing)). A break may help you see your own errors, but the evidence is weak:
+
+- In one study, students missed more errors in their own essays than in unfamiliar essays by others. The authors blamed extreme familiarity with the text ([Daneman and Stainton 1993](#ref-daneman1993generation)).
+- Two later experiments found no clear difference between the writer’s own essay and another’s, and a one-week delay did not improve proofreading ([Burgoyne et al. 2023](#ref-burgoyne2023revisiting)).
+
+So take a break if the deadline allows, but do not rely on it. Also ask someone who has not seen the draft to read it, because that reader knows only what the page says.
+
 Back to top
 
 ## References
 
+Burgoyne, Alexander P., Sari Saba-Sadiya, Lauren Julius Harris, Mark W. Becker, Jan W. Brascamp, and David Z. Hambrick. 2023. “Revisiting the Self-Generation Effect in Proofreading.” *Psychological Research* 87 (3): 800–815. <https://doi.org/10.1007/s00426-022-01699-3>.
+
+Daneman, Meredyth, and Murray Stainton. 1993. “The Generation Effect in Reading and Proofreading: Is It Easier or Harder to Detect Errors in One’s Own Writing?” *Reading and Writing* 5 (3): 297–313. <https://doi.org/10.1007/BF01027393>.
+
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. “Improving Students’ Learning with Effective Learning Techniques.” *Psychological Science in the Public Interest* 14 (1): 4–58. <https://doi.org/10.1177/1529100612453266>.
+
+King, Stephen. 2000. *On Writing: A Memoir of the Craft*. Scribner.
 
 Lamport, Leslie. 2019. *Think and Write with Leslie Lamport*. Podcast interview, Mentors.fm. <https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/>.
 
 LearnChangeDo. 2024. *The Highlight Color System for Understanding (and Remembering) Everything You Read*. Medium. <https://medium.com/@LearnChangeDo/the-highlight-color-system-for-understanding-and-remembering-everything-you-read-26757dfdaf1c>.
+
+Sommers, Nancy. 1980. “Revision Strategies of Student Writers and Experienced Adult Writers.” *College Composition and Communication* 31 (4): 378–88. <https://doi.org/10.2307/356588>.
