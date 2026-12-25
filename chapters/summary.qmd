@@ -133,14 +133,14 @@ Follow its link for the reasons and the exceptions.
   split a chain such as $a = b = c$ into the rows of an aligned display.
   Set three or more equations listed one after another in a sentence as a display, one equation on each row,
   not as a bullet list unless each equation needs words of its own.
-- [Distinguish a function from its value](notation.qmd#functions-and-their-values).
-- [Name a function's domain and codomain in words, with "from" and "to"](notation.qmd#naming-domain-and-codomain),
+- [Distinguish a function from its value](functions-variables.qmd#functions-and-their-values).
+- [Name a function's domain and codomain in words, with "from" and "to"](functions-variables.qmd#naming-domain-and-codomain),
   and in arrow notation,
   and keep "maps" for what it does to each element.
-- [Distinguish a random variable from its value](notation.qmd#random-variables-and-their-values):
+- [Distinguish a random variable from its value](functions-variables.qmd#random-variables-and-their-values):
   $Y_i$ before the data, $y_i$ after,
   and call each a "variable" or a "value" in the words too.
-- [Say where the randomness comes from](notation.qmd#say-where-the-randomness-comes-from):
+- [Say where the randomness comes from](functions-variables.qmd#say-where-the-randomness-comes-from):
   write "[randomly sampled](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-random-sample) from a [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)" or "from a [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process)",
   not a bare "random" dataset.
 - [Write each parameter with a Greek letter](notation.qmd#writing-parameters-with-greek-letters),
@@ -148,10 +148,10 @@ Follow its link for the reasons and the exceptions.
   and keep Latin letters for variables, indices, and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
   A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out a map gets a capital Greek letter,
   even a capital Alpha that prints like a Latin A.
-- [Use the notation that matches a quantity's name](notation.qmd#matching-names-and-notation),
+- [Use the notation that matches a quantity's name](functions-variables.qmd#matching-names-and-notation),
   keep the pairing the same everywhere,
   and show in a definition's display the quantity that its name describes.
-- [Give each quantity](notation.qmd#give-each-quantity-its-own-symbol) its own symbol:
+- [Give each quantity](functions-variables.qmd#give-each-quantity-its-own-symbol) its own symbol:
   never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
 - [Define a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes):

@@ -8,7 +8,7 @@ a value of the outcome's type.
 The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$,
 and prints the prediction of candidate $\icand$'s fitted model at $\predvar$.
 Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere,
-as [Show the argument on both sides](notation.qmd#exm-argument-both-sides) requires,
+as [Show the argument on both sides](functions-variables.qmd#exm-argument-both-sides) requires, <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link leads to the rule -->
 and write its [population mean](@pds:def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`.
 For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$,
 not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
