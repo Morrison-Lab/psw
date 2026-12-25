@@ -30,7 +30,7 @@ state the finding separately, with its own support.
 This rule is about the claims that a step uses, not about the statement that you set out to prove.
 For that statement,
 the [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language) section gives the opposite advice:
-state a result at the generality it holds, <!-- check-term-links: allow: quotes the linked section, which uses the term -->
+state a [result](@mcs:def-result) at the generality it holds,
 no narrower than its argument needs.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
