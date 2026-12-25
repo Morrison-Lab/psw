@@ -44,7 +44,8 @@ The help page does not name the unit of length.
 
 The ❌ outline lists topics,
 so it does not show what the paper contributes.
-The ✅ outline states findings, and each one supports the title.
+The ✅ outline states findings,
+and each one supports the title.
 Sentence 1 shows that the mean cell length varied with the dose,
 which is why sentences 2 and 3 compare the two sources one dose at a time.
 
