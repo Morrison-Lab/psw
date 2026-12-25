@@ -21,12 +21,14 @@ These paragraphs describe R's [`ChickWeight` data](https://stat.ethz.ch/R-manual
 > The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
 > Chicks on diet 3 gained weight fastest.
 >
-> ✅ Of the four diets, diet 3 gave the fastest weight gain.
+> ✅ Of the four diets, we estimated the fastest weight gain on diet 3.
 > We estimated each chick's daily weight gain by fitting a line to its weights with least squares,
 > and averaged those gains within each diet.
 > The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
 
 The ❌ version makes the reader hold four numbers before learning what they show.
+Both versions leave out the intervals of the four averages to keep the example short,
+and a paper needs them.
 
 :::
 

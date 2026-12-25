@@ -289,6 +289,7 @@ Follow its link for the reasons and the exceptions.
   State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
   Read the page top to bottom as a student meeting it for the first time.
 - [Give each paragraph one topic, and state it in the first sentence](paper-organization.qmd#begin-a-paragraph-with-its-topic-sentence).
+  Start that sentence from an idea that the reader already has.
   To check a draft, read only the first sentence of each paragraph.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
