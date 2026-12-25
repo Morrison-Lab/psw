@@ -1,0 +1,47 @@
+---
+title: "Notation for functions and variables"
+format:
+  html: default
+  revealjs:
+    output-file: functions-variables-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: functions-variables-handout.pdf
+  docx:
+    output-file: functions-variables.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+A symbol can stand for a function or for one of its values,
+and for a [random variable](@pds:def-random-variable) or for one of its values.
+This chapter gives the rules for writing symbols and names that tell the reader which one you mean.
+The [Mathematical notation](notation.qmd) chapter gives the other rules for symbols.
+
+# Symbols for functions
+
+These rules cover a function, its value at an input, and the inputs that a quantity depends on.
+
+## Functions and their values
+
+{{< include notation/functions-and-values.qmd >}}
+
+## Types of functions and procedures
+
+{{< include notation/function-types.qmd >}}
+
+## Writing a quantity's argument as what it depends on
+
+{{< include notation/argument-shows-dependence.qmd >}}
+
+# Symbols for quantities
+
+These rules cover [random variables](@pds:def-random-variable), their values, and the names that go with symbols.
+
+## Random variables and their values
+
+{{< include notation/random-variables.qmd >}}
+
+## Matching names and notation
+
+{{< include notation/names-and-notation.qmd >}}

@@ -152,7 +152,7 @@ and each piece fits on a slide.
 
 # Splitting a remark that makes two points
 
-> ❌ One remark says that the prediction error of a [fitted value](notation.qmd#def-fitted-value) is the negative of its residual,
+> ❌ One remark says that the prediction error of a [fitted value](functions-variables.qmd#def-fitted-value) is the negative of its residual,
 > and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
 >
 > ✅ Two remarks: one titled "Prediction errors and residuals" makes the first point,

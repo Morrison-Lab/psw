@@ -88,6 +88,7 @@ website:
           - chapters/naming-terms.qmd
           - chapters/referring-to-terms.qmd
           - chapters/statistical-terms.qmd
+          - chapters/functions-variables.qmd
           - chapters/notation.qmd
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd

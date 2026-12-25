@@ -590,7 +590,7 @@ Follow these principles when introducing new terms:
   so the reader cannot tell which expression in the display is "the prediction".
   Pair the name and the symbol once in each div or passage;
   a later "that prediction" in the same div then refers back to $\predvalf{\predvar}$.
-  The [Label every inline symbol](notation.qmd#label-every-inline-symbol) section states the converse:
+  The [Label every inline symbol](functions-variables.qmd#label-every-inline-symbol) section states the converse:
   a symbol in prose carries its name.
   The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha
   flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
@@ -800,8 +800,10 @@ $$\text{RSS} = \sum_{i=1}^n r_i^2.$$
 
 # Residual sum of squares of a straight line
 
+<!-- no-figure: these blocks show the order of a definition and its examples, and a plot would not show that order -->
+
 For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\intcoef$ and slope $\coef{\predvar}$,
-the [fitted value](notation.qmd#def-fitted-value) of observation $\iobs$ is $\intcoef + \coef{\predvar} \predvar_{\iobs}$,
+the [fitted value](functions-variables.qmd#def-fitted-value) of [observation](@sds:def-observation) $\iobs$ is $\intcoef + \coef{\predvar} \predvar_{\iobs}$, <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link gives the definition -->
 so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 
 $$
@@ -825,13 +827,15 @@ so $\RSS\paren{1, 0.5} = 0.25$.
 
 # A sum of squares that is not a residual sum of squares
 
+<!-- no-figure: these blocks show the order of a definition and its examples, and a plot would not show that order -->
+
 For the same three points,
 the sum of squared deviations of $y_i$ from their mean, $5/3$,
 is $2/3$.
 That quantity is the total sum of squares,
 not the residual sum of squares (@def-rss) of the line in @exm-rss-three-points,
 because it measures spread around the mean
-rather than around the line's [fitted value](notation.qmd#def-fitted-value)s.
+rather than around the line's [fitted value](functions-variables.qmd#def-fitted-value)s. <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link gives the definition -->
 
 :::
 

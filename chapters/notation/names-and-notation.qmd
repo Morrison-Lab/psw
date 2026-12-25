@@ -38,7 +38,7 @@ but the reader sees two names for one quantity.
 If you want to show that they are equal,
 say so in a sentence, as in
 "the dot product $\tilde{a} \cdot \tilde{b}$ equals the matrix product $\tilde{a}' \tilde{b}$".
-[Writing dot products](#writing-dot-products) says when to use each form.
+[Writing dot products](notation.qmd#writing-dot-products) says when to use each form.
 
 In a course that writes regression in statistical notation:
 

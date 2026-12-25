@@ -200,7 +200,7 @@ Before you share a figure:
   rather than rotating it or shortening it to a symbol.
 - Plot a quantity that depends on another variable against that variable (Ezra, 2026-12-24).
   []{#plot-against-the-input}
-  A conditional mean, a [fitted value](notation.qmd#def-fitted-value), or a predicted probability is a function of its input,
+  A conditional mean, a [fitted value](functions-variables.qmd#def-fitted-value), or a predicted probability is a function of its input,
   so put the input on an axis,
   or on facets or colors when it takes only a few values.
   A strip plot or histogram of the values alone

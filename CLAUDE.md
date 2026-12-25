@@ -125,7 +125,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
     Run it before the first push from a gha checkout beside this one:
     `TYPOS_BIN_DIR=<dir holding the typos binary> TYPOS_GLOBS='*.qmd *.md' TYPOS_BASE_REF=origin/main TYPOS_FAIL=true python3 ../gha/check-typos/check-typos.py`.
 - **Title references**: gha's `check-title-references` fails link text that is a heading's title with nothing beside it.
-  Name the content type and link only the title, as in `the [Label every inline symbol](notation.qmd#label-every-inline-symbol) section` (psw#660).
+  Name the content type and link only the title, as in `the [Label every inline symbol](functions-variables.qmd#label-every-inline-symbol) section` (psw#660).
   A bare section title as link text cost psw#749 a push (2026-12-03).
 - **Link check**: tuned in `lychee.toml`; fix broken links rather than adding
   exceptions.

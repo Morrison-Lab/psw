@@ -117,6 +117,7 @@ and the other chapters in four groups:
   - [Naming terms](naming-terms.qmd) <!-- check-title-references: allow -->
   - [Linking terms and making assumptions explicit](referring-to-terms.qmd) <!-- check-title-references: allow -->
   - [Naming statistical quantities](statistical-terms.qmd) <!-- check-title-references: allow -->
+  - [Notation for functions and variables](functions-variables.qmd) <!-- check-title-references: allow -->
   - [Mathematical notation](notation.qmd)
   - [Writing derivations](derivations.qmd) <!-- check-title-references: allow -->
   - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->

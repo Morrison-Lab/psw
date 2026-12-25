@@ -189,7 +189,7 @@ and it leaves the other cases to review.
 
 Before you submit, reread each formula next to the sentence that describes it.
 Do the same after every edit to either one.
-Related rules cover [using one notation for one thing](notation.qmd#matching-names-and-notation)
+Related rules cover [using one notation for one thing](functions-variables.qmd#matching-names-and-notation)
 and [defining every variable when you introduce it](defining-terms.qmd#guidelines-for-defining-terms).
 
 ## Pair words with formulas
@@ -848,7 +848,7 @@ so those parts of the rule are applied in review.
 Rule | Where it appears
 ---- | ----------------
 Define every variable when you introduce it | [Defining terms](defining-terms.qmd#guidelines-for-defining-terms)
-Use one notation for one thing, and one thing for each notation | [Mathematical notation](notation.qmd#matching-names-and-notation)
+Use one notation for one quantity, and one quantity for each notation | [Notation for functions and variables](functions-variables.qmd#matching-names-and-notation)
 Motivate a result before you derive it | [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it)
 Avoid strings of nouns used as adjectives | [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs)
 Avoid unnecessary jargon | [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)
