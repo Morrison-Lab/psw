@@ -53,11 +53,17 @@ questions with four were neither harder than questions with three
 nor better at separating strong students from weak ones [@rush2016impact].
 Do not add a distractor that no student would choose, only to reach four or five options.
 
-Some guides ask for more.
 @jennings2013assessment [p. 49] advise at least five options,
-because a guess is then less often right.
+because a guess is then less often right,
+but only if you can write four good distractors for the question.
 On a single question, a guess is right one time in three with three options,
 and one time in five with five.
-Over a whole exam, guesses alone seldom pass.
-A student who guesses every answer on 20 questions with three options each
-has about a 1% chance of getting 12 or more right.
+Guesses alone seldom pass a whole exam:
+if passing takes 12 right answers out of 20,
+a student who guesses every answer has about a 1% chance with three options each.
+Guesses help more when a student knows some of the answers.
+A student who knows 8 of the 20 answers and guesses the other 12
+has about a 61% chance of passing with three options each,
+and about a 21% chance with five.
+So add an option when you can name the mistake behind it,
+and allow for guesses when you set the pass mark.
