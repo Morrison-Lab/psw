@@ -9,13 +9,16 @@ check-bare-mid,diff,fails,yes
 check-bare-yes-no,diff,fails,yes
 check-base-r-tabs,diff,fails,yes
 check-bibliography-dois,whole tree,fails,no
+check-bitmap-figures,diff,fails,yes
 check-citation-authors,diff,warns,yes
+check-citation-locators,diff,fails,yes
 check-citation-placement,diff,fails,yes
 check-code-fold,diff,fails,yes
 check-code-messages,diff,fails,yes
 check-coef-subscripts,diff,warns,yes
 check-contour-3d,diff,warns,yes
 check-corollary-sources,diff,warns,yes
+check-cross-site-links,diff,warns,yes
 check-def-commentary,diff,fails,yes
 check-def-title-synonyms,diff,warns,yes
 check-def-wiktionary,diff,warns,yes
@@ -25,6 +28,7 @@ check-definition-expectation,diff,warns,yes
 check-derivations,whole tree,fails,no
 check-div-ids,diff,fails,yes
 check-double-inequalities,diff,fails,yes
+check-double-transposes,diff,fails,yes
 check-duplicate-definitions,diff,fails,yes
 check-equation-labels,diff,fails,yes
 check-equation-runs,diff,fails,yes
@@ -50,11 +54,14 @@ check-heading-titles,diff,fails,yes
 check-hybrid-sentences,diff,fails,yes
 check-index-parens,diff,fails,yes
 check-informal-definitions,diff,warns,yes
+check-inline-examples,diff,warns,yes
 check-iterate-subscripts,diff,fails,yes
 check-joined-clauses,diff,warns,yes
 check-key-equations-displayed,diff,fails,yes
 check-lab-exposition,diff,fails,yes
+check-language-suffix-names,diff,fails,yes
 check-legend-position,diff,fails,yes
+check-list-markers,diff,fails,yes
 check-literal-math-letters,diff,warns,yes
 check-local-macros,diff,fails,yes
 check-lone-subfloats,diff,fails,yes
@@ -62,7 +69,9 @@ check-macro-expansions,diff,warns,yes
 check-math-definitions,whole tree,fails,no
 check-mixed-macro-forms,diff,fails,yes
 check-multipart-exercises,diff,fails,yes
+check-nested-python-calls,diff,fails,yes
 check-nested-resource-callouts,diff,fails,yes
+check-new-line-breaks,diff,fails,yes
 check-note-sheet-rows,diff,warns,yes
 check-number-sets,diff,fails,yes
 check-one-div-per-subfile,diff,warns,yes
@@ -73,6 +82,7 @@ check-proof-statements,diff,fails,yes
 check-prose-math-relations,diff,warns,yes
 check-prose-symbols,diff,warns,yes
 check-quarto-prose,diff,fails,yes
+check-r-head,diff,fails,yes
 check-raw-operatorname,diff,fails,yes
 check-recall-links,diff,fails,yes
 check-redundant-citations,diff,warns,yes
@@ -95,7 +105,9 @@ check-source-overlap,diff,warns,no
 check-split-solutions,diff,fails,yes
 check-static-figures,diff,warns,yes
 check-stub-sections,diff,fails,yes
+check-swallowed-citations,diff,fails,yes
 check-table-captions,diff,fails,yes
+check-tautological-equations,diff,fails,yes
 check-term-links,diff,fails,yes
 check-title-references,diff,warns,yes
 check-tree-lists,diff,fails,yes

@@ -9,6 +9,7 @@ These findings fail the check:
 
 - a row is malformed: a missing value, a repeated id or place,
   a maxim that is not one of Grice's four, or a check that `data/checks.csv` does not list;
+- a rule has no check and `possible_check` is empty, or it has both;
 - a row points at a chapter or an anchor that does not exist,
   or its title differs from the heading at that anchor;
 - the Summary links a rule that has no row;
@@ -39,7 +40,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RULES = "data/rules.csv"
 CHECKS = "data/checks.csv"
 SUMMARY = "chapters/summary.qmd"
-RULE_COLUMNS = ["id", "title", "chapter", "anchor", "added", "source", "maxim", "fragment", "checks"]
+RULE_COLUMNS = ["id", "title", "chapter", "anchor", "added", "source", "maxim", "fragment", "checks",
+                "possible_check"]
 CHECK_COLUMNS = ["check", "scope", "result", "runs_in_psw"]
 CHECK_VALUES = {
     "scope": {"diff", "whole tree"},
@@ -252,6 +254,10 @@ def check_values(rows, known_checks):
                      for maxim in row["maxim"].split() if maxim not in MAXIMS]
         messages += [f"{check} is not in {CHECKS}"
                      for check in row["checks"].split() if check not in known_checks]
+        if not row["checks"] and not row["possible_check"]:
+            messages.append("with no check, possible_check must say what a script could flag, or no")
+        if row["checks"] and row["possible_check"]:
+            messages.append("possible_check must be empty when a check exists")
         problems += [(RULES, row["line"], message) for message in messages]
         ids.add(row["id"])
         places.add(place)

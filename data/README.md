@@ -14,11 +14,13 @@ It says where the rule is, where it came from, and what enforces it.
 | `maxim` | The maxim or maxims, from the Introduction, that the rule serves |
 | `fragment` | The files in [ai-config](https://github.com/Morrison-Lab/ai-config) that tell agents about the rule |
 | `checks` | The checks in [gha](https://github.com/Morrison-Lab/gha) that catch a violation, or part of one |
+| `possible_check` | For a rule with no check: what a script could flag, or `no` when only a reader can judge the rule |
 
 An empty `maxim`, `fragment`, or `checks` value means that nobody has recorded one.
 Separate several values with a space.
 
-[`checks.csv`](checks.csv) has one row for each check that `rules.csv` names:
+[`checks.csv`](checks.csv) has one row for each check that reads writing, math, or the code in a page.
+A check that no rule names is there too, so that the gap shows:
 
 - `scope` is `diff` when the check can limit itself to the lines that a pull request adds, and `whole tree` when it cannot.
 - `result` is `fails` or `warns`.
@@ -28,6 +30,8 @@ Separate several values with a space.
   `check-note-sheet-rows` is also listed as `warns`, but it always fails on prose in a note sheet.
   This repository's `annotation-gate` check also fails a pull request on a warning.
 - `runs_in_psw` is `no` when only other repositories run the check.
+
+The [Rules and checks](../rule-coverage.qmd) page of the site shows both tables.
 
 ## Keep it current
 
@@ -39,7 +43,7 @@ Separate several values with a space.
   Pandoc drops an id that a comment follows.
   A heading that only groups other headings needs neither a row nor a comment.
 - **Add an anchor that marks no rule:** put the same comment on the anchor's line.
-- **Add a check for a rule:** name it in `checks`, and give it a row in `checks.csv`.
+- **Add a check for a rule:** name it in `checks`, empty `possible_check`, and give the check a row in `checks.csv`.
 
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
 or that names a check with no row in `checks.csv`.
