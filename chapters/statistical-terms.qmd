@@ -19,7 +19,7 @@ Words such as "error", "mean", and "[intercept](@mds:def-intercept)" each name m
 This chapter gives the rules for saying which one you mean.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for definitions of every kind.
 
-# Estimates, errors, and means
+# Quantities that a study estimates
 
 These rules cover the quantities that a study estimates or measures from a sample.
 
@@ -27,7 +27,7 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 {{< include statistical-terms/estimands-and-estimators.qmd >}}
 
-## Name the target of every estimator and predictor
+## Name the target of every estimator and predictor <!-- check-and-in-titles: allow: one rule covers both kinds of procedure --> {#name-the-target-of-every-estimator-and-predictor}
 
 {{< include statistical-terms/name-the-target.qmd >}}
 
@@ -35,11 +35,11 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 {{< include statistical-terms/say-which-error.qmd >}}
 
-## Qualify "mean" and "average" as population or sample
+## Qualify "mean" and "average" as population or sample <!-- check-and-in-titles: allow: the two words name one quantity --> {#qualify-mean-and-average-as-population-or-sample}
 
 {{< include statistical-terms/qualify-mean.qmd >}}
 
-# Fitted models and predictions
+# Fitted models
 
 These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds:def-fitted-model), its parts, and its [predictions](@lds:def-predicted-value).
 
