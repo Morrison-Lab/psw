@@ -23,7 +23,8 @@ So settle what each question should show
 before you word it.
 Most rules in this chapter are about exam questions,
 and the first three sections apply to projects too.
-The [Writing for teaching](teaching.qmd) chapter covers the notes and exercises that prepare students for the exam.
+The [Writing for teaching](teaching.qmd) chapter covers the notes that prepare students for the exam.
+The [Writing exercises](exercises.qmd) chapter covers the exercises that students practice on.
 
 # State each learning objective as a task
 
