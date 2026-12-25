@@ -1,0 +1,15 @@
+Only true synonyms share a div title as aliases:
+names for one concept, which has one definition.
+Two concepts that happen to be equivalent are different concepts,
+however often they coincide.
+Give each its own definition, an example after each,
+and a theorem showing that they agree
+(see the [Put only the defining equation in a definition, and state equivalences as results](defining-terms.qmd#put-only-the-defining-equation-in-a-definition) guideline).
+A test: if each name has its own natural definition,
+they are two concepts.
+For example, a loss [function](@mcs:def-function) defined as the negative log of the predicted probability of the observed class
+and a loss function defined as the [cross-entropy](@pds:def-cross-entropy)
+between two distributions
+each have a natural definition,
+so give each its own div and state that they agree as a theorem,
+instead of titling one div with both names.

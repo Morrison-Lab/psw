@@ -32,13 +32,13 @@ Follow its link for the reasons and the exceptions.
 - [Name a function's inputs as arguments, and make the analyst's choice the subject](defining-terms.qmd#definition-arguments-and-choices):
   never say that inputs "vary" or that data are "fixed",
   and open the definition of a chosen object with the choice.
-- [Name the synonyms](defining-terms.qmd#guidelines-for-defining-terms):
+- [Name the synonyms](naming-terms.qmd#name-the-synonyms):
   list every name of a concept in its `#def-` div title, separated by commas, with the primary name first,
   bold each name where it first appears in the definition,
   and say which one the document uses.
   Name each near-synonym in the definition block or in a callout beside it,
   and state how it differs.
-- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](defining-terms.qmd#cite-defined-name-entries)
+- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](naming-terms.qmd#cite-defined-name-entries)
   as an ordinary `[@key]` citation at the end of the defining sentence,
   never as a link on the bolded name,
   so a name with an entry of its own gets one citation.
@@ -47,10 +47,10 @@ Follow its link for the reasons and the exceptions.
   including each quantity in a chain of "of" phrases.
 - [Give each mathematical statement an example](defining-terms.qmd#mathematical-statements-require-examples)
   that applies it.
-- [Link an earlier site's definition instead of defining a concept again](defining-terms.qmd#link-an-earlier-sites-definition):
+- [Link an earlier site's definition instead of defining a concept again](naming-terms.qmd#link-an-earlier-sites-definition):
   before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
   search the same site and earlier sites for it, by name and by meaning.
-- [Put a definition restated in local notation in a recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div):
+- [Put a definition restated in local notation in a recall div](naming-terms.qmd#restate-a-definition-in-a-recall-div):
   a `.recall` div titled "Recall: " and the term, which links the original `#def-` div.
 - [Among equivalent definitions, define a concept by the one its name means](defining-terms.qmd#choose-the-definition-the-name-means),
   judged by the name's plain-language meaning and etymology,
@@ -82,7 +82,7 @@ Follow its link for the reasons and the exceptions.
 - [Apply a function to its argument](statistical-terms.qmd#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro's `f` form.
 - [Write "the intercept term"](statistical-terms.qmd#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression,
   and "the intercept of" a named function for its value at 0.
-- [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
+- [Keep an entrenched misnomer, and explain it at its definition](naming-terms.qmd#keep-an-entrenched-misnomer),
   in the definition div or in a remark right after it.
 - [Define and link every technical term at its first use](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)
   in each div and in each prose passage.

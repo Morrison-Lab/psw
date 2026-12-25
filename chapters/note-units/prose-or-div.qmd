@@ -22,7 +22,7 @@ Give a block a div or a callout when it is one of these:
   when the commentary speaks to the reader rather than about the math,
   as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
 - **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div,
-  as the [recall div](defining-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
+  as the [recall div](naming-terms.qmd#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
 - **A recurring kind of block that no type above fits**,
   such as a notation box or a description of a dataset's variables:

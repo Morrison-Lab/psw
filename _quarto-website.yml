@@ -30,6 +30,7 @@ project:
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
+    - "!chapters/naming-terms/"
     - "!chapters/referring-to-terms/"
     - "!chapters/slides-posters-figures/"
     - "!chapters/statistical-terms/"
@@ -90,6 +91,7 @@ website:
       - section: "Terms, notation, and evidence"
         contents:
           - chapters/defining-terms.qmd
+          - chapters/naming-terms.qmd
           - chapters/referring-to-terms.qmd
           - chapters/statistical-terms.qmd
           - chapters/notation.qmd
@@ -216,7 +218,7 @@ custom-callout:
   remark:
     color: "#AD1457"  # dark magenta
   # A definition from another page or site, restated in the page's notation,
-  # linked to its #def- div (defining-terms.qmd, gha check-recall-links).
+  # linked to its #def- div (naming-terms.qmd, gha check-recall-links).
   recall:
     title: "Recall"
     icon-symbol: "fa-rotate-left"
