@@ -85,7 +85,7 @@ It fits a [linear regression](@sds:def-linear-regression) to the [`birthwt` data
 > with straight lines for age in years and for weight in pounds at the last menstrual period,
 > and with three race categories.
 > eTable 2 gives the full model.
-> Its other coefficients are not estimates of effects. <!-- check-term-links: allow: linked in the text above the example -->
+> Its other coefficients are not estimates of effects.
 
 The ❌ version states both estimates as facts, with causal verbs and no interval.
 It also gives the coefficient of the mother's weight as a second finding,
