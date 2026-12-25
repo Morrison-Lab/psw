@@ -38,7 +38,7 @@ and list only the other inputs as what specifies the function.
 
 ::: {#exm-function-types}
 
-# Typing a procedure's inputs and output
+# Typing a procedure
 
 <!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
 
