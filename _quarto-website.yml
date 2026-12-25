@@ -25,6 +25,7 @@ project:
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
+    - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
@@ -33,6 +34,9 @@ project:
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
+    - "!chapters/note-units/"
+    - "!chapters/teaching-illustrations/"
+    - "!chapters/teaching-layout/"
     - "!chapters/word-choice/"
     - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
@@ -105,6 +109,9 @@ website:
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/note-units.qmd
+          - chapters/teaching-illustrations.qmd
+          - chapters/teaching-layout.qmd
           - chapters/exercises.qmd
           - chapters/teaching-code.qmd
           - chapters/assessment.qmd

@@ -5,7 +5,7 @@ so it stays an exercise with its solution
 
 - Put an `#exm-` div only after a definition or result
   (a `#def-`, `#thm-`, `#lem-`, `#cor-`, or `#prp-` div),
-  as the [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure) section requires.
+  as the [Show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) section requires.
 - Give an `#exm-` div one concrete case: named objects, numbers, or data.
   A statement that holds for every input, every distribution, or every learning algorithm is a result,
   so put it in a `#prp-` or `#thm-` div with a proof,
