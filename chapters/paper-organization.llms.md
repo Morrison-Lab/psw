@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 09:44:40 (PST)
+Last modified: 2026-12-25 10:00:00 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -555,7 +555,11 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 >
 > In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.
 
-## 7.5 Make each paragraph follow from the one before
+## 7.5 Order paragraphs for the reader
+
+The start of each paragraph should show the reader what the paragraph is about and why it comes next.
+
+### 7.5.1 Make each paragraph follow from the one before
 
 A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.
 
@@ -612,7 +616,7 @@ A program can do part of the read-through. The [`check-forward-crossrefs`](https
 
 On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
-## 7.6 Begin a paragraph with its topic sentence
+### 7.5.2 Begin a paragraph with its topic sentence
 
 Give each paragraph one topic, and begin it with a *topic sentence* that states the topic or the paragraph’s main claim ([Strunk 1920](#ref-strunk1920elements), rules 8, 9). Every later sentence supports, explains, or limits that first one. The rule to [open from what the reader has](#make-each-paragraph-follow-from-the-one-before) applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.
 
@@ -633,6 +637,39 @@ To check a draft, read only the first sentence of each paragraph, in order. Toge
 - **The claim is buried:** move it to the start of its paragraph.
 - **The paragraph holds two topics:** split it.
 - **The paragraph supports no claim of the section:** move it or delete it.
+
+## 7.6 Check that the document does not contradict itself
+
+Two sentences in one document can each read well and still contradict each other. A reader who notices has a reason to doubt both. A reader who does not notice may remember the false one. So compare the document’s statements with each other before you share it.
+
+Contradictions reach print. Nuijten et al. ([2016](#ref-nuijten2016prevalence)) used a program to recalculate p-values from papers in eight psychology journals, published from 1985 to 2013. In about half of the papers where the program found tests of a [null hypothesis](https://morrison-lab.github.io/sds/inference.html#def-null-hypothesis), at least one [p-value](https://morrison-lab.github.io/sds/inference.html#def-p-value) did not match the [test statistic](https://morrison-lab.github.io/sds/inference.html#def-test-statistic) and degrees of freedom printed beside it.
+
+Make four comparisons:
+
+- **Numbers with each other.** Check that a number given in two places is the same in both, that parts add up to their total, and that each p-value fits the test statistic and degrees of freedom beside it. If two numbers disagree, go back to the analysis to find the right one.
+- **General statements with numbers.** Find each sentence that says how a quantity behaves in general, and check it against every number, table, and figure that it covers, anywhere in the document. If a number does not fit the sentence, check the number against its source. Correct the number if it is wrong, and otherwise correct the sentence.
+- **Confident statements with limitations.** First list every limitation, every “may”, and every claim that the document calls uncertain. Then read each other sentence, and ask whether it would still be true if the uncertain claim turned out to be false. If it would not, weaken the sentence, or state the limitation in it. A search for the words of the limitation can miss the contradiction, because the confident sentence often uses different words.
+- **New passages with old ones.** After you add a passage, reread the section that it joins and every other place that discusses the same subject, such as the abstract and the limitations. Look for a sentence that limits or denies what the new passage says. If you find one, decide from the evidence which statement is right, and correct the other. A reviewer who reads only the changed lines will not see the old sentence.
+
+If two statements differ on purpose, say so where the reader meets the second one, and give the reason.
+
+Two other rules ask for a similar reading. [Checking a summary](../chapters/citations-evidence.llms.md#check-summaries) compares the summary with the text that it summarizes, and [keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.
+
+> **NOTE:**
+>
+> **Example 16 (Matching a general statement to the reported means)**  
+>
+> R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
+>
+> > ❌ At every dose, the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
+> >
+> > At 2 mg per day, the average length was 26.1 units with each source.
+>
+> The first sentence covers every dose, and the second reports a dose where the two averages round to the same number. The number is correct, so the general statement has to change:
+>
+> > ✅ At 0.5 and 1 mg per day, the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
+> >
+> > At 2 mg per day, the average length was 26.1 units with each source.
 
 ## 7.7 Links to videos and other media
 
@@ -662,6 +699,8 @@ Government Statistical Service. 2018. *Effective Tables and Graphs in Official S
 Lamport, Leslie. 2019. *Think and Write with Leslie Lamport*. Podcast interview, Mentors.fm. <https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/>.
 
 Mensh, Brett, and Konrad Kording. 2017. “Ten Simple Rules for Structuring Papers.” *PLOS Computational Biology* 13 (9): e1005619. <https://doi.org/10.1371/journal.pcbi.1005619>.
+
+Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. “The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).” *Behavior Research Methods* 48 (4): 1205–26. <https://doi.org/10.3758/s13428-015-0664-2>.
 
 Remshard, Miriam, and Simon A. Queenborough. 2023. “Design of Tables for the Presentation and Communication of Data in Ecological and Evolutionary Biology.” *Ecology and Evolution* 13 (7): e10062. <https://doi.org/10.1002/ece3.10062>.
 

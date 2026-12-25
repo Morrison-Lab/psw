@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 09:44:40 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:00:00 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -947,10 +947,12 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 </blockquote>
 <p>In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.</p>
 </div>
-<h3 data-number="7.5" id="make-each-paragraph-follow-from-the-one-before"><span class="header-section-number">7.5</span> Make each paragraph follow from the one before</h3>
+<h3 data-number="7.5" id="order-paragraphs-for-the-reader"><span class="header-section-number">7.5</span> Order paragraphs for the reader</h3>
 </section>
 <section class="slide level2">
 
+<p>The start of each paragraph should show the reader what the paragraph is about and why it comes next.</p>
+<h4 id="make-each-paragraph-follow-from-the-one-before">Make each paragraph follow from the one before</h4>
 <!-- check-page-figures: allow: the page is about the order of paragraphs in a text, which no figure would show -->
 <p>A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to <a href="../chapters/conciseness.html#start-a-sentence-from-what-the-reader-already-knows">start a sentence from what the reader already knows</a> orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.</p>
 <ul>
@@ -1004,10 +1006,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <li>a plain mention of a term whose definition comes later (by default, only a term of two or more words).</li>
 </ul>
 <p>On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.</p>
-<h3 data-number="7.6" id="begin-a-paragraph-with-its-topic-sentence"><span class="header-section-number">7.6</span> Begin a paragraph with its topic sentence</h3>
-</section>
-<section class="slide level2">
-
+<h4 id="begin-a-paragraph-with-its-topic-sentence">Begin a paragraph with its topic sentence</h4>
 <p>Give each paragraph one topic, and begin it with a <em>topic sentence</em> that states the topic or the paragraph’s main claim <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rules 8, 9)</span>. Every later sentence supports, explains, or limits that first one. The rule to <a href="#/make-each-paragraph-follow-from-the-one-before">open from what the reader has</a> applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 <div id="exm-topic-sentence" class="theorem example">
@@ -1026,6 +1025,37 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <li><strong>The paragraph holds two topics:</strong> split it.</li>
 <li><strong>The paragraph supports no claim of the section:</strong> move it or delete it.</li>
 </ul>
+<h3 data-number="7.6" id="check-for-contradictions"><span class="header-section-number">7.6</span> Check that the document does not contradict itself</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<p>Two sentences in one document can each read well and still contradict each other. A reader who notices has a reason to doubt both. A reader who does not notice may remember the false one. So compare the document’s statements with each other before you share it.</p>
+<p>Contradictions reach print. <span class="citation" data-cites="nuijten2016prevalence">Nuijten et al. (<a href="#/references" role="doc-biblioref" onclick="">2016</a>)</span> used a program to recalculate p-values from papers in eight psychology journals, published from 1985 to 2013. In about half of the papers where the program found tests of a <a href="https://morrison-lab.github.io/sds/inference.html#def-null-hypothesis" class="cross-site-xref">null hypothesis</a>, at least one <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref">p-value</a> did not match the <a href="https://morrison-lab.github.io/sds/inference.html#def-test-statistic" class="cross-site-xref">test statistic</a> and degrees of freedom printed beside it.</p>
+<p>Make four comparisons:</p>
+<ul>
+<li><strong>Numbers with each other.</strong> Check that a number given in two places is the same in both, that parts add up to their total, and that each p-value fits the test statistic and degrees of freedom beside it. If two numbers disagree, go back to the analysis to find the right one.</li>
+<li><strong>General statements with numbers.</strong> Find each sentence that says how a quantity behaves in general, and check it against every number, table, and figure that it covers, anywhere in the document. If a number does not fit the sentence, check the number against its source. Correct the number if it is wrong, and otherwise correct the sentence.</li>
+<li><strong>Confident statements with limitations.</strong> First list every limitation, every “may”, and every claim that the document calls uncertain. Then read each other sentence, and ask whether it would still be true if the uncertain claim turned out to be false. If it would not, weaken the sentence, or state the limitation in it. A search for the words of the limitation can miss the contradiction, because the confident sentence often uses different words.</li>
+<li><strong>New passages with old ones.</strong> After you add a passage, reread the section that it joins and every other place that discusses the same subject, such as the abstract and the limitations. Look for a sentence that limits or denies what the new passage says. If you find one, decide from the evidence which statement is right, and correct the other. A reviewer who reads only the changed lines will not see the old sentence.</li>
+</ul>
+<p>If two statements differ on purpose, say so where the reader meets the second one, and give the reason.</p>
+<p>Two other rules ask for a similar reading. <a href="../chapters/citations-evidence.html#check-summaries">Checking a summary</a> compares the summary with the text that it summarizes, and <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">keeping the narrative intact</a> asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.</p>
+<div id="exm-check-for-contradictions" class="theorem example">
+<p><span class="theorem-title"><strong>Example 16 (Matching a general statement to the reported means)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences, shown as quoted text -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html"><code>ToothGrowth</code> data</a> give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:</p>
+<blockquote>
+<p>❌ At every dose, the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.</p>
+<p>At 2 mg per day, the average length was 26.1 units with each source.</p>
+</blockquote>
+<p>The first sentence covers every dose, and the second reports a dose where the two averages round to the same number. The number is correct, so the general statement has to change:</p>
+<blockquote>
+<p>✅ At 0.5 and 1 mg per day, the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.</p>
+<p>At 2 mg per day, the average length was 26.1 units with each source.</p>
+</blockquote>
+</div>
 <h3 data-number="7.7" id="links-to-videos-and-other-media"><span class="header-section-number">7.7</span> Links to videos and other media</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
@@ -1448,6 +1478,9 @@ Lamport, Leslie. 2019. <em>Think and Write with <span>Leslie Lamport</span></em>
 </div>
 <div id="ref-mensh2017ten" class="csl-entry" role="listitem">
 Mensh, Brett, and Konrad Kording. 2017. <span>“Ten Simple Rules for Structuring Papers.”</span> <em>PLOS Computational Biology</em> 13 (9): e1005619. <a href="https://doi.org/10.1371/journal.pcbi.1005619">https://doi.org/10.1371/journal.pcbi.1005619</a>.
+</div>
+<div id="ref-nuijten2016prevalence" class="csl-entry" role="listitem">
+Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. <span>“The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).”</span> <em>Behavior Research Methods</em> 48 (4): 1205–26. <a href="https://doi.org/10.3758/s13428-015-0664-2">https://doi.org/10.3758/s13428-015-0664-2</a>.
 </div>
 <div id="ref-remshard2023design" class="csl-entry" role="listitem">
 Remshard, Miriam, and Simon A. Queenborough. 2023. <span>“Design of Tables for the Presentation and Communication of Data in Ecological and Evolutionary Biology.”</span> <em>Ecology and Evolution</em> 13 (7): e10062. <a href="https://doi.org/10.1002/ece3.10062">https://doi.org/10.1002/ece3.10062</a>.

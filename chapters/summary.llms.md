@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 09:44:40 (PST)
+Last modified: 2026-12-25 10:00:00 (PST)
 
 > **NOTE:**
 >
@@ -206,6 +206,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and move from there to the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Give each paragraph one topic, and state it in the first sentence](../chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence). Start that sentence from an idea that the reader already has. To check a draft, read only the first sentence of each paragraph.
+- [Compare the document’s statements with each other](../chapters/paper-organization.llms.md#check-for-contradictions): numbers with each other, general statements with the numbers that they cover, confident statements with the stated limitations, and each new passage with the old text on the same subject.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
