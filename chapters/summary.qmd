@@ -329,7 +329,7 @@ Follow its link for the reasons and the exceptions.
 
 # Words
 
-- [Prefer plain words to Latin-derived ones](word-choice.qmd)
+- [Prefer plain words to Latin-derived ones](word-choice.qmd#prefer-words-from-old-english)
   where a plain word says the same thing.
 - [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language).
 - [Check a sentence again after you make it more precise](word-choice.qmd#recheck-precise-sentences).
