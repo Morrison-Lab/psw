@@ -10,6 +10,7 @@ do not belong in the statement of a theorem
 [@halmos1970write, section 10].
 A reasoning word in a statement ("so", "because") is a separate fault,
 and [Build every unit from smaller atomic units](teaching.qmd#build-every-unit-from-smaller-atomic-units) covers it.
+and [Build every unit from smaller atomic units](note-units.qmd#build-every-unit-from-smaller-atomic-units) covers it.
 
 :::{#exm-one-sentence-statement}
 

@@ -48,6 +48,6 @@ an example teaches most when a practice problem of the same kind sits next to it
 The example shows the method once.
 The exercise asks the reader to repeat it on a new variable
 before moving on, and the solution's numbers still come from running code
-(see [Use real data and compute every number](teaching.qmd#use-real-data-and-compute-every-number)).
+(see [Use real data and compute every number](teaching-illustrations.qmd#use-real-data-and-compute-every-number)).
 
 :::

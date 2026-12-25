@@ -1,0 +1,41 @@
+---
+title: "Answering reviewers"
+format:
+  html: default
+  revealjs:
+    output-file: answering-reviewers-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: answering-reviewers-handout.pdf
+  docx:
+    output-file: answering-reviewers.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the example compares the wording of two answers, which no figure shows -->
+
+When a journal asks for a revision,
+you return the revised manuscript with a response to the reviewers.
+The editor and the reviewers use the response
+to check whether the revision answers the reviews.
+So write a response that they can check
+without searching the manuscript.
+The rules in this chapter come from William Noble's
+"Ten simple rules for writing a response to reviewers" [@noble2017ten],
+and the example is ours.
+
+# Lay out the response
+
+{{< include answering-reviewers/lay-out-the-response.qmd >}}
+
+# Answer each request
+
+{{< include answering-reviewers/answer-each-request.qmd >}}
+
+{{< include answering-reviewers/exm-answering-reviewers.qmd >}}
+
+# Decide what to change
+
+{{< include answering-reviewers/decide-what-to-change.qmd >}}

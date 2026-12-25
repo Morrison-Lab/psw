@@ -1,0 +1,99 @@
+An analysis plan says how you will analyze the data.
+It is part of [the draft that you write before the analysis](#keep-writing-as-the-work-grows).
+Finish it before you see how the outcomes turn out.
+Once you have seen them,
+you can no longer tell whether you chose a model for a reason that you had before
+or because of what it showed.
+
+A guideline for clinical trials lists 55 items for such a plan [@gamble2017guidelines].
+For a smaller study, start with these:
+
+- the question, and the quantity that answers it;
+- each variable, with its units and how you will code it;
+- who is in the analysis, and who you will leave out;
+- the model or test;
+- what you will do about missing data;
+- how you will check the assumptions, and what you will do if one fails;
+- which comparisons are the main ones, and which are secondary.
+
+Then give the plan to a colleague.
+If the colleague could make a choice that you did not expect,
+the plan is missing a sentence.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-analysis-plan}
+
+# Making an analysis plan specific
+
+<!-- no-figure: the example compares two texts -->
+
+Suppose a team will study smoking and birth weight
+with the variables in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+
+> ❌ We will use regression to test whether smoking affects birth weight,
+> adjusting for relevant [covariate](@sds:def-covariate)s.
+>
+> ✅
+>
+> - **Question:** Among mothers of the same age, weight, and race,
+>   how does the mean birth weight, in grams, differ
+>   between those who smoked during pregnancy and those who did not?
+>   We will not claim that smoking causes the difference.
+> - **Births:** We will use every birth in the data.
+>   If the birth weight, or the mother's smoking, age, weight, or race, is missing,
+>   we will leave the birth out and report how many we left out.
+> - **Model:** We will fit one [linear regression](@sds:def-linear-regression) of birth weight on four variables:
+>   - smoking, yes or no;
+>   - age in years, as a straight line;
+>   - weight in pounds at the last menstrual period, as a straight line;
+>   - race, in the three recorded categories.
+> - **Check:** We will plot the [residual](@lds:def-residual)s against age and against weight.
+>   If either plot shows a curve,
+>   we will report it,
+>   and add the square of that plot's variable to the model in a secondary analysis.
+> - **Main finding:** the smoking difference from the first model,
+>   with its usual 95% [confidence interval](defining-terms.qmd#def-confidence-interval).
+>   Every other analysis is secondary.
+
+Two people who follow the ❌ plan could choose different covariates,
+code them differently,
+and report different answers.
+Two people who follow the ✅ plan would report the same interval.
+
+:::
+
+Date the plan,
+and keep it where a reader can check the date.
+The project's version history is one such place,
+and a public registry is another:
+
+<!-- check-example-placement: allow: the paragraphs that follow use the term for real studies, which illustrate it -->
+::: {#def-preregistration}
+
+# Preregistration
+
+<!-- def-prose-ok: a research practice, which has no mathematical form -->
+A **preregistration** is an [analysis plan](#analysis-plan)
+that its authors file in a public registry, with a date, before they analyze the data
+[@wiktionary_preregistration].
+
+:::
+
+You will sometimes have to depart from the plan.
+Do so when you have a good reason,
+and say in the paper what changed and why.
+@claesen2021comparing compared 27 studies with their [preregistration](#def-preregistration)s.
+All were published in *Psychological Science* from 2015 to 2017.
+Two of the studies followed the plan.
+Of the other 25, one disclosed every departure.
+
+A plan does not make an analysis good,
+and the evidence that plans change what gets published is mixed.
+One study compared 193 preregistered psychology studies
+with 193 similar studies that were not preregistered [@vandenakker2024preregistration].
+The preregistered studies had larger samples (median 216 against 116),
+but the share of positive findings was about the same, at 69% and 68%.
+Its introduction describes three earlier comparisons
+that found fewer positive findings among preregistered studies.
+The plan still helps you before anyone else reads it,
+because it makes you decide what you want to know.
