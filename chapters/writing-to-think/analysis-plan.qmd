@@ -34,13 +34,15 @@ with the variables in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel
 >
 > ✅ We will estimate the difference in mean birth weight, in grams,
 > between babies of mothers who smoked during pregnancy and babies of mothers who did not.
-> We will fit one [linear regression](@sds:def-linear-regression) with every birth in the data.
+> We will fit one [linear regression](@sds:def-linear-regression).
 > It will adjust for the mother's age in years,
 > her weight in pounds at her last menstrual period,
 > and her race in the three recorded categories.
+> We will leave out a birth if any of these variables is missing,
+> and report how many we left out.
 > We will not test interactions.
 > We will use HC3 robust standard errors,
-> whatever the [residual plot](https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot)s show.
+> whatever the [residual plot](@lds:def-residual-plot)s show.
 > The 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the smoking difference is the main finding.
 > Every other analysis is exploratory.
 
