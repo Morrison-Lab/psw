@@ -308,14 +308,6 @@ Follow its link for the reasons and the exceptions.
   how many values are missing and why, which records lack them,
   what you did about them, what you assumed,
   and whether another method or assumption changes the answer.
-- [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  in words that every listener can follow.
-  Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
-  Before each equation, explain the data.
-  Then say what the equation is for, what its symbols mean, and how it relates them.
-  On the slide, write words instead of symbols where you can.
-- [Finish a talk on time, and post its slides](slides-posters-figures.qmd#sec-slide-deck-guidelines) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  at one short address that the last slide shows.
 - [Report each estimate with its interval, and its *P* value if you computed one](manuscript-submission.qmd#significance),
   and do not sort findings into significant and nonsignificant.
 - [Give the rate or risk in each group](manuscript-submission.qmd#absolute-and-relative) beside a ratio,
@@ -330,6 +322,14 @@ Follow its link for the reasons and the exceptions.
 - [Give the number](manuscript-submission.qmd#probability-words) beside a word such as "likely",
   and say what the number counts.
   If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+- [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  in words that every listener can follow.
+  Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
+  Before each equation, explain the data.
+  Then say what the equation is for, what its symbols mean, and how it relates them.
+  On the slide, write words instead of symbols where you can.
+- [Finish a talk on time, and post its slides](slides-posters-figures.qmd#sec-slide-deck-guidelines) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  at one short address that the last slide shows.
 - [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
   and whether the numbers come from code.
 - [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)
