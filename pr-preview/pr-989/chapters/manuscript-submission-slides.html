@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 23:20:15 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 00:00:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -313,7 +313,7 @@
 
 <p>The title page carries:</p>
 <ul>
-<li>A specific, informative <strong>title</strong> that names the <a href="../chapters/defining-terms.html#def-population">population</a>, <!-- check-term-links: allow --> the exposure or intervention, the outcome, and the design where they fit. Avoid abbreviations, questions, and puns, and check the character limit.</li>
+<li>A specific, informative <strong>title</strong> that names the <a href="../chapters/defining-terms.html#def-population">population</a>, <!-- check-term-links: allow --> the exposure or intervention, the outcome, and the design where they fit. State the paper’s <a href="../chapters/paper-organization.html#one-contribution">one contribution</a> in it. Avoid abbreviations, questions, and puns, and check the character limit.</li>
 <li>A <strong>running head</strong> (short title), if the journal asks for one. <!-- check-term-links: allow --></li>
 <li><strong>Authors</strong>: full names, degrees if required, affiliations, and ORCID iDs. The authors agree on the byline order among themselves.</li>
 <li>The <strong>corresponding author</strong>’s name, postal address, and email. <!-- check-term-links: allow --></li>
@@ -400,7 +400,7 @@
 </section>
 <section class="slide level2">
 
-<p>Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results.</p>
+<p>Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results. The abstract has already given them. Advice differs on this point: <span class="citation" data-cites="mensh2017ten">Mensh and Kording (<a href="#/references" role="doc-biblioref" onclick="">2017</a>, rule 6)</span> advise ending the introduction with a compact summary of the findings. If recent articles in your journal do the same, follow the journal.</p>
 <h3 data-number="4.2" id="methods"><span class="header-section-number">4.2</span> Methods</h3>
 </section>
 <section class="slide level2">
@@ -474,7 +474,7 @@
 <p>Suppose a study describes the difference in birth weight between mothers who smoked during pregnancy and mothers who did not. It fits a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> to the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS.</p>
 <blockquote>
 <p>❌ Smoking lowered birth weight by 402 g, and each extra pound of the mother’s weight raised it by 4 g.</p>
-<p>✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because our question compares mothers who are alike in them. This difference describes the two groups, and we do not claim that smoking caused it. <em>Table note:</em> Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects. <!-- check-term-links: allow: linked in the text above the example --></p>
+<p>✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because our question compares mothers who are alike in them. This difference describes the two groups, and we do not claim that smoking caused it. <em>Table note:</em> Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects.</p>
 </blockquote>
 <p>The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.</p>
 </div>
@@ -650,19 +650,137 @@ Table&nbsp;1: Common reporting guidelines by study design
 </section>
 <section class="slide level2">
 
+<h3 data-number="8.1" id="format-each-number"><span class="header-section-number">8.1</span> Format each number</h3>
+</section>
+<section class="slide level2">
+
 <ul>
-<li>Give each estimate with its 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.</li>
-<li>Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.</li>
-<li>Report exact <em>P</em> values to 2 or 3 decimal places (“<em>P</em> = .03”), and “<em>P</em> &lt; .001” below that. AMA style uses a capital italic <em>P</em> and no leading zero. Never write “<em>P</em> = 0.000” or “NS”.</li>
-<li>Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.</li>
-<li>When an interval is wide, say that the estimate <strong>had more uncertainty</strong>, <!-- check-term-links: allow --> rather than calling it “less precise” or “imprecise”. An interval that crosses the null is compatible with both benefit and harm, so say that too, rather than reporting “no effect”.</li>
-<li>Summarize roughly symmetric data with the mean (SD), skewed data with the median (IQR), and categorical data with counts and percentages.</li>
-<li>Report no more decimal places than the data support. Give percentages to one decimal place, or whole numbers when n &lt; 100, and ratios to two decimal places. Use the same precision for the same quantity everywhere, and give a point estimate and both bounds of its interval the same number of decimal places: “1.26 (95% CI, 0.68 to 1.84)”, not “1.26 (95% CI, 0.675 to 1.84)”.</li>
-<li>Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.</li>
-<li>Follow the journal’s conventions for units and thousands separators, with a space between a number and its unit (“5 mg”).</li>
-<li>Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.</li>
-<li>Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.</li>
+<li><p>Give each estimate with its 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.</p></li>
+<li><p>Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.</p></li>
+<li><p>Report exact <em>P</em> values to 2 or 3 decimal places (“<em>P</em> = .03”), and “<em>P</em> &lt; .001” below that. AMA style uses a capital italic <em>P</em> and no leading zero. Never write “<em>P</em> = 0.000” or “NS”.</p></li>
+<li><p>Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.</p></li>
+<li><p>When an interval is wide, say that the estimate <strong>had more uncertainty</strong>, <!-- check-term-links: allow --> rather than calling it “less precise” or “imprecise”. An interval that crosses the null is compatible with both benefit and harm, so say that too, rather than reporting “no effect”.</p></li>
+<li><p>Summarize roughly symmetric data with the mean (SD), skewed data with the median (IQR), and categorical data with counts and percentages.</p></li>
+<li><p><span id="sd-not-se"></span>When you summarize data with a mean, describe how much the data vary with the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-sd" class="cross-site-xref">standard deviation</a>, not with the standard error of the mean, and write “mean (SD)”, not “mean ± SD” <span class="citation" data-cites="lang2015sampl">(<a href="#/references" role="doc-biblioref" onclick="">Lang and Altman 2015</a>)</span>. The standard error of the mean is the estimated standard deviation of the <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> over repeated samples. It says how precisely the sample estimates the mean, and it shrinks as the sample grows. A reader who sees “±” cannot tell which of the two follows it. For the lengths of tooth-growth cells (odontoblasts) in 60 guinea pigs, from R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html"><code>ToothGrowth</code> data</a>:</p>
+<blockquote>
+<p>❌ The mean cell length was 18.8 ± 1.0.</p>
+<p>✅ The mean (SD) cell length was 18.8 (7.6).</p>
+</blockquote>
+<p>The ❌ version gives the standard error without saying so, and makes the lengths seem far less varied than they are.</p></li>
+<li><p>Report no more decimal places than the data support. Give percentages to one decimal place, or whole numbers when n &lt; 100, and ratios to two decimal places. Use the same precision for the same quantity everywhere, and give a point estimate and both bounds of its interval the same number of decimal places: “1.26 (95% CI, 0.68 to 1.84)”, not “1.26 (95% CI, 0.675 to 1.84)”.</p></li>
+<li><p>Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.</p></li>
+<li><p>Follow the journal’s conventions for units and thousands separators, with a space between a number and its unit (“5 mg”).</p></li>
+<li><p><span id="planned-or-exploratory"></span>Report how you did the analysis as well as its numbers <span class="citation" data-cites="lang2015sampl">(<a href="#/references" role="doc-biblioref" onclick="">Lang and Altman 2015</a>)</span>:</p>
+<ul>
+<li>which analyses you planned before you saw the data, and which are exploratory;</li>
+<li>how you treated outliers;</li>
+<li>whether each test was one-sided or two-sided, with the reason for a one-sided test;</li>
+<li>when you can state it, the smallest effect that would matter in practice (in a clinical study, the smallest clinically important difference).</li>
+</ul></li>
+<li><p>Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.</p></li>
+<li><p>Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.</p></li>
 </ul>
+<h3 data-number="8.2" id="significance"><span class="header-section-number">8.2</span> Do not sort results by significance</h3>
+</section>
+<section class="slide level2">
+
+<p>Report the estimate, its interval, and its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A <em>P</em> value of .04 and a <em>P</em> value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A <em>P</em> value above .05 does not show that the effect is zero.</p>
+<div id="exm-significance" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two sentences about one published estimate -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<p>The <a href="https://phs.bwh.harvard.edu/phs1.htm">Physicians’ Health Study</a> randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of ulcer of 1.22, with a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from 0.98 to 1.53 and a <em>P</em> value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
+<blockquote>
+<p>❌ Aspirin did not increase the risk of ulcer (<em>P</em> = .08).</p>
+<p>✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; <em>P</em> = .08). The interval runs from a 2% lower risk to a 53% higher risk.</p>
+</blockquote>
+<p>The ❌ version reads a <em>P</em> value above .05 as proof of no effect, and hides an estimate that a patient would want to know.</p>
+</div>
+<p>Statisticians on both sides of a long debate report <em>P</em> values, but disagree about comparing them with a threshold and calling the result “significant”: <!-- check-term-links: allow: a finding of a study, not a mathematical result --></p>
+<ul>
+<li><strong>Stop using it</strong>: the editors of a special issue of <em>The American Statistician</em> ask authors to drop “statistically significant” and its variants, such as asterisks in a table, and to report each <em>P</em> value as a number <span class="citation" data-cites="wasserstein2019moving">(<a href="#/references" role="doc-biblioref" onclick="">Wasserstein et al. 2019, 2</a>)</span>.</li>
+<li><strong>Keep the tests</strong>: a task force of the American Statistical Association concludes that <em>P</em> values and significance tests make the conclusions of a study more rigorous <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication --> when they are properly applied and interpreted. It adds that a threshold can help when someone must act on the finding, if the threshold is chosen from the goals of the study and the consequences of a wrong decision <span class="citation" data-cites="benjamini2021asa">(<a href="#/references" role="doc-biblioref" onclick="">Benjamini et al. 2021</a>)</span>.</li>
+</ul>
+<p>Both ask for the uncertainty of each estimate, which this guide requires. This guide follows the editors in not sorting findings by a threshold, and leaves the word itself to you and your journal. If you do use “significant”, choose the threshold before you see the data, and report it. If you chose it afterward, say so.</p>
+<h3 data-number="8.3" id="absolute-and-relative"><span class="header-section-number">8.3</span> Give absolute effects beside relative ones</h3>
+</section>
+<section class="slide level2">
+
+<p>For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both <span class="citation" data-cites="hopewell2025consort">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Hopewell et al.</span> 2025</a>, item 26)</span>. A ratio hides how common the outcome is: a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.</p>
+<div id="exm-absolute-and-relative" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two sentences about one published estimate -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<p>In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
+<blockquote>
+<p>❌ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70).</p>
+<p>✅ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70), from 439.7 to 254.8 heart attacks per 100,000 men per year.</p>
+</blockquote>
+<p>The ✅ version shows that the difference is about 185 heart attacks per 100,000 men per year, or fewer than 2 per 1,000 men per year.</p>
+<p>The two rates have a ratio of 0.58, not 0.56, so the published relative risk is not the plain ratio of these rates. When your own numbers differ this way, say why, such as an adjustment for age.</p>
+</div>
+<p><span id="percentage-points"></span> When a percentage changes, say whether the change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space --> A rise from 4% to 6% is a rise of 2 percentage points, <!-- check-term-links: allow: percentage points are units, not points in a space --> and it is also a rise of 50%.</p>
+<h3 data-number="8.4" id="interval-misreadings"><span class="header-section-number">8.4</span> Describe a confidence interval without misreading it</h3>
+</section>
+<section class="slide level2">
+
+<p>Do not write a sentence that claims more than a <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> shows. <span class="citation" data-cites="greenland2016statistical">Greenland et al. (<a href="#/references" role="doc-biblioref" onclick="">2016</a>)</span> number the common misreadings. Four of them, with their numbers, are:</p>
+<ul>
+<li><strong>“The true value has a 95% probability of lying in this interval”</strong> (misreading 19). The 95% describes the method: over many valid studies, 95% of the intervals would contain the true value. For a probability statement about the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a> itself, report a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval" class="cross-site-xref">credible interval</a>, which needs a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior" class="cross-site-xref">prior</a>.</li>
+<li><strong>“The data rule out every value outside the interval”</strong> (misreading 20). The interval depends on the assumptions of the model and on the choice of 95%.</li>
+<li><strong>“The two intervals overlap, so the difference is not significant”</strong> (misreading 21). Two intervals can overlap even though the interval for the difference excludes zero. Estimate the difference and report its own interval. An interval for the difference that includes zero does not show that the groups are the same either (see the <a href="#/significance">Do not sort results by significance</a> section).</li>
+<li><strong>“This interval excludes the null value and that one includes it, so this one is more precise”</strong> (misreading 23). The width of an interval shows how much uncertainty the estimate has. Whether the interval includes the null value does not.</li>
+</ul>
+<div id="exm-interval-misreadings" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
+<!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
+<!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
+<!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).</p>
+<blockquote>
+<p>❌ The <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s overlap, so birth weight did not differ by smoking.</p>
+<p>✅ Mean birth weight was 284 g lower for the mothers who smoked than for the mothers who did not (95% CI, 79 to 489; Welch’s <em>t</em> interval).</p>
+</blockquote>
+<p>The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.</p>
+</div>
+<h3 data-number="8.5" id="bayesian-analysis"><span class="header-section-number">8.5</span> Report a Bayesian analysis in full</h3>
+</section>
+<section class="slide level2">
+
+<p>A <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm" class="cross-site-xref">Bayesian</a> analysis needs choices that a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-frequentist-paradigm" class="cross-site-xref">frequentist</a> analysis does not, such as a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior" class="cross-site-xref">prior</a>, so report them along with the usual details. The main items in the Bayesian Analysis Reporting Guidelines <span class="citation" data-cites="kruschke2021bayesian">(<a href="#/references" role="doc-biblioref" onclick="">Kruschke 2021</a>)</span> are:</p>
+<ul>
+<li><strong>Model.</strong> Give the outcome, the predictors, and the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik" class="cross-site-xref">likelihood</a>, and say what each <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a> means.</li>
+<li><strong>Choice of prior.</strong> Give a prior for every parameter, with the reason for it, and a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check" class="cross-site-xref">prior predictive check</a>.</li>
+<li><strong>Computation.</strong> Name the software and its version. For <a href="https://morrison-lab.github.io/sds/mcmc.html#def-mcmc" class="cross-site-xref">Markov chain Monte Carlo</a>, give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.</li>
+<li><strong>Posterior.</strong> Check that the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a> can reproduce the data with a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check" class="cross-site-xref">posterior predictive check</a>. Then summarize the <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior" class="cross-site-xref">posterior distribution</a> of each parameter of interest with a central value and a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval" class="cross-site-xref">credible interval</a>. Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.</li>
+<li><strong>Decisions.</strong> If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the posterior probability of each model or the Bayes factor, which says how many times as probable the data are under one model as under the other.</li>
+<li><strong>Sensitivity.</strong> Show how the estimates, and any decisions, change under other reasonable priors.</li>
+<li><strong>Code and data.</strong> Share both, with simulated data if you cannot share the real data.</li>
+</ul>
+<p>Call the interval a credible interval, not a <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>. A credible interval gives a probability for the parameter, given the model and the prior, and a confidence interval describes how a method performs over repeated samples.</p>
+<h3 data-number="8.6" id="probability-words"><span class="header-section-number">8.6</span> Give the number beside a word such as “likely”</h3>
+</section>
+<section class="slide level2">
+
+<p>Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else <span class="citation" data-cites="willems2020variability">(<a href="#/references" role="doc-biblioref" onclick="">Willems et al. 2020</a>)</span>.</p>
+<ul>
+<li>State the number, and keep the word only beside the number. A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC). Readers took them to mean probabilities closer to 50% than the authors intended, and printing a range of numbers beside each word narrowed the gap <!-- check-term-links: allow: a span of numbers, not the range of a function --> <span class="citation" data-cites="budescu2014interpretation">(<a href="#/references" role="doc-biblioref" onclick="">Budescu et al. 2014</a>)</span>.</li>
+<li>Say what the number counts. A forecast of “a 30% chance of rain tomorrow” means rain on 30% of the days with such a forecast. People in four European cities preferred to read it as rain for 30% of the time <span class="citation" data-cites="gigerenzer2005rain">(<a href="#/references" role="doc-biblioref" onclick="">Gigerenzer et al. 2005</a>)</span>.</li>
+<li>If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function --> Across a set of experiments, a range lowered readers’ trust in a number less <!-- check-term-links: allow: a span of numbers, not the range of a function --> than words such as “it could be somewhat higher or lower” did <span class="citation" data-cites="vanderbles2020effects">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">van der Bles et al.</span> 2020</a>)</span>.</li>
+<li>If a report needs the same words many times, give each word one fixed range, <!-- check-term-links: allow: a span of numbers, not the range of a function --> and print the range each time you use the word. <!-- check-term-links: allow: a span of numbers, not the range of a function --> In the IPCC’s scale, “likely” means 66% to 100% <span class="citation" data-cites="mastrandrea2010guidance">(<a href="#/references" role="doc-biblioref" onclick="">Mastrandrea et al. 2010</a>)</span>, so write “likely (66% to 100%)”.</li>
+<li>Do not write that a hypothesis is “unlikely” because its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> is small. A <em>P</em> value <a href="https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior" class="cross-site-xref">is not the probability that the hypothesis is true</a>.</li>
+</ul>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-probability-words" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Replacing “unlikely” with a count)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two sentences about one count -->
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html"><code>Titanic</code> data</a> in R count who survived when the ship sank.</p>
+<blockquote>
+<p>❌ Third-class passengers were unlikely to survive.</p>
+<p>✅ Of the 706 third-class passengers, 178 (25.2%) survived.</p>
+</blockquote>
+<p>In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.</p>
+</div>
 </section>
 <section id="supplement" class="slide level2" data-number="9">
 <h2><span class="header-section-number">9</span> Supplement</h2>
@@ -703,14 +821,68 @@ Table&nbsp;1: Common reporting guidelines by study design
 </section>
 <section class="slide level2">
 
+<h3 data-number="11.1" id="reference-list"><span class="header-section-number">11.1</span> Reference list</h3>
+</section>
+<section class="slide level2">
+
 <ul>
 <li>Use the journal’s reference style. AMA and Vancouver, numbered in order of first citation, are the usual defaults.</li>
 <li>Generate the reference list from a <code>.bib</code> file with a CSL style, rather than formatting it by hand.</li>
 <li>A citation inside a table or figure is numbered at the point where that table or figure is first cited.</li>
 <li>Cite primary sources. Check that every reference exists and supports the sentence it is attached to, and check for retractions. See <a href="../chapters/citations-evidence.html">Citations and evidence</a>.</li>
 <li>Include DOIs when the style allows them.</li>
-<li>Cite the software and R packages that the analysis relied on.</li>
 </ul>
+<h3 data-number="11.2" id="cite-software"><span class="header-section-number">11.2</span> Software</h3>
+</section>
+<section class="slide level2">
+
+<p>Another version of the same software can give a different answer. For example, R 3.6.0 <a href="https://developer.r-project.org/blosxom.cgi/R-3-6-branch/NEWS/2019/04/19">changed how <code>sample()</code> draws at random</a>, so the same code and seed can pick different records in an older version. Yet many papers leave the version out. A study took one mention of software from each of 210 papers on coronaviruses, and 46% of the mentions gave a version <span class="citation" data-cites="du2022software">(<a href="#/references" role="doc-biblioref" onclick="">Du et al. 2022</a>)</span>.</p>
+<p>For each program or package that produced a number, table, or figure in the paper:</p>
+<ul>
+<li>give its name and version in the Methods, and say what you used it for; and</li>
+<li>cite it in the reference list, as you would cite a paper.</li>
+</ul>
+<p>Give the authors, the name, the version, the year, and the DOI of that version. If the version has no DOI, give the web address of the software and its version number, or the commit if it has no version number.</p>
+<p>In R, <code>citation("nlme")</code> prints the references that the authors of the nlme package ask for, and <code>packageVersion("nlme")</code> prints the installed version. Call <code>citation()</code> with no package name for the reference to R itself.</p>
+<p>You need not cite every package that the code loads. List the rest, with versions, in the supplement or in a lock file that you share with the code, such as the <code>renv.lock</code> file that the R package <a href="https://rstudio.github.io/renv/">renv</a> writes.</p>
+<p>The authors of a package may ask you to cite a paper or a book about it. That reference alone may not say which version you used: <code>citation("MASS")</code> prints a book from 2002. <span class="citation" data-cites="smith2016software">Smith et al. (<a href="#/references" role="doc-biblioref" onclick="">2016</a>)</span> advise citing the software itself as well as the paper that its authors ask for. If the journal limits the number of references, cite what the authors ask for, and give the version in the Methods.</p>
+<div id="exm-software-citation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Citing the software behind an estimate)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two sentences from a Methods section -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The versions and references are the output of packageVersion("nlme"), R.version.string, citation("nlme"), and citation(). -->
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> the model in R.</p>
+<p>✅ We fitted the model with the <code>lme()</code> function of the nlme package, version 3.1-164 <span class="citation" data-cites="pinheiro2023nlme pinheiro2000mixed">(<a href="#/references" role="doc-biblioref" onclick="">Pinheiro et al. 2023</a>; <a href="#/references" role="doc-biblioref" onclick="">Pinheiro and Bates 2000</a>)</span>, in R 4.3.3 <span class="citation" data-cites="rcoreteam2024">(<a href="#/references" role="doc-biblioref" onclick="">R Core Team 2024</a>)</span>.</p>
+</blockquote>
+<p>A reader of the ❌ version cannot tell which of R’s many packages fitted the model. The ✅ version cites both references that the authors of nlme ask for: the package and a book about it.</p>
+</div>
+<h3 data-number="11.3" id="cite-datasets"><span class="header-section-number">11.3</span> Datasets</h3>
+</section>
+<section class="slide level2">
+
+<p>When a claim rests on a dataset, cite the dataset beside the claim <span class="citation" data-cites="force112014data">(<a href="#/references" role="doc-biblioref" onclick="">Data Citation Synthesis Group 2014</a>)</span>. Give:</p>
+<ul>
+<li>who made it;</li>
+<li>its title;</li>
+<li>its year;</li>
+<li>its version, or the date you downloaded it if it has none;</li>
+<li>the repository that holds it; and</li>
+<li>its <a href="https://en.wikipedia.org/wiki/Digital_object_identifier">DOI</a> or another permanent identifier.</li>
+</ul>
+<p>If you collected the data yourself, deposit them in a repository that assigns a DOI, if the participants’ consent and the law allow it. Cite the deposit in the same way.</p>
+<p>A web page can link the name of the dataset instead, as the <a href="../chapters/citations-evidence.html#link-the-words">Link the words, not a trailing citation</a> section says. A manuscript needs the entry in the reference list, because a printed page has no links.</p>
+<p>A copy of a dataset often comes with a package or a website. Name the copy that you used, and also cite the work that first published the data.</p>
+<div id="exm-data-citation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Citing data that come with a package)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two sentences from a Methods section -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<blockquote>
+<p>❌ We used the <code>penguins</code> data in R.</p>
+<p>✅ We used the <code>penguins</code> data in the R package palmerpenguins, version 0.1.0 <span class="citation" data-cites="horst2020palmerpenguins">(<a href="#/references" role="doc-biblioref" onclick="">Horst et al. 2020</a>)</span>. The data were first published by <span class="citation" data-cites="gorman2014penguins">Gorman et al. (<a href="#/references" role="doc-biblioref" onclick="">2014</a>)</span>.</p>
+</blockquote>
+<p>The <a href="https://allisonhorst.github.io/palmerpenguins/reference/penguins.html">help page of <code>penguins</code></a> names the paper that first published the data.</p>
+</div>
 </section>
 <section id="prose" class="slide level2" data-number="12">
 <h2><span class="header-section-number">12</span> Prose</h2>
@@ -778,7 +950,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <li>The output has no broken cross-references (<code>??</code>, <code>@fig-</code>, <code>Table ?</code>), raw Markdown, code output, warnings, or stray “NA” cells.</li>
 <li>The numbers in the abstract match the Results, tables, and figures.</li>
 <li>Every abbreviation is defined at first use in the abstract, the text, and each table and figure.</li>
-<li>Every estimate has a 95% CI, is phrased as an estimate, and shares its decimal places with its CI, and <em>P</em> values and decimals follow <a href="#/statistics-and-numbers">Statistics and numbers</a>.</li>
+<li>Every estimate has a 95% CI, or a <a href="#/bayesian-analysis">credible interval</a> in a Bayesian analysis, is phrased as an estimate, and shares its decimal places with its interval, and <em>P</em> values and decimals follow <a href="#/statistics-and-numbers">Statistics and numbers</a>.</li>
 <li>The main text has no pipeline or audit notes, file names, or to-do notes.</li>
 <li>The reporting-guideline checklist is complete, with page numbers.</li>
 <li>Every reference resolves, appears in order, and supports its sentence.</li>
@@ -1182,6 +1354,12 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-benjamini2021asa" class="csl-entry" role="listitem">
+Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. <span>“The <span>ASA</span> <span class="nocase">President’s</span> <span>Task</span> <span>Force</span> Statement on Statistical Significance and Replicability.”</span> <em>The Annals of Applied Statistics</em> 15 (3): 1084–85. <a href="https://doi.org/10.1214/21-AOAS1501">https://doi.org/10.1214/21-AOAS1501</a>.
+</div>
+<div id="ref-budescu2014interpretation" class="csl-entry" role="listitem">
+Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. <span>“The Interpretation of <span>IPCC</span> Probabilistic Statements Around the World.”</span> <em>Nature Climate Change</em> 4 (6): 508–12. <a href="https://doi.org/10.1038/nclimate2194">https://doi.org/10.1038/nclimate2194</a>.
+</div>
 <div id="ref-buljan2020framing" class="csl-entry" role="listitem">
 Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. <span>“Framing the Numerical Findings of <span>Cochrane</span> Plain Language Summaries: Two Randomized Controlled Trials.”</span> <em>BMC Medical Research Methodology</em> 20: 101. <a href="https://doi.org/10.1186/s12874-020-00990-4">https://doi.org/10.1186/s12874-020-00990-4</a>.
 </div>
@@ -1191,29 +1369,83 @@ Carlin, John B., and Margarita Moreno-Betancur. 2025. <span>“On the Uses and A
 <div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
 Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
 </div>
+<div id="ref-force112014data" class="csl-entry" role="listitem">
+Data Citation Synthesis Group. 2014. <em>Joint Declaration of Data Citation Principles</em>. Edited by M. Martone. FORCE11. <a href="https://doi.org/10.25490/a97f-egyk">https://doi.org/10.25490/a97f-egyk</a>.
+</div>
+<div id="ref-du2022software" class="csl-entry" role="listitem">
+Du, Caifan, Johanna Cohoon, Patrice Lopez, and James Howison. 2022. <span>“Understanding Progress in Software Citation: A Study of Software Citation in the <span>CORD-19</span> Corpus.”</span> <em>PeerJ Computer Science</em> 8: e1022. <a href="https://doi.org/10.7717/peerj-cs.1022">https://doi.org/10.7717/peerj-cs.1022</a>.
+</div>
 <div id="ref-gainey2024plain" class="csl-entry" role="listitem">
 Gainey, Karen, Jenna Smith, Kirsten McCaffery, Sharon Clifford, and Danielle Muscat. 2024. <span>“Are Plain Language Summaries Published in Health Journals Written According to Instructions and Health Literacy Principles? <span>A</span> Systematic Environmental Scan.”</span> <em>BMJ Open</em> 14 (11): e086464. <a href="https://doi.org/10.1136/bmjopen-2024-086464">https://doi.org/10.1136/bmjopen-2024-086464</a>.
+</div>
+<div id="ref-gigerenzer2005rain" class="csl-entry" role="listitem">
+Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. <span>“<span>‘<span>A</span> 30% Chance of Rain Tomorrow’</span>: How Does the Public Understand Probabilistic Weather Forecasts?”</span> <em>Risk Analysis</em> 25 (3): 623–29. <a href="https://doi.org/10.1111/j.1539-6924.2005.00608.x">https://doi.org/10.1111/j.1539-6924.2005.00608.x</a>.
+</div>
+<div id="ref-gorman2014penguins" class="csl-entry" role="listitem">
+Gorman, Kristen B., Tony D. Williams, and William R. Fraser. 2014. <span>“Ecological Sexual Dimorphism and Environmental Variability Within a Community of <span>Antarctic</span> Penguins (Genus <span>Pygoscelis</span>).”</span> <em>PLoS ONE</em> 9 (3): e90081. <a href="https://doi.org/10.1371/journal.pone.0090081">https://doi.org/10.1371/journal.pone.0090081</a>.
+</div>
+<div id="ref-greenland2016statistical" class="csl-entry" role="listitem">
+Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. <span>“Statistical Tests, <span>P</span> Values, Confidence Intervals, and Power: A Guide to Misinterpretations.”</span> <em>European Journal of Epidemiology</em> 31 (4): 337–50. <a href="https://doi.org/10.1007/s10654-016-0149-3">https://doi.org/10.1007/s10654-016-0149-3</a>.
 </div>
 <div id="ref-rezvan2015rise" class="csl-entry" role="listitem">
 Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. <span>“The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.”</span> <em>BMC Medical Research Methodology</em> 15: 30. <a href="https://doi.org/10.1186/s12874-015-0022-1">https://doi.org/10.1186/s12874-015-0022-1</a>.
 </div>
+<div id="ref-hopewell2025consort" class="csl-entry" role="listitem">
+<span class="nocase">Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al.</span> 2025. <span>“<span>CONSORT</span> 2025 Statement: Updated Guideline for Reporting Randomised Trials.”</span> <em>PLOS Medicine</em> 22 (4): e1004587. <a href="https://doi.org/10.1371/journal.pmed.1004587">https://doi.org/10.1371/journal.pmed.1004587</a>.
+</div>
+<div id="ref-horst2020palmerpenguins" class="csl-entry" role="listitem">
+Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. <em><span class="nocase">palmerpenguins</span>: <span>Palmer</span> <span>Archipelago</span> (<span>Antarctica</span>) Penguin Data</em>. <a href="https://doi.org/10.5281/zenodo.3960218">https://doi.org/10.5281/zenodo.3960218</a>.
+</div>
 <div id="ref-jones2025regression" class="csl-entry" role="listitem">
 Jones, Lee, Adrian Barnett, and Dimitrios Vagenas. 2025. <span>“Linear Regression Reporting Practices for Health Researchers, a Cross-Sectional Meta-Research Study.”</span> <em>PLOS ONE</em> 20 (3): e0305150. <a href="https://doi.org/10.1371/journal.pone.0305150">https://doi.org/10.1371/journal.pone.0305150</a>.
+</div>
+<div id="ref-kruschke2021bayesian" class="csl-entry" role="listitem">
+Kruschke, John K. 2021. <span>“<span>Bayesian</span> <span>Analysis</span> <span>Reporting</span> <span>Guidelines</span>.”</span> <em>Nature Human Behaviour</em> 5 (10): 1282–91. <a href="https://doi.org/10.1038/s41562-021-01177-7">https://doi.org/10.1038/s41562-021-01177-7</a>.
 </div>
 <div id="ref-lang2025jargon" class="csl-entry" role="listitem">
 Lang, Iain A., Angela King, Kate Boddy, et al. 2025. <span>“Jargon and Readability in Plain Language Summaries of Health Research: Cross-Sectional Observational Study.”</span> <em>Journal of Medical Internet Research</em> 27: e50862. <a href="https://doi.org/10.2196/50862">https://doi.org/10.2196/50862</a>.
 </div>
+<div id="ref-lang2015sampl" class="csl-entry" role="listitem">
+Lang, Thomas A., and Douglas G. Altman. 2015. <span>“Basic Statistical Reporting for Articles Published in Biomedical Journals: The <span>‘<span>Statistical</span> <span>Analyses</span> and <span>Methods</span> in the <span>Published</span> <span>Literature</span>’</span> or the <span>SAMPL</span> <span>Guidelines</span>.”</span> <em>International Journal of Nursing Studies</em> 52 (1): 5–9. <a href="https://www.equator-network.org/reporting-guidelines/sampl/">https://www.equator-network.org/reporting-guidelines/sampl/</a>.
+</div>
 <div id="ref-lee2021framework" class="csl-entry" role="listitem">
 Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. <span>“Framework for the Treatment and Reporting of Missing Data in Observational Studies: The <span class="nocase">Treatment And Reporting of Missing data in Observational Studies</span> Framework.”</span> <em>Journal of Clinical Epidemiology</em> 134: 79–88. <a href="https://doi.org/10.1016/j.jclinepi.2021.01.008">https://doi.org/10.1016/j.jclinepi.2021.01.008</a>.
 </div>
+<div id="ref-mastrandrea2010guidance" class="csl-entry" role="listitem">
+Mastrandrea, Michael D., Christopher B. Field, Thomas F. Stocker, et al. 2010. <em>Guidance Note for Lead Authors of the <span>IPCC</span> Fifth Assessment Report on Consistent Treatment of Uncertainties</em>. Intergovernmental Panel on Climate Change. <a href="https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf">https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf</a>.
+</div>
+<div id="ref-mensh2017ten" class="csl-entry" role="listitem">
+Mensh, Brett, and Konrad Kording. 2017. <span>“Ten Simple Rules for Structuring Papers.”</span> <em>PLOS Computational Biology</em> 13 (9): e1005619. <a href="https://doi.org/10.1371/journal.pcbi.1005619">https://doi.org/10.1371/journal.pcbi.1005619</a>.
+</div>
+<div id="ref-pinheiro2000mixed" class="csl-entry" role="listitem">
+Pinheiro, José C., and Douglas M. Bates. 2000. <em>Mixed-Effects Models in <span>S</span> and <span>S-PLUS</span></em>. Springer. <a href="https://doi.org/10.1007/b98882">https://doi.org/10.1007/b98882</a>.
+</div>
+<div id="ref-pinheiro2023nlme" class="csl-entry" role="listitem">
+Pinheiro, José, Douglas Bates, and R Core Team. 2023. <em><span class="nocase">nlme</span>: Linear and Nonlinear Mixed Effects Models</em>. <a href="https://CRAN.R-project.org/package=nlme">https://CRAN.R-project.org/package=nlme</a>.
+</div>
+<div id="ref-rcoreteam2024" class="csl-entry" role="listitem">
+R Core Team. 2024. <em>R: A Language and Environment for Statistical Computing</em>. R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>.
+</div>
 <div id="ref-simera2010catalogue" class="csl-entry" role="listitem">
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. <span>“A Catalogue of Reporting Guidelines for Health Research.”</span> <em>European Journal of Clinical Investigation</em> 40 (1): 35–53. <a href="https://doi.org/10.1111/j.1365-2362.2009.02234.x">https://doi.org/10.1111/j.1365-2362.2009.02234.x</a>.
+</div>
+<div id="ref-smith2016software" class="csl-entry" role="listitem">
+Smith, Arfon M., Daniel S. Katz, Kyle E. Niemeyer, and FORCE11 Software Citation Working Group. 2016. <span>“Software Citation Principles.”</span> <em>PeerJ Computer Science</em> 2: e86. <a href="https://doi.org/10.7717/peerj-cs.86">https://doi.org/10.7717/peerj-cs.86</a>.
+</div>
+<div id="ref-steering1989final" class="csl-entry" role="listitem">
+Steering Committee of the Physicians’ Health Study Research Group. 1989. <span>“Final Report on the Aspirin Component of the Ongoing <span>Physicians’ Health Study</span>.”</span> <em>New England Journal of Medicine</em> 321 (3): 129–35. <a href="https://doi.org/10.1056/NEJM198907203210301">https://doi.org/10.1056/NEJM198907203210301</a>.
 </div>
 <div id="ref-sterne2009multiple" class="csl-entry" role="listitem">
 Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ</em> 338: b2393. <a href="https://doi.org/10.1136/bmj.b2393">https://doi.org/10.1136/bmj.b2393</a>.
 </div>
 <div id="ref-stoll2022plain" class="csl-entry" role="listitem">
 Stoll, Marlene, Martin Kerwer, Klaus Lieb, and Anita Chasiotis. 2022. <span>“Plain Language Summaries: A Systematic Review of Theory, Guidelines and Empirical Research.”</span> <em>PLOS ONE</em> 17 (6): e0268789. <a href="https://doi.org/10.1371/journal.pone.0268789">https://doi.org/10.1371/journal.pone.0268789</a>.
+</div>
+<div id="ref-vanderbles2020effects" class="csl-entry" role="listitem">
+<span class="nocase">van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter</span>. 2020. <span>“The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.”</span> <em>Proceedings of the National Academy of Sciences</em> 117 (14): 7672–83. <a href="https://doi.org/10.1073/pnas.1913678117">https://doi.org/10.1073/pnas.1913678117</a>.
+</div>
+<div id="ref-wasserstein2019moving" class="csl-entry" role="listitem">
+Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. <span>“Moving to a World Beyond <span>‘p &lt; 0.05’</span>.”</span> <em>The American Statistician</em> 73 (sup1): 1–19. <a href="https://doi.org/10.1080/00031305.2019.1583913">https://doi.org/10.1080/00031305.2019.1583913</a>.
 </div>
 <div id="ref-westreich2013table2" class="csl-entry" role="listitem">
 Westreich, Daniel, and Sander Greenland. 2013. <span>“The <span>Table</span> 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients.”</span> <em>American Journal of Epidemiology</em> 177 (4): 292–98. <a href="https://doi.org/10.1093/aje/kws412">https://doi.org/10.1093/aje/kws412</a>.
@@ -1226,6 +1458,9 @@ Wiktionary contributors. 2026a. <em>Lay — <span>Wiktionary</span><span>,</span
 </div>
 <div id="ref-wiktionary_summary" class="csl-entry" role="listitem">
 Wiktionary contributors. 2026b. <em>Summary — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/summary">https://en.wiktionary.org/wiki/summary</a>.
+</div>
+<div id="ref-willems2020variability" class="csl-entry" role="listitem">
+Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. <span>“Variability in the Interpretation of Probability Phrases Used in <span>Dutch</span> News Articles: A Risk for Miscommunication.”</span> <em>JCOM: Journal of Science Communication</em> 19 (2): A03. <a href="https://doi.org/10.22323/2.19020203">https://doi.org/10.22323/2.19020203</a>.
 </div>
 </div>
 </section>

@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 23:20:15 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 00:00:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -297,6 +297,10 @@
 </section>
 <section class="slide level2">
 
+<h3 data-number="2.1" id="put-the-sections-in-the-usual-order"><span class="header-section-number">2.1</span> Put the sections in the usual order</h3>
+</section>
+<section class="slide level2">
+
 <p>Most scientific papers follow the IMRaD structure:</p>
 <ul>
 <li><strong>Introduction</strong>: Present the research question and background</li>
@@ -306,6 +310,71 @@
 </ul>
 <p>Some papers combine Results and Discussion into a single section.</p>
 <p><span id="keep-a-road-map-in-step-with-the-document"></span> A paragraph that describes the order of a document, such as the road map at the end of an introduction or a course overview that lists its modules, must match the order the document has. Check it each time sections move, because moving a section does not move the sentence that lists it (Ezra, 2026-12-04, on the overview of the lds landing page in lds#3729). Where the order lives in a file, such as a website’s sidebar, generate the description from that file or cut it to what does not change, as psc’s rule to <a href="https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data">avoid hard-coding data</a> says of every prose list.</p>
+<h3 data-number="2.2" id="one-contribution"><span class="header-section-number">2.2</span> Build the paper around one contribution</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<p>Choose the one contribution that a reader should remember, and state it in the title <span class="citation" data-cites="mensh2017ten">(<a href="#/references" role="doc-biblioref" onclick="">Mensh and Kording 2017</a>, rule 1)</span>. Each further contribution takes space and attention from the first, so readers are less likely to be convinced by any of them. To test a draft, ask a reader to give its contribution in one sentence.</p>
+<p>Before you draft, write an outline with one sentence for each paragraph that you plan <span class="citation" data-cites="mensh2017ten">(<a href="#/references" role="doc-biblioref" onclick="">Mensh and Kording 2017</a>, rule 9)</span>. The sentence says what the paragraph will tell the reader, not only its topic. Then read the sentences in order:</p>
+<ul>
+<li><strong>A sentence that does not support the contribution</strong>: cut its paragraph, or move it to the supplement. Keep the description of the sample and every analysis that you planned, even one that does not support the contribution.</li>
+<li><strong>A sentence that does not follow from the one before it</strong>: reorder the paragraphs, or add the missing step.</li>
+</ul>
+<div id="exm-one-contribution" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Outlining a Results section)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two outlines, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html"><code>ToothGrowth</code> data</a> give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses (0.5, 1, or 2 mg per day), from one of two sources: orange juice or ascorbic acid, which is vitamin C itself. There were 10 animals in each of the six groups. The help page does not name the unit of length.</p>
+<blockquote>
+<p>❌ Title: “Vitamin C and tooth growth in guinea pigs”</p>
+<ol type="1">
+<li>Descriptive statistics</li>
+<li>Effect of dose</li>
+<li>Orange juice and ascorbic acid</li>
+</ol>
+<p>✅ Title: “At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid”</p>
+<ol type="1">
+<li>The study had 60 guinea pigs, 10 at each combination of dose and source.</li>
+<li>The mean cell length was greater at each higher dose, whichever source the animals received.</li>
+<li>At 0.5 and 1 mg per day, the mean was 5 to 6 units greater with orange juice than with ascorbic acid.</li>
+<li>At 2 mg per day, the two means were nearly equal, 26.1 units with each source.</li>
+</ol>
+</blockquote>
+<p>The ❌ outline lists topics, so it does not show what the paper contributes. The ✅ outline states findings, and each one after the first supports the title. Sentence 1 describes the sample. Sentence 2 shows that the mean cell length varied with the dose, which is why sentences 3 and 4 compare the two sources one dose at a time.</p>
+</div>
+<h3 data-number="2.3" id="analysis-reports"><span class="header-section-number">2.3</span> Answer first in a data analysis report</h3>
+</section>
+<section class="slide level2">
+
+<p>A data analysis report answers a question for someone who will act on the answer, such as a collaborator, a client, or an agency. That reader may stop after the first page, so a report does not keep the order of a paper:</p>
+<ul>
+<li><strong>Write down the question first, in the reader’s words</strong>: Say what the reader has to decide. If you answered a different question from the one they asked, say so at once.</li>
+<li><strong>Answer it on the first page</strong>: Give the main estimate with its uncertainty, what it means for the decision, and what the data cannot settle. As <span class="citation" data-cites="ehrenberg1982writing">Ehrenberg (<a href="#/references" role="doc-biblioref" onclick="">1982</a>)</span> puts it, “Never hold back what matters.”</li>
+<li><strong>Organize the body by question, not by step</strong>: Give each question its own section, with the method, the finding, and its limits together. The handout <a href="https://homepage.cs.uri.edu/faculty/hamel/courses/2018/spring2018/csc310/paper-structure.pdf"><em>Structure of a Data Analysis Report</em></a> describes a similar “question-oriented” body as one alternative to separate Methods and Results sections. <!-- check-term-links: allow: the name of an article section, not a mathematical result --></li>
+<li><strong>Move detail to an appendix</strong>: Put the code, the diagnostic plots, and the full tables there, and point to each one from the sentence that depends on it.</li>
+<li><strong>Turn software output into sentences and tables</strong>: Do not paste a printed model summary for the reader to interpret.</li>
+</ul>
+<div id="exm-analysis-report-opening" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Opening a report to a weaving mill)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two opening paragraphs -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R's warpbreaks data, 9 looms for each wool at each tension, with Welch intervals from t.test() within one wool. Wool B: M minus H 10.0 (2.3 to 17.7). Wool A: L minus H 20.0 (5.0 to 35.0); H minus M 0.6 (-9.0 to 10.1). -->
+<p>Suppose a mill asks at which tension its looms break the fewest threads. R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/warpbreaks.html"><code>warpbreaks</code> data</a> count the breaks on 54 looms, 9 for each of two wools at each of three tensions.</p>
+<blockquote>
+<p>❌ This report describes an analysis of warp breaks. We first checked the data for errors. We then compared several models, which Section 2 describes.</p>
+<p>✅ You asked which tension breaks the fewest threads. The answer depends on the wool.</p>
+<ul>
+<li><strong>For wool B, use high tension.</strong> We estimate 10.0 fewer breaks per loom than at medium tension (95% CI, 2.3 to 17.7).</li>
+<li><strong>For wool A, avoid low tension.</strong> We estimate 20.0 more breaks per loom than at high tension (95% CI, 5.0 to 35.0). The data do not settle the choice between medium and high. We estimate 0.6 more breaks at high tension, and the interval runs from 9.0 fewer to 10.1 more.</li>
+</ul>
+</blockquote>
+<p>The ❌ version tells the reader what the authors did, in the order that they did it. The ✅ version answers the question, gives the uncertainty, and says what the data leave open. It also reports the two wools separately. An average over both would have hidden the clear answer for wool B.</p>
+</div>
+<p>Published advice disagrees about two choices:</p>
+<ul>
+<li><strong>Methods or results first</strong>: <!-- check-term-links: allow: the findings of a study, not a mathematical result --> <span class="citation" data-cites="ehrenberg1982writing">Ehrenberg (<a href="#/references" role="doc-biblioref" onclick="">1982</a>)</span> puts the main results before the methods. <!-- check-term-links: allow: the findings of a study, not a mathematical result --> A <a href="https://ubc-stat.github.io/stat-550/schedule/handouts/report-formatting.html">handout for a statistical consulting course</a> puts the methods first, after a summary. Both put the main answer near the start, before the methods, so begin there and choose the later order to suit the reader.</li>
+<li><strong>Analyses that you tried and dropped</strong>: The same handout says not to mention discarded ideas. The American Statistical Association’s statement on <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a>s asks authors to disclose every analysis that they ran and how they chose which ones to report <span class="citation" data-cites="wasserstein2016asa">(<a href="#/references" role="doc-biblioref" onclick="">Wasserstein and Lazar 2016</a>, Principle 4)</span>. This guide follows the statement: list the dropped analyses in the appendix, and say in the main text how many there were and where the list is. The reader needs that count to judge the <em>P</em> values that remain.</li>
+</ul>
 </section>
 <section id="organizing-the-results-section" class="slide level2" data-number="3">
 <h2><span class="header-section-number">3</span> Organizing the Results section</h2>
@@ -385,7 +454,7 @@
 </section>
 <section class="slide level2">
 
-<p>In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout (<a href="#/sec-submission-layout" class="quarto-xref">Section&nbsp;4.4</a>). Either way, number figures and tables sequentially and reference them in the text before they appear.</p>
+<p>In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout (<a href="#/sec-submission-layout" class="quarto-xref">Section&nbsp;4.5</a>). Either way, number figures and tables sequentially and reference them in the text before they appear.</p>
 <p>Each figure and table should have a clear, informative caption that allows readers to understand it without reading the main text.</p>
 <h3 data-number="4.1" id="label-variables-in-plain-words"><span class="header-section-number">4.1</span> Label variables in plain words</h3>
 </section>
@@ -401,7 +470,7 @@
 </ul>
 <p>Use the same label for a variable in every figure, table and paragraph, so a reader can match them up.</p>
 <div id="exm-figure-labels" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Relabeling axes and a legend)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Relabeling axes and a legend)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ x-axis <code>age_yrs</code>, y-axis <code>sbp</code>, legend <code>trt_grp</code>: <code>ctrl</code>, <code>tx</code></p>
 <p>✅ x-axis “Age (years)”, y-axis “Systolic blood pressure (mm Hg)”, legend “Treatment group”: “Control”, “Treatment”</p>
@@ -434,18 +503,18 @@ Table&nbsp;1: Mean bill length and depth of the penguins with bill measurements,
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th>Mean (mm)</th>
-<th>Overall (n = 342)</th>
+<th style="text-align: left;">Mean (mm)</th>
+<th style="text-align: right;">Overall (n = 342)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Bill length</td>
-<td>43.9</td>
+<td style="text-align: left;">Bill length</td>
+<td style="text-align: right;">43.9</td>
 </tr>
 <tr class="even">
-<td>Bill depth</td>
-<td>17.2</td>
+<td style="text-align: left;">Bill depth</td>
+<td style="text-align: right;">17.2</td>
 </tr>
 </tbody>
 </table>
@@ -469,27 +538,27 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </colgroup>
 <thead>
 <tr class="header">
-<th>Mean (mm)</th>
-<th>Overall (n = 342)</th>
-<th>Adelie (n = 151)</th>
-<th>Chinstrap (n = 68)</th>
-<th>Gentoo (n = 123)</th>
+<th style="text-align: left;">Mean (mm)</th>
+<th style="text-align: right;">Overall (n = 342)</th>
+<th style="text-align: right;">Adelie (n = 151)</th>
+<th style="text-align: right;">Chinstrap (n = 68)</th>
+<th style="text-align: right;">Gentoo (n = 123)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Bill length</td>
-<td>43.9</td>
-<td>38.8</td>
-<td>48.8</td>
-<td>47.5</td>
+<td style="text-align: left;">Bill length</td>
+<td style="text-align: right;">43.9</td>
+<td style="text-align: right;">38.8</td>
+<td style="text-align: right;">48.8</td>
+<td style="text-align: right;">47.5</td>
 </tr>
 <tr class="even">
-<td>Bill depth</td>
-<td>17.2</td>
-<td>18.3</td>
-<td>18.4</td>
-<td>15.0</td>
+<td style="text-align: left;">Bill depth</td>
+<td style="text-align: right;">17.2</td>
+<td style="text-align: right;">18.3</td>
+<td style="text-align: right;">18.4</td>
+<td style="text-align: right;">15.0</td>
 </tr>
 </tbody>
 </table>
@@ -497,7 +566,132 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </figure>
 </div>
 <p>The species columns show that Gentoo penguins have shallower bills than the other two species. The overall mean of 17.2 mm hides that difference.</p>
-<h3 data-number="4.4" id="sec-submission-layout"><span class="header-section-number">4.4</span> Manuscript layout for journal submission</h3>
+<h3 data-number="4.4" id="comparable-numbers"><span class="header-section-number">4.4</span> Line up the numbers in a table for comparison</h3>
+</section>
+<section class="slide level2">
+
+<p>Numbers are simpler to compare in a column than in a row <span class="citation" data-cites="gss2018tables">(<a href="#/references" role="doc-biblioref" onclick="">Government Statistical Service 2018, 8</a>)</span>. So lay out each column of numbers for that comparison:</p>
+<ul>
+<li><strong>Align the numbers to the right</strong>, and align the column’s heading with them. Text is aligned to the left. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective --></li>
+<li><strong>Give every number in a column the same number of decimal places</strong> when the column holds one quantity. Add a trailing zero where a number needs one.</li>
+<li><strong>Use a font whose digits all have the same width</strong>, if the format lets you choose. In a column that follows these three rules, ones sit under ones and tens under tens, so a longer positive number is always larger than a shorter one.</li>
+<li><strong>Separate thousands with a comma:</strong> write “21,198”, not “21198”, unless the journal asks for another separator.</li>
+<li><strong>Order the rows by the numbers</strong> that the text discusses, unless the rows have an order of their own, such as age groups or doses. An alphabetical order helps only a reader who looks up one row.</li>
+<li><strong>Keep one order of rows.</strong> When several tables list the same groups, choose one order and keep it in all of them.</li>
+</ul>
+<p>A table that has <a href="#/summary-table-by-group">one column per group</a> follows these rules in part. Each of its rows holds a different variable, so its rows keep the order in which the text discusses the variables.</p>
+<p>Guidelines for tables in ecology ask for the first three rules <span class="citation" data-cites="remshard2023design">(<a href="#/references" role="doc-biblioref" onclick="">Remshard and Queenborough 2023</a>)</span>. The same paper checked the tables in published articles: “only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns”. The guidance for British official statistics asks for alignment to the right, equal decimal places, and commas between thousands <span class="citation" data-cites="gaf2022tables">(<a href="#/references" role="doc-biblioref" onclick="">Government Analysis Function 2022</a>)</span>.</p>
+<p>Ranking the rows emphasizes the relative positions of the entries, even when random variation largely determines those positions <span class="citation" data-cites="gss2018tables">(<a href="#/references" role="doc-biblioref" onclick="">Government Statistical Service 2018, 10</a>)</span>. So when the differences between neighboring rows could be due to chance, keep a standard order instead, such as the one that earlier papers on the topic use.</p>
+<div id="exm-comparable-numbers" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (The populations of the Pacific states)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example is about setting numbers in a table, so the reader compares two tables -->
+<p>R’s <code>state.x77</code> data give the estimated population of each US state in 1975. <!-- check-term-links: allow: the number of people in a state, not a statistical population --></p>
+<p>❌ <a href="#/tbl-states-uneven" class="quarto-xref">Table&nbsp;3</a> lists the states alphabetically, with its numbers aligned to the left and its shares rounded unevenly. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective --></p>
+<div id="tbl-states-uneven" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-states-uneven-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Estimated populations of the five Pacific states of the US, 1975, in alphabetical order. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+</figcaption>
+<div aria-describedby="tbl-states-uneven-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">State</th>
+<th style="text-align: left;">Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --></th>
+<th style="text-align: left;">Share of the five states (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alaska</td>
+<td style="text-align: left;">365</td>
+<td style="text-align: left;">1.29</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">California</td>
+<td style="text-align: left;">21198</td>
+<td style="text-align: left;">75</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hawaii</td>
+<td style="text-align: left;">868</td>
+<td style="text-align: left;">3.07</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oregon</td>
+<td style="text-align: left;">2284</td>
+<td style="text-align: left;">8.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Washington</td>
+<td style="text-align: left;">3559</td>
+<td style="text-align: left;">12.6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>✅ <a href="#/tbl-states-lined-up" class="quarto-xref">Table&nbsp;4</a> holds the same data, ordered by population. <!-- check-term-links: allow: the number of people in a state, not a statistical population --></p>
+<div id="tbl-states-lined-up" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-states-lined-up-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, from largest to smallest. <!-- check-term-links: allow: the number of people in a state, not a statistical population --> The shares add to 100.1 because each one is rounded.
+</figcaption>
+<div aria-describedby="tbl-states-lined-up-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">State</th>
+<th style="text-align: right;">Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --></th>
+<th style="text-align: right;">Share of the five states (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">California</td>
+<td style="text-align: right;">21,198</td>
+<td style="text-align: right;">75.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Washington</td>
+<td style="text-align: right;">3,559</td>
+<td style="text-align: right;">12.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oregon</td>
+<td style="text-align: right;">2,284</td>
+<td style="text-align: right;">8.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hawaii</td>
+<td style="text-align: right;">868</td>
+<td style="text-align: right;">3.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Alaska</td>
+<td style="text-align: right;">365</td>
+<td style="text-align: right;">1.3</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>In <a href="#/tbl-states-lined-up" class="quarto-xref">Table&nbsp;4</a>, the lengths of the numbers already show that California has far more people than the other four states. In <a href="#/tbl-states-uneven" class="quarto-xref">Table&nbsp;3</a>, the 8 of Hawaii’s 868 sits above the 2 of Oregon’s 2284, so the reader has to count digits to see which population is larger. <!-- check-term-links: allow: the number of people in a state, not a statistical population --></p>
+</div>
+<h3 data-number="4.5" id="sec-submission-layout"><span class="header-section-number">4.5</span> Manuscript layout for journal submission</h3>
 </section>
 <section class="slide level2">
 
@@ -508,7 +702,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <li><strong>Keep each caption with its figure or table.</strong> Insert a page break before the first figure or table and between consecutive ones, so that each one starts on a page where it fits with its caption. Do not let a caption fall on a different page from its figure or table, or split across a page break, unless it cannot be avoided, as when a figure or table and its caption together are taller than a full page.</li>
 </ul>
 <p>In Quarto, the <code>{{&lt; pagebreak &gt;}}</code> shortcode inserts a page break in PDF and Word output, and a <code>::: {#refs}</code> div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.</p>
-<h3 data-number="4.5" id="check-the-rendered-layout"><span class="header-section-number">4.5</span> Check the rendered layout</h3>
+<h3 data-number="4.6" id="check-the-rendered-layout"><span class="header-section-number">4.6</span> Check the rendered layout</h3>
 </section>
 <section class="slide level2">
 
@@ -595,7 +789,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>Split the page when one of these signs holds, and give each new page a title that names its own topic.</p>
 <p>Keep a page whose title joins two nouns when one is a special case of the other. “Variance and covariance” is one topic under a compound name, <!-- check-term-links: allow: quoted title, not a use of the term --> because the variance of a variable is its covariance with itself. <!-- check-term-links: allow: a quoted title and its gloss, not a use of the term --></p>
 <div id="exm-one-topic-per-page" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Splitting a page that holds two topics)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Splitting a page that holds two topics)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
 <p>The <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once had a page titled “Definite matrices and determinants”. <!-- check-term-links: allow: quoted title, not a use of the term --> Definiteness and the determinant are separate subjects, so determinants moved to a page of their own. The outlines below are a sketch of the split, not the page’s exact sections.</p>
 <blockquote>
@@ -620,7 +814,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </ul>
 <p>The <code>####</code> title of a definition, example or exercise div is not a heading in this sense.</p>
 <div id="exm-lone-heading" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until <a href="https://github.com/Morrison-Lab/mds/pull/11">mds#11</a> removed that heading.</p>
 <blockquote>
@@ -630,7 +824,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>In the ❌ outline, the table of contents has one entry, which restates the title, and the sections that divide the topic sit one level below it. In the ✅ outline, those sections are the entries of the table of contents.</p>
 </div>
 <div id="exm-lone-subsection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html">bias-variance page</a> of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias">bias</a> and <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance">variance</a> of a prediction, and the decomposition itself sat untitled above it.</p>
 <blockquote>
@@ -669,7 +863,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>Fix a forward reference by moving the content ahead of the pointer, so that each definition or result precedes the sentences that use it. Then change “below” to “above”, or delete the directional word. Do not fix a forward reference by removing the hyperlink to the later definition or theorem while leaving the term in the sentence: the sentence still uses a concept the reader has not encountered, and the reader also loses the link to its definition.</p>
 <p>When there is no good way to reorder the material, because every order would break the argument or split a group the reader needs together, keep the forward reference, and make it a working link. A linked forward reference is better than no link at all. Say what the link points to and where it is, as in “Table 2 (later in this section)”, with “Table 2” linked to the table. Do not delete the link and leave only the name. The reader then loses both the warning and the jump.</p>
 <div id="exm-forward-reference" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Removing a forward reference)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Removing a forward reference)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.</p>
 <p>✅ The adjustment uses age and sex. The adjusted estimates differ from the crude estimates.</p>
@@ -698,7 +892,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>This order comes naturally when you learn the facts in that order. You started from the simple version, found the correction, and the prose retraces your path. The reader did not take that path and does not need to.</p>
 <p>Fix the passage by reordering it, not by softening the retraction. State first, in full, what the method, program, or system does. Then present the simpler version or the earlier approach as an alternative, and the planned work as future work.</p>
 <div id="exm-lead-with-what-is-true" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Stating what a script does first)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Stating what a script does first)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.</p>
 <p>✅ The script reads every file in the data folder whose name does not start with an underscore.</p>
@@ -707,7 +901,31 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </div>
 <p>Stating a wrong idea first is right when the reader already holds it and the passage exists to correct it, as in <a href="../chapters/teaching.html#refute-common-misconceptions">Refute common misconceptions</a>. What matters is whose idea it was: the reader’s, held before reading, or the writer’s own first draft.</p>
 <p>The same rule applies to a review comment or reply that you revise. Where the platform allows replies, reply to the earlier comment with what is now true, instead of rewriting it. Where you can only edit the comment, replace its text with what is now true, and do not describe what it used to say.</p>
-<h3 data-number="7.3" id="keep-the-narrative-intact-when-you-insert-or-remove-content"><span class="header-section-number">7.3</span> Keep the narrative intact when you insert or remove content</h3>
+<h3 data-number="7.3" id="rule-before-case"><span class="header-section-number">7.3</span> State a rule before the case that prompted it</h3>
+</section>
+<section class="slide level2">
+
+<p>State a rule in its general form first, then list the cases that it covers, and then show the case that prompted it as an example. This order holds for any text that tells its reader what to do:</p>
+<ul>
+<li>a section of a style guide,</li>
+<li>a coding standard, and</li>
+<li>a laboratory protocol.</li>
+</ul>
+<p>A rule often starts from one case, such as a comment on one sentence of a draft. A section that opens with that case seems to cover only that case, so a reader with a different case may not apply the rule.</p>
+<p>To find the general form, ask why the rule holds in the first case, and then name every case that the same reason covers. If the reason covers only the first case, state the narrow rule.</p>
+<div id="exm-rule-before-case" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Widening a rule about gradients)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two openings of a section -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<p>The <a href="../chapters/notation.html#writing-a-quantitys-symbol-on-the-left">Writing a quantity’s symbol on the left</a> section of this guide began as a rule about <a href="https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative" class="cross-site-xref">gradient</a>s. A review comment asked for the general principle instead (<a href="https://github.com/Morrison-Lab/psw/pull/489">psw#489</a>).</p>
+<blockquote>
+<p>❌ When you state a gradient, write its symbol as the left-hand side of its expression. <!-- check-term-links: allow: quoted text of an earlier draft --></p>
+<p>✅ When you state the value of a quantity, write the quantity’s symbol as the left-hand side of the expression. <!-- check-term-links: allow: quoted text of the revised section --></p>
+</blockquote>
+<p>The reason for the rule is that later steps need a symbol to cite, and that reason covers a <a href="https://morrison-lab.github.io/vcods/vector-calculus-hessian.html#def-hessian" class="cross-site-xref">Hessian</a> and a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-mean-function" class="cross-site-xref">mean function</a> too. The ❌ draft listed those cases, but only after several sentences about gradients. The ✅ version opens with the rule for every quantity, lists the cases next, and keeps the gradient as its example.</p>
+</div>
+<p>A lesson is different, because its reader learns the idea by working toward it. There, start from a problem, as the <a href="../chapters/teaching.html#order-each-page-from-its-problem-to-its-answer">Order each page from its problem to its answer</a> section says.</p>
+<h3 data-number="7.4" id="keep-the-narrative-intact-when-you-insert-or-remove-content"><span class="header-section-number">7.4</span> Keep the narrative intact when you insert or remove content</h3>
 </section>
 <section class="slide level2">
 
@@ -720,7 +938,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </ul>
 <p>A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page.</p>
 <div id="exm-anchor-example-after-move" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to word an edit; the hyperplane is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 <p>A page of machine learning notes finds a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a> of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that a hyperplane with a nonzero <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a> misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.</p>
 <blockquote>
@@ -729,13 +947,14 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </blockquote>
 <p>In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.</p>
 </div>
-<h3 data-number="7.4" id="make-each-paragraph-follow-from-the-one-before"><span class="header-section-number">7.4</span> Make each paragraph follow from the one before</h3>
+<h3 data-number="7.5" id="make-each-paragraph-follow-from-the-one-before"><span class="header-section-number">7.5</span> Make each paragraph follow from the one before</h3>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the page is about the order of a text, which no figure would show -->
 <p>A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to <a href="../chapters/conciseness.html#start-a-sentence-from-what-the-reader-already-knows">start a sentence from what the reader already knows</a> orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.</p>
 <ul>
-<li><strong>Open from what the reader has:</strong> begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a <a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">non sequitur</a>.</li>
+<li><strong>Open from what the reader has:</strong> begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and move from there to the new idea. A paragraph that shares nothing with the one before it is a <a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">non sequitur</a>.</li>
 <li><strong>Answer the question that the text raised:</strong> each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset comes after the text that raises the question, and says what in that question needs the data.</li>
 <li><strong>Introduce everything before it is used:</strong> an exercise or example comes after every table, figure, <a href="../chapters/defining-terms.html#def-term">term</a>, and dataset that it needs. A table, figure, term, or dataset that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it. The <a href="../chapters/exercises.html#ask-before-defining">rule to ask before defining</a> puts an exercise before the definition or theorem that answers it, on purpose. Such an exercise uses the idea without the term or theorem that the following div states. The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given. Ordering exercises and examples this way is the rule to <a href="#/avoid-forward-references">avoid forward references</a> applied to them, and that rule’s exceptions hold too. When no order works, add or keep a working link that says where the content is.</li>
 <li><strong>Name every referent:</strong> “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a <a href="../chapters/defining-terms.html#def-presupposition">presupposition</a> that the text does not support. The <a href="../chapters/defining-terms.html#do-not-presuppose-what-the-reader-has-not-encountered">guidance on what a reader has encountered</a> forbids such a presupposition.</li>
@@ -743,7 +962,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>The same order holds across the pages of a site and the chapters of a book. Put content on the earliest page, in reading order, that needs it, not on a later page whose topic it fits better. For a term, the <a href="../chapters/defining-terms.html#define-in-the-earliest-document">guidance on defining terms</a> already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page that it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.</p>
 <p>To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">section on keeping the narrative intact</a> describes.</p>
 <div id="exm-flow-dataset-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of paragraphs; a plot of the cohort's data would not show the writing rule -->
 <blockquote>
 <p>❌ A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule">classification rule</a> splits the set of all <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector">feature vectors</a> into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.</p>
@@ -756,7 +975,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question that such a rule answers about one man, says what data would show how well the rule answers it, and only then brings in the study that has that data.</p>
 </div>
 <div id="exm-flow-exercise-after-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of an exercise and a table; the table itself is described in the quoted text -->
 <p>A page of machine learning notes asks students to translate a sentence into the words that statisticians use.</p>
 <blockquote>
@@ -768,7 +987,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.</p>
 </div>
 <div id="exm-flow-state-the-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
 <blockquote>
 <p>❌ Figure 6 asks an inference question about four inputs of the <code>Auto</code> data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.</p>
@@ -785,7 +1004,29 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <li>a plain mention of a term whose definition comes later (by default, only a term of two or more words).</li>
 </ul>
 <p>On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.</p>
-<h3 data-number="7.5" id="links-to-videos-and-other-media"><span class="header-section-number">7.5</span> Links to videos and other media</h3>
+<h3 data-number="7.6" id="begin-a-paragraph-with-its-topic-sentence"><span class="header-section-number">7.6</span> Begin a paragraph with its topic sentence</h3>
+</section>
+<section class="slide level2">
+
+<p>Give each paragraph one topic, and begin it with a <em>topic sentence</em> that states the topic or the paragraph’s main claim <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rules 8, 9)</span>. Every later sentence supports, explains, or limits that first one. The rule to <a href="#/make-each-paragraph-follow-from-the-one-before">open from what the reader has</a> applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-topic-sentence" class="theorem example">
+<p><span class="theorem-title"><strong>Example 15 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about the order of sentences, and a plot of the weights would not show it -->
+<p>These paragraphs describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>.</p>
+<blockquote>
+<p>❌ We estimated each chick’s daily weight gain by fitting a line to its weights with <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>. We then averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4. Chicks on diet 3 gained weight fastest.</p>
+<p>✅ Of the four diets, diet 3 had the fastest estimated weight gain. We estimated each chick’s daily weight gain by fitting a line to its weights with least squares, and averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.</p>
+</blockquote>
+<p>The ❌ version makes the reader hold four numbers before learning what they show. Both versions leave out the intervals of the four averages to keep the example short, and a paper needs them.</p>
+</div>
+<p>To check a draft, read only the first sentence of each paragraph, in order. Together, those sentences should give the argument of the section. Where those sentences do not, look for a cause and repair it:</p>
+<ul>
+<li><strong>The claim is buried:</strong> move it to the start of its paragraph.</li>
+<li><strong>The paragraph holds two topics:</strong> split it.</li>
+<li><strong>The paragraph supports no claim of the section:</strong> move it or delete it.</li>
+</ul>
+<h3 data-number="7.7" id="links-to-videos-and-other-media"><span class="header-section-number">7.7</span> Links to videos and other media</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -1193,8 +1434,29 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-ehrenberg1982writing" class="csl-entry" role="listitem">
+Ehrenberg, A. S. C. 1982. <span>“Writing Technical Papers or Reports.”</span> <em>The American Statistician</em> 36 (4): 326–29.
+</div>
+<div id="ref-gaf2022tables" class="csl-entry" role="listitem">
+Government Analysis Function. 2022. <em>Data Visualisation: Tables</em>. Office for National Statistics. <a href="https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-tables/">https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-tables/</a>.
+</div>
+<div id="ref-gss2018tables" class="csl-entry" role="listitem">
+Government Statistical Service. 2018. <em>Effective Tables and Graphs in Official Statistics: Guidance for Producers</em>. Guidance Second edition, version 2.1. Office for National Statistics. <a href="https://www.readkong.com/page/effective-tables-and-graphs-in-official-statistics-4977351">https://www.readkong.com/page/effective-tables-and-graphs-in-official-statistics-4977351</a>.
+</div>
 <div id="ref-lamport2019think" class="csl-entry" role="listitem">
 Lamport, Leslie. 2019. <em>Think and Write with <span>Leslie Lamport</span></em>. Podcast interview, Mentors.fm. <a href="https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/">https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/</a>.
+</div>
+<div id="ref-mensh2017ten" class="csl-entry" role="listitem">
+Mensh, Brett, and Konrad Kording. 2017. <span>“Ten Simple Rules for Structuring Papers.”</span> <em>PLOS Computational Biology</em> 13 (9): e1005619. <a href="https://doi.org/10.1371/journal.pcbi.1005619">https://doi.org/10.1371/journal.pcbi.1005619</a>.
+</div>
+<div id="ref-remshard2023design" class="csl-entry" role="listitem">
+Remshard, Miriam, and Simon A. Queenborough. 2023. <span>“Design of Tables for the Presentation and Communication of Data in Ecological and Evolutionary Biology.”</span> <em>Ecology and Evolution</em> 13 (7): e10062. <a href="https://doi.org/10.1002/ece3.10062">https://doi.org/10.1002/ece3.10062</a>.
+</div>
+<div id="ref-strunk1920elements" class="csl-entry" role="listitem">
+Strunk, William, Jr. 1920. <em>The Elements of Style</em>. Harcourt, Brace; Howe. <a href="https://www.gutenberg.org/ebooks/37134">https://www.gutenberg.org/ebooks/37134</a>.
+</div>
+<div id="ref-wasserstein2016asa" class="csl-entry" role="listitem">
+Wasserstein, Ronald L., and Nicole A. Lazar. 2016. <span>“The <span>ASA</span>’s Statement on p-Values: Context, Process, and Purpose.”</span> <em>The American Statistician</em> 70 (2): 129–33. <a href="https://doi.org/10.1080/00031305.2016.1154108">https://doi.org/10.1080/00031305.2016.1154108</a>.
 </div>
 </div>
 </section>
