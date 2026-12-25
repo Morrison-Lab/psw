@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:29:30 (PST)
+Last modified: 2026-12-24 17:54:13 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -33,33 +33,33 @@ Words that often add an unused claim include “only”, “always”, “all”
 
 Keep the stronger claim if a later step uses it. If the stronger claim is a finding that you want to report, state the finding separately, with its own support.
 
-This rule is about the claims that a step uses, not about the statement that you set out to prove. For that statement, the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section gives the opposite advice: state a result at the generality it holds, no narrower than its argument needs.
+This rule is about the claims that a step uses, not about the statement that you set out to prove. For that statement, the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section gives the opposite advice: state a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) at the generality it holds, no narrower than its argument needs.
 
 > **NOTE:**
 >
 > **Example 1 (Removing a true claim that the proof does not use)**  
 >
-> An author wants to show that a [stationary point](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-stationary-point) need not be a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer). The author’s example is the function $f(x) = x^3$ at $x = 0$:
+> An author wants to show that a [stationary point](https://morrison-lab.github.io/vcods/optimization-optimality.html#def-stationary-point) need not be a [global minimizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer). The author’s example is the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f(x) = x^3$ at $x = 0$:
 >
 > > ❌ The derivative $3x^2$ equals zero only at $x = 0$, so $0$ is a stationary point. The value $f(-1) = -1$ is less than $f(0) = 0$, so $0$ is not a global minimizer.
 > >
 > > ✅ The derivative $3x^2$ equals zero at $x = 0$, so $0$ is a stationary point. The value $f(-1) = -1$ is less than $f(0) = 0$, so $0$ is not a global minimizer.
 >
-> The claim with “only” is true. The word adds that the derivative is not zero at any other point, and neither sentence of the proof uses that fact. The word would belong in a proof that the function has no other stationary point.
+> The claim with “only” is true. The word adds that the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) is not zero at any other point, and neither sentence of the [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) uses that fact. The word would belong in a proof that the function has no other stationary point.
 
 > **NOTE:**
 >
 > **Example 2 (Removing a false claim that the explanation does not need)**  
 >
-> Suppose that a clinic surveys all of its patients. Its records show that 40% of the patients with diabetes answered, and 60% of the other patients answered. The author explains why the survey gives too low a proportion of patients with diabetes:
+> Suppose that a clinic surveys all of its patients. Its records show that 40% of the patients with diabetes answered, and 60% of the other patients answered. The author explains why the survey gives too low a [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion) of patients with diabetes:
 >
 > > ❌ No patient with diabetes answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.
 > >
 > > ✅ A smaller share of the patients with diabetes than of the other patients answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.
 >
-> Both versions reach the same true [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The ❌ version supports that conclusion with a false claim, because 40% of the patients with diabetes did answer. The conclusion needs only one fact: the patients with diabetes had the lower response rate. The ✅ version claims only that fact.
+> Both versions reach the same true [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion). The ❌ version supports that conclusion with a false claim, because 40% of the patients with diabetes did answer. The conclusion needs only one fact: the share who answered was smaller among the patients with diabetes than among the other patients. The ✅ version claims only that fact.
 
-A related rule limits a claim by its source instead of by its use: [claim no more than the cited source shows](#what-makes-a-citation-relevant).
+Later on this page, the [What makes a citation relevant](#what-makes-a-citation-relevant) section limits a claim by its source instead of by its use: claim no more than the cited source shows.
 
 # 2 What constitutes adequate support
 

@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 17:29:30 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 17:54:13 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -538,7 +538,7 @@
 <li>keep the rows that the question needs;</li>
 <li>plot the answer.</li>
 </ol>
-<p>Students cannot write this code yet, so the first lesson is an exception to the <a href="#/pair-each-exercise-with-its-solution">rule that code belongs in the solution</a>. Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.</p>
+<p>Students cannot write this code yet, so the first lesson is an exception to the <a href="#/pair-each-exercise-with-its-solution">rule that code belongs in the solution</a>. Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for. Such a course risks what David Perkins calls <em>elementitis</em>: students learn the parts of a subject and never put them together. His first principle is to have beginners play a junior version of the whole game, as children play baseball on a smaller diamond <span class="citation" data-cites="walker2009bat">(<a href="#/references" role="doc-biblioref" onclick="">Walker 2009</a>)</span>.</p>
 <p>To plan the first lesson:</p>
 <ul>
 <li>Choose a question that one plot or one short table answers.</li>
@@ -595,6 +595,8 @@
 <li>a condition that no row meets.</li>
 </ul>
 <p>Give feedback while the student is still working on the exercise. Where code can check an answer, supply the check with the exercise. <a href="https://rstudio.github.io/learnr/">learnr</a> runs coding exercises in R tutorials and checks them with code that you supply, and <a href="https://otter-grader.readthedocs.io/">Otter Grader</a> checks notebooks in Python or R. Write each failure message to say what the check expected and where to look, without giving the answer.</p>
+<p><span id="practice-the-hard-step"></span> When one step of an analysis stays hard, write exercises on that step alone. Then have students use the step in a whole analysis, so they see again what it is for. Perkins asks for both a view of the whole and practice on the trouble spots <span class="citation" data-cites="walker2009bat">(<a href="#/references" role="doc-biblioref" onclick="">Walker 2009</a>, principle 3)</span>.</p>
+<p>To learn whether students understand a method, ask them to use it on a question from another subject. Perkins calls this principle “Play out of town”: a student who understands an idea can carry it to a new context <span class="citation" data-cites="walker2009bat">(<a href="#/references" role="doc-biblioref" onclick="">Walker 2009</a>, principle 4)</span>. Do not name the method in the question, so that students must also recognize when it applies.</p>
 <h4 id="explain-the-odd-parts-of-a-tool">Explain the odd parts of a tool</h4>
 <p>Some features of a language look like mistakes to a newcomer. Say what the feature makes easier, or what problem it solved for its designers. A student who knows the reason is less likely to be frustrated by the feature or to avoid the tool.</p>
 <p>To explain a feature:</p>
@@ -640,6 +642,7 @@
 </blockquote>
 <p>Under the ✅ prompt, students still ask different questions, but one rubric can grade how each report fits, checks, and interprets its model.</p>
 </div>
+<p><span id="group-repository"></span> When students do the project in groups, give each group one Git repository: a shared folder in which the program Git records every change and who made it. The history shows what each member contributed, and on a site such as GitHub you can comment on single lines of code <span class="citation" data-cites="fiksel2019github">(<a href="#/references" role="doc-biblioref" onclick="">Fiksel et al. 2019</a>)</span>. Make each repository private, because it holds student work. If students have not programmed before, wait until the second half of the course to teach Git. The GitHub Classroom service that the authors of the cited paper used <a href="https://github.blog/changelog/2026-08-27-github-classroom-deprecated">closed in August 2026</a>, so create the repositories yourself, from one template.</p>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2117,6 +2120,9 @@ Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. 
 <div id="ref-dunlosky2013" class="csl-entry" role="listitem">
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. <span>“Improving Students’ Learning with Effective Learning Techniques.”</span> <em>Psychological Science in the Public Interest</em> 14 (1): 4–58. <a href="https://doi.org/10.1177/1529100612453266">https://doi.org/10.1177/1529100612453266</a>.
 </div>
+<div id="ref-fiksel2019github" class="csl-entry" role="listitem">
+Fiksel, Jacob, Leah R. Jager, Johanna S. Hardin, and Margaret A. Taub. 2019. <span>“Using <span>GitHub</span> <span>Classroom</span> to Teach Statistics.”</span> <em>Journal of Statistics Education</em> 27 (2): 110–19. <a href="https://doi.org/10.1080/10691898.2019.1617089">https://doi.org/10.1080/10691898.2019.1617089</a>.
+</div>
 <div id="ref-freeman2014active" class="csl-entry" role="listitem">
 Freeman, Scott, Sarah L. Eddy, Miles McDonough, et al. 2014. <span>“Active Learning Increases Student Performance in Science, Engineering, and Mathematics.”</span> <em>Proceedings of the National Academy of Sciences</em> 111 (23): 8410–15. <a href="https://doi.org/10.1073/pnas.1319030111">https://doi.org/10.1073/pnas.1319030111</a>.
 </div>
@@ -2143,6 +2149,9 @@ Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. <span>“Ten Simple Rules
 </div>
 <div id="ref-tippett2010" class="csl-entry" role="listitem">
 Tippett, Christine D. 2010. <span>“Refutation Text in Science Education: A Review of Two Decades of Research.”</span> <em>International Journal of Science and Mathematics Education</em> 8 (6): 951–70. <a href="https://doi.org/10.1007/s10763-010-9203-x">https://doi.org/10.1007/s10763-010-9203-x</a>.
+</div>
+<div id="ref-walker2009bat" class="csl-entry" role="listitem">
+Walker, Ruth. 2009. <em>Education at Bat: Seven Principles for Educators</em>. Usable Knowledge, Harvard Graduate School of Education. <a href="https://www.gse.harvard.edu/ideas/usable-knowledge/09/01/education-bat-seven-principles-educators">https://www.gse.harvard.edu/ideas/usable-knowledge/09/01/education-bat-seven-principles-educators</a>.
 </div>
 <div id="ref-wikipedia_toy_problem" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026. <em>Toy Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Toy_problem">https://en.wikipedia.org/wiki/Toy_problem</a>.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:29:30 (PST)
+Last modified: 2026-12-24 17:54:13 (PST)
 
 > **NOTE:**
 >
@@ -170,7 +170,7 @@ In the first lesson, have students answer one real question from start to finish
 2.  keep the rows that the question needs;
 3.  plot the answer.
 
-Students cannot write this code yet, so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution). Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for.
+Students cannot write this code yet, so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution). Supply the code, and explain only as much of it as the question needs. Later lessons return to each step in detail. A course that opens with several weeks of syntax asks students to learn the tools before they have seen what the tools are for. Such a course risks what David Perkins calls *elementitis*: students learn the parts of a subject and never put them together. His first principle is to have beginners play a junior version of the whole game, as children play baseball on a smaller diamond ([Walker 2009](#ref-walker2009bat)).
 
 To plan the first lesson:
 
@@ -231,6 +231,10 @@ For example, exercises on choosing rows can ask for these cases:
 
 Give feedback while the student is still working on the exercise. Where code can check an answer, supply the check with the exercise. [learnr](https://rstudio.github.io/learnr/) runs coding exercises in R tutorials and checks them with code that you supply, and [Otter Grader](https://otter-grader.readthedocs.io/) checks notebooks in Python or R. Write each failure message to say what the check expected and where to look, without giving the answer.
 
+When one step of an analysis stays hard, write exercises on that step alone. Then have students use the step in a whole analysis, so they see again what it is for. Perkins asks for both a view of the whole and practice on the trouble spots ([Walker 2009](#ref-walker2009bat), principle 3).
+
+To learn whether students understand a method, ask them to use it on a question from another subject. Perkins calls this principle “Play out of town”: a student who understands an idea can carry it to a new context ([Walker 2009](#ref-walker2009bat), principle 4). Do not name the method in the question, so that students must also recognize when it applies.
+
 ### 2.3.4 Explain the odd parts of a tool
 
 Some features of a language look like mistakes to a newcomer. Say what the feature makes easier, or what problem it solved for its designers. A student who knows the reason is less likely to be frustrated by the feature or to avoid the tool.
@@ -278,6 +282,8 @@ A project lets students carry one analysis from raw data to a report. A class of
 > > ✅ Choose one dataset from the course list. Pose a question about an outcome variable with two values, such as yes and no. Answer it with a [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression), and report the answer in at most four pages.
 >
 > Under the ✅ prompt, students still ask different questions, but one rubric can grade how each report fits, checks, and interprets its model.
+
+When students do the project in groups, give each group one Git repository: a shared folder in which the program Git records every change and who made it. The history shows what each member contributed, and on a site such as GitHub you can comment on single lines of code ([Fiksel et al. 2019](#ref-fiksel2019github)). Make each repository private, because it holds student work. If students have not programmed before, wait until the second half of the course to teach Git. The GitHub Classroom service that the authors of the cited paper used [closed in August 2026](https://github.blog/changelog/2026-08-27-github-classroom-deprecated), so create the repositories yourself, from one template.
 
 > **NOTE:**
 >
@@ -1235,6 +1241,8 @@ Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. 
 
 Dunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham. 2013. “Improving Students’ Learning with Effective Learning Techniques.” *Psychological Science in the Public Interest* 14 (1): 4–58. <https://doi.org/10.1177/1529100612453266>.
 
+Fiksel, Jacob, Leah R. Jager, Johanna S. Hardin, and Margaret A. Taub. 2019. “Using GitHub Classroom to Teach Statistics.” *Journal of Statistics Education* 27 (2): 110–19. <https://doi.org/10.1080/10691898.2019.1617089>.
+
 Freeman, Scott, Sarah L. Eddy, Miles McDonough, et al. 2014. “Active Learning Increases Student Performance in Science, Engineering, and Mathematics.” *Proceedings of the National Academy of Sciences* 111 (23): 8410–15. <https://doi.org/10.1073/pnas.1319030111>.
 
 Grice, H. Paul. 1975. “Logic and Conversation.” In *Syntax and Semantics 3: Speech Acts*, edited by Peter Cole and Jerry L. Morgan. Academic Press.
@@ -1252,6 +1260,8 @@ Sweller, John. 1988. “Cognitive Load During Problem Solving: Effects on Learni
 Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. “Ten Simple Rules for Teaching Data Science.” *PLOS Computational Biology* 22 (6): e1014338. <https://doi.org/10.1371/journal.pcbi.1014338>.
 
 Tippett, Christine D. 2010. “Refutation Text in Science Education: A Review of Two Decades of Research.” *International Journal of Science and Mathematics Education* 8 (6): 951–70. <https://doi.org/10.1007/s10763-010-9203-x>.
+
+Walker, Ruth. 2009. *Education at Bat: Seven Principles for Educators*. Usable Knowledge, Harvard Graduate School of Education. <https://www.gse.harvard.edu/ideas/usable-knowledge/09/01/education-bat-seven-principles-educators>.
 
 Wikipedia contributors. 2026. *Toy Problem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Toy_problem>.
 
