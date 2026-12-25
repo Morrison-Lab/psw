@@ -1,13 +1,13 @@
-A reader compares numbers most easily down a column,
+A reader compares numbers best down a column,
 so lay out each column for that comparison:
 
 - **Align the numbers to the right**, and align the column's heading with them.
-  Align text to the left.
+  Text is aligned to the left. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
 - **Give every number in a column the same number of decimal places.**
   Add a trailing zero where a number needs one.
-  In a column aligned to the right, ones then sit under ones and tens under tens,
+  In a column aligned to the right, ones then sit under ones and tens under tens, <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
   and the longest positive number is the largest.
-- **Separate thousands with a comma**, as in "21,198".
+- **Separate thousands with a comma:** write "21,198", not "21198".
 - **Order the rows by the numbers** that the text discusses,
   unless the rows have an order of their own, such as age groups or doses.
   An alphabetical order helps only a reader who looks up one row.
@@ -18,7 +18,7 @@ They also checked the tables in published papers on ecology and evolution:
 "only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns".
 The guidance for British official statistics asks for the same three,
 and calls ordering the categories "a very effective way to aid rapid interpretation" [@gss2018tables, p. 10].
-It also warns that ranking a table by its results emphasizes the relative positions of the entries.
+It also warns that ranking a table by its results emphasizes the relative positions of the entries. <!-- check-term-links: allow: the outcomes a table reports, not mathematical results -->
 So order the rows another way
 when small differences between neighboring rows could be due to chance.
 
@@ -26,14 +26,16 @@ when small differences between neighboring rows could be due to chance.
 
 # The populations of the Pacific states
 
-The `state.x77` data in R hold the estimated population of each US state in 1975.
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example is about setting numbers in a table, so the reader compares two tables -->
+R's `state.x77` data give the estimated population of each US state in 1975. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
 
-❌ @tbl-states-hard lists the states alphabetically,
-with its numbers aligned to the left and its shares rounded unevenly.
+❌ @tbl-states-uneven lists the states alphabetically,
+with its numbers aligned to the left and its shares rounded unevenly. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
 
-::: {#tbl-states-hard}
+::: {#tbl-states-uneven}
 
-| State | Population (thousands) | Share of the five states (%) |
+| State | Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --> | Share of the five states (%) |
 | :--- | :--- | :--- |
 | Alaska | 365 | 1.29 |
 | California | 21198 | 75 |
@@ -41,15 +43,15 @@ with its numbers aligned to the left and its shares rounded unevenly.
 | Oregon | 2284 | 8.1 |
 | Washington | 3559 | 12.6 |
 
-Estimated populations of the five Pacific states of the US, 1975, in alphabetical order.
+Estimated populations of the five Pacific states of the US, 1975, in alphabetical order. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
 
 :::
 
-✅ @tbl-states-easy holds the same data, ordered by population.
+✅ @tbl-states-lined-up holds the same data, ordered by population. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
 
-::: {#tbl-states-easy}
+::: {#tbl-states-lined-up}
 
-| State | Population (thousands) | Share of the five states (%) |
+| State | Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --> | Share of the five states (%) |
 | :--- | ---: | ---: |
 | California | 21,198 | 75.0 |
 | Washington | 3,559 | 12.6 |
@@ -57,13 +59,13 @@ Estimated populations of the five Pacific states of the US, 1975, in alphabetica
 | Hawaii | 868 | 3.1 |
 | Alaska | 365 | 1.3 |
 
-Estimated populations of the five Pacific states of the US, 1975, from largest to smallest.
+Estimated populations of the five Pacific states of the US, 1975, from largest to smallest. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
 
 :::
 
-In @tbl-states-easy, the lengths of the numbers already show
+In @tbl-states-lined-up, the lengths of the numbers already show
 that California has far more people than the other four states.
-In @tbl-states-hard, the 8 of Hawaii's 868 sits above the 2 of Oregon's 2284,
-so the reader has to count digits to see which population is larger.
+In @tbl-states-uneven, the 8 of Hawaii's 868 sits above the 2 of Oregon's 2284,
+so the reader has to count digits to see which population is larger. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
 
 :::

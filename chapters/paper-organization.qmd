@@ -154,7 +154,7 @@ when figures are added, removed, or reordered.
 
 {{< include paper-organization/summary-table-by-group.qmd >}}
 
-## Make the numbers in a table easy to compare {#comparable-numbers}
+## Line up the numbers in a table for comparison {#comparable-numbers}
 
 {{< include paper-organization/comparable-numbers.qmd >}}
 

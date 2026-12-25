@@ -261,7 +261,7 @@ Follow its link for the reasons and the exceptions.
   when the text compares the groups.
   Show the number of [observation](@sds:def-observation)s in each column's heading,
   and give the table its own label and caption.
-- [Make the numbers in a table easy to compare](paper-organization.qmd#comparable-numbers): <!-- check-title-references: allow -->
+- [Line up the numbers in a table for comparison](paper-organization.qmd#comparable-numbers): <!-- check-title-references: allow -->
   align them to the right, with the same number of decimal places down a column,
   and order the rows by the numbers unless the rows have an order of their own.
 - [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
