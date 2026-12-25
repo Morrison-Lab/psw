@@ -16,13 +16,13 @@ A reader who skims the page then reads its main claims in order.
 
 These paragraphs describe R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 
-> ❌ We estimated each chick's daily weight gain with [least squares](@lads:def-least-squares).
+> ❌ We estimated each chick's daily weight gain by fitting a line to its weights with [least squares](@lads:def-least-squares).
 > We then averaged those gains within each diet.
 > The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
 > Chicks on diet 3 gained weight fastest.
 >
 > ✅ Of the four diets, diet 3 gave the fastest weight gain.
-> We estimated each chick's daily weight gain with least squares,
+> We estimated each chick's daily weight gain by fitting a line to its weights with least squares,
 > and averaged those gains within each diet.
 > The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
 

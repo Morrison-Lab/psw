@@ -62,7 +62,7 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/appositive-fronting.qmd >}}
 
-# Place commas and semicolons
+# Punctuation
 
 ## Put a comma before the last item of a list
 

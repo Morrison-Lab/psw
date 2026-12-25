@@ -11,7 +11,8 @@ Repair it in one of three ways:
 - Put a semicolon between two short clauses whose relation is plain without a conjunction.
 
 "However" and "therefore" are adverbs, not conjunctions.
-Put a period or a semicolon before one that starts an independent clause, and a comma after it.
+Put a period or a semicolon before one that starts an independent clause,
+and a comma after it.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 
