@@ -49,7 +49,7 @@ In between, each section answers a question that the problem or the section befo
   3. the formal statement, in a definition div or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div;
   4. the statement applied to the problem.
 
-  This order combines the rules to [ask before defining](#ask-before-defining),
+  This order combines the rules to [ask before defining](exercises.qmd#ask-before-defining),
   to [lead with the simplest correct form of a definition](#lead-with-the-simplest-correct-form-of-a-definition),
   and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure).
 - **Close the page by answering its motivating problem.**
