@@ -111,7 +111,7 @@ jobs:
       - name: Install R packages
         if: steps.check_label.outputs.skip != 'true'
         run: |
-          install.packages(c("lintr", "rmarkdown", "knitr", "tibble"))
+          install.packages(c("lintr", "rmarkdown", "knitr", "tibble", "ggplot2", "MASS"))
         shell: Rscript {0}
 
       # Set up Quarto - required for rendering the website

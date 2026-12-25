@@ -18,7 +18,9 @@ Depends:
 Imports:
     tibble
 Suggests:
+    ggplot2,
     knitr,
+    MASS,
     rmarkdown,
     spelling,
     usethis,

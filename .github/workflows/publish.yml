@@ -24,7 +24,9 @@ jobs:
     with:
       setup-r: true
       r-packages: |
+        any::ggplot2
         any::knitr
+        any::MASS
         any::rmarkdown
         any::tibble
       tinytex: true
