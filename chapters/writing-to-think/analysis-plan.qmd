@@ -1,0 +1,72 @@
+Write down how you will analyze the data
+before you see how the outcomes turn out.
+Once you have seen them,
+you can no longer tell whether you chose a model for a reason that you had before
+or because of what it showed.
+
+A guideline for clinical trials lists 55 items for such a plan [@gamble2017guidelines].
+For a smaller study, start with these:
+
+- the question, and the quantity that answers it;
+- each variable, with its units and how you will code it;
+- who is in the analysis, and who you will leave out;
+- the model or test;
+- what you will do about missing data;
+- how you will check the assumptions, and what you will do if one fails;
+- which comparisons are the main ones, and which are secondary.
+
+Then give the plan to a colleague.
+If the colleague could make a choice that you did not expect,
+the plan is missing a sentence.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-analysis-plan}
+
+# Making an analysis plan specific
+
+<!-- no-figure: the example compares two texts -->
+
+Suppose a team will study smoking and birth weight
+with the variables in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+
+> ❌ We will use regression to test whether smoking affects birth weight,
+> adjusting for relevant [covariate](@sds:def-covariate)s.
+>
+> ✅ We will estimate the difference in mean birth weight, in grams,
+> between babies of mothers who smoked during pregnancy and babies of mothers who did not.
+> We will fit one [linear regression](@sds:def-linear-regression) with every birth in the data.
+> It will adjust for the mother's age in years,
+> her weight in pounds at her last menstrual period,
+> and her race in the three recorded categories.
+> We will not test interactions.
+> We will use HC3 robust standard errors,
+> whatever the [residual plot](https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot)s show.
+> The 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the smoking difference is the main finding.
+> Every other analysis is exploratory.
+
+Two people who follow the ❌ plan could choose different covariates,
+code them differently,
+and report different answers.
+Two people who follow the ✅ plan would report the same interval.
+
+:::
+
+Date the plan,
+and keep it where a reader can check the date,
+such as a public registry or the project's version history.
+
+You will sometimes have to depart from the plan.
+Do so when you have a good reason,
+and say in the paper what changed and why.
+@claesen2021comparing compared 27 preregistered psychology studies with their plans.
+Two of the studies followed the plan.
+Of the other 25, one disclosed every departure.
+
+A plan does not make an analysis good,
+and the evidence that plans change what gets published is mixed.
+One study compared 193 preregistered psychology studies
+with 193 similar studies that were not preregistered [@vandenakker2024preregistration].
+The preregistered studies had larger samples (median 216 against 116).
+The share of positive findings was about the same, at 69% and 68%.
+The plan still helps you before anyone else reads it,
+because it makes you decide what you want to know.

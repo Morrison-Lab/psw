@@ -573,3 +573,7 @@ Follow its link for the reasons and the exceptions.
   put quotation marks around it,
   and record the citation and the page number.
 - [Draft the plan before you run the analysis](writing-to-think.qmd#keep-writing-as-the-work-grows).
+- [Make the analysis plan specific](writing-to-think.qmd#analysis-plan)
+  enough that a colleague would run the same analysis,
+  and write it before you see the outcomes.
+  Report each departure from it, with the reason.
