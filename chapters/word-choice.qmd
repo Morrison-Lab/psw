@@ -707,7 +707,7 @@ then keep using the same term
 rather than switching between synonyms.
 When the field itself uses several names for the concept,
 list them where you define it
-(see [Name the synonyms](naming-terms.qmd#name-the-synonyms)).
+(see the [Name the synonyms](naming-terms.qmd#name-the-synonyms) section).
 
 :::{#exm-jargon}
 

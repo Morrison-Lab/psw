@@ -21,7 +21,7 @@ When two fields call one idea by different names,
 choose one name,
 list the other names where you define the idea,
 and use only the chosen name afterward
-(see [Name the synonyms](naming-terms.qmd#name-the-synonyms)).
+(see the [Name the synonyms](naming-terms.qmd#name-the-synonyms) section).
 
 ::: {#exm-name-matches-notation}
 
