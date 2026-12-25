@@ -45,6 +45,8 @@ Each build first runs `tools/build_math_macros.py`, which needs Python 3.
 ## Contributing
 
 Open an issue or a pull request.
+[`CONTRIBUTING.md`](CONTRIBUTING.md) says how to suggest a change
+and which conventions to follow.
 The writing and formatting conventions are listed in [`CLAUDE.md`](CLAUDE.md),
 and the pull-request checks enforce some of them.
 Two that the checks enforce:
