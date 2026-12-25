@@ -34,6 +34,10 @@ The facts about each program are as of December 2026.
 
 {{< include writing-tools/numbers-from-code.qmd >}}
 
+# Check the words around a computed number {#words-around-numbers}
+
+{{< include writing-tools/words-around-numbers.qmd >}}
+
 # Keep one copy that everyone edits
 
 {{< include writing-tools/one-copy.qmd >}}
