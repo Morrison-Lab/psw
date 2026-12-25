@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:05:31 (PST)
+Last modified: 2026-12-24 20:38:08 (PST)
 
 > **NOTE:**
 >
@@ -251,11 +251,11 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
-- [Give each defined term its own div](../chapters/teaching.llms.md#give-each-defined-term-its-own-div).
-- [Put each block in a div or leave it as unboxed prose](../chapters/teaching.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
-- [State the notation and its alternatives](../chapters/teaching.llms.md#state-the-notation-and-its-alternatives).
-- [Lead with the simplest correct form of a definition](../chapters/teaching.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
-- [Reuse one written version of each result](../chapters/teaching.llms.md#reuse-one-written-version-of-each-result).
+- [Give each defined term its own div](../chapters/note-units.llms.md#give-each-defined-term-its-own-div).
+- [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+- [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives).
+- [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
+- [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](../chapters/teaching.llms.md#use-real-data-and-compute-every-number).
 - [Check whether a dataset is simulated](../chapters/teaching.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
 - [Pair exploratory data analysis with plots](../chapters/teaching.llms.md#pair-exploratory-data-analysis-with-plots).

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:05:31 (PST)
+Last modified: 2026-12-24 20:38:08 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Four consequences follow for how you write.
 - **Test the reader’s understanding.** Teaching materials include exercises and solutions. A paper does not.
 - **Use the same notation throughout, and state its alternatives.** A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.
 
-The rest of this chapter gives the rules for teaching materials. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
+The rest of this chapter gives the rules for teaching materials. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
 
 # 2 Build the lecture from exercises and solutions
 
@@ -59,7 +59,7 @@ A page of course notes answers one problem. The [rule to make each paragraph fol
   3.  the formal statement, in a definition div or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) div;
   4.  the statement applied to the problem.
 
-  This order combines the rules to [ask before defining](../chapters/exercises.llms.md#ask-before-defining), to [lead with the simplest correct form of a definition](#lead-with-the-simplest-correct-form-of-a-definition), and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure).
+  This order combines the rules to [ask before defining](../chapters/exercises.llms.md#ask-before-defining), to [lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition), and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure).
 
 - **Close the page by answering its motivating problem.** After the last section, return to the problem in a short exercise and solution, and answer it with the ideas the page defined. Do not end with a recap that restates the page: the answer to the problem is the recap.
 
@@ -224,192 +224,7 @@ When students do the project in groups, give each group one Git repository: a sh
 >
 > Content adapted from rules 2, 3, 4, 6, 7, and 9 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The advice to add to a project as the course goes on is adapted from rule 10 of the paper’s [preprint](https://arxiv.org/abs/2602.02874), which numbers the rules differently. The order of topics and the examples are new.
 
-# 3 Build every unit from smaller atomic units
-
-Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.
-
-This is the compositional approach of [modular programming](https://en.wikipedia.org/wiki/Modular_programming): a program is built from small, single-purpose modules that call one another, and a maintainer changes one module without reading the rest. The notes work the same way. A theorem links to the definitions it uses, a proof links to the lemmas it uses, and an expression is written with the named pieces it is built from.
-
-- A display holds one idea. Name each meaningful sub-expression, give it a macro, and build the display from the names (see [Making expressions concise](../chapters/notation.llms.md#making-expressions-concise)).
-- A div holds one [term](../chapters/defining-terms.llms.md#def-term) or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
-- A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.
-- Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
-- A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
-- A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
-- Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.
-- A link replaces a repeated explanation. If a piece is already written, link to it instead of writing it a second time.
-
-When a unit still looks long, ask what could be named and moved out.
-
-> **NOTE:**
->
-> **Example 7 (Splitting one long definition)**  
->
-> > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
-> >
-> > ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both.
->
-> The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.
-
-> **NOTE:**
->
-> **Example 8 (Splitting a remark that makes two points)**  
->
-> > ❌ One remark says that the prediction error of a [fitted value](../chapters/notation.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
-> >
-> > ✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.
->
-> The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.
-
-# 4 Choose a remark or a callout by what the block is about
-
-A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.
-
-- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the [term](../chapters/defining-terms.llms.md#def-term) it names, as the “Name the synonyms” guideline in the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
-- A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
-  - `.callout-warning` holds a common mistake the reader might make.
-  - `.callout-tip` holds study or software advice, such as an R idiom.
-  - `.callout-note` holds course logistics or a note about the document itself.
-
-A limit on what a result says is a remark, because it is about the math. A mistake that readers often make when they apply the result is a callout, because it speaks to the reader.
-
-> **NOTE:**
->
-> **Example 9 (Moving a software tip out of a remark)**  
->
-> > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
-> >
-> > ✅ That sentence goes in a `.callout-tip` after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.
->
-> The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.
-
-What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
-
-Give a block a div or a callout when it is one of these:
-
-- **A definition**: a `#def-` div, one [term](../chapters/defining-terms.llms.md#def-term) per div.
-- **A result**: a `#thm-`, `#lem-`, `#cor-`, `#prp-`, or `#cnj-` div. A claim that a later passage relies on is a result, even when the text states it in passing.
-- **A proof**: a `proof` div right after the result it proves.
-- **An example**: an `#exm-` div after the definition or result it illustrates.
-- **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
-- **Commentary on one block**: a `#rem-` div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
-- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div, as the [recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div) rule describes.
-- **A figure or a table**: a `#fig-` or `#tbl-` div.
-- **A recurring kind of block that no type above fits**, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.
-
-Leave a block as unboxed prose when it does one of these:
-
-- **Opens a page or a section**: it says what the section covers and why the reader needs it.
-- **Joins two blocks**: it says how the next block follows from the last one.
-- **Motivates a group of blocks**: it gives the reason for studying a topic as a whole, not the reason for one definition or result.
-- **Places the material in the course**: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.
-
-To decide a borderline sentence, ask what it is about.
-
-- **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.
-- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.
-- **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
-
-Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a `#def-` div followed by a `.callout-warning`. Two checks catch parts of this rule: `check-def-commentary` flags commentary inside a definition div, and `check-results-in-remarks` flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.
-
-> **NOTE:**
->
-> **Example 10 (Leaving a course overview unboxed)**  
->
-> A course page on machine learning opens with an overview that compares the field with statistics.
->
-> > ❌
-> >
-> > ``` markdown
-> > ::: {#rem-ml-and-statistics}
-> > Machine learning and statistics both fit models to data.
-> > This course emphasizes prediction rather than inference about parameters.
-> > :::
-> > ```
-> >
-> > ✅
-> >
-> > ``` markdown
-> > Machine learning and statistics both fit models to data.
-> > This course emphasizes prediction rather than inference about parameters.
-> > ```
->
-> The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a [term](../chapters/defining-terms.llms.md#def-term) in bold, such as **supervised learning**, that term would move to its own `#def-` div after the paragraph.
-
-> **NOTE:**
->
-> **Example 11 (Moving a definition out of an opening paragraph)**  
->
-> > ❌
-> >
-> > ``` markdown
-> > We now check how well a fitted line describes the data.
-> > The **residual** of an observation is its outcome minus its fitted value.
-> > ```
-> >
-> > ✅
-> >
-> > ``` markdown
-> > We now check how well a fitted line describes the data.
-> >
-> > ::: {#def-residual}
-> > # Residual
-> > The **residual** of an observation is its outcome minus its fitted value.
-> > :::
-> > ```
->
-> The first sentence opens the section, so it stays unboxed. The second sentence defines a [term](../chapters/defining-terms.llms.md#def-term) that later blocks use, so it moves to a `#def-` div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to [ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, and as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section later in this chapter requires.
-
-> **NOTE:**
->
-> **Example 12 (Taking a transition out of a remark)**  
->
-> > ❌
-> >
-> > ``` markdown
-> > ::: {#rem-loss-to-risk}
-> > A loss scores one prediction.
-> > To compare models, we need a score for a whole model.
-> > :::
-> > ```
-> >
-> > ✅
-> >
-> > ``` markdown
-> > A loss scores one prediction.
-> > To compare models, we need a score for a whole model.
-> > ```
->
-> The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.
-
-# 5 Give each defined term its own div
-
-[Defining terms clearly](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) covers what a good definition contains. For teaching materials, four further rules keep definitions findable.
-
-- Replace a bolded keyword in running prose with a `#def-` div. A bolded keyword usually marks an inline definition.
-- Define one term per `#def-` div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.
-- Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), gets its own div after the general case, and the two link to each other.
-- Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the rule below requires.
-
-Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../chapters/defining-terms.llms.md#def-term) that it uses to that term’s definition (Ezra, 2026-11-09), with `@def-id` or a link to the `#def-id` anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an `<!-- check-result-definition-links: allow: reason -->` comment. The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
-
-Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.
-
-# 6 State the notation and its alternatives
-
-When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
-
-# 7 Lead with the simplest correct form of a definition
-
-Define a quantity in the form that needs the fewest symbols, and state the textbook form as a theorem that follows. For example, define [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) as the mean squared deviation $\operatorname{E}\left[\operatorname{devn}(X)^2\right]$, where $\operatorname{devn}(X) = X - \operatorname{E}[X]$, and then prove that it equals $\operatorname{E}[X^2] - (\operatorname{E}[X])^2$.
-
-Parsimony outranks convention when choosing a primary definition. The conventional form still appears in the notes, as a named result.
-
-# 8 Reuse one written version of each result
-
-When several courses or repositories have already written the same definition, theorem, or exercise, compare the versions on notation, decomposition, parsimony, and clarity. Use the best one, or merge them, and make it the single copy. Other places include or link to that copy instead of keeping a second wording that can drift.
-
-# 9 Match datasets and assignments to the reference texts
+# 3 Match datasets and assignments to the reference texts
 
 Students can ask an AI assistant for a complete solution to any homework problem, so a problem is no more secure for never having been published (Ezra, 2026-11-04). Choose assignments for their fit with the course, not for novelty.
 
@@ -420,7 +235,7 @@ Students can ask an AI assistant for a complete solution to any homework problem
 
 Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.
 
-# 10 Use real data and compute every number
+# 4 Use real data and compute every number
 
 > **NOTE:**
 >
@@ -432,7 +247,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 13 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+> **Example 7 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
 
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
@@ -445,7 +260,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 14 (Showing the data at first mention)**  
+> **Example 8 (Showing the data at first mention)**  
 >
 > > ❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) we will minimize. Slide 10 shows a table of the first rows.
 > >
@@ -455,7 +270,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 > **NOTE:**
 >
-> **Example 15 (Showing a toy dataset as a table)**  
+> **Example 9 (Showing a toy dataset as a table)**  
 >
 > > ❌ The dataset has one input: $x = 0, 1$ with $y = 0$, and $x = 3, 4$ with $y = 1$.
 > >
@@ -472,7 +287,7 @@ Check the reference text itself before naming its datasets. Open the chapter and
 >
 > The ✅ version puts each observation’s input and outcome side by side in one row, and gives the table a label and a caption, as every table needs.
 
-# 11 Store structured data in structured formats
+# 5 Store structured data in structured formats
 
 This rule applies to all teaching materials, in every course and every teaching repository.
 
@@ -482,7 +297,7 @@ This rule applies to all teaching materials, in every course and every teaching 
 - Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
 - A short list that no other page reads can stay as prose.
 
-# 12 Pair exploratory data analysis with plots
+# 6 Pair exploratory data analysis with plots
 
 - Make each exploratory data analysis exercise or lab include graphical methods, not only numerical summaries (Ezra, 2026-11-04). Pair the summary with a plot of the same quantity:
   - **A distribution:** a histogram or boxplot.
@@ -490,7 +305,7 @@ This rule applies to all teaching materials, in every course and every teaching 
 - Do not limit an exploratory analysis to counts and correlations. A plot shows the shape, the outliers, and the trend that one number hides.
 - Give each plot the figure treatment in [Make figures accessible](#make-figures-accessible).
 
-# 13 Show each idea applied and in a figure
+# 7 Show each idea applied and in a figure
 
 Connecting an abstract idea to a concrete case, and pairing words with a figure, both help students learn ([Pashler et al. 2007](#ref-pashler2007), recommendations 3 and 4).
 
@@ -534,7 +349,7 @@ Connecting an abstract idea to a concrete case, and pairing words with a figure,
 
 - Pair every geometric claim with a figure nearby (Ezra, 2026-11-16). A claim such as “the loss function has elliptical contours” or “the penalty function has circular contours centered at the origin” asks the reader to see a shape, so show the shape in a plot or diagram within a few lines of the claim, and cite it with `@fig-id`. The `check-geometric-figures` workflow in [`gha`](https://github.com/Morrison-Lab/gha) reports, in a pull request, each added line that has no figure within 40 lines or in an enclosing div and says one of these: contour, ellipse, circle, level set, tangent line, hyperplane, decision boundary, perpendicular, “projects onto”, “geometrically”, or right angle. A `<!-- no-figure: reason -->` comment nearby exempts a claim that no figure can show ([gha#2044](https://github.com/Morrison-Lab/gha/issues/2044)). A check sees only that some figure is near. It cannot see that the figure shows the claim, so the Claude review checks that the figure draws the shapes the sentence names.
 
-# 14 Introduce a specific case as a specific case
+# 8 Introduce a specific case as a specific case
 
 A sentence with an indefinite subject and a bare verb states a general fact: “A [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) classifier has a decision boundary” holds for every such classifier. Used for one particular case, the same form claims something false, and the reader must guess that you meant only one.
 
@@ -548,14 +363,14 @@ This applies Grice’s maxims of Quality, because the sentence is not true as wr
 >
 > ✅ Consider a binary logistic regression classifier in two dimensions with parameter vector $[-2, 1, 0.5]'$.
 
-# 15 Make figures accessible
+# 9 Make figures accessible
 
 - Wrap each figure, including an interactive one, in a `#fig-` div with a caption.
 - Give every plot alt text. For Observable Plot, set `ariaLabel`.
 - Show the code that makes each figure, and let readers [fold it away](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it). Code folding does nothing for a cell that does not echo its code, so do not set `echo: false` on a cell you want students to read.
 - Do not cross-reference an interactive figure from prose, because the PDF format renders no figure for it, so the reference has no target there (observed when rendering lecture notes to PDF).
 
-# 16 Split a page before it grows too long
+# 10 Split a page before it grows too long
 
 A page should load and finish rendering its math in under 5 seconds, and its scroll bar should not shrink to its smallest length (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish. A page tall enough to shrink the scroll bar to its minimum leaves the reader no way to see where they are in it.
 
@@ -579,7 +394,7 @@ Once the material spans several pages, open each page with a list of its prerequ
 - Fold the list in a collapsed callout, so a reader who knows the material can pass over it.
 - Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.
 
-# 17 Keep sibling headings to about five
+# 11 Keep sibling headings to about five
 
 Aim for at most about five sibling headings under one parent heading, and split or group the headings when there are more than seven (Ezra, 2026-11-02). Sibling headings are headings of the same level under the same parent. The top-level headings of a page or book chapter count as siblings under the page.
 
@@ -592,7 +407,7 @@ A reader who scans a list of headings holds the whole list in mind while choosin
 
 The `check-heading-siblings` check in [`gha`](https://github.com/Morrison-Lab/gha) ([gha#1390](https://github.com/Morrison-Lab/gha/pull/1390)) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.
 
-# 18 Fold a one-paragraph section into its neighbor
+# 12 Fold a one-paragraph section into its neighbor
 
 Give a heading to a point that can stand alone, and fold a section of a single short paragraph into the section it qualifies or follows (Ezra, 2026-11-02). A heading that opens a one-paragraph section adds an entry to the list of headings and gives the reader nothing to find there. This is a guideline, not a minimum length: a definition, a distinct step or a named result can be short.
 
@@ -602,7 +417,7 @@ Give a heading to a point that can stand alone, and fold a section of a single s
 - If a point is one of several parallel points, make it an item in the parent’s list.
 - Do not delete the content: move it to the section it belongs to.
 
-# 19 Structure slides for the reader
+# 13 Structure slides for the reader
 
 - Check the rendered slides, not only the web page. Slides need the same boxes and colors on theorem-type and callout divs that the web page has, so a reader can see where a definition ends and the commentary begins.
 - Put a list of three or more phrases in a bullet list, as [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) describes.
@@ -616,9 +431,9 @@ Give a heading to a point that can stand alone, and fold a section of a single s
   - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed only when you can name a change of the kind above that keeps its content whole. Accept a long slide whose pull request’s description says why it stays long. As of 2026-12-16, gha’s `check-slide-overflow` check, proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478), is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.
 - Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.
 
-# 20 Give each concept in a note sheet its own row
+# 14 Give each concept in a note sheet its own row
 
-A note sheet is a reference table of formulas with brief labels and no prose. This is one case of [building every unit from smaller atomic units](#build-every-unit-from-smaller-atomic-units). Give each concept its own row. A row holds one formula and one short label.
+A note sheet is a reference table of formulas with brief labels and no prose. This is one case of [building every unit from smaller atomic units](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units). Give each concept its own row. A row holds one formula and one short label.
 
 - Never put two definitions in one row.
 - Never merge rows to save space. Find the room another way, such as a smaller table font or a second table beside the first.
@@ -629,7 +444,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 16 (Splitting a merged row)**  
+> **Example 10 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -637,7 +452,7 @@ The same rule applies to every other reference table, such as a table of notatio
 >
 > The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.
 
-# 21 Order a note sheet from complex sections to atomic rows
+# 15 Order a note sheet from complex sections to atomic rows
 
 A note sheet’s sections and its rows run in opposite directions (Ezra, 2026-11-12):
 
@@ -651,7 +466,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 17 (Reordering a gradient descent table)**  
+> **Example 11 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -659,7 +474,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 >
 > The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.
 
-# 22 Talk about the ideas, not the notes
+# 16 Talk about the ideas, not the notes
 
 When a [term](../chapters/defining-terms.llms.md#def-term) is defined on another page or in another site, state the idea in the sentence and link the term. Do not write about where the definition lives.
 
@@ -684,7 +499,7 @@ Describe each dataset once, in its own dataset callout with a linkable id (`#dat
 - the outcome and the predictors, described in words;
 - where to get a copy of the data.
 
-# 23 Refute common misconceptions
+# 17 Refute common misconceptions
 
 When a topic has a well-known misconception, state the misconception, say that it is wrong, and explain the correct idea. A text written this way is a *refutation text*. Across two decades of science-education studies, students who read refutation texts were more likely to give up a misconception than students who read an ordinary explanation of the correct idea ([Tippett 2010](#ref-tippett2010)). An explanation that never mentions the misconception lets the reader keep both ideas.
 
@@ -695,7 +510,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 18 (Refuting a misreading of the p-value)**  
+> **Example 12 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -703,7 +518,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 >
 > The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.
 
-# 24 Write grading rubrics as checklists
+# 18 Write grading rubrics as checklists
 
 Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
 
@@ -717,7 +532,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 
 > **NOTE:**
 >
-> **Example 19 (A rubric as a checklist)**  
+> **Example 13 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >
@@ -734,26 +549,14 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 >
 > The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
 
-# 25 Credit other courses without summarizing them
+# 19 Credit other courses without summarizing them
 
 - Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.
 - Title a section by its topic, not by its author or course. [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.
 
-# 26 Finish each unit completely
-
-Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
-
-- **Sentence.** Write each sentence [in words or in math, not both](../chapters/mathematical-writing.llms.md#write-each-sentence-in-words-or-in-math-not-both), so a hybrid becomes one complete sentence of each kind.
-- **Step.** Give each operation [its own line and justification](notation/one-operation-per-step.qmd), and do not “cancel” several operations as one step.
-- **Term.** [Give each defined term its own div](#give-each-defined-term-its-own-div), and keep equalities and equivalences out of the definition by stating them as results.
-- **Result.** [Restate a result](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) first derived in a solution as a theorem after the exercise, so the result stands alone.
-- **Exercise.** [Split an exercise with several parts](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), so each exercise asks for one thing.
-
-When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
-
-# 27 Rules that apply to all writing
+# 20 Rules that apply to all writing
 
 These rules from the other chapters apply to teaching materials as to any other writing:
 
