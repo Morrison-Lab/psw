@@ -8,7 +8,8 @@ Some journals and funders ask for a second summary beside the abstract:
 <!-- def-prose-ok: a kind of text, which has no mathematical form -->
 A **plain-language summary**, or **lay summary**,
 is a short account of a paper for readers from outside its field,
-such as patients, journalists, and policy makers.
+such as patients, journalists, and policy makers
+[@wikipedia_plain-language; @wiktionary_lay; @wiktionary_summary].
 
 :::
 
