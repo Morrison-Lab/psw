@@ -1,0 +1,67 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+[]{#name-outside-results}
+When you link to a [result](@mcs:def-result), figure, or section
+in another online document,
+write the item's name.
+Do not type its number.
+A tool such as [Quarto](https://quarto.org/) numbers these items by their order in the document.
+When the document's author adds, moves, or removes an item,
+the number of the item that you cite can change.
+Your sentence keeps the old number.
+A link checker reports no error
+if the link still opens the right item.
+If the item has no name, say what the item states or shows.
+
+A name also helps a reader who meets a broken link,
+because the reader can search for the name.
+
+A number is safe in two cases:
+
+- **The source is a fixed version.**
+  Examples are a published paper and one edition of a book.
+  The numbers in a fixed version do not change,
+  so cite the source with the number as a locator, such as `Theorem 2.1`.
+  If you need a number from a document that can change,
+  link a saved version of the document, such as a tagged release or an archived copy.
+- **The item is in the document that you are writing.**
+  Use a cross-reference, such as `@thm-log-prod`.
+  Quarto then prints the current number each time it builds the document.
+
+For an item on another page of your own website,
+link to the item's anchor and write the item's name.
+
+On the lab's notes sites, a reference such as `@mds:thm-log-prod` links to an item on another site
+and prints a label such as "Theorem 3 in Exponentials and Logarithms (Math for Data Science)".
+You do not type that number.
+A filter that these sites add to Quarto looks up the number when your site is built,
+so the number can be out of date until your next build.
+To avoid an out-of-date number,
+type the name as the link text, as in `[logarithm of a product](@mds:thm-log-prod)`.
+
+::: {#exm-name-outside-results}
+
+# Naming a theorem in another set of notes
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares two link texts; it has no data, model or results to plot -->
+
+The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number)
+in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes
+as "Theorem 15".
+A sentence that uses the theorem can cite it by number or by name:
+
+> ❌ By [Theorem 15](@mds:thm-log-prod),
+> the logarithm of 6 is the sum of the logarithms of 2 and 3.
+>
+> ✅ By the [logarithm of a product](@mds:thm-log-prod) theorem,
+> the logarithm of 6 is the sum of the logarithms of 2 and 3.
+
+The theorem later moved to the [Math for Data Science](https://morrison-lab.github.io/mds/) notes,
+which gave the theorem a new address and a new number.
+The links in both versions open the theorem at the new address.
+On 2026-12-25 the theorem was Theorem 3 on its new page,
+and that page had no Theorem 15.
+The theorem's title on the new page was "Logarithm of a product",
+so a reader who knew only the name could still find the theorem.
+
+:::

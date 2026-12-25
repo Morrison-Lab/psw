@@ -526,6 +526,8 @@ The second version takes the reader straight to the section it names.
 
 :::
 
+{{< include citations-evidence/name-outside-results.qmd >}}
+
 # Number bracketed citations {#number-bracketed-citations}
 
 On the lab's notes sites, a bracketed citation, `[@key]`, prints as a number, such as [1] or [1, p. 5].
