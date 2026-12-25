@@ -69,6 +69,7 @@ The title page carries:
 - A specific, informative **title** that names the [population](defining-terms.qmd#def-population), <!-- check-term-links: allow -->
   the exposure or intervention, the outcome,
   and the design where they fit.
+  State the paper's [one contribution](paper-organization.qmd#one-contribution) in it.
   Avoid abbreviations, questions, and puns,
   and check the character limit.
 - A **running head** (short title), if the journal asks for one. <!-- check-term-links: allow -->
@@ -137,6 +138,11 @@ Three short paragraphs are usually enough:
 what is known, the gap, and the objective or hypothesis.
 End with a sentence that states the aim.
 Do not preview the results.
+The abstract has already given them.
+Advice differs on this point:
+@mensh2017ten [rule 6] advise ending the introduction with a compact summary of the findings.
+If recent articles in your journal do the same,
+follow the journal.
 
 ## Methods
 
@@ -317,6 +323,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 # Statistics and numbers
 
+## Format each number
+
 - Give each estimate with its 95% [confidence interval](defining-terms.qmd#def-confidence-interval),
   in one consistent format,
   such as "0.82 (95% CI, 0.71 to 0.95)".
@@ -345,6 +353,23 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Summarize roughly symmetric data with the mean (SD),
   skewed data with the median (IQR),
   and categorical data with counts and percentages.
+- []{#sd-not-se}When you summarize data with a mean,
+  describe how much the data vary with the [standard deviation](@pds:def-sd),
+  not with the standard error of the mean,
+  and write "mean (SD)", not "mean ± SD" [@lang2015sampl].
+  The standard error of the mean is the estimated standard deviation of the [sample mean](defining-terms.qmd#def-sample-mean) over repeated samples.
+  It says how precisely the sample estimates the mean,
+  and it shrinks as the sample grows.
+  A reader who sees "±" cannot tell which of the two follows it.
+  For the lengths of tooth-growth cells (odontoblasts) in 60 guinea pigs,
+  from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html):
+
+  > ❌ The mean cell length was 18.8 ± 1.0.
+  >
+  > ✅ The mean (SD) cell length was 18.8 (7.6).
+
+  The ❌ version gives the standard error without saying so,
+  and makes the lengths seem far less varied than they are.
 - Report no more decimal places than the data support.
   Give percentages to one decimal place,
   or whole numbers when n < 100,
@@ -358,6 +383,14 @@ Check the EQUATOR Network website for the current version of a guideline before 
   Use digits for measurements and statistics.
 - Follow the journal's conventions for units and thousands separators,
   with a space between a number and its unit ("5 mg").
+- []{#planned-or-exploratory}Report how you did the analysis as well as its numbers [@lang2015sampl]:
+  - which analyses you planned before you saw the data,
+    and which are exploratory;
+  - how you treated outliers;
+  - whether each test was one-sided or two-sided,
+    with the reason for a one-sided test;
+  - when you can state it, the smallest effect that would matter in practice
+    (in a clinical study, the smallest clinically important difference).
 - Name the estimand and the estimator for every effect,
   for example "the average treatment effect on the treated,
   estimated with the Callaway and Sant'Anna
@@ -368,6 +401,26 @@ Check the EQUATOR Network website for the current version of a guideline before 
   rather than typing it into the prose.
   A typed number goes stale when the data or the analysis changes,
   and nothing warns you that it no longer matches the tables.
+
+## Do not sort results by significance {#significance}
+
+{{< include manuscript-submission/significance.qmd >}}
+
+## Give absolute effects beside relative ones {#absolute-and-relative}
+
+{{< include manuscript-submission/absolute-and-relative.qmd >}}
+
+## Describe a confidence interval without misreading it {#interval-misreadings}
+
+{{< include manuscript-submission/interval-misreadings.qmd >}}
+
+## Report a Bayesian analysis in full {#bayesian-analysis}
+
+{{< include manuscript-submission/bayesian-analysis.qmd >}}
+
+## Give the number beside a word such as "likely" {#probability-words}
+
+{{< include manuscript-submission/probability-words.qmd >}}
 
 # Supplement
 
@@ -406,6 +459,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 # References
 
+## Reference list
+
 - Use the journal's reference style.
   AMA and Vancouver, numbered in order of first citation,
   are the usual defaults.
@@ -418,7 +473,14 @@ Check the EQUATOR Network website for the current version of a guideline before 
   attached to, and check for retractions.
   See [Citations and evidence](citations-evidence.qmd).
 - Include DOIs when the style allows them.
-- Cite the software and R packages that the analysis relied on.
+
+## Software {#cite-software}
+
+{{< include manuscript-submission/software-citations.qmd >}}
+
+## Datasets {#cite-datasets}
+
+{{< include manuscript-submission/data-citations.qmd >}}
 
 # Prose
 
@@ -505,8 +567,9 @@ Before calling a manuscript ready:
 7. Every abbreviation is defined at first use
    in the abstract, the text, and each table and figure.
 8. Every estimate has a 95% CI,
+   or a [credible interval](#bayesian-analysis) in a Bayesian analysis,
    is phrased as an estimate,
-   and shares its decimal places with its CI,
+   and shares its decimal places with its interval,
    and *P* values and decimals follow
    [Statistics and numbers](#statistics-and-numbers).
 9. The main text has no pipeline or audit notes,
