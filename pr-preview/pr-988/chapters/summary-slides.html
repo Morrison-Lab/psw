@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:49:35 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:09:03 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -266,7 +266,7 @@
 <p><strong>AI-Assisted Authorship</strong></p>
 </div>
 <div class="callout-content">
-<p>This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.</p>
+<p>This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.</p>
 </div>
 </div>
 </div>
@@ -371,6 +371,8 @@
 </ul></li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Cite a relevant source</a> that is <a href="../chapters/citations-evidence.html#what-makes-a-source-trustworthy">trustworthy</a>.</li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Claim no more than the cited source shows</a>: weaken the claim, or find a source for the stronger one.</li>
+<li><a href="../chapters/citations-evidence.html#keep-the-sources-unit">Keep the unit that the source counted</a> <!-- check-title-references: allow: the entry states the rule itself --> when you restate a number: “half of the papers” is not “half of the p-values”.</li>
+<li><a href="../chapters/citations-evidence.html#verify-each-bibliography-entry">Open each DOI</a>, and check that the title and the authors match your bibliography entry.</li>
 <li><a href="../chapters/supporting-claims.html#check-summaries">Check each summary</a> against the text that it summarizes. Examples are an abstract and a list of key points. <!-- check-term-links: allow: a key point is an item in a list, not a point in a space --> A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.</li>
 <li><a href="../chapters/citations-evidence.html#copy-paste-with-caution">Copy exact wording with caution</a>, even from your own earlier work.</li>
 <li><a href="../chapters/citations-evidence.html#paraphrase-in-your-own-structure">Build a paraphrase from your own sentences</a>. Swapping synonyms into a source’s sentence is still copying, even with a citation.</li>
@@ -378,11 +380,14 @@
 <li><a href="../chapters/citations-evidence.html#compare-with-sources">Compare a draft with its sources</a> before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.</li>
 <li><a href="../chapters/citations-evidence.html#check-bulk-drafted-text">Check bulk-drafted text</a> before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.</li>
 <li><a href="../chapters/citations-evidence.html#cite-once-per-passage">Cite a source once per passage</a>.</li>
+<li><a href="../chapters/citations-evidence.html#recheck-split-citations">Find the pages again</a> after you split a cited sentence, and cite each new part to the page that it rests on.</li>
 <li><a href="../chapters/citations-evidence.html#cite-at-sentence-end">Cite a source at the end of the sentence it supports</a>, not on a separate <code>Source:</code> line.</li>
 <li><a href="../chapters/citations-evidence.html#link-liberally">Link liberally</a> to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.</li>
 <li><a href="../chapters/citations-evidence.html#link-named-sites">Link the name of a set of notes, a book, or a website</a> to its home page, even when the same sentence links to one of its pages, and put a word between the two links.</li>
 <li>When a sentence says that the notes already did something, <a href="../chapters/citations-evidence.html#link-claims-about-earlier-work">link the words that name the work</a> to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.</li>
 <li><a href="../chapters/citations-evidence.html#link-the-words">Link the words that name a theorem, method, or dataset</a> to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.</li>
+<li><a href="../chapters/manuscript-submission.html#cite-software">Cite the software</a> behind each number, table, and figure, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> and give its version in the Methods. Cite the software itself as well as the paper or book that its authors ask for.</li>
+<li>In a manuscript, <a href="../chapters/manuscript-submission.html#cite-datasets">cite each dataset</a> beside the claim that rests on it, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> with a permanent identifier, and with its version or the date you downloaded it. If you used a copy from a package or a website, name the copy and cite the work that first published the data.</li>
 <li><a href="../chapters/citations-evidence.html#link-the-part">Link the part of the page you drew on</a>, through its heading id, not the top of the page.</li>
 <li><a href="../chapters/citations-evidence.html#list-related-courses-at-your-institution">List related courses at your institution</a> in each topic’s Further reading, linked to their catalog pages.</li>
 <li><a href="../chapters/citations-evidence.html#order-reference-lists-by-difficulty">Order each list of resources from introductory to advanced</a>.</li>
@@ -400,10 +405,13 @@
 <ul>
 <li><a href="../chapters/paper-organization.html#write-to-clarify-your-thinking">Write to clarify your thinking</a>: write each question or idea down as it comes.</li>
 <li><a href="../chapters/paper-organization.html#standard-paper-structure">Follow the standard structure</a> of a research paper.</li>
+<li><a href="../chapters/paper-organization.html#one-contribution">Choose one contribution for the paper</a>, and state it in the title. Outline the paper with one sentence for each paragraph before you draft it.</li>
+<li><a href="../chapters/paper-organization.html#analysis-reports">Answer the question on the first page</a> of a data analysis report, with the uncertainty and with what the data cannot settle. Give each question its own section, and put code, diagnostic plots, and full tables in an appendix. List there each analysis that you tried and dropped, and say in the main text how many there were.</li>
 <li><a href="../chapters/paper-organization.html#keep-a-road-map-in-step-with-the-document">Keep a road map in step with the document</a>: a paragraph that lists the order of sections must match it.</li>
 <li><a href="../chapters/paper-organization.html#organizing-the-results-section">Organize the Results section</a> to fit the design of the study.</li>
 <li><a href="../chapters/paper-organization.html#label-variables-in-plain-words">Label variables in plain words</a> in figures and tables.</li>
 <li><a href="../chapters/paper-organization.html#summary-table-by-group">Give a summary table one column per group</a>, <!-- check-title-references: allow --> and one for all the groups together, when the text compares the groups. Show the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>s in each column’s heading, and give the table its own label and caption.</li>
+<li><a href="../chapters/paper-organization.html#comparable-numbers">Line up the numbers in a table for comparison</a>: <!-- check-title-references: allow --> align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.</li>
 <li><a href="../chapters/paper-organization.html#subsection-headings">Use descriptive subsection headings</a>: write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.</li>
 <li><a href="../chapters/paper-organization.html#no-links-in-div-titles">Keep hyperlinks out of div titles</a>: link the title’s words where the body uses them.</li>
 <li><a href="../chapters/paper-organization.html#and-in-headings">Give each heading one topic</a>: <!-- check-title-references: allow --> an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Terms and evidence”. <!-- check-term-links: allow: quoted title, not a use of the term --></li>
@@ -412,12 +420,38 @@
 <li><a href="../chapters/paper-organization.html#navigation-groups">Link a one-page module directly in the navigation</a>: a sidebar section or navbar menu with one entry becomes a direct link to that page.</li>
 <li><a href="../chapters/paper-organization.html#avoid-forward-references">Avoid forward references</a>: move the content ahead of the sentence that uses it.</li>
 <li><a href="../chapters/paper-organization.html#lead-with-what-is-true">Lead with what is true</a>: do not state a claim and then retract it.</li>
+<li><a href="../chapters/paper-organization.html#rule-before-case">State a rule in its general form</a>, then its scope, and then the case that prompted it. A lesson starts from a problem instead.</li>
 <li>Keep the narrative intact when you insert or remove content (see the <a href="../chapters/paper-organization.html#keep-the-narrative-intact-when-you-insert-or-remove-content">Keep the narrative intact when you insert or remove content</a> section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.</li>
-<li>Make each paragraph follow from the one before (see the <a href="../chapters/paper-organization.html#make-each-paragraph-follow-from-the-one-before">Make each paragraph follow from the one before</a> section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it --> An exercise that leads into a definition or theorem, as the <a href="../chapters/exercises.html#ask-before-defining">rule to ask before defining</a> requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above --> Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.</li>
+<li>Make each paragraph follow from the one before (see the <a href="../chapters/paper-organization.html#make-each-paragraph-follow-from-the-one-before">Make each paragraph follow from the one before</a> section): open each paragraph from an idea that the reader already has, and move from there to the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it --> An exercise that leads into a definition or theorem, as the <a href="../chapters/exercises.html#ask-before-defining">rule to ask before defining</a> requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above --> Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.</li>
+<li><a href="../chapters/paper-organization.html#begin-a-paragraph-with-its-topic-sentence">Give each paragraph one topic, and state it in the first sentence</a>. Start that sentence from an idea that the reader already has. To check a draft, read only the first sentence of each paragraph.</li>
+<li><a href="../chapters/paper-organization.html#check-for-contradictions">Compare the document’s statements with each other</a>: numbers with each other, general statements with the numbers that they cover, confident statements with the stated limitations, and each new passage with the old text on the same subject.</li>
 <li><a href="../chapters/paper-organization.html#links-to-videos-and-other-media">Put each link to a video next to the text that it supports</a>.</li>
+<li>When you summarize data with a mean, <a href="../chapters/manuscript-submission.html#sd-not-se">describe how much the data vary with the SD, not the standard error</a>, and write “mean (SD)”, not “mean ± SD”.</li>
+<li><a href="../chapters/manuscript-submission.html#planned-or-exploratory">Say which analyses were planned and which are exploratory</a>, how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.</li>
 <li>Follow the <a href="../chapters/manuscript-submission.html">journal’s conventions for a manuscript</a>, and check the <a href="../chapters/manuscript-submission.html#submission-checklist">submission checklist</a> before you submit.</li>
+<li><a href="../chapters/manuscript-submission.html#plain-language-summary">Write a plain-language summary</a> as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.</li>
+<li><a href="../chapters/manuscript-submission.html#regression-models">Report each regression model</a> for its purpose: to describe, to predict, or to estimate a causal effect.
+<ul>
+<li>For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.</li>
+<li>When the model predicts, say how well it predicts new data, and give the whole model.</li>
+<li>Put the full model in the supplement, and do not interpret the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">coefficients</a> of the other variables as findings.</li>
+</ul></li>
+<li><a href="../chapters/manuscript-submission.html#missing-data">Report the missing data</a>: how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer. Give both answers in the Results, and explain in the Discussion why they differ and which one you trust more.</li>
+<li><a href="../chapters/manuscript-submission.html#limitations">For each limitation</a>, say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --></li>
+<li><a href="../chapters/manuscript-submission.html#significance">Report each estimate with its interval, and its <em>P</em> value if you computed one</a>, and do not sort findings into significant and nonsignificant.</li>
+<li><a href="../chapters/manuscript-submission.html#absolute-and-relative">Give the rate or risk in each group</a> beside a ratio, and say whether a change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space --></li>
+<li><a href="../chapters/manuscript-submission.html#interval-misreadings">Describe a confidence interval by its method</a>, not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.</li>
+<li><a href="../chapters/manuscript-submission.html#bayesian-analysis">Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors</a> of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.</li>
+<li><a href="../chapters/manuscript-submission.html#probability-words">Give the number</a> beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function --></li>
+<li><a href="../chapters/manuscript-submission.html#causal-claims">Call a causal aim causal</a>, with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.</li>
 <li><a href="../chapters/slides-posters-figures.html#sec-slide-deck-guidelines">Open a talk with the problem</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.</li>
 <li><a href="../chapters/slides-posters-figures.html#sec-slide-deck-guidelines">Finish a talk on time, and post its slides</a> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> at one short address that the last slide shows.</li>
+<li><a href="../chapters/slides-posters-figures.html#sec-poster-guidelines">State a poster’s main finding in one large, plain sentence</a>. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points. <!-- check-term-links: allow: a unit of type size, not points in a space --></li>
+<li><a href="../chapters/answering-reviewers.html#lay-out-the-response">Start a response to reviewers with an overview</a>. Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.</li>
+<li><a href="../chapters/answering-reviewers.html#answer-each-request">Leave no reviewer’s request unanswered</a>. Open with the answer, quote the new text, and say which text is new.</li>
+<li><a href="../chapters/answering-reviewers.html#decide-what-to-change">Revise a sentence that a reviewer misread</a>, even when you believe that it was clear.</li>
+<li><a href="../chapters/answering-reviewers.html#decide-what-to-change">Run an analysis that a reviewer asks for</a> when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.</li>
+<li><a href="../chapters/answering-reviewers.html#decide-what-to-change">Stay polite to every reviewer</a>, and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.</li>
 <li><a href="../chapters/writing-tools.html#start-from-what-the-document-needs">Choose a writing tool</a> by the journal, the coauthors, and whether the numbers come from code.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Restart a notebook and run all its cells</a> before you share it or copy a number from it.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Force a new run of stored Quarto output</a> before you submit.</li>
@@ -432,7 +466,7 @@
 <section class="slide level2">
 
 <ul>
-<li><a href="../chapters/word-choice.html">Prefer plain words to Latin-derived ones</a> where a plain word says the same thing.</li>
+<li><a href="../chapters/word-choice.html#prefer-old-english-words">Prefer plain words to Latin-derived ones</a> where a plain word says the same thing.</li>
 <li><a href="../chapters/word-choice.html#avoid-vague-and-metaphorical-language">Avoid vague and metaphorical language</a>.</li>
 <li><a href="../chapters/word-choice.html#recheck-precise-sentences">Check a sentence again after you make it more precise</a>. Each detail that the edit added is a new claim.</li>
 <li><a href="../chapters/word-choice.html#follow-an-abstract-statement-with-an-example">Follow an abstract statement with an example</a>.</li>
@@ -485,6 +519,7 @@
 <li><a href="../chapters/grammar.html#attach-an-opening-phrase-to-the-subject">Make the subject of a sentence the one that does the action of its opening “-ing” phrase</a>, so the phrase does not dangle.</li>
 <li><a href="../chapters/grammar.html#relational-nouns">Name the object of a relational noun</a>.</li>
 <li><a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">State what a necessity word is for</a>: <!-- check-title-references: allow --> next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.</li>
+<li><a href="../chapters/grammar.html#join-two-independent-clauses-with-more-than-a-comma">Do not join two independent clauses with only a comma</a>, and do not write a dependent clause as a sentence of its own.</li>
 <li><a href="../chapters/conciseness.html#lead-with-the-subject">Lead with the subject</a>.</li>
 <li><a href="../chapters/conciseness.html#start-a-sentence-from-what-the-reader-already-knows">Start a sentence from what the reader already knows</a>, and end it with the new information.</li>
 <li><a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">Connect each sentence to the one before it</a>: a sentence that shares nothing with the text before it is a <a href="../chapters/supporting-claims.html#avoid-non-sequiturs">non sequitur</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> so link it or move it.</li>
@@ -508,47 +543,106 @@
 
 <ul>
 <li><a href="../chapters/teaching.html#build-the-lecture-from-exercises-and-solutions">Build the lecture from exercises and solutions</a>.</li>
-<li><a href="../chapters/exercises.html#exm-exercise-before-definition">Ask the question before giving the definition</a>. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --></li>
 <li>Order each page from its problem to its answer (see the <a href="../chapters/teaching.html#order-each-page-from-its-problem-to-its-answer">Order each page from its problem to its answer</a> section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.</li>
 <li><a href="../chapters/teaching.html#start-the-course-with-a-whole-analysis">Start the course with one whole analysis</a> that answers a real question in the first lesson.</li>
 <li><a href="../chapters/teaching.html#choose-data-that-every-student-can-picture">Choose data that every student quickly understands</a>: its rows, its columns, and its question.</li>
-<li><a href="../chapters/teaching.html#vary-the-practice-on-one-skill">Give several exercises on each skill</a>, each with a case that changes what the student must do. Where code can check an answer, supply the check.</li>
-<li><a href="../chapters/teaching.html#practice-the-hard-step">Practice a hard step on its own</a>, and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.</li>
 <li><a href="../chapters/teaching.html#group-repository">Give each group one private Git repository</a> for a group project. Wait until the second half of the course to teach Git to students who have not programmed before.</li>
 <li><a href="../chapters/teaching.html#explain-the-odd-parts-of-a-tool">Give the reason for an odd feature of a tool</a>, with a source.</li>
 <li><a href="../chapters/teaching.html#prepare-the-notes-for-live-coding">Type code live in class</a>, and put the finished code in the notes.</li>
 <li><a href="../chapters/defining-terms.html#presenting-a-derivation-exercise-solution-theorem-proof">Present a derivation</a> as an exercise and solution, then the theorem and its proof. A proof that only <a href="../chapters/mathematical-writing.html#cite-results-not-solutions">cites the solution just before the theorem</a> is enough.</li>
-<li><a href="../chapters/teaching.html#give-each-defined-term-its-own-div">Give each defined term its own div</a>.</li>
-<li><a href="../chapters/teaching.html#choose-unboxed-prose-or-a-div">Put each block in a div or leave it as unboxed prose</a> by its type: a div or callout for a definition, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.</li>
-<li><a href="../chapters/teaching.html#state-the-notation-and-its-alternatives">State the notation and its alternatives</a>.</li>
-<li><a href="../chapters/teaching.html#lead-with-the-simplest-correct-form-of-a-definition">Lead with the simplest correct form of a definition</a>.</li>
-<li><a href="../chapters/teaching.html#reuse-one-written-version-of-each-result">Reuse one written version of each result</a>.</li>
-<li><a href="../chapters/teaching.html#use-real-data-and-compute-every-number">Use real data and compute every number</a>.</li>
-<li><a href="../chapters/teaching.html#use-real-data-and-compute-every-number">Check whether a dataset is simulated</a> before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.</li>
-<li><a href="../chapters/teaching.html#pair-exploratory-data-analysis-with-plots">Pair exploratory data analysis with plots</a>.</li>
-<li>Show each idea applied and in a figure (see the <a href="../chapters/teaching.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section), with one example per div: an example that illustrates two divs is split, each half after its own div.</li>
-<li><a href="../chapters/teaching.html#draw-each-structure">Draw each structure</a> that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.</li>
-<li><a href="../chapters/exercises.html#fade-worked-examples-into-exercises">Fade worked examples into exercises</a> within a unit.</li>
-<li><a href="../chapters/exercises.html#leave-a-step-to-the-reader-only-as-an-exercise">Leave a step to the reader only as an exercise</a>.</li>
+<li><a href="../chapters/note-units.html#give-each-defined-term-its-own-div">Give each defined term its own div</a>.</li>
+<li><a href="../chapters/note-units.html#choose-unboxed-prose-or-a-div">Put each block in a div or leave it as unboxed prose</a> by its type: a div or callout for a definition, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.</li>
+<li><a href="../chapters/note-units.html#choose-a-remark-or-a-callout-by-what-the-block-is-about">Use a remark for commentary on the math</a>, and use a callout for guidance to the reader.</li>
+<li><a href="../chapters/note-units.html#build-every-unit-from-smaller-atomic-units">Build each unit from smaller pieces</a>: one idea per display, one definition per div, and one point per remark.</li>
+<li><a href="../chapters/note-units.html#build-every-unit-from-smaller-atomic-units">Keep reasoning out of a theorem’s statement</a>, and keep every theorem out of a remark.</li>
+<li><a href="../chapters/note-units.html#finish-each-unit-completely">Finish every unit that you start</a>, so the reader never has to complete a sentence, a step, or an exercise for you.</li>
+<li><a href="../chapters/note-units.html#state-the-notation-and-its-alternatives">State the notation and its alternatives</a>.</li>
+<li><a href="../chapters/note-units.html#lead-with-the-simplest-correct-form-of-a-definition">Lead with the simplest correct form of a definition</a>.</li>
+<li><a href="../chapters/note-units.html#reuse-one-written-version-of-each-result">Reuse one written version of each result</a>.</li>
+<li><a href="../chapters/teaching-illustrations.html#use-real-data-and-compute-every-number">Use real data and compute every number</a>.</li>
+<li><a href="../chapters/teaching-illustrations.html#use-real-data-and-compute-every-number">Check whether a dataset is simulated</a> before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.</li>
+<li><a href="../chapters/teaching-illustrations.html#use-real-data-and-compute-every-number">Show the data where the text first mentions it</a>, and show a toy dataset as a table.</li>
+<li><a href="../chapters/teaching-illustrations.html#pair-exploratory-data-analysis-with-plots">Pair exploratory data analysis with plots</a>.</li>
+<li><a href="../chapters/teaching.html#match-datasets-and-assignments-to-the-reference-texts">Use the datasets of the reference texts</a>, and say why when you use a different one.</li>
+<li><a href="../chapters/teaching.html#describe-each-dataset-once">Describe each dataset once</a>, in a dataset callout that other passages link.</li>
+<li><a href="../chapters/teaching.html#store-structured-data-in-structured-formats">Keep a list of like items in a data file</a>, and build the page’s table from that file. A short list that no other page reads can stay as prose.</li>
+<li>Show each idea applied and in a figure (see the <a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section), with one example per div: an example that illustrates two divs is split, each half after its own div.</li>
+<li><a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Give nearly every example a figure</a> inside its div. Place each figure directly after the sentence that first refers to it, and say in the prose what the reader should see in it.</li>
+<li><a href="../chapters/teaching-illustrations.html#draw-each-structure">Draw each structure</a> that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.</li>
 <li><a href="../chapters/teaching.html#refute-common-misconceptions">Refute common misconceptions</a> where the concept is defined or first used.</li>
-<li><a href="../chapters/exercises.html#revisit-earlier-units-in-later-exercises">Revisit earlier units in later exercises</a>.</li>
-<li><a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">Make a lab section’s exercises apply the method in its heading</a>: fit and interpret the model that the heading names, after any data loading and exploration.</li>
-<li><a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">Write labs in both R and Python</a> that run on any computer.</li>
-<li>Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the <a href="../chapters/teaching-code.html#keep-expository-content-out-of-labs">Keep expository content out of labs</a> section explains.</li>
-<li>Hide a chunk that checks the page’s own claims with <code>#| include: false</code>, and show the analysis itself (the <a href="../chapters/teaching-code.html#hide-a-chunk-that-checks-the-page">Hide a chunk that checks the page</a> section).</li>
-<li><a href="../chapters/teaching.html#make-figures-accessible">Make figures accessible</a>.</li>
+<li><a href="../chapters/teaching.html#introduce-a-specific-case-as-a-specific-case">Introduce a particular case as one case</a>, with “Consider a …” or “Suppose a …”. Use “a” with a bare verb only for a statement that holds in every case.</li>
+<li><a href="../chapters/teaching.html#talk-about-the-ideas-not-the-notes">State the idea and link its term</a>, instead of writing about which notes define it.</li>
+<li><a href="../chapters/teaching.html#talk-about-the-ideas-not-the-notes">Name what a back-reference reuses</a>, such as the data, the variables, or the model of an earlier exercise.</li>
+<li><a href="../chapters/teaching-illustrations.html#make-figures-accessible">Make figures accessible</a>.</li>
 <li><a href="../chapters/slides-posters-figures.html#sec-3d-graphs">Pair a contour or level-set plot with a 3D plot of its function</a>, and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example --></li>
 <li><a href="../chapters/slides-posters-figures.html#sec-combine-panels">Make each subfigure in a parent figure div one plot</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> since a chunk with a <code>fig-subcap</code> list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure --></li>
 <li><a href="../chapters/slides-posters-figures.html#plot-against-the-input">Plot a quantity that depends on another variable against that variable</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> such as a conditional mean against its input, or against the input that the text discusses when a model has many.</li>
+<li><a href="../chapters/slides-posters-figures.html#sec-misleading-scales">Match the lengths, areas, and positions in a figure to the numbers</a>: <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.</li>
+<li><a href="../chapters/slides-posters-figures.html#sec-color-maps">Pick the kind of color map by the kind of data</a>: <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.</li>
 <li><a href="../chapters/slides-posters-figures.html#key-every-encoding">Key every style a figure uses</a>, diagrams included: say on the figure or in its caption what each line type, color, and weight means.</li>
-<li><a href="../chapters/teaching.html#split-a-page-before-it-grows-too-long">Split a page</a> before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.</li>
-<li><a href="../chapters/teaching.html#open-each-page-with-its-prerequisites">Open each page with a list of its prerequisites</a>, each linked to the div that states it.</li>
-<li>Follow the <a href="../chapters/teaching.html#structure-slides-for-the-reader">Structure slides for the reader</a> section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.</li>
 <li><a href="../chapters/citations-evidence.html#adapting-another-courses-material">Credit another course’s material</a> in a collapsed “Source” callout, not in running prose.</li>
 <li><a href="../chapters/citations-evidence.html#adapting-another-courses-material">Say what you adapted</a>: the content, the structure, or both, and any difference a reader would want to know.</li>
 <li><a href="../chapters/citations-evidence.html#material-from-your-own-work">Do not formally acknowledge material borrowed from your own work</a>, and remove any existing credit to your own work, but keep what that work itself credits.</li>
 </ul>
-<h3 data-number="7.2" id="assessments"><span class="header-section-number">7.2</span> Assessments</h3>
+<h3 data-number="7.2" id="exercises-for-students"><span class="header-section-number">7.2</span> Exercises for students</h3>
+</section>
+<section class="slide level2">
+
+<ul>
+<li><a href="../chapters/exercises.html#exm-exercise-before-definition">Ask the question before giving the definition</a>. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --></li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Pose every calculation, proof, or data analysis as an exercise</a>, and put the steps or the code in the solution.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Give each exercise its own solution</a>, and give each exercise one task.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Give each exercise its background</a>, and say why the reader should care.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Open an instruction with the verb for the task</a>, such as “Derive” or “Compute”, and never with “Write the …”.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Give every exercise a hint</a> that links to the sections it draws on and does not give the answer.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">End each exercise with its question or instruction</a>, in a paragraph of its own.</li>
+<li><a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Restate each result that a solution first derives</a> in a theorem-type div after the exercise.</li>
+<li><a href="../chapters/exercises.html#say-what-a-yes-or-no-answer-means">Say what a “Yes” or “No” means</a> in the words of the question.</li>
+<li><a href="../chapters/exercises.html#give-each-questions-answer-its-own-paragraph">Answer each question of a prompt</a> in its own paragraph.</li>
+<li><a href="../chapters/exercises.html#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results">Put an example only after a definition or result</a>, and pose a question for the reader as an exercise.</li>
+<li><a href="../chapters/exercises.html#follow-every-example-with-an-exercise-and-solution">Give each example a practice exercise</a>, with its solution, right after the example.</li>
+<li><a href="../chapters/teaching.html#vary-the-practice-on-one-skill">Give several exercises on each skill</a>, each with a case that changes what the student must do. Where code can check an answer, supply the check.</li>
+<li><a href="../chapters/teaching.html#practice-the-hard-step">Practice a hard step on its own</a>, and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.</li>
+<li><a href="../chapters/exercises.html#fade-worked-examples-into-exercises">Fade worked examples into exercises</a> within a unit.</li>
+<li><a href="../chapters/exercises.html#leave-a-step-to-the-reader-only-as-an-exercise">Leave a step to the reader only as an exercise</a>.</li>
+<li><a href="../chapters/exercises.html#revisit-earlier-units-in-later-exercises">Revisit earlier units in later exercises</a>.</li>
+</ul>
+<h3 data-number="7.3" id="page-layout"><span class="header-section-number">7.3</span> Page layout</h3>
+</section>
+<section class="slide level2">
+
+<ul>
+<li><a href="../chapters/teaching-layout.html#split-a-page-before-it-grows-too-long">Split a page</a> before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.</li>
+<li><a href="../chapters/teaching-layout.html#open-each-page-with-its-prerequisites">Open each page with a list of its prerequisites</a>, each linked to the div that states it.</li>
+<li><a href="../chapters/teaching-layout.html#keep-sibling-headings-to-about-five">Aim for about five sibling headings</a> under one parent heading, and split or group the headings when there are more than seven.</li>
+<li><a href="../chapters/teaching-layout.html#fold-a-one-paragraph-section-into-its-neighbor">Fold a section of one short paragraph</a> into the section that it qualifies or follows.</li>
+<li>Follow the <a href="../chapters/teaching-layout.html#structure-slides-for-the-reader">Structure slides for the reader</a> section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.</li>
+<li><a href="../chapters/teaching-layout.html#give-each-concept-in-a-note-sheet-its-own-row">Give each row of a note sheet one formula</a> and one short label.</li>
+<li><a href="../chapters/teaching-layout.html#order-a-note-sheet-from-complex-sections-to-atomic-rows">Put the most complex section of a note sheet first</a>, and put the most atomic row of each table first.</li>
+</ul>
+<h3 data-number="7.4" id="code-for-students"><span class="header-section-number">7.4</span> Code for students</h3>
+</section>
+<section class="slide level2">
+
+<ul>
+<li><a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">Write labs in both R and Python</a> that run on any computer.</li>
+<li><a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">Tell students where to get the data</a>, and send them only to places that they can open.</li>
+<li><a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">Make a lab section’s exercises apply the method in its heading</a>: fit and interpret the model that the heading names, after any data loading and exploration.</li>
+<li>Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the <a href="../chapters/teaching-code.html#keep-expository-content-out-of-labs">Keep expository content out of labs</a> section explains.</li>
+<li><a href="../chapters/teaching-code.html#phrase-optional-steps-as-conditions">State the condition before an optional step</a>, as in “If you use another language, …”.</li>
+<li><a href="../chapters/teaching-code.html#keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset">Write one code chunk for each step</a>, and put the R and Python versions of a step in one language tabset.</li>
+<li><a href="../chapters/teaching-code.html#present-r-results-with-modern-packages">Show R results with modern packages</a>, such as <code>parameters</code> and <code>ggplot2</code>, and not with base R output.</li>
+<li><a href="../chapters/teaching-code.html#manipulate-data-with-dplyr-not-base-r">Manipulate data frames with <code>dplyr</code></a>, and not with base R indexing.</li>
+<li><a href="../chapters/teaching-code.html#include-code-from-files-instead-of-copying-it">Keep one source file for repeated code</a>, and include that file wherever the code is shown.</li>
+<li><a href="../chapters/teaching-code.html#comment-every-code-chunk-to-say-what-and-why">Comment each code chunk</a> with what the code does and why.</li>
+<li><a href="../chapters/teaching-code.html#introduce-every-function-in-a-programming-primer">Introduce each package function in a primer</a> before the course’s chapters use it.</li>
+<li><a href="../chapters/teaching-code.html#show-a-result-from-each-visible-chunk">End each visible chunk with a result</a>: a figure, a table, or console output.</li>
+<li>Hide a chunk that checks the page’s own claims with <code>#| include: false</code>, and show the analysis itself (the <a href="../chapters/teaching-code.html#hide-a-chunk-that-checks-the-page">Hide a chunk that checks the page</a> section).</li>
+<li><a href="../chapters/teaching-code.html#show-output-without-warnings-or-messages">Fix the cause of a warning or message</a>, instead of hiding it. Hide a warning only when it is expected and understood. Hide a message only when it cannot be avoided and tells the reader nothing.</li>
+<li><a href="../chapters/teaching-code.html#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it">Set <code>code-fold</code> to <code>show</code></a> when the prose mentions the code, and to <code>true</code> when it does not.</li>
+<li><a href="../chapters/teaching-code.html#put-a-full-command-in-a-code-block-not-in-inline-code">Give a full command its own code block</a>, so the reader can copy it with one click.</li>
+</ul>
+<h3 data-number="7.5" id="assessments"><span class="header-section-number">7.5</span> Assessments</h3>
 </section>
 <section class="slide level2">
 
@@ -556,7 +650,9 @@
 <li><a href="../chapters/assessment.html#state-each-learning-objective-as-a-task">Name a task that you can see and grade</a> in every objective. Say what counts as an acceptable answer, and what the student may use.</li>
 <li><a href="../chapters/assessment.html#draft-the-final-questions-before-the-lesson">Draft the exam or project first</a>, then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.</li>
 <li><a href="../chapters/teaching.html#limit-a-project-so-that-one-rubric-fits">Fix the parts of a project that the rubric grades</a>, and let students choose the question.</li>
+<li><a href="../chapters/teaching.html#write-grading-rubrics-as-checklists">Write a rubric as a checklist</a>, with one item, and its points, for each criterion that a grader can observe. <!-- check-term-links: allow: points here are grading points, not points in space --></li>
 <li><a href="../chapters/teaching.html#turn-a-rubric-into-a-peer-review-checklist">Turn a rubric into a peer-review checklist</a> by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space --></li>
+<li><a href="../chapters/teaching.html#match-datasets-and-assignments-to-the-reference-texts">Hold an assessment that must be secure</a> in a setting that the instructor controls, because a take-home problem cannot be secure.</li>
 <li><a href="../chapters/assessment.html#match-each-question-to-an-objective">Pair every question with an objective</a> and with practice that the course gave. Add a question for an objective that no assessment tests, or drop the objective. Cut a question that has no objective, or add the objective and its practice.</li>
 <li><a href="../chapters/assessment.html#ask-for-one-task-per-question">Give each question part one task</a> and its own points, <!-- check-term-links: allow: points here are exam credit, not geometric points --> and say what form the answer takes.</li>
 <li><a href="../chapters/assessment.html#ask-for-one-task-per-question">Supply a new number</a> when one part needs the answer to an earlier part.</li>
@@ -591,6 +687,8 @@
 <li><a href="../chapters/writing-to-think.html#send-a-written-question">Send a written question that gives the reader the context to answer it</a>.</li>
 <li><a href="../chapters/writing-to-think.html#write-while-you-read">Write notes while you read a source</a>: decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.</li>
 <li><a href="../chapters/writing-to-think.html#keep-writing-as-the-work-grows">Draft the plan before you run the analysis</a>.</li>
+<li><a href="../chapters/writing-to-think.html#analysis-plan">Finish the analysis plan</a>, which is part of that draft, before you see the outcomes. Make it specific enough that a colleague would run the same analysis. Report each departure from it, with the reason.</li>
+<li><a href="../chapters/writing-to-think.html#revise-in-passes">Give each revision pass one main job</a>: the argument first, then the paragraphs, and then the sentences. Ask someone who has not seen the draft to read it.</li>
 </ul>
 
 
