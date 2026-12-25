@@ -319,7 +319,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:00:10 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:41:39 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -432,7 +432,7 @@
 <span id="cb4-5"><a aria-label="5"></a>The **residual** of an observation is its outcome minus its fitted value.</span>
 <span id="cb4-6"><a aria-label="6"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
-<p>The first sentence opens the section, so it stays unboxed. The second sentence defines a <a href="../chapters/defining-terms.html#def-term">term</a> that later blocks use, so it moves to a <code>#def-</code> div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to <a href="../chapters/exercises.html#ask-before-defining">ask before defining</a> requires, and as the <a href="../chapters/teaching.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd --></p>
+<p>The first sentence opens the section, so it stays unboxed. The second sentence defines a <a href="../chapters/defining-terms.html#def-term">term</a> that later blocks use, so it moves to a <code>#def-</code> div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to <a href="../chapters/exercises.html#ask-before-defining">ask before defining</a> requires, and as the <a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd --></p>
 </div>
 <div id="exm-transition-out-of-remark" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Taking a transition out of a remark)</strong></span> &nbsp;</p>
@@ -499,7 +499,7 @@
 <li>Replace a bolded keyword in running prose with a <code>#def-</code> div. A bolded keyword usually marks an inline definition.</li>
 <li>Define one term per <code>#def-</code> div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.</li>
 <li>Never nest one theorem-type div inside another. The rule covers <code>#def-</code>, <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, <code>#prp-</code>, <code>#cnj-</code>, <code>#exm-</code>, <code>#rem-</code>, <code>#exr-</code>, and <code>#sol-</code>. A special case, such as a linear evaluation <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, <!-- check-term-links: allow --> gets its own div after the general case, and the two link to each other.</li>
-<li>Keep only the definition in a <code>#def-</code> div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate <code>#thm-</code>, <code>#lem-</code> or <code>#prp-</code> div after it, with a proof where one is known. Each abstract div then gets its own example, as the <a href="../chapters/teaching.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires.</li>
+<li>Keep only the definition in a <code>#def-</code> div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate <code>#thm-</code>, <code>#lem-</code> or <code>#prp-</code> div after it, with a proof where one is known. Each abstract div then gets its own example, as the <a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires.</li>
 </ul>
 <p>Every <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, and <code>#prp-</code> div links each defined <a href="../chapters/defining-terms.html#def-term">term</a> that it uses to that term’s definition (Ezra, 2026-11-09), with <code>@def-id</code> or a link to the <code>#def-id</code> anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an <code>&lt;!-- check-result-definition-links: allow: reason --&gt;</code> comment. The <code>check-result-definition-links</code> check warns on a result div a pull request edits that links no definition.</p>
 <p>Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.</p>

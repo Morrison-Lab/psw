@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:00:10 (PST)
+Last modified: 2026-12-24 22:41:39 (PST)
 
 > **NOTE:**
 >
@@ -257,11 +257,11 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).
-- [Use real data and compute every number](../chapters/teaching.llms.md#use-real-data-and-compute-every-number).
-- [Check whether a dataset is simulated](../chapters/teaching.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
-- [Pair exploratory data analysis with plots](../chapters/teaching.llms.md#pair-exploratory-data-analysis-with-plots).
-- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
-- [Draw each structure](../chapters/teaching.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
+- [Use real data and compute every number](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number).
+- [Check whether a dataset is simulated](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
+- [Pair exploratory data analysis with plots](../chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots).
+- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
+- [Draw each structure](../chapters/teaching-illustrations.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
 - [Fade worked examples into exercises](../chapters/exercises.llms.md#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
@@ -270,7 +270,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write labs in both R and Python](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching-code.llms.md#keep-expository-content-out-of-labs) section explains.
 - Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
-- [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
+- [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
 - [Plot a quantity that depends on another variable against that variable](../chapters/slides-posters-figures.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.

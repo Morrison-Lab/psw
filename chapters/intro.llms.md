@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:00:10 (PST)
+Last modified: 2026-12-24 22:41:39 (PST)
 
 > **NOTE:**
 >
@@ -14,11 +14,12 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Eight chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Nine chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
+- [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) covers the data, examples, and figures in teaching materials.
 - [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
@@ -79,6 +80,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
   - [Dividing notes into units](../chapters/note-units.llms.md)
+  - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md)
   - [Writing exercises](../chapters/exercises.llms.md)
   - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)

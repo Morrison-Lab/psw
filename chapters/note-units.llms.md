@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:00:10 (PST)
+Last modified: 2026-12-24 22:41:39 (PST)
 
 > **NOTE:**
 >
@@ -115,7 +115,7 @@ Give each box one type. A paragraph that states a definition and then warns abou
 > > :::
 > > ```
 >
-> The first sentence opens the section, so it stays unboxed. The second sentence defines a [term](../chapters/defining-terms.llms.md#def-term) that later blocks use, so it moves to a `#def-` div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to [ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, and as the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
+> The first sentence opens the section, so it stays unboxed. The second sentence defines a [term](../chapters/defining-terms.llms.md#def-term) that later blocks use, so it moves to a `#def-` div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to [ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, and as the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
 
 > **NOTE:**
 >
@@ -187,7 +187,7 @@ When a unit still looks long, ask what could be named and moved out.
 - Replace a bolded keyword in running prose with a `#def-` div. A bolded keyword usually marks an inline definition.
 - Define one term per `#def-` div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.
 - Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), gets its own div after the general case, and the two link to each other.
-- Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
+- Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
 
 Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../chapters/defining-terms.llms.md#def-term) that it uses to that term’s definition (Ezra, 2026-11-09), with `@def-id` or a link to the `#def-id` anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an `<!-- check-result-definition-links: allow: reason -->` comment. The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
 
