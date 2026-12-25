@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:58:07 (PST)
+Last modified: 2026-12-25 13:37:36 (PST)
 
 > **NOTE:**
 >
@@ -142,9 +142,9 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Use the present tense](../chapters/mathematical-writing.llms.md#use-the-present-tense) for what the text states, defines, and shows: “we show”, not “we will show”.
 
-- [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and state it so that it stands alone.
+- [Introduce a theorem with a complete sentence](../chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence), and [state it so that it stands alone](../chapters/theorems.llms.md#make-the-statement-stand-alone).
 
-- [State every hypothesis that the result needs](../chapters/mathematical-writing.llms.md#state-every-hypothesis-that-the-result-needs), and give the counterexample that shows why in a remark. Title the remark with what can happen without the hypothesis, not with “the condition is needed”.
+- [State every hypothesis that the result needs](../chapters/theorems.llms.md#state-every-hypothesis-that-the-result-needs), and give the counterexample that shows why in a remark. Title the remark with what can happen without the hypothesis, not with “the condition is needed”.
 
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 
@@ -321,7 +321,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give each group one private Git repository](../chapters/teaching.llms.md#group-repository) for a group project. Wait until the second half of the course to teach Git to students who have not programmed before.
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
-- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
+- [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/theorems.llms.md#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](../chapters/note-units.llms.md#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.

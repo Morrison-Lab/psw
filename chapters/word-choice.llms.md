@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:58:07 (PST)
+Last modified: 2026-12-25 13:37:36 (PST)
 
 > **NOTE:**
 >
@@ -422,7 +422,7 @@ The Stanford course notes on mathematical writing say to “avoid words like ‘
 >
 > The ❌ pair uses “this” and “also” in both sentences. The ✅ pair rewords the sentences but keeps both claims, and uses “also” once and “this” not at all, without a synonym such as “too” in the second sentence.
 
-The same point of the notes says to “use parallelism when parallel concepts are being discussed” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). A word repeated to make two statements parallel is repeated on purpose, so keep it, as [Repeat the wording of parallel results, then point out the difference](../chapters/mathematical-writing.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
+The same point of the notes says to “use parallelism when parallel concepts are being discussed” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). A word repeated to make two statements parallel is repeated on purpose, so keep it, as [Repeat the wording of parallel results, then point out the difference](../chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
 
 Back to top
 

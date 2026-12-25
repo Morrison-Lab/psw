@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 12:58:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 13:37:36 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -355,7 +355,7 @@
 </div>
 </div>
 </div>
-<p>A mathematical paper is made of sentences, and the formulas are part of the sentences. This chapter collects rules for fitting formulas into prose. It draws on the lecture notes of a Stanford course on mathematical writing <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. This chapter selects the rules that bear most on formulas. Several of the course’s other rules appear in other chapters, and <a href="#/tbl-knuth-elsewhere" class="quarto-xref">Table&nbsp;1</a> points to them. The notes also cover spelling, punctuation and refereeing, which this book does not.</p>
+<p>A mathematical paper is made of sentences, and the formulas are part of the sentences. This chapter collects rules for fitting formulas into prose. It draws on the lecture notes of a Stanford course on mathematical writing <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. This chapter selects the rules that bear most on formulas. Several of the course’s other rules appear in other chapters, and <a href="#/tbl-knuth-elsewhere" class="quarto-xref">Table&nbsp;1</a> points to them. The notes also cover spelling, punctuation and refereeing, which this book does not. The <a href="../chapters/theorems.html">Writing theorems and proofs</a> chapter gives the rules for stating and proving a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>.</p>
 </section>
 <section id="keep-formulas-inside-sentences" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Keep formulas inside sentences</h2>
@@ -619,7 +619,6 @@
 <p>✅ <strong>The first stage is the world the data describe.</strong></p>
 </blockquote>
 <p>A bold case label at the start of a bullet stays a label, as the rule to <a href="../chapters/conciseness.html#put-lists-in-bullet-points">put lists in bullet points</a> asks for a case analysis: a bullet list already shows that its items are parallel cases.</p>
-<p>Write the statement of a theorem so that it stands alone. A reader who jumps to the theorem should not need the assumptions in the paragraph before it, so repeat them in the statement.</p>
 </section>
 <section id="display-and-number-the-formulas-that-matter" class="slide level2" data-number="3">
 <h2><span class="header-section-number">3</span> Display and number the formulas that matter</h2>
@@ -682,214 +681,8 @@
 <p><span id="use-the-present-tense"></span> Write in the present tense what the text states, defines, and shows: “we show”, “the proof uses”, “the lemma gives”. The Stanford course’s notes recommend one of two consistent choices: the present tense throughout, or, in a long work read in order, a sequence such as “we saw this before” and “we will prove it soon” <!-- check-definite-antecedents: allow --> <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. Use the present tense in course notes, whose pages a reader may open in any order. A manuscript’s Methods and Results sections are the exception, <!-- check-term-links: allow: names of manuscript sections, not mathematical results --> since they report what was done and found, as the <a href="../chapters/manuscript-submission.html#prose">Prose</a> section says.</p>
 <p>Write “assume that <span class="math inline">\(G\)</span> is finite”, not “assume <span class="math inline">\(G\)</span> is finite”. The word “that” helps the reader parse the sentence. Do not write “we have that <span class="math inline">\(y = z\)</span>”; write “we have <span class="math inline">\(y = z\)</span>”.</p>
 </section>
-<section id="choose-the-proof-that-fits-the-claim" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Choose the proof that fits the claim</h2>
-</section>
-<section class="slide level2">
-
-<p>Do not use proof by contradiction where a direct proof will do. The course’s worked example proves a lemma both ways. The direct proof is shorter, and it does not assume that the entries are integers or restate their ordering.</p>
-</section>
-<section id="cite-results-not-solutions" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Cite results, not solutions</h2>
-</section>
-<section class="slide level2">
-
-<p>A proof, or any derivation that supports a result, never cites a solution to an exercise. A solution answers an exercise for the reader who attempted the exercise, so the solution is not a result that other arguments can build on. Follow each solution that contains a reusable result with a result div (a theorem, lemma, corollary or proposition) that states the claim. The test is whether the solution contains a result that other arguments could use, not whether any later argument currently relies on it. Cite that result div in every argument that uses the claim.</p>
-<div id="exm-cite-results" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Citing a result div)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ <strong>Proof.</strong> By Solution 9 and Solution 10, the claim holds.</p>
-<p>✅ <strong>Proof.</strong> By Lemma 4 and Lemma 5, the claim holds.</p>
-</blockquote>
-<p>The ❌ version sends the reader to answers that the notes may reorder, hide or drop. The ✅ version cites claims that the notes state, number and keep.</p>
-</div>
-<p>Add an exercise and its solution just before every result div that you add or edit. The exercise does not state the result. It asks the student to find the result, such as “find an expression for the spread of a random variable using its first two moments”, so that the reader discovers the result, and the result div then states what the solution showed. Every later argument cites the result div.</p>
-<p>The one exception to the citation rule follows from that pairing: the proof of the result itself may cite the solution of the exercise that asks for that same result. Such a proof does no derivation of its own: it is the one line <code>By @sol-x.</code>, with one citation. This is the one place where a proof cites a solution. <a href="defining-terms/derivation-format.qmd">Derivation format</a> describes the exercise, solution, theorem and proof pattern. When the exercise has several parts, the line may cite each part, as in the line <code>By @sol-x and @sol-x-part2.</code>, which ends in a period. A proof with its own steps or display math cites result divs instead.</p>
-<p>The <code>check-solution-citations</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>Morrison-Lab/gha</code></a> flags a <code>@sol-</code> cross-reference inside a proof or result div. It lets a one-line proof with one citation pass. For a one-line proof that cites several parts of the paired solution, the HTML comment <code>&lt;!-- check-solution-citations: allow --&gt;</code> on that line tells the workflow to skip that line. Quarto removes the comment from the rendered page. The workflow does not check prose outside proof and result divs, but the rule still applies there.</p>
-</section>
-<section id="keep-each-div-minimal-cite-never-inline" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Keep each div minimal: cite, never inline</h2>
-</section>
-<section class="slide level2">
-
-<h3 data-number="9.1" id="cite-each-reusable-step-as-its-own-result"><span class="header-section-number">9.1</span> Cite each reusable step as its own result</h3>
-</section>
-<section class="slide level2">
-
-<p>Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.</p>
-<div id="exm-never-inline" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ <strong>Proof.</strong> By the chain rule, <span class="math inline">\(\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)\)</span>, where <span class="math inline">\(\resid_i\)</span> is the residual and <span class="math inline">\(\vfeatmap(\vx_i)\)</span> the design vector, and summing over <span class="math inline">\(i\)</span> gives the claim.</p>
-<p>✅ <strong>Proof.</strong> Lemma 4 gives the gradient of each summand, and Lemma 5 says that the gradient of a sum is the sum of the gradients, so the gradient of the total is the sum of <span class="math inline">\(2 \resid_i \vfeatmap(\vx_i)\)</span> over <span class="math inline">\(i\)</span>.</p>
-</blockquote>
-<p>The ❌ proof derives inline the result that Lemma 4 states, so a reader who needs that step elsewhere has nowhere to cite.</p>
-</div>
-<p>No div repeats reasoning that it could cite instead. Two arguments that share a step cite one result div, so a correction to the step is made once.</p>
-<p>No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces. The <code>check-solution-citations</code> workflow covers only the citation of solutions.</p>
-<h3 data-number="9.2" id="frame-a-result-as-a-case-of-a-standard-result-and-cite-it"><span class="header-section-number">9.2</span> Frame a result as a case of a standard result, and cite it</h3>
-</section>
-<section class="slide level2">
-
-<p>When a new <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimators</a>.</p>
-<div id="exm-frame-as-standard-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero. <!-- check-term-links: allow: a cross term is a summand of an expanded square, not a defined term --></p>
-<p>✅ The prediction <span class="math inline">\(\predvalf{\predvar}\)</span> is a one-dimensional <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a> of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> mean <span class="math inline">\(\truemeanf{\predvar}\)</span>, and its expected squared estimation error <span class="math inline">\(\ESEE{\predvalf{\predvar}}\)</span> is its <a href="https://morrison-lab.github.io/sds/estimation.html#def-mse">mean squared error</a> as that estimator. So the <a href="https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance">mean squared error decomposition</a> splits that estimation error into the squared <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a> plus the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of the prediction.</p>
-</blockquote>
-<p>The ❌ proof derives a second time what the statistics notes already prove for every estimator. The ✅ proof frames the prediction as an estimator, so the split is one citation. As of 2026-12-01, the machine learning notes take each route once. The proof of their <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-noise">theorem that splits off the noise variance</a> is one citation of the statistics notes, the ✅ route. The proof of their <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-split-bias">theorem that splits the expected squared estimation error</a> derives the split again, the ❌ route that this rule replaces.</p>
-</div>
-<p>Deciding that two results are cases of one takes the meaning of both, so no check can enforce this rule, and review does.</p>
-</section>
-<section id="use-no-symbol-that-the-statement-does-not-need" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Use no symbol that the statement does not need</h2>
-</section>
-<section class="slide level2">
-
-<p>Halmos advises “avoid the use of irrelevant symbols” and states the rule in its showy form as “use no letter only once” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A symbol that appears once, in the sentence that introduces it, adds a name for the reader to hold and nothing to use it for. Delete the symbol, or use it in the statement that needs it.</p>
-<div id="exm-superfluous-symbol" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Deleting a symbol that is named and never used)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Every continuous real-valued <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <span class="math inline">\(f\)</span> on a compact space is bounded.</p>
-<p>✅ Every continuous real-valued function on a compact space is bounded.</p>
-</blockquote>
-<p>Nothing in the sentence refers to <span class="math inline">\(f\)</span> again, so the symbol contributes nothing to the statement. Halmos gives this sentence as his example <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>.</p>
-</div>
-<p>When you apply a displayed relation to a second object, name the relation or restate it, rather than citing its tag. Halmos calls “<span class="math inline">\(g\)</span> also satisfies (<em>)” ”logical and alphabetical nonsense” and advises ”(</em>) remains satisfied if <span class="math inline">\(f\)</span> is replaced by <span class="math inline">\(g\)</span>”, or, better, giving the relation a name <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A named relation also lets the reader find it without hunting for a tag.</p>
-<div id="exm-name-the-relation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Naming the relation instead of tagging it)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ The <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> also satisfies Equation 3.</p>
-<p>✅ The sample mean is an unbiased estimator of the <a href="../chapters/defining-terms.html#def-population">population</a> mean. The sample variance is an unbiased estimator of the population variance.</p>
-</blockquote>
-<p>In the ❌ version, “also satisfies Equation 3” is a statement about a different parameter, and the equation says nothing about which parameter. The ✅ version names the property, “unbiased”, and states each parameter.</p>
-</div>
-<p>Halmos also says this rule “is sometimes better to break than to obey”: a symbol that you introduce so that a later sentence in the same paragraph can use it is not superfluous. No check can tell a symbol that a later sentence uses from one that it never uses, because “later” can span pages, so this stays a writing rule that review enforces.</p>
-</section>
-<section id="repeat-the-wording-of-parallel-results-then-point-out-the-difference" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Repeat the wording of parallel results, then point out the difference</h2>
-</section>
-<section class="slide level2">
-
-<p>When a later result treats a parallel or more general case, Halmos advises that “it is a big help to the reader if you use the same words in the same order for as long as possible, and then, with a proper roll of drums, emphasize the difference” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>. He adds that listing the shared conditions and dropping one is not enough; say which condition changed <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>.</p>
-<div id="exm-parallel-wording" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Defining the lasso in the words of the ridge definition)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ The ridge estimate minimizes the <a href="../chapters/defining-terms.html#def-rss">residual sum of squares</a> plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.</p>
-<p>✅ The ridge estimate minimizes the residual sum of squares plus a penalty equal to the sum of the squared coefficients. The lasso estimate minimizes the residual sum of squares plus a penalty equal to the sum of the absolute values of the coefficients. The two definitions differ only in the penalty.</p>
-</blockquote>
-<p>The ❌ pair varies every phrase, so the reader must compare them clause by clause to find that only the penalty differs. The ✅ pair repeats the shared words and ends by naming the one change.</p>
-</div>
-<p>Rewording is for the places where the meaning differs. Do not repeat a result for the sake of repetition; <a href="../chapters/note-units.html#reuse-one-written-version-of-each-result">reuse one written version of each result</a> covers that case.</p>
-<p>No check can decide that two results are parallel, so this stays a writing rule that review enforces.</p>
-</section>
-<section id="state-a-theorem-in-one-short-sentence" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> State a theorem in one short sentence</h2>
-</section>
-<section class="slide level2">
-
-<p>Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. A reasoning word in a statement (“so”, “because”) is a separate fault, and <a href="../chapters/note-units.html#build-every-unit-from-smaller-atomic-units">Build every unit from smaller atomic units</a> covers it.</p>
-<div id="exm-one-sentence-statement" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Moving an aside out of a statement)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Without loss of generality, let <span class="math inline">\(x &gt; 0\)</span>. Moreover, the sequence converges.</p>
-<p>✅ If <span class="math inline">\(x &gt; 0\)</span>, then the sequence converges.</p>
-</blockquote>
-<p>The ❌ statement is two sentences, and the first one is an aside. The ✅ statement is one implication. If the case <span class="math inline">\(x &lt; 0\)</span> needs the same argument, say so in the proof.</p>
-</div>
-<p>A statement that lists many hypotheses and many conclusions is too long for one sentence. Halmos says that “a list of eight hypotheses … and a list of six conclusions do not a theorem make; they are a badly expounded theory”, and that the hypotheses “probably describe a general concept that deserves to be isolated, named, and studied” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. Name the shared concept in its own definition, and state each conclusion as its own result.</p>
-<p>A warn-only check (<a href="https://github.com/Morrison-Lab/gha/pull/1368">gha#1368</a>) flags “without loss of generality”, “moreover” and “furthermore” on a line that a pull request adds to a theorem statement. No check can measure whether a statement is short or whether its hypotheses form a concept, so the length rule stays a writing rule that review enforces.</p>
-</section>
-<section id="title-a-result-with-the-sentence-it-states" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> Title a result with the sentence it states</h2>
-</section>
-<section class="slide level2">
-
-<p>The title of a theorem, lemma, proposition, corollary, or conjecture is a declarative sentence that states the result. A reader who scans titles, in a table of contents, a list of results, or a cross-reference, then learns what each result says without opening it. A noun phrase such as “Derivative of the logistic function” names a topic <!-- check-term-links: allow: quoted title, not a use of the term --> and leaves the reader to look up what the result says about it.</p>
-<p>When a result has a customary name, such as “Hoeffding’s inequality” or “the bias-variance decomposition”, put the name first, then a colon, then the sentence. The name lets a reader find the result under the name other sources use, and the sentence says what the result states.</p>
-<p>The title may leave out hypotheses that the statement gives, such as “if the step size is small enough”. The statement itself still stands alone, as the <a href="#/state-a-theorem-in-one-short-sentence">State a theorem in one short sentence</a> section asks. This rule covers results only: a definition’s title names the <a href="../chapters/defining-terms.html#def-term">term</a> it defines, and an example’s title names what the example does.</p>
-<div id="exm-result-title-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Turning result titles into sentences)</strong></span> These titles come from the <a href="https://morrison-lab.github.io/lds/">machine learning notes</a>.</p>
-<blockquote>
-<p>❌ Derivative of the logistic function <!-- check-term-links: allow: quoted title, not a use of the term --></p>
-<p>✅ The derivative of the logistic function is its value times one minus its value <!-- check-term-links: allow: quoted title, not a use of the term --></p>
-<p>❌ Bias-variance decomposition</p>
-<p>✅ Bias-variance decomposition: the expected squared error of a prediction at an input is its squared bias plus its variance plus the noise variance <!-- check-term-links: allow: quoted title, not a use of the term --></p>
-</blockquote>
-<p>Each ❌ title names what the result is about. Each ✅ title says what the result states, and the second keeps the customary name in front of the sentence.</p>
-</div>
-<p>A failing check, <a href="https://github.com/Morrison-Lab/gha/pull/2168"><code>check-result-titles</code></a>, flags a result title on a line that a pull request adds when the title holds no verb and no math relation. It tests for verbs with a word list, so it can flag a sentence whose verb is missing from that list; such a line takes <code>&lt;!-- check-result-titles: allow: &lt;reason&gt; --&gt;</code>, or the verb goes into the list.</p>
-</section>
-<section id="state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> State the title’s sentence again in the statement, in words and in symbols</h2>
-</section>
-<section class="slide level2">
-
-<p>The statement of a result says what its title says twice more: once in words, as a sentence close to the title’s, and once in full mathematical notation. The sentence in words lets a reader check that the statement is the result the title promises, and the formula is what a reader uses in a calculation or a proof. Put the sentence first, then the formula in a display. The sentence adds the hypotheses the title leaves out, in words and in math. It also names its symbols, so that the formula after it needs no further explanation.</p>
-<div id="exm-result-statement-two-forms" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (The logistic derivative in words and in symbols)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ <strong>The derivative of the logistic function is its value times one minus its value</strong> <!-- check-term-links: allow: quoted title, not a use of the term --></p>
-<p>For every <span class="math inline">\(\predvar\)</span>, <span class="math inline">\(\dexpitf{\predvar} = \expitf{\predvar}\paren{1 - \expitf{\predvar}}\)</span>.</p>
-<p>✅ <strong>The derivative of the logistic function is its value times one minus its value</strong> <!-- check-term-links: allow: quoted title, not a use of the term --></p>
-<p>At every input <span class="math inline">\(\predvar\)</span>, the derivative of the logistic function <span class="math inline">\(\expit\)</span> is the value of <span class="math inline">\(\expit\)</span> at <span class="math inline">\(\predvar\)</span> times one minus that value: <!-- check-term-links: allow: quoted statement, not a use of the term --></p>
-<p><span id="eqn-084ed9bd" class="equation-anchor-auto"><span class="math display">\[
-\dexpitf{\predvar} = \expitf{\predvar}\paren{1 - \expitf{\predvar}}.
-\]</span></span></p>
-</blockquote>
-<p>The ❌ statement gives only the formula, so the reader has to translate it back into the title’s words to see that the two agree. The ✅ statement says the title’s sentence again with its symbols named, then gives the same claim as a displayed formula.</p>
-</div>
-<p>The check <a href="https://github.com/Morrison-Lab/gha/pull/2168"><code>check-result-titles</code></a> also flags a result whose statement, the text of the div before its proof, has no display formula or no sentence in words. It cannot tell whether the sentence says what the title says, since that needs the meaning of both, not their words, so that part of the rule is applied in review.</p>
-<h3 data-number="14.1" id="name-every-hypothesis-in-words"><span class="header-section-number">14.1</span> Name every hypothesis in words</h3>
-</section>
-<section class="slide level2">
-
-<p>Name every hypothesis of a result in words, and write the condition in math beside the words. The same holds for every condition in a definition. Write “a nonnegative random variable <span class="math inline">\(X\)</span> (<span class="math inline">\(X \ge 0\)</span>)” and “a positive number <span class="math inline">\(a\)</span> (<span class="math inline">\(a &gt; 0\)</span>)”, not “a random variable <span class="math inline">\(X\)</span> with <span class="math inline">\(X \ge 0\)</span>” and “for every <span class="math inline">\(a &gt; 0\)</span>”. A reader who meets a result first asks when it applies. A condition written only as an inequality answers that question in symbols, which the reader has to translate before reading on. The word (“nonnegative”, “finite”, “nonzero”) also names a property that the reader can recognize in other results, and look up when it is new. The formula for a condition must follow its words, because it states the condition exactly and gives a proof or a later step the inequality it uses.</p>
-<div id="exm-hypotheses-in-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Markov’s inequality with its hypotheses in words)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Let <span class="math inline">\(X\)</span> be a random variable with <span class="math inline">\(X \ge 0\)</span> and <span class="math inline">\(\E{X} &lt; \infty\)</span>. Then for every <span class="math inline">\(a &gt; 0\)</span>:</p>
-<p><span id="eq-markov-hypotheses-symbols"><span class="math display">\[
-\Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{8}\]</span></span></p>
-<p>✅ Let <span class="math inline">\(X\)</span> be a nonnegative random variable (<span class="math inline">\(X \ge 0\)</span>) with a finite expected value (<span class="math inline">\(\E{X} &lt; \infty\)</span>), and let <span class="math inline">\(a\)</span> be a positive number (<span class="math inline">\(a &gt; 0\)</span>). Then the probability that <span class="math inline">\(X\)</span> is at least <span class="math inline">\(a\)</span> is at most <span class="math inline">\(\E{X}\)</span> divided by <span class="math inline">\(a\)</span>:</p>
-<p><span id="eq-markov-hypotheses-words"><span class="math display">\[
-\Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{9}\]</span></span></p>
-</blockquote>
-<p>The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.</p>
-</div>
-<p>The check <a href="https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-result-titles.qmd"><code>check-result-titles</code></a> flags a result statement that gives a hypothesis as an inline inequality right after a word such as “with”, “where”, “if”, “let”, or “for every”. It cannot tell whether a condition is named in words elsewhere in the sentence, and it does not read definitions, so those parts of the rule are applied in review.</p>
-<h3 data-number="14.2" id="state-every-hypothesis-that-the-result-needs"><span class="header-section-number">14.2</span> State every hypothesis that the result needs</h3>
-</section>
-<section class="slide level2">
-
-<p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say <a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">what it is needed for</a>. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</p>
-<div id="exm-state-every-hypothesis" class="theorem example">
-<p><span class="theorem-title"><strong>Example 25 (Adding convexity to the one-sided derivative test)</strong></span> &nbsp;</p>
-<!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
-<!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
-<blockquote>
-<p>❌ Let <span class="math inline">\(c\)</span> be a point where both <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-one-sided-derivative">one-sided derivative</a>s of <span class="math inline">\(f\)</span> exist. If the <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-left-hand-derivative">left-hand derivative</a> is nonpositive (<span class="math inline">\(f'_-(c) \le 0\)</span>) and the <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-right-hand-derivative">right-hand derivative</a> is nonnegative (<span class="math inline">\(f'_+(c) \ge 0\)</span>), then <span class="math inline">\(c\)</span> is a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer">global minimizer</a> of <span class="math inline">\(f\)</span>.</p>
-<p>✅ Let <span class="math inline">\(f\)</span> be a <a href="https://morrison-lab.github.io/mds/algebra-convexity.html#def-convex-function">convex function</a>, and let <span class="math inline">\(c\)</span> be a point where both one-sided derivatives of <span class="math inline">\(f\)</span> exist. If the left-hand derivative is nonpositive (<span class="math inline">\(f'_-(c) \le 0\)</span>) and the right-hand derivative is nonnegative (<span class="math inline">\(f'_+(c) \ge 0\)</span>), then <span class="math inline">\(c\)</span> is a global minimizer of <span class="math inline">\(f\)</span>.</p>
-</blockquote>
-<p>The cube function, <span class="math inline">\(f(x) = x^3\)</span>, meets every hypothesis of the ❌ statement at <span class="math inline">\(c = 0\)</span>, because both of its one-sided derivatives there are <span class="math inline">\(0\)</span>. Yet <span class="math inline">\(f(x) &lt; f(0)\)</span> for every negative <span class="math inline">\(x\)</span>, so <span class="math inline">\(0\)</span> is not even a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer">local minimizer</a>. The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. <a href="https://github.com/Morrison-Lab/mds/pull/950">mds#950</a> adds the ✅ version to the <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a>, with this counterexample in a remark after it. The symbols <span class="math inline">\(f\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(x\)</span> are generic, because no shared macro names an arbitrary function or point.</p>
-</div>
-<div id="exm-title-a-counterexample-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 26 (Titling a remark about graphs with loops)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares two titles, so there is no data, model, or result to plot -->
-<p>The <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths">theorem on tree paths</a> covers only graphs with no loops. <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops">A remark after it</a> gives the counterexample: a graph with one vertex and one loop.</p>
-<blockquote>
-<p>❌ The condition of no loops is needed</p>
-<p>✅ A graph with a loop can have unique paths without being a tree</p>
-</blockquote>
-<p>The ❌ title leaves the reader to ask what the condition is needed for. The ✅ title states what the counterexample shows, so it makes sense in a list of titles.</p>
-</div>
-<p>No check can tell that a statement is missing a hypothesis, or that a title leaves out what the hypothesis is for, so these stay writing rules that review enforces.</p>
-</section>
-<section id="rules-that-other-chapters-cover" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> Rules that other chapters cover</h2>
+<section id="rules-that-other-chapters-cover" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Rules that other chapters cover</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -921,26 +714,30 @@ Table&nbsp;1: Rules from the course that other chapters of this book cover
 <td><a href="../chapters/derivations.html#show-why-you-need-a-result-before-you-derive-it">Show why you need a result before you derive it</a></td>
 </tr>
 <tr class="even">
+<td>Use a direct proof where one will do, not a proof by contradiction</td>
+<td>The <a href="../chapters/theorems.html#choose-the-proof-that-fits-the-claim">Choose the proof that fits the claim</a> section</td>
+</tr>
+<tr class="odd">
 <td>Avoid strings of nouns used as adjectives</td>
 <td><a href="../chapters/inclusive-writing.html#rewrite-noun-strings-and-hidden-verbs">Rewrite noun strings and hidden verbs</a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Avoid unnecessary jargon</td>
 <td><a href="../chapters/word-choice.html#minimize-unnecessary-jargon">Minimize unnecessary jargon</a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Keep “this” and “also” out of consecutive sentences</td>
 <td><a href="../chapters/word-choice.html#keep-this-and-also-out-of-consecutive-sentences">Keep “this” and “also” out of consecutive sentences</a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Write sentences that can be read from left to right without ambiguity</td>
 <td><a href="../chapters/grammar.html#avoid-garden-path-sentences">Avoid garden-path sentences</a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Use “that” instead of “which” in a <a href="../chapters/grammar.html#def-restrictive-clause">restrictive clause</a></td>
 <td><a href="../chapters/grammar.html#relative-pronouns">Relative pronouns</a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Do not praise your own work</td>
 <td><a href="../chapters/avoid-cliches.html#tone">Tone</a></td>
 </tr>
@@ -1348,9 +1145,6 @@ Clement, John. 1982. <span>“Algebra Word Problem Solutions: Thought Processes 
 </div>
 <div id="ref-dobson4e" class="csl-entry" role="listitem">
 Dobson, Annette J., and Adrian G. Barnett. 2018. <em>An Introduction to Generalized Linear Models</em>. 4th ed. CRC Press. <a href="https://doi.org/10.1201/9781315182780">https://doi.org/10.1201/9781315182780</a>.
-</div>
-<div id="ref-halmos1970write" class="csl-entry" role="listitem">
-Halmos, Paul R. 1970. <span>“How to Write Mathematics.”</span> <em>L’Enseignement Math<span>é</span>matique</em> 16. <a href="https://doi.org/10.5169/seals-43857">https://doi.org/10.5169/seals-43857</a>.
 </div>
 <div id="ref-knuth1987mathematical" class="csl-entry" role="listitem">
 Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. <em>Mathematical Writing</em>. <a href="https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf">https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf</a>.

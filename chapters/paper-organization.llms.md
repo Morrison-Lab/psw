@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:58:07 (PST)
+Last modified: 2026-12-25 13:37:36 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -319,7 +319,7 @@ Use descriptive subsection headings to guide readers through your results. Headi
 
 Write each heading as a verb phrase that names what the section does, such as “Interpreting the coefficients”, or as a plain statement of the result, as in the best heading above. Prefer the verb to a noun made from it: “Interpreting the coefficients” rather than “Interpretation of the coefficients”. A heading is not a question and does not tease the answer. Do not begin a heading, or a phrase after its colon, with who, what, when, where, why, how or which. A heading is not only a prepositional phrase either, such as “From a data table to the design matrix” or “In code”. A prepositional phrase with nothing after it names a direction or a place, not what the section does. A heading may open with a prepositional phrase when a clause follows it, as a result’s title often does: “Without an intercept, the residuals need not add up to zero”.
 
-These rules hold for the title of an example, exercise, or remark div too. A definition’s title names the [term](../chapters/defining-terms.llms.md#def-term) it defines, and a result’s title is a sentence (see the [Title a result with the sentence it states](../chapters/mathematical-writing.llms.md#title-a-result-with-the-sentence-it-states) section).
+These rules hold for the title of an example, exercise, or remark div too. A definition’s title names the [term](../chapters/defining-terms.llms.md#def-term) it defines, and a result’s title is a sentence (see the [Title a result with the sentence it states](../chapters/theorems.llms.md#title-a-result-with-the-sentence-it-states) section).
 
 **Poor headings**:
 

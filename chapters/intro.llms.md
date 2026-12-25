@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:58:07 (PST)
+Last modified: 2026-12-25 13:37:36 (PST)
 
 > **NOTE:**
 >
@@ -72,6 +72,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
+  - [Writing theorems and proofs](../chapters/theorems.llms.md)
   - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
 - Words and sentences:
