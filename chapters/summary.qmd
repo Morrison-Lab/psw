@@ -498,12 +498,12 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
-- [Split a page](teaching.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
+- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
   and put separate topics on separate pages.
   Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](teaching.qmd#open-each-page-with-its-prerequisites),
+- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
   each linked to the div that states it.
-- Follow the [Structure slides for the reader](teaching.qmd#structure-slides-for-the-reader) section,
+- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
   and aim to fit each slide on one screen, even in a deck that can scroll.
   Do not force it: split, shrink, or trim a slide only where that improves it,
   and otherwise leave it long, with a reason.

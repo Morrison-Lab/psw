@@ -34,6 +34,7 @@ project:
     - "!chapters/exercises/"
     - "!chapters/note-units/"
     - "!chapters/teaching-illustrations/"
+    - "!chapters/teaching-layout/"
     - "!chapters/word-choice/"
     - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
@@ -106,6 +107,7 @@ website:
           - chapters/teaching.qmd
           - chapters/note-units.qmd
           - chapters/teaching-illustrations.qmd
+          - chapters/teaching-layout.qmd
           - chapters/exercises.qmd
           - chapters/teaching-code.qmd
           - chapters/assessment.qmd

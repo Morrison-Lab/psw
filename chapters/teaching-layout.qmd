@@ -1,0 +1,60 @@
+---
+title: "Laying out teaching materials"
+format:
+  html: default
+  revealjs:
+    output-file: teaching-layout-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: teaching-layout-handout.pdf
+  docx:
+    output-file: teaching-layout.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states writing rules, and its examples are lists of table rows, which no figure shows -->
+
+Lecture notes, slides, and note sheets each need their own layout.
+This chapter gives the rules for dividing notes among pages and headings,
+for building slides,
+and for arranging a note sheet.
+The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching materials.
+
+# Organizing a page
+
+These rules cover when to split a page,
+how to open it with a list of its prerequisites,
+how many headings to put under one parent heading,
+and when a short section belongs inside its neighbor.
+
+## Split a page before it grows too long
+
+{{< include teaching-layout/split-a-page.qmd >}}
+
+## Keep sibling headings to about five
+
+{{< include teaching-layout/sibling-headings.qmd >}}
+
+## Fold a one-paragraph section into its neighbor
+
+{{< include teaching-layout/one-paragraph-section.qmd >}}
+
+# Structure slides for the reader
+
+{{< include teaching-layout/slides.qmd >}}
+
+# Arranging a note sheet
+
+These rules cover what one row of a note sheet or another reference table holds,
+the order of a note sheet's sections and rows,
+when to name an object and use its symbol,
+and the space around the tables.
+
+## Give each concept in a note sheet its own row
+
+{{< include teaching-layout/rows-of-a-sheet.qmd >}}
+
+## Order a note sheet from complex sections to atomic rows
+
+{{< include teaching-layout/order-of-a-sheet.qmd >}}
