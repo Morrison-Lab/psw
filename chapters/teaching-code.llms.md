@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:54:30 (PST)
+Last modified: 2026-12-24 23:24:59 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Many lecture notes, slides, and labs show code that students read, run, and change. This chapter gives the rules for that code and for the labs that use it. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions, in labs as in the notes. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), and remarks. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives the other rules for teaching materials.
+Many lecture notes, slides, and labs show code that students read, run, and change. This chapter gives the rules for that code and for the labs that use it. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions, in labs as in the notes. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), and remarks. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Laying out teaching materials](../chapters/teaching-layout.llms.md) chapter gives the rules for pages, headings, slides, and note sheets. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives the other rules for teaching materials.
 
 # 1 Writing labs
 

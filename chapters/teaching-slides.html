@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:54:30 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 23:24:59 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -412,7 +412,7 @@
 <li><strong>Test the reader’s understanding.</strong> Teaching materials include exercises and solutions. A paper does not.</li>
 <li><strong>Use the same notation throughout, and state its alternatives.</strong> A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.</li>
 </ul>
-<p>The rest of this chapter gives the rules for teaching materials. The <a href="../chapters/note-units.html">Dividing notes into units</a> chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The <a href="../chapters/teaching-illustrations.html">Illustrating teaching materials</a> chapter gives the rules for data, examples, and figures. The <a href="../chapters/exercises.html">Writing exercises</a> chapter gives the rules for exercises and their solutions. The <a href="../chapters/teaching-code.html">Writing code for teaching</a> chapter gives the rules for labs and for the code that readers see. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
+<p>The rest of this chapter gives the rules for teaching materials. The <a href="../chapters/note-units.html">Dividing notes into units</a> chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The <a href="../chapters/teaching-illustrations.html">Illustrating teaching materials</a> chapter gives the rules for data, examples, and figures. The <a href="../chapters/teaching-layout.html">Laying out teaching materials</a> chapter gives the rules for pages, headings, slides, and note sheets. The <a href="../chapters/exercises.html">Writing exercises</a> chapter gives the rules for exercises and their solutions. The <a href="../chapters/teaching-code.html">Writing code for teaching</a> chapter gives the rules for labs and for the code that readers see. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
 </section>
 <section id="build-the-lecture-from-exercises-and-solutions" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Build the lecture from exercises and solutions</h2>
@@ -650,130 +650,8 @@
 <p>✅ Consider a binary logistic regression classifier in two dimensions with parameter vector <span class="math inline">\([-2, 1, 0.5]'\)</span>.</p>
 </blockquote>
 </section>
-<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> Split a page before it grows too long</h2>
-</section>
-<section class="slide level2">
-
-<p>A page should load and finish rendering its math in under 5 seconds, and its scroll bar should not shrink to its smallest length (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish. A page tall enough to shrink the scroll bar to its minimum leaves the reader no way to see where they are in it.</p>
-<ul>
-<li>Split a page that fails either test into several pages, one coherent topic each. The <a href="https://morrison-lab.github.io/mds/">math prerequisites</a> page on measures, for example, became six pages for this reason.</li>
-<li>Split along the headings that already divide the page, and give each new page its own title and a short introduction.</li>
-<li>Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The <code>check-stub-sections</code> check in <a href="https://morrison-lab.github.io/gha/reference/check-stub-sections.html"><code>gha</code></a> flags a stub section a pull request adds or edits.</li>
-<li>Link between the new pages where one page uses a concept that another page defines.</li>
-<li>Do not delete anything to shorten a page: move it to the page where it belongs.</li>
-</ul>
-<p>The <code>check-page-length</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1377">gha#1377</a>) warns when a pull request adds to a page that, with its includes expanded, has more than 600 math expressions or 5000 source lines. Those limits are proxies, since the check does not run a browser. It warns only on pages a pull request touches, so split a long page when you next edit it, and do not sweep the others.</p>
-<p>Put separate topics on separate pages too, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.</p>
-<ul>
-<li>Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.</li>
-<li>Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.</li>
-<li>When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.</li>
-</ul>
-<p><span id="open-each-page-with-its-prerequisites"></span> Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">results</a> on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.</p>
-<ul>
-<li>List the direct prerequisites, each linked to the div that states it, and group them by the page that holds them, in the order of the site’s sidebar.</li>
-<li>Fold the list in a collapsed callout, so a reader who knows the material can pass over it.</li>
-<li>Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.</li>
-</ul>
-</section>
-<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Keep sibling headings to about five</h2>
-</section>
-<section class="slide level2">
-
-<p>Aim for at most about five sibling headings under one parent heading, and split or group the headings when there are more than seven (Ezra, 2026-11-02). Sibling headings are headings of the same level under the same parent. The top-level headings of a page or book chapter count as siblings under the page.</p>
-<p>A reader who scans a list of headings holds the whole list in mind while choosing among them. Miller’s <a href="https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two">“magical number seven, plus or minus two”</a> is the classic estimate of how many items a person can hold at once. Cowan’s <a href="https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496">reconsideration</a> puts the capacity nearer four chunks. Those estimates concern memory, and a reader can look at a table of contents again, so the limit is a guideline and not a hard rule. Aim for five so that the guideline still holds when a few headings are added later.</p>
-<ul>
-<li>Group related sibling headings under a new parent heading that names what they share.</li>
-<li>Split a page with too many top-level headings into several pages, as in <a href="#/split-a-page-before-it-grows-too-long">Split a page before it grows too long</a>.</li>
-<li>Leave a list of parallel parts, such as one heading per lab or per week, alone when the parts have no natural grouping, and say in the introduction how many there are.</li>
-<li>Do not delete a heading to meet the guideline: move its content under the heading it belongs to.</li>
-</ul>
-<p>The <code>check-heading-siblings</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1390">gha#1390</a>) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.</p>
-</section>
-<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Fold a one-paragraph section into its neighbor</h2>
-</section>
-<section class="slide level2">
-
-<p>Give a heading to a point that can stand alone, and fold a section of a single short paragraph into the section it qualifies or follows (Ezra, 2026-11-02). A heading that opens a one-paragraph section adds an entry to the list of headings and gives the reader nothing to find there. This is a guideline, not a minimum length: a definition, a distinct step or a named result can be short.</p>
-<ul>
-<li>Merge a caveat into the section it qualifies. If it qualifies a whole list, put it in the closing section on how to use the list.</li>
-<li>Use a callout for an aside to one nearby claim.</li>
-<li>Use a footnote for a minor qualification.</li>
-<li>If a point is one of several parallel points, make it an item in the parent’s list.</li>
-<li>Do not delete the content: move it to the section it belongs to.</li>
-</ul>
-</section>
-<section id="structure-slides-for-the-reader" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Structure slides for the reader</h2>
-</section>
-<section class="slide level2">
-
-<ul>
-<li>Check the rendered slides, not only the web page. Slides need the same boxes and colors on theorem-type and callout divs that the web page has, so a reader can see where a definition ends and the commentary begins.</li>
-<li>Put a list of three or more phrases in a bullet list, as <a href="../chapters/conciseness.html#put-lists-in-bullet-points">Put lists in bullet points</a> describes.</li>
-<li>Show every proof on the slides. Do not wrap a proof in <code>{.content-hidden when-format="revealjs"}</code>. Remove an existing wrapper from a proof when you edit the file for another reason, and do not sweep the others (Ezra, 2026-10-29).</li>
-<li>Put each named example in an <code>#exm-</code> div.</li>
-<li>Put on a slide only what you want the audience to look at. Put an example in an <code>#exm-</code> div and short commentary in a <code>#rem-</code> div, because a <code>::: notes</code> div is plain text without a box on the web page.</li>
-<li>Put a long paragraph of commentary in a remark that is also speaker notes: <code>::: {#rem-name .remark .notes}</code>. Reveal.js shows it only in speaker view, so the audience does not have to read it, and the web page shows it as a boxed remark. Readers who did not attend the lecture use the web page, so nothing is lost, and nothing is said twice. Give a long paragraph a separate short <code>#rem-</code> div only when the slide needs a takeaway to look at.</li>
-<li>Add structure only where content has a shape. Do not put a heading over a single item, or over the same topic as the heading just before it.</li>
-<li>Aim to fit each slide on one screen, even when the deck sets <code>scrollable: true</code> (Ezra, 2026-12-15), but do not force it (Ezra, 2026-12-19). <!-- removed-content-ok: the old "scrolling is a fallback" sentence and the fixed slide-break writer step were withdrawn by Ezra on 2026-12-19 at 13:01 PST --> The audience sees one screen at a time, and a slide that scrolls hides its lower half while the speaker talks about the upper half. Change a long slide only where the change makes the slide better in its own right: a slide break at a natural seam between two blocks, a figure that reads as well at a smaller size, or a long paragraph that belongs in a speaker-notes remark. None of these comes first. Do not shrink a figure, cut prose, or add several slide breaks only to make a slide fit. A slide that scrolls is better than a slide whose content got worse.
-<ul>
-<li><strong>Writer:</strong> after adding content to a page, look at each of its slides in the rendered deck. Where one runs past the bottom of the screen, make a change of the kind above if one suits the content. Otherwise leave the slide long and say why in the pull request’s description.</li>
-<li><strong>Reviewer:</strong> flag a slide that scrolls in the rendered deck of a page the pull request changed only when you can name a change of the kind above that keeps its content whole. Accept a long slide whose pull request’s description says why it stays long. As of 2026-12-16, gha’s <code>check-slide-overflow</code> check, proposed in <a href="https://github.com/Morrison-Lab/gha/pull/2478">gha#2478</a>, is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.</li>
-</ul></li>
-<li>Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.</li>
-</ul>
-</section>
-<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Give each concept in a note sheet its own row</h2>
-</section>
-<section class="slide level2">
-
-<p>A note sheet is a reference table of formulas with brief labels and no prose. This is one case of <a href="../chapters/note-units.html#build-every-unit-from-smaller-atomic-units">building every unit from smaller atomic units</a>. Give each concept its own row. A row holds one formula and one short label.</p>
-<ul>
-<li>Never put two definitions in one row.</li>
-<li>Never merge rows to save space. Find the room another way, such as a smaller table font or a second table beside the first.</li>
-<li>Never put notation or assumptions inside a label. Give each assumption its own row, and state the notation once in its own row.</li>
-<li>Write each formula in its most compact form, built from pieces that have their own rows (see <a href="../chapters/notation.html#making-expressions-concise">Making expressions concise</a>).</li>
-</ul>
-<p>The same rule applies to every other reference table, such as a table of notation.</p>
-<div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Splitting a merged row)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
-<p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
-</blockquote>
-<p>The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.</p>
-</div>
-</section>
-<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Order a note sheet from complex sections to atomic rows</h2>
-</section>
-<section class="slide level2">
-
-<p>A note sheet’s sections and its rows run in opposite directions (Ezra, 2026-11-12):</p>
-<ul>
-<li><strong>Sections:</strong> put the most complex material first and the most atomic last. Follow, roughly, the order of the notes sites and of the chapters within each, read in reverse: course topics before statistics, then probability, then mathematics. A short table of constants, such as values of logarithms, goes last.</li>
-<li><strong>Rows within a table:</strong> put the most atomic row first, so each row uses only notation that a row above it defines.</li>
-<li><strong>Symbols:</strong> name a compound object once from its parts, then write its short symbol in every later row. For example, define the design matrix from the design function once, and write the design matrix alone in the predictions and the normal equations.</li>
-<li><strong>Layout:</strong> leave no blank space inside the sheet. Do not force a page break; let the sections flow, and keep only a guard that stops a section label from sitting alone at the foot of a page. Leftover space then falls at the end of the sheet.</li>
-<li><strong>Labels:</strong> put each table’s label closer to its own table than to the table above it.</li>
-</ul>
-<p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
-<div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
-<p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
-</blockquote>
-<p>The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.</p>
-</div>
-</section>
-<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> Talk about the ideas, not the notes</h2>
+<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Talk about the ideas, not the notes</h2>
 </section>
 <section class="slide level2">
 
@@ -809,8 +687,8 @@
 <li>where to get a copy of the data.</li>
 </ul>
 </section>
-<section id="refute-common-misconceptions" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> Refute common misconceptions</h2>
+<section id="refute-common-misconceptions" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Refute common misconceptions</h2>
 </section>
 <section class="slide level2">
 
@@ -822,7 +700,7 @@
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -830,8 +708,8 @@
 <p>The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.</p>
 </div>
 </section>
-<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> Write grading rubrics as checklists</h2>
+<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="8">
+<h2><span class="header-section-number">8</span> Write grading rubrics as checklists</h2>
 </section>
 <section class="slide level2">
 
@@ -846,7 +724,7 @@
 <li><span id="turn-a-rubric-into-a-peer-review-checklist"></span>Turn the rubric of a report or project into a checklist for peer review <span class="citation" data-cites="timbers2026ten">(<a href="#/references" role="doc-biblioref" onclick="">Timbers and Çetinkaya-Rundel 2026</a>, rule 8)</span>. Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
@@ -862,8 +740,8 @@
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>
 </section>
-<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> Credit other courses without summarizing them</h2>
+<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="9">
+<h2><span class="header-section-number">9</span> Credit other courses without summarizing them</h2>
 </section>
 <section class="slide level2">
 
@@ -874,8 +752,8 @@
 <li>Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.</li>
 </ul>
 </section>
-<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="16">
-<h2><span class="header-section-number">16</span> Rules that apply to all writing</h2>
+<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="10">
+<h2><span class="header-section-number">10</span> Rules that apply to all writing</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
