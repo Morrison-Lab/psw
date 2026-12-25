@@ -33,8 +33,9 @@ A copied sentence without quotation marks looks like your own sentence a month l
 which is one way that [copied wording](citations-evidence.qmd#trace-every-passage) gets into a draft.
 
 After you read, close the source.
-Then write from memory, as practice testing asks,
-and not as a summary with the source in view:
+Writing from memory is a form of practice testing,
+while a summary written with the source in view is not.
+Write down:
 
 - what the source claims;
 - what evidence it gives;
