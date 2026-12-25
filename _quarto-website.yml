@@ -28,6 +28,7 @@ project:
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
+    - "!chapters/slides-posters-figures/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/word-choice/"
