@@ -261,7 +261,8 @@ Follow its link for the reasons and the exceptions.
   with the uncertainty and with what the data cannot settle.
   Give each question its own section,
   and put code, diagnostic plots, and full tables in an appendix.
-  List there each analysis of the outcome that you tried and dropped.
+  List there each analysis that you tried and dropped,
+  and say in the main text how many there were.
 - [Keep a road map in step with the document](paper-organization.qmd#keep-a-road-map-in-step-with-the-document):
   a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
