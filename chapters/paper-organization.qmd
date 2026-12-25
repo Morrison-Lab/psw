@@ -630,13 +630,22 @@ so the example reads as an application of the result.
 
 :::
 
-## Make each paragraph follow from the one before
+## Order paragraphs for the reader
+
+The start of each paragraph should show the reader what the paragraph is about
+and why it comes next.
+
+### Make each paragraph follow from the one before
 
 {{< include paper-organization/narrative-flow.qmd >}}
 
-## Begin a paragraph with its topic sentence
+### Begin a paragraph with its topic sentence
 
 {{< include paper-organization/topic-sentence.qmd >}}
+
+## Check that the document does not contradict itself {#check-for-contradictions}
+
+{{< include paper-organization/check-for-contradictions.qmd >}}
 
 ## Links to videos and other media
 

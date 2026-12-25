@@ -355,6 +355,11 @@ Follow its link for the reasons and the exceptions.
 - [Give each paragraph one topic, and state it in the first sentence](paper-organization.qmd#begin-a-paragraph-with-its-topic-sentence).
   Start that sentence from an idea that the reader already has.
   To check a draft, read only the first sentence of each paragraph.
+- [Compare the document's statements with each other](paper-organization.qmd#check-for-contradictions):
+  numbers with each other,
+  general statements with the numbers that they cover,
+  confident statements with the stated limitations,
+  and each new passage with the old text on the same subject.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - When you summarize data with a mean,
   [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
