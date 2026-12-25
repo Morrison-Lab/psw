@@ -272,10 +272,11 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 20:46:25 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:35:03 (PST)</p>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
 <p>This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.</p>
 <p>The target journal’s <em>Instructions for Authors</em> override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the <a href="https://www.icmje.org/recommendations/">ICMJE Recommendations</a> and the <em>AMA Manual of Style</em>, which most clinical and health-services journals use.</p>
 </section>
@@ -370,7 +371,7 @@
 <ul>
 <li>the estimand;</li>
 <li>the model, its assumptions, and how they were checked;</li>
-<li>handling of missing data;</li>
+<li><a href="#/missing-data">how you handled missing data</a>;</li>
 <li>clustering or other correlation;</li>
 <li>multiple comparisons;</li>
 <li>sensitivity analyses; and</li>
@@ -389,8 +390,38 @@
 <li>Report the numbers and save interpretation for the Discussion.</li>
 <li>Give the key estimates in the text and point to the table for the rest. Do not restate every cell.</li>
 <li>Cite every table and figure in the text, in numerical order, at its first relevant mention.</li>
+<li>Report the <a href="#/missing-data">missing data</a>, and whether they change the answer.</li>
 </ul>
-<h3 data-number="4.4" id="discussion"><span class="header-section-number">4.4</span> Discussion</h3>
+<h3 data-number="4.4" id="missing-data"><span class="header-section-number">4.4</span> Missing data</h3>
+</section>
+<section class="slide level2">
+
+<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
+<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
+<ul>
+<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
+<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
+</ul>
+<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
+<ul>
+<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
+<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
+<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
+<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.</li>
+</ul>
+<div id="exm-missing-data" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
+<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.</p>
+</blockquote>
+<p>A reader of the ❌ version may assume that every day counted.</p>
+</div>
+<h3 data-number="4.5" id="discussion"><span class="header-section-number">4.5</span> Discussion</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -409,7 +440,7 @@
 </ul></li>
 <li>implications for practice, policy, or research.</li>
 </ol>
-<h3 data-number="4.5" id="conclusions"><span class="header-section-number">4.5</span> Conclusions</h3>
+<h3 data-number="4.6" id="conclusions"><span class="header-section-number">4.6</span> Conclusions</h3>
 </section>
 <section class="slide level2">
 
@@ -612,7 +643,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <p>You need not cite every package that the code loads. List the rest, with versions, in the supplement or in a lock file that you share with the code, such as the <code>renv.lock</code> file that the R package <a href="https://rstudio.github.io/renv/">renv</a> writes.</p>
 <p>The authors of a package may ask you to cite a paper or a book about it. That reference alone may not say which version you used: <code>citation("MASS")</code> prints a book from 2002. <span class="citation" data-cites="smith2016software">Smith et al. (<a href="#/references" role="doc-biblioref" onclick="">2016</a>)</span> advise citing the software itself as well as the paper that its authors ask for. If the journal limits the number of references, cite what the authors ask for, and give the version in the Methods.</p>
 <div id="exm-software-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Citing the software behind an estimate)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 2 (Citing the software behind an estimate)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the wording of two sentences from a Methods section -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 <!-- The versions and references are the output of packageVersion("nlme"), R.version.string, citation("nlme"), and citation(). -->
@@ -639,7 +670,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <p>A web page can link the name of the dataset instead, as the <a href="../chapters/citations-evidence.html#link-the-words">Link the words, not a trailing citation</a> section says. A manuscript needs the entry in the reference list, because a printed page has no links.</p>
 <p>A copy of a dataset often comes with a package or a website. Name the copy that you used, and also cite the work that first published the data.</p>
 <div id="exm-data-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Citing data that come with a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Citing data that come with a package)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the wording of two sentences from a Methods section -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 <blockquote>
@@ -1119,6 +1150,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
 <div id="ref-force112014data" class="csl-entry" role="listitem">
 Data Citation Synthesis Group. 2014. <em>Joint Declaration of Data Citation Principles</em>. Edited by M. Martone. FORCE11. <a href="https://doi.org/10.25490/a97f-egyk">https://doi.org/10.25490/a97f-egyk</a>.
 </div>
@@ -1128,8 +1162,14 @@ Du, Caifan, Johanna Cohoon, Patrice Lopez, and James Howison. 2022. <span>“Und
 <div id="ref-gorman2014penguins" class="csl-entry" role="listitem">
 Gorman, Kristen B., Tony D. Williams, and William R. Fraser. 2014. <span>“Ecological Sexual Dimorphism and Environmental Variability Within a Community of <span>Antarctic</span> Penguins (Genus <span>Pygoscelis</span>).”</span> <em>PLoS ONE</em> 9 (3): e90081. <a href="https://doi.org/10.1371/journal.pone.0090081">https://doi.org/10.1371/journal.pone.0090081</a>.
 </div>
+<div id="ref-rezvan2015rise" class="csl-entry" role="listitem">
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. <span>“The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.”</span> <em>BMC Medical Research Methodology</em> 15: 30. <a href="https://doi.org/10.1186/s12874-015-0022-1">https://doi.org/10.1186/s12874-015-0022-1</a>.
+</div>
 <div id="ref-horst2020palmerpenguins" class="csl-entry" role="listitem">
 Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. <em><span class="nocase">palmerpenguins</span>: <span>Palmer</span> <span>Archipelago</span> (<span>Antarctica</span>) Penguin Data</em>. <a href="https://doi.org/10.5281/zenodo.3960218">https://doi.org/10.5281/zenodo.3960218</a>.
+</div>
+<div id="ref-lee2021framework" class="csl-entry" role="listitem">
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. <span>“Framework for the Treatment and Reporting of Missing Data in Observational Studies: The <span class="nocase">Treatment And Reporting of Missing data in Observational Studies</span> Framework.”</span> <em>Journal of Clinical Epidemiology</em> 134: 79–88. <a href="https://doi.org/10.1016/j.jclinepi.2021.01.008">https://doi.org/10.1016/j.jclinepi.2021.01.008</a>.
 </div>
 <div id="ref-pinheiro2000mixed" class="csl-entry" role="listitem">
 Pinheiro, José C., and Douglas M. Bates. 2000. <em>Mixed-Effects Models in <span>S</span> and <span>S-PLUS</span></em>. Springer. <a href="https://doi.org/10.1007/b98882">https://doi.org/10.1007/b98882</a>.
@@ -1145,6 +1185,9 @@ Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman.
 </div>
 <div id="ref-smith2016software" class="csl-entry" role="listitem">
 Smith, Arfon M., Daniel S. Katz, Kyle E. Niemeyer, and FORCE11 Software Citation Working Group. 2016. <span>“Software Citation Principles.”</span> <em>PeerJ Computer Science</em> 2: e86. <a href="https://doi.org/10.7717/peerj-cs.86">https://doi.org/10.7717/peerj-cs.86</a>.
+</div>
+<div id="ref-sterne2009multiple" class="csl-entry" role="listitem">
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ</em> 338: b2393. <a href="https://doi.org/10.1136/bmj.b2393">https://doi.org/10.1136/bmj.b2393</a>.
 </div>
 </div>
 </section>
