@@ -33,7 +33,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -261,7 +280,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 20:52:58 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 21:08:57 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -333,7 +352,7 @@
 <div id="def-entailment" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Entailment)</strong></span> &nbsp;</p>
 <!-- def-prose-ok: a relation between sentences, stated in words -->
-<p>An <strong>entailment</strong> of a sentence is a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> that must be true if the sentence is true, and need not be true if the sentence is false.</p>
+<p>An <strong>entailment</strong> of a sentence is a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> that must be true if the sentence is true, and need not be true if the sentence is false <span class="citation" data-cites="wiktionary_entailment">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>)</span>.</p>
 </div>
 <div id="exm-entailment" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (A test error that entails a bound)</strong></span> &nbsp;</p>
@@ -343,7 +362,7 @@
 <div id="def-presupposition" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Presupposition)</strong></span> &nbsp;</p>
 <!-- def-prose-ok: a relation between sentences, stated in words -->
-<p>A <strong>presupposition</strong> of a sentence is a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> that must be true whether the sentence is true or false.</p>
+<p>A <strong>presupposition</strong> of a sentence is a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> that must be true whether the sentence is true or false <span class="citation" data-cites="wiktionary_presupposition">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026b</a>)</span>.</p>
 </div>
 <div id="exm-presupposition" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (A test error that presupposes a test set)</strong></span> &nbsp;</p>
@@ -382,7 +401,7 @@
 <p>In a mathematical statement, “the” also claims that exactly one such object exists, as a <a href="https://en.wikipedia.org/wiki/Definite_description">definite description</a> does in logic. Write “a minimizer of the loss function <span class="math inline">\(\loss\)</span>” until the text has shown that <span class="math inline">\(\loss\)</span> has exactly one minimizer, and “the minimizer of <span class="math inline">\(\loss\)</span>” only after the proof of uniqueness. A loss function with two minimizers has no “the minimizer”, so a sentence about “the minimizer” claims a fact that is false for that loss.</p>
 <h3 data-number="2.4" id="use-a-deductive-connective-only-before-an-entailment"><span class="header-section-number">2.4</span> Use a deductive connective only before an entailment</h3>
 </section>
-<section class="slide level2">
+<section class="slide level2 smaller scrollable" id="references">
 
 <p>Write “so”, “thus”, “therefore”, “hence”, or “it follows that” before a claim only when the claim is an <a href="#/def-entailment">entailment</a> of the claims before it. A deductive connective tells the reader that the new claim must be true whenever the earlier claims are. When the new claim adds a choice, a convention, or a further assumption, state it as a claim of its own, joined by “and”, “with”, or a new sentence.</p>
 <div id="exm-deductive-connective" class="theorem example">
@@ -788,6 +807,14 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 })();
 </script>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-wiktionary_entailment" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026a. <em>Entailment — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/entailment">https://en.wiktionary.org/wiki/entailment</a>.
+</div>
+<div id="ref-wiktionary_presupposition" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026b. <em>Presupposition — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/presupposition">https://en.wiktionary.org/wiki/presupposition</a>.
+</div>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:52:58 (PST)
+Last modified: 2026-12-24 21:08:57 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-A [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. This chapter gives the rules for setting up a derivation and for writing its steps. The [Mathematical notation](../chapters/notation.llms.md) chapter gives the rules for the symbols in a derivation, and the [Presenting a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
+A [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. So state the assumptions and name the quantities first, and then do one operation in each step. The [Mathematical notation](../chapters/notation.llms.md) chapter gives the rules for the symbols in a derivation, and the [Presenting a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
 
 # 1 Setting up a derivation
 

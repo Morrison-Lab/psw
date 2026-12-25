@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:52:58 (PST)
+Last modified: 2026-12-24 21:08:57 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ A sentence can carry a fact as an [entailment](#def-entailment) or as a [presupp
 >
 > **Definition 1 (Entailment)**  
 >
-> An **entailment** of a sentence is a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) that must be true if the sentence is true, and need not be true if the sentence is false.
+> An **entailment** of a sentence is a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) that must be true if the sentence is true, and need not be true if the sentence is false ([Wiktionary contributors 2026a](#ref-wiktionary_entailment)).
 
 > **NOTE:**
 >
@@ -66,7 +66,7 @@ A sentence can carry a fact as an [entailment](#def-entailment) or as a [presupp
 >
 > **Definition 2 (Presupposition)**  
 >
-> A **presupposition** of a sentence is a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) that must be true whether the sentence is true or false.
+> A **presupposition** of a sentence is a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) that must be true whether the sentence is true or false ([Wiktionary contributors 2026b](#ref-wiktionary_presupposition)).
 
 > **NOTE:**
 >
@@ -121,3 +121,9 @@ Write “so”, “thus”, “therefore”, “hence”, or “it follows that�
 > A binary variable has two classes, but being binary does not fix the numbers that name them: a coding of $-1$ and $1$, or of “no” and “yes”, fits a binary variable too. The 0/1 coding is a choice and not an [entailment](#def-entailment) of “binary”. The ✅ version states the coding as a second assumption, joined by “with”.
 
 Back to top
+
+## References
+
+Wiktionary contributors. 2026a. *Entailment — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/entailment>.
+
+Wiktionary contributors. 2026b. *Presupposition — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/presupposition>.
