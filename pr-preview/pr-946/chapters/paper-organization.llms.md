@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:21:47 (PST)
+Last modified: 2026-12-24 23:16:30 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -487,7 +487,7 @@ Give each paragraph one topic, and begin it with a *topic sentence* that states 
 >
 > > ❌ We estimated each chick’s daily weight gain by fitting a line to its weights with [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares). We then averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4. Chicks on diet 3 gained weight fastest.
 > >
-> > ✅ Of the four diets, we estimated the fastest weight gain on diet 3. We estimated each chick’s daily weight gain by fitting a line to its weights with least squares, and averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
+> > ✅ Of the four diets, diet 3 had the fastest estimated weight gain. We estimated each chick’s daily weight gain by fitting a line to its weights with least squares, and averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
 >
 > The ❌ version makes the reader hold four numbers before learning what they show. Both versions leave out the intervals of the four averages to keep the example short, and a paper needs them.
 
