@@ -3,7 +3,8 @@ In a survey of 881 Dutch speakers,
 90% of the readings of the Dutch word for "probable" fell between 41% and 86%,
 and statisticians varied about as much as everyone else [@willems2020variability].
 
-- State the number, and keep the word only beside the number.
+- State the number,
+  and keep the word only beside the number.
   A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC).
   Readers took them to mean probabilities closer to 50% than the authors intended,
   and printing a range of numbers beside each word narrowed the gap <!-- check-term-links: allow: a span of numbers, not the range of a function -->
@@ -19,7 +20,8 @@ and statisticians varied about as much as everyone else [@willems2020variability
   and print the range each time you use the word. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
   In the IPCC's scale, "likely" means 66% to 100% [@mastrandrea2010guidance],
   so write "likely (66% to 100%)".
-- Do not write that a hypothesis is "unlikely" because its [p-value](@sds:def-p-value) is small.
+- Do not write that a hypothesis is "unlikely"
+  because its [p-value](@sds:def-p-value) is small.
   A p-value [is not the probability that the hypothesis is true](@sds:rem-p-value-not-posterior).
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
@@ -36,7 +38,7 @@ count who survived when the ship sank.
 >
 > ✅ Of the 706 third-class passengers, 178 (25.2%) survived.
 
-In the Dutch survey, the average reading of the word for "unlikely" was 16%,
+In the survey of Dutch speakers, the average reading of the word for "unlikely" was 16%,
 so a reader of the ❌ version may guess too low.
 
 :::
