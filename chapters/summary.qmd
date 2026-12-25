@@ -555,4 +555,10 @@ Follow its link for the reasons and the exceptions.
 
 - [Write the question down first](writing-to-think.qmd#write-the-question-down-first).
 - [Send a written question that gives the reader the context to answer it](writing-to-think.qmd#send-a-written-question).
+- [Write notes while you read a source](writing-to-think.qmd#write-while-you-read):
+  decide what role each passage plays before you mark it,
+  then close the source and write what it says from memory.
+  When you copy a passage into your notes,
+  put quotation marks around it,
+  and record the citation and the page number.
 - [Draft the plan before you run the analysis](writing-to-think.qmd#keep-writing-as-the-work-grows).
