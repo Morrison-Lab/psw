@@ -93,5 +93,6 @@ The ✅ version claims only that fact.
 
 :::
 
-A related rule limits a claim by its source instead of by its use:
-[claim no more than the cited source shows](#what-makes-a-citation-relevant).
+Later on this page,
+the [What makes a citation relevant](#what-makes-a-citation-relevant) section limits a claim by its source instead of by its use:
+claim no more than the cited source shows.
