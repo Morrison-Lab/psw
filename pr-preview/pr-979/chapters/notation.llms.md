@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:39:11 (PST)
+Last modified: 2026-12-25 09:49:03 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 Notation is part of your prose, and readers parse it the same way they parse a sentence. This chapter collects notational habits that make quantitative writing easier to read. The [Writing derivations](../chapters/derivations.llms.md) chapter gives the rules for stating assumptions, for introducing objects with “let” and “denote”, and for writing the steps of a derivation.
 
@@ -217,9 +217,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 9**  
->
-> ### 2.2.1 Typing a procedure’s inputs and output
+> **Example 9 (Typing a procedure)**  
 >
 > > ❌ A fitting procedure is a rule that takes data and produces a prediction.
 > >
@@ -558,7 +556,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 
 ## 4.2 Making expressions concise
 
-Make each expression as concise as possible. The less clutter an expression has, the easier it is to read. This is one case of [building every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units).
+Make each expression as concise as possible. The less clutter an expression has, the easier it is to read. This is one case of [building every unit from smaller atomic units](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units).
 
 Before you finish a definition, theorem or proof, scan it for a sub-expression that is written out in full more than once, or that is a conceptually coherent chunk even if it appears only once, such as the prediction error (the [fitted value](#def-fitted-value) minus the outcome) or the loss of a prediction on one observation. Give the chunk a name and a macro, and write the macro everywhere the chunk appears.
 
@@ -660,7 +658,7 @@ When no rule covers a case, ask the same question: which symbol, name and form b
 
 ## 4.6 Writing parameters with Greek letters
 
-Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
 
 > **NOTE:**
 >
@@ -670,7 +668,7 @@ Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.htm
 > >
 > > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 >
-> The [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the lads definition does.
+> The [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the lads definition does.
 
 A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, such as the matrix of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map). Write it with a capital Greek letter, even one that looks like a Latin letter: the matrix of an affine map is a capital Alpha (`\mapmat`), which prints as a bold upright A. For example, a linear map sends $\vx$ to $\mapmat \vx$, where $\mapmat$ prints the same as $\matr{A}$.
 
