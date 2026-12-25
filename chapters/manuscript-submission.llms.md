@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:55:33 (PST)
+Last modified: 2026-12-25 00:07:40 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -519,6 +519,8 @@ A document that renders without errors is not ready to submit. The first item is
 14. The word, table, figure, and reference counts are within the journal’s limits.
 15. The prose has been checked for [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), and the claims and numbers have been fact-checked.
 16. The cover letter is drafted. It states the question, the main finding, why this journal, that the work is not under consideration elsewhere, and any suggested or excluded reviewers.
+
+The [Answering reviewers](../chapters/answering-reviewers.llms.md) chapter covers the response that you write when the reviews arrive.
 
 Back to top
 

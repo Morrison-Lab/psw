@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:55:33 (PST)
+Last modified: 2026-12-25 00:07:40 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -25,7 +25,38 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - **Finish on time**: If you speak last and the speakers before you ran over, shorten your talk ([Leek 2016](#ref-leek2016talks), Finishing on time).
 - **Post the slides online**: Listeners will not write down the links in your slides ([Leek 2016](#ref-leek2016talks), Where you should put your talk), so put the slides at one short address that listeners can remember, and show that address on the last slide.
 
-# 2 Presentation and poster resources
+# 2 Guidelines for posters
+
+A visitor decides from a few steps away whether to stop at a poster, and often reads it while you stand beside it. Write it for that visitor:
+
+- **Decide what you want from the visitor**: You may want a discussion, a collaborator, or someone to try your method. Choose the content and the style for that purpose ([Erren and Bourne 2007](#ref-erren2007posters), Rule 1).
+- **State the main finding in large type**: Write one plain sentence that a visitor from another field can follow, and make it the largest text on the poster after the title.
+- **Keep the methods and the limitations on the poster**: Put them in smaller type beside the main finding.
+- **Cut the text**: Do not paste in the paper. Replace a paragraph with a graph wherever the graph shows the same finding ([Erren and Bourne 2007](#ref-erren2007posters), Rule 8).
+- **Show the reading order**: Leave white space between the parts, and number the parts or join them with arrows ([Erren and Bourne 2007](#ref-erren2007posters), Rule 7).
+- **Make the text large enough**: Use no type smaller than 24 points, and put the main points at eye level ([Erren and Bourne 2007](#ref-erren2007posters), Rule 7).
+- **Make yourself reachable**: Print your email address and one short link to the paper or the poster file ([Erren and Bourne 2007](#ref-erren2007posters), Rule 10).
+
+> **NOTE:**
+>
+> **Example 1 (Stating a poster’s main finding)**  
+>
+> A poster reports how ozone rises with temperature, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)).
+>
+> > ❌ Ozone and temperature in New York, May to September 1973: a regression analysis
+> >
+> > ✅ Ozone in New York averaged 62 parts per billion on days that reached 80 degrees Fahrenheit, and 23 parts per billion on cooler days.
+>
+> The ❌ version names the topic, so a visitor must read the poster to learn what it found. The ✅ version states the finding in one plain sentence. Beside that sentence, the poster also gives the uncertainty of each average, and says that 37 of the 153 days have no ozone reading.
+
+People disagree about how much of a poster the main finding should fill. Mike Morrison’s billboard design, often called \#betterposter, puts one plain sentence across the middle. The geoscientist Martin Trauth [objects](https://www.insidehighered.com/news/2019/06/24/theres-movement-better-scientific-posters-are-they-really-better) that the sentence wastes space that the content needs. Two studies compared the design with traditional posters:
+
+- Lewis et al. ([2025](#ref-lewis2025poster)) compared 94 people at a medical conference. Each was randomly assigned to read a traditional poster or a billboard poster with the same content. On a 10-question test, the billboard group averaged 7.3 and the traditional group 6.8, a difference that was not statistically significant. On the two questions about the main message, the billboard group averaged 1.8 out of 2 and the traditional group 1.5. The authors call that second comparison exploratory.
+- Oronje et al. ([2024](#ref-oronje2024billboard)) asked for opinions at two conferences, one of which had posters of both kinds. Of the 33 visitors who answered there, 82% preferred the billboard design for understanding the main message, and 67% preferred the traditional design for understanding the details and the rigor of the study. Morrison is an author of this preprint.
+
+Neither study settles the question, so this guide keeps both parts: a large main finding, with the methods and the limitations beside it.
+
+# 3 Presentation and poster resources
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations ([Kirchoff 2021](#ref-kirchoff2021))
@@ -33,7 +64,7 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - [How to create a better research poster in less time](https://www.youtube.com/watch?v=1RwJbhkCA58) - Mike Morrison’s video introducing the \#betterposter template
 - [Towards an “#evenbetterposter”](https://mitcommlab.mit.edu/be/2023/09/27/toward-an-evenbetterposter-improving-the-betterposter-template/) - the MIT Biological Engineering Communication Lab’s improvements to that template
 
-# 3 Show the result in a figure
+# 4 Show the result in a figure
 
 A figure often shows a pattern, an outlier or a comparison faster and more reliably than a sentence or a table can describe it. So when a result can be drawn, draw it, and use the text to point the reader to what the figure shows.
 
@@ -45,9 +76,9 @@ A figure often shows a pattern, an outlier or a comparison faster and more relia
 
 > **NOTE:**
 >
-> **Example 1 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can: one is roughly linear with scatter, one follows a smooth curve, one is an exact line with a single outlier, and one has all but one of its points at the same $x$.
+> **Example 2 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can: one is roughly linear with scatter, one follows a smooth curve, one is an exact line with a single outlier, and one has all but one of its points at the same $x$.
 
-# 4 Scientific figures
+# 5 Scientific figures
 
 Include a figure wherever one helps a reader see a definition, an example, or a result. Draw a graph for a relationship between quantities, a diagram for a structure or a process, and a plot of the data for a fitted model or an estimate. Add figures to new work as you write it, and add them to existing chapters that lack them. On a website or slide deck, draw a graph as an interactive [plotly](https://plotly.com/r/) figure where feasible, and as a 3D plotly figure where a third dimension shows the idea, such as a surface over two parameters. In static formats, such as PDF, Word, and PowerPoint, still render every 3D plot and other interactive figure, as a noninteractive version of it (Ezra, 2026-11-10). A note that sends readers to the HTML version does not replace the figure.
 
@@ -101,7 +132,7 @@ A clear figure lets a reader check a result without help from the text. Before y
 
 - Put the plot’s legend (the key to colors, shapes and line types) at the bottom of the plot, unless you have a reason to put it elsewhere. A bottom legend leaves the full plot width for the data and gives every figure the same layout.
 
-- In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/), and the interactive version with plotly as described in [Section 4](#sec-scientific-figures). [Present R results with modern packages](../chapters/teaching-code.llms.md#present-r-results-with-modern-packages) gives the reasons.
+- In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/), and the interactive version with plotly as described in [Section 5](#sec-scientific-figures). [Present R results with modern packages](../chapters/teaching-code.llms.md#present-r-results-with-modern-packages) gives the reasons.
 
 - Draw a tree (a parse tree, decision tree, dendrogram, or any other hierarchy) as a diagram figure, not only as nested bullets. A nested list hides how the branches relate and makes a reader count indentation to find a node’s parent. Keep the list too when it adds information the diagram lacks. Draw the diagram from the tree’s data and fill leaves and internal nodes differently, with the legend at the bottom. Wrap the diagram in a `#fig-` div with a caption, and set alt text that reads out the structure with `fig-alt`. The [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check `check-tree-lists` flags a pull request that adds a definition, example, or other labeled div that mentions a tree, holds a list nested three or more levels deep, and has no figure; a `<!-- no-tree-figure: reason -->` comment inside the div exempts it.
 
@@ -117,7 +148,7 @@ For more:
 - [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) by Claus Wilke - a free online book on choosing the kind of figure, the colors, and the layout for a set of data
 - [Tufte CSS](https://edwardtufte.github.io/tufte-css/) - style HTML articles like Edward Tufte’s books and handouts, with sidenotes, typography, and tight integration of graphics with text
 
-## 4.1 Combine panels with Quarto layout or in code
+## 5.1 Combine panels with Quarto layout or in code
 
 A figure or table with several panels can be put together in two places:
 
@@ -144,7 +175,7 @@ A panel combined in code has no label of its own for a cross-reference. Tag the 
 
 Keep panels in separate subfigures when they share nothing. Two 3D surfaces from two models, each with its own rotation, are two subfigures, not one widget with two scenes.
 
-### 4.1.1 A figure with one panel has no subfigures
+### 5.1.1 A figure with one panel has no subfigures
 
 A subfigure exists to be compared with the other subfigures of its figure, so a figure has no subfigures or at least two in every view a reader can pick, and a table has no subtables or at least two (Ezra, 2026-11-20). A lone subfigure labels the only panel “(a)”, splits one caption into a caption and an empty subcaption, and gives one picture two ids to cross-reference. It is the figure’s version of a heading with no sibling (see the [Heading levels](../chapters/paper-organization.llms.md#heading-levels) section of the Paper organization chapter).
 
@@ -156,7 +187,7 @@ A lone subfigure is usually made by accident, in one of three ways:
 
 Tables follow the same rule with `#tbl-`, `tbl-` labels, and `tbl-subcap`. A gha check for lone subfigures, `check-lone-subfloats`, is proposed in [gha#2173](https://github.com/Morrison-Lab/gha/issues/2173).
 
-### 4.1.2 Subfigures with language tabsets
+### 5.1.2 Subfigures with language tabsets
 
 Put a language tabset (`group="language"`) inside each subfigure, not the subfigures inside one tabset, when each panel has R and Python versions:
 
@@ -186,16 +217,16 @@ Fitted surfaces of the two models for fuel economy over weight and model year.
 :::
 ````
 
-Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 4.1.1](#sec-no-lone-subfigure)).
+Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 5.1.1](#sec-no-lone-subfigure)).
 
-### 4.1.3 Subtables
+### 5.1.3 Subtables
 
 The same choice holds for tables:
 
 - Put tables that a reader compares side by side, but that have different rows or columns, in subtables of a `#tbl-` div with `layout-ncol`, each with its own subcaption.
 - Put tables that share their rows in one table, with a header over each group of columns, such as a `tab_spanner()` in the R package [gt](https://gt.rstudio.com/), so the rows line up and each row label appears once.
 
-## 4.2 Combine several figures with patchwork
+## 5.2 Combine several figures with patchwork
 
 The R package [patchwork](https://patchwork.data-imaginist.com/) combines several ggplot2 figures into one figure with panel labels. The `+` operator places plots side by side, and the `/` operator stacks them. In this demo, `p1`, `p2`, and `p3` stand for three ggplot2 plots that you have already made:
 
@@ -214,7 +245,7 @@ The expression puts `p1` and `p2` side by side above `p3`:
 - `plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")")` labels the panels (a), (b), and (c), the style of Quarto’s subcaptions.
 - `&` applies the bottom legend position to every panel.
 
-# 5 Three-dimensional graphs
+# 6 Three-dimensional graphs
 
 A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of two variables, such as a loss function or a [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) as a function of a regression’s [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) and slope, is a surface. A contour plot shows where the function takes given values and is easy to read values from. A three-dimensional surface plot shows the same function as a landscape, so valleys, ridges and minima are visible at once. A contour plot needs its surface beside it, but a surface plot can stand alone.
 
@@ -258,9 +289,17 @@ Back to top
 
 Anscombe, F. J. 1973. “Graphs in Statistical Analysis.” *The American Statistician* 27 (1): 17–21. <https://doi.org/10.1080/00031305.1973.10478966>.
 
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Erren, Thomas C., and Philip E. Bourne. 2007. “Ten Simple Rules for a Good Poster Presentation.” *PLoS Computational Biology* 3 (5): e102. <https://doi.org/10.1371/journal.pcbi.0030102>.
+
 Kirchoff, Bruce. 2021. “How to Tell a Compelling Story in Scientific Presentations.” *Nature* 600 (7890): S88–89. <https://doi.org/10.1038/d41586-021-03603-2>.
 
 Leek, Jeff. 2016. *The Leek Group Guide to Giving Talks*. GitHub repository. <https://github.com/jtleek/talkguide>.
+
+Lewis, Meghan N., Nolan Feola, Kayla Watson, Wade Kvatum, and Sabrina L. Silver. 2025. “BetterPoster: Knowledge Transfer by Poster Design: A Randomized Controlled Trial.” *PRiMER* 9: 52. <https://doi.org/10.22454/PRiMER.2025.182427>.
+
+Oronje, Benard, Mike Morrison, Chris Suharlim, Kimberly Folkman, Angela Glaude-Hosh, and Victoria Jeisy-Scott. 2024. *Billboard-Style Posters Preferred Overall at Two Conferences, but Should Include More Methods and Limitations*. Qeios preprint. <https://doi.org/10.32388/P7N5BO.2>.
 
 Ratcliff, William C. 2023. “The Science of Storytelling: The David Attenborough Style of Scientific Presentation.” *Trends in Molecular Medicine* 29 (9): 675–77. <https://doi.org/10.1016/j.molmed.2023.05.002>.
 
