@@ -32,7 +32,9 @@ In the Results, give: <!-- check-term-links: allow: the name of a manuscript sec
 - **Whether it matters.**
   Repeat the analysis with another method or another assumption,
   and report both answers.
-  If they differ, explain why, and say which one you trust more.
+  If they differ,
+  explain why,
+  and say which one you trust more.
 
 ::: {#exm-missing-data}
 
@@ -53,7 +55,8 @@ Two reports describe how ozone rises with temperature.
 > ✅ We fitted a linear regression of ozone on temperature.
 > Ozone was missing on 37 of the 153 days, and temperature on none.
 > The data do not say why.
-> After we saw these counts, we chose to drop the 37 days,
+> After we saw these counts,
+> we chose to drop the 37 days,
 > so the regression used 116.
 > This method assumes that, among days with the same temperature,
 > the chance of a missing reading does not depend on the ozone level.
@@ -66,7 +69,8 @@ Two reports describe how ozone rises with temperature.
 > for each additional degree Fahrenheit without the month
 > (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 2.9)
 > and 2.7 higher with it (2.1 to 3.3).
-> We trust the second estimate more, because its assumption is weaker.
+> We trust the second estimate more,
+> because its assumption is weaker.
 
 A reader of the ❌ version may assume that every day counted.
 
