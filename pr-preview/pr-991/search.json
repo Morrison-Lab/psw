@@ -903,7 +903,7 @@
     "href": "chapters/manuscript-submission.html#methods",
     "title": "Preparing a manuscript for submission",
     "section": "4.2 Methods",
-    "text": "4.2 Methods\nGive enough detail that another analyst could reproduce the analysis:\n\nstudy design and setting, with the dates of each period;\ndata sources and how records were linked;\nparticipants: eligibility, exclusions with counts, and a flow diagram when the exclusions are not trivial;\nthe exposure or intervention, including its timing;\nprimary and secondary outcomes, with units and how each was measured;\ncovariates, and why they were included;\nthe statistical analysis:\n\nthe estimand;\nthe model, its assumptions, and how they were checked;\nhandling of missing data;\nclustering or other correlation;\nmultiple comparisons;\nsensitivity analyses; and\nsoftware, with versions;\n\nethics approval or exemption, and consent or its waiver; and\nthe reporting guideline that the paper follows.",
+    "text": "4.2 Methods\nGive enough detail that another analyst could reproduce the analysis:\n\nstudy design and setting, with the dates of each period;\ndata sources and how records were linked;\nparticipants: eligibility, exclusions with counts, and a flow diagram when the exclusions are not trivial;\nthe exposure or intervention, including its timing;\nprimary and secondary outcomes, with units and how each was measured;\ncovariates, and why they were included;\nthe statistical analysis:\n\nthe estimand;\nthe model, its assumptions, and how they were checked;\nhow you handled missing data;\nclustering or other correlation;\nmultiple comparisons;\nsensitivity analyses; and\nsoftware, with versions;\n\nethics approval or exemption, and consent or its waiver; and\nthe reporting guideline that the paper follows.",
     "crumbs": [
       "Home",
       "Papers and presentations",
@@ -915,7 +915,19 @@
     "href": "chapters/manuscript-submission.html#results",
     "title": "Preparing a manuscript for submission",
     "section": "4.3 Results",
-    "text": "4.3 Results\n\nOpen with the analytic sample and its characteristics (Table 1).\nReport the primary outcome, then secondary outcomes, then sensitivity analyses, in the same order that the Methods introduced them.\nReport the numbers and save interpretation for the Discussion.\nGive the key estimates in the text and point to the table for the rest. Do not restate every cell.\nCite every table and figure in the text, in numerical order, at its first relevant mention.",
+    "text": "4.3 Results\n\nOpen with the analytic sample and its characteristics (Table 1).\nReport the primary outcome, then secondary outcomes, then sensitivity analyses, in the same order that the Methods introduced them.\nReport the numbers and save interpretation for the Discussion.\nGive the key estimates in the text and point to the table for the rest. Do not restate every cell.\nCite every table and figure in the text, in numerical order, at its first relevant mention.\nReport the missing data, and whether they change the answer.",
+    "crumbs": [
+      "Home",
+      "Papers and presentations",
+      "Preparing a manuscript for submission"
+    ]
+  },
+  {
+    "objectID": "chapters/manuscript-submission.html#missing-data",
+    "href": "chapters/manuscript-submission.html#missing-data",
+    "title": "Preparing a manuscript for submission",
+    "section": "4.4 Missing data",
+    "text": "4.4 Missing data\nBy default, R’s lm() drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the Lancet and the New England Journal of Medicine from 2008 to 2013 that filled in missing values by multiple imputation. Of those papers, 34 gave no information on how much was missing (Hayati Rezvan et al. 2015).\nReport the missing values so that readers can judge how much they matter (Sterne et al. 2009; Lee et al. 2021). In the Methods, give:\n\nWhat you did. Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.\nWhat you assumed. Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.\n\nIn the Results, give: \n\nHow many. Count the missing values of each variable, and the records that each analysis used.\nWhy. Give the reasons that you know, such as a broken instrument or a skipped visit.\nWhich records. Say how the records with missing values differ from the complete ones.\nWhether it matters. Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.\n\n\n\n\n\n\n\n\nExample 1 (Reporting missing ozone readings)  \n\n\n\nR’s airquality data (Chambers et al. 1983) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.\n\n❌ We fitted a linear regression of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.\n✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% confidence interval, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.\n\nA reader of the ❌ version may assume that every day counted.",
     "crumbs": [
       "Home",
       "Papers and presentations",
@@ -926,8 +938,8 @@
     "objectID": "chapters/manuscript-submission.html#discussion",
     "href": "chapters/manuscript-submission.html#discussion",
     "title": "Preparing a manuscript for submission",
-    "section": "4.4 Discussion",
-    "text": "4.4 Discussion\nA standard Discussion runs through:\n\nthe principal findings, in one paragraph, without repeating the numbers;\ncomparison with prior work, with citations;\ninterpretation and possible mechanisms, labeled as interpretation;\nlimitations, each with its likely direction and what was done about it, covering whichever of these apply:\n\nconfounding;\nselection;\nmeasurement;\ngeneralizability; and\npower; and\n\nimplications for practice, policy, or research.",
+    "section": "4.5 Discussion",
+    "text": "4.5 Discussion\nA standard Discussion runs through:\n\nthe principal findings, in one paragraph, without repeating the numbers;\ncomparison with prior work, with citations;\ninterpretation and possible mechanisms, labeled as interpretation;\nlimitations, each with its likely direction and what was done about it, covering whichever of these apply:\n\nconfounding;\nselection;\nmeasurement;\ngeneralizability; and\npower; and\n\nimplications for practice, policy, or research.",
     "crumbs": [
       "Home",
       "Papers and presentations",
@@ -938,8 +950,8 @@
     "objectID": "chapters/manuscript-submission.html#conclusions",
     "href": "chapters/manuscript-submission.html#conclusions",
     "title": "Preparing a manuscript for submission",
-    "section": "4.5 Conclusions",
-    "text": "4.5 Conclusions\nWrite two to four sentences that the data support, with no new results.",
+    "section": "4.6 Conclusions",
+    "text": "4.6 Conclusions\nWrite two to four sentences that the data support, with no new results.",
     "crumbs": [
       "Home",
       "Papers and presentations",
