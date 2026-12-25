@@ -1,0 +1,70 @@
+A data analysis report answers a question for someone who will act on the answer,
+such as a collaborator, a client, or an agency.
+That reader often stops after the first page,
+so a report does not keep the order of a paper:
+
+- **Write down the question first, in the reader's words**:
+  Say what the reader has to decide.
+  If you answered a different question from the one they asked, say so at once.
+- **Answer it on the first page**:
+  Give the main estimate with its uncertainty,
+  what it means for the decision,
+  and what the data cannot settle.
+  As @ehrenberg1982writing puts it, "Never hold back what matters."
+- **Organize the body by question, not by step**:
+  Give each question its own section,
+  with the method, the finding, and its limits together.
+  The handout [*Structure of a Data Analysis Report*](https://homepage.cs.uri.edu/faculty/hamel/courses/2018/spring2018/csc310/paper-structure.pdf) calls this order "question-oriented".
+- **Move detail to an appendix**:
+  Put the code, the diagnostic plots, and the full tables there,
+  and point to each one from the sentence that depends on it.
+- **Turn software output into sentences and tables**:
+  Do not paste a printed model summary for the reader to interpret.
+
+::: {#exm-analysis-report-opening}
+
+### Opening a report to a weaving mill
+
+<!-- no-figure: the example compares two opening paragraphs -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R's warpbreaks data, 18 looms at each tension. Means: L 36.4, M 26.4, H 21.7. Welch intervals from t.test(): L minus H 5.8 to 23.7; M minus H -1.2 to 10.6. -->
+
+Suppose a mill asks at which tension its looms break the fewest threads.
+R's [`warpbreaks` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/warpbreaks.html) count the breaks on 54 looms,
+18 at each of three tensions.
+
+> ❌ This report describes an analysis of warp breaks.
+> We first checked the data for errors.
+> We then compared several models, which Section 2 describes.
+>
+> ✅ You asked which tension breaks the fewest threads.
+> Do not use low tension.
+> Looms at high tension averaged 21.7 breaks and looms at low tension averaged 36.4,
+> so high tension had 14.7 fewer breaks per loom (95% CI, 5.8 to 23.7).
+> The data do not settle the choice between high and medium tension.
+> Medium tension averaged 4.7 more breaks than high,
+> but the interval for that difference runs from 1.2 fewer to 10.6 more.
+> If medium tension is cheaper to run, test more looms before you choose.
+
+The ❌ version tells the reader what the authors did, in the order that they did it.
+The ✅ version answers the question,
+gives the uncertainty,
+and says what the data leave open.
+
+:::
+
+Published advice disagrees about two choices:
+
+- **Methods or results first**:
+  @ehrenberg1982writing puts the main results before the methods. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  A [handout for a statistical consulting course](https://ubc-stat.github.io/stat-550/schedule/handouts/report-formatting.html) puts the methods first, after a summary.
+  Both put the main answer on the first page,
+  so start there and choose the later order to suit the reader.
+- **Analyses that you tried and dropped**:
+  The same handout says not to mention discarded ideas.
+  The American Statistical Association's statement on *P* values asks authors to disclose
+  every analysis that they ran and how they chose which ones to report
+  [@wasserstein2016asa, Principle 4].
+  Keep the dropped analyses out of the main text,
+  but list them in the appendix if they used the outcome data,
+  since the reader needs that list to judge the *P* values that remain.

@@ -63,6 +63,10 @@ says of every prose list.
 
 {{< include paper-organization/one-contribution.qmd >}}
 
+## Answer first in a data analysis report {#analysis-reports}
+
+{{< include paper-organization/analysis-reports.qmd >}}
+
 # Organizing the Results section
 
 The Results section presents your findings clearly and logically.

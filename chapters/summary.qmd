@@ -257,6 +257,11 @@ Follow its link for the reasons and the exceptions.
 - [Choose one contribution for the paper](paper-organization.qmd#one-contribution),
   and state it in the title.
   Outline the paper with one sentence for each paragraph before you draft it.
+- [Answer the question on the first page](paper-organization.qmd#analysis-reports) of a data analysis report,
+  with the uncertainty and with what the data cannot settle.
+  Give each question its own section,
+  and put code, diagnostic plots, and full tables in an appendix.
+  List there each analysis of the outcome that you tried and dropped.
 - [Keep a road map in step with the document](paper-organization.qmd#keep-a-road-map-in-step-with-the-document):
   a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
