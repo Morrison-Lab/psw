@@ -59,21 +59,14 @@ format:
           \newunicodechar{└}{+}
           \tracinglostchars=3
       # Without this block, a code line wider than the page runs past the
-      # margin, and the PDF cuts off the end of the longest ones. Break such a
-      # line at a space, or inside a long word such as a URL if it has none.
-      # Pandoc sets highlighted code in Highlighting and other code in
-      # verbatim. It defines Highlighting itself, and only on a page that has
-      # highlighted code, so redefine both once the document begins.
+      # margin, and the PDF cuts off the end of the longest ones (#963). Break
+      # such a line at a space, or inside a long word such as a URL if it has
+      # none. The verbatim line waits for the document to begin, because an
+      # earlier redefinition of verbatim does not last until then.
       - text: |
           \usepackage{fvextra}
-          \AtBeginDocument{%
-            \ifcsundef{Highlighting}{}{%
-              \RecustomVerbatimEnvironment{Highlighting}{Verbatim}{%
-                breaklines, breakanywhere, breaknonspaceingroup,
-                commandchars=\\\{\}}}%
-            \RecustomVerbatimEnvironment{verbatim}{Verbatim}{%
-              breaklines, breakanywhere}%
-          }
+          \fvset{breaklines, breakanywhere, breaknonspaceingroup}
+          \AtBeginDocument{\RecustomVerbatimEnvironment{verbatim}{Verbatim}{}}
 
 knitr:
   opts_chunk:
