@@ -288,6 +288,8 @@ Follow its link for the reasons and the exceptions.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
   State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
   Read the page top to bottom as a student meeting it for the first time.
+- [Give each paragraph one topic, and state it in the first sentence](paper-organization.qmd#begin-a-paragraph-with-its-topic-sentence).
+  To check a draft, read only the first sentence of each paragraph.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
@@ -372,6 +374,8 @@ Follow its link for the reasons and the exceptions.
 - [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for): <!-- check-title-references: allow -->
   next to a word such as "must" or "should",
   name the purpose or the condition that makes the action necessary.
+- [Do not join two independent clauses with only a comma](grammar.qmd#join-two-independent-clauses-with-more-than-a-comma),
+  and do not write a dependent clause as a sentence of its own.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.

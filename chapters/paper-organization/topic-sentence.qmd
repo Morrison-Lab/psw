@@ -1,0 +1,36 @@
+Give each paragraph one topic,
+and begin it with a *topic sentence* that states the topic or the paragraph's main claim [@strunk1920elements, rules 8, 9].
+Every later sentence supports, explains, or limits that first one.
+A reader who skims the page then reads its main claims in order.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-topic-sentence}
+
+### Moving the finding to the start of a paragraph
+
+<!-- no-figure: the example is about the order of sentences, and a plot of the weights would not show it -->
+
+These paragraphs describe R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
+
+> ❌ We estimated each chick's daily weight gain with [least squares](@lads:def-least-squares).
+> We then averaged those gains within each diet.
+> The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
+> Chicks on diet 3 gained weight fastest.
+>
+> ✅ Chicks on diet 3 gained weight fastest.
+> We estimated each chick's daily weight gain with least squares,
+> and averaged those gains within each diet.
+> The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
+
+The ❌ version makes the reader hold four numbers before learning what they show.
+
+:::
+
+To check a draft, read only the first sentence of each paragraph, in order.
+Together, those sentences should give the argument of the section.
+Where those sentences do not, look for a cause and repair it:
+
+- **The claim is buried:** move it to the start of its paragraph.
+- **The paragraph holds two topics:** split it.
+- **The paragraph supports no claim of the section:** move it or delete it.

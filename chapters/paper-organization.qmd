@@ -616,6 +616,10 @@ so the example reads as an application of the result.
 
 {{< include paper-organization/narrative-flow.qmd >}}
 
+## Begin a paragraph with its topic sentence
+
+{{< include paper-organization/topic-sentence.qmd >}}
+
 ## Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material

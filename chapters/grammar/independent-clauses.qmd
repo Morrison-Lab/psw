@@ -1,0 +1,38 @@
+An *independent clause* has its own subject and verb, and can stand alone as a sentence.
+Do not join two of them with only a comma [@strunk1920elements, rule 5].
+The error is called a *comma splice*.
+Repair it in one of three ways:
+
+- Write two sentences.
+- Put a comma and a conjunction, such as "and", "but", or "so", between the clauses.
+  The conjunction tells the reader how the second clause relates to the first.
+- Put a semicolon between two short clauses whose relation is plain without a conjunction.
+
+"However" and "therefore" are adverbs, not conjunctions.
+Put a period or a semicolon before one that starts an independent clause, and a comma after it.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-comma-splice}
+
+### Repairing a comma splice
+
+<!-- no-figure: the example is about joining two clauses, and there is nothing to plot -->
+
+> ❌ Chick 18 has only two weighings, we kept it in the analysis.
+>
+> ✅ Chick 18 has only two weighings, but we kept it in the analysis.
+
+The word "but" says that the two weighings were a reason to leave the chick out.
+The ❌ version leaves the reader to work out that relation.
+
+:::
+
+The opposite error splits one sentence in two [@strunk1920elements, rule 6].
+A clause that starts with a word such as "although", "because", or "which" cannot stand alone,
+so keep it in the sentence that it belongs to:
+
+> ❌ We kept chick 18 in the analysis.
+> Although it has only two weighings.
+>
+> ✅ We kept chick 18 in the analysis, although it has only two weighings.

@@ -17,6 +17,8 @@ Clear grammar removes friction between your ideas and your reader.
 This chapter collects a few grammatical habits
 that consistently make scientific writing easier to read.
 
+<!-- check-page-figures: allow: the page is about sentence grammar, which no figure would show -->
+
 # Pronouns
 
 A pronoun stands for a noun that the reader must find.
@@ -60,6 +62,12 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/appositive-fronting.qmd >}}
 
-# Put a comma before the last item of a list
+# Place commas and semicolons
+
+## Put a comma before the last item of a list
 
 {{< include grammar/serial-comma.qmd >}}
+
+## Join two independent clauses with more than a comma
+
+{{< include grammar/independent-clauses.qmd >}}
