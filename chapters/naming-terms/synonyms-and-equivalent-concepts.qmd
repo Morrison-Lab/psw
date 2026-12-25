@@ -4,11 +4,11 @@ Two concepts that happen to be equivalent are different concepts,
 however often they coincide.
 Give each its own definition, an example after each,
 and a theorem showing that they agree
-(see "Put only the defining equation in a definition" in the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section).
+(see the [Put only the defining equation in a definition, and state equivalences as results](defining-terms.qmd#put-only-the-defining-equation-in-a-definition) guideline).
 A test: if each name has its own natural definition,
 they are two concepts.
-For example, a loss [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) defined as the negative log of the predicted probability of the observed class
-and a loss function defined as the [cross-entropy](https://morrison-lab.github.io/pds/entropy.html#def-cross-entropy)
+For example, a loss [function](@mcs:def-function) defined as the negative log of the predicted probability of the observed class
+and a loss function defined as the [cross-entropy](@pds:def-cross-entropy)
 between two distributions
 each have a natural definition,
 so give each its own div and state that they agree as a theorem,

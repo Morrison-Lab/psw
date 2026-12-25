@@ -1,5 +1,5 @@
 When a field uses several words for one concept,
-such as *learning*, *training* and *fitting* a model,
+such as *learning*, *training*, and *fitting* a model,
 every word that names the concept is an alternative name,
 and each is treated exactly as the primary name:
 put all of them in the div title as a comma-separated list,

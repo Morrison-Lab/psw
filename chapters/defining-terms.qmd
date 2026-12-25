@@ -324,7 +324,7 @@ Follow these principles when introducing new terms:
   A term with two definitions leaves the reader unsure which one a proof relies on.
   <!-- no-figure: a writing rule; the mcs examples it links draw one line both ways -->
 
-- **Put only the defining equation in a definition, and state equivalences as results:**
+- []{#put-only-the-defining-equation-in-a-definition}**Put only the defining equation in a definition, and state equivalences as results:**
   A definition div displays one equation,
   the one that links the symbol of the defined [term](#def-term) to its definitional expression.
   It does not display a chain of equal expressions,
@@ -633,14 +633,14 @@ Follow these principles when introducing new terms:
   Never nest one theorem-type block
   (any of the prefixes listed in
   [Using theorem environments in Quarto](#using-theorem-environments-in-quarto),
-  such as `#def-`, `#exm-`, `#exr-`, `#sol-` or `#rem-`)
-  inside another;
-  give each its own div, in order.
+  such as `#def-`, `#exm-`, `#exr-`, `#sol-`, or `#rem-`)
+  inside another.
+  Give each its own div, in order.
   A bolded term in running prose is usually an inline definition
   that belongs in a div,
   including a term defined in passing.
   Give closely related terms separate divs too:
-  only full synonyms share one (see *Name the synonyms* below).
+  only full synonyms share one (see the [Name the synonyms](naming-terms.qmd#name-the-synonyms) section of the next chapter).
   For example, the left and right distributive laws are two properties,
   each with its own identifier, example and exercise,
   so define them in two divs.

@@ -22,11 +22,15 @@ format:
 :::
 
 One concept can have several names, but it needs only one definition.
-This chapter gives the rules for listing the names of a concept,
-and for keeping its definition in one place.
+This chapter gives the rules for the names, including names that mislead,
+and for keeping the definition in one place.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for writing the definition.
+As in that chapter, each definition is in its own `#def-` div,
+which has a title (see the [Using theorem environments in Quarto](defining-terms.qmd#using-theorem-environments-in-quarto) section).
 
-# Listing the names of a concept
+# Names of a concept
+
+These rules cover which names a definition gives, and what it says about them.
 
 ## Name the synonyms
 
@@ -48,7 +52,9 @@ The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for wri
 
 {{< include naming-terms/entrenched-misnomers.qmd >}}
 
-# Keeping one definition for each concept
+# One definition for each concept
+
+These rules cover a concept that another page or site already defines.
 
 ## Link an earlier site's definition instead of defining a concept again {#link-an-earlier-sites-definition}
 

@@ -208,7 +208,7 @@ custom-callout:
   remark:
     color: "#AD1457"  # dark magenta
   # A definition from another page or site, restated in the page's notation,
-  # linked to its #def- div (defining-terms.qmd, gha check-recall-links).
+  # linked to its #def- div (naming-terms.qmd, gha check-recall-links).
   recall:
     title: "Recall"
     icon-symbol: "fa-rotate-left"
