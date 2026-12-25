@@ -49,6 +49,9 @@ Human drafts use the same patterns,
 so this chapter is for any writer,
 including anyone editing a draft that an assistant helped write.
 It catalogs the most common clichés so you can remove them.
+Use the catalog to fix a sentence, not to decide who wrote it.
+The description of linguist Taylor Jones's video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA) says
+that sentence constructions, favorite words, and groups of three are not the best signs of text that a machine wrote.
 
 # Terms used in this chapter
 
@@ -190,7 +193,8 @@ Two more families recur, and each member should give way to the literal claim:
   - "more than just"
 
 []{#mixed-metaphors}
-Two metaphors for the same subject can also contradict each other.
+Two metaphors for the same subject can also contradict each other,
+and the sentence is then said to *mix* its metaphors.
 Picture both images at once.
 If no single object could match both,
 the reader has to guess what you mean,
@@ -201,17 +205,12 @@ work it out before you reword the sentence.
 
 > ❌ The cornerstone of our method paves the way for faster model fitting.
 >
-> ✅ Our method stores only the nonzero entries of the [matrix](@lads:def-matrix), so it fits the model faster.
+> ✅ Our method stores only the nonzero entries of the [matrix](@lads:def-matrix),
+> so it fits the model faster.
 
 A cornerstone is a fixed block in a building's foundation,
 so it cannot pave a road.
 The ❌ sentence also never says what makes the fitting faster.
-
-In the video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA&t=446s) (from 7:26),
-linguist Taylor Jones discusses how to recognize machine-drafted prose.
-He argues that favorite words, sentence constructions, and groups of three are not the best signs.
-People mix metaphors too,
-so use the test to fix a sentence, not to decide who wrote it.
 
 ## Rhetorical reflexes
 
