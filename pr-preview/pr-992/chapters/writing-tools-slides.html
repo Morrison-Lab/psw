@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:44:35 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 12:59:14 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -387,8 +387,46 @@ Table&nbsp;1: Common writing tools, the documents that each suits, and the drawb
 </ol>
 <p>Quarto can also turn a notebook into a paper. By default it <a href="https://quarto.org/docs/tools/jupyter-lab.html">does not run the cells</a> of an <code>.ipynb</code> file, so add the <code>--execute</code> flag to <code>quarto render</code>.</p>
 </section>
-<section id="keep-one-copy-that-everyone-edits" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Keep one copy that everyone edits</h2>
+<section id="words-around-numbers" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Check the words around a computed number</h2>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+<p>A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:</p>
+<ul>
+<li>words for a direction, such as “increase”, “reduction”, or “fell”;</li>
+<li>words for a comparison, such as “most”, “the largest”, or “more than half”.</li>
+</ul>
+<p>The build gives no warning, because a false sentence renders as well as a true one. So protect each such word in one of two ways:</p>
+<ul>
+<li><strong>Stop the build if the word is false.</strong> Use a check such as R’s <code>stopifnot()</code> or Python’s <code>assert</code>, in a <a href="../chapters/teaching-code.html#hide-a-chunk-that-checks-the-page">hidden chunk</a>. Choose this way for a word that the document argues from, such as a word in the title, the abstract, or the conclusions. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --> If that word becomes false, the argument needs a new look, and a different word is not enough.</li>
+<li><strong>Let code choose the word.</strong> Choose this way for a routine report that states the number and argues nothing from it. Give the code a word for every case, including no change.</li>
+</ul>
+<p>If you paste the numbers by hand, reread the whole sentence each time you replace a number.</p>
+<p><span id="reverse-the-interval"></span> Some direction words need a number with the opposite sign: an estimate of <span class="math inline">\(-3\)</span> reads “a reduction of 3”. Reverse the sign of each end of the <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> too, and then swap the two ends. An estimate of <span class="math inline">\(-3\)</span> with an interval from <span class="math inline">\(-5\)</span> to <span class="math inline">\(-1\)</span> becomes a reduction of 3 with an interval from 1 to 5.</p>
+<div id="exm-words-around-numbers" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting the level of a lake each year)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences, shown as quoted text -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html"><code>LakeHuron</code> data</a> give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:</p>
+<blockquote>
+<p>Lake Huron fell by 0.93 feet from 1963 to 1964.</p>
+</blockquote>
+<p>The next year, the lake rose, and the same source file produces a sentence that makes no sense:</p>
+<blockquote>
+<p>❌ Lake Huron fell by <span class="math inline">\(-0.84\)</span> feet from 1964 to 1965.</p>
+</blockquote>
+<p>This report argues nothing from the word, so code can choose between “rose” and “fell”, and print the size of the change without its sign:</p>
+<blockquote>
+<p>✅ Lake Huron rose by 0.84 feet from 1964 to 1965.</p>
+</blockquote>
+<p>For two years with equal levels, such as 1925 and 1926, code needs a sentence without a number, such as “The level of Lake Huron did not change from 1925 to 1926.”</p>
+<p>A report that goes on to explain the year’s drop needs a check that stops the build. The check is <code>stopifnot(drop &gt; 0)</code>, where <code>drop</code> is the earlier level minus the later level. The check stops the build of the 1965 report, and the author rewrites the explanation. The check tests only the direction, so the author still rereads the explanation after every drop.</p>
+</div>
+</section>
+<section id="keep-one-copy-that-everyone-edits" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Keep one copy that everyone edits</h2>
 </section>
 <section class="slide level2">
 
@@ -403,8 +441,8 @@ Table&nbsp;1: Common writing tools, the documents that each suits, and the drawb
 </ul>
 <p>Some coauthors will want a Word file of a Quarto paper. Send them the Word output for comments, and make each change that you accept in the Quarto source. Never edit the output itself: the next build overwrites it, as the <a href="../chapters/manuscript-submission.html#rendering-and-layout-in-quarto">Rendering and layout in Quarto</a> section says.</p>
 </section>
-<section id="test-every-conversion-early" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Test every conversion early</h2>
+<section id="test-every-conversion-early" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Test every conversion early</h2>
 </section>
 <section class="slide level2 scrollable">
 
@@ -419,8 +457,8 @@ Table&nbsp;1: Common writing tools, the documents that each suits, and the drawb
 </ol>
 <p>A problem is easier to find on one page than in a finished paper, and you still have time to pick another route.</p>
 </section>
-<section id="keep-references-in-a-manager" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> Keep references in a reference manager</h2>
+<section id="keep-references-in-a-manager" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Keep references in a reference manager</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 

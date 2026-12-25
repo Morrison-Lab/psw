@@ -244,14 +244,6 @@
   </script>
 </head>
 <body class="quarto-light">
-<!-- gha-preview-page-banner:start -->
-<div class="preview-page-changes-banner" style="background: #f8f9fa; border-left: 4px solid #0d6efd; padding: 10px 15px; margin: 15px 0; border-radius: 4px;">
-    <p style="margin: 0;">
-        <strong>📝 Preview:</strong> This is a new page added in this pull request.
-    </p>
-</div>
-<!-- gha-preview-page-banner:end -->
-
   <div class="reveal">
     <div class="slides">
 
@@ -261,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:44:35 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 12:59:14 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -278,7 +270,7 @@
 </div>
 </div>
 </div>
-<p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation" class="cross-site-xref">derivation</a> convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. This chapter gives the rules for setting up a derivation and for writing its steps. The <a href="../chapters/functions-variables.html">Notation for functions and variables</a> chapter and the <a href="../chapters/notation.html">Mathematical notation</a> chapter give the rules for the symbols in a derivation, and the <a href="../chapters/defining-terms.html#presenting-a-derivation-exercise-solution-theorem-proof">Presenting a derivation</a> section says how to present one in teaching materials.</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation" class="cross-site-xref">derivation</a> convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. So state the assumptions and name the quantities first, and then do one operation in each step. The <a href="../chapters/functions-variables.html">Notation for functions and variables</a> chapter and the <a href="../chapters/notation.html">Mathematical notation</a> chapter give the rules for the symbols in a derivation, and the <a href="../chapters/defining-terms.html#presenting-a-derivation-exercise-solution-theorem-proof">Presenting a derivation</a> section says how to present one in teaching materials.</p>
 </section>
 <section id="setting-up-a-derivation" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Setting up a derivation</h2>
@@ -462,31 +454,35 @@ f(x) - f(2)
 <p>Write a derivation so that each displayed line does exactly one thing to the line before it: apply one rule, substitute one result, or simplify one piece. Give each line its own justification.</p>
 <p>Combining steps saves the writer a line and costs every reader a calculation. A reader who cannot see how one line follows from the last has to redo the missing work on scratch paper, or take the step on trust. Either way, an error hidden inside a combined step is harder for the reader, or a reviewer, to catch. The advice on <a href="../chapters/supporting-claims.html#trivial-and-trivially">“Trivial” and “trivially”</a> says to write out a step that takes only a line; this section applies that advice to the layout of a displayed derivation.</p>
 <div id="exm-one-operation-per-step" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Splitting a combined step)</strong></span> Suppose a derivation has reached <span class="math inline">\(-2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 9 (Splitting a combined step)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about how to lay out the steps of a derivation, which no plot shows -->
+<p>Suppose a derivation has reached <span class="math inline">\(-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}\)</span>. <!-- check-macro-expansions: allow: a sum of three terms, not one deviation --></p>
 <blockquote>
-<p>❌ <span id="eqn-135a752f" class="equation-anchor-auto"><span class="math display">\[
+<p>❌ <span id="eq-steps-combined"><span class="math display">\[
 \begin{aligned}
--2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-&amp;= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
+&amp;{-2} \sumin \paren{\outvari
+- \intcoef - \coef{\predvar} \predvari}\\
+&amp;= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
 \end{aligned}
-\]</span></span></p>
-<p>✅ <span id="eqn-e73fde31" class="equation-anchor-auto"><span class="math display">\[
+\tag{1}\]</span></span></p>
+<p>✅ <span id="eq-steps-split"><span class="math display">\[
 \begin{aligned}
--2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-&amp;= -2 \left(\sum_{i=1}^n y_i - \sum_{i=1}^n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+&amp;{-2} \sumin \paren{\outvari
+- \intcoef - \coef{\predvar} \predvari}\\
+&amp;= -2 \paren{\sumin \outvari - \sumin \intcoef - \sumin \coef{\predvar} \predvari}
 &amp;&amp; \text{(distribute the sum over the terms)}\\
-&amp;= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+&amp;= -2 \paren{\sumin \outvari - \nobs \intcoef - \sumin \coef{\predvar} \predvari}
 &amp;&amp; \text{(sum of a constant)}\\
-&amp;= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
+&amp;= -2 \paren{\sumin \outvari - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
 &amp;&amp; \text{(factor the constant out of the sum)}\\
-&amp;= -2 \left(n \bar{y} - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
-&amp;&amp; \text{(}\sum_{i} y_i = n \bar{y}\text{)}\\
-&amp;= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-&amp;&amp; \text{(}\sum_{i} x_i = n \bar{x}\text{)}
+&amp;= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
+&amp;&amp; \text{(}\sumin \outvari = \nobs \outbar\text{)}\\
+&amp;= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+&amp;&amp; \text{(}\sumin \predvari = \nobs \predbar\text{)}
 \end{aligned}
-\]</span></span></p>
+\tag{2}\]</span></span></p>
 </blockquote>
-<p>The ❌ version does five operations in one line: it distributes the sum over the terms, <!-- check-term-links: allow --> sums a constant, factors a constant out of a sum, substitutes <span class="math inline">\(n \bar{y}\)</span>, and substitutes <span class="math inline">\(n \bar{x}\)</span>. The ✅ version gives each of the five its own line.</p>
+<p>The ❌ version does five operations in one line: it distributes the sum over the terms, <!-- check-term-links: allow --> sums a constant, factors a constant out of a sum, substitutes <span class="math inline">\(\nobs \outbar\)</span>, and substitutes <span class="math inline">\(\nobs \predbar\)</span>. The ✅ version gives each of the five its own line.</p>
 </div>
 <p>Common ways to combine steps without noticing:</p>
 <ul>
@@ -543,7 +539,7 @@ f(x) - f(2)
 &amp;= a \E{X} + \E{b} &amp;&amp; \text{(linearity)}\\
 &amp;= a \E{X} + b &amp;&amp; \text{(constant)}
 \end{aligned}
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 </blockquote>
 <blockquote>
 <p>✅ <span id="eq-reasons-linked-in-math"><span class="math display">\[
@@ -556,7 +552,7 @@ f(x) - f(2)
 &amp;= a \E{X} + b
 &amp;&amp; \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 \end{aligned}
-\tag{2}\]</span></span></p>
+\tag{4}\]</span></span></p>
 </blockquote>
 <p>The ❌ version states each reason in the sentence and again in the display. The ✅ version states each reason once, as a link at its step.</p>
 </div>
@@ -639,7 +635,7 @@ f(x) - f(2)
 &amp;= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 &amp;= 81
 \end{aligned}
-\tag{3}\]</span></span></p>
+\tag{5}\]</span></span></p>
 </blockquote>
 <p>The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. <!-- removed-content-ok: corrects the inaccurate wording this line replaced (psw#852) --> The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.</p>
 </div>

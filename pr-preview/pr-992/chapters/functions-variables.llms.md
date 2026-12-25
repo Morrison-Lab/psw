@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:44:35 (PST)
+Last modified: 2026-12-25 12:59:14 (PST)
 
 > **NOTE:**
 >
@@ -82,9 +82,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 3**  
->
-> ### 1.2.1 Typing a procedure’s inputs and output
+> **Example 3 (Typing a procedure)**  
 >
 > > ❌ A fitting procedure is a rule that takes data and produces a prediction.
 > >

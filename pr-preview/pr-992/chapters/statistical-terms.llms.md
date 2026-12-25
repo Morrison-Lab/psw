@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:44:35 (PST)
+Last modified: 2026-12-25 12:59:14 (PST)
 
 > **NOTE:**
 >
@@ -22,7 +22,7 @@ An *[estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand)*
 
 | Name | Estimand | Estimator |
 |----|----|----|
-| [Accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) | $\Prf{\est{\Outvar} = \Outvar}$ | $(\text{TP} + \text{TN}) / \nobs$ |
+| [Accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) | $\Prf{\est{\Outvar} = \Outvar}$ | $(\text{TP} + \text{TN}) / \nobs$ |
 | [Precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) | $\condPr{\Outvar = 1}{\est{\Outvar} = 1}$ | $\text{TP} / (\text{TP} + \text{FP})$ |
 | [Recall](https://morrison-lab.github.io/lds/chapters/metrics.html#def-recall) | $\condPr{\est{\Outvar} = 1}{\Outvar = 1}$ | $\text{TP} / (\text{TP} + \text{FN})$ |
 
@@ -34,7 +34,7 @@ With the estimand defined first, name it in the first sentence of the definition
 
 > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
 >
-> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
 
 Three places still explain the hat:
 
