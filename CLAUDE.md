@@ -69,6 +69,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
   - `chapters/defining-terms.qmd`
   - `chapters/statistical-terms.qmd`
   - `chapters/referring-to-terms.qmd`
+  - `chapters/naming-terms.qmd`
 
   A paragraph edit on psc#39 (2026-10-15) missed filler, a dropped "that" and a duplicate link plus citation.
   Check the whole section, not only the flagged line.

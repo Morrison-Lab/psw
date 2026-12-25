@@ -33,13 +33,14 @@ and in the list in `chapters/intro.qmd`.
 ## Write in the style of the guide
 
 The guide follows its own rules.
-Read five chapters before you edit prose:
+Read six chapters before you edit prose:
 
 - [Conciseness](https://morrison-lab.github.io/psw/chapters/conciseness.html)
 - [Grammar](https://morrison-lab.github.io/psw/chapters/grammar.html)
 - [Defining terms](https://morrison-lab.github.io/psw/chapters/defining-terms.html)
 - [Statistical terms](https://morrison-lab.github.io/psw/chapters/statistical-terms.html)
 - [Linking terms](https://morrison-lab.github.io/psw/chapters/referring-to-terms.html)
+- [Naming terms](https://morrison-lab.github.io/psw/chapters/naming-terms.html)
 
 A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html),
 the [chapter on notation for functions and variables](chapters/functions-variables.qmd),
