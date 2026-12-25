@@ -15,4 +15,4 @@ Name near-synonyms in the definition block or in a callout beside it,
 and state how they differ.
 A reader who encounters the other words in another source
 can then connect them to the concept already learned
-(see [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)).
+(see the [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon) section).
