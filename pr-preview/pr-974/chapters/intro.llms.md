@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:38:07 (PST)
+Last modified: 2026-12-25 07:07:29 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 This book is a style guide for writing in science, technology, engineering, and mathematics (STEM). Most of its examples come from statistics and data analysis, because statistics and data analysis are the fields that I work in. Most of its rules apply to any writing that explains technical ideas.
 
@@ -17,6 +17,7 @@ This book is a style guide for writing in science, technology, engineering, and 
 Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Ten chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
+- [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
 - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) covers the data, examples, and figures in teaching materials.
@@ -78,6 +79,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 - Papers and presentations:
   - [Paper organization](../chapters/paper-organization.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
+  - [Answering reviewers](../chapters/answering-reviewers.llms.md)
   - [Slides, posters, and figures](../chapters/slides-posters-figures.llms.md)
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:

@@ -18,6 +18,7 @@
 - [Writing exercises](https://morrison-lab.github.io/psw/chapters/exercises.llms.md)
 - [Conciseness](https://morrison-lab.github.io/psw/chapters/conciseness.llms.md)
 - [Avoiding clichés](https://morrison-lab.github.io/psw/chapters/avoid-cliches.llms.md)
+- [Answering reviewers](https://morrison-lab.github.io/psw/chapters/answering-reviewers.llms.md)
 - [Designing assessments](https://morrison-lab.github.io/psw/chapters/assessment.llms.md)
 - [Citations and evidence](https://morrison-lab.github.io/psw/chapters/citations-evidence.llms.md)
 - [Defining terms clearly](https://morrison-lab.github.io/psw/chapters/defining-terms.llms.md)
