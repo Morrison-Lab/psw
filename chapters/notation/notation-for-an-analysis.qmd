@@ -77,7 +77,7 @@ $$
 \condE{\Outvar_{ij}}{T_j = t, D_i = d} = \coef{0,d} + \coef{T,d} \, t.
 $$ {#eq-notation-for-an-analysis}
 
-Here $\coef{0,d}$ is the mean weight at birth on diet $d$, in grams,
+Here $\coef{0,d}$ is the mean weight at age 0, or birth, on diet $d$, in grams,
 and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day.
 Under this model, the quantity in @eq-notation-for-an-analysis-question is $\coef{T,d}$ at every age $t$.
 Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
