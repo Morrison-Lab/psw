@@ -1,6 +1,6 @@
 A data analysis report answers a question for someone who will act on the answer,
 such as a collaborator, a client, or an agency.
-That reader often stops after the first page,
+That reader may stop after the first page,
 so a report does not keep the order of a paper:
 
 - **Write down the question first, in the reader's words**:
@@ -56,7 +56,7 @@ and says what the data leave open.
 Published advice disagrees about two choices:
 
 - **Methods or results first**: <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-  @ehrenberg1982writing puts the main results before the methods.
+  @ehrenberg1982writing puts the main results before the methods. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   A [handout for a statistical consulting course](https://ubc-stat.github.io/stat-550/schedule/handouts/report-formatting.html) puts the methods first, after a summary.
   Both put the main answer on the first page,
   so start there and choose the later order to suit the reader.
