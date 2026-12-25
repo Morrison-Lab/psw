@@ -18,6 +18,7 @@ format:
 Many lecture notes, slides, and labs show code that students read, run, and change.
 This chapter gives the rules for that code and for the labs that use it.
 The [Writing exercises](exercises.qmd) chapter gives the rules for exercises and their solutions, in labs as in the notes.
+The [Dividing notes into units](note-units.qmd) chapter gives the rules for definitions, [results](@mcs:def-result), and remarks.
 The [Writing for teaching](teaching.qmd) chapter gives the other rules for teaching materials.
 
 # Writing labs

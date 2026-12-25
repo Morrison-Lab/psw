@@ -51,6 +51,7 @@ Four consequences follow for how you write.
   A learner also meets other notations in other textbooks and papers.
 
 The rest of this chapter gives the rules for teaching materials.
+The [Dividing notes into units](note-units.qmd) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes.
 The [Writing exercises](exercises.qmd) chapter gives the rules for exercises and their solutions.
 The [Writing code for teaching](teaching-code.qmd) chapter gives the rules for labs and for the code that readers see.
 The chapters on [paper organization](paper-organization.qmd) and [manuscript submission](manuscript-submission.qmd) give the rules for papers.
@@ -75,204 +76,6 @@ Pose each task as an exercise, give students time to try it, and then show the s
 ## Plan the lessons before writing the pages
 
 {{< include teaching/lesson-plan.qmd >}}
-
-# Build every unit from smaller atomic units
-
-Make every unit of analysis as concise and minimal as possible.
-The units are mathematical expressions and divs of every kind:
-definitions, theorems, lemmas, corollaries, examples, remarks and proofs.
-When a unit grows complicated, do not write the complexity into it.
-Abstract the complexity out into smaller, atomic definitions, results and expressions,
-each with its own name and identifier,
-and glue the pieces together with hyperlinks.
-
-This is the compositional approach of [modular programming](https://en.wikipedia.org/wiki/Modular_programming):
-a program is built from small, single-purpose modules that call one another,
-and a maintainer changes one module without reading the rest.
-The notes work the same way.
-A theorem links to the definitions it uses,
-a proof links to the lemmas it uses,
-and an expression is written with the named pieces it is built from.
-
-- A display holds one idea.
-  Name each meaningful sub-expression, give it a macro,
-  and build the display from the names
-  (see [Making expressions concise](notation.qmd#making-expressions-concise)).
-- A div holds one [term](defining-terms.qmd#def-term) or one result.
-  Move a second term, a side property or a long argument into its own div,
-  and link to it from the place that needs it
-  (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
-- A theorem-type div states the result and its hypotheses, and no reasoning.
-  Words that justify the claim ("so", "because", "hence", "therefore", "since") belong in the proof.
-- Never put a result in a `#rem-` div.
-  A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result.
-  When a remark states something that is true, such as an equation with its conditions,
-  move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof,
-  and leave the commentary in the remark, which links to the result
-  (Ezra, 2026-11-07).
-  An example pointer or a worked number is not a result: put it in an `#exm-` div.
-- A remark makes one point.
-  When a remark makes two points that a reader could need separately,
-  split it into two remarks, each titled by its own idea,
-  and link from one to the other when one builds on the other
-  (Ezra, 2026-11-12).
-- A proof states the lemmas it needs and links to them,
-  instead of deriving them in the middle of the argument.
-- Extract a lemma wherever feasible.
-  When a proof, solution or example states a general fact that does not depend on its setting,
-  such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$,
-  give the fact its own lemma div before its first use,
-  and link to it from each place that uses it.
-  Put the lemma on the prerequisite site that owns the topic
-  ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)),
-  not in the course page that needs it.
-  Extract a lemma from a passage when you edit that passage anyway,
-  and do not sweep existing content.
-- A link replaces a repeated explanation.
-  If a piece is already written, link to it instead of writing it a second time.
-
-When a unit still looks long, ask what could be named and moved out.
-
-::: {#exm-atomic-units}
-
-# Splitting one long definition
-
-<!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
-
-> ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients. <!-- check-term-links: allow: the quoted counter-example shows the wording to avoid, and the terms are not the point -->
->
-> ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both. <!-- check-term-links: allow: the quoted example names the estimator without defining it -->
-
-The ✅ version lets a later chapter link to the penalty function alone,
-and each piece fits on a slide.
-
-:::
-
-::: {#exm-one-point-remark}
-
-# Splitting a remark that makes two points
-
-> ❌ One remark says that the prediction error of a [fitted value](notation.qmd#def-fitted-value) is the negative of its residual,
-> and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
->
-> ✅ Two remarks: one titled "Prediction errors and residuals" makes the first point,
-> and one titled "Expected squared prediction error" makes the second.
-
-The ✅ version lets a page about the expected squared prediction error link to the second remark alone,
-without sending the reader through the comparison with residuals.
-
-:::
-
-# Choose a remark or a callout by what the block is about
-
-A remark and a callout look alike,
-so choose between them by what the block says.
-A reader should be able to tell from the box alone
-whether a block belongs to the mathematical development
-or speaks to the reader about something else.
-
-- A remark (`#rem-`) holds commentary on the definition, result, or example just before it,
-  such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.
-  A synonym stays in the div of the [term](defining-terms.qmd#def-term) it names,
-  as the "Name the synonyms" guideline in the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section says.
-- A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
-  - `.callout-warning` holds a common mistake the reader might make.
-  - `.callout-tip` holds study or software advice, such as an R idiom.
-  - `.callout-note` holds course logistics or a note about the document itself.
-
-A limit on what a result says is a remark,
-because it is about the math.
-A mistake that readers often make
-when they apply the result is a callout,
-because it speaks to the reader.
-
-::: {#exm-remark-or-callout}
-
-# Moving a software tip out of a remark
-
-<!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
-
-> ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function),
-> a remark says: "R's `plogis()` computes this function."
->
-> ✅ That sentence goes in a `.callout-tip` after the definition.
-> A remark after the definition says that some texts denote the function by the Greek letter sigma.
-
-The ✅ version keeps the remark about the definition itself
-and puts the advice on using R where a reader looks for advice.
-
-:::
-
-[]{#choose-unboxed-prose-or-a-div}
-
-{{< include teaching/prose-or-div.qmd >}}
-
-# Give each defined term its own div
-
-[Defining terms clearly](defining-terms.qmd#guidelines-for-defining-terms)
-covers what a good definition contains.
-For teaching materials, four further rules keep definitions findable.
-
-- Replace a bolded keyword in running prose with a `#def-` div.
-  A bolded keyword usually marks an inline definition.
-- Define one term per `#def-` div.
-  A term defined inside another term's div, or two terms joined in one title
-  ("Regression and classification"), has no identifier of its own,
-  so nothing can link to it.
-- Never nest one theorem-type div inside another.
-  The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`.
-  A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), <!-- check-term-links: allow -->
-  gets its own div after the general case, and the two link to each other.
-- Keep only the definition in a `#def-` div.
-  Put the properties of the defined object, such as the symmetry and idempotence of a matrix,
-  in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known.
-  Each abstract div then gets its own example, as the rule below requires.
-
-Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](defining-terms.qmd#def-term) that it uses
-to that term's definition (Ezra, 2026-11-09),
-with `@def-id` or a link to the `#def-id` anchor.
-A reader of the result can then reach the meaning of every term in it.
-A result with no defined term to link, such as an identity between numbers,
-says so in an `<!-- check-result-definition-links: allow: reason -->` comment.
-The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
-
-Every alternative name for the same concept stays in the div of the term it names
-and is treated like the primary name:
-it appears in the div title and is bold where it first appears in the definition.
-Name synonyms and near-synonyms where the term is defined,
-and say which one the notes use.
-A student who encounters one name here and another in a textbook
-cannot tell whether the difference matters.
-For a near-synonym, name the seam:
-critical points include the stationary points
-and also the points where the derivative does not exist.
-
-# State the notation and its alternatives
-
-When a symbol or convention has more than one common form,
-state the one the notes use and name the others a reader will encounter elsewhere.
-Put the alternatives in the definition div or in a callout beside it.
-For example, some sources include 0 in the natural numbers and others exclude it,
-so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
-
-# Lead with the simplest correct form of a definition
-
-Define a quantity in the form that needs the fewest symbols,
-and state the textbook form as a theorem that follows.
-For example, define [variance](defining-terms.qmd#def-variance-expression-and-prose) as the mean squared deviation $\operatorname{E}\left[\operatorname{devn}(X)^2\right]$,
-where $\operatorname{devn}(X) = X - \operatorname{E}[X]$,
-and then prove that it equals $\operatorname{E}[X^2] - (\operatorname{E}[X])^2$.
-
-Parsimony outranks convention when choosing a primary definition.
-The conventional form still appears in the notes, as a named result.
-
-# Reuse one written version of each result
-
-When several courses or repositories have already written the same definition, theorem, or exercise,
-compare the versions on notation, decomposition, parsimony, and clarity.
-Use the best one, or merge them, and make it the single copy.
-Other places include or link to that copy
-instead of keeping a second wording that can drift.
 
 # Match datasets and assignments to the reference texts
 
@@ -792,7 +595,7 @@ a definition, a distinct step or a named result can be short.
 
 A note sheet is a reference table of formulas with brief labels and no prose.
 This is one case of
-[building every unit from smaller atomic units](#build-every-unit-from-smaller-atomic-units).
+[building every unit from smaller atomic units](note-units.qmd#build-every-unit-from-smaller-atomic-units).
 Give each concept its own row.
 A row holds one formula and one short label.
 
@@ -1026,32 +829,6 @@ and lets a script check that the points sum to the total.
   [Put the content first](citations-evidence.qmd#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title,
   because a bare citation key renders as the author list.
-
-# Finish each unit completely
-
-Complete each sentence, step, [term](defining-terms.qmd#def-term), result and exercise,
-and do not leave part of it implied, merged into a neighbor, or half done.
-A reader should never have to finish a unit for you.
-Several rules in this guide are cases of this one:
-
-- **Sentence.**
-  Write each sentence [in words or in math, not both](mathematical-writing.qmd#write-each-sentence-in-words-or-in-math-not-both),
-  so a hybrid becomes one complete sentence of each kind.
-- **Step.**
-  Give each operation [its own line and justification](notation/one-operation-per-step.qmd),
-  and do not "cancel" several operations as one step.
-- **Term.** <!-- check-term-links: allow -->
-  [Give each defined term its own div](#give-each-defined-term-its-own-div),
-  and keep equalities and equivalences out of the definition by stating them as results.
-- **Result.**
-  [Restate a result](exercises.qmd#pair-each-exercise-with-its-solution) first derived in a solution as a theorem after the exercise,
-  so the result stands alone.
-- **Exercise.**
-  [Split an exercise with several parts](exercises.qmd#pair-each-exercise-with-its-solution),
-  so each exercise asks for one thing.
-
-When you catch yourself taking a shortcut, finish the unit instead.
-A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
 
 # Rules that apply to all writing
 
