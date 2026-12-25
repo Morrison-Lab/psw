@@ -11,6 +11,8 @@ format:
     output-file: manuscript-submission.docx
 ---
 
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
+
 This chapter collects the conventions that journals expect
 of a research manuscript at submission.
 Apply them by default, without waiting for a reviewer to ask.
@@ -143,7 +145,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -162,6 +164,11 @@ Give enough detail that another analyst could reproduce the analysis:
   Do not restate every cell.
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 ## Discussion
 
@@ -301,6 +308,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 # Statistics and numbers
 
+## Format each number
+
 - Give each estimate with its 95% [confidence interval](defining-terms.qmd#def-confidence-interval),
   in one consistent format,
   such as "0.82 (95% CI, 0.71 to 0.95)".
@@ -352,6 +361,26 @@ Check the EQUATOR Network website for the current version of a guideline before 
   rather than typing it into the prose.
   A typed number goes stale when the data or the analysis changes,
   and nothing warns you that it no longer matches the tables.
+
+## Do not sort results by significance {#significance}
+
+{{< include manuscript-submission/significance.qmd >}}
+
+## Give absolute effects beside relative ones {#absolute-and-relative}
+
+{{< include manuscript-submission/absolute-and-relative.qmd >}}
+
+## Describe a confidence interval without misreading it {#interval-misreadings}
+
+{{< include manuscript-submission/interval-misreadings.qmd >}}
+
+## Report a Bayesian analysis in full {#bayesian-analysis}
+
+{{< include manuscript-submission/bayesian-analysis.qmd >}}
+
+## Give the number beside a word such as "likely" {#probability-words}
+
+{{< include manuscript-submission/probability-words.qmd >}}
 
 # Supplement
 
@@ -490,8 +519,9 @@ Before calling a manuscript ready:
 7. Every abbreviation is defined at first use
    in the abstract, the text, and each table and figure.
 8. Every estimate has a 95% CI,
+   or a [credible interval](#bayesian-analysis) in a Bayesian analysis,
    is phrased as an estimate,
-   and shares its decimal places with its CI,
+   and shares its decimal places with its interval,
    and *P* values and decimals follow
    [Statistics and numbers](#statistics-and-numbers).
 9. The main text has no pipeline or audit notes,

@@ -1,6 +1,6 @@
 <!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 
-The [Pair each exercise with its solution](teaching.qmd#pair-each-exercise-with-its-solution) section
+The [Pair each exercise with its solution](exercises.qmd#pair-each-exercise-with-its-solution) section
 splits a multipart exercise into separate exercises.
 An exam question may keep its parts,
 but give each part one task.
