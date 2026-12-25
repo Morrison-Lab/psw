@@ -28,6 +28,11 @@ If the case $x < 0$ needs the same argument, say so in the proof.
 
 :::
 
+[]{#make-the-statement-stand-alone}
+Write the statement of a theorem so that it stands alone.
+A reader who jumps to the theorem should not need the assumptions in the paragraph before it,
+so repeat them in the statement.
+
 A statement that lists many hypotheses and many conclusions is too long for one sentence.
 Halmos says that "a list of eight hypotheses ... and a list of six conclusions do not a theorem make;
 they are a badly expounded theory",

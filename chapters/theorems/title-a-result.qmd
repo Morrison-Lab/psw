@@ -15,7 +15,7 @@ and the sentence says what the result states.
 The title may leave out hypotheses that the statement gives,
 such as "if the step size is small enough".
 The statement itself still stands alone,
-as the [State a theorem in one short sentence](#state-a-theorem-in-one-short-sentence) section asks.
+as the [State a theorem in one short sentence](#make-the-statement-stand-alone) section asks.
 This rule covers results only:
 a definition's title names the [term](defining-terms.qmd#def-term) it defines,
 and an example's title names what the example does.

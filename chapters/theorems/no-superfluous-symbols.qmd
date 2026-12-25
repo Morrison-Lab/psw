@@ -7,7 +7,7 @@ Delete the symbol, or use it in the statement that needs it.
 
 :::{#exm-superfluous-symbol}
 
-### Deleting a symbol that is named and never used
+### Deleting a symbol that nothing refers to
 
 <!-- no-figure: the example compares two wordings of a statement, so there is no data, model, or result to plot -->
 
@@ -23,8 +23,10 @@ Halmos gives this sentence as his example
 :::
 
 When you apply a displayed relation to a second object, name the relation or restate it, rather than citing its tag.
-Halmos calls "$g$ also satisfies (*)" "logical and alphabetical nonsense"
-and advises "(*) remains satisfied if $f$ is replaced by $g$",
+<!-- check-literal-math-letters: allow: Halmos's own letters, in a quotation -->
+Halmos calls "$g$ also satisfies (\*)" "logical and alphabetical nonsense"
+<!-- check-literal-math-letters: allow: Halmos's own letters, in a quotation -->
+and advises "(\*) remains satisfied if $f$ is replaced by $g$",
 or, better, giving the relation a name
 [@halmos1970write, section 15].
 A named relation also lets the reader find it without hunting for a tag.
@@ -35,7 +37,7 @@ A named relation also lets the reader find it without hunting for a tag.
 
 <!-- no-figure: the example compares two wordings of a statement, so there is no data, model, or result to plot -->
 
-> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) satisfies Equation 3, which says that the estimator's expected value equals the parameter.
+> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) satisfies Equation 3, which says that the [estimator](@sds:def-estimator)'s expected value equals the parameter.
 > The sample [variance](defining-terms.qmd#def-variance-expression-and-prose) also satisfies Equation 3.
 >
 > ✅ The sample mean is an unbiased estimator of the [population](defining-terms.qmd#def-population) mean.

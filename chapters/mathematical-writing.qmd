@@ -355,10 +355,6 @@ A bold case label at the start of a bullet stays a label,
 as the rule to [put lists in bullet points](conciseness.qmd#put-lists-in-bullet-points) asks for a case analysis:
 a bullet list already shows that its items are parallel cases.
 
-Write the statement of a theorem so that it stands alone.
-A reader who jumps to the theorem should not need the assumptions in the paragraph before it,
-so repeat them in the statement.
-
 # Display and number the formulas that matter
 
 Put each important formula on a line by itself.
@@ -482,6 +478,7 @@ Rule | Where it appears
 Define every variable when you introduce it | [Defining terms](defining-terms.qmd#guidelines-for-defining-terms)
 Use one notation for one quantity, and one quantity for each notation | [Notation for functions and variables](functions-variables.qmd#matching-names-and-notation)
 Motivate a result before you derive it | [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it)
+Use a direct proof where one will do, not a proof by contradiction | The [Choose the proof that fits the claim](theorems.qmd#choose-the-proof-that-fits-the-claim) section
 Avoid strings of nouns used as adjectives | [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs)
 Avoid unnecessary jargon | [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)
 Keep "this" and "also" out of consecutive sentences | [Keep "this" and "also" out of consecutive sentences](word-choice.qmd#keep-this-and-also-out-of-consecutive-sentences)

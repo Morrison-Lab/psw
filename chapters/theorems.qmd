@@ -48,7 +48,7 @@ These rules cover the title and the statement of a [result](@mcs:def-result).
 
 ## State every hypothesis that the result needs
 
-{{< include mathematical-writing/state-every-hypothesis.qmd >}}
+{{< include theorems/state-every-hypothesis.qmd >}}
 
 ## Use no symbol that the statement does not need
 
@@ -78,4 +78,4 @@ These rules cover the choice of a proof and what the proof may cite.
 
 ## Frame a result as a case of a standard result, and cite it <!-- check-and-in-titles: allow: the citation is the purpose of the framing --> {#frame-a-result-as-a-case-of-a-standard-result-and-cite-it}
 
-{{< include mathematical-writing/frame-as-standard-result.qmd >}}
+{{< include theorems/frame-as-standard-result.qmd >}}

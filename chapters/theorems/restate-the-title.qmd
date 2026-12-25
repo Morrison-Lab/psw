@@ -10,7 +10,7 @@ It also names its symbols, so that the formula after it needs no further explana
 
 ::: {#exm-result-statement-two-forms}
 
-### The logistic derivative in words and in symbols
+### The logistic derivative in words, then in symbols
 
 <!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
 

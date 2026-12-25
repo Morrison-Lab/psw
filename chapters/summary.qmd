@@ -179,7 +179,7 @@ Follow its link for the reasons and the exceptions.
 - [Use the present tense](mathematical-writing.qmd#use-the-present-tense)
   for what the text states, defines, and shows: "we show", not "we will show".
 - [Introduce a theorem with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence),
-  and state it so that it stands alone.
+  and [state it so that it stands alone](theorems.qmd#make-the-statement-stand-alone).
 - [State every hypothesis that the result needs](theorems.qmd#state-every-hypothesis-that-the-result-needs), <!-- check-title-references: allow: the entry states the rule itself -->
   and give the counterexample that shows why in a remark.
   Title the remark with what can happen without the hypothesis,
