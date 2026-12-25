@@ -154,6 +154,10 @@ Follow its link for the reasons and the exceptions.
   Compare that translation with the original.
 - [Keep every formula](mathematical-writing.qmd#keep-the-formula-when-you-reword-the-passage) when you reword a passage:
   change a symbol that is out of date, and leave the rest of the formula as it was.
+- [Give the formula when you ask a person or an AI assistant for code](mathematical-writing.qmd#state-an-analysis-as-a-formula-when-you-ask-for-code):
+  define each symbol, with its units and the name of its column in the data,
+  state each assumption that the formula does not show,
+  and state the quantity to report in terms of the model's parameters.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
   not a fragment that reads as a label.
 - [Spell out a number used as an adjective](mathematical-writing.qmd#write-numbers-according-to-how-they-are-used),
