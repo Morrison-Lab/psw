@@ -43,7 +43,7 @@ no narrower than its argument needs.
 An author wants to show that a [stationary point](@vcods:def-stationary-point)
 need not be a [global minimizer](@mds:def-global-minimizer).
 <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
-The author's example is the function $f(x) = x^3$ at $x = 0$:
+The author's example is the [function](@mcs:def-function) $f(x) = x^3$ at $x = 0$:
 
 > <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
 > ❌ The derivative $3x^2$ equals zero only at $x = 0$,
@@ -60,8 +60,8 @@ The author's example is the function $f(x) = x^3$ at $x = 0$:
 > so $0$ is not a global minimizer.
 
 The claim with "only" is true.
-The word adds that the derivative is not zero at any other point,
-and neither sentence of the proof uses that fact.
+The word adds that the [derivative](@mds:def-derivative) is not zero at any other point,
+and neither sentence of the [proof](@mcs:def-proof) uses that fact.
 The word would belong in a proof that the function has no other stationary point.
 
 :::
