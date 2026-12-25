@@ -12,7 +12,7 @@ If you need the number in another unit,
 look for it in the source, or compute it from the source's data.
 Do not get it by changing the noun.
 
-The rule to [check each summary](#check-summaries) asks for the same care with the numbers in your own text.
+The rule to [check each summary](supporting-claims.qmd#check-summaries) asks for the same care with the numbers in your own text.
 
 ::: {#exm-keep-the-sources-unit}
 

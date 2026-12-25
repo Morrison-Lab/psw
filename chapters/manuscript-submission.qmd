@@ -121,7 +121,7 @@ use the [CRediT taxonomy](https://credit.niso.org/).
   and name that strategy.
 - If a [limitation](#limitations) could change the main finding,
   state it in the abstract.
-- [Check the abstract](citations-evidence.qmd#check-summaries) against the main text,
+- [Check the abstract](supporting-claims.qmd#check-summaries) against the main text,
   and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations,
   and references to tables or figures.

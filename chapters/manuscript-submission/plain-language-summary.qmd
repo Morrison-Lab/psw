@@ -26,7 +26,7 @@ An abstract with a few words swapped still has the abstract's order, detail, and
   how sure you are,
   and what the finding does not show.
 - **Make the same claim as the paper**:
-  [Compare the summary with the paper](citations-evidence.qmd#check-summaries),
+  [Compare the summary with the paper](supporting-claims.qmd#check-summaries),
   as you would an abstract.
   Everyday words can drop a limit that the technical words carried:
   "is associated with" often turns into "raises".

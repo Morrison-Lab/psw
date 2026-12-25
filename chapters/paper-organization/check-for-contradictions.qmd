@@ -53,7 +53,7 @@ say so where the reader meets the second one,
 and give the reason.
 
 Two other rules ask for a similar reading.
-[Checking a summary](citations-evidence.qmd#check-summaries) compares the summary with the text that it summarizes,
+[Checking a summary](supporting-claims.qmd#check-summaries) compares the summary with the text that it summarizes,
 and [keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) asks whether the text still flows after an edit.
 The four comparisons apply to any two statements in the document.
 
