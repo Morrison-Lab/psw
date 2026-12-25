@@ -1,0 +1,13 @@
+A bare "error" does not say what is measured,
+on which data,
+or whether it is a value computed from one sample or an expectation.
+Every use of "error" (and of "loss") names three items:
+
+- the quantity measured, such as the [squared prediction error](@lds:def-squared-prediction-error)
+- the data that it is computed on, such as the [training set](@lds:def-training-set), the [validation set](@lds:def-validation-set), the [test set](@lds:def-test-set), or the [population](defining-terms.qmd#def-population)
+- whether it is a sample value or an expectation
+
+For example, write "the prediction error on the validation set",
+or "the expected squared prediction error",
+and never "the error" or "the smallest error".
+A term that already carries all three, such as the [generalization error](@sds:def-generalization-error), can stand alone after its definition.

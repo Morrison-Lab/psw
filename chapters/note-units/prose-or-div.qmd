@@ -127,7 +127,7 @@ so it moves to a `#def-` div.
 The excerpt shows only the choice of box:
 in full notes, an exercise comes before the definition and an example follows it,
 as the rule to [ask before defining](exercises.qmd#ask-before-defining) requires,
-and as the [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure) section requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd -->
+and as the [Show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) section requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd -->
 
 :::
 
