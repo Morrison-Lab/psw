@@ -325,17 +325,20 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Summarize roughly symmetric data with the mean (SD),
   skewed data with the median (IQR),
   and categorical data with counts and percentages.
-- []{#sd-not-se}Describe how much the data vary with the [standard deviation](@pds:def-sd),
+- []{#sd-not-se}When you summarize data with a mean,
+  describe how much the data vary with the [standard deviation](@pds:def-sd),
   not with the standard error of the mean,
   and write "mean (SD)", not "mean ± SD" [@lang2015sampl].
-  The standard error says how precisely the sample estimates the mean,
+  The standard error of the mean is the estimated standard deviation of the sample mean over repeated samples.
+  It says how precisely the sample estimates the mean,
   and it shrinks as the sample grows.
   A reader who sees "±" cannot tell which of the two follows it.
-  For the 60 tooth lengths in R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html):
+  For the lengths of tooth-growth cells (odontoblasts) in 60 guinea pigs,
+  from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html):
 
-  > ❌ The mean length was 18.8 ± 1.0.
+  > ❌ The mean cell length was 18.8 ± 1.0.
   >
-  > ✅ The mean (SD) length was 18.8 (7.6).
+  > ✅ The mean (SD) cell length was 18.8 (7.6).
 
   The ❌ version gives the standard error without saying so,
   and makes the lengths seem far less varied than they are.
@@ -352,11 +355,14 @@ Check the EQUATOR Network website for the current version of a guideline before 
   Use digits for measurements and statistics.
 - Follow the journal's conventions for units and thousands separators,
   with a space between a number and its unit ("5 mg").
-- []{#planned-or-exploratory}Report the plan of the analysis as well as its numbers [@lang2015sampl]:
-  - which analyses you planned before you saw the data, and which are exploratory;
+- []{#planned-or-exploratory}Report how you did the analysis as well as its numbers [@lang2015sampl]:
+  - which analyses you planned before you saw the data,
+    and which are exploratory;
   - how you treated outliers;
-  - whether each test was one-sided or two-sided, with the reason for a one-sided test;
-  - the smallest effect that would matter in practice.
+  - whether each test was one-sided or two-sided,
+    with the reason for a one-sided test;
+  - when you can state it, the smallest effect that would matter in practice
+    (in a clinical study, the smallest clinically important difference).
 - Name the estimand and the estimator for every effect,
   for example "the average treatment effect on the treated,
   estimated with the Callaway and Sant'Anna
