@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:12:40 (PST)
+Last modified: 2026-12-24 20:29:11 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -131,7 +131,7 @@ If the question is only descriptive or predictive, say that instead, and do not 
 
 > **NOTE:**
 >
-> **Example 1 (Stating a causal aim and its assumptions)**  
+> **Example 1 (Stating a causal aim)**  
 >
 > The [`nlschools` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/nlschools.html) in the R package MASS record the language test scores of 2287 Dutch pupils, aged about 11, and whether each pupil’s class also held pupils from the grade below. Both reports below use the same regression model.
 >
