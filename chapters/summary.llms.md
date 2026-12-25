@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:28:00 (PST)
+Last modified: 2026-12-25 00:39:36 (PST)
 
 > **NOTE:**
 >
@@ -358,6 +358,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
 - [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
 - [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
+- [Finish the analysis plan](../chapters/writing-to-think.llms.md#analysis-plan), which is part of that draft, before you see the outcomes. Make it specific enough that a colleague would run the same analysis. Report each departure from it, with the reason.
 - [Give each revision pass one main job](../chapters/writing-to-think.llms.md#revise-in-passes): the argument first, then the paragraphs, and then the sentences. Ask someone who has not seen the draft to read it.
 
 Back to top
