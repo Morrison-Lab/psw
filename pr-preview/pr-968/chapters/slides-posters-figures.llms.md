@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:12:37 (PST)
+Last modified: 2026-12-24 23:41:27 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -47,9 +47,9 @@ A visitor decides from a few steps away whether to stop at a poster, and often r
 > >
 > > ✅ Ozone in New York averaged 62 parts per billion on days that reached 80 degrees Fahrenheit, and 23 parts per billion on cooler days.
 >
-> The ❌ version names the topic, so a visitor must read the poster to learn what it found. The ✅ version is one plain sentence, so the poster gives the intervals beside it, and says there that 37 of the 153 days have no ozone reading.
+> The ❌ version names the topic, so a visitor must read the poster to learn what it found. The ✅ version states the finding in one plain sentence. Beside that sentence, the poster also gives the uncertainty of each average, and says that 37 of the 153 days have no ozone reading.
 
-People disagree about how much of a poster the main finding should fill. Mike Morrison’s billboard design, often called \#betterposter, puts one plain sentence across the middle. The geoscientist Martin Trauth [objects](https://www.insidehighered.com/news/2019/06/24/theres-movement-better-scientific-posters-are-they-really-better) that the sentence wastes space that the content needs. Two studies compared the design with traditional posters:
+People disagree about how much of a poster the main finding should fill. [Mike Morrison](https://www.everythinghertz.com/guests/mike-morrison)’s billboard design, often called \#betterposter, puts one plain sentence across the middle. The geoscientist [Martin Trauth](https://www.uni-potsdam.de/en/geo/institute/members/trauth-martin-h) [objects](https://www.insidehighered.com/news/2019/06/24/theres-movement-better-scientific-posters-are-they-really-better) that the sentence wastes space that the content needs. Two studies compared the design with traditional posters:
 
 - Lewis et al. ([2025](#ref-lewis2025poster)) compared 94 people at a medical conference. Each was randomly assigned to read a traditional poster or a billboard poster with the same content. On a 10-question test, the billboard group averaged 7.3 and the traditional group 6.8, a difference that was not statistically significant. On the two questions about the main message, the billboard group averaged 1.8 out of 2 and the traditional group 1.5. The authors call that second comparison exploratory.
 - Oronje et al. ([2024](#ref-oronje2024billboard)) asked for opinions at two conferences, one of which had posters of both kinds. Of the 33 visitors who answered there, 82% preferred the billboard design for understanding the main message, and 67% preferred the traditional design for understanding the details and the rigor of the study. Morrison is an author of this preprint.
