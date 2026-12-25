@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:01:03 (PST)
+Last modified: 2026-12-24 23:23:03 (PST)
 
 > **NOTE:**
 >
@@ -14,11 +14,14 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Eight chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Ten chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
+- [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
+- [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) covers the data, examples, and figures in teaching materials.
+- [Laying out teaching materials](../chapters/teaching-layout.llms.md) covers the pages, headings, slides, and note sheets of teaching materials.
 - [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
@@ -62,6 +65,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 
 - Terms, notation, and evidence:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
+  - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
@@ -79,6 +83,9 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
+  - [Dividing notes into units](../chapters/note-units.llms.md)
+  - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md)
+  - [Laying out teaching materials](../chapters/teaching-layout.llms.md)
   - [Writing exercises](../chapters/exercises.llms.md)
   - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)

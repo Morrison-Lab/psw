@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:01:03 (PST)
+Last modified: 2026-12-24 23:23:03 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ When a journal asks for a revision, you return the revised manuscript with a res
 # 3 Decide what to change
 
 - **Treat a misreading as a problem with the text.** Another reader may misread the sentence in the same way, so revise it even when you believe that it was clear.
-- **Run an analysis that a reviewer asks for** when it is feasible. Report the outcome in the response, and give your reason if you leave it out of the paper.
+- **Run an analysis that a reviewer asks for** when it is feasible. Report the outcome in the response and in the paper, and say in the paper that a reviewer asked for the analysis, because you did not plan it. If it does not fit in the main text, put it in the supplement.
 - **Say so when you disagree or decline a request.** Give your reason in the response, such as that the request goes beyond the scope of the paper. You can offer to make the change if the editor wants it.
 - **Stay polite to every reviewer.** If you suspect that a reviewer is biased, write to the editor separately.
 - **Write twice when you are angry.** Keep the first draft of the response to yourself, and write the version that you send on a later day.
