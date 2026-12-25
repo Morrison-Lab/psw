@@ -43,7 +43,7 @@ and 2772 g for the 74 mothers who did.
   which is the ratio of the two means.
 
 The second panel repairs only the axis.
-A paper should also plot the difference of 284 g with its confidence interval,
+A paper should also plot the difference of 284 g with its [confidence interval](defining-terms.qmd#def-confidence-interval),
 as the second rule above says.
 
 ```{r}
