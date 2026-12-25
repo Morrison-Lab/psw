@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:00:00 (PST)
+Last modified: 2026-12-25 10:09:30 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -121,7 +121,7 @@ The [Linking terms and making assumptions explicit](../chapters/referring-to-ter
 
   which is symmetric in $X$ and $Y$ at a glance, and not as ${\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). The other forms are results that follow from the definition.
 
-- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $k$ degrees of freedom by its pdf
+- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $k$ degrees of freedom by its probability density function
 
   $$f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),$$
 
@@ -336,7 +336,7 @@ Examples serve several crucial purposes:
 
   **Incorrect:** “The gamma distribution has the kernel $x^{a-1} e^{-x}$, so maximizing it finds the mode.”
 
-  **Correct:** “The gamma density function has the kernel $x^{a-1} e^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density, not for a distribution.
+  **Correct:** “The gamma density function has the kernel $x^{a-1} e^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
 
 - **Missing examples:** Never leave a definition without at least one example.
 

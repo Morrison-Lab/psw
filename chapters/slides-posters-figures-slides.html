@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:00:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:09:30 (PST)</p>
 </section><section class="slide level2"><p>Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.</p>
 </section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="1"><h2>
 <span class="header-section-number">1</span> Guidelines for slide decks</h2>
@@ -455,7 +455,7 @@ Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares
 </section><section id="sec-scientific-figures" class="slide level2" data-number="5"><h2>
 <span class="header-section-number">5</span> Scientific figures</h2>
 </section><section class="slide level2"><p>Include a figure wherever one helps a reader see a definition, an example, or a result. Draw a graph for a relationship between quantities, a diagram for a structure or a process, and a plot of the data for a fitted model or an estimate. Add figures to new work as you write it, and add them to existing chapters that lack them. On a website or slide deck, draw a graph as an interactive <a href="https://plotly.com/r/">plotly</a> figure where feasible, and as a 3D plotly figure where a third dimension shows the idea, such as a surface over two parameters. In static formats, such as PDF, Word, and PowerPoint, still render every 3D plot and other interactive figure, as a noninteractive version of it (Ezra, 2026-11-10). A note that sends readers to the HTML version does not replace the figure.</p>
-<p>When a definition or example graphs a model whose parameters are chosen rather than fitted to data, such as a density with a given mean and covariance, make the graph interactive in HTML output, slide decks included (Ezra, 2026-11-10). Give each parameter a slider, a numeric entry box, or both, and redraw the graph as the reader changes them. Start each control at the value the text uses, so the prose about that value describes the graph as it first appears, and in static formats draw the graph at those starting values. A graph of a model fitted to data stays fixed, because its parameters come from the data. In Quarto, build the graph with <a href="https://quarto.org/docs/interactive/ojs/">Observable JS</a> cells, which run in both the website and the slides:</p>
+<p>When a definition or example graphs a model whose parameters are chosen rather than fitted to data, such as a density function with a given mean and covariance, make the graph interactive in HTML output, slide decks included (Ezra, 2026-11-10). Give each parameter a slider, a numeric entry box, or both, and redraw the graph as the reader changes them. Start each control at the value the text uses, so the prose about that value describes the graph as it first appears, and in static formats draw the graph at those starting values. A graph of a model fitted to data stays fixed, because its parameters come from the data. In Quarto, build the graph with <a href="https://quarto.org/docs/interactive/ojs/">Observable JS</a> cells, which run in both the website and the slides:</p>
 <ul>
 <li>Make a slider with a numeric box beside it with <code>Inputs.range</code>, and a numeric box alone with <code>Inputs.number</code>.</li>
 <li>Draw a 2D graph with <a href="https://observablehq.com/plot/">Observable Plot</a>, and a 3D surface with <a href="https://plotly.com/javascript/3d-surface-plots/">plotly.js</a>.</li>

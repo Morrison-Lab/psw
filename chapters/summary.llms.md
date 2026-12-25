@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:00:00 (PST)
+Last modified: 2026-12-25 10:09:30 (PST)
 
 > **NOTE:**
 >
@@ -241,7 +241,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 # 4 Words
 
-- [Prefer plain words to Latin-derived ones](../chapters/word-choice.llms.md) where a plain word says the same thing.
+- [Prefer plain words to Latin-derived ones](../chapters/word-choice.llms.md#prefer-old-english-words) where a plain word says the same thing.
 - [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language).
 - [Check a sentence again after you make it more precise](../chapters/word-choice.llms.md#recheck-precise-sentences). Each detail that the edit added is a new claim.
 - [Follow an abstract statement with an example](../chapters/word-choice.llms.md#follow-an-abstract-statement-with-an-example).

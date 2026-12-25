@@ -4,15 +4,86 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:00:00 (PST)
+Last modified: 2026-12-25 10:09:30 (PST)
 
 > **NOTE:**
 >
 > This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
-# 1 Avoid vague and metaphorical language
+A reader understands a text sooner when its words are plain, precise, and used the same way each time.
 
-Write simple, direct prose (Ezra, 2026-11-03). Scientific claims should be precise enough to test. Vague or metaphorical phrases can sound evocative, but they leave the reader guessing at the specific quantity or mechanism you mean. Whenever you can, replace a metaphor with the precise [term](../chapters/defining-terms.llms.md#def-term) for the thing you are describing. Test every word, whatever its part of speech: it must be literally true of what it names or describes. A point does not “sit” at a height, and an estimate does not “live” in an interval. Write that the point is at the height and the estimate is in the interval. No list of phrases is complete, so apply the test to every word instead of looking a phrase up. [Table 1](#tbl-vague-precise) lists some common vague phrases and more precise alternatives.
+# 1 Plain words
+
+Use words that your readers already know, that set the tone you want, and that add something to the sentence.
+
+## 1.1 Prefer Old English words
+
+I recommend trying to replace Latin-derived words and phrases with Old English-derived equivalents ([“Anglish”](https://anglish.org/wiki/Anglish) words) where possible; it generally makes writing simpler and easier to read. Latin words create artificial barriers to understanding. Many Latin-derived words commonly used in scientific writing are composed from roots and affixes which are not commonly used in their basic forms; hence, readers cannot determine the meanings of these words by decomposing them. Instead, they need to memorize the meanings of these words directly. In contrast, the components of composite Anglish words are typically also used individually, so the meanings of the composites can be derived directly. [Table 1](#tbl-latin-anglish-synonyms) lists some common Latinate words and phrases and Anglish alternatives.
+
+| Latin     | Anglish |
+|-----------|---------|
+| prior to  | before  |
+| necessary | needed  |
+
+Table 1: Commonly used Latin words and phrases and Anglish alternatives
+
+See also <https://bark-fa.github.io/Anglish-Translator/>
+
+English has three layers of vocabulary because of its history ([Wikipedia contributors 2026](#ref-wikipedia_history_of_english)):
+
+- [Old English](https://en.wikipedia.org/wiki/Old_English) came to Britain with [Germanic-speaking](https://en.wikipedia.org/wiki/Germanic_languages) settlers in the [mid-5th to 7th centuries](https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain). Its words are the source of the Anglish alternatives above.
+- French and Norman words entered after the [Norman Conquest](https://en.wikipedia.org/wiki/Norman_Conquest) of 1066, about 10,000 of them in [Middle English](https://en.wikipedia.org/wiki/Middle_English), particularly [term](../chapters/defining-terms.llms.md#def-term)s for government, church, law, the military, fashion, and food.
+- [Latin and Greek words](https://en.wikipedia.org/wiki/Latin_influence_in_English) entered in the [Renaissance](https://en.wikipedia.org/wiki/Renaissance), as increased literacy and travel helped writers adopt many foreign words.
+
+Because the borrowed words came in through government, church, law, and learned writing, many of them still read as formal and learned. Their Old English counterparts read as plain and everyday. A reader does not notice this contrast in a single word, but across a paragraph it sets the tone: “commence” and “utilize” sound official, while “begin” and “use” sound direct. When you choose between two synonyms, choose the one whose tone matches your readers and your purpose.
+
+To find a replacement for a word, look the word up on the [Open English Wordnet website](https://en-word.net/) ([source on GitHub](https://github.com/globalwordnet/english-wordnet)). Open English Wordnet groups English words into sets of synonyms, called synsets. A word with several meanings appears in several synsets, one for each meaning, so choose the synset that matches the meaning you intend. Then pick the word in that synset that your readers are most likely to understand easily.
+
+[Overused vocabulary](../chapters/avoid-cliches.llms.md#overused-vocabulary) lists more words, many of them Latin-derived, that writers reach for by reflex, with plainer alternatives.
+
+I am aware that this book, and even this chapter, contains many Latin word choices where there are Anglish alternatives. It is a work in progress, and also, I am not advocating 100% Anglish purity. Use whichever words and phrases you think your readers are most likely to understand easily. Preferring Anglish is merely a useful heuristic to help achieve our ultimate goal of producing clear, easy-to-read writing.
+
+Just to be clear, although I prefer Anglish words, I have no particular preference for Anglish people or culture; it is only a practical consideration, based on the realities of English as the current default language of science and the relatively-recent hybridization of the English language.
+
+## 1.2 Minimize unnecessary jargon
+
+Jargon is vocabulary specific to a field. Some jargon is necessary: a precise technical [term](../chapters/defining-terms.llms.md#def-term) can replace a long explanation, and readers in the field expect it. But jargon becomes a barrier when a normal word would work just as well, or when you use a common word with a special, field-specific meaning without defining it.
+
+Prefer normal words used in their usual sense. When you do need a technical term, define it clearly at first use, then keep using the same term rather than switching between synonyms. When the field itself uses several names for the concept, list them where you define it (see the [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) rule).
+
+> **NOTE:**
+>
+> **Example 1 (Replacing unnecessary jargon)**  
+>
+> > ❌ We leveraged a bespoke pipeline to operationalize the ingestion of heterogeneous data modalities.
+> >
+> > ✅ We wrote a custom program to combine data from several sources.
+>
+> The plain version is shorter, and it states what was actually done.
+
+For each technical word, ask whether it carries meaning that a plainer word would lose. If it does not, replace it with the plainer word. If it does carry necessary meaning but a reader outside your subfield would not understand it, define it clearly at first use.
+
+## 1.3 Leave out words that judge difficulty or add nothing
+
+“Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
+
+Keep the word when it carries meaning. “Just before the loop ends” states a position in time, and deleting “just” changes it.
+
+Write about people in a formal [register](../chapters/avoid-cliches.llms.md#def-register), as in a syllabus’s welcome statement or a course policy. “Whatever” in “whatever your background” reads as a shrug, as if the writer did not mind who the reader is. Keep “whatever” where it quantifies over values, as in “whatever input the function receives, it returns a list”.
+
+A list of the reader’s traits, such as race, gender, background, or personality, earns its place only when the text after it uses them, for example by naming a resource or a policy for one of them. Otherwise the list says nothing a reader can act on; cut it:
+
+> ❌ I want every one of you to succeed, whatever your race, gender, background, or personality.
+>
+> ✅ I want every one of you to succeed.
+
+# 2 Precise words
+
+Each word and each statement should tell the reader exactly what you mean.
+
+## 2.1 Avoid vague and metaphorical language
+
+Write simple, direct prose (Ezra, 2026-11-03). Scientific claims should be precise enough to test. Vague or metaphorical phrases can sound evocative, but they leave the reader guessing at the specific quantity or mechanism you mean. Whenever you can, replace a metaphor with the precise [term](../chapters/defining-terms.llms.md#def-term) for the thing you are describing. Test every word, whatever its part of speech: it must be literally true of what it names or describes. A point does not “sit” at a height, and an estimate does not “live” in an interval. Write that the point is at the height and the estimate is in the interval. No list of phrases is complete, so apply the test to every word instead of looking a phrase up. [Table 2](#tbl-vague-precise) lists some common vague phrases and more precise alternatives.
 
 | Vague or metaphorical | More precise                             |
 |-----------------------|------------------------------------------|
@@ -21,7 +92,7 @@ Write simple, direct prose (Ezra, 2026-11-03). Scientific claims should be preci
 | the signal was strong | the effect size was large                |
 | a huge effect         | a risk ratio of 4.2                      |
 
-Table 1: Vague or metaphorical phrases and more precise alternatives
+Table 2: Vague or metaphorical phrases and more precise alternatives
 
 The precise alternative is not always shorter, but it tells the reader exactly which quantity you measured, which makes your claim verifiable. When a metaphor genuinely aids intuition, state the precise quantity first, then offer the metaphor as a secondary aid.
 
@@ -82,7 +153,7 @@ When you cannot support an added detail, remove it, or replace it with one that 
 
 > **NOTE:**
 >
-> **Example 1 (Making a statement about a p-value more precise)**  
+> **Example 2 (Making a statement about a p-value more precise)**  
 >
 > A study tests a [null hypothesis](https://morrison-lab.github.io/sds/inference.html#def-null-hypothesis) that gives the [test statistic](https://morrison-lab.github.io/sds/inference.html#def-test-statistic) a single [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution). The [p-value](https://morrison-lab.github.io/sds/inference.html#def-p-value) is 0.03. The first draft says:
 >
@@ -101,7 +172,7 @@ When you cannot support an added detail, remove it, or replace it with one that 
 
 The same check applies when the claim rests on a source that you cite: [claim no more than the source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant).
 
-# 2 Follow an abstract statement with an example
+## 2.2 Follow an abstract statement with an example
 
 An abstract or general statement is fine, as long as a concrete example follows it. A vague statement is not: one that names no specific case leaves the reader to invent one, and they may invent the wrong one.
 
@@ -115,7 +186,7 @@ The bullet is general, which is fine. What it lacks is an instance that shows th
 
 When you write a general claim, ask what one specific case of it looks like, and put that case right after the claim.
 
-# 3 Say which thing
+## 2.3 Say which thing
 
 The word *thing* almost never survives a second look. Name the object, quantity, step or idea it stands for.
 
@@ -131,21 +202,35 @@ The plural and the filler phrases built on it (“a number of things”, “othe
 
 If you cannot name the object, quantity, step or idea, the sentence is not yet ready to write.
 
-# 4 Name the referent when a closer noun could take the pronoun
+## 2.4 Choose each preposition on purpose
 
-A reader attaches a pronoun or a demonstrative, such as *it*, *this*, *that*, *which*, or *they*, to the nearest noun phrase before the pronoun that fits the grammar. When that noun phrase is not the one you mean, the sentence still reads smoothly, so the reader takes away the wrong fact without ever being unsure. Rereading your own draft rarely catches the mistake, because you already know the referent. Check the grammar instead of the sense: find the nearest noun phrase before each pronoun, and ask whether that noun phrase is the one you mean. If it is not, replace the pronoun with the noun.
+A preposition states a relationship between two things. Small words such as *of*, *for*, *with* and *using* are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.
 
-> ❌ The lasso shrinks the coefficients toward zero, as ridge regression does, but it sets some of them exactly to zero.
+For each preposition, ask what relationship it states. If you cannot answer in one phrase, replace it with a verb that names the relationship.
+
+> **NOTE:**
 >
-> ✅ The lasso shrinks the coefficients toward zero, as ridge regression does, but the lasso sets some of them exactly to zero.
+> **Example 3 (Naming the relationship)**  
+>
+> > ❌ The error of the prediction is large.
+> >
+> > ✅ The prediction misses the observed outcome by a large amount.
+>
+> *Of* could mean the error the prediction makes, the error in the way it was computed, or an error that belongs to the prediction in some other way. The verb *misses* says which.
+>
+> > ❌ We fit the model for the training set.
+> >
+> > ✅ We estimate the model’s coefficients from the training set.
+>
+> *For* could mean on behalf of, in order to serve, or using. *From* states the relationship exactly: the training set is the source of the estimates.
 
-In the ❌ version, the nearest noun phrase before *it* is “ridge regression”, so the sentence says that ridge regression sets coefficients to zero. Ridge regression shrinks coefficients but does not set them exactly to zero. Rewording the clause does not help if a noun phrase you do not mean still sits closer to the pronoun.
+Keep a plain preposition when it states the relationship exactly, such as *in* for location and *by* for the agent of a passive verb.
 
-Keep a pronoun whose nearest noun phrase is the one you mean:
+# 3 Names of concepts
 
-> ✅ The lasso sets some coefficients exactly to zero, so it also selects variables.
+A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time.
 
-# 5 Give a technical word one meaning
+## 3.1 Give a technical word one meaning
 
 A word that names a technical concept keeps that one meaning on every page. Two fields often use the same word for different concepts. When a reader encounters the word in its second sense, they must stop and work out which concept the sentence means.
 
@@ -167,7 +252,7 @@ Likewise, call the inverse of a covariance matrix the [*concentration matrix*](h
 
 The pds definition of the concentration matrix then lists *precision matrix* as a labeled alias, because many sources use that name.
 
-# 6 Call the distribution Gaussian
+## 3.2 Call the distribution Gaussian
 
 The word *normal* names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means *typical*. When the subject is the distribution, *Gaussian* has no such competing meaning in the same context, so use it.
 
@@ -184,7 +269,7 @@ Use the same word in every phrase built on the distribution:
 
 Keep *normal* where it names a different concept, as in the *normal equations*. Keep *normal* in a quoted title or a cited name, such as `rnorm` in R, where you report what the source calls it.
 
-# 7 Call the exponentiated coefficient an odds multiplier
+## 3.3 Call the exponentiated coefficient an odds multiplier
 
 In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model, a change $\diff \vpredvar$ in the predictors multiplies the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) by $\e{\dprod{\vcoef}{\diff \vpredvar}}$, and a one-unit increase in predictor $j$ multiplies them by $\e{\coef{j}}$. Call that number the *odds multiplier* of the change, not the *odds factor* (Ezra, 2026-11-12). *Multiplier* says what the number does to the odds, while *factor* already has other meanings in these notes:
 
@@ -198,7 +283,7 @@ In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference
 
 The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
 
-# 8 Name the model and the fitting method separately
+## 3.4 Name the model and the fitting method separately
 
 A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:
 
@@ -223,7 +308,7 @@ Rewording around the paradigm word does not fix a sentence that still credits th
 >
 > ✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.
 
-# 9 Name a quantity for what it is
+## 3.5 Name a quantity for what it is
 
 A name should say what kind of thing the quantity is. Each kind of quantity has its own name:
 
@@ -241,7 +326,7 @@ For example, the variance of the outcome given the inputs is the *residual varia
 
 Mention the common name once, as an alias in the definition, and use the accurate [term](../chapters/defining-terms.llms.md#def-term) everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.
 
-# 10 Write the full phrase
+## 3.6 Write the full phrase
 
 Do not leave out words the phrase needs to be complete. A clipped phrase such as “the true mean function” asks the reader to supply the missing words, and the reader may supply different ones than you meant. Readers who are learning English, and readers who read literally, cannot always recover them. Name what the object is a function of, and what it is conditional on.
 
@@ -257,7 +342,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 2 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
+> **Example 4 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
 >
 > > ❌ The outcome variable is the true mean function plus noise.
 > >
@@ -265,7 +350,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 3 (Naming a function in full)**  
+> **Example 5 (Naming a function in full)**  
 >
 > > ❌ The cost is convex in the parameters.
 > >
@@ -277,37 +362,31 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 >
 > > ✅ The cost of the initial parameter vector is 4.2, and each step lowers it. (A value of the cost function at a specific input, so “function” is not needed.)
 
-# 11 Choose each preposition on purpose
+# 4 Words that depend on context
 
-A preposition states a relationship between two things. Small words such as *of*, *for*, *with* and *using* are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.
+Words such as “it”, “above”, “now”, and “also” get their meaning from the text or the time around them, so a reader can take a different meaning from the one you intend.
 
-For each preposition, ask what relationship it states. If you cannot answer in one phrase, replace it with a verb that names the relationship.
+## 4.1 Name the referent when a closer noun could take the pronoun
 
-> **NOTE:**
->
-> **Example 4 (Naming the relationship)**  
->
-> > ❌ The error of the prediction is large.
-> >
-> > ✅ The prediction misses the observed outcome by a large amount.
->
-> *Of* could mean the error the prediction makes, the error in the way it was computed, or an error that belongs to the prediction in some other way. The verb *misses* says which.
->
-> > ❌ We fit the model for the training set.
-> >
-> > ✅ We estimate the model’s coefficients from the training set.
->
-> *For* could mean on behalf of, in order to serve, or using. *From* states the relationship exactly: the training set is the source of the estimates.
+A reader attaches a pronoun or a demonstrative, such as *it*, *this*, *that*, *which*, or *they*, to the nearest noun phrase before the pronoun that fits the grammar. When that noun phrase is not the one you mean, the sentence still reads smoothly, so the reader takes away the wrong fact without ever being unsure. Rereading your own draft rarely catches the mistake, because you already know the referent. Check the grammar instead of the sense: find the nearest noun phrase before each pronoun, and ask whether that noun phrase is the one you mean. If it is not, replace the pronoun with the noun.
 
-Keep a plain preposition when it states the relationship exactly, such as *in* for location and *by* for the agent of a passive verb.
+> ❌ The lasso shrinks the coefficients toward zero, as ridge regression does, but it sets some of them exactly to zero.
+>
+> ✅ The lasso shrinks the coefficients toward zero, as ridge regression does, but the lasso sets some of them exactly to zero.
 
-# 12 Refer to a place in the document by its label
+In the ❌ version, the nearest noun phrase before *it* is “ridge regression”, so the sentence says that ridge regression sets coefficients to zero. Ridge regression shrinks coefficients but does not set them exactly to zero. Rewording the clause does not help if a noun phrase you do not mean still sits closer to the pronoun.
+
+Keep a pronoun whose nearest noun phrase is the one you mean:
+
+> ✅ The lasso sets some coefficients exactly to zero, so it also selects variables.
+
+## 4.2 Refer to a place in the document by its label
 
 Do not use “above” or “below” for a position in a document. The same source renders as a web page, a slide deck and a handout, and each format orders and breaks the content differently, so “above” can point at nothing, or at the wrong thing. Style guides advise “earlier” or “preceding” and “later” or “following” for a position in a document ([Google, n.d.](#ref-google2025style), entry “above”; [Google, n.d.](#ref-google2025style), entry “below”). Prefer the label of the result, figure, table or section, because a label tells the reader what to find and survives a reordering.
 
 > **NOTE:**
 >
-> **Example 5 (Replacing “above” with a label)**  
+> **Example 6 (Replacing “above” with a label)**  
 >
 > > ❌ The next figure draws the fits behind the table above.
 > >
@@ -315,21 +394,7 @@ Do not use “above” or “below” for a position in a document. The same sou
 >
 > The rewrite needs a label on the table, so labeling it is part of the fix. Quarto renders `@tbl-fits` as “Table 2”, and the number follows the table when the page changes. A comparison, such as “a value above the threshold”, does not refer to a position in the document and is fine.
 
-# 13 Leave out words that judge difficulty or add nothing
-
-“Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
-
-Keep the word when it carries meaning. “Just before the loop ends” states a position in time, and deleting “just” changes it.
-
-Write about people in a formal [register](../chapters/avoid-cliches.llms.md#def-register), as in a syllabus’s welcome statement or a course policy. “Whatever” in “whatever your background” reads as a shrug, as if the writer did not mind who the reader is. Keep “whatever” where it quantifies over values, as in “whatever input the function receives, it returns a list”.
-
-A list of the reader’s traits, such as race, gender, background, or personality, earns its place only when the text after it uses them, for example by naming a resource or a policy for one of them. Otherwise the list says nothing a reader can act on; cut it:
-
-> ❌ I want every one of you to succeed, whatever your race, gender, background, or personality.
->
-> ✅ I want every one of you to succeed.
-
-# 14 Give a date or a version instead of a time-relative word
+## 4.3 Give a date or a version instead of a time-relative word
 
 Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” ([Google, n.d.](#ref-google2025style), “Timeless documentation”) and says of “currently”: “Avoid because this word is implied” ([Google, n.d.](#ref-google2025style), entry “currently”). Say which date, version or release the statement holds for.
 
@@ -337,19 +402,19 @@ The guide does not list “recently”, but it fails the same way. In course not
 
 > **NOTE:**
 >
-> **Example 6 (Replacing “recently” with a pointer)**  
+> **Example 7 (Replacing “recently” with a pointer)**  
 >
 > > ❌ A missing *that* is a common cause of garden-path sentences, as we recently saw.
 > >
 > > ✅ A missing *that* is a common cause of garden-path sentences, as [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences) shows.
 
-# 15 Keep “this” and “also” out of consecutive sentences
+## 4.4 Keep “this” and “also” out of consecutive sentences
 
 The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). So avoid using “this” or “also” in two sentences in a row.
 
 > **NOTE:**
 >
-> **Example 7 (Spacing out “this” and “also”)**  
+> **Example 8 (Spacing out “this” and “also”)**  
 >
 > > ❌ This model also fits the training data well. This fit also holds on the test set.
 > >
@@ -358,55 +423,6 @@ The Stanford course notes on mathematical writing say to “avoid words like ‘
 > The ❌ pair uses “this” and “also” in both sentences. The ✅ pair rewords the sentences but keeps both claims, and uses “also” once and “this” not at all, without a synonym such as “too” in the second sentence.
 
 The same point of the notes says to “use parallelism when parallel concepts are being discussed” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). A word repeated to make two statements parallel is repeated on purpose, so keep it, as [Repeat the wording of parallel results, then point out the difference](../chapters/mathematical-writing.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
-
-# 16 Minimize unnecessary jargon
-
-## 16.1 Replace jargon with a normal word
-
-Jargon is vocabulary specific to a field. Some jargon is necessary: a precise technical [term](../chapters/defining-terms.llms.md#def-term) can replace a long explanation, and readers in the field expect it. But jargon becomes a barrier when a normal word would work just as well, or when you use a common word with a special, field-specific meaning without defining it.
-
-Prefer normal words used in their usual sense. When you do need a technical term, define it clearly at first use, then keep using the same term rather than switching between synonyms. When the field itself uses several names for the concept, list them where you define it (see [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms)).
-
-> **NOTE:**
->
-> **Example 8 (Replacing unnecessary jargon)**  
->
-> > ❌ We leveraged a bespoke pipeline to operationalize the ingestion of heterogeneous data modalities.
-> >
-> > ✅ We wrote a custom program to combine data from several sources.
->
-> The plain version is shorter, and it states what was actually done.
-
-For each technical word, ask whether it carries meaning that a plainer word would lose. If it does not, replace it with the plainer word. If it does carry necessary meaning but a reader outside your subfield would not understand it, define it clearly at first use.
-
-## 16.2 Prefer Old English words
-
-I recommend trying to replace Latin-derived words and phrases with Old English-derived equivalents ([“Anglish”](https://anglish.org/wiki/Anglish) words) where possible; it generally makes writing simpler and easier to read. Latin words create artificial barriers to understanding. Many Latin-derived words commonly used in scientific writing are composed from roots and affixes which are not commonly used in their basic forms; hence, readers cannot determine the meanings of these words by decomposing them. Instead, they need to memorize the meanings of these words directly. In contrast, the components of composite Anglish words are typically also used individually, so the meanings of the composites can be derived directly. [Table 2](#tbl-latin-anglish-synonyms) lists some common Latinate words and phrases and Anglish alternatives.
-
-| Latin     | Anglish |
-|-----------|---------|
-| prior to  | before  |
-| necessary | needed  |
-
-Table 2: Commonly used Latin words and phrases and Anglish alternatives
-
-See also <https://bark-fa.github.io/Anglish-Translator/>
-
-English has three layers of vocabulary because of its history ([Wikipedia contributors 2026](#ref-wikipedia_history_of_english)):
-
-- [Old English](https://en.wikipedia.org/wiki/Old_English) came to Britain with [Germanic-speaking](https://en.wikipedia.org/wiki/Germanic_languages) settlers in the [mid-5th to 7th centuries](https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain). Its words are the source of the Anglish alternatives above.
-- French and Norman words entered after the [Norman Conquest](https://en.wikipedia.org/wiki/Norman_Conquest) of 1066, about 10,000 of them in [Middle English](https://en.wikipedia.org/wiki/Middle_English), particularly [term](../chapters/defining-terms.llms.md#def-term)s for government, church, law, the military, fashion, and food.
-- [Latin and Greek words](https://en.wikipedia.org/wiki/Latin_influence_in_English) entered in the [Renaissance](https://en.wikipedia.org/wiki/Renaissance), as increased literacy and travel helped writers adopt many foreign words.
-
-Because the borrowed words came in through government, church, law, and learned writing, many of them still read as formal and learned. Their Old English counterparts read as plain and everyday. A reader does not notice this contrast in a single word, but across a paragraph it sets the tone: “commence” and “utilize” sound official, while “begin” and “use” sound direct. When you choose between two synonyms, choose the one whose tone matches your readers and your purpose.
-
-To find a replacement for a word, look the word up on the [Open English Wordnet website](https://en-word.net/) ([source on GitHub](https://github.com/globalwordnet/english-wordnet)). Open English Wordnet groups English words into sets of synonyms, called synsets. A word with several meanings appears in several synsets, one for each meaning, so choose the synset that matches the meaning you intend. Then pick the word in that synset that your readers are most likely to understand easily.
-
-[Overused vocabulary](../chapters/avoid-cliches.llms.md#overused-vocabulary) lists more words, many of them Latin-derived, that writers reach for by reflex, with plainer alternatives.
-
-I am aware that this book, and even this chapter, contains many Latin word choices where there are Anglish alternatives. It is a work in progress, and also, I am not advocating 100% Anglish purity. Use whichever words and phrases you think your readers are most likely to understand easily. Preferring Anglish is merely a useful heuristic to help achieve our ultimate goal of producing clear, easy-to-read writing.
-
-Just to be clear, although I prefer Anglish words, I have no particular preference for Anglish people or culture; it is only a practical consideration, based on the realities of English as the current default language of science and the relatively-recent hybridization of the English language.
 
 Back to top
 

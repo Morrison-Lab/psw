@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:00:00 (PST)
+Last modified: 2026-12-25 10:09:30 (PST)
 
 > **NOTE:**
 >
@@ -31,7 +31,11 @@ Concise writing conveys ideas efficiently, using only the words necessary to com
 
 Remember: concise writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/avoid-cliches.llms.md#def-hedge) with false confidence.
 
-# 2 Make every word tell
+# 2 Cut what adds nothing
+
+A word, a sentence, or a disclaimer belongs in the text only when the reader would miss it.
+
+## 2.1 Make every word tell
 
 Strunk’s rule 13 states the principle: “Vigorous writing is concise. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts.” He adds that this “requires not that the writer make all his sentences short, or that he avoid all detail and treat his subjects only in outline, but that he make every word tell” ([Strunk 1920](#ref-strunk1920elements), rule 13).
 
@@ -48,7 +52,83 @@ The same rule applies to statistical writing: “We conducted an analysis of the
 
 The rule covers sentences as well as words. An interesting aside that does not serve the point costs the reader more than space. In experiments on a science lesson, adding such *seductive details* reduced what students recalled of the main explanation and how well they applied it to new problems ([Harp and Mayer 1998](#ref-harp1998)).
 
-# 3 Write in the active voice
+## 2.2 Do not rule out readings no reader would make
+
+A definition says what a [term](../chapters/defining-terms.llms.md#def-term) means. It does not need to list the things the term does not mean, unless a reader is likely to confuse the two. A disclaimer against a reading nobody would make costs the reader a sentence and can plant the confusion it was meant to prevent.
+
+> **NOTE:**
+>
+> **Example 1 (Dropping a needless disclaimer)**  
+>
+> > ❌ In this manuscript, TTE means target trial emulation. It does not mean effect of treatment on the treated.
+> >
+> > ✅ In this manuscript, TTE means target trial emulation.
+>
+> In causal inference, the average effect of treatment on the treated is usually abbreviated ATT, so a reader is unlikely to read “TTE” that way. The second sentence introduces a meaning that the reader would not otherwise have considered.
+
+Keep a disclaimer when the confusion is real. For example, if “CI” could mean confidence interval or cumulative incidence in the same paper, say which one you mean each time.
+
+A contrast you keep must not be a straw man. Say who holds the confusing reading, and cite a source that shows it, so the reader sees why the alternative needs ruling out. A bare “not X” leaves the reader to guess whether anyone reads the term as X. If you cannot find a source or a reader who holds the reading, the contrast fails the test above, so remove it.
+
+> **NOTE:**
+>
+> **Example 2 (Explaining the contrast, or dropping it)**  
+>
+> > ❌ Statistics uses “predictor” for a feature, not for a model.
+> >
+> > ✅ Statistics uses “predictor” for a feature. Some machine learning texts use the same word for a fitted prediction function: Hastie, Tibshirani and Friedman call the averaged forest function “the random forest (regression) predictor” ([Hastie et al. 2009](#ref-hastie2009esl), equation 15.2). In these notes, “predictor” always means a feature.
+>
+> The first version rules out a reading without saying that anyone holds it. The second shows that the reading exists, with a source, and says which meaning the text uses. If no text used the word that way, the right revision would be to delete the clause “not for a model”.
+
+The same test applies to explanations: explain what your intended readers do not already know, and leave out what they do. A methods section for statisticians does not need to define a p-value; a report for clinicians might.
+
+## 2.3 Do not overexplain
+
+Say what the reader needs, and stop. Cut a qualifier, a restatement or a reason that the words before it already imply.
+
+> **NOTE:**
+>
+> **Example 3 (Cutting a clause the term already implies)**  
+>
+> > ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
+> >
+> > ✅ Estimated mean: the estimated value of the mean.
+>
+> The first version adds a clause that “the mean” already covers. The second is complete.
+
+A sentence that announces what a page covers is overexplaining too, when the page’s title, headings, and first content already show it (Ezra, 2026-11-24).
+
+> **NOTE:**
+>
+> **Example 4 (Cutting a sentence that announces a page’s scope)**  
+>
+> > ❌ This page treats one input; the additive models page treats several. The examples on this page fit the wages of workers against their ages.
+> >
+> > ✅ *(Cut.)*
+>
+> The ❌ lines come from a splines page whose list of methods, in the paragraph before them, already says that additive models handle several inputs, and whose next block is the wage dataset.
+
+## 2.4 Let a self-describing link stand alone
+
+A URL often shows the name of what it points to and where that thing lives. When it does, do not also spell out that name or host around the link. The reader would read the same facts twice.
+
+> **NOTE:**
+>
+> **Example 5 (Dropping prose that repeats a URL)**  
+>
+> > ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub (<https://github.com/Morrison-Lab/sds>).
+> >
+> > ✅ For an example, see <https://github.com/Morrison-Lab/sds>.
+>
+> The URL already says that the site is on GitHub and that the repository is `Morrison-Lab/sds`.
+
+Keep a descriptive label when the URL does not show what it points to, such as a DOI or a shortened link.
+
+# 3 Build sentences that read in one pass
+
+The order and the shape of a sentence decide how much the reader has to hold in mind.
+
+## 3.1 Write in the active voice
 
 Use the [active voice](../chapters/defining-terms.llms.md#def-active-voice) unless you have a specific reason to use the passive. An active sentence names who did what, and it is usually shorter. A passive sentence can hide the actor, and the reader then has to guess who made the choice.
 
@@ -71,15 +151,7 @@ Passive voice is the right choice in a few cases:
 
 When none of these applies, rewrite the sentence with an active verb. Also [rewrite hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), as in “the decomposition of the matrix” → “decomposing the matrix”.
 
-# 4 Write about the ideas, not the document
-
-A sentence about which part of the document holds a definition adds no content. State the idea and link the [term](../chapters/defining-terms.llms.md#def-term), as [Talk about the ideas, not the notes](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes) explains. The ✅ example below omits the link only because this guide has no page for the term.
-
-> ❌ The statistics notes define the training error as the average loss on the fitted data.
->
-> ✅ The training error is the average loss on the data used to fit the model.
-
-# 5 Lead with the subject
+## 3.2 Lead with the subject
 
 Start a sentence with its subject, not a dependent clause or a fronted phrase. A leading clause makes the reader hold a condition before knowing what it conditions.
 
@@ -105,7 +177,7 @@ The second ✅ pair answers the question instead of reporting that it is open. P
 
 A clause that sets a condition and ends in a comma, as in “Whether or not the test passes, we merge on Friday”, is not the subject. The first rule of this section covers that case.
 
-# 6 Put the emphatic words at the end
+## 3.3 Put the emphatic words at the end
 
 The end of a sentence is the position the reader remembers. Strunk states the rule as “Place the emphatic words of a sentence at the end” ([Strunk 1920](#ref-strunk1920elements), rule 18). Put the claim you want the reader to keep last, and put the qualifications, the citation and the filler before it. Gopen and Swan call the end of a sentence its *stress position* ([Gopen and Swan 1990](#ref-gopen1990)).
 
@@ -113,7 +185,7 @@ The end of a sentence is the position the reader remembers. Strunk states the ru
 >
 > ✅ In general, the estimate becomes more precise as the sample size grows.
 
-# 7 Start a sentence from what the reader already knows
+## 3.4 Start a sentence from what the reader already knows
 
 Open each sentence with information that the reader already has, and end it with the new information. Readers connect a sentence to the text before it through its opening words. They understand a sentence faster when its known part clearly matches something already said ([Haviland and Clark 1974](#ref-haviland1974)). Gopen and Swan call the start of a sentence its *topic position*, and they advise putting the old information there and the new information in the stress position ([Gopen and Swan 1990](#ref-gopen1990)). A sentence that opens with a new idea makes the reader hold that idea until the words that connect it to the previous sentence arrive.
 
@@ -131,7 +203,7 @@ A sentence that shares no known information with the text before it is a *non se
 
 In the ❌ version, the third sentence turns from the student to the instructor with no link, so it reads as an aside. The ✅ version opens with the idea it shares with the request before it, disclosure.
 
-# 8 Express coordinate ideas in parallel form
+## 3.5 Express coordinate ideas in parallel form
 
 Items that play the same role in a sentence or a list take the same grammatical form. Strunk calls this parallel construction, and states the rule as “Express co-ordinate ideas in similar form” ([Strunk 1920](#ref-strunk1920elements), rule 15). [Put lists in bullet points](#put-lists-in-bullet-points) applies the rule to the items of a list. The rule also holds inside one sentence, where a series joins verbs, noun phrases or adjectives and each item should be the same kind of phrase.
 
@@ -139,7 +211,7 @@ Items that play the same role in a sentence or a list take the same grammatical 
 >
 > ✅ The model is fast, accurate and validated.
 
-# 9 Limit complex sentence structures
+## 3.6 Limit complex sentence structures
 
 A sentence with several nested dependent clauses forces the reader to hold each unfinished clause in mind until the sentence finally resolves. Compound sentences joined by coordinating conjunctions (*and*, *but*, *or*) are usually fine, and an occasional dependent clause is fine too; the problem is piling several of them into a single sentence.
 
@@ -147,7 +219,7 @@ When a sentence becomes hard to follow, split it into shorter sentences, each ca
 
 > **NOTE:**
 >
-> **Example 1 (Splitting an over-nested sentence)**  
+> **Example 6 (Splitting an over-nested sentence)**  
 >
 > > ❌ Because the assay, which we had validated the previous year using samples that were collected before the outbreak began, produced results that, although noisy, were consistent with prior reports, we proceeded with the analysis.
 > >
@@ -155,7 +227,7 @@ When a sentence becomes hard to follow, split it into shorter sentences, each ca
 >
 > The revised version breaks one deeply nested sentence into two and restores the natural chronological order (validation, then results, then decision), so the reader can absorb each idea before moving on.
 
-# 10 Do not interrupt a clause with an aside
+## 3.7 Do not interrupt a clause with an aside
 
 Do not put an aside between parts of a clause that belong together, whether the aside sits in parentheses or between commas. The reader has to hold the unfinished clause open until the aside ends. The parts that belong together include:
 
@@ -177,61 +249,19 @@ A long aside widens the gap further.
 
 A short aside that only points to a source, such as “(Figure 2)”, can stay where it is.
 
-# 11 Do not rule out readings no reader would make
+# 4 Keep the topic in view
 
-A definition says what a [term](../chapters/defining-terms.llms.md#def-term) means. It does not need to list the things the term does not mean, unless a reader is likely to confuse the two. A disclaimer against a reading nobody would make costs the reader a sentence and can plant the confusion it was meant to prevent.
+The reader came for the topic, so mention the document or its writer only where a sentence needs it.
 
-> **NOTE:**
+## 4.1 Write about the ideas, not the document
+
+A sentence about which part of the document holds a definition adds no content. State the idea and link the [term](../chapters/defining-terms.llms.md#def-term), as [Talk about the ideas, not the notes](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes) explains. The ✅ example below omits the link only because this guide has no page for the term.
+
+> ❌ The statistics notes define the training error as the average loss on the fitted data.
 >
-> **Example 2 (Dropping a needless disclaimer)**  
->
-> > ❌ In this manuscript, TTE means target trial emulation. It does not mean effect of treatment on the treated.
-> >
-> > ✅ In this manuscript, TTE means target trial emulation.
->
-> In causal inference, the average effect of treatment on the treated is usually abbreviated ATT, so a reader is unlikely to read “TTE” that way. The second sentence introduces a meaning that the reader would not otherwise have considered.
+> ✅ The training error is the average loss on the data used to fit the model.
 
-Keep a disclaimer when the confusion is real. For example, if “CI” could mean confidence interval or cumulative incidence in the same paper, say which one you mean each time.
-
-A contrast you keep must not be a straw man. Say who holds the confusing reading, and cite a source that shows it, so the reader sees why the alternative needs ruling out. A bare “not X” leaves the reader to guess whether anyone reads the term as X. If you cannot find a source or a reader who holds the reading, the contrast fails the test above, so remove it.
-
-> **NOTE:**
->
-> **Example 3 (Explaining the contrast, or dropping it)**  
->
-> > ❌ Statistics uses “predictor” for a feature, not for a model.
-> >
-> > ✅ Statistics uses “predictor” for a feature. Some machine learning texts use the same word for a fitted prediction function: Hastie, Tibshirani and Friedman call the averaged forest function “the random forest (regression) predictor” ([Hastie et al. 2009](#ref-hastie2009esl), equation 15.2). In these notes, “predictor” always means a feature.
->
-> The first version rules out a reading without saying that anyone holds it. The second shows that the reading exists, with a source, and says which meaning the text uses. If no text used the word that way, the right revision would be to delete the clause “not for a model”.
-
-The same test applies to explanations: explain what your intended readers do not already know, and leave out what they do. A methods section for statisticians does not need to define a p-value; a report for clinicians might.
-
-# 12 Avoid double negatives
-
-A double negative states a claim by denying its opposite, as in these phrases:
-
-- “not uncommon”
-- “not unlikely”
-- “not inconsistent with”
-
-The reader has to cancel the two negatives to recover the claim, and the result is often vaguer than the writer intended. State the claim directly. If you mean something weaker than the direct claim, say what the weaker claim is.
-
-A single negative is fine. “We did not reject the null hypothesis” denies one thing, and it is the standard wording for a test result.
-
-> **NOTE:**
->
-> **Example 4 (Stating a claim directly)**  
->
-> > ❌ The association was not inconsistent with a dose-response relationship.
-> >
-> > ✅ The association was consistent with a dose-response relationship.
-> >
-> > ✅ The data do not rule out a dose-response relationship, but they do not support one either.
->
-> Writers usually choose “not inconsistent with” to [hedge](../chapters/avoid-cliches.llms.md#def-hedge) “consistent with”. The first rewrite drops the hedge; the second says what the hedge was for. Choose the one you mean.
-
-# 13 Write about the subject, not about the text
+## 4.2 Write about the subject, not about the text
 
 Some sentences describe the document instead of its subject. They do one of these things:
 
@@ -244,7 +274,7 @@ Each one makes the reader read a sentence before reaching the content it promise
 
 > **NOTE:**
 >
-> **Example 5 (Replacing a sentence about the text)**  
+> **Example 7 (Replacing a sentence about the text)**  
 >
 > > ❌ One trap worth naming: the sample excludes people who moved.
 > >
@@ -289,7 +319,7 @@ A caption has a stricter rule, in the [Scientific figures](../chapters/slides-po
 
 > **NOTE:**
 >
-> **Example 6 (Replacing blocks that only point elsewhere)**  
+> **Example 8 (Replacing blocks that only point elsewhere)**  
 >
 > [A figure in the pds notes](https://morrison-lab.github.io/pds/distributions.html#fig-pois-pmf) graphs the probabilities of several [Poisson distribution](https://morrison-lab.github.io/pds/distributions.html#def-poisson)s, with one panel for each mean. Compare two versions of a remark beside that figure:
 >
@@ -307,29 +337,13 @@ A caption has a stricter rule, in the [Scientific figures](../chapters/slides-po
 >
 > The note had nothing to add, so the rewrite deletes it and links the target from the phrase that names it.
 
-# 14 Let a self-describing link stand alone
-
-A URL often shows the name of what it points to and where that thing lives. When it does, do not also spell out that name or host around the link. The reader would read the same facts twice.
-
-> **NOTE:**
->
-> **Example 7 (Dropping prose that repeats a URL)**  
->
-> > ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub (<https://github.com/Morrison-Lab/sds>).
-> >
-> > ✅ For an example, see <https://github.com/Morrison-Lab/sds>.
->
-> The URL already says that the site is on GitHub and that the repository is `Morrison-Lab/sds`.
-
-Keep a descriptive label when the URL does not show what it points to, such as a DOI or a shortened link.
-
-# 15 Keep the writer out of the way
+## 4.3 Keep the writer out of the way
 
 Mention yourself only where a sentence needs an actor, such as a request, an offer, or a decision you made. Elsewhere, make the subject of the sentence the thing the reader cares about. Extra references to the writer turn attention from the content to the person.
 
 > **NOTE:**
 >
-> **Example 8 (Moving the focus from the writer to the subject)**  
+> **Example 9 (Moving the focus from the writer to the subject)**  
 >
 > > ❌ I tested this in a small private project, and I found that CI works well.
 > >
@@ -341,33 +355,35 @@ Mention yourself only where a sentence needs an actor, such as a request, an off
 >
 > A request still needs its actor: “Could the space be increased, or would you allow me to register my own runner?” keeps “me” because the request is about the writer’s runner.
 
-# 16 Do not overexplain
+# 5 Choose the plainest form
 
-Say what the reader needs, and stop. Cut a qualifier, a restatement or a reason that the words before it already imply.
+The plainest form that carries the full meaning asks the least of the reader.
+
+## 5.1 Avoid double negatives
+
+A double negative states a claim by denying its opposite, as in these phrases:
+
+- “not uncommon”
+- “not unlikely”
+- “not inconsistent with”
+
+The reader has to cancel the two negatives to recover the claim, and the result is often vaguer than the writer intended. State the claim directly. If you mean something weaker than the direct claim, say what the weaker claim is.
+
+A single negative is fine. “We did not reject the null hypothesis” denies one thing, and it is the standard wording for a test result.
 
 > **NOTE:**
 >
-> **Example 9 (Cutting a clause the term already implies)**  
+> **Example 10 (Stating a claim directly)**  
 >
-> > ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
+> > ❌ The association was not inconsistent with a dose-response relationship.
 > >
-> > ✅ Estimated mean: the estimated value of the mean.
->
-> The first version adds a clause that “the mean” already covers. The second is complete.
-
-A sentence that announces what a page covers is overexplaining too, when the page’s title, headings, and first content already show it (Ezra, 2026-11-24).
-
-> **NOTE:**
->
-> **Example 10 (Cutting a sentence that announces a page’s scope)**  
->
-> > ❌ This page treats one input; the additive models page treats several. The examples on this page fit the wages of workers against their ages.
+> > ✅ The association was consistent with a dose-response relationship.
 > >
-> > ✅ *(Cut.)*
+> > ✅ The data do not rule out a dose-response relationship, but they do not support one either.
 >
-> The ❌ lines come from a splines page whose list of methods, in the paragraph before them, already says that additive models handle several inputs, and whose next block is the wage dataset.
+> Writers usually choose “not inconsistent with” to [hedge](../chapters/avoid-cliches.llms.md#def-hedge) “consistent with”. The first rewrite drops the hedge; the second says what the hedge was for. Choose the one you mean.
 
-# 17 Put lists in bullet points
+## 5.2 Put lists in bullet points
 
 A list of three or more phrases, written inline and separated by commas, makes the reader count commas to find where each item ends. Write it as a bullet list instead, introduced by a sentence ending in a colon. Use a numbered list when the items are steps done in order.
 
@@ -453,7 +469,7 @@ A few mechanics to keep in mind when writing a bullet list:
 > >
 > > ✅ Derive the other two formulations:
 > >
-> > - minimizing the negative log-likelihood, $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$;
+> > - minimizing the negative log-likelihood function, $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$;
 > > - empirical risk minimization, $\argmin_{\vcoef}\empriskf{\vcoef}$, with $$\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}.$$
 >
 > Each bullet holds one formulation, and the definition of the empirical risk is displayed rather than buried in the sentence.
@@ -484,7 +500,7 @@ A few mechanics to keep in mind when writing a bullet list:
 >
 > The first lead-in reads as exhaustive, yet a confusion matrix yields more metrics than the three listed. The second lead-in says that the four cells are the whole set, and the third says that its list is a sample.
 
-# 18 Write to communicate, not to impress
+## 5.3 Write to communicate, not to impress
 
 Many rules in this chapter serve one aim: the reader should reach your meaning without extra work. A long word, a nested sentence or a crowded paragraph can make a text sound more formal, but it can add work for the reader without adding to the meaning. So at each level of the text, choose the plainest form that still carries the full meaning:
 
@@ -503,7 +519,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 >
 > The ✅ version drops “It is imperative to acknowledge that”, which only says that the next claim matters. It replaces “notwithstanding” with “despite” and “are indicative of” with “suggest”, as [Replacing unnecessary jargon](../chapters/word-choice.llms.md#exm-jargon) does for single words. It puts the noun phrases in plainer words too: “methodological constraints” becomes “the limits of the study’s methods”, and “findings” becomes “results”. It also removes the relative clauses “that were encountered in the course of the study” and “that were obtained”, because a study’s constraints are ones it faced, and its findings are ones it obtained.
 
-# 19 Examples of concise writing
+## 5.4 Examples of concise writing
 
 Many effective writers throughout history have exemplified the principle of conciseness.
 
