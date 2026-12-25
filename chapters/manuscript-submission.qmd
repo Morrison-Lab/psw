@@ -287,7 +287,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
   so that color is never the only way to tell groups apart.
 - Show the data where possible.
   Points with intervals usually say more than bars of means.
-  When you do use bars, start the axis at zero.
+  When you do use bars, start the axis at zero
+  (the [Match sizes on the page to the numbers](slides-posters-figures.qmd#sec-misleading-scales) section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs -->
 - Save plots in a vector format (PDF, EPS, or SVG).
   Save raster images at 300 dpi or more,
   or 600 to 1200 dpi for line art.

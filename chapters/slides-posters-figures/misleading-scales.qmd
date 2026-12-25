@@ -1,39 +1,84 @@
-A reader judges a figure by lengths, positions, and areas before reading the axis labels.
-So choose a scale on which those lengths, positions, and areas match the numbers
-[@rougier2014, rule 7]:
+A figure can mislead even when its title, tick marks, and labels are all correct [@rougier2014, rule 7],
+because readers compare the lengths, areas, and positions that they see.
+Make those match the numbers:
 
-- **Start the axis of a bar chart at zero.**
-  The length of a bar stands for its value,
-  so an axis that starts higher exaggerates every difference.
-  If zero is far from the data, plot each estimate as a dot with its interval instead of a bar.
+- **Include zero on the axis of every [ratio variable](https://en.wikipedia.org/wiki/Level_of_measurement#Ratio_scale)**,
+  which is a variable whose zero means none of the quantity,
+  such as a weight, a count, or a rate.
+  The rule holds for bars, lines, and dots alike,
+  and it matters most for bars, whose length stands for the value.
+  A logarithmic axis cannot show zero,
+  and a variable such as the calendar year has no true zero,
+  so the rule does not apply to them.
+- **Plot a small difference itself.**
+  Show it with its [confidence interval](defining-terms.qmd#def-confidence-interval),
+  instead of cutting the axis to make the difference look larger.
 - **Give panels that the reader compares the same axis limits.**
   Software that fits each panel's limits to its own data
-  can make a small difference look as large as a big one.
-  If the panels need different limits, say so in the caption.
-- **Scale a circle's area, not its radius, by the value.**
+  can make a small change in one panel look like a large change in another.
+  The [Combine panels with Quarto layout or in code](#sec-combine-panels) section shows how to share an axis.
+- **Scale a circle's area, not its radius, by the value** [@rougier2014, rule 7].
   A circle with twice the radius has four times the area.
-  In ggplot2, `scale_size_area()` scales the area,
-  and `scale_radius()` scales the radius.
-- **Avoid pie charts when the reader must compare the parts.**
-  Use dots or bars on one axis.
+  In ggplot2, use `scale_size_area()`,
+  which also gives a value of zero no area.
+- **Use bars or dots on one axis, not a pie chart**,
+  when the reader must compare the parts [@rougier2014, rule 7].
 
 ::: {#exm-misleading-scales}
 
-# A bar chart whose axis does not start at zero
+# The same two means on two axes
 
-<!-- check-example-placement: allow: the example illustrates the bar-chart rule just above it, which is not a definition or a result -->
-<!-- no-figure: psw's chapters draw no figures yet, and its build installs no plotting package; the example gives the bar heights in the text -->
-<!-- The means are from the birthwt data in the R package MASS: 3055.7 g (n = 115, smoke = 0) and 2771.9 g (n = 74, smoke = 1). -->
+<!-- check-example-placement: allow: the example illustrates the first rule of the list above it, which is not a definition or a result -->
 
-In the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS,
-the mean birth weight was 3056 g for the mothers who did not smoke
-and 2772 g for the mothers who did.
+@fig-misleading-scales uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS.
+The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy
+and 2772 g for the 74 mothers who did.
 
-- ❌ On an axis that starts at 2700 g,
-  the bars have lengths of 356 and 72,
-  so the first bar is about 5 times as long as the second.
-- ✅ On an axis that starts at 0 g,
-  the first bar is 1.1 times as long as the second,
+- ❌ The axis of the first panel starts at 2700 g,
+  so one bar stands for 356 g and the other for 72 g,
+  and the first looks 5 times as large.
+- ✅ The axis of the second panel starts at 0 g,
+  so the first bar is 1.1 times as long as the second,
   which is the ratio of the two means.
+
+```{r}
+#| label: fig-misleading-scales
+#| fig-cap: "A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy."
+#| fig-subcap:
+#|   - "❌ The axis starts at 2700 g."
+#|   - "✅ The axis starts at 0 g."
+#| fig-alt:
+#|   - "Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked."
+#|   - "Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams."
+#| layout-ncol: 2
+#| fig-width: 3.5
+#| fig-height: 3
+#| echo: false
+
+# mean birth weight in each group
+births <- MASS::birthwt
+weight_by_group <- split(births$bwt, births$smoke)
+weights <- tibble::tibble(
+  smoked = c("No", "Yes"),
+  mean_weight = vapply(weight_by_group, mean, numeric(1))
+)
+
+bars <- ggplot2::ggplot(weights) +
+  ggplot2::aes(x = smoked, y = mean_weight) +
+  ggplot2::geom_col(fill = "steelblue", width = 0.6) +
+  ggplot2::labs(
+    x = "Smoked during pregnancy",
+    y = "Mean birth weight (g)"
+  ) +
+  ggplot2::scale_y_continuous(expand = c(0, 0)) +
+  ggplot2::theme_minimal(base_size = 13)
+
+# the misleading version cuts the axis on purpose, to show the error
+# axis-zero: allow this panel is the counter-example
+bars + ggplot2::coord_cartesian(ylim = c(2700, 3100))
+
+# the honest version starts at zero
+bars + ggplot2::coord_cartesian(ylim = c(0, 3100))
+```
 
 :::

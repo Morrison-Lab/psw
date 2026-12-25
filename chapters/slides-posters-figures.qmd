@@ -296,7 +296,7 @@ For more:
   style HTML articles like Edward Tufte's books and handouts,
   with sidenotes, typography, and tight integration of graphics with text
 
-## Choose a scale that does not mislead {#sec-misleading-scales}
+## Match sizes on the page to the numbers {#sec-misleading-scales}
 
 {{< include slides-posters-figures/misleading-scales.qmd >}}
 
