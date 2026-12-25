@@ -26,6 +26,7 @@ filters:
   - revealjs-level1-slide-breaks.lua
   - revealjs-html-links.lua
   - docx-math-macros.lua
+  - pdf-code-breaks.lua
 
 format:
   pdf:
@@ -57,6 +58,15 @@ format:
           \newunicodechar{├}{+}
           \newunicodechar{└}{+}
           \tracinglostchars=3
+      # Without this block, a code line wider than the page runs past the
+      # margin, and the PDF cuts off the end of the longest ones (#963). Break
+      # such a line at a space, or inside a long word such as a URL if it has
+      # none. The verbatim line waits for the document to begin, because an
+      # earlier redefinition of verbatim does not last until then.
+      - text: |
+          \usepackage{fvextra}
+          \fvset{breaklines, breakanywhere, breaknonspaceingroup}
+          \AtBeginDocument{\RecustomVerbatimEnvironment{verbatim}{Verbatim}{}}
 
 knitr:
   opts_chunk:
