@@ -1,0 +1,22 @@
+::: {#exm-answering-reviewers}
+
+# Answering a question about notation
+
+<!-- no-figure: the example compares two written answers -->
+<!-- check-example-placement: allow: the example illustrates the practices listed just above it, which are not a definition or a result -->
+
+The numbers below come from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html),
+and the exchange is made up.
+A reviewer writes, "What does ± 1.0 mean in the first sentence of the Results?" <!-- check-term-links: allow: the Results section of a paper, not a mathematical result -->
+
+> ❌ We thank the reviewer, and we have clarified the sentence.
+>
+> ✅ The number 1.0 was the standard error of the mean,
+> and we agree that the sentence did not say so.
+> We now report the [standard deviation](@pds:def-sd) instead.
+> The revised sentence reads, "The mean (SD) cell length was 18.8 (7.6)."
+
+The ❌ version sends the reader to look for the change.
+The ✅ version answers the question, says what changed, and quotes the new sentence.
+
+:::

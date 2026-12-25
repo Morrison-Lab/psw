@@ -1,0 +1,12 @@
+- **Leave no request unanswered.**
+  When one comment makes two requests,
+  split it and answer each one.
+- **Open with the answer.**
+  Write "Yes", "No", or "We agree",
+  and then explain.
+- **Quote the new text.**
+  If you give line numbers,
+  say whether they refer to the original or the revised manuscript.
+- **Say which text is new.**
+  The answer "The Methods section discusses the missing data" does not say
+  whether you added that discussion.

@@ -300,6 +300,20 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Start a response to reviewers with an overview](answering-reviewers.qmd#lay-out-the-response).
+  Copy every comment in full, with your answer directly under it,
+  and give comments, answers, and quoted text different styles.
+- [Leave no reviewer's request unanswered](answering-reviewers.qmd#answer-each-request).
+  Open with the answer, quote the new text, and say which text is new.
+- [Revise a sentence that a reviewer misread](answering-reviewers.qmd#decide-what-to-change),
+  even when you believe that it was clear.
+- [Run an analysis that a reviewer asks for](answering-reviewers.qmd#decide-what-to-change)
+  when it is feasible,
+  and give your reason
+  when you disagree or decline.
+- [Stay polite to every reviewer](answering-reviewers.qmd#decide-what-to-change),
+  and write to the editor separately about a reviewer who seems unfair.
+  If a review makes you angry, write the response twice, and send only the later version.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
@@ -314,12 +328,6 @@ Follow its link for the reasons and the exceptions.
   before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers)
   before you submit.
-- [Copy every reviewer comment in full](answering-reviewers.qmd#lay-out-the-response),
-  with your answer directly under it.
-- [Leave no reviewer's request unanswered](answering-reviewers.qmd#answer-each-request).
-  Open with the answer, quote the new text, and say what changed.
-- [Revise a sentence that a reviewer misread](answering-reviewers.qmd#decide-what-to-change),
-  even when you believe that it was clear.
 - [Keep one current copy of a draft](writing-tools.qmd#keep-one-copy-that-everyone-edits),
   and make accepted changes in the source, not in the output.
 - [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)

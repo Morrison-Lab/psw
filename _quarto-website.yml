@@ -20,6 +20,7 @@ project:
     # standalone pages, so don't render them directly.
     # A new partial directory needs its own line here, or the site build fails
     # renaming '{stem}-slides.html' (2026-12-02: two partial directories had none).
+    - "!chapters/answering-reviewers/"
     - "!chapters/assessment/"
     - "!chapters/citations-evidence/"
     - "!chapters/conciseness/"
