@@ -66,7 +66,7 @@ Wherever you can,
 state the presupposed fact as a claim of its own,
 before the sentence that relies on it,
 so that the text asserts it as an entailment,
-as the [Stating assumptions before using them](notation.qmd#stating-assumptions-before-using-them) section describes.
+as the [Stating assumptions before using them](derivations.qmd#stating-assumptions-before-using-them) section describes.
 
 ::: {#exm-presupposition-to-entailment}
 

@@ -112,18 +112,18 @@ Follow its link for the reasons and the exceptions.
   $(x \in A) \lor (x \in B)$ rather than $x \in A \lor x \in B$. <!-- check-precedence-parens: allow -->
 - [Abstract each sub-expression you are not manipulating](notation.qmd#abstract-unused-subexpressions)
   to a symbol, such as $\mu$ for $\E{X}$.
-- [Do one operation per step](notation.qmd#one-operation-per-step)
+- [Do one operation per step](derivations.qmd#one-operation-per-step)
   in a derivation, and justify each step.
 - In a derivation, link each reason that names a definition or a result inside the math, as in
-  the [Link each reason inside the math](notation.qmd#link-each-reason-inside-the-math) section,
+  the [Link each reason inside the math](derivations.qmd#link-each-reason-inside-the-math) section,
   and do not also list the reasons in prose.
 - [Start a derivation from the side that simplifies](defining-terms.qmd#start-from-the-side-that-simplifies),
   instead of bringing in a term from nowhere.
-- [Give applying a definition its own step](notation.qmd#applying-a-definition-is-a-step);
+- [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step);
   never skip it.
-- [Show why you need a result before you derive it](notation.qmd#show-why-you-need-a-result-before-you-derive-it),
-  and [color each result where it is used](notation.qmd#color-where-a-result-is-used).
-- [Put one equals sign on each line](notation.qmd#one-equals-sign-per-line):
+- [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it),
+  and [color each result where it is used](derivations.qmd#color-where-a-result-is-used).
+- [Put one equals sign on each line](derivations.qmd#one-equals-sign-per-line):
   split a chain such as $a = b = c$ into the rows of an aligned display.
   Set three or more equations listed one after another in a sentence as a display, one equation on each row,
   not as a bullet list unless each equation needs words of its own.

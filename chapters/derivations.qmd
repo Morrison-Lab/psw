@@ -1,0 +1,49 @@
+---
+title: "Writing derivations"
+format:
+  html: default
+  revealjs:
+    output-file: derivations-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: derivations-handout.pdf
+  docx:
+    output-file: derivations.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+A [derivation](@mcs:def-derivation) convinces a reader one step at a time,
+so the reader needs to see what each step assumes, what it does, and why it holds.
+This chapter gives the rules for setting up a derivation and for writing its steps.
+The [Mathematical notation](notation.qmd) chapter gives the rules for the symbols in it.
+
+# Setting up a derivation
+
+## Stating assumptions before using them
+
+{{< include notation/assumptions-first.qmd >}}
+
+## Choosing the verb for each step: let, suppose, by, and denote <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#choosing-the-verb-for-each-step-let-suppose-by-and-denote}
+
+{{< include notation/verbs-for-each-step.qmd >}}
+
+## Separating the framing from the conclusions
+
+{{< include notation/framing-apart-from-conclusions.qmd >}}
+
+## Writing a quantity's symbol on the left
+
+{{< include notation/symbol-on-the-left.qmd >}}
+
+# Writing the steps
+
+## One operation per step
+
+{{< include notation/one-operation-per-step.qmd >}}
+
+## One equals sign per line
+
+{{< include notation/one-equals-per-line.qmd >}}
+
+<!-- check-page-figures: allow: the page is about the layout of derivations, and its examples are paired rewordings that a figure cannot show -->

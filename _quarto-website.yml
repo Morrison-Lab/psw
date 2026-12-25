@@ -87,6 +87,7 @@ website:
           - chapters/referring-to-terms.qmd
           - chapters/statistical-terms.qmd
           - chapters/notation.qmd
+          - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
           - chapters/citations-evidence.qmd
       - section: "Words and sentences"

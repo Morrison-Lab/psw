@@ -93,7 +93,7 @@ The chapters serve the maxims as follows:
   - Obscurity: [Word choice](word-choice.qmd).
   - Ambiguity: [Grammar](grammar.qmd).
   - Brevity: [Conciseness](conciseness.qmd).
-  - Order: the sections on assumptions first in [Mathematical notation](notation.qmd),
+  - Order: the sections on assumptions first in [Writing derivations](derivations.qmd),
     on forward references in [Paper organization](paper-organization.qmd),
     and on giving the general definition before examples in [Defining terms clearly](defining-terms.qmd).
 
@@ -115,6 +115,7 @@ and the other chapters in four groups:
   - [Linking terms and making assumptions explicit](referring-to-terms.qmd) <!-- check-title-references: allow -->
   - [Naming statistical quantities](statistical-terms.qmd) <!-- check-title-references: allow -->
   - [Mathematical notation](notation.qmd)
+  - [Writing derivations](derivations.qmd) <!-- check-title-references: allow -->
   - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
 - Words and sentences:

@@ -38,7 +38,7 @@ Follow these principles:
 - **One operation per line.**
   Inside each solution,
   write every displayed line with a single operation and its justification
-  (see [One operation per step](notation.qmd#one-operation-per-step)).
+  (see [One operation per step](derivations.qmd#one-operation-per-step)).
 - **One result per theorem.**
   Give each theorem, corollary or lemma block a single result,
   with its own exercise and proof.
@@ -172,7 +172,7 @@ and every line after that rewrites or simplifies what is already there.
 The ✅ version is longer
 because it gives a line to each step
 that a single "cancel" justification would hide
-(see [One operation per step](notation.qmd#one-operation-per-step)).
+(see [One operation per step](derivations.qmd#one-operation-per-step)).
 
 :::
 

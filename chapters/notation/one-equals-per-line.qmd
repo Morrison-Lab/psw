@@ -12,7 +12,7 @@ so the reader can check one row at a time,
 and the left-hand side, written once,
 stays visible above the rows that rewrite it.
 The rows also leave room for a justification at the end of each step,
-as [One operation per step](notation.qmd#one-operation-per-step) asks.
+as the [One operation per step](#one-operation-per-step) section asks.
 
 ::: {#exm-one-equals-per-line}
 

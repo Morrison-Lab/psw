@@ -849,7 +849,7 @@ Rule | Where it appears
 ---- | ----------------
 Define every variable when you introduce it | [Defining terms](defining-terms.qmd#guidelines-for-defining-terms)
 Use one notation for one thing, and one thing for each notation | [Mathematical notation](notation.qmd#matching-names-and-notation)
-Motivate a result before you derive it | [Show why you need a result before you derive it](notation.qmd#show-why-you-need-a-result-before-you-derive-it)
+Motivate a result before you derive it | [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it)
 Avoid strings of nouns used as adjectives | [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs)
 Avoid unnecessary jargon | [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)
 Keep "this" and "also" out of consecutive sentences | [Keep "this" and "also" out of consecutive sentences](word-choice.qmd#keep-this-and-also-out-of-consecutive-sentences)

@@ -17,8 +17,9 @@ Notation is part of your prose,
 and readers parse it the same way they parse a sentence.
 This chapter collects notational habits
 that make quantitative writing easier to read.
+The [Writing derivations](derivations.qmd) chapter gives the rules for laying out the steps of a derivation.
 
-# Writing relations and derivation steps
+# Writing relations
 
 ## Avoiding double inequalities
 
@@ -35,14 +36,6 @@ that make quantitative writing easier to read.
 ## Parenthesizing to show precedence
 
 {{< include notation/precedence-parentheses.qmd >}}
-
-## One operation per step
-
-{{< include notation/one-operation-per-step.qmd >}}
-
-## One equals sign per line
-
-{{< include notation/one-equals-per-line.qmd >}}
 
 # Writing functions, variables, and their names
 
@@ -132,7 +125,7 @@ that make quantitative writing easier to read.
 
 {{< include notation/log-odds-symbol.qmd >}}
 
-# Introducing notation and stating assumptions
+# Introducing notation
 
 ## Developing the notation for one analysis
 
@@ -141,22 +134,6 @@ that make quantitative writing easier to read.
 ## Writing out notational shorthands
 
 {{< include notation/notational-shorthands.qmd >}}
-
-## Stating assumptions before using them
-
-{{< include notation/assumptions-first.qmd >}}
-
-## Choosing the verb for each step: let, suppose, by, and denote
-
-{{< include notation/verbs-for-each-step.qmd >}}
-
-## Separating the framing from the conclusions
-
-{{< include notation/framing-apart-from-conclusions.qmd >}}
-
-## Writing a quantity's symbol on the left
-
-{{< include notation/symbol-on-the-left.qmd >}}
 
 ## Choosing delimiters and scripts
 
