@@ -343,6 +343,8 @@ Follow its link for the reasons and the exceptions.
   how many values are missing and why, which records lack them,
   what you did about them, what you assumed,
   and whether another method or assumption changes the answer.
+  Give both answers in the Results,
+  and explain in the Discussion why they differ and which one you trust more.
 - [For each limitation](manuscript-submission.qmd#limitations),
   say what the problem was in this study and which finding it affects.
   Give the likely direction and size of the error,
