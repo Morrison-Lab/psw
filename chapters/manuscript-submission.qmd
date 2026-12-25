@@ -33,6 +33,7 @@ Assemble the main document in this order:
 1. Title page.
 2. Structured abstract, then keywords and, if the journal uses them,
    Key Points.
+   Put a [plain-language summary](#plain-language-summary) here too if the journal asks for one.
 3. Main text in IMRaD order:
    Introduction, Methods, Results, Discussion
    (with a limitations paragraph), and Conclusions.
