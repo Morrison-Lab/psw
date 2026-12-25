@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 19:04:03 (PST)
+Last modified: 2026-12-24 22:35:00 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -135,6 +135,8 @@ A figure can mislead even when its title, tick marks, and labels are all correct
 >
 > - ❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
 > - ✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.
+>
+> The second panel repairs only the axis. A paper should also plot the difference of 284 g with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), as the second rule above says.
 >
 > [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png "Figure 1 (a): ❌ The axis starts at 2700 g.")
 >
