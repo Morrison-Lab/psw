@@ -1,0 +1,56 @@
+By default, R's `lm()` drops each record that lacks a value the model needs,
+so an analysis can lose records without anyone noticing.
+Of 103 medical papers that filled in missing values by multiple imputation,
+34 gave no information on how much was missing [@rezvan2015rise].
+Report the missing values
+so that readers can judge how much the gaps matter
+[@sterne2009multiple; @lee2021framework]:
+
+- **How many.**
+  Give the number of missing values for each variable,
+  and the number of records that each analysis used.
+- **Why.**
+  Give the reasons that you know,
+  such as a broken instrument or a skipped visit.
+- **Which records.**
+  Say how the records with missing values differ from the complete ones.
+- **What you did.**
+  Name the method, such as dropping the incomplete records or multiple imputation,
+  and say whether you chose it before you saw the data.
+- **What you assumed.**
+  State the assumption in words about your own study.
+  The data cannot show whether the chance that a value is missing depends on the value itself,
+  so give the reason that you believe it does not.
+- **Whether it matters.**
+  Repeat the analysis with another method or another assumption,
+  and report both answers.
+  If they differ, explain why, and say which one you trust more.
+
+::: {#exm-missing-data}
+
+# Reporting missing ozone readings
+
+<!-- no-figure: the example compares two sentences that report the same counts -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The counts are from R's airquality data: sum(is.na(Ozone)) by Month, and the mean of Temp by Month. -->
+
+R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html)
+record the ozone level and the highest temperature in New York
+on each of the 153 days from May to September 1973.
+Suppose that a report describes how ozone rises with temperature.
+
+> ❌ We [fitted](@sds:def-fitted-model) a [linear regression](@sds:def-linear-regression) of ozone on temperature.
+>
+> ✅ We fitted a linear regression of ozone on temperature.
+> Ozone was missing on 37 of the 153 days, and temperature on none,
+> so the regression used 116 days.
+> June had 21 of the 37 missing readings,
+> and only 9 of its 30 days have an ozone value.
+> The data do not say why.
+> We assumed that, among days with the same temperature,
+> the chance of a missing reading did not depend on the ozone level.
+
+A reader of the ✅ version knows that the line says little about June.
+A reader of the ❌ version assumes that every day counted.
+
+:::

@@ -143,7 +143,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -185,6 +185,10 @@ A standard Discussion runs through:
 
 Write two to four sentences that the data support,
 with no new results.
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 # Reporting guidelines
 
