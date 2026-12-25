@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:00:13 (PST)
+Last modified: 2026-12-24 17:11:29 (PST)
 
 > **NOTE:**
 >
@@ -1053,7 +1053,7 @@ Then list the symbols in a table, with the meaning, the units, and the data colu
 > $$\condE{\Outvar_{ij}}{T_j = t, D_i = d} = \coef{0,d} + \coef{T,d} \, t.
 > \tag{8}$$
 >
-> Here $\coef{0,d}$ is the mean weight at birth on diet $d$, in grams, and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day. Under this model, the quantity in [Equation 7](#eq-notation-for-an-analysis-question) is $\coef{T,d}$ at every age $t$. Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
+> Here $\coef{0,d}$ is the mean weight at age 0, or birth, on diet $d$, in grams, and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day. Under this model, the quantity in [Equation 7](#eq-notation-for-an-analysis-question) is $\coef{T,d}$ at every age $t$. Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
 >
 > The ❌ version numbers the rows from 1 to 578, so nothing in it shows that 12 of those rows can come from one chick. In the ✅ version, two weights with the same $i$ come from the same chick, which warns the analyst not to treat them as independent. The symbol $D_i$ has no $j$, which says that a chick’s diet does not change between weighings. The symbol $T_j$ has no $i$, which says that every chick was weighed on the same schedule.
 
