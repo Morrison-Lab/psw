@@ -62,8 +62,15 @@ callouts (config + color palette live in `_quarto-website.yml`).
   so a diff shows what changed.
   The rule holds in every notes repo (Ezra, 2026-10-16).
 - **Read the prose pages before editing prose**:
-  check a prose change against `chapters/conciseness.qmd`,
-  `chapters/grammar/relative-pronouns.qmd` and `chapters/defining-terms.qmd` in the same push.
+  check a prose change against these pages in the same push:
+  - `chapters/conciseness.qmd`
+  - `chapters/grammar/relative-pronouns.qmd`
+  - `chapters/defining-terms.qmd`
+  - `chapters/statistical-terms.qmd`
+  - `chapters/referring-to-terms.qmd`
+
+  Some of these pages keep their rules in include files, such as `chapters/statistical-terms/*.qmd`.
+  Read those files too, because the page itself shows only their headings.
   A paragraph edit on psc#39 (2026-10-15) missed filler, a dropped "that" and a duplicate link plus citation.
   Check the whole section, not only the flagged line.
   When the edit contains math, also check the `chapters/notation/` pages
