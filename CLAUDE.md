@@ -23,6 +23,8 @@ output, CI workflows).
   div-anchors, equation-anchors, slidebreak)
 - `docx-math-macros.lua` — expands the shared math macros in Word output,
   which has no MathJax or LaTeX preamble to define them
+- `docx-panel-widths.lua`: shrinks side-by-side panels in Word output,
+  where the cell margins would cut off their right edge
 - `pdf-code-breaks.lua` — lets long inline code break across lines in the PDF handouts
 - `references.bib` — BibTeX bibliography
 - `offwhite.scss` and `theme-picker.html` — the website's theme dropdown (Light, Off-white, Parchment, and Dark), saved under `lds-theme` with `mln-theme` read as a legacy fallback;
