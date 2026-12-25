@@ -320,14 +320,10 @@ def rule_anchors(section):
     return own + [span for span in section.spans if span not in section.exempt_spans]
 
 
-def check_new_rules(rows, pages, base_pages, base_rows):
-    """Sections and anchors that the base branch lacks and that have no row."""
+def check_new_rules(rows, pages, base_pages):
+    """Sections and anchors that are new to their chapter and that have no row."""
     listed = {(f"chapters/{row['chapter']}", row["anchor"]) for row in rows}
-    places = {(path, anchor) for path, page in pages.items() for anchor in anchors_of(page)}
     base = {(path, anchor) for path, page in base_pages.items() for anchor in anchors_of(page)}
-    # An anchor that left its chapter for another one is not new, unless it leaves its row behind.
-    had_row = {(f"chapters/{row['chapter']}", row["anchor"]) for row in base_rows}
-    moved = {anchor for _, anchor in base - places - had_row}
     return [
         (section.file, section.line,
          f"{path.removeprefix('chapters/')}#{anchor} is new and has no row in {RULES}. "
@@ -335,7 +331,7 @@ def check_new_rules(rows, pages, base_pages, base_rows):
         for path, page in pages.items()
         for section in page
         for anchor in rule_anchors(section)
-        if (path, anchor) not in base | listed and anchor not in moved
+        if (path, anchor) not in base | listed
     ]
 
 
@@ -372,7 +368,7 @@ def find_problems(read, pages, base_pages=None, base_rows=()):
     problems += check_heading_lines(pages)
     problems += check_summary(rules, pages, read)
     if base_pages is not None:
-        problems += check_new_rules(rules, pages, base_pages, base_rows)
+        problems += check_new_rules(rules, pages, base_pages)
         problems += check_lost_rows(rules, pages, base_rows)
     return problems
 
