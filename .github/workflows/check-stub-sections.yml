@@ -10,7 +10,7 @@
 #
 # Why it exists: Ezra, 2026-12-11, asked whether such stubs in lds should be
 # top-level headings, then whether to drop them now the quarter is over.
-# The rule is in chapters/teaching.qmd (psw#810). The check came in
+# The rule is in chapters/teaching-layout.qmd (psw#810). The check came in
 # Morrison-Lab/gha#2424; wiring: Morrison-Lab/gha#2431.
 # A manual run scans the whole tree.
 

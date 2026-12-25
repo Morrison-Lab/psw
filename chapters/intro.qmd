@@ -23,7 +23,7 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Nine chapters cover one kind of document:
+Ten chapters cover one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
@@ -34,6 +34,8 @@ Nine chapters cover one kind of document:
   covers the definitions, [results](@mcs:def-result), remarks, and other blocks of lecture notes.
 - [Illustrating teaching materials](teaching-illustrations.qmd) <!-- check-title-references: allow -->
   covers the data, examples, and figures in teaching materials.
+- [Laying out teaching materials](teaching-layout.qmd) <!-- check-title-references: allow -->
+  covers the pages, headings, slides, and note sheets of teaching materials.
 - [Writing exercises](exercises.qmd) <!-- check-title-references: allow -->
   covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](teaching-code.qmd) <!-- check-title-references: allow -->
@@ -135,6 +137,7 @@ and the other chapters in four groups:
   - [Writing for teaching](teaching.qmd)
   - [Dividing notes into units](note-units.qmd) <!-- check-title-references: allow -->
   - [Illustrating teaching materials](teaching-illustrations.qmd) <!-- check-title-references: allow -->
+  - [Laying out teaching materials](teaching-layout.qmd) <!-- check-title-references: allow -->
   - [Writing exercises](exercises.qmd) <!-- check-title-references: allow -->
   - [Writing code for teaching](teaching-code.qmd) <!-- check-title-references: allow -->
   - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
