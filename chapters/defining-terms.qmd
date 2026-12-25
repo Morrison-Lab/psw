@@ -100,7 +100,8 @@ or any other set of items of interest.
 
 # Guidelines for defining terms
 
-The [Linking terms and making assumptions explicit](referring-to-terms.qmd) chapter gives the rules for linking a [term](#def-term) to its definition, and for stating each fact that a sentence relies on.
+The [Linking terms and making assumptions explicit](referring-to-terms.qmd) chapter gives the rules for linking a [term](#def-term) to its definition,
+and for stating each fact that a sentence relies on.
 The [Naming statistical quantities](statistical-terms.qmd) chapter adds rules for statistical terms, such as "error" and "mean".
 Follow these principles when introducing new terms:
 

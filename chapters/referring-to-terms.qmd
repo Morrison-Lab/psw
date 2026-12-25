@@ -15,8 +15,10 @@ format:
 
 <!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and link markup, which no figure shows -->
 
-A reader can open a document in the middle, so a sentence can use a [term](defining-terms.qmd#def-term) or rely on a fact that this reader has not met.
-This chapter gives the rules for linking each term to its definition, and for stating each fact that a sentence relies on.
+A reader can open a document in the middle,
+so a sentence can use a [term](defining-terms.qmd#def-term) or rely on a fact that this reader has not met.
+This chapter gives the rules for linking each term to its definition,
+and for stating each fact that a sentence relies on.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for writing the definitions.
 
 # Links
