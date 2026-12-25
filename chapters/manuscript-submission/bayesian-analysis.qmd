@@ -1,0 +1,44 @@
+A [Bayesian](@sds:def-bayesian-paradigm) analysis needs choices that a [frequentist](@sds:def-frequentist-paradigm) analysis does not,
+such as a [prior](@sds:def-prior),
+so report them along with the usual details.
+The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayesian] are:
+
+- **Model.**
+  Give the outcome, the predictors, and the [likelihood](@sds:def-lik),
+  and say what each [parameter](@lds:def-parameter) means.
+- **Choice of prior.**
+  Give a prior for every parameter,
+  with the reason for it,
+  and a [prior predictive check](@sds:def-prior-predictive-check).
+- **Computation.**
+  Name the software and its version.
+  For [Markov chain Monte Carlo](@sds:def-mcmc),
+  give the evidence that the chains converged,
+  meaning that they agree on where the parameter lies,
+  and the effective sample size for each parameter,
+  which is the number of independent draws that would be as precise.
+- **Posterior.**
+  Check that the [fitted model](@sds:def-fitted-model) can reproduce the data
+  with a [posterior predictive check](@sds:def-posterior-predictive-check).
+  Then summarize the [posterior distribution](@sds:def-posterior) of each parameter of interest
+  with a central value and a [credible interval](@sds:def-credible-interval).
+  Say which central value and which kind of interval you used,
+  such as a median with an equal-tailed interval,
+  and what probability the interval holds.
+- **Decisions.**
+  If you decide whether an effect is present,
+  give the rule, its threshold, and the reason for the threshold.
+  If you compare models,
+  give the posterior probability of each model
+  or the Bayes factor,
+  which says how many times as probable the data are under one model as under the other.
+- **Sensitivity.**
+  Show how the estimates, and any decisions, change under other reasonable priors.
+- **Code and data.**
+  Share both,
+  with simulated data
+  if you cannot share the real data.
+
+Call the interval a credible interval, not a [confidence interval](defining-terms.qmd#def-confidence-interval).
+A credible interval gives a probability for the parameter, given the model and the prior,
+and a confidence interval describes how a method performs over repeated samples.
