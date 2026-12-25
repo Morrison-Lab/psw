@@ -312,6 +312,10 @@ Follow its link for the reasons and the exceptions.
   and do not sort findings into significant and nonsignificant.
 - [Give the rate or risk in each group](manuscript-submission.qmd#absolute-and-relative) beside a ratio,
   and say whether a change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space -->
+- [Describe a confidence interval by its method](manuscript-submission.qmd#interval-misreadings),
+  not as the probability that it holds the true value.
+  Compare two groups with an interval for their difference, not by whether their intervals overlap.
+- [Report the prior, the computation, the checks, and the sensitivity analysis](manuscript-submission.qmd#bayesian-analysis) of a Bayesian analysis.
 - [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
   and whether the numbers come from code.
 - [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)

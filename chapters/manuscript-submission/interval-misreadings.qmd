@@ -1,0 +1,42 @@
+Do not write a sentence that claims more than a [confidence interval](defining-terms.qmd#def-confidence-interval) shows.
+@greenland2016statistical list these misreadings,
+with the numbers in brackets:
+
+- **"The true value has a 95% probability of lying in this interval"** [19].
+  The 95% describes the method:
+  over many valid studies, 95% of the intervals would contain the true value.
+  For a probability statement about the [parameter](@lds:def-parameter) itself,
+  report a [credible interval](@sds:def-credible-interval), which needs a [prior](@sds:def-prior).
+- **"The data rule out every value outside the interval"** [20].
+  The interval depends on the assumptions of the model
+  and on the choice of 95%.
+- **"The two intervals overlap, so the groups do not differ"** [21].
+  Two intervals can overlap
+  when the interval for the difference excludes zero.
+  Estimate the difference and report its own interval.
+- **"The interval includes zero, so the estimate is imprecise"** [23].
+  The width of the interval shows how much uncertainty the estimate has.
+  Whether the interval includes zero does not.
+
+::: {#exm-interval-misreadings}
+
+# Comparing two groups whose intervals overlap
+
+<!-- no-figure: the example compares two sentences about the same three intervals -->
+<!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
+<!-- The values are from R's PlantGrowth: t.test(weight ~ group) for ctrl and trt2 (Welch), and a t interval for each mean. -->
+
+R's [`PlantGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/PlantGrowth.html)
+give the dried weights of 10 control plants and of 10 plants in each of two treatment groups.
+The mean weight was 5.03 in the control group (95% CI, 4.62 to 5.45)
+and 5.53 in the second treatment group (95% CI, 5.21 to 5.84).
+
+> ❌ The [confidence interval](defining-terms.qmd#def-confidence-interval)s overlap, so the second treatment did not change the weight.
+>
+> ✅ We estimated that the mean weight was 0.49 greater with the second treatment than in the control group
+> (95% CI, 0.01 to 0.98).
+
+The two intervals share the values from 5.21 to 5.45,
+but the interval for the difference excludes zero.
+
+:::
