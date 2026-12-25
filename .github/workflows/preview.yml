@@ -24,7 +24,9 @@ jobs:
       # Non-renv repo: install the packages the pages' chunks load.
       use-renv: false
       r-packages: |
+        any::ggplot2
         any::knitr
+        any::MASS
         any::rmarkdown
         any::tibble
       # This repo has a DESCRIPTION for lintr and tooling, but pages do not
