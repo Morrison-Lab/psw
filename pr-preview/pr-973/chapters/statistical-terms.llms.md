@@ -1,0 +1,98 @@
+# Naming statistical quantities
+
+Code
+
+Published
+
+Last modified: 2026-12-24 20:41:24 (PST)
+
+> **NOTE:**
+>
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
+
+Words such as “error”, “mean”, and “[intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept)” each name more than one quantity. This chapter gives the rules for saying which one you mean. The [Defining terms clearly](../chapters/defining-terms.llms.md) chapter gives the rules for definitions of every kind.
+
+# 1 Quantities that a study estimates
+
+These rules cover the quantities that a study estimates or measures from a sample.
+
+## 1.1 Distinguish estimands from estimators
+
+An *[estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand)* is the quantity a study is after, defined on the [population](../chapters/defining-terms.llms.md#def-population) or the data-generating [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution). An *[estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator)* is the rule that computes an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of it from a sample. Define a quantity first as its estimand, then give the estimator that targets it, and keep the two in separate notation (for example, $\param$ and $\eparam$). A definition that gives only the sample formula hides what the formula estimates, and invites the reader to treat one sample’s value as the quantity itself. Keep that order across the whole document, not only within one definition: the estimand’s definition, with its exercise and example, comes before the estimator’s, and the estimator’s definition links back to it. For example, define the [risk](https://morrison-lab.github.io/lds/chapters/first-model.html#def-risk) of a model, its expected loss on new data, before the [empirical risk](https://morrison-lab.github.io/lds/chapters/first-model.html#def-empirical-risk), its average loss on the training data. Likewise, define the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) before the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean), and a [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) before its [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle). Reading the estimator first leaves the reader with a formula and no answer to the question of what it is for. When several related quantities are defined together, give a table with one row per quantity and a column each for its name, its estimand, and its estimator. [Table 1](#tbl-estimands-and-estimators) is such a table for a binary [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) with [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\est{\Outvar}$ of the true class $\Outvar$.
+
+| Name | Estimand | Estimator |
+|----|----|----|
+| [Accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) | $\Prf{\est{\Outvar} = \Outvar}$ | $(\text{TP} + \text{TN}) / \nobs$ |
+| [Precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) | $\condPr{\Outvar = 1}{\est{\Outvar} = 1}$ | $\text{TP} / (\text{TP} + \text{FP})$ |
+| [Recall](https://morrison-lab.github.io/lds/chapters/metrics.html#def-recall) | $\condPr{\est{\Outvar} = 1}{\Outvar = 1}$ | $\text{TP} / (\text{TP} + \text{FN})$ |
+
+Table 1: The estimand and the estimator of three measures of a binary [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule). TP, FP, FN, and TN count the true positives, false positives, false negatives, and true negatives in a test set of $\nobs$ examples.
+
+The precision of a classifier is a property of the classifier and the population it is used on. The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
+
+With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
+
+> ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
+>
+> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+
+Three places still explain the hat:
+
+- a page that introduces the hat convention for estimates;
+- an exercise that asks what the hat means;
+- a note on a clash between the hat and another use of the same mark.
+
+Writers and reviewers apply the rule in these steps:
+
+- **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example, unless it is one of the three places above.
+- **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
+
+## 1.2 Name the target of every estimator and predictor
+
+Every [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) has one target [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand), and the definition says which. A [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) is not an estimator of a mean. Its estimand is the observed outcome value of a new data point, not the population mean of that outcome. For example, the [fitted model](https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model) at $\predvar$ is an estimator of the mean function value $\mean(\predvar)$, so its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) is measured against that mean, while the prediction at $\predvar$ has the new outcome $\newoutvar$ as its estimand, so its [prediction error](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction-error) is measured against $\newoutvar$. Write “the fitted model at $\predvar$ as an estimator of the mean function value”, or “the prediction of the new outcome”, and never leave the target implicit.
+
+## 1.3 Say which error
+
+A bare “error” does not say what is measured, on which data, or whether it is a value computed from one sample or an expectation. Every use of “error” (and of “loss”) names three items:
+
+- the quantity measured, such as the [squared prediction error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-squared-prediction-error)
+- the data that it is computed on, such as the [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set), the [validation set](https://morrison-lab.github.io/lds/chapters/generalization.html#def-validation-set), the [test set](https://morrison-lab.github.io/lds/chapters/generalization.html#def-test-set), or the [population](../chapters/defining-terms.llms.md#def-population)
+- whether it is a sample value or an expectation
+
+For example, write “the prediction error on the validation set”, or “the expected squared prediction error”, and never “the error” or “the smallest error”. A term that already carries all three, such as the [generalization error](https://morrison-lab.github.io/sds/model-validation.html#def-generalization-error), can stand alone after its definition.
+
+## 1.4 Qualify “mean” and “average” as population or sample
+
+A bare “mean” or “average” does not say whether it is a quantity of the population or a value computed from one sample. Write “population mean” for the expected value of a distribution, and “[sample mean](../chapters/defining-terms.llms.md#def-sample-mean)” for the average of the observed values. Write “population average” and “sample average” in the same way. Prefer “mean” with the qualifier to “average”. Keep the qualifier in each full term: “population mean squared error”, “sample root mean squared error”, “population mean absolute error” ([do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term)). A term that already says which, such as “mean function” or “running mean”, needs no extra word, and neither does expected value notation such as $\E{\Outvar}$. For example, write “the sample mean of the training outcomes estimates the population mean of the outcome”, not “the mean estimates the mean”. Drop the qualifier only when it is completely clear from context, such as inside a definition that has already said which one it concerns. When in doubt, keep it.
+
+# 2 Fitted models
+
+These rules cover the words, symbols, and LaTeX macros for a [fitted model](https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model), its parts, and its [predictions](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value).
+
+## 2.1 Make the fitted model the subject, not the fitting procedure
+
+A [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value), an error, a [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias), and a [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) are all properties of fitted models, so a sentence about them has a fitted model as its subject, and a choice among candidates is a choice among fitted models. Write “the fitted model predicts”, “the prediction of the fitted model at $\predvar$”, and “choose among fitted models”, and never “the procedure predicts” or “choose among procedures”. Name the fitting procedure only when the sentence is about how a fitted model is built: the inputs that the procedure needs, the computing time it takes, or an expectation over the training sets to which it is applied. In math, denote the fitted model by $\fitmodf{\trainset}$, the model that the procedure produces from the training set, and reserve $\fitproc$ for the procedure itself. Where the training set is not salient, denote the fitted model by $\fitted$ instead, the symbol that the [Write a predicted value with the predicted-value macro](#write-a-predicted-value-with-the-predicted-value-macro) section builds on. For example, write “the bias of the prediction $\predval$”, not “the bias of $\fitproc$”.
+
+## 2.2 Use “prediction rule” only for a fitted model in its role as a predictor
+
+Not every fitted model is used to predict outcomes, so “prediction rule” is a narrower [term](../chapters/defining-terms.llms.md#def-term), not another name for “fitted model”. Define it in its own `#def-prediction-rule` div as a fitted model that is used to predict outcomes at a new covariate value, and link it to that definition at its first use. Write “the fitted model” for a sentence about the model itself, such as its form, its [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter), or its fit to the [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set). Write “the prediction rule” only where the sentence needs the role of predicting a new outcome to tell it from other uses of the fitted model. The verb does not change the term: keep writing “the fitted model predicts”, as the [Make the fitted model the subject, not the fitting procedure](#make-the-fitted-model-the-subject-not-the-fitting-procedure) section requires. For example, write “the fitted model has slope 2” and “a clinic uses the prediction rule for new patients”, and not “the prediction rule has slope 2”. If the notes once defined “prediction rule” as a span inside the fitted model’s definition, keep that anchor on the new div, so that links to it still land there.
+
+## 2.3 Write a predicted value with the predicted-value macro
+
+A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro `\predval` takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro `\predvalf{\predvar}` takes a covariate value $\predvar$ and prints the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$, a value of the outcome’s type. The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$, and prints the prediction of candidate $\icand$’s fitted model at $\predvar$. Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere, as [Show the argument on both sides](../chapters/notation.llms.md#exm-argument-both-sides) requires, and write its [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`. For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$, not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$. Write `\predval` only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction $\predval$” in a sentence about predictions in general. Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
+
+## 2.4 Apply a function to its argument with the macro’s f form
+
+Where a macro names a function, such as a fitting procedure, the macro with an `f` ending applies it to its argument, so write the application with that macro and not with a hand-typed `\paren`. For example, the fitted model that $\fitproc$ gives on the training set $\trainset$ is $\fitprocf{\trainset}$, and never $\fitproc\paren{\trainset}$. The same holds for an operator and every delimiter macro (`\paren`, `\sb`, `\cb`, `\set`, `\abs`, `\norm`, and `\angb`), and for an alias of the operator: write $\E{\outvar}$, and never $\Ep\sb{\outvar}$. Before adding an f form, check that no macro already prints the notation: `\candfitted{\icand}` already prints the fitted model of candidate $\icand$, and a second macro for the same notation is not an f form. When no macro prints the notation, create the f form in the macros repository first, in the same session, then bump the pin and use it, as for any new macro. A missing f form is never a reason to type the operator and the delimiter separately.
+
+## 2.5 Tell the intercept of a function from the intercept term of an expression
+
+The [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept) of a function and the [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) of an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) are different objects (Ezra, 2026-11-22). The intercept of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemeanfn$ is one of its values: the number $\truemeanfnf{0}$, where the graph of $\truemeanfn$ crosses the vertical axis. The intercept term of an expression is one of its terms: the constant term, such as $\intcoef$ in $\intcoef + \coef{\predvar} \predvar$. The two are equal only when every other term is zero at zero input. With age centered at 40, as in $\truemeanfnf{\predvar} \eqdef \intcoef + \coef{\predvar} \paren{\predvar - 40}$, the intercept term $\intcoef$ is the mean outcome at age 40, and the intercept of $\truemeanfn$ is $\truemeanfnf{0} = \intcoef - 40 \coef{\predvar}$, the mean outcome at age 0. So never write a bare “intercept”: write “the intercept term”, or “the intercept term $\intcoef$”, for the term or its parameter, including the constant parameter of a neural network unit. Write “the intercept of $\truemeanfn$”, “$\truemeanfnf{0}$”, or “the y-intercept” for the value.
+
+> ❌ Center age at 40, so that the intercept is the mean outcome at age 40.
+>
+> ✅ Center age at 40, so that the intercept term $\intcoef$ is the mean outcome at age 40.
+
+The ❌ sentence is true of the intercept term and false of the intercept of $\truemeanfn$, so a reader who takes the second meaning reads a false claim. The [`check-avoided-words`](https://github.com/Morrison-Lab/gha/tree/main/check-avoided-words) check warns on a bare “intercept” in a line that a pull request adds ([gha#2181](https://github.com/Morrison-Lab/gha/pull/2181)).
+
+Back to top
