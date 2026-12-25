@@ -1,0 +1,70 @@
+A limitation is useful to a reader
+when it says how the finding could be wrong.
+A list of possible problems does not tell the reader how.
+For each limitation, give:
+
+- **The problem in this study**:
+  Say what happened here, not what can happen in studies of this kind.
+- **The finding that it affects**:
+  Name the estimate or the claim.
+- **The likely direction and size of the error**:
+  The STROBE guidelines for observational studies ask for [both the direction and the magnitude of any potential bias](https://med.uth.edu/internalmedicine/strobe-guidelines/) (item 19).
+  If you do not know the direction, say so.
+- **What you did about it**:
+  Report the check, or say that you could not check.
+
+Then change the paper's Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
+Stating a limitation and then concluding as if it did not exist helps nobody.
+In a review of 300 biomedical articles published in 2007 [@terriet2013limitations],
+219 stated at least one limitation,
+and 183 of those (84%) did not make their conclusions more cautious. <!-- check-term-links: allow: what a paper concludes, not the conclusion of an argument -->
+The other 81 did not mention any limitation.
+
+Put the most serious limitation first.
+If it could change the main finding,
+put it in the abstract too.
+Leave out a limitation that every study shares,
+such as sampling error, which the interval already shows.
+
+::: {#exm-limitation-direction}
+
+### Reporting a limitation of self-reported heights
+
+<!-- no-figure: the example compares two texts -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from MASS::survey in R: Height for the 118 students whose Sex is Male, 106 of whom gave a height. The mean is 178.8 cm, 95% CI 177.2 to 180.4. Wr.Hnd averages 18.4 cm for the 12 men with no height and 19.9 cm for the rest (one value missing). lm(Height ~ Wr.Hnd) has slope 1.9 (1.0, 2.8), and filling in the 12 heights from it gives a mean of 178.5. -->
+
+Suppose a paper estimates the mean height of male statistics students at the University of Adelaide
+from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS.
+The students answered a questionnaire.
+The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
+
+> ❌ This study has several limitations.
+> The data were self-reported,
+> the sample was small,
+> and some values were missing.
+>
+> ✅ The students reported their own heights, and we did not measure them.
+> A national survey in 2017--18 did both.
+> In it, Australians aged 18 to 24 overstated their height by 1.0% on average,
+> and men of all ages overstated theirs by a median of 1.3% [@abs2018selfreported].
+> If our students did the same,
+> our mean of 178.8 cm is about 2 cm too high,
+> which is more than the distance from the mean to either end of its [confidence interval](defining-terms.qmd#def-confidence-interval).
+> Another 12 men gave no height.
+> Their writing hands spanned 18.4 cm on average, against 19.9 cm for the men who gave a height,
+> and taller men tended to have wider hands.
+> So the 12 were probably shorter than the rest,
+> and leaving them out also makes our mean too high.
+> Estimating their heights from their hands lowers the mean by only 0.3 cm.
+>
+> *In the Conclusions:* <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
+> The mean height that the men reported was 178.8 cm,
+> and their mean measured height is probably about 2 cm lower.
+
+The ❌ version could appear in almost any paper.
+The ✅ version tells the reader which way the estimate is off and by about how much,
+uses the data that the authors have on the men who gave no height,
+and changes the Conclusions to match. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
+
+:::

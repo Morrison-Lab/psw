@@ -640,7 +640,7 @@ The ✅ pair repeats the shared words and ends by naming the one change.
 
 Rewording is for the places where the meaning differs.
 Do not repeat a result for the sake of repetition;
-[reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result) covers that case.
+[reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result) covers that case.
 
 No check can decide that two results are parallel,
 so this stays a writing rule that review enforces.
@@ -658,7 +658,7 @@ and "moreover it follows from Theorem 1 that ..."
 do not belong in the statement of a theorem
 [@halmos1970write, section 10].
 A reasoning word in a statement ("so", "because") is a separate fault,
-and [Build every unit from smaller atomic units](teaching.qmd#build-every-unit-from-smaller-atomic-units) covers it.
+and [Build every unit from smaller atomic units](note-units.qmd#build-every-unit-from-smaller-atomic-units) covers it.
 
 :::{#exm-one-sentence-statement}
 
