@@ -162,6 +162,11 @@ Give enough detail that another analyst could reproduce the analysis:
   Do not restate every cell.
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 ## Discussion
 
@@ -185,10 +190,6 @@ A standard Discussion runs through:
 
 Write two to four sentences that the data support,
 with no new results.
-
-## Missing data {#missing-data}
-
-{{< include manuscript-submission/missing-data.qmd >}}
 
 # Reporting guidelines
 

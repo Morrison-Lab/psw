@@ -1,26 +1,34 @@
 By default, R's `lm()` drops each record that lacks a value the model needs,
-so an analysis can lose records without anyone noticing.
-Of 103 medical papers that filled in missing values by multiple imputation,
-34 gave no information on how much was missing [@rezvan2015rise].
+so an analysis can lose records without the author noticing.
+A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013
+that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation).
+Of those papers, 34 gave no information on how much was missing [@rezvan2015rise].
+
 Report the missing values
-so that readers can judge how much the gaps matter
-[@sterne2009multiple; @lee2021framework]:
+so that readers can judge how much they matter
+[@sterne2009multiple; @lee2021framework].
+In the Methods, give:
+
+- **What you did.**
+  Name the method, such as dropping the incomplete records or multiple imputation,
+  and say whether you chose it before you saw the data.
+- **What you assumed.**
+  Say whether you assume that,
+  among records that match on every value you observed,
+  the chance that a value is missing depends on the value itself.
+  The data cannot answer that question,
+  so give your reason.
+
+In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result -->
 
 - **How many.**
-  Give the number of missing values for each variable,
-  and the number of records that each analysis used.
+  Count the missing values of each variable,
+  and the records that each analysis used.
 - **Why.**
   Give the reasons that you know,
   such as a broken instrument or a skipped visit.
 - **Which records.**
   Say how the records with missing values differ from the complete ones.
-- **What you did.**
-  Name the method, such as dropping the incomplete records or multiple imputation,
-  and say whether you chose it before you saw the data.
-- **What you assumed.**
-  State the assumption in words about your own study.
-  The data cannot show whether the chance that a value is missing depends on the value itself,
-  so give the reason that you believe it does not.
 - **Whether it matters.**
   Repeat the analysis with another method or another assumption,
   and report both answers.
@@ -30,27 +38,36 @@ so that readers can judge how much the gaps matter
 
 # Reporting missing ozone readings
 
-<!-- no-figure: the example compares two sentences that report the same counts -->
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
-<!-- The counts are from R's airquality data: sum(is.na(Ozone)) by Month, and the mean of Temp by Month. -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
 
-R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html)
-record the ozone level and the highest temperature in New York
-on each of the 153 days from May to September 1973.
-Suppose that a report describes how ozone rises with temperature.
+R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical]
+have one row for each of the 153 days from May to September 1973,
+with the ozone level and the highest temperature in New York.
+Two reports describe how ozone rises with temperature.
 
 > ❌ We [fitted](@sds:def-fitted-model) a [linear regression](@sds:def-linear-regression) of ozone on temperature.
+> We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
 >
 > ✅ We fitted a linear regression of ozone on temperature.
-> Ozone was missing on 37 of the 153 days, and temperature on none,
-> so the regression used 116 days.
-> June had 21 of the 37 missing readings,
-> and only 9 of its 30 days have an ozone value.
+> Ozone was missing on 37 of the 153 days, and temperature on none.
 > The data do not say why.
-> We assumed that, among days with the same temperature,
-> the chance of a missing reading did not depend on the ozone level.
+> After we saw these counts, we chose to drop the 37 days,
+> so the regression used 116.
+> This method assumes that, among days with the same temperature,
+> the chance of a missing reading does not depend on the ozone level.
+> We doubt that assumption:
+> 21 of the 37 missing readings are from June,
+> and the June days that have readings had less ozone than May days at the same temperature.
+> We therefore repeated the regression with the month as a second predictor.
+> The second regression needs the assumption only among days with the same temperature in the same month.
+> We estimated that ozone was 2.4 parts per billion higher
+> for each additional degree Fahrenheit without the month
+> (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 2.9)
+> and 2.7 higher with it (2.1 to 3.3).
+> We trust the second estimate more, because its assumption is weaker.
 
-A reader of the ✅ version knows that the line says little about June.
-A reader of the ❌ version assumes that every day counted.
+A reader of the ❌ version may assume that every day counted.
 
 :::
