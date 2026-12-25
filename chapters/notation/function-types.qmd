@@ -38,9 +38,9 @@ and list only the other inputs as what specifies the function.
 
 ::: {#exm-function-types}
 
-<!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
+# Typing a procedure's inputs and output
 
-### Typing a procedure's inputs and output
+<!-- no-figure: the examples are sentences about types, with no data or function values to plot -->
 
 > ❌ A fitting procedure is a rule that takes data
 > and produces a prediction.
