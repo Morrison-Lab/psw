@@ -38,8 +38,8 @@ Read five chapters before you edit prose:
 - [Conciseness](https://morrison-lab.github.io/psw/chapters/conciseness.html)
 - [Grammar](https://morrison-lab.github.io/psw/chapters/grammar.html)
 - [Defining terms](https://morrison-lab.github.io/psw/chapters/defining-terms.html)
-- [Statistical terms](chapters/statistical-terms.qmd)
-- [Linking terms](chapters/referring-to-terms.qmd)
+- [Statistical terms](https://morrison-lab.github.io/psw/chapters/statistical-terms.html)
+- [Linking terms](https://morrison-lab.github.io/psw/chapters/referring-to-terms.html)
 
 A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html)
 and the [derivations chapter](chapters/derivations.qmd).
