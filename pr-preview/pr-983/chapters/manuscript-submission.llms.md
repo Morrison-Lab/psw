@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:25:04 (PST)
+Last modified: 2026-12-24 23:21:01 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -82,7 +82,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -97,10 +97,39 @@ Give enough detail that another analyst could reproduce the analysis:
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
 
-## 4.4 Discussion
+## 4.4 Missing data
 
-### 4.4.1 Order of the Discussion
+By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
+
+Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
+
+- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
+- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
+
+In the Results, give:
+
+- **How many.** Count the missing values of each variable, and the records that each analysis used.
+- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
+- **Which records.** Say how the records with missing values differ from the complete ones.
+- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting missing ozone readings)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
+> >
+> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.
+>
+> A reader of the ❌ version may assume that every day counted.
+
+## 4.5 Discussion
+
+### 4.5.1 Order of the Discussion
 
 A standard Discussion runs through:
 
@@ -112,10 +141,10 @@ A standard Discussion runs through:
     - selection;
     - measurement;
     - generalizability; and
-    - power; and
+    - power, when the interval includes effects that would matter in practice; and
 5.  implications for practice, policy, or research.
 
-### 4.4.2 Limitations
+### 4.5.2 Limitations
 
 A limitation is useful to a reader when it says how the finding could be wrong. A list of possible problems does not tell the reader how. For each limitation, give:
 
@@ -130,19 +159,19 @@ Put the most serious limitation first. If it could change the main finding, put 
 
 > **NOTE:**
 >
-> **Example 1 (Reporting a limitation of self-reported heights)**  
+> **Example 2 (Reporting a limitation of self-reported heights)**  
 >
 > Suppose a paper estimates the mean height of male statistics students at the University of Adelaide from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS. The students answered a questionnaire. The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 >
 > > ❌ This study has several limitations. The data were self-reported, the sample was small, and some values were missing.
 > >
-> > ✅ The students reported their own heights, and we did not measure them. A national survey in 2017–18 did both. In it, Australians aged 18 to 24 overstated their height by 1.0% on average, and men of all ages overstated theirs by a median of 1.3% ([Australian Bureau of Statistics 2018](#ref-abs2018selfreported)). If our students did the same, our mean of 178.8 cm is about 2 cm too high, which is more than the distance from the mean to either end of its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). Another 12 men gave no height. We had no other data to compare them with the rest, so we cannot say which way their absence moves the mean.
+> > ✅ The students reported their own heights, and we did not measure them. A national survey in 2017–18 did both. In it, Australians aged 18 to 24 overstated their height by 1.0% on average, and men of all ages overstated theirs by a median of 1.3% ([Australian Bureau of Statistics 2018](#ref-abs2018selfreported)). If our students did the same, our mean of 178.8 cm is about 2 cm too high, which is more than the distance from the mean to either end of its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). Another 12 men gave no height. Their writing hands spanned 18.4 cm on average, against 19.9 cm for the men who gave a height, and taller men tended to have wider hands. So the 12 were probably shorter than the rest, and leaving them out also makes our mean too high. Estimating their heights from their hands lowers the mean by only 0.3 cm.
 > >
 > > *In the Conclusions:* The mean height that the men reported was 178.8 cm, and their mean measured height is probably about 2 cm lower.
 >
-> The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, says what the authors cannot tell about the missing heights, and changes the Conclusions to match.
+> The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, uses the data that the authors have on the men who gave no height, and changes the Conclusions to match.
 
-## 4.5 Conclusions
+## 4.6 Conclusions
 
 Write two to four sentences that the data support, with no new results.
 
@@ -194,6 +223,8 @@ Table 1: Common reporting guidelines by study design
 
 # 8 Statistics and numbers
 
+## 8.1 Format each number
+
 - Give each estimate with its 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.
 - Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.
 - Report exact *P* values to 2 or 3 decimal places (“*P* = .03”), and “*P* \< .001” below that. AMA style uses a capital italic *P* and no leading zero. Never write “*P* = 0.000” or “NS”.
@@ -205,6 +236,106 @@ Table 1: Common reporting guidelines by study design
 - Follow the journal’s conventions for units and thousands separators, with a space between a number and its unit (“5 mg”).
 - Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.
 - Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
+
+## 8.2 Do not sort results by significance
+
+Report the estimate, its interval, and its [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value) if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A *P* value of .04 and a *P* value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A *P* value above .05 does not show that the effect is zero.
+
+> **NOTE:**
+>
+> **Example 3 (Reporting an estimate with a P value above .05)**  
+>
+> The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
+>
+> > ❌ Aspirin did not increase the risk of ulcer (*P* = .08).
+> >
+> > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08). The interval runs from a 2% lower risk to a 53% higher risk.
+>
+> The ❌ version reads a *P* value above .05 as proof of no effect, and hides an estimate that a patient would want to know.
+
+Statisticians on both sides of a long debate report *P* values, but disagree about comparing them with a threshold and calling the result “significant”:
+
+- **Stop using it**: the editors of a special issue of *The American Statistician* ask authors to drop “statistically significant” and its variants, such as asterisks in a table, and to report each *P* value as a number ([Wasserstein et al. 2019, 2](#ref-wasserstein2019moving)).
+- **Keep the tests**: a task force of the American Statistical Association concludes that *P* values and significance tests make the conclusions of a study more rigorous when they are properly applied and interpreted. It adds that a threshold can help when someone must act on the finding, if the threshold is chosen from the goals of the study and the consequences of a wrong decision ([Benjamini et al. 2021](#ref-benjamini2021asa)).
+
+Both ask for the uncertainty of each estimate, which this guide requires. This guide follows the editors in not sorting findings by a threshold, and leaves the word itself to you and your journal. If you do use “significant”, choose the threshold before you see the data, and report it. If you chose it afterward, say so.
+
+## 8.3 Give absolute effects beside relative ones
+
+For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both ([Hopewell et al. 2025](#ref-hopewell2025consort), item 26). A ratio hides how common the outcome is: a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.
+
+> **NOTE:**
+>
+> **Example 4 (Reporting the rate of heart attack in each group)**  
+>
+> In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
+>
+> > ❌ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70).
+> >
+> > ✅ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70), from 439.7 to 254.8 heart attacks per 100,000 men per year.
+>
+> The ✅ version shows that the difference is about 185 heart attacks per 100,000 men per year, or fewer than 2 per 1,000 men per year.
+>
+> The two rates have a ratio of 0.58, not 0.56, so the published relative risk is not the plain ratio of these rates. When your own numbers differ this way, say why, such as an adjustment for age.
+
+When a percentage changes, say whether the change is in percentage points or in percent. A rise from 4% to 6% is a rise of 2 percentage points, and it is also a rise of 50%.
+
+## 8.4 Describe a confidence interval without misreading it
+
+Do not write a sentence that claims more than a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) shows. Greenland et al. ([2016](#ref-greenland2016statistical)) number the common misreadings. Four of them, with their numbers, are:
+
+- **“The true value has a 95% probability of lying in this interval”** (misreading 19). The 95% describes the method: over many valid studies, 95% of the intervals would contain the true value. For a probability statement about the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) itself, report a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval), which needs a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior).
+- **“The data rule out every value outside the interval”** (misreading 20). The interval depends on the assumptions of the model and on the choice of 95%.
+- **“The two intervals overlap, so the difference is not significant”** (misreading 21). Two intervals can overlap even though the interval for the difference excludes zero. Estimate the difference and report its own interval. An interval for the difference that includes zero does not show that the groups are the same either (see the [Do not sort results by significance](#significance) section).
+- **“This interval excludes the null value and that one includes it, so this one is more precise”** (misreading 23). The width of an interval shows how much uncertainty the estimate has. Whether the interval includes the null value does not.
+
+> **NOTE:**
+>
+> **Example 5 (Comparing two groups whose intervals overlap)**  
+>
+> The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
+>
+> > ❌ The [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s overlap, so birth weight did not differ by smoking.
+> >
+> > ✅ Mean birth weight was 284 g lower for the mothers who smoked than for the mothers who did not (95% CI, 79 to 489; Welch’s *t* interval).
+>
+> The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.
+
+## 8.5 Report a Bayesian analysis in full
+
+A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analysis needs choices that a [frequentist](https://morrison-lab.github.io/sds/bayesian-inference.html#def-frequentist-paradigm) analysis does not, such as a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), so report them along with the usual details. The main items in the Bayesian Analysis Reporting Guidelines ([Kruschke 2021](#ref-kruschke2021bayesian)) are:
+
+- **Model.** Give the outcome, the predictors, and the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik), and say what each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) means.
+- **Choice of prior.** Give a prior for every parameter, with the reason for it, and a [prior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check).
+- **Computation.** Name the software and its version. For [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc), give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.
+- **Posterior.** Check that the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) can reproduce the data with a [posterior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check). Then summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior) of each parameter of interest with a central value and a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval). Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.
+- **Decisions.** If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the posterior probability of each model or the Bayes factor, which says how many times as probable the data are under one model as under the other.
+- **Sensitivity.** Show how the estimates, and any decisions, change under other reasonable priors.
+- **Code and data.** Share both, with simulated data if you cannot share the real data.
+
+Call the interval a credible interval, not a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). A credible interval gives a probability for the parameter, given the model and the prior, and a confidence interval describes how a method performs over repeated samples.
+
+## 8.6 Give the number beside a word such as “likely”
+
+Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else ([Willems et al. 2020](#ref-willems2020variability)).
+
+- State the number, and keep the word only beside the number. A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC). Readers took them to mean probabilities closer to 50% than the authors intended, and printing a range of numbers beside each word narrowed the gap ([Budescu et al. 2014](#ref-budescu2014interpretation)).
+- Say what the number counts. A forecast of “a 30% chance of rain tomorrow” means rain on 30% of the days with such a forecast. People in four European cities preferred to read it as rain for 30% of the time ([Gigerenzer et al. 2005](#ref-gigerenzer2005rain)).
+- If you are unsure of the number, give a range. Across a set of experiments, a range lowered readers’ trust in a number less than words such as “it could be somewhat higher or lower” did ([van der Bles et al. 2020](#ref-vanderbles2020effects)).
+- If a report needs the same words many times, give each word one fixed range, and print the range each time you use the word. In the IPCC’s scale, “likely” means 66% to 100% ([Mastrandrea et al. 2010](#ref-mastrandrea2010guidance)), so write “likely (66% to 100%)”.
+- Do not write that a hypothesis is “unlikely” because its [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value) is small. A *P* value [is not the probability that the hypothesis is true](https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior).
+
+> **NOTE:**
+>
+> **Example 6 (Replacing “unlikely” with a count)**  
+>
+> The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
+>
+> > ❌ Third-class passengers were unlikely to survive.
+> >
+> > ✅ Of the 706 third-class passengers, 178 (25.2%) survived.
+>
+> In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.
 
 # 9 Supplement
 
@@ -284,7 +415,7 @@ A document that renders without errors is not ready to submit. The first item is
 5.  The output has no broken cross-references (`??`, `@fig-`, `Table ?`), raw Markdown, code output, warnings, or stray “NA” cells.
 6.  The numbers in the abstract match the Results, tables, and figures.
 7.  Every abbreviation is defined at first use in the abstract, the text, and each table and figure.
-8.  Every estimate has a 95% CI, is phrased as an estimate, and shares its decimal places with its CI, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
+8.  Every estimate has a 95% CI, or a [credible interval](#bayesian-analysis) in a Bayesian analysis, is phrased as an estimate, and shares its decimal places with its interval, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
 9.  The main text has no pipeline or audit notes, file names, or to-do notes.
 10. The reporting-guideline checklist is complete, with page numbers.
 11. Every reference resolves, appears in order, and supports its sentence.
@@ -300,6 +431,36 @@ Back to top
 
 Australian Bureau of Statistics. 2018. *Self-Reported Height and Weight*. <https://www.abs.gov.au/articles/self-reported-height-and-weight>.
 
+Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA President’s Task Force Statement on Statistical Significance and Replicability.” *The Annals of Applied Statistics* 15 (3): 1084–85. <https://doi.org/10.1214/21-AOAS1501>.
+
+Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. “The Interpretation of IPCC Probabilistic Statements Around the World.” *Nature Climate Change* 4 (6): 508–12. <https://doi.org/10.1038/nclimate2194>.
+
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. “‘A 30% Chance of Rain Tomorrow’: How Does the Public Understand Probabilistic Weather Forecasts?” *Risk Analysis* 25 (3): 623–29. <https://doi.org/10.1111/j.1539-6924.2005.00608.x>.
+
+Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
+
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.” *BMC Medical Research Methodology* 15: 30. <https://doi.org/10.1186/s12874-015-0022-1>.
+
+Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al. 2025. “CONSORT 2025 Statement: Updated Guideline for Reporting Randomised Trials.” *PLOS Medicine* 22 (4): e1004587. <https://doi.org/10.1371/journal.pmed.1004587>.
+
+Kruschke, John K. 2021. “Bayesian Analysis Reporting Guidelines.” *Nature Human Behaviour* 5 (10): 1282–91. <https://doi.org/10.1038/s41562-021-01177-7>.
+
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework for the Treatment and Reporting of Missing Data in Observational Studies: The Treatment And Reporting of Missing data in Observational Studies Framework.” *Journal of Clinical Epidemiology* 134: 79–88. <https://doi.org/10.1016/j.jclinepi.2021.01.008>.
+
+Mastrandrea, Michael D., Christopher B. Field, Thomas F. Stocker, et al. 2010. *Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties*. Intergovernmental Panel on Climate Change. <https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf>.
+
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
 
+Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
+
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ* 338: b2393. <https://doi.org/10.1136/bmj.b2393>.
+
 ter Riet, Gerben, Paula Chesley, Alan G. Gross, et al. 2013. “All That Glitters Isn’t Gold: A Survey on Acknowledgment of Limitations in Biomedical Studies.” *PLoS ONE* 8 (11): e73623. <https://doi.org/10.1371/journal.pone.0073623>.
+
+van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
+
+Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
+
+Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. “Variability in the Interpretation of Probability Phrases Used in Dutch News Articles: A Risk for Miscommunication.” *JCOM: Journal of Science Communication* 19 (2): A03. <https://doi.org/10.22323/2.19020203>.
