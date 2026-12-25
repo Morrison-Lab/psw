@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:52:39 (PST)
+Last modified: 2026-12-25 11:05:31 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -653,7 +653,7 @@ Make four comparisons:
 
 If two statements differ on purpose, say so where the reader meets the second one, and give the reason.
 
-Two other rules ask for a similar reading. [Checking a summary](../chapters/citations-evidence.llms.md#check-summaries) compares the summary with the text that it summarizes, and [keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.
+Two other rules ask for a similar reading. [Checking a summary](../chapters/supporting-claims.llms.md#check-summaries) compares the summary with the text that it summarizes, and [keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.
 
 > **NOTE:**
 >

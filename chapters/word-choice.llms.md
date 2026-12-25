@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:52:39 (PST)
+Last modified: 2026-12-25 11:05:31 (PST)
 
 > **NOTE:**
 >
@@ -65,7 +65,7 @@ For each technical word, ask whether it carries meaning that a plainer word woul
 
 ## 1.3 Leave out words that judge difficulty or add nothing
 
-“Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
+“Just” and “easy” (“easily”) rarely carry meaning. The Google style guide says “just” is “a filler word that you can delete without affecting your meaning” and says to try eliminating “easy” and “easily” “because usually the same meaning can be conveyed without” them ([Google, n.d.](#ref-google2025style), entries “just” and “easy, easily”). “Easy” also judges the reader: a reader who finds the step hard is told the difficulty is their own. [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support) covers the same problem for “obvious” and “clearly”.
 
 Keep the word when it carries meaning. “Just before the loop ends” states a position in time, and deleting “just” changes it.
 
@@ -138,7 +138,7 @@ Be as specific as feasible. When the text has a specific object, name it, and do
 
 The `check-avoided-words` check in gha warns on a [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain), [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain), range or sample space named by a bare capital letter or by “some”, such as “domain A” or “some range”. It cannot tell whether a specific object exists, so a warning only asks you to check.
 
-Some single words cause a different problem. Words such as “obviously”, “clearly” and “trivially” can assert that a claim needs no support instead of supplying any. [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support) says when those words are a problem and what to write instead.
+Some single words cause a different problem. Words such as “obviously”, “clearly” and “trivially” can assert that a claim needs no support instead of supplying any. [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support) says when those words are a problem and what to write instead.
 
 **Check a sentence again after you make it more precise.** A precise sentence usually claims more than a vague sentence does. “Infection pressure was high” does not say what was measured. “The incidence rate was high” says that the study measured [new infections per unit of person-time](https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29). Suppose that the study instead measured the proportion of participants who had an infection on one day. That proportion is a [prevalence](https://morrison-lab.github.io/sds/classification.html#def-prevalence), so the study does not support the sentence about incidence. “The prevalence was high” is precise, and the study can support that sentence.
 

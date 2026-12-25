@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:52:39 (PST)
+Last modified: 2026-12-25 11:05:31 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -61,7 +61,7 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
 - The Conclusions follow from the results and match the design. Use causal language only when the identification strategy supports it, and name that strategy.
 - If a [limitation](#limitations) could change the main finding, state it in the abstract.
-- [Check the abstract](../chapters/citations-evidence.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
+- [Check the abstract](../chapters/supporting-claims.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
 
@@ -79,7 +79,7 @@ Write it as a new text. An abstract with a few words swapped still has the abstr
 
 - **Follow the instructions for length**: Published guidelines set limits from 50 to 750 words ([Stoll et al. 2022](#ref-stoll2022plain)), so check what your journal or funder asks for.
 - **Answer the reader’s questions in order**: Say what you wanted to know and why it matters, what you did, what you found, how sure you are, and what the finding does not show.
-- **Make the same claim as the paper**: [Compare the summary with the paper](../chapters/citations-evidence.llms.md#check-summaries), as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.
+- **Make the same claim as the paper**: [Compare the summary with the paper](../chapters/supporting-claims.llms.md#check-summaries), as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.
 - **Give the main number, and say what it counts**: Leave the test statistics and the model’s name in the paper. The [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean) section shows how to explain a number.
 - **Ask someone from outside the field to read it**: Use the [paraphrase test](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader), and rewrite each part that the reader explains differently from what you meant.
 
@@ -164,7 +164,7 @@ When the model compares groups on one variable of interest, give the reader thes
 
 A review of 95 health papers published in *PLOS ONE* in 2019 that used [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) found that 58% reported a measure of uncertainty, such as an interval or a standard error ([Jones et al. 2025](#ref-jones2025regression)).
 
-Do not interpret the coefficients of the other variables as findings. You chose those variables for the comparison of interest, not for comparisons of their own. Westreich and Greenland ([2013](#ref-westreich2013table2)) call this mistake the “Table 2 [fallacy](../chapters/citations-evidence.llms.md#def-fallacy)”, after the table where such coefficients usually appear. Two causes are common:
+Do not interpret the coefficients of the other variables as findings. You chose those variables for the comparison of interest, not for comparisons of their own. Westreich and Greenland ([2013](#ref-westreich2013table2)) call this mistake the “Table 2 [fallacy](../chapters/supporting-claims.llms.md#def-fallacy)”, after the table where such coefficients usually appear. Two causes are common:
 
 - **The coefficient answers a different question:** it compares people who have the same values of every other variable in the model, so it leaves out any part of an effect that passes through those variables.
 - **A confounder may be missing:** the variables that handle confounding for one comparison may not handle it for another.

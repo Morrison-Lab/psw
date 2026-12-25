@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:52:39 (PST)
+Last modified: 2026-12-25 11:05:31 (PST)
 
 > **NOTE:**
 >
@@ -158,20 +158,21 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 # 2 Claims and evidence
 
-- [Support every claim](../chapters/citations-evidence.llms.md#why-claims-need-support) with a citation or with data.
-- [Claim only what the argument needs](../chapters/citations-evidence.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
-- [Back every claim that the page does not prove on the spot](../chapters/citations-evidence.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
-- [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
-- [Check each argument for reasoning errors](../chapters/citations-evidence.llms.md#check-for-fallacies):
-  - a [word used in two senses](../chapters/citations-evidence.llms.md#avoid-equivocation)
-  - an [“either … or”](../chapters/citations-evidence.llms.md#avoid-false-dichotomies) whose options can both hold, or both fail
-  - a [conclusion assumed in a premise](../chapters/citations-evidence.llms.md#avoid-begging-the-question)
-  - a [conclusion that does not follow](../chapters/citations-evidence.llms.md#avoid-non-sequiturs)
+- [Support every claim](../chapters/supporting-claims.llms.md#why-claims-need-support) with a citation, with data, or with an argument that the reader can check.
+- [Claim only what the argument needs](../chapters/supporting-claims.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
+- [Back every claim that the page does not prove on the spot](../chapters/supporting-claims.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+- [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State what you chose, what the alternatives were, and why you chose this one.
+- [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
+- [Check each argument for reasoning errors](../chapters/supporting-claims.llms.md#check-for-fallacies):
+  - a [word used in two senses](../chapters/supporting-claims.llms.md#avoid-equivocation)
+  - an [“either … or”](../chapters/supporting-claims.llms.md#avoid-false-dichotomies) whose options can both hold, or both fail
+  - a [conclusion assumed in a premise](../chapters/supporting-claims.llms.md#avoid-begging-the-question)
+  - a [conclusion that does not follow](../chapters/supporting-claims.llms.md#avoid-non-sequiturs)
 - [Cite a relevant source](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) that is [trustworthy](../chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
 - [Keep the unit that the source counted](../chapters/citations-evidence.llms.md#keep-the-sources-unit) when you restate a number: “half of the papers” is not “half of the p-values”.
 - [Open each DOI](../chapters/citations-evidence.llms.md#verify-each-bibliography-entry), and check that the title and the authors match your bibliography entry.
-- [Check each summary](../chapters/citations-evidence.llms.md#check-summaries) against the text that it summarizes. Examples are an abstract and a list of key points. A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.
+- [Check each summary](../chapters/supporting-claims.llms.md#check-summaries) against the text that it summarizes. Examples are an abstract and a list of key points. A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
 - [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
@@ -298,7 +299,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Do not join two independent clauses with only a comma](../chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma), and do not write a dependent clause as a sentence of its own.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information.
-- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/citations-evidence.llms.md#avoid-non-sequiturs), so link it or move it.
+- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/supporting-claims.llms.md#avoid-non-sequiturs), so link it or move it.
 - [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
 - [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:52:39 (PST)
+Last modified: 2026-12-25 11:05:31 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ The chapters serve the maxims as follows:
 - **Quantity:**
   - “Not more than required”: [Conciseness](../chapters/conciseness.llms.md).
   - “Not less than required”: [Defining terms clearly](../chapters/defining-terms.llms.md) and the sections of [Word choice](../chapters/word-choice.llms.md) on naming the object a sentence refers to and following an abstract statement with an example.
-- **Quality:** [Citations and evidence](../chapters/citations-evidence.llms.md), which asks for support for each claim and for checking each source, and [Avoiding clichés](../chapters/avoid-cliches.llms.md).
+- **Quality:** [Supporting claims](../chapters/supporting-claims.llms.md), which asks for support for each claim, [Citations and evidence](../chapters/citations-evidence.llms.md), which gives the rules for choosing, checking, and citing sources, and [Avoiding clichés](../chapters/avoid-cliches.llms.md).
 - **Relation:** the sections of [Conciseness](../chapters/conciseness.llms.md) on writing about the ideas and not about the document, and the layout of the Results section in [Paper organization](../chapters/paper-organization.llms.md).
 - **Manner:**
   - Obscurity: [Word choice](../chapters/word-choice.llms.md).
@@ -70,6 +70,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
+  - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
 - Words and sentences:
   - [Word choice](../chapters/word-choice.llms.md)

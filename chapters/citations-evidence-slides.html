@@ -338,334 +338,20 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:52:39 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:05:31 (PST)</p>
 </section>
 <section class="slide level2">
 
 <!-- check-page-figures: allow: this page gives rules for citing and crediting sources, and no figure shows an idea of it -->
-<p>Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.</p>
+<p>Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The <a href="../chapters/supporting-claims.html">Supporting claims</a> chapter says which claims need support, and what counts as support besides a citation.</p>
 </section>
-<section id="why-claims-need-support" class="slide level2" data-number="1">
-<h2><span class="header-section-number">1</span> Why claims need support</h2>
-</section>
-<section class="slide level2 scrollable">
-
-<p>Scientific writing aims to convey truthful, verifiable information. Unsupported claims undermine this goal in several ways:</p>
-<ul>
-<li><strong>Credibility</strong>: Readers cannot assess the reliability of assertions without knowing their basis</li>
-<li><strong>Verification</strong>: Claims without support cannot be independently verified or challenged</li>
-<li><strong>Reproducibility</strong>: Other researchers need sources to understand the foundation of your work</li>
-<li><strong>Intellectual honesty</strong>: Proper attribution gives credit where it is due and distinguishes your original contributions from existing knowledge</li>
-<li><strong>Learning pathway</strong>: Citations provide readers a roadmap to learn more about a topic</li>
-</ul>
-<p>When you make a claim, you are asking readers to accept it as true. They deserve to know why they should trust that claim.</p>
-<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
-<!-- check-page-figures: allow: the examples show wording, which a figure cannot show -->
-<p><span id="claim-only-what-the-argument-needs"></span> <strong>Claim only what the argument needs.</strong> Each step of a <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument" class="cross-site-xref">logical argument</a> uses earlier claims to support a new one. A claim that says more than the step uses causes one of two problems:</p>
-<ul>
-<li>If the extra part is false, a reader who notices the error has a reason to reject the whole argument, even when a weaker claim would have supported the same step.</li>
-<li>If the extra part is true, the reader still has to check that part, and then has to look for a step that uses it.</li>
-</ul>
-<p>Words that often add an unused claim include “only”, “always”, “all”, “no”, and “exactly”. To test such a word:</p>
-<ol type="1">
-<li>Find the step that uses the claim.</li>
-<li>Delete the word, or replace it with a weaker one.</li>
-<li>Read the step again. If the step still follows, keep the weaker claim.</li>
-</ol>
-<p>Keep the stronger claim if a later step uses it. If the stronger claim is a finding that you want to report, state the finding separately, with its own support.</p>
-<p>This rule is about the claims that a step uses, not about the statement that you set out to prove. For that statement, the <a href="../chapters/word-choice.html#avoid-vague-and-metaphorical-language">Avoid vague and metaphorical language</a> section gives the opposite advice: state a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> at the generality it holds, no narrower than its argument needs.</p>
-<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
-<div id="exm-unused-true-claim" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Removing a true claim that the proof does not use)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the wording of two sentences, and a plot would not show the difference -->
-<p>An author wants to show that a <a href="https://morrison-lab.github.io/vcods/optimization-optimality.html#def-stationary-point" class="cross-site-xref">stationary point</a> need not be a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-global-minimizer" class="cross-site-xref">global minimizer</a>. <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor --> The author’s example is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f(x) = x^3\)</span> at <span class="math inline">\(x = 0\)</span>:</p>
-<blockquote>
-<!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
-<p>❌ The derivative <span class="math inline">\(3x^2\)</span> equals zero only at <span class="math inline">\(x = 0\)</span>, so <span class="math inline">\(0\)</span> is a stationary point. <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor --> The value <span class="math inline">\(f(-1) = -1\)</span> is less than <span class="math inline">\(f(0) = 0\)</span>, so <span class="math inline">\(0\)</span> is not a global minimizer.</p>
-<!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor -->
-<p>✅ The derivative <span class="math inline">\(3x^2\)</span> equals zero at <span class="math inline">\(x = 0\)</span>, so <span class="math inline">\(0\)</span> is a stationary point. <!-- check-literal-math-letters: allow: a generic function and its input, not a model's predictor --> The value <span class="math inline">\(f(-1) = -1\)</span> is less than <span class="math inline">\(f(0) = 0\)</span>, so <span class="math inline">\(0\)</span> is not a global minimizer.</p>
-</blockquote>
-<p>The claim with “only” is true. The word adds that the <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative" class="cross-site-xref">derivative</a> is not zero at any other point, and neither sentence of the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof" class="cross-site-xref">proof</a> uses that fact. The word would belong in a proof that the function has no other stationary point.</p>
-</div>
-<!-- check-example-placement: allow: the example illustrates the same writing rule as the example before it -->
-<div id="exm-unused-false-claim" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Removing a false claim that the explanation does not need)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the wording of two sentences, and a plot would not show the difference -->
-<p>Suppose that a clinic surveys all of its patients. Its records show that 40% of the patients with diabetes answered, and 60% of the other patients answered. The author explains why the survey gives too low a <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion" class="cross-site-xref">proportion</a> of patients with diabetes:</p>
-<blockquote>
-<p>❌ No patient with diabetes answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.</p>
-<p>✅ A smaller share of the patients with diabetes than of the other patients answered the survey, so the proportion with diabetes is lower among the respondents than among all the patients.</p>
-</blockquote>
-<p>Both versions reach the same true <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion" class="cross-site-xref">conclusion</a>. The ❌ version supports that conclusion with a false claim, because 40% of the patients with diabetes did answer. The conclusion needs only one fact: the share who answered was smaller among the patients with diabetes than among the other patients. The ✅ version claims only that fact.</p>
-</div>
-<p>Later on this page, the <a href="#/what-makes-a-citation-relevant">What makes a citation relevant</a> section limits a claim by its source instead of by its use: claim no more than the cited source shows.</p>
-</section>
-<section id="what-constitutes-adequate-support" class="slide level2" data-number="2">
-<h2><span class="header-section-number">2</span> What constitutes adequate support</h2>
-</section>
-<section class="slide level2">
-
-<p>Different types of claims require different types of support:</p>
-<h3 data-number="2.1" id="empirical-claims"><span class="header-section-number">2.1</span> Empirical claims</h3>
-</section>
-<section class="slide level2">
-
-<p>Claims about observable phenomena or data should be supported by:</p>
-<ul>
-<li>Direct presentation of the data (tables, figures, statistical analyses)</li>
-<li>Citations to published studies that collected the relevant data</li>
-<li>Description of experimental methods that generated the evidence</li>
-<li>Links to publicly accessible datasets</li>
-</ul>
-<h3 data-number="2.2" id="theoretical-claims"><span class="header-section-number">2.2</span> Theoretical claims</h3>
-</section>
-<section class="slide level2">
-
-<p>Claims about concepts, models, or interpretations should be supported by:</p>
-<ul>
-<li>Citations to papers that developed or validated the theory</li>
-<li>Logical arguments with clearly stated premises</li>
-<li>Mathematical derivations or proofs</li>
-<li>References to review articles that synthesize relevant theoretical work</li>
-</ul>
-<h3 data-number="2.3" id="methodological-claims"><span class="header-section-number">2.3</span> Methodological claims</h3>
-</section>
-<section class="slide level2">
-
-<p>Claims about appropriate methods or best practices should be supported by:</p>
-<ul>
-<li>Citations to methodological papers or textbooks</li>
-<li>Empirical evidence of method performance</li>
-<li>Expert consensus statements</li>
-<li>Validation studies</li>
-</ul>
-<h3 data-number="2.4" id="common-knowledge"><span class="header-section-number">2.4</span> Common knowledge</h3>
-</section>
-<section class="slide level2">
-
-<p>Not every statement requires citation. Well-established facts that are common knowledge within your field (for example, “DNA is a double helix” in molecular biology) can be stated without citation. However, when in doubt, provide a citation—over-citing is preferable to under-citing.</p>
-<h3 data-number="2.5" id="back-claims-with-examples"><span class="header-section-number">2.5</span> Back each claim with an example or a linked result</h3>
-</section>
-<section class="slide level2">
-
-<p>In teaching notes, a claim about what a method does is an empirical or a theoretical claim like any other. Back it on the page: add an example that shows the behavior on real data, or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> whose proof establishes it, and link the claim’s words to that example or result, as the <a href="#/link-the-words">Link the words, not a trailing citation</a> section asks. A claim with nothing behind it asks the reader to take the method’s behavior on trust, and a reader who has never seen the behavior cannot check it or recognize it in their own data.</p>
-<p>The same holds for every mathematical or statistical claim that the page does not prove right after stating it (Ezra, 2026-12-03). Link the claim’s words to the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that proves it, wherever that result is: on the same page, on another page of the same site, or on a prerequisite site (<a href="https://morrison-lab.github.io/mcs/">mcs</a>, <a href="https://morrison-lab.github.io/mds/">mds</a>, <a href="https://morrison-lab.github.io/pds/">pds</a>, or <a href="https://morrison-lab.github.io/sds/">sds</a>). When no result anywhere proves the claim, cite a source that does, with a locator such as a section or theorem number, and file an issue to add the result to the site that owns its topic. A claim whose proof follows at once needs no link. No automated check enforces this rule, because deciding whether a sentence states a result takes meaning, not pattern matching, so a reviewer reads for it.</p>
-<div id="exm-back-claim-with-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Backing the offsetting-weights claim with an example)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Source: <code>Correlated features, for example, can take large but offsetting weights.</code></p>
-<p>✅ Source: <code>Correlated features, for example, can [take large but offsetting weights](#exm-correlated-offsetting-weights).</code></p>
-</blockquote>
-<p>The machine learning notes’ <a href="https://morrison-lab.github.io/lds/chapters/regularization.html">regularization page</a> made the ❌ claim with nothing on the page to back it. The ✅ version links the claim to an example on the same page. That example fits players’ salaries in the <a href="https://morrison-lab.github.io/lds/chapters/subset-selection.html#dat-hitters"><code>Hitters</code> data</a> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021</a>)</span> on two standardized features, career at-bats and career hits, which are almost perfectly correlated. On both features, least squares gives slopes several times larger than the slope on hits alone, with opposite signs, and their sum is close to that single slope. A figure of the slope pairs from bootstrap samples shows them spread along the line where the two slopes sum to that single slope.</p>
-</div>
-<div id="exm-link-claim-to-proof" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Linking a stated result to its proof on a prerequisite site)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Source: <code>Newton's method needs no step size, and it reaches the minimizer of a quadratic cost in one step.</code></p>
-<p>✅ Source: <code>Newton's method needs no step size, and it [reaches the minimizer of a quadratic cost in one step](https://morrison-lab.github.io/vcods/optimization-newton.html#thm-newton-quadratic).</code></p>
-</blockquote>
-<p>The machine learning notes’ <a href="https://morrison-lab.github.io/lds/chapters/gradient-descent.html">gradient descent page</a> stated the ❌ claim in a remark and proved it nowhere on the page. The math notes prove it as a theorem, so the ✅ version links the claim’s words to that theorem. The first half of the sentence needs no link: the update rule of Newton’s method has no step size in it.</p>
-</div>
-<h3 data-number="2.6" id="check-for-fallacies"><span class="header-section-number">2.6</span> Check each argument for a fallacy</h3>
-</section>
-<section class="slide level2">
-
-<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
-<!-- check-page-figures: allow: the examples show wording, which a figure cannot show -->
-<p>A <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument">logical argument</a> gives a reader a reason to accept its <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a> only if its <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise">premises</a> are true and the conclusion follows from them. Before you publish an argument, check it for a <a href="#/def-fallacy">fallacy</a>.</p>
-<!-- check-example-placement: allow: each of the next three subsections gives an example of one fallacy -->
-<div id="def-fallacy" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Fallacy)</strong></span> A <strong>fallacy</strong> is a flaw in reasoning that leaves a <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument">logical argument</a> without the support it claims for its <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a> <span class="citation" data-cites="wiktionary_fallacy">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026c</a>)</span>.</p>
-</div>
-<p>Four <a href="#/def-fallacy">fallacies</a> turn up often enough in technical prose to check for by name. A reviewer who finds one should quote the sentence where the reasoning breaks, and name the word, option, premise, or missing step at fault.</p>
-<h4 id="avoid-equivocation">Keep each word in one sense</h4>
-<div id="def-equivocation" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Equivocation)</strong></span> <strong>Equivocation</strong> is the <a href="#/def-fallacy">fallacy</a> of using one word in two senses within one <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument">logical argument</a>, as if both senses were the same <span class="citation" data-cites="wiktionary_equivocation">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026b</a>)</span>.</p>
-</div>
-<div id="exm-equivocation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Two senses of “precision”)</strong></span> &nbsp;</p>
-<!-- no-figure: the example is about wording -->
-<p>A <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-classification">classifier</a> flags the men who are likely to have heart disease.</p>
-<blockquote>
-<p>❌ The classifier’s predicted probabilities vary little from one <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set">training set</a> to the next, so it has high precision. <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both --> Because it has high precision, <!-- check-term-links: allow: the example uses the word in two senses on purpose, and the text after the quotation links both --> most of the men it flags have heart disease.</p>
-<p>✅ The classifier’s predicted probabilities vary little from one training set to the next. Of the 856 men it flags, 126 have heart disease, so its estimated <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision">precision</a> is about 0.15.</p>
-</blockquote>
-<p>In the first ❌ sentence, “precision” means <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-precision">the reciprocal of a variance</a>. In the second, it means <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision">the fraction of flagged cases that are truly positive</a>. A classifier’s probabilities can vary little between training sets while it flags mostly men without heart disease, so the first sentence does not support the second. The counts come from <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#fig-gl-precision">a figure</a> in the machine learning notes, and the claim that the probabilities vary little is made up for this example. The same notes warn about <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#rem-accuracy-classification">the two senses</a>.</p>
-</div>
-<p>To test an argument for <a href="#/def-equivocation">equivocation</a>, replace each use of a repeated technical word with the word’s definition. If no single definition fits every use, the argument switched senses partway through. The <a href="../chapters/word-choice.html#give-a-technical-word-one-meaning">Give a technical word one meaning</a> section prevents the problem at its root, by giving each concept its own name.</p>
-<h4 id="avoid-false-dichotomies">Do not force a choice between two options</h4>
-<div id="def-false-dichotomy" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (False dichotomy)</strong></span> A <strong>false dichotomy</strong> is the <a href="#/def-fallacy">fallacy</a> of treating two options as the only ones, or as unable to hold together, when a third option exists or both could hold <span class="citation" data-cites="wiktionary_false_dichotomy">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026d</a>)</span>.</p>
-</div>
-<div id="exm-false-dichotomy" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Explaining a large prediction error)</strong></span> &nbsp;</p>
-<!-- no-figure: the example is about wording -->
-<p>A line predicts a car’s fuel economy from its number of cylinders.</p>
-<blockquote>
-<p>❌ At four cylinders, the line’s estimated <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#rem-prediction-error-expected">expected squared error</a> is 34.18, so either its squared <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias">bias</a> or its <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance">variance</a> makes up most of the error. Its estimated squared bias is only 0.32, so its variance makes up most of the error.</p>
-<p>✅ At four cylinders, the line’s estimated expected squared error is 34.18. Its estimated squared bias is 0.32, and its estimated variance is 1.86. The rest, about 32, is the variance of the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-noise">noise</a>.</p>
-</blockquote>
-<p>These estimates come from <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#exm-bias-variance-decomposition">an example</a> in the machine learning notes. The expected squared error is <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#thm-bias-variance-decomposition">the sum of three terms</a>, so the squared bias and the variance can both be small parts of that sum. The ❌ version leaves out the noise, which is most of the error, and reaches a false <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a>.</p>
-</div>
-<p>Before you write “either … or”, ask whether both options could hold at once, and whether some third option could hold instead. If the answer to either question is yes, name each plausible option, and give evidence about each one separately.</p>
-<h4 id="avoid-begging-the-question">Support a conclusion with something other than itself</h4>
-<div id="def-begging-the-question" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Begging the question)</strong></span> <strong>Begging the question</strong> is the <a href="#/def-fallacy">fallacy</a> of assuming a <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-argument">logical argument</a>’s <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a> in one of its <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise">premises</a> <span class="citation" data-cites="wiktionary_begging_the_question">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>)</span>.</p>
-</div>
-<div id="exm-begging-the-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Assuming the claim in a proof by induction)</strong></span> &nbsp;</p>
-<!-- no-figure: the example is about wording -->
-<blockquote>
-<!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name -->
-<p>❌ To prove that <span class="math inline">\(2 + 5 + \dots + (3n - 1) = n(3n + 1)/2\)</span> for every positive integer <span class="math inline">\(n\)</span>, assume that the formula holds for every positive integer. Then it holds for the next integer too, so it holds for every positive integer.</p>
-<p>✅ The formula holds for 1, because both sides equal 2. <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name --> Let <span class="math inline">\(k\)</span> be an arbitrary positive integer, <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name --> and assume that the formula holds for <span class="math inline">\(k\)</span>. <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name --> Adding the next term, <span class="math inline">\(3k + 2\)</span>, to both sides gives <span class="math inline">\((k + 1)(3k + 4)/2\)</span> on the right, <!-- check-term-links: allow: here the word means one summand of a sum, not a word with a definition --> <!-- check-literal-math-letters: allow: arbitrary integers in a proof, with no concept to name --> so the formula holds for <span class="math inline">\(k + 1\)</span> too. By <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">induction</a>, it holds for every positive integer.</p>
-</blockquote>
-<p>The ❌ version assumes the whole claim in its first sentence. The ✅ version assumes the claim for one arbitrary integer, and then shows that it holds for the next one. The mathematics notes list <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#rem-induction-mistakes">this mistake</a> among the common ones in proofs by induction.</p>
-</div>
-<p>To test an argument for <a href="#/def-begging-the-question">begging the question</a>, ask what reason a reader has to accept each <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise">premise</a>. If the only reason for a premise is the <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a> itself, the argument begs the question. A <a href="../chapters/defining-terms.html#common-pitfalls-to-avoid">circular definition</a> makes a similar mistake, by using a word to explain itself.</p>
-<h4 id="avoid-non-sequiturs">Draw only conclusions that follow</h4>
-<!-- check-example-placement: allow: the text after this definition links its example -->
-<div id="def-non-sequitur" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Non sequitur)</strong></span> A <strong><em>non sequitur</em></strong> is a <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a> that does not follow from its <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise">premises</a> <span class="citation" data-cites="wiktionary_non_sequitur">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026e</a>)</span>.</p>
-</div>
-<p>Write “so” or “therefore” only when the <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise">premises</a> <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment">logically entail</a> the <a href="https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion">conclusion</a>. The <a href="../chapters/referring-to-terms.html#exm-deductive-connective">binary outcome example</a> shows a “so” that fails this test. The name <a href="#/def-non-sequitur"><em>non sequitur</em></a> also has a second sense, a sentence that changes the topic with no link. <a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">Another rule</a> shows how to link such a sentence to the text before it.</p>
-<h3 data-number="2.7" id="check-summaries"><span class="header-section-number">2.7</span> Check each summary against the text it summarizes</h3>
-</section>
-<section class="slide level2">
-
-<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
-<p>A summary restates a document, or part of one, in fewer words. Common summaries are:</p>
-<ul>
-<li>an abstract;</li>
-<li>a list of key points; <!-- check-term-links: allow: a key point is an item in a list, not a point in a space --></li>
-<li>a heading or a slide title that states a finding;</li>
-<li>the first sentence of a figure caption;</li>
-<li>a concluding paragraph.</li>
-</ul>
-<p>Treat each summary as a new claim, even when you wrote it from text that you have already checked. To save words, a summary leaves out details, and those details often limit the claim. Without them, the short version can say more than the text does.</p>
-<p>The abstract is the section of a research article that readers are most likely to read, but it does not always match the rest of the article <span class="citation" data-cites="pitkin1999accuracy">(<a href="#/references" role="doc-biblioref" onclick="">Pitkin et al. 1999</a>, Abstract)</span>. The study that reported this problem sampled abstracts that six medical journals published in 1996 and 1997. Some abstracts gave data that disagreed with the article or did not appear in it. The percentage of such abstracts differed among the journals, from 18% at one journal to 68% at another.</p>
-<p>To check a summary, read it beside the passage that it summarizes, and compare:</p>
-<ul>
-<li><strong>What was studied:</strong> the summary describes the same group, place, and period as the text. A finding about a group need not hold in a larger group, or in one part of the group.</li>
-<li><strong>Strength:</strong> “may” has not become “does”, and an association has not become an effect.</li>
-<li><strong>Numbers:</strong> each number matches the text, and each percentage or count still refers to the same total.</li>
-<li><strong>Limitations:</strong> the summary does not claim anything that a stated limitation leaves in doubt. If the text says that an unmeasured cause could explain the association between a treatment and an improvement, the summary does not say that the treatment caused the improvement.</li>
-<li><strong>New words:</strong> the text supports each “all”, “only”, “first”, and “most” that the summary adds.</li>
-</ul>
-<p>When the full claim does not fit, make a weaker claim that is true without the missing detail. Do not keep the strong claim and drop its limits.</p>
-<p>When you correct the text, reread every summary of it. A summary does not change when its source does.</p>
-<p>The same comparison applies when you summarize someone else’s work: <a href="#/what-makes-a-citation-relevant">claim no more than the cited source shows</a>.</p>
-<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
-<div id="exm-check-summaries" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Summarizing a finding about trial reports)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the wording of two short summaries, and a plot would not show the difference -->
-<p>A review article contains this passage:</p>
-<blockquote>
-<p>One study appraised 72 reports, published in December 2006, of randomized trials whose primary result was not statistically significant. <!-- check-term-links: allow: a finding of a trial, not a mathematical result --> In 42 of the reports (58%), the Conclusions section of the abstract stressed a benefit of the treatment <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --> or drew attention away from the nonsignificant result <!-- check-term-links: allow: a finding of a trial, not a mathematical result --> <span class="citation" data-cites="boutron2010reporting">(<a href="#/references" role="doc-biblioref" onclick="">Boutron et al. 2010</a>, Abstract)</span>.</p>
-</blockquote>
-<p>The author then writes a key point for the first page of the review:</p>
-<blockquote>
-<p>❌ Most abstracts of randomized trials exaggerate the benefit of the treatment.</p>
-<p>✅ Of 72 reports from December 2006 of randomized trials with a nonsignificant primary result, <!-- check-term-links: allow: a finding of a trial, not a mathematical result --> 42 had abstract Conclusions that stressed a benefit of the treatment <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --> or drew attention away from that result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result --></p>
-</blockquote>
-<p>The ❌ key point claims more than the passage does:</p>
-<ul>
-<li>It covers every kind of randomized trial. The passage describes trials with a nonsignificant primary result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result --></li>
-<li>It reads as a statement about trials today. The reports are from December 2006.</li>
-<li>It mentions only abstracts that exaggerate a benefit. The passage also counts abstracts that drew attention away from the nonsignificant result. <!-- check-term-links: allow: a finding of a trial, not a mathematical result --></li>
-</ul>
-<p>The ✅ key point keeps the kind of trial, the date, and both kinds of wording. It leaves out the percentage and the citation, and it is still true without them.</p>
-</div>
-</section>
-<section id="explain-analysis-choices" class="slide level2" data-number="3">
-<h2><span class="header-section-number">3</span> Explain every arbitrary analysis choice</h2>
-</section>
-<section class="slide level2">
-
-<p>An analysis choice is arbitrary when the data do not force it and another defensible value exists. Common arbitrary choices include:</p>
-<ul>
-<li>bin edges and widths;</li>
-<li>smoothing bandwidths and spans;</li>
-<li>thresholds and cutoffs;</li>
-<li>random seeds;</li>
-<li>splits into training and test data;</li>
-<li>subsets, exclusions, and transformations;</li>
-<li>grids of tuning-parameter values.</li>
-</ul>
-<p>Each one is a claim that this value suits the analysis, so it needs support like any other claim. Every time you make an arbitrary analysis choice, explain the decision in the prose next to it (Ezra, 2026-11-03). The explanation states:</p>
-<ul>
-<li>what you chose;</li>
-<li>what the alternatives were;</li>
-<li>why you chose this one, with numbers from the data where they bear on it.</li>
-</ul>
-<p>If you cannot give a reason for a choice, remove the choice.</p>
-<div id="exm-explain-analysis-choices" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Removing an unexplained binning choice)</strong></span> The <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression">logistic regression figure</a> in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment, in the Western Collaborative Group Study data. An earlier version grouped the ages into bins, and its caption listed the bins without saying why they were there:</p>
-<blockquote>
-<p>❌ … with the proportion of men who had coronary heart disease in each age group … The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59. <!-- check-serial-comma: allow: verbatim quote of the old lds caption --></p>
-</blockquote>
-<p>The data did not force the bins. Each age from 39 to 59 has between 17 and 144 men in each behavior pattern, enough to estimate a proportion at each age, and neither the caption nor the commit that added the bins said why the groups were three years wide, or why the last one was six. So the bins were removed, and the figure now plots one proportion per age:</p>
-<blockquote>
-<p>✅ … with the proportion of men who had coronary heart disease at each age …</p>
-</blockquote>
-<p>Had the bins stayed, the prose would have needed to give their edges, the widths considered, and a reason drawn from the data, such as the number of men in each bin.</p>
-</div>
-</section>
-<section id="do-not-substitute-flippancy-for-support" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Do not substitute flippancy for support</h2>
-</section>
-<section class="slide level2">
-
-<p>Some phrases assert that a claim needs no support instead of supplying any:</p>
-<ul>
-<li>“it is obvious that”</li>
-<li>“clearly, it follows that”</li>
-<li>“it should be familiar to you that”</li>
-<li>“the familiar formula”</li>
-<li>“of course”</li>
-<li>“as everyone knows”</li>
-</ul>
-<p>The problem is the appeal, not the individual words. “Clearly” is fine as an adverb of manner (“the methods section clearly describes the sampling frame”), and “of course” is fine when it flags an assumption you have already established. Each becomes a problem only when it stands in for an argument you have not made.</p>
-<p>These phrases do no work for the reader. A reader who already knows the result gains nothing from being told that it is familiar, and a reader who does not is told that the gap is their own fault, without being given any way to close it. They also cost the writer something. Working a step out is how you find out whether it holds; calling it obvious settles the question by assertion, and leaves any error in the step where it is. So if you cannot supply a derivation or a citation for a step, treat that as a reason to work the step out, not as a reason to call it obvious.</p>
-<p>Replace such phrases with one of the following:</p>
-<ul>
-<li><strong>A direct derivation.</strong> Show the intermediate steps, or state which identity or algebraic manipulation takes you from one line to the next.</li>
-<li><strong>A specific citation.</strong> Name the source that establishes the result, and give a chapter, section, page, or equation number whenever the source is long enough that a bare citation would leave the reader searching.</li>
-<li><strong>A cross-reference.</strong> When you established the result earlier in the same document, point to it by number (see <a href="../chapters/defining-terms.html">Defining terms clearly</a> for the Quarto cross-reference syntax).</li>
-</ul>
-<p>Deleting the phrase and keeping the claim is also usually an improvement: “the log-likelihood function is a sum of three terms” <!-- check-term-links: allow: "terms" here are summands, not the defined term --> makes the same claim about the log-likelihood function as “the log-likelihood function is obviously a sum of three terms”, and it invites the reader to check the claim rather than to defer to it.</p>
-<div id="exm-flippant-derivation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Replacing an appeal to familiarity)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.</p>
-<p>✅ For an independent sample <span class="math inline">\(x_1, \ldots, x_n\)</span> from a normal distribution with mean <span class="math inline">\(\mu\)</span> and variance <span class="math inline">\(\sigma^2\)</span>, <!-- check-term-links: allow --> substituting the normal density function into the likelihood function and taking logarithms gives <span id="eqn-6496653f" class="equation-anchor-auto"><span class="math display">\[
-\ell(\mu, \sigma^2) =
--\frac{n}{2}\log(2\pi)
-- \frac{n}{2}\log\left(\sigma^2\right)
-- \frac{1}{2\sigma^2}\sum_{i=1}^{n}\left(x_i - \mu\right)^2.
-\]</span></span> The three terms are, <!-- check-term-links: allow --> in order:</p>
-<ul>
-<li>a constant that does not involve the parameters;</li>
-<li>a term that depends on <span class="math inline">\(\sigma^2\)</span> but not on <span class="math inline">\(\mu\)</span>;</li>
-<li>the sum of squared deviations of the data from <span class="math inline">\(\mu\)</span>, divided by <span class="math inline">\(-2\sigma^2\)</span>.</li>
-</ul>
-</blockquote>
-<p>The second version gives the reader the formula and where it came from, so they can check the algebra themselves. The first version asks them to take the writer’s word for it, and offers no help to anyone who has not seen the result before.</p>
-</div>
-<h3 data-number="4.1" id="trivial-and-trivially"><span class="header-section-number">4.1</span> “Trivial” and “trivially”</h3>
-</section>
-<section class="slide level2">
-
-<p>“Trivial” and “trivially” usually work the same way: they announce that a step is too small to write down, which relieves the writer of writing it down. Treat them as a prompt to check the step, and to write it out if it takes only a line.</p>
-<p>The word has one defensible use, which is describing how a general expression reduces to a simpler one in a special case. For example, a weighted average reduces to an ordinary average when all of the weights are equal. Even in that use, “minimal case” or “degenerate case” names the situation more precisely, and avoids the dismissive tone that “trivial” carries.</p>
-</section>
-<section id="what-makes-a-citation-relevant" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> What makes a citation relevant</h2>
+<section id="what-makes-a-citation-relevant" class="slide level2" data-number="1">
+<h2><span class="header-section-number">1</span> What makes a citation relevant</h2>
 </section>
 <section class="slide level2">
 
 <p>A relevant citation is one that actually supports the specific claim you are making.</p>
-<h3 data-number="5.1" id="match-the-source-to-the-claim"><span class="header-section-number">5.1</span> Match the source to the claim</h3>
+<h3 data-number="1.1" id="match-the-source-to-the-claim"><span class="header-section-number">1.1</span> Match the source to the claim</h3>
 </section>
 <section class="slide level2">
 
@@ -685,16 +371,16 @@
 <li>Cite the most direct source available</li>
 <li>When citing for general background versus specific claims, make the distinction clear</li>
 </ul>
-<h3 data-number="5.2" id="keep-the-sources-unit"><span class="header-section-number">5.2</span> Keep the unit that the source counted</h3>
+<h3 data-number="1.2" id="keep-the-sources-unit"><span class="header-section-number">1.2</span> Keep the unit that the source counted</h3>
 </section>
 <section class="slide level2">
 
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
 <p>When you restate a number from a source, keep its unit: the kind of item that the source counted, such as papers, patients, or clinic visits. For a percentage, also keep the group that it is a percentage of. One paper can report many <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref">p-values</a>, so “half of the papers” and “half of the p-values” are different claims, and a source that supports one may contradict the other. The unit often changes when a writer shortens the source’s sentence.</p>
 <p>If you need the number in another unit, look for it in the source, or compute it from the source’s data. Do not get it by changing the noun.</p>
-<p>The rule to <a href="#/check-summaries">check each summary</a> asks for the same care with the numbers in your own text.</p>
+<p>The rule to <a href="../chapters/supporting-claims.html#check-summaries">check each summary</a> asks for the same care with the numbers in your own text.</p>
 <div id="exm-keep-the-sources-unit" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Restating a result about papers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 1 (Restating a result about papers)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 <p><span class="citation" data-cites="nuijten2016prevalence">Nuijten et al. (<a href="#/references" role="doc-biblioref" onclick="">2016</a>)</span> used a program to recalculate the <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref">p-values</a> in papers from eight psychology journals.</p>
@@ -705,28 +391,28 @@
 <p>The study found a mismatch in 49.6% of those papers, but in only 9.7% of the p-values. The ❌ version puts the first percentage on the second noun, so it overstates the share of p-values about fivefold.</p>
 </div>
 </section>
-<section id="what-makes-a-source-trustworthy" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> What makes a source trustworthy</h2>
+<section id="what-makes-a-source-trustworthy" class="slide level2" data-number="2">
+<h2><span class="header-section-number">2</span> What makes a source trustworthy</h2>
 </section>
 <section class="slide level2">
 
 <p>Not all sources are equally reliable. Consider these factors when evaluating trustworthiness:</p>
-<h3 data-number="6.1" id="peer-review"><span class="header-section-number">6.1</span> Peer review</h3>
+<h3 data-number="2.1" id="peer-review"><span class="header-section-number">2.1</span> Peer review</h3>
 </section>
 <section class="slide level2">
 
 <p>Peer-reviewed publications in reputable journals have undergone expert scrutiny. This doesn’t guarantee correctness, but it provides a baseline level of quality control.</p>
-<h3 data-number="6.2" id="reputation-of-authors-and-institutions"><span class="header-section-number">6.2</span> Reputation of authors and institutions</h3>
+<h3 data-number="2.2" id="reputation-of-authors-and-institutions"><span class="header-section-number">2.2</span> Reputation of authors and institutions</h3>
 </section>
 <section class="slide level2">
 
 <p>Work from recognized experts and well-regarded institutions tends to be more reliable, though this should not be the sole criterion.</p>
-<h3 data-number="6.3" id="replication-and-consensus"><span class="header-section-number">6.3</span> Replication and consensus</h3>
+<h3 data-number="2.3" id="replication-and-consensus"><span class="header-section-number">2.3</span> Replication and consensus</h3>
 </section>
 <section class="slide level2">
 
 <p>Findings that have been replicated by independent groups or that represent scientific consensus are more trustworthy than isolated claims.</p>
-<h3 data-number="6.4" id="transparency-and-reproducibility"><span class="header-section-number">6.4</span> Transparency and reproducibility</h3>
+<h3 data-number="2.4" id="transparency-and-reproducibility"><span class="header-section-number">2.4</span> Transparency and reproducibility</h3>
 </section>
 <section class="slide level2">
 
@@ -738,7 +424,7 @@
 <li>Have been successfully reproduced by others</li>
 </ul>
 <p>are more trustworthy than those lacking these features.</p>
-<h3 data-number="6.5" id="preprints-and-non-peer-reviewed-sources"><span class="header-section-number">6.5</span> Preprints and non-peer-reviewed sources</h3>
+<h3 data-number="2.5" id="preprints-and-non-peer-reviewed-sources"><span class="header-section-number">2.5</span> Preprints and non-peer-reviewed sources</h3>
 </section>
 <section class="slide level2">
 
@@ -748,7 +434,7 @@
 <li>Check whether a peer-reviewed version has since been published</li>
 <li>Exercise extra scrutiny of the methods and conclusions</li>
 </ul>
-<h3 data-number="6.6" id="sources-to-generally-avoid"><span class="header-section-number">6.6</span> Sources to generally avoid</h3>
+<h3 data-number="2.6" id="sources-to-generally-avoid"><span class="header-section-number">2.6</span> Sources to generally avoid</h3>
 </section>
 <section class="slide level2">
 
@@ -761,13 +447,13 @@
 <li>Retracted papers</li>
 </ul>
 </section>
-<section id="copy-paste-with-caution" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Copy-paste with caution</h2>
+<section id="copy-paste-with-caution" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Copy-paste with caution</h2>
 </section>
 <section class="slide level2">
 
 <p>Copying exact wording — whether from another writer or from your own earlier work, and even with a citation — can cause problems: plagiarism, if the wording is not clearly marked as a quotation, and a shift in voice that makes the text harder to read.</p>
-<h3 data-number="7.1" id="decide-whether-to-copy"><span class="header-section-number">7.1</span> Decide whether to copy</h3>
+<h3 data-number="3.1" id="decide-whether-to-copy"><span class="header-section-number">3.1</span> Decide whether to copy</h3>
 </section>
 <section class="slide level2">
 
@@ -778,7 +464,7 @@
 <li><strong>Do not recycle your own published text without thought.</strong> Reusing passages from your earlier papers (self-plagiarism) can violate journal policies; cite the earlier work instead of repeating it.</li>
 </ul>
 <p>A related case is repetition <em>within</em> your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.</p>
-<h3 data-number="7.2" id="paraphrase-in-your-own-structure"><span class="header-section-number">7.2</span> Paraphrase in your own sentence structure</h3>
+<h3 data-number="3.2" id="paraphrase-in-your-own-structure"><span class="header-section-number">3.2</span> Paraphrase in your own sentence structure</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -794,7 +480,7 @@
 </ol>
 <p>Keep the source’s technical <a href="../chapters/defining-terms.html#def-term">term</a>s. A near-synonym for a technical term can change the claim. When the source’s exact words matter, <a href="#/quote-the-original">quote them</a> instead. Quote only the words that matter, and explain the rest yourself. When a passage follows the source’s order of ideas for more than a sentence, say so in a <a href="#/adapting-another-courses-material">source note</a>, whether the source is a paper, a book, or another course.</p>
 <div id="exm-paraphrase-in-your-own-structure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Paraphrasing a sentence about plagiarism)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 2 (Paraphrasing a sentence about plagiarism)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the wording of sentences; it has no data or results to plot -->
 <p>Suppose that two writers need the claim in this quotation:</p>
 <blockquote>
@@ -807,12 +493,12 @@
 </blockquote>
 <p>The ❌ version replaces words one at a time and keeps the order of every phrase in the source. The ✅ version makes the same claim in a sentence of its own, starting from the students instead of the plagiarism.</p>
 </div>
-<h3 data-number="7.3" id="trace-every-passage"><span class="header-section-number">7.3</span> Trace every passage to its origin</h3>
+<h3 data-number="3.3" id="trace-every-passage"><span class="header-section-number">3.3</span> Trace every passage to its origin</h3>
 </section>
 <section class="slide level2">
 
 <!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
-<p>For every passage in your draft, be able to say where it came from: your own reasoning, your own data, a source that you can name, or <a href="#/common-knowledge">common knowledge</a> in your field. A passage that you can neither derive nor trace is a warning sign. The passage may be another author’s sentence that you copied into old notes without a citation.</p>
+<p>For every passage in your draft, be able to say where it came from: your own reasoning, your own data, a source that you can name, or <a href="../chapters/supporting-claims.html#common-knowledge">common knowledge</a> in your field. A passage that you can neither derive nor trace is a warning sign. The passage may be another author’s sentence that you copied into old notes without a citation.</p>
 <p>Text from an AI writing assistant may also contain another author’s sentences. A language model can memorize parts of the text that it was trained on: by querying one model, GPT-2, in a deliberate attack, researchers extracted hundreds of verbatim text sequences from its training data <span class="citation" data-cites="carlini2021">(<a href="#/references" role="doc-biblioref" onclick="">Carlini et al. 2021</a>, Abstract)</span>. If a model returns a memorized sentence to you, the sentence itself does not show that it is a copy.</p>
 <p>When you cannot trace a passage, do one of these:</p>
 <ul>
@@ -821,7 +507,7 @@
 <li>cut the passage.</li>
 </ul>
 <div id="exm-trace-every-passage" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Replacing a claim that nobody can trace)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Replacing a claim that nobody can trace)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about where a sentence came from; its one result is a single percentage -->
 <p>A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:</p>
 <blockquote>
@@ -833,7 +519,7 @@
 </blockquote>
 <p>The ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.</p>
 </div>
-<h3 data-number="7.4" id="compare-with-sources"><span class="header-section-number">7.4</span> Compare a draft with its sources before sharing it</h3>
+<h3 data-number="3.4" id="compare-with-sources"><span class="header-section-number">3.4</span> Compare a draft with its sources before sharing it</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -852,7 +538,7 @@
 <p>A service can store the documents that it receives and share them with others <span class="citation" data-cites="foltynek2020">(<a href="#/references" role="doc-biblioref" onclick="">Foltýnek et al. 2020, Conclusions and recommendations</a>)</span>. Before you upload an unpublished draft, read the service’s storage policy and ask your coauthors whether they agree to the upload.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 <div id="exm-compare-with-sources" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Reading a similarity report)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Reading a similarity report)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about the wording of three short passages; it has no data to plot -->
 <p>An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with <span class="citation" data-cites="foltynek2020">Foltýnek et al. (<a href="#/references" role="doc-biblioref" onclick="">2020</a>)</span>:</p>
 <ol type="1">
@@ -867,7 +553,7 @@
 </blockquote>
 <p>The ❌ response relies on the percentage, so a copied sentence stays in the draft. The ✅ response gives a decision for each match.</p>
 </div>
-<h3 data-number="7.5" id="check-bulk-drafted-text"><span class="header-section-number">7.5</span> Check bulk-drafted text before the rest of a draft</h3>
+<h3 data-number="3.5" id="check-bulk-drafted-text"><span class="header-section-number">3.5</span> Check bulk-drafted text before the rest of a draft</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -883,7 +569,7 @@
 <p>The last step lets your coauthors look for other text with the same origin. If you already published a document that contains the copied passage, correct the published version too, and say there what you corrected. For a journal article, ask the editor to publish a correction.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 <div id="exm-check-bulk-drafted-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Reporting a copied passage to coauthors)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Reporting a copied passage to coauthors)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two messages; it has no data to plot -->
 <p>One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:</p>
 <blockquote>
@@ -893,8 +579,8 @@
 <p>The ❌ message hides the copying, so nobody knows to check the other paragraphs. The ✅ message names the passage, the source, and the origin, and it says which paragraphs still need a check.</p>
 </div>
 </section>
-<section id="link-liberally" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Link liberally</h2>
+<section id="link-liberally" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Link liberally</h2>
 </section>
 <section class="slide level2">
 
@@ -913,7 +599,7 @@
 </ul>
 <p>A reader who skipped the earlier section, or who opened the page from a link to its middle, can jump to the content that a back-reference points to only if the back-reference is a link. Put the link on the words that name the target, once per paragraph. Where you can, use the target’s name instead of “above” or “earlier”, since a word that names a position becomes wrong when a later edit moves the content (see <a href="../chapters/paper-organization.html#avoid-forward-references">Avoid forward references</a>).</p>
 <div id="exm-link-back-reference" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Linking a reference back to earlier content)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Linking a reference back to earlier content)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The likelihood of the logistic regression model from the previous chapter <!-- check-term-links: allow --> is a product of Bernoulli probabilities.</p>
 <p>✅ The likelihood of the <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression">logistic regression</a> model is a product of Bernoulli probabilities.</p>
@@ -923,7 +609,7 @@
 <p>In <a href="https://quarto.org/docs/authoring/cross-references.html">Quarto</a>, use a cross-reference such as <code>@def-confidence-interval</code> for a definition or result in the same document, so the link updates when numbering changes (see <a href="../chapters/defining-terms.html">Defining terms clearly</a>). For a target on another page, use an ordinary link to that page’s anchor.</p>
 <p><span id="link-claims-about-earlier-work"></span> A sentence saying that the notes already did something, such as “these notes have already fit this model” or “we showed earlier that the <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a> is unbiased”, makes a claim about the notes themselves. Link the words that name the work to the place that did it, and read that place to confirm that it did what the sentence says (Ezra, 2026-11-12). If no place did it, the claim is false, and no link can repair it. Rewrite the sentence to state the fact or the assumption directly.</p>
 <div id="exm-link-claims-about-earlier-work" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Correcting a claim about a model that no page fits)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Correcting a claim about a model that no page fits)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about whether a sentence is true of the notes; it has no data or results to plot -->
 <p>An <a href="https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher">exercise on support vector machines</a> in the <a href="https://morrison-lab.github.io/lds/">DATA 571 notes</a> opened with this claim:</p>
 <blockquote>
@@ -939,7 +625,7 @@
 <li>the target is unstable, and a stable alternative such as a DOI exists.</li>
 </ul>
 <div id="exm-link-liberally" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Adding links a reader would use)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Adding links a reader would use)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect. <!-- check-term-links: allow --></p>
 <p>✅ We fit the model with the <a href="https://cran.r-project.org/package=lme4">lme4</a> package and report a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> for each fixed effect.</p>
@@ -947,7 +633,7 @@
 <p>A reader who does not know lme4, or wants the exact meaning of “confidence interval” in this guide, can now follow the link instead of searching.</p>
 </div>
 <div id="exm-link-course-mentions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Linking a prerequisite course)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Linking a prerequisite course)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.</p>
 <p>✅ Prerequisites: <a href="https://morrison-lab.github.io/swc/course/MATH-341.html">MATH 341</a> and <a href="https://morrison-lab.github.io/swc/course/MATH-342.html">MATH 342</a>, or instructor permission.</p>
@@ -956,7 +642,7 @@
 </div>
 <p><span id="link-named-sites"></span> A link to one page of a site does not show readers where the whole site starts. So link the site’s name to its home page, and link the page’s title to the page. When the two links would touch, put a word between them, because two links side by side look like one.</p>
 <div id="exm-link-named-sites" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Linking the name of a set of notes)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Linking the name of a set of notes)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about where links go in a sentence; it has no data or results to plot -->
 <blockquote>
 <p>❌ The CSCI 481 notes explain vanishing gradients in the chapter <a href="https://morrison-lab.github.io/dds/chapters/training-deep-networks.html">Training Deep Networks</a>.</p>
@@ -968,7 +654,7 @@
 <p><span id="list-related-courses-at-your-institution"></span> In course notes, link courses the text does not mention too: list in each topic’s Further reading the courses at your own institution that cover that topic, under every department prefix that teaches it, each linked to its catalog page (Ezra, 2026-12-04, on mds#967). A student who wants more of a topic then sees where to take it next.</p>
 <p><span id="order-reference-lists-by-difficulty"></span> Order each list of resources from the most introductory item to the most advanced (Ezra, 2026-12-19, psw#860). The rule covers every Further reading section. It also covers every other list of books, videos, courses, or similar resources. A reader often stops partway down such a list, so the first item should be the one that most readers can use next. Judge each item’s level by the background it assumes. Neither an item’s fame nor its publication date sets its place. No script can tell which of two books is harder, so writers and reviewers check the order by reading each item.</p>
 <div id="exm-order-reference-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Ordering a Further reading list on additive models)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Ordering a Further reading list on additive models)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is the order of a list of books, which has no data, model or results to plot -->
 <blockquote>
 <p>❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.</p>
@@ -983,7 +669,7 @@
 </ul>
 <p>Leaving the phrase without a link is not a third choice. When you start a new page for the topic, link the phrase to that page in the same change.</p>
 <div id="exm-link-out-of-scope" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Linking a term that no notes site covers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Linking a term that no notes site covers)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.</p>
 <p>✅ Every Ubuntu download mirror publishes a file listing the <a href="https://en.wikipedia.org/wiki/SHA-2">SHA-256 hash</a> of each installer file.</p>
@@ -991,8 +677,8 @@
 <p>The sentence comes from an exercise in discrete-math notes, whose topics do not include cryptography. A new notes page on hashing would serve only this one sentence, so the Wikipedia article is the better target.</p>
 </div>
 </section>
-<section id="cite-wikipedia-beside-the-primary-source" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Cite Wikipedia, beside the primary source</h2>
+<section id="cite-wikipedia-beside-the-primary-source" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Cite Wikipedia, beside the primary source</h2>
 </section>
 <section class="slide level2">
 
@@ -1005,7 +691,7 @@
 <li>Cite an article once where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, not at every use; later uses link to your own definition.</li>
 </ul>
 <div id="exm-link-wikipedia" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Citing a definition’s Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
@@ -1013,15 +699,15 @@
 <p>A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.</p>
 </div>
 </section>
-<section id="link-the-words" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Link the words, not a trailing citation</h2>
+<section id="link-the-words" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Link the words, not a trailing citation</h2>
 </section>
 <section class="slide level2">
 
 <p>When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page, hyperlink the words themselves to that page. The name of a concept that a definition defines is the exception: cite its sources normally, at the end of the defining sentence, as the <a href="../chapters/defining-terms.html#cite-defined-name-entries">Cite the Wiktionary or Wikipedia entries for a defined name</a> rule describes (Ezra, 2026-12-16). Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as [3] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as <code>(see the Wikipedia article)</code> has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in <code>Use the [`Smarket` data](#dat-smarket).</code>, not <code>Use the `Smarket` data (@dat-smarket).</code>, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.</p>
 <p>Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See <code>@sec-x</code> for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Keep the numbered <code>[@key]</code> citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as <code>p. 5</code>. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry. A manuscript for a journal does need one, as the <a href="../chapters/manuscript-submission.html#cite-datasets">Datasets</a> section explains. <!-- check-forward-crossrefs: allow: the exception belongs beside the rule that it limits, and its section is in a later chapter --></p>
 <div id="exm-link-the-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Linking a named theorem to its Wikipedia article)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Linking a named theorem to its Wikipedia article)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.</code></p>
 <p>✅ By the <a href="https://en.wikipedia.org/wiki/Central_limit_theorem">central limit theorem</a>, the <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> is approximately normal.</p>
@@ -1029,7 +715,7 @@
 <p>The second version gives the reader the article from the word they were already reading. <!-- no-figure: a citation-style example about prose, with no data, model or results to plot --></p>
 </div>
 <div id="exm-link-not-pointer" class="theorem example">
-<p><span class="theorem-title"><strong>Example 25 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Linking the claim instead of pointing to it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>Bias and variance trade off against each other. See the Wikipedia article for more.</code></p>
 <p>✅ <a href="https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff">Bias and variance trade off against each other</a>.</p>
@@ -1038,7 +724,7 @@
 </div>
 <p><span id="link-the-part"></span> When a link credits or supports one part of a long web page, such as a section of a syllabus, link that part’s anchor, not the top of the page (Ezra, 2026-12-15). A link to the top of the page leaves the reader to search for what you used, which is the job a locator does for a printed source. Put the link on the words that name the part, so the anchor and its name stay together. Prefer the page’s own heading id, such as <code>#grading</code>, to a text fragment, such as <code>#:~:text=...</code>. A heading id survives edits to the passage’s wording, while a text fragment that no longer matches drops the reader at the top of the page with no warning. Use a text fragment only when the page gives the passage no id.</p>
 <div id="exm-link-the-part" class="theorem example">
-<p><span class="theorem-title"><strong>Example 26 (Crediting one section of another course’s syllabus)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Crediting one section of another course’s syllabus)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two link targets in prose; it has no data, model or results to plot -->
 <blockquote>
 <p>❌ <code>(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)</code></p>
@@ -1047,21 +733,21 @@
 <p>The second version takes the reader straight to the section it names.</p>
 </div>
 </section>
-<section id="number-bracketed-citations" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Number bracketed citations</h2>
+<section id="number-bracketed-citations" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Number bracketed citations</h2>
 </section>
 <section class="slide level2">
 
 <p>On the lab’s notes sites, a bracketed citation, <code>[@key]</code>, prints as a number, such as [1] or [1, p.&nbsp;5]. An in-text citation, <code>@key</code>, prints the author name and the number, such as “Hastie et al.&nbsp;[2]”. Write <code>[@key]</code> when the source supports a claim, and <code>@key</code> when the author is the subject of the sentence. Never start a sentence or a list item with a bare <code>@key</code> unless the author is its subject. The author list becomes the subject, so a list of such items prints the same author name, such as “Wikipedia contributors [3]”, again and again. Write the description first, and end the sentence with the bracketed <code>[@key]</code>. The sites get this from the shared citation style and filter in <a href="https://github.com/Morrison-Lab/macros/blob/main/citations/README.md">Morrison-Lab/macros</a>.</p>
 </section>
-<section id="let-citation-name-source" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> Let the citation name the source</h2>
+<section id="let-citation-name-source" class="slide level2" data-number="8">
+<h2><span class="header-section-number">8</span> Let the citation name the source</h2>
 </section>
 <section class="slide level2">
 
 <p>Keep a citation short, and let its markup print what it can. An in-text citation, <code>@key</code>, prints the author names, so do not also type them in the sentence around it, and do not add “a figure in” or “the book by” to point to the source. To point to a part of the source, put a locator in brackets after the key, such as <code>@key [Figure 6.7]</code> or <code>@key [p. 18]</code>.</p>
 <div id="exm-citation-names-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 27 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Citing the figure that a layout follows)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <code>The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].</code></p>
 <p>✅ <code>The figure follows the layout of @james2021islr2 [Figure 6.7].</code></p>
@@ -1069,14 +755,14 @@
 <p>The first version types the author names by hand and adds “a figure in”, so it spends six words on what the citation already says. Typed names can drift from the bibliography entry, and an author-year style prints them twice. On the notes sites, the second version prints as “The figure follows the layout of James et al.&nbsp;[2, Figure 6.7].”</p>
 </div>
 </section>
-<section id="place-citation-after-claim" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> Place a citation right after the claim it supports</h2>
+<section id="place-citation-after-claim" class="slide level2" data-number="9">
+<h2><span class="header-section-number">9</span> Place a citation right after the claim it supports</h2>
 </section>
 <section class="slide level2">
 
 <p>Place citations immediately after the claim or claims they support. A citation at the end of a sentence reads as support for the whole sentence, so when it supports only one claim in it, put it beside that claim. When one source supports every claim in a sentence, the end of the sentence is right after the claims.</p>
 <div id="exm-place-citation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 28 (Placing a citation after a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Placing a citation after a definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>, or <em>Poisson count</em>, counts events in a fixed interval.</p>
 <p>✅ A <em>Poisson random variable</em>, or <em>Poisson count</em>, counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
@@ -1084,18 +770,18 @@
 <p>The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the <a href="../chapters/defining-terms.html#def-term">term</a>.</p>
 </div>
 </section>
-<section id="cite-once-per-passage" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> Cite a source once per passage</h2>
+<section id="cite-once-per-passage" class="slide level2" data-number="10">
+<h2><span class="header-section-number">10</span> Cite a source once per passage</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="14.1" id="cite-once-at-claim"><span class="header-section-number">14.1</span> Cite once, at the claim</h3>
+<h3 data-number="10.1" id="cite-once-at-claim"><span class="header-section-number">10.1</span> Cite once, at the claim</h3>
 </section>
 <section class="slide level2">
 
 <p>Cite a source once in each div or passage, at the claim it supports. A second citation of the same source in the same div adds a number that the reader must look up again and tells them nothing new. Cite again only when the second claim rests on a different part of the source, and then give a locator, such as <code>[@key, p. 5]</code>. The rule to cite a Wikipedia article once, where its <a href="../chapters/defining-terms.html#def-term">term</a> is defined, is a case of this one.</p>
 <div id="exm-cite-once" class="theorem example">
-<p><span class="theorem-title"><strong>Example 29 (Citing one source once in a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Citing one source once in a definition)</strong></span> &nbsp;</p>
 <!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 <blockquote>
 <p>❌ A <em>Poisson random variable</em> counts events in a fixed interval <span class="citation" data-cites="wikipedia_poisson_distribution">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>. Source: <span class="citation" data-cites="wikipedia_poisson_distribution">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026a</a>)</span>.</p>
@@ -1107,13 +793,13 @@
 </div>
 <p>Both versions credit the same article. The second one does it once, at the end of the sentence that the article supports. <!-- removed-content-ok: the source line is replaced by a citation at the end of the sentence --></p>
 </div>
-<h3 data-number="14.2" id="cite-at-sentence-end"><span class="header-section-number">14.2</span> Cite at the end of the sentence, not in a “Source:” line</h3>
+<h3 data-number="10.2" id="cite-at-sentence-end"><span class="header-section-number">10.2</span> Cite at the end of the sentence, not in a “Source:” line</h3>
 </section>
 <section class="slide level2">
 
 <p>When a citation only credits the source of a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, put it at the end of the sentence that it supports, as <code>[@key]</code>. Do not move it to a separate <code>Source: @key.</code> line. The line restates what the citation already does, and it makes a reader ask why the source is credited twice.</p>
 <div id="exm-cite-at-sentence-end" class="theorem example">
-<p><span class="theorem-title"><strong>Example 30 (Crediting the source of a definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Crediting the source of a definition)</strong></span> &nbsp;</p>
 <!-- no-figure: a citation-style example about prose, with no data, model or results to plot -->
 <blockquote>
 <p>❌ A <em>theorem</em> is a statement that has been proved. Source: <span class="citation" data-cites="wikipedia_theorem">Wikipedia contributors (<a href="#/references" role="doc-biblioref" onclick="">2026b</a>)</span>.</p>
@@ -1122,7 +808,7 @@
 <p>Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.</p>
 </div>
 <p>This rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the <a href="../chapters/citations-evidence.html#adapting-another-courses-material">Adapting another course’s material</a> section asks.</p>
-<h3 data-number="14.3" id="recheck-split-citations"><span class="header-section-number">14.3</span> Find the pages again after you split a cited sentence</h3>
+<h3 data-number="10.3" id="recheck-split-citations"><span class="header-section-number">10.3</span> Find the pages again after you split a cited sentence</h3>
 </section>
 <section class="slide level2">
 
@@ -1131,7 +817,7 @@
 <p>Open the source again, find each part, and give it its own pages. If two parts rest on the same page, cite it once, after the second part. Do not divide the old page range among the parts by guessing. <!-- check-term-links: allow: a span of pages, not the range of a function --></p>
 <p>If the parts are the items of a list in the source, count the source’s items too. A bulleted list looks complete, so say when it leaves some of them out.</p>
 <div id="exm-recheck-split-citations" class="theorem example">
-<p><span class="theorem-title"><strong>Example 31 (Splitting a sentence about grid search)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Splitting a sentence about grid search)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares citations, shown as quoted text -->
 <p>A draft covered two points in one sentence, <!-- check-term-links: allow: points made in an argument, not points in a space --> cited to pages 282–283 of <span class="citation" data-cites="bergstra2012random">Bergstra and Bengio (<a href="#/references" role="doc-biblioref" onclick="">2012</a>)</span>. The writer splits the sentence:</p>
@@ -1142,8 +828,8 @@
 <p>The paper makes the first point on page 282 and the second on page 283. The ❌ version copies the old page range to both sentences, <!-- check-term-links: allow: a span of pages, not the range of a function --> so the reader has to search two pages for each point.</p>
 </div>
 </section>
-<section id="best-practices" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> Best practices</h2>
+<section id="best-practices" class="slide level2" data-number="11">
+<h2><span class="header-section-number">11</span> Best practices</h2>
 </section>
 <section class="slide level2 scrollable">
 
@@ -1158,8 +844,8 @@
 <li><strong>Cite diverse sources</strong>: When possible, include work from different research groups and perspectives</li>
 </ol>
 </section>
-<section id="quote-the-original" class="slide level2" data-number="16">
-<h2><span class="header-section-number">16</span> Quote the original</h2>
+<section id="quote-the-original" class="slide level2" data-number="12">
+<h2><span class="header-section-number">12</span> Quote the original</h2>
 </section>
 <section class="slide level2">
 
@@ -1175,22 +861,22 @@
 </blockquote>
 <p>Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.</p>
 </section>
-<section id="copy-organization-names-from-their-source" class="slide level2" data-number="17">
-<h2><span class="header-section-number">17</span> Copy organization names from their source</h2>
+<section id="copy-organization-names-from-their-source" class="slide level2" data-number="13">
+<h2><span class="header-section-number">13</span> Copy organization names from their source</h2>
 </section>
 <section class="slide level2">
 
 <p>When a bibliography entry names an organization, copy the name from the organization’s own page (its about page, README or footer) rather than expanding an acronym from memory.</p>
 </section>
-<section id="verify-each-bibliography-entry" class="slide level2" data-number="18">
-<h2><span class="header-section-number">18</span> Verify each bibliography entry</h2>
+<section id="verify-each-bibliography-entry" class="slide level2" data-number="14">
+<h2><span class="header-section-number">14</span> Verify each bibliography entry</h2>
 </section>
 <section class="slide level2">
 
 <p>Check each detail of a bibliography entry against an official source. Look the work up through <a href="https://search.crossref.org/">Crossref search</a> or its <a href="https://api.crossref.org/">REST API</a>, check the title, volume, issue and pages against the record, and add the DOI. Then open the DOI, and check that the title and the authors on the page match the entry. A DOI can open without an error and still belong to a different work. Check a constant in a cited theorem, such as the factors in an inequality, against a second free, official source, and say in the pull request what you checked against what.</p>
 </section>
-<section id="cite-an-alias-directly" class="slide level2" data-number="19">
-<h2><span class="header-section-number">19</span> Cite an alias directly</h2>
+<section id="cite-an-alias-directly" class="slide level2" data-number="15">
+<h2><span class="header-section-number">15</span> Cite an alias directly</h2>
 </section>
 <section class="slide level2">
 
@@ -1200,13 +886,13 @@
 <p>✅ <code>also called the **alias** [@key, section]</code></p>
 </blockquote>
 </section>
-<section id="cite-the-original-for-named-results" class="slide level2" data-number="20">
-<h2><span class="header-section-number">20</span> Cite the original for named results</h2>
+<section id="cite-the-original-for-named-results" class="slide level2" data-number="16">
+<h2><span class="header-section-number">16</span> Cite the original for named results</h2>
 </section>
 <section class="slide level2">
 
 <p>When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.</p>
-<p>When the credit is only a citation, end the last sentence of the definition or theorem with the citation <code>[@key, locator]</code>, as in <a href="#/exm-cite-at-sentence-end" class="quarto-xref">Example&nbsp;30</a>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
+<p>When the credit is only a citation, end the last sentence of the definition or theorem with the citation <code>[@key, locator]</code>, as in <a href="#/exm-cite-at-sentence-end" class="quarto-xref">Example&nbsp;20</a>. A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.</p>
 <p>Apply the rule to:</p>
 <ul>
 <li>named theorems, inequalities, and algorithms;</li>
@@ -1228,15 +914,15 @@
 </ul>
 <p>Never cite an unauthorized copy, and never fill in a title, volume, or page number from memory.</p>
 <div id="exm-cite-original" class="theorem example">
-<p><span class="theorem-title"><strong>Example 32 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Crediting Chebyshev’s inequality)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Chebyshev’s inequality bounds the probability that …</p>
 <p>✅ Chebyshev’s inequality bounds the probability that … Bienaymé derived the bound <span class="citation" data-cites="bienayme1853">(<a href="#/references" role="doc-biblioref" onclick="">Bienaymé 1853</a>)</span>, and Tchébychef proved a more general form <span class="citation" data-cites="tchebichef1867">(<a href="#/references" role="doc-biblioref" onclick="">Tchébychef 1867</a>)</span>. A modern treatment is in <span class="citation" data-cites="blitzstein2019introduction">Blitzstein and Hwang (<a href="#/references" role="doc-biblioref" onclick="">2019</a>)</span>.</p>
 </blockquote>
 </div>
 </section>
-<section id="put-the-content-first" class="slide level2" data-number="21">
-<h2><span class="header-section-number">21</span> Put the content first</h2>
+<section id="put-the-content-first" class="slide level2" data-number="17">
+<h2><span class="header-section-number">17</span> Put the content first</h2>
 </section>
 <section class="slide level2">
 
@@ -1249,8 +935,8 @@
 </blockquote>
 </blockquote>
 </section>
-<section id="adapting-another-courses-material" class="slide level2" data-number="22">
-<h2><span class="header-section-number">22</span> Adapting another course’s material</h2>
+<section id="adapting-another-courses-material" class="slide level2" data-number="18">
+<h2><span class="header-section-number">18</span> Adapting another course’s material</h2>
 </section>
 <section class="slide level2">
 
@@ -1273,8 +959,8 @@
 <span id="cb4-2"><a aria-label="2"></a>it follows the source's order of topics and its examples,</span>
 <span id="cb4-3"><a aria-label="3"></a>with the code rewritten for R.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="material-from-your-own-work" class="slide level2" data-number="23">
-<h2><span class="header-section-number">23</span> Material from your own work</h2>
+<section id="material-from-your-own-work" class="slide level2" data-number="19">
+<h2><span class="header-section-number">19</span> Material from your own work</h2>
 </section>
 <section class="slide level2">
 
@@ -1301,8 +987,8 @@
 <p>A link to a sister site that sends the reader to further reading is a cross-reference, not an attribution, so it stays.</p>
 <p>When you find an existing credit to your own work, remove it and add or keep a link to it.</p>
 </section>
-<section id="name-the-source" class="slide level2" data-number="24">
-<h2><span class="header-section-number">24</span> Name the source of every attribution</h2>
+<section id="name-the-source" class="slide level2" data-number="20">
+<h2><span class="header-section-number">20</span> Name the source of every attribution</h2>
 </section>
 <section class="slide level2">
 
@@ -1310,7 +996,7 @@
 <p>When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or <a href="../chapters/avoid-cliches.html#def-hedge">hedge</a> it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.</p>
 <p>If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.</p>
 <div id="exm-name-the-source" class="theorem example">
-<p><span class="theorem-title"><strong>Example 33 (Naming the author who uses a word)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Naming the author who uses a word)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Some authors call the part of the error that no model can remove “irreducible”.</p>
 <p>✅ <span class="citation" data-cites="james2021islr2">James et al. (<a href="#/references" role="doc-biblioref" onclick="">2021, 18</a>)</span> call the part of the error that no model can remove the “irreducible error”.</p>
@@ -1318,8 +1004,8 @@
 <p>The ✅ sentence names the authors and gives a page, so a reader can check the wording and the claim against the book.</p>
 </div>
 </section>
-<section id="date-volatile-claims" class="slide level2" data-number="25">
-<h2><span class="header-section-number">25</span> Date a claim that can change</h2>
+<section id="date-volatile-claims" class="slide level2" data-number="21">
+<h2><span class="header-section-number">21</span> Date a claim that can change</h2>
 </section>
 <section class="slide level2">
 
@@ -1334,7 +1020,7 @@
 <p>Write the date itself, not a word relative to the time of writing, as <a href="../chapters/word-choice.html#give-a-date-or-a-version-instead-of-a-time-relative-word">Give a date or a version instead of a time-relative word</a> explains.</p>
 <p>A claim that cannot change needs no date. A mathematical identity, a definition, a statement about a named version of a language or package, and the date of a past event stay true. A vendor’s distinction between two of its own features is not in this group: the vendor can merge or rename the features in any release.</p>
 <div id="exm-date-volatile-claims" class="theorem example">
-<p><span class="theorem-title"><strong>Example 34 (Dating a claim about a package)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (Dating a claim about a package)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The package is not on CRAN, so install it from GitHub.</p>
 <p>✅ The package was not on CRAN as of 2026-03-01, so install it from GitHub.</p>
@@ -1342,15 +1028,15 @@
 <p>A reader months later cannot tell from the ❌ sentence whether it is still true. The ✅ sentence shows when it was checked, so the reader knows to look at CRAN before following the advice.</p>
 </div>
 </section>
-<section id="common-citation-errors-to-avoid" class="slide level2" data-number="26">
-<h2><span class="header-section-number">26</span> Common citation errors to avoid</h2>
+<section id="common-citation-errors-to-avoid" class="slide level2" data-number="22">
+<h2><span class="header-section-number">22</span> Common citation errors to avoid</h2>
 </section>
 <section class="slide level2">
 
 <ul>
 <li><strong>Citation needed</strong>: Making claims without any supporting citation or evidence</li>
 <li><strong>Vague attribution</strong>: Using phrases like “studies have shown” or “some authors” without naming the studies or authors (see <a href="#/name-the-source">Name the source of every attribution</a>)</li>
-<li><strong>Appeal to obviousness</strong>: Using “obviously”, “clearly”, or “as everyone knows” in place of a derivation or a citation</li>
+<li><strong>Appeal to obviousness</strong>: Using “obviously”, “clearly”, or “as everyone knows” in place of a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation" class="cross-site-xref">derivation</a> or a citation (see the <a href="../chapters/supporting-claims.html#do-not-substitute-flippancy-for-support">Do not substitute flippancy for support</a> section)</li>
 <li><strong>Circular citation</strong>: Citing a paper that doesn’t contain the claimed information but cites another paper that does (cite the original source)</li>
 <li><strong>Redundant citation</strong>: Citing the same source more than once in one div or passage (see <a href="#/cite-once-per-passage">Cite a source once per passage</a>)</li>
 <li><strong>Citation padding</strong>: Adding citations that don’t actually support your claims just to appear well-referenced</li>
@@ -1358,12 +1044,12 @@
 <li><strong>Ghost authorship</strong>: Failing to cite work that directly influenced your ideas</li>
 </ul>
 </section>
-<section id="examples" class="slide level2" data-number="27">
-<h2><span class="header-section-number">27</span> Examples</h2>
+<section id="examples" class="slide level2" data-number="23">
+<h2><span class="header-section-number">23</span> Examples</h2>
 </section>
 <section class="slide level2">
 
-<h3 data-number="27.1" id="poor-unsupported-claim"><span class="header-section-number">27.1</span> Poor (unsupported claim)</h3>
+<h3 data-number="23.1" id="poor-unsupported-claim"><span class="header-section-number">23.1</span> Poor (unsupported claim)</h3>
 </section>
 <section class="slide level2">
 
@@ -1371,7 +1057,7 @@
 <p>Machine learning models often perform poorly on small datasets.</p>
 </blockquote>
 <p><strong>Problem</strong>: This claim is stated as fact without any support.</p>
-<h3 data-number="27.2" id="better-citation-provided"><span class="header-section-number">27.2</span> Better (citation provided)</h3>
+<h3 data-number="23.2" id="better-citation-provided"><span class="header-section-number">23.2</span> Better (citation provided)</h3>
 </section>
 <section class="slide level2">
 
@@ -1379,7 +1065,7 @@
 <p>Machine learning models often perform poorly on small datasets <span class="citation" data-cites="vapnik1998 hawkins2004">(<a href="#/references" role="doc-biblioref" onclick="">Vapnik 1998</a>; <a href="#/references" role="doc-biblioref" onclick="">Hawkins 2004</a>)</span>.</p>
 </blockquote>
 <p><strong>Improvement</strong>: Citations provide evidence for the claim.</p>
-<h3 data-number="27.3" id="best-citation-with-context"><span class="header-section-number">27.3</span> Best (citation with context)</h3>
+<h3 data-number="23.3" id="best-citation-with-context"><span class="header-section-number">23.3</span> Best (citation with context)</h3>
 </section>
 <section class="slide level2">
 
@@ -1387,7 +1073,7 @@
 <p>Machine learning models often perform poorly on small datasets. Vapnik (1998) showed that the generalization error of learning algorithms typically decreases as training set size increases, and Hawkins (2004) demonstrated that complex models are particularly prone to overfitting when trained on limited data <span class="citation" data-cites="vapnik1998 hawkins2004">(<a href="#/references" role="doc-biblioref" onclick="">Vapnik 1998</a>; <a href="#/references" role="doc-biblioref" onclick="">Hawkins 2004</a>)</span>.</p>
 </blockquote>
 <p><strong>Improvement</strong>: The specific support each citation provides is explained.</p>
-<h3 data-number="27.4" id="poor-irrelevant-citation"><span class="header-section-number">27.4</span> Poor (irrelevant citation)</h3>
+<h3 data-number="23.4" id="poor-irrelevant-citation"><span class="header-section-number">23.4</span> Poor (irrelevant citation)</h3>
 </section>
 <section class="slide level2">
 
@@ -1395,7 +1081,7 @@
 <p>Python is the most popular programming language for data science <span class="citation" data-cites="knuth84">(<a href="#/references" role="doc-biblioref" onclick="">Knuth 1984</a>)</span>.</p>
 </blockquote>
 <p><strong>Problem</strong>: Knuth’s 1984 paper on literate programming doesn’t address Python or data science.</p>
-<h3 data-number="27.5" id="better-relevant-citation"><span class="header-section-number">27.5</span> Better (relevant citation)</h3>
+<h3 data-number="23.5" id="better-relevant-citation"><span class="header-section-number">23.5</span> Better (relevant citation)</h3>
 </section>
 <section class="slide level2">
 
@@ -1404,8 +1090,8 @@
 </blockquote>
 <p><strong>Improvement</strong>: The citation is to a current survey of programming language usage.</p>
 </section>
-<section id="conclusion" class="slide level2" data-number="28">
-<h2><span class="header-section-number">28</span> Conclusion</h2>
+<section id="conclusion" class="slide level2" data-number="24">
+<h2><span class="header-section-number">24</span> Conclusion</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -1813,9 +1499,6 @@ Bienaymé, Irénée-Jules. 1853. <span>“Considérations à l’appui de La Dé
 <div id="ref-blitzstein2019introduction" class="csl-entry" role="listitem">
 Blitzstein, Joseph K., and Jessica Hwang. 2019. <em>Introduction to Probability</em>. 2nd ed. Chapman; Hall/CRC. <a href="https://doi.org/10.1201/9780429428357">https://doi.org/10.1201/9780429428357</a>.
 </div>
-<div id="ref-boutron2010reporting" class="csl-entry" role="listitem">
-Boutron, Isabelle, Susan Dutton, Philippe Ravaud, and Douglas G. Altman. 2010. <span>“Reporting and Interpretation of Randomized Controlled Trials with Statistically Nonsignificant Results for Primary Outcomes.”</span> <em>JAMA</em> 303 (20): 2058–64. <a href="https://doi.org/10.1001/jama.2010.651">https://doi.org/10.1001/jama.2010.651</a>.
-</div>
 <div id="ref-carlini2021" class="csl-entry" role="listitem">
 Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. <span>“Extracting Training Data from Large Language Models.”</span> <em>30th <span>USENIX</span> Security Symposium (<span>USENIX</span> Security 21)</em>, 2633–50. <a href="https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting">https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting</a>.
 </div>
@@ -1840,9 +1523,6 @@ Mitchell, Tom M. 1997. <em>Machine Learning</em>. McGraw-Hill.
 <div id="ref-nuijten2016prevalence" class="csl-entry" role="listitem">
 Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. <span>“The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).”</span> <em>Behavior Research Methods</em> 48 (4): 1205–26. <a href="https://doi.org/10.3758/s13428-015-0664-2">https://doi.org/10.3758/s13428-015-0664-2</a>.
 </div>
-<div id="ref-pitkin1999accuracy" class="csl-entry" role="listitem">
-Pitkin, R. M., M. A. Branagan, and L. F. Burmeister. 1999. <span>“Accuracy of Data in Abstracts of Published Research Articles.”</span> <em>JAMA</em> 281 (12): 1110–11. <a href="https://doi.org/10.1001/jama.281.12.1110">https://doi.org/10.1001/jama.281.12.1110</a>.
-</div>
 <div id="ref-stackoverflow2024" class="csl-entry" role="listitem">
 Stack Overflow. 2024. <em>Stack Overflow Developer Survey 2024</em>. <a href="https://survey.stackoverflow.co/2024/">https://survey.stackoverflow.co/2024/</a>.
 </div>
@@ -1857,21 +1537,6 @@ Wikipedia contributors. 2026a. <em>Poisson Distribution — <span>Wikipedia</spa
 </div>
 <div id="ref-wikipedia_theorem" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026b. <em>Theorem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theorem#Terminology">https://en.wikipedia.org/wiki/Theorem#Terminology</a>.
-</div>
-<div id="ref-wiktionary_begging_the_question" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026a. <em>Begging the Question — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/begging_the_question">https://en.wiktionary.org/wiki/begging_the_question</a>.
-</div>
-<div id="ref-wiktionary_equivocation" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026b. <em>Equivocation — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/equivocation">https://en.wiktionary.org/wiki/equivocation</a>.
-</div>
-<div id="ref-wiktionary_fallacy" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026c. <em>Fallacy — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/fallacy">https://en.wiktionary.org/wiki/fallacy</a>.
-</div>
-<div id="ref-wiktionary_false_dichotomy" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026d. <em>False Dichotomy — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/false_dichotomy">https://en.wiktionary.org/wiki/false_dichotomy</a>.
-</div>
-<div id="ref-wiktionary_non_sequitur" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026e. <em>Non Sequitur — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/non_sequitur">https://en.wiktionary.org/wiki/non_sequitur</a>.
 </div>
 <div id="ref-zwick2019" class="csl-entry" role="listitem">
 Zwick, Melissa, Melanie L. Springer, Julia K. Guerrero, Daniella DiVentura, and Karen P. York. 2019. <span>“An Activity to Promote Recognition of Unintentional Plagiarism in Scientific Writing in Undergraduate Biology Courses.”</span> <em>Journal of Microbiology &amp; Biology Education</em> 20 (2): 70. <a href="https://doi.org/10.1128/jmbe.v20i2.1751">https://doi.org/10.1128/jmbe.v20i2.1751</a>.
