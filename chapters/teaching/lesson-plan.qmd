@@ -20,6 +20,10 @@ and explain only as much of it as the question needs.
 Later lessons return to each step in detail.
 A course that opens with several weeks of syntax
 asks students to learn the tools before they have seen what the tools are for.
+David Perkins calls that approach *elementitis*:
+students learn the parts of a subject and never put them together.
+His first principle for teachers is to have beginners play "a junior version of the whole game",
+as children play baseball on a smaller diamond [@walker2009bat].
 
 To plan the first lesson:
 
@@ -120,6 +124,18 @@ For example, exercises on choosing rows can ask for these cases:
 - the rows where the variable is missing;
 - a condition that no row meets.
 
+[]{#practice-the-hard-step}
+When one step of an analysis stays hard,
+write exercises on that step alone.
+Then have students use the step in a whole analysis,
+so they see again what it is for.
+Perkins asks teachers for both a view of the whole and practice on the trouble spots [@walker2009bat, principle 3].
+
+To learn whether students understand a method,
+ask them to use it on a question from another subject
+that does not name the method.
+Perkins calls this kind of exercise "playing out of town" [@walker2009bat, principle 4].
+
 Give feedback while the student is still working on the exercise.
 Where code can check an answer,
 supply the check with the exercise.
@@ -198,6 +214,12 @@ and leave the others to the student:
   Let them choose the dataset too, from a list or from their own research.
 - Have students add to the project as the course goes on,
   applying each new method to their own data soon after they learn it.
+- For a group project, give each group one Git repository.
+  Its history shows which member made each change,
+  and you can write feedback beside single lines of code.
+  With students who have not programmed before, wait until the second half of the course to teach Git [@fiksel2019github].
+  The GitHub Classroom service that these authors used [closed in August 2026](https://github.blog/changelog/2026-08-27-github-classroom-deprecated),
+  so create the repositories yourself, from one template.
 
 ::: {#exm-limited-project}
 
