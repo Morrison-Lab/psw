@@ -50,7 +50,7 @@ in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/)
 as "Theorem 15".
 A sentence that uses the theorem can cite it by number or by name:
 
-> ❌ By `[Theorem 15](https://morrison-lab.github.io/rme/chapters/math-prereqs.html#thm-log-prod)`,
+> ❌ By [Theorem 15](@mds:thm-log-prod),
 > the logarithm of 6 is the sum of the logarithms of 2 and 3.
 >
 > ✅ By the [logarithm of a product](@mds:thm-log-prod) theorem,
@@ -58,6 +58,7 @@ A sentence that uses the theorem can cite it by number or by name:
 
 The theorem later moved to the [Math for Data Science](https://morrison-lab.github.io/mds/) notes,
 which gave the theorem a new address and a new number.
+The links in both versions open the theorem at the new address.
 On 2026-12-25 the theorem was Theorem 3 on its new page,
 and that page had no Theorem 15.
 The theorem's title on the new page was "Logarithm of a product",
