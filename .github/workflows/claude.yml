@@ -40,7 +40,7 @@ jobs:
     uses: Morrison-Lab/gha/.github/workflows/claude.yml@v3
     secrets: inherit
     with:
-      setup-r: false          # psw is a Quarto book with no R package code
+      setup-r: true           # chapters draw figures with R chunks
       install-quarto: true    # so Claude can render the book to verify changes
       prompt-addendum: |
         This is the "Principles of Scientific Writing" Quarto book. The source
