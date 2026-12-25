@@ -10,10 +10,10 @@ and invites the reader to treat one sample's value as the quantity itself.
 Keep that order across the whole document, not only within one definition:
 the estimand's definition, with its exercise and example,
 comes before the estimator's, and the estimator's definition links back to it.
-For example, define the risk of a model, its expected loss on new data,
-before the empirical risk, its average loss on the training data.
-Likewise, define the population mean before the [sample mean](defining-terms.qmd#def-sample-mean),
-and a parameter before its maximum likelihood estimate.
+For example, define the [risk](@lds:def-risk) of a model, its expected loss on new data,
+before the [empirical risk](@lds:def-empirical-risk), its average loss on the training data.
+Likewise, define the [population mean](@pds:def-expectation) before the [sample mean](defining-terms.qmd#def-sample-mean),
+and a [parameter](@lds:def-parameter) before its [maximum likelihood estimate](@sds:def-mle).
 Reading the estimator first leaves the reader with a formula
 and no answer to the question of what it is for.
 When several related quantities are defined together,

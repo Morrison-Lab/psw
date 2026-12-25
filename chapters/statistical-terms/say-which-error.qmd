@@ -10,4 +10,4 @@ Every use of "error" (and of "loss") names three items:
 For example, write "the prediction error on the validation set",
 or "the expected squared prediction error",
 and never "the error" or "the smallest error".
-A term that already carries all three, such as the generalization error, can stand alone after its definition.
+A term that already carries all three, such as the [generalization error](@sds:def-generalization-error), can stand alone after its definition.
