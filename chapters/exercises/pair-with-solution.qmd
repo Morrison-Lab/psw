@@ -1,0 +1,135 @@
+- Pose every data manipulation or analysis as an exercise,
+  and show the code in the solution.
+  Do not show the code first and explain it afterwards.
+  The [first lesson](teaching.qmd#start-the-course-with-a-whole-analysis) is an exception,
+  because students cannot write the code yet.
+- Pose every calculation, derivation, or proof as an exercise,
+  and put the worked steps in the solution.
+- []{#ask-before-defining}Ask the question that a definition or theorem answers before stating it.
+  The solution answers informally, in plain words,
+  and the formal `#def-` or `#thm-` div follows the solution div.
+- Restate every result that a solution first derives in its own theorem-type div
+  (`#thm-`, `#lem-`, `#cor-` or `#prp-`) after the exercise (Ezra, 2026-10-29).
+  The solution shows the working,
+  and the theorem div states the result by itself, so a reader can find and cite it.
+  The `check-restated-results` workflow in [`gha`](https://github.com/Morrison-Lab/gha) warns about a derivation solution that a pull request edits
+  and that no theorem-type div follows
+  ([gha#1309](https://github.com/Morrison-Lab/gha/issues/1309)).
+  The check never sweeps existing content:
+  restate the result when you edit the passage anyway.
+  `<!-- restated-ok: reason -->` in the solution exempts a result that is stated elsewhere.
+  A restated theorem passes review only when it meets these four conditions:
+
+  - **The proof is complete.**
+    It derives the result step by step, or cites earlier results,
+    or says only `By @sol-x.`,
+    where `@sol-x` derives this result just before the theorem (Ezra, 2026-12-23).
+    The [Cite results, not solutions](mathematical-writing.qmd#cite-results-not-solutions) section says when that citation is enough.
+  - **The statement uses only defined symbols.**
+    Every symbol in it is defined in the statement itself or in an earlier div.
+  - **The first use of each [term](defining-terms.qmd#def-term) is linked** to the div that defines it.
+  - **Each source line holds one clause**,
+    as the semantic line break rule requires.
+- Give each bottom-level prompt its own `#exr-` div and its own `#sol-` div,
+  in order, rather than one exercise with parts (a) through (e).
+  Any exercise with several parts is split, however the parts are marked:
+  letters, numbers or bullets.
+  Put the shared setup in the first exercise,
+  and begin each later exercise by citing it, as in "Make the assumptions of the first exercise."
+  Later exercises can use earlier results through cross-references.
+- Split the solution the same way as its exercise (Ezra, 2026-10-28).
+  Each `#sol-` of a split exercise answers only its own `#exr-`,
+  takes its slug from that exercise (see the slug rule below),
+  and sits in its own subfile after its exercise.
+  This covers code: a lab solution puts each step's code, output and figure in the solution of the exercise that asks for it,
+  not all in the first solution.
+  A solution does not label parts such as "(b)" or "Part 2",
+  and does not draw a figure that a later exercise asks for.
+  Code that a later part needs stays in the earliest solution that needs it,
+  because the page shares one session per language.
+  The `check-split-solutions` workflow in [`gha`](https://github.com/Morrison-Lab/gha) enforces this
+  ([gha#1290](https://github.com/Morrison-Lab/gha/issues/1290)).
+- Make each exercise ask for one thing (Ezra, 2026-10-27).
+  A prompt that says "compute the slope, and compare it with the fitted value" <!-- check-term-links: allow -->
+  asks for two things, so split it into two exercises,
+  each with its own solution.
+  Split a list item or step inside an exercise the same way,
+  into separate exercises.
+  Phrases such as "and then", "and also", and "and compare" mark a second ask.
+  So does a yes-or-no question followed by "Explain why or why not."
+  A review of a question-bank exercise flagged that form on 2026-11-20.
+  Ask for the answer and its reason in one instruction instead,
+  such as "Explain whether the new total could be smaller than the old one."
+- Put the instruction or question of an exercise in its own paragraph,
+  apart from the scenario information (Ezra, 2026-11-02).
+  The scenario paragraphs give the data, the setting and the definitions that the exercise needs,
+  and the last paragraph asks the question
+  or gives the instruction ("Show that ...", "Which model ...?").
+  Every exercise ends with that question or instruction (Ezra, 2026-11-09):
+  a figure, table, or other scenario content goes before it, never after it,
+  and the instruction does not wait in the solution.
+  A reader scanning for the task then finds it without rereading the setup.
+  A paragraph that runs from the scenario into the task hides the task.
+  The [`check-exercise-question-paragraph`](https://github.com/Morrison-Lab/gha/tree/main/check-exercise-question-paragraph) check
+  fails a pull request that adds such a paragraph.
+  Put `<!-- question-paragraph-ok: reason -->` inside an exercise that it misreads.
+- Open an exercise's instruction with the verb for the task, never "Write the ...", "Write a ...", or "Write an ...".
+  "Write" does not say whether the reader should derive a result, express a quantity in other terms, or show a claim holds, so two readers answer different questions.
+  Say "Derive", "Express ... in terms of ...", "Prove ...", or "Compute ...", whichever the solution does.
+  The [`check-write-idiom`](https://github.com/Morrison-Lab/gha/tree/main/check-write-idiom) check flags a line that opens this way.
+
+  > ❌ Write the total of 2, 4, and 6.
+  >
+  > ✅ Compute the total of 2, 4, and 6.
+- On slides, put a slide break between an exercise and its solution,
+  so the prompt is on screen alone while students work.
+- Give each solution the slug of its exercise, with `sol-` in place of `exr-`.
+- Put a hint in a callout titled "Hint" inside the exercise div,
+  not in italic text.
+- Give every exercise a hint that links to the sections of the notes it draws on (Ezra, 2026-11-04),
+  in a lab as in a homework.
+  Where an exercise asks for code, link the section of the programming primer that introduces each command it needs,
+  and link each definition or result the exercise rests on.
+  Use a direct anchor link on the longest phrase that names the thing,
+  as [Link the words, not a trailing citation](citations-evidence.qmd#link-the-words) describes.
+  The hint points the reader to the material and does not give the answer.
+- Where the solution has a tab for each language, a hint that names a command of one language names the other language's counterpart too (Ezra, 2026-11-04).
+  Say which language each command belongs to, as in "`.predict` in Python, `predict()` in R",
+  and link the primer example whose tabs show both.
+  A reader working in the other language otherwise finds only a name that does not exist in their language.
+- Give each exercise the background that its title implies, and say why the reader should care (Ezra, 2026-10-29).
+  Whatever the title tells the reader about the object, the body also says:
+  name the object, link its definition, and say where it arises and what it is used for.
+  For a title such as "Maximizing a gamma-family kernel",
+  the body says what a gamma distribution and its kernel are,
+  and that maximizing the kernel finds the mode without computing the normalizing constant.
+  A body that only restates the formula leaves a reader who skipped the title with a formula and no reason to care.
+  The first exercise of a split series carries the background,
+  and each later exercise begins by citing it, as the splitting rule above says.
+
+::: {#exm-exercise-before-definition}
+
+# Asking before defining
+
+> ❌ **Generalization** is the ability of a model to perform well on new data. <!-- check-term-links: allow -->
+
+> ✅
+>
+> ```markdown
+> ::: {#exr-generalization}
+> What does it mean for a model to generalize?
+> :::
+>
+> ::: {#sol-generalization}
+> A model generalizes when it predicts well on data it was not fit to.
+> :::
+>
+> ::: {#def-generalization}
+> (the formal definition)
+> :::
+> ```
+
+The revised version lets students attempt the idea
+before they see the formal definition.
+
+:::

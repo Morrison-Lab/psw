@@ -29,6 +29,9 @@ project:
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/teaching/"
+    - "!chapters/teaching-code/"
+    - "!chapters/exercises/"
+    - "!chapters/note-units/"
     - "!chapters/word-choice/"
     - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
@@ -99,6 +102,9 @@ website:
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/note-units.qmd
+          - chapters/exercises.qmd
+          - chapters/teaching-code.qmd
           - chapters/assessment.qmd
           - chapters/software-text.qmd
           - chapters/writing-to-think.qmd
