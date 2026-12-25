@@ -1,5 +1,5 @@
 A definite noun phrase, one that starts with "the",
-presupposes that the reader already knows what it refers to.
+[presupposes](#def-presupposition) that the reader already knows what it refers to.
 "Fit a line to the synthetic data" is unjustified
 if no earlier sentence has said what the data are, or where the data came from.
 Check each "the ..." phrase for a referent the reader has already seen.

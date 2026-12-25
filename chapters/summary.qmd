@@ -92,11 +92,13 @@ Follow its link for the reasons and the exceptions.
   not in a parenthetical list after the sentence.
 - [Name the type of content beside a title](referring-to-terms.qmd#name-the-content-type-when-you-refer-to-a-title):
   "the *Title* chapter", not the title alone.
-- [Presuppose only what the reader has encountered](referring-to-terms.qmd#do-not-presuppose-what-the-reader-has-not-encountered):
-  introduce what a "the ..." phrase refers to, or link the phrase to it.
 - [Turn a presupposition into an explicit entailment](referring-to-terms.qmd#turn-a-presupposition-into-an-explicit-entailment):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
+- [Presuppose only what the reader has encountered](referring-to-terms.qmd#do-not-presuppose-what-the-reader-has-not-encountered):
+  introduce what a "the ..." phrase refers to before the phrase,
+  and link the phrase to it when the two are in different divs or passages.
+  In a div, name the thing instead of writing "it" or "they" for something outside the div.
 - [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
   "a minimizer" until there is exactly one, "the minimizer" after.
 - [Write "so" or "therefore" only before an entailment](referring-to-terms.qmd#use-a-deductive-connective-only-before-an-entailment)

@@ -45,7 +45,11 @@ These rules say which words to link, where to put the link, and what to write be
 
 # Making assumptions explicit
 
-These rules cover the words "the", "so", and "therefore", which can carry a claim that the text never states.
+These rules cover wording that can carry a claim the text never states, such as "the", "it", "so", and "therefore".
+
+## Turn a presupposition into an explicit entailment
+
+{{< include referring-to-terms/presupposition-to-entailment.qmd >}}
 
 ## Do not presuppose what the reader has not encountered
 
@@ -54,10 +58,6 @@ These rules cover the words "the", "so", and "therefore", which can carry a clai
 ## Write "the" in mathematics only for an object shown to be unique {#the-claims-uniqueness}
 
 {{< include referring-to-terms/the-claims-uniqueness.qmd >}}
-
-## Turn a presupposition into an explicit entailment
-
-{{< include referring-to-terms/presupposition-to-entailment.qmd >}}
 
 ## Use a deductive connective only before an entailment
 
