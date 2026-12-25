@@ -48,6 +48,6 @@ These rules cover [random variables](@pds:def-random-variable), their values, an
 
 {{< include notation/random-variables.qmd >}}
 
-## Matching names and notation
+## Matching names and notation <!-- check-and-in-titles: allow: the rule is about how the two agree --> {#matching-names-and-notation}
 
 {{< include notation/names-and-notation.qmd >}}
