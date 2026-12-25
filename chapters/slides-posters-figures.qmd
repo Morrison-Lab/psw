@@ -58,7 +58,7 @@ follow these guidelines:
   You have seen the figure many times,
   and the audience has not.
 - **Explain the data before each equation** [@leek2016talks, About equations in your talks]:
-  Then say what the equation is for,
+  After the data, say what the equation is for,
   what each symbol means,
   and how the equation relates them.
   Wherever you can, write words instead of symbols on the slide,
@@ -85,7 +85,7 @@ follow these guidelines:
   on planning each kind of talk, from a group meeting to a job talk,
   and on answering hard questions.
   The guide argues that a talk should interest people in the work more than teach it,
-  because no talk can fully explain a complicated idea in an hour
+  because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations [@kirchoff2021]
 - The science of storytelling: the David Attenborough style of scientific presentation [@ratcliff2023]
 - [How to create a better research poster in less time](https://www.youtube.com/watch?v=1RwJbhkCA58) -
