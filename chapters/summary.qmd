@@ -308,6 +308,9 @@ Follow its link for the reasons and the exceptions.
   On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](slides-posters-figures.qmd#sec-slide-deck-guidelines) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   at one short address that the last slide shows.
+- [State a poster's main finding in one large, plain sentence](slides-posters-figures.qmd#sec-poster-guidelines). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Keep the methods and the limitations beside it,
+  and use no type smaller than 24 points. <!-- check-term-links: allow: a unit of type size, not points in a space -->
 - [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
   and whether the numbers come from code.
 - [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)
