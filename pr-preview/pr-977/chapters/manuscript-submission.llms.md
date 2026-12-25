@@ -1,0 +1,395 @@
+# Preparing a manuscript for submission
+
+Code
+
+Published
+
+Last modified: 2026-12-24 21:01:00 (PST)
+
+This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
+
+The target journal’s *Instructions for Authors* override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the [ICMJE Recommendations](https://www.icmje.org/recommendations/) and the *AMA Manual of Style*, which most clinical and health-services journals use.
+
+# 1 Document order
+
+Assemble the main document in this order:
+
+1.  Title page.
+2.  Structured abstract, then keywords and, if the journal uses them, Key Points.
+3.  Main text in IMRaD order: Introduction, Methods, Results, Discussion (with a limitations paragraph), and Conclusions. See [Paper organization](../chapters/paper-organization.llms.md).
+4.  Back matter:
+    - acknowledgments;
+    - author contributions;
+    - funding;
+    - conflict of interest disclosures;
+    - data and code availability; and
+    - the ethics statement.
+5.  References.
+6.  Tables, numbered in citation order.
+7.  Figures, numbered in citation order.
+8.  The supplement, or a separate supplement file if the journal requires one.
+
+Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.
+
+# 2 Title page
+
+The title page carries:
+
+- A specific, informative **title** that names the [population](../chapters/defining-terms.llms.md#def-population), the exposure or intervention, the outcome, and the design where they fit. Avoid abbreviations, questions, and puns, and check the character limit.
+- A **running head** (short title), if the journal asks for one.
+- **Authors**: full names, degrees if required, affiliations, and ORCID iDs. The authors agree on the byline order among themselves.
+- The **corresponding author**’s name, postal address, and email.
+- **Word counts** for the abstract and the main text. The main-text count usually runs from the Introduction through the Discussion and excludes the abstract, references, tables, and figure legends.
+- Counts of tables, figures, and references.
+- A trial or protocol registration number, when one applies.
+
+Authorship follows the four [ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html):
+
+- a substantial contribution to conception, design, data acquisition, or analysis;
+- drafting the work or revising it critically;
+- final approval of the version to be published; and
+- agreement to be accountable for the work.
+
+Contributors who do not meet all four go in the acknowledgments, with their permission. When the journal asks for contribution statements, use the [CRediT taxonomy](https://credit.niso.org/).
+
+# 3 Abstract
+
+- Use a **structured** abstract with the journal’s headings. A generic set is Background, Objective, Methods, Results, and Conclusions. Clinical journals often split Methods into Design, Setting, and Participants; Exposures; and Main Outcomes and Measures.
+- Most limits fall between 250 and 350 words.
+- The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
+- The Conclusions follow from the results and match the design. Use causal language only when the identification strategy supports it, and name that strategy.
+- [Check the abstract](../chapters/citations-evidence.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
+- Leave out citations, undefined abbreviations, and references to tables or figures.
+- Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
+
+# 4 Main text
+
+## 4.1 Introduction
+
+Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results.
+
+## 4.2 Methods
+
+Give enough detail that another analyst could reproduce the analysis:
+
+- study design and setting, with the dates of each period;
+- data sources and how records were linked;
+- participants: eligibility, exclusions with counts, and a flow diagram when the exclusions are not trivial;
+- the exposure or intervention, including its timing;
+- primary and secondary outcomes, with units and how each was measured;
+- covariates, and why they were included;
+- the statistical analysis:
+  - the estimand;
+  - the model, its assumptions, and how they were checked;
+  - handling of missing data;
+  - clustering or other correlation;
+  - multiple comparisons;
+  - sensitivity analyses; and
+  - software, with versions;
+- ethics approval or exemption, and consent or its waiver; and
+- the reporting guideline that the paper follows.
+
+## 4.3 Results
+
+- Open with the analytic sample and its characteristics (Table 1).
+- Report the primary outcome, then secondary outcomes, then sensitivity analyses, in the same order that the Methods introduced them.
+- Report the numbers and save interpretation for the Discussion.
+- Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
+- Cite every table and figure in the text, in numerical order, at its first relevant mention.
+
+## 4.4 Discussion
+
+A standard Discussion runs through:
+
+1.  the principal findings, in one paragraph, without repeating the numbers;
+2.  comparison with prior work, with citations;
+3.  interpretation and possible mechanisms, labeled as interpretation;
+4.  limitations, each with its likely direction and what was done about it, covering whichever of these apply:
+    - confounding;
+    - selection;
+    - measurement;
+    - generalizability; and
+    - power; and
+5.  implications for practice, policy, or research.
+
+## 4.5 Conclusions
+
+Write two to four sentences that the data support, with no new results.
+
+# 5 Reporting guidelines
+
+Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website, which catalogs reporting guidelines for health research ([Simera et al. 2010](#ref-simera2010catalogue)). Follow the guideline while writing, and submit the completed checklist if the journal asks for it. [Table 1](#tbl-reporting-guidelines) lists the common guidelines. Check the EQUATOR Network website for the current version of a guideline before citing it.
+
+| Design | Guideline |
+|----|----|
+| Observational (cohort, case-control, cross-sectional) | STROBE |
+| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
+| Randomized trial | CONSORT |
+| Trial protocol | SPIRIT |
+| Systematic review or meta-analysis | PRISMA |
+| Diagnostic accuracy | STARD |
+| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
+| Quality improvement | SQUIRE |
+| Economic evaluation | CHEERS |
+| Qualitative research | SRQR or COREQ |
+| Animal research | ARRIVE |
+| Statistical reporting in general | SAMPL |
+
+Table 1: Common reporting guidelines by study design
+
+# 6 Tables
+
+- Number every table in citation order (Table 1, Table 2, and so on), and give every table a caption.
+- Put the caption above the table. It says what, who, where, and when, in one phrase.
+- Make each table self-contained, so that a reader can understand it without the text.
+- Put units in the column headers, and use the same units and decimal places down a column.
+- Use horizontal rules only: above the header, below the header, and at the bottom. Avoid vertical rules, shading, and color unless the journal allows them.
+- Below the table, define every abbreviation it uses, even ones already defined in the text. Mark notes with superscript letters (a, b, c) in order of appearance, and name the test or model behind each estimate or *P* value.
+- Give denominators, as in “45 (12.3%)”, or put the group size in the column header.
+- In a randomized trial, Table 1 has no *P* values for baseline differences. For observational comparisons, standardized mean differences are more informative than *P* values.
+- Make the table fit the page width. Split a wide table or move it to the supplement.
+- Keep the table’s footnotes with the table.
+
+# 7 Figures
+
+- Number every figure in citation order, and give every figure a caption.
+- Put the legend below the figure: a title phrase, then sentences that explain panels, symbols, error bars (“Error bars indicate 95% CIs”), and abbreviations.
+- Label axes with units, and use the same fonts across figures.
+- Size each figure for the page. The plot should fill the available width, meaning the text width or the journal’s stated figure width, with no large blank margins or empty space inside the image. All of its text should meet the journal’s stated minimum size, and in any case be about 8 points or larger at the printed size. Set the figure’s width and height to that width and an aspect ratio that fits the content, rather than exporting at a default size and letting the document shrink it. In a Quarto document, set these with the chunk options `fig-width` and `fig-height`. Wide diagrams such as Sankey plots often fail the size rule: the plot ends up tiny in a field of white space. For a ggplot in R, the [ggview](https://github.com/idmn/ggview) package previews the plot at its exact final width and height (`canvas()`) and saves it at that size (`save_ggplot()`), so you can fix the layout before rendering the document. The preview needs the RStudio IDE; in another editor, save the plot with `save_ggplot()` and open the saved file instead. Remove `canvas()` from any plot that the document prints. A printed plot that still carries it goes to the IDE’s viewer pane instead of the document, so the render either stops with an error or leaves the figure out. A plot saved with `save_ggplot()` can keep its `canvas()`, since that is where the saved size comes from. Check each figure on the rendered page. Figure text far smaller than the caption beneath it is almost certainly below 8 points.
+- Use colorblind-safe palettes. Pair color with shape or line type, so that color is never the only way to tell groups apart.
+- Show the data where possible. Points with intervals usually say more than bars of means. When you do use bars, start the axis at zero.
+- Save plots in a vector format (PDF, EPS, or SVG). Save raster images at 300 dpi or more, or 600 to 1200 dpi for line art.
+- Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.
+- Add alt text when the journal supports it.
+
+# 8 Statistics and numbers
+
+## 8.1 Format each number
+
+- Give each estimate with its 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.
+- Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.
+- Report exact *P* values to 2 or 3 decimal places (“*P* = .03”), and “*P* \< .001” below that. AMA style uses a capital italic *P* and no leading zero. Never write “*P* = 0.000” or “NS”.
+- Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.
+- When an interval is wide, say that the estimate **had more uncertainty**, rather than calling it “less precise” or “imprecise”. An interval that crosses the null is compatible with both benefit and harm, so say that too, rather than reporting “no effect”.
+- Summarize roughly symmetric data with the mean (SD), skewed data with the median (IQR), and categorical data with counts and percentages.
+- Report no more decimal places than the data support. Give percentages to one decimal place, or whole numbers when n \< 100, and ratios to two decimal places. Use the same precision for the same quantity everywhere, and give a point estimate and both bounds of its interval the same number of decimal places: “1.26 (95% CI, 0.68 to 1.84)”, not “1.26 (95% CI, 0.675 to 1.84)”.
+- Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.
+- Follow the journal’s conventions for units and thousands separators, with a space between a number and its unit (“5 mg”).
+- Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.
+- Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
+
+## 8.2 Do not sort results by significance
+
+Report the estimate, its interval, and its [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value) if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A *P* value of .04 and a *P* value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A *P* value above .05 does not show that the effect is zero.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting an estimate with a P value above .05)**  
+>
+> The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer with aspirin and 138 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
+>
+> > ❌ Aspirin did not increase the risk of ulcer (*P* = .08).
+> >
+> > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 and 138 cases; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08). The interval runs from a 2% lower risk to a 53% higher risk.
+>
+> The ❌ version reads a *P* value above .05 as proof of no effect, and hides an estimate that a patient would want to know.
+
+Statisticians on both sides of a long debate report *P* values, but disagree about comparing them with a threshold and calling the result “significant”:
+
+- **Stop using it**: the editors of a special issue of *The American Statistician* ask authors to drop “statistically significant” and its variants, such as asterisks in a table, and to report each *P* value as a number ([Wasserstein et al. 2019, 2](#ref-wasserstein2019moving)).
+- **Keep the tests**: a task force of the American Statistical Association concludes that *P* values and significance tests make the conclusions of a study more rigorous when they are properly applied and interpreted. It adds that a threshold can help when someone must act on the finding, if the threshold is chosen from the goals of the study and the consequences of a wrong decision ([Benjamini et al. 2021](#ref-benjamini2021asa)).
+
+Both ask for the uncertainty of each estimate, which this guide requires. This guide follows the editors in not sorting findings by a threshold, and leaves the word itself to you and your journal. If you do use “significant”, choose the threshold before you see the data, and report it. If you chose it afterward, say so.
+
+## 8.3 Give absolute effects beside relative ones
+
+For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both ([Hopewell et al. 2025](#ref-hopewell2025consort), item 26). A ratio hides how common the outcome is: a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.
+
+> **NOTE:**
+>
+> **Example 2 (Reporting the rate of heart attack in each group)**  
+>
+> In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
+>
+> > ❌ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70).
+> >
+> > ✅ We estimated that aspirin lowered the risk of heart attack by 44% (relative risk, 0.56; 95% CI, 0.45 to 0.70), from 439.7 to 254.8 heart attacks per 100,000 men per year.
+>
+> The ✅ version shows that the difference is about 185 heart attacks per 100,000 men per year, or fewer than 2 per 1,000 men per year.
+>
+> The two rates have a ratio of 0.58, not 0.56, so the published relative risk is not the plain ratio of these rates. When your own numbers differ this way, say why, such as an adjustment for age.
+
+When a percentage changes, say whether the change is in percentage points or in percent. A rise from 4% to 6% is a rise of 2 percentage points, and it is also a rise of 50%.
+
+## 8.4 Describe a confidence interval without misreading it
+
+Do not write a sentence that claims more than a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) shows. Greenland et al. ([2016](#ref-greenland2016statistical)) number the common misreadings. Four of them, with their numbers, are:
+
+- **“The true value has a 95% probability of lying in this interval”** (misreading 19). The 95% describes the method: over many valid studies, 95% of the intervals would contain the true value. For a probability statement about the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) itself, report a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval), which needs a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior).
+- **“The data rule out every value outside the interval”** (misreading 20). The interval depends on the assumptions of the model and on the choice of 95%.
+- **“The two intervals overlap, so the difference is not significant”** (misreading 21). Two intervals can overlap even though the interval for the difference excludes zero. Estimate the difference and report its own interval. An interval for the difference that includes zero does not show that the groups are the same either (see the [Do not sort results by significance](#significance) section).
+- **“This interval excludes the null value and that one includes it, so this one is more precise”** (misreading 23). The width of an interval shows how precise the estimate is. Whether the interval includes the null value does not.
+
+> **NOTE:**
+>
+> **Example 3 (Comparing two groups whose intervals overlap)**  
+>
+> The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
+>
+> > ❌ The [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s overlap, so birth weight did not differ by smoking.
+> >
+> > ✅ Mean birth weight was 284 g lower for the mothers who smoked than for the mothers who did not (95% CI, 79 to 489; Welch’s *t* interval).
+>
+> The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.
+
+## 8.5 Report a Bayesian analysis in full
+
+A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analysis needs choices that a [frequentist](https://morrison-lab.github.io/sds/bayesian-inference.html#def-frequentist-paradigm) analysis does not, such as a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), so report them along with the usual details. The main items in the Bayesian Analysis Reporting Guidelines ([Kruschke 2021](#ref-kruschke2021bayesian)) are:
+
+- **Model.** Give the outcome, the predictors, and the [likelihood](https://morrison-lab.github.io/sds/#def-likelihood), and say what each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) means.
+- **Choice of prior.** Give a prior for every parameter, with the reason for it, and a [prior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check).
+- **Computation.** Name the software and its version. For [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc), give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.
+- **Posterior.** Check that the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) can reproduce the data with a [posterior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check). Then summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior) of each parameter of interest with a central value and a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval). Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.
+- **Decisions.** If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the posterior probability of each model or the Bayes factor, which says how many times as probable the data are under one model as under the other.
+- **Sensitivity.** Show how the estimates, and any decisions, change under other reasonable priors.
+- **Code and data.** Share both, with simulated data if you cannot share the real data.
+
+Call the interval a credible interval, not a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). A credible interval gives a probability for the parameter, given the model and the prior, and a confidence interval describes how a method performs over repeated samples.
+
+## 8.6 Give the number beside a word such as “likely”
+
+Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else ([Willems et al. 2020](#ref-willems2020variability)).
+
+- State the number, and keep the word only beside the number. A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC). Readers took them to mean probabilities closer to 50% than the authors intended, and printing a range of numbers beside each word narrowed the gap ([Budescu et al. 2014](#ref-budescu2014interpretation)).
+- Say what the number counts. A forecast of “a 30% chance of rain tomorrow” means rain on 30% of the days with such a forecast. People in four European cities preferred to read it as rain for 30% of the time ([Gigerenzer et al. 2005](#ref-gigerenzer2005rain)).
+- If you are unsure of the number, give a range. Across a set of experiments, a range lowered readers’ trust in a number less than words such as “it could be somewhat higher or lower” did ([van der Bles et al. 2020](#ref-vanderbles2020effects)).
+- If a report needs the same words many times, give each word one fixed range, and print the range each time you use the word. In the IPCC’s scale, “likely” means 66% to 100% ([Mastrandrea et al. 2010](#ref-mastrandrea2010guidance)), so write “likely (66% to 100%)”.
+- Do not write that a hypothesis is “unlikely” because its [p-value](https://morrison-lab.github.io/sds/inference.html#def-p-value) is small. A p-value [is not the probability that the hypothesis is true](https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior).
+
+> **NOTE:**
+>
+> **Example 4 (Replacing “unlikely” with a count)**  
+>
+> The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
+>
+> > ❌ Third-class passengers were unlikely to survive.
+> >
+> > ✅ Of the 706 third-class passengers, 178 (25.2%) survived.
+>
+> In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.
+
+# 9 Supplement
+
+- Prepare the supplement as a separate document, or as a clearly separated part after a page break. Give it its own title page with the paper’s title and authors, and a table of contents.
+- Number its items in the journal’s scheme: “eTable 1”, “eFigure 1”, and “eMethods” in JAMA style, or “Table S1” and “Figure S1” elsewhere. The numbering and caption rules for the main text apply here too.
+- Cite each supplement item from the main text, in order.
+- Put these in the supplement:
+  - extended methods;
+  - full model output;
+  - sensitivity analyses;
+  - additional tables;
+  - code and software versions;
+  - data-processing details; and
+  - pipeline or audit notes, such as data-quality checks, step-by-step exclusions, and reconciliation with earlier reports.
+- Hold the supplement to the same standard as the main text.
+
+# 10 Abbreviations
+
+- Define each abbreviation at its first use in the abstract, again at its first use in the main text, and use it consistently after that.
+- Define abbreviations again in each table footnote and figure legend.
+- Abbreviate only [term](../chapters/defining-terms.llms.md#def-term)s that appear several times, and never in the title.
+- Standard terms such as CI, SD, and IQR need no definition in most journals. Check the journal’s list.
+
+# 11 References
+
+- Use the journal’s reference style. AMA and Vancouver, numbered in order of first citation, are the usual defaults.
+- Generate the reference list from a `.bib` file with a CSL style, rather than formatting it by hand.
+- A citation inside a table or figure is numbered at the point where that table or figure is first cited.
+- Cite primary sources. Check that every reference exists and supports the sentence it is attached to, and check for retractions. See [Citations and evidence](../chapters/citations-evidence.llms.md).
+- Include DOIs when the style allows them.
+- Cite the software and R packages that the analysis relied on.
+
+# 12 Prose
+
+- Follow the rest of this guide: plain words, short sentences, and the [active voice](../chapters/defining-terms.llms.md#def-active-voice).
+- Use the past tense for what was done and found (Methods and Results) and the present tense for established knowledge and for what the findings mean.
+- Match causal language to the design. Write “was associated with” for associations, and use causal verbs only when the design and its stated assumptions justify them.
+- Avoid stock phrases and [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), such as “novel”, “groundbreaking”, “delve”, “crucial”, and “not just X but Y” constructions. See [Avoiding clichés](../chapters/avoid-cliches.llms.md).
+- Keep pipeline, audit, and process notes out of the main text. These belong in the supplement or nowhere:
+  - scripts and file names;
+  - variable names;
+  - merge requests and code versions;
+  - reviewer conversations;
+  - references to earlier drafts; and
+  - to-do notes.
+- Use one [term](../chapters/defining-terms.llms.md#def-term) per concept throughout the paper.
+- Define every group, period, and outcome before you use it.
+
+# 13 Required statements
+
+Most journals require each of these, either in the text or in the submission forms:
+
+- funding sources and the funder’s role;
+- conflict of interest disclosures, usually on the [ICMJE disclosure form](https://www.icmje.org/disclosure-of-interest/);
+- ethics approval and consent;
+- data availability and code availability;
+- trial or protocol registration;
+- use of AI tools in writing or analysis, if the journal’s policy asks; and
+- prior presentation or preprints.
+
+# 14 Rendering and layout in Quarto
+
+- Render from source every time, and never edit the output file by hand.
+- Place page breaks and captions as described in [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization.
+- Put table captions above (`tbl-cap-location: top`) and figure captions below (`fig-cap-location: bottom`).
+- Use double spacing, line numbers, and page numbers if the journal asks for them.
+- Check that every cross-reference resolves.
+
+# 15 Submission checklist
+
+A document that renders without errors is not ready to submit. The first item is a hard gate: no one should call a manuscript ready, or merge a change to it, until someone has looked at every page of the current render. Before calling a manuscript ready:
+
+1.  Export the render to PDF and look at every page, in both the main text and the supplement.
+2.  Every table and figure has a number and a caption, and the text cites each one in order.
+3.  No caption is on a different page from its table or figure, or split across a page break, no table runs off the page, no figure is cropped or blurry, and every figure fills the available width without large blank margins, with its smallest text about 8 points or larger.
+4.  The tables and figures come after the references, and a page break comes before the supplement.
+5.  The output has no broken cross-references (`??`, `@fig-`, `Table ?`), raw Markdown, code output, warnings, or stray “NA” cells.
+6.  The numbers in the abstract match the Results, tables, and figures.
+7.  Every abbreviation is defined at first use in the abstract, the text, and each table and figure.
+8.  Every estimate has a 95% CI, is phrased as an estimate, and shares its decimal places with its CI, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
+9.  The main text has no pipeline or audit notes, file names, or to-do notes.
+10. The reporting-guideline checklist is complete, with page numbers.
+11. Every reference resolves, appears in order, and supports its sentence.
+12. The title page is complete: authors, affiliations, corresponding author, and word counts.
+13. The required statements are present.
+14. The word, table, figure, and reference counts are within the journal’s limits.
+15. The prose has been checked for [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), and the claims and numbers have been fact-checked.
+16. The cover letter is drafted. It states the question, the main finding, why this journal, that the work is not under consideration elsewhere, and any suggested or excluded reviewers.
+
+Back to top
+
+## References
+
+Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA President’s Task Force Statement on Statistical Significance and Replicability.” *The Annals of Applied Statistics* 15 (3): 1084–85. <https://doi.org/10.1214/21-AOAS1501>.
+
+Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. “The Interpretation of IPCC Probabilistic Statements Around the World.” *Nature Climate Change* 4 (6): 508–12. <https://doi.org/10.1038/nclimate2194>.
+
+Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. “‘A 30% Chance of Rain Tomorrow’: How Does the Public Understand Probabilistic Weather Forecasts?” *Risk Analysis* 25 (3): 623–29. <https://doi.org/10.1111/j.1539-6924.2005.00608.x>.
+
+Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
+
+Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al. 2025. “CONSORT 2025 Statement: Updated Guideline for Reporting Randomised Trials.” *PLOS Medicine* 22 (4): e1004587. <https://doi.org/10.1371/journal.pmed.1004587>.
+
+Kruschke, John K. 2021. “Bayesian Analysis Reporting Guidelines.” *Nature Human Behaviour* 5 (10): 1282–91. <https://doi.org/10.1038/s41562-021-01177-7>.
+
+Mastrandrea, Michael D., Christopher B. Field, Thomas F. Stocker, et al. 2010. *Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties*. Intergovernmental Panel on Climate Change. <https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf>.
+
+Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
+
+Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
+
+van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
+
+Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
+
+Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. “Variability in the Interpretation of Probability Phrases Used in Dutch News Articles: A Risk for Miscommunication.” *JCOM: Journal of Science Communication* 19 (2): A03. <https://doi.org/10.22323/2.19020203>.
