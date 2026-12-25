@@ -78,6 +78,10 @@ follow these guidelines:
   so put the slides at one short address that listeners can remember,
   and show that address on the last slide.
 
+# Guidelines for posters {#sec-poster-guidelines}
+
+{{< include slides-posters-figures/posters.qmd >}}
+
 # Presentation and poster resources {#sec-presentation-resources}
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) -
