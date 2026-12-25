@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:33:55 (PST)
+Last modified: 2026-12-24 22:26:42 (PST)
 
 > **NOTE:**
 >
@@ -14,10 +14,13 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Five chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Eight chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
+- [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
+- [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
+- [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
 - [Writing for code review and software](../chapters/software-text.llms.md) covers pull requests, issues, commit messages, READMEs, code comments, and release notes.
 
@@ -75,6 +78,9 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
+  - [Dividing notes into units](../chapters/note-units.llms.md)
+  - [Writing exercises](../chapters/exercises.llms.md)
+  - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)
   - [Writing for code review and software](../chapters/software-text.llms.md)
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
@@ -100,6 +106,7 @@ These shorter guides cover some of the same ground:
 - Novelist Cormac McCarthy’s tips on how to write a great science paper ([Savage and Yeh 2019](#ref-savage2019))
 - Elements of style ([Nature Physics 2007](#ref-natphys2007elements)) - a *Nature Physics* editorial on scientific writing
 - The Pathway to Publishing: A Guide to Quantitative Writing in the Health Sciences ([Luby and Southern 2022](#ref-luby2022pathway))
+- The Science of Scientific Writing ([Gopen and Swan 1990](#ref-gopen1990)) - George Gopen and Judith Swan’s essay on where readers expect to find each kind of information in a sentence. It asks writers to put the verb soon after its subject, familiar information at the start, and the new information to emphasize at the end.
 - [Secret, actionable writing tips](https://x.com/acagamic/status/1680381737816424450) - a thread on X
 
 These longer style guides for technical and public writing are searchable by word and topic:
@@ -139,6 +146,8 @@ Back to top
 Davis, Wayne. 2024. *Implicature*. The Stanford Encyclopedia of Philosophy, edited by Edward N. Zalta and Uri Nodelman. <https://plato.stanford.edu/entries/implicature/>.
 
 Google. n.d. *Google Developer Documentation Style Guide*. Web page. <https://developers.google.com/style>.
+
+Gopen, George D., and Judith A. Swan. 1990. “The Science of Scientific Writing.” *American Scientist* 78 (6): 550–58. <https://www.jstor.org/stable/29774235>.
 
 Grice, H. Paul. 1975. “Logic and Conversation.” In *Syntax and Semantics 3: Speech Acts*, edited by Peter Cole and Jerry L. Morgan. Academic Press.
 
