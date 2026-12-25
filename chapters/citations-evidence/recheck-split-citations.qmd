@@ -1,12 +1,44 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
 A page range beside a sentence covers everything in that sentence. <!-- check-term-links: allow: a page range is a span of pages, not the range of a function -->
 It does not say which part of the sentence is on which page.
-So when you split a cited sentence in two, or turn it into a list,
+So when you split a cited sentence in two,
+or turn it into a list,
 the old page range may be wrong for each new part. <!-- check-term-links: allow: a span of pages, not the range of a function -->
 
-Open the source again, find each part, and give it its own pages.
+Open the source again,
+find each part,
+and give it its own pages.
+If two parts rest on the same page,
+cite it once, after the second part.
 Do not divide the old page range among the parts by guessing. <!-- check-term-links: allow: a span of pages, not the range of a function -->
 
-If the parts are the items of a list in the source, count the source's items too.
+If the parts are the items of a list in the source,
+count the source's items too.
 A bulleted list looks complete,
 so say when it leaves some of them out.
+
+::: {#exm-recheck-split-citations}
+
+# Splitting a sentence about grid search
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares citations, shown as quoted text -->
+
+A draft covered two points in one sentence, <!-- check-term-links: allow: points made in an argument, not points in a space -->
+cited to pages 282--283 of @bergstra2012random.
+The writer splits the sentence:
+
+> ❌ The number of trials in a grid search grows exponentially with the number of hyperparameters (pp. 282--283).
+> Grid search is simple to implement,
+> and it is reliable when there are only one or two hyperparameters (pp. 282--283).
+>
+> ✅ The number of trials in a grid search grows exponentially with the number of hyperparameters (p. 282).
+> Grid search is simple to implement,
+> and it is reliable when there are only one or two hyperparameters (p. 283).
+
+The paper makes the first point on page 282
+and the second on page 283.
+The ❌ version copies the old page range to both sentences, <!-- check-term-links: allow: a span of pages, not the range of a function -->
+so the reader has to search two pages for each point.
+
+:::

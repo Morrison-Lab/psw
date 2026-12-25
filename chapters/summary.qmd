@@ -191,8 +191,6 @@ Follow its link for the reasons and the exceptions.
 - [Keep the unit that the source counted](citations-evidence.qmd#keep-the-sources-unit) <!-- check-title-references: allow: the entry states the rule itself -->
   when you restate a number:
   "half of the papers" is not "half of the p-values".
-- [Find the pages again](citations-evidence.qmd#recheck-split-citations) after you split a cited sentence,
-  and give each new part its own.
 - [Open each DOI](citations-evidence.qmd#verify-each-bibliography-entry),
   and check that the title and the authors match your bibliography entry.
 - [Check each summary](citations-evidence.qmd#check-summaries) against the text that it summarizes.
@@ -218,6 +216,8 @@ Follow its link for the reasons and the exceptions.
   Examples are a chapter from an AI writing assistant and a set of merged notes.
   Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
+- [Find the pages again](citations-evidence.qmd#recheck-split-citations) after you split a cited sentence,
+  and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),
   not on a separate `Source:` line.
 - [Link liberally](citations-evidence.qmd#link-liberally)

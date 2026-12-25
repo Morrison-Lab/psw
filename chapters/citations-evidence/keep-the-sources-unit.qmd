@@ -1,7 +1,9 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
-When you restate a number from a source, keep the noun that the source counted.
+When you restate a number from a source,
+keep its unit:
+the kind of item that the source counted, such as papers, patients, or clinic visits.
 For a percentage, also keep the group that it is a percentage of.
-One paper can report many p-values,
+One paper can report many [p-values](@sds:def-p-value),
 so "half of the papers" and "half of the p-values" are different claims,
 and a source that supports one may contradict the other.
 The unit often changes when a writer shortens the source's sentence.
@@ -10,6 +12,8 @@ If you need the number in another unit,
 look for it in the source, or compute it from the source's data.
 Do not get it by changing the noun.
 
+The rule to [check each summary](#check-summaries) asks for the same care with the numbers in your own text.
+
 ::: {#exm-keep-the-sources-unit}
 
 # Restating a result about papers
@@ -17,13 +21,14 @@ Do not get it by changing the noun.
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 
-@nuijten2016prevalence recalculated the p-values in papers from eight psychology journals.
+@nuijten2016prevalence used a program to recalculate the [p-values](@sds:def-p-value) in papers from eight psychology journals.
 
-> ❌ About half of the p-values did not match the test statistic and degrees of freedom printed beside them.
+> ❌ About half of the p-values did not match the [test statistic](@sds:def-test-statistic) and degrees of freedom printed beside them.
 >
-> ✅ About half of the papers had at least one p-value that did not match the test statistic and degrees of freedom printed beside it.
+> ✅ In about half of the papers where the program found test results, <!-- check-term-links: allow: the results of a statistical test, not a proved result -->
+> at least one p-value did not match the test statistic and degrees of freedom printed beside it.
 
-The study found a mismatch in 49.6% of the papers that had tests to check,
+The study found a mismatch in 49.6% of those papers,
 but in only 9.7% of the p-values.
 The ❌ version puts the first percentage on the second noun,
 so it overstates the share of p-values about fivefold.
