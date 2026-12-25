@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:10:16 (PST)
+Last modified: 2026-12-24 22:27:51 (PST)
 
 > **NOTE:**
 >
@@ -14,10 +14,12 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Six chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Eight chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
+- [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
+- [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
 - [Writing for code review and software](../chapters/software-text.llms.md) covers pull requests, issues, commit messages, READMEs, code comments, and release notes.
@@ -76,6 +78,8 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
+  - [Dividing notes into units](../chapters/note-units.llms.md)
+  - [Writing exercises](../chapters/exercises.llms.md)
   - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)
   - [Writing for code review and software](../chapters/software-text.llms.md)

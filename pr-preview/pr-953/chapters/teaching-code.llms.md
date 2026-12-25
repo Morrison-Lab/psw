@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:10:16 (PST)
+Last modified: 2026-12-24 22:27:51 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Many lecture notes, slides, and labs show code that students read, run, and change. This chapter gives the rules for that code and for the labs that use it. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives the other rules for teaching materials.
+Many lecture notes, slides, and labs show code that students read, run, and change. This chapter gives the rules for that code and for the labs that use it. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions, in labs as in the notes. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), and remarks. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives the other rules for teaching materials.
 
 # 1 Writing labs
 
@@ -104,7 +104,7 @@ This rule applies to all R code in teaching materials, in every course and every
 
 This rule applies to code that appears in more than one place in teaching materials.
 
-- When the same code appears in several pages, or in a page and a script, keep one source file and include it where it is shown. A copy in each place drifts when one copy is fixed and the others are not (see [Reuse one written version of each result](../chapters/teaching.llms.md#reuse-one-written-version-of-each-result)).
+- When the same code appears in several pages, or in a page and a script, keep one source file and include it where it is shown. A copy in each place drifts when one copy is fixed and the others are not (see [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result)).
 - Code that the page runs should be [an executed chunk](../chapters/teaching.llms.md#use-real-data-and-compute-every-number). For code that is displayed but not executed on the page, such as a standalone script or a configuration file, Quarto’s [include-code-files](https://github.com/quarto-ext/include-code-files) extension fills a code block from a file. Add `filters: [include-code-files]` to the front matter, then write a code block with an `include` attribute, such as ```` ```{.python include="script.py"} ````.
 - The extension also takes `start-line` and `end-line`, to show part of a file. Prefer a range that names the lines you want over a copy of those lines.
 - The extension is a new dependency of the site: install it with `quarto add quarto-ext/include-code-files`, and commit the `_extensions` directory it creates.

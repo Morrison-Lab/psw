@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:10:16 (PST)
+Last modified: 2026-12-24 22:27:51 (PST)
 
 > **NOTE:**
 >
@@ -86,7 +86,7 @@ Describe what a [function](https://morrison-lab.github.io/mcs/chapters/functions
 
 No check enforces this rule, because “gives” and “gets” are fine where no function is meant, as in “continuity gives us the intermediate value theorem” above, and a pattern cannot tell which kind of sentence it is reading.
 
-Be as specific as feasible. When the text has a specific object, name it, and do not let a generic placeholder stand in for it, such as “some set”, “a set A” or “the object”. A placeholder makes the reader ask which set is meant, and the writer has already answered that question. Keep a placeholder only where the statement is abstract on purpose, such as a general definition that holds for any set. The same aim, stated from the other side: state a result at the generality it holds, no narrower than its argument needs. A fact that a proof proves only for one case, when the argument works for all cases, is a lemma left unextracted ([Extract a lemma wherever feasible](../chapters/teaching.llms.md)).
+Be as specific as feasible. When the text has a specific object, name it, and do not let a generic placeholder stand in for it, such as “some set”, “a set A” or “the object”. A placeholder makes the reader ask which set is meant, and the writer has already answered that question. Keep a placeholder only where the statement is abstract on purpose, such as a general definition that holds for any set. The same aim, stated from the other side: state a result at the generality it holds, no narrower than its argument needs. A fact that a proof proves only for one case, when the argument works for all cases, is a lemma left unextracted ([Extract a lemma wherever feasible](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units)).
 
 > ❌ The mode is an element of the set A at which the density is largest.
 >

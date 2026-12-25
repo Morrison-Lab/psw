@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:10:16 (PST)
+Last modified: 2026-12-24 22:27:51 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too. The [Writing for teaching](../chapters/teaching.llms.md) chapter covers the notes and exercises that prepare students for the exam.
+An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too. The [Writing for teaching](../chapters/teaching.llms.md) chapter covers the notes that prepare students for the exam. The [Writing exercises](../chapters/exercises.llms.md) chapter covers the exercises that students practice on.
 
 # 1 State each learning objective as a task
 
@@ -83,7 +83,7 @@ Read the table in both directions.
 
 # 4 Ask for one task per question
 
-The [Pair each exercise with its solution](../chapters/teaching.llms.md#pair-each-exercise-with-its-solution) section splits a multipart exercise into separate exercises. An exam question may keep its parts, but give each part one task. A part that asks a student to “fit the model, interpret it, and check its assumptions” earns one score for three skills, so the score does not show which skill the student lacks. Split it into three parts, each with its own points.
+The [Pair each exercise with its solution](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) section splits a multipart exercise into separate exercises. An exam question may keep its parts, but give each part one task. A part that asks a student to “fit the model, interpret it, and check its assumptions” earns one score for three skills, so the score does not show which skill the student lacks. Split it into three parts, each with its own points.
 
 - **State the points beside each part**, so students can divide their time.
 - **Avoid chains of dependent parts.** When part (b) needs the number from part (a), supply a different number to use in part (b), such as “Suppose instead that the [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) is 2.5”. Then one early mistake does not cost the student both parts, and part (b) does not give away the answer to part (a).

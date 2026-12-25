@@ -272,10 +272,11 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 18:10:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:27:51 (PST)</p>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
 <p>This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.</p>
 <p>The target journal’s <em>Instructions for Authors</em> override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the <a href="https://www.icmje.org/recommendations/">ICMJE Recommendations</a> and the <em>AMA Manual of Style</em>, which most clinical and health-services journals use.</p>
 </section>
@@ -370,7 +371,7 @@
 <ul>
 <li>the estimand;</li>
 <li>the model, its assumptions, and how they were checked;</li>
-<li>handling of missing data;</li>
+<li><a href="#/missing-data">how you handled missing data</a>;</li>
 <li>clustering or other correlation;</li>
 <li>multiple comparisons;</li>
 <li>sensitivity analyses; and</li>
@@ -389,8 +390,38 @@
 <li>Report the numbers and save interpretation for the Discussion.</li>
 <li>Give the key estimates in the text and point to the table for the rest. Do not restate every cell.</li>
 <li>Cite every table and figure in the text, in numerical order, at its first relevant mention.</li>
+<li>Report the <a href="#/missing-data">missing data</a>, and whether they change the answer.</li>
 </ul>
-<h3 data-number="4.4" id="discussion"><span class="header-section-number">4.4</span> Discussion</h3>
+<h3 data-number="4.4" id="missing-data"><span class="header-section-number">4.4</span> Missing data</h3>
+</section>
+<section class="slide level2">
+
+<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
+<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
+<ul>
+<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
+<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
+</ul>
+<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
+<ul>
+<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
+<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
+<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
+<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.</li>
+</ul>
+<div id="exm-missing-data" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
+<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.</p>
+</blockquote>
+<p>A reader of the ❌ version may assume that every day counted.</p>
+</div>
+<h3 data-number="4.5" id="discussion"><span class="header-section-number">4.5</span> Discussion</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -409,7 +440,7 @@
 </ul></li>
 <li>implications for practice, policy, or research.</li>
 </ol>
-<h3 data-number="4.5" id="conclusions"><span class="header-section-number">4.5</span> Conclusions</h3>
+<h3 data-number="4.6" id="conclusions"><span class="header-section-number">4.6</span> Conclusions</h3>
 </section>
 <section class="slide level2">
 
@@ -556,13 +587,13 @@ Table&nbsp;1: Common reporting guidelines by study design
 
 <p>Report the estimate, its interval, and its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A <em>P</em> value of .04 and a <em>P</em> value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A <em>P</em> value above .05 does not show that the effect is zero.</p>
 <div id="exm-significance" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 2 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
-<p>The <a href="https://phs.bwh.harvard.edu/phs1.htm">Physicians’ Health Study</a> randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of ulcer of 1.22, with a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from 0.98 to 1.53 and a <em>P</em> value of .08, from 169 cases of ulcer with aspirin and 138 with placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
+<p>The <a href="https://phs.bwh.harvard.edu/phs1.htm">Physicians’ Health Study</a> randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of ulcer of 1.22, with a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from 0.98 to 1.53 and a <em>P</em> value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
 <blockquote>
 <p>❌ Aspirin did not increase the risk of ulcer (<em>P</em> = .08).</p>
-<p>✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 and 138 cases; relative risk, 1.22; 95% CI, 0.98 to 1.53; <em>P</em> = .08). The interval runs from a 2% lower risk to a 53% higher risk.</p>
+<p>✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; <em>P</em> = .08). The interval runs from a 2% lower risk to a 53% higher risk.</p>
 </blockquote>
 <p>The ❌ version reads a <em>P</em> value above .05 as proof of no effect, and hides an estimate that a patient would want to know.</p>
 </div>
@@ -578,7 +609,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 
 <p>For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both <span class="citation" data-cites="hopewell2025consort">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Hopewell et al.</span> 2025</a>, item 26)</span>. A ratio hides how common the outcome is: a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.</p>
 <div id="exm-absolute-and-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
@@ -1112,14 +1143,26 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 <div id="ref-benjamini2021asa" class="csl-entry" role="listitem">
 Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. <span>“The <span>ASA</span> <span class="nocase">President’s</span> <span>Task</span> <span>Force</span> Statement on Statistical Significance and Replicability.”</span> <em>The Annals of Applied Statistics</em> 15 (3): 1084–85. <a href="https://doi.org/10.1214/21-AOAS1501">https://doi.org/10.1214/21-AOAS1501</a>.
 </div>
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
+<div id="ref-rezvan2015rise" class="csl-entry" role="listitem">
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. <span>“The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.”</span> <em>BMC Medical Research Methodology</em> 15: 30. <a href="https://doi.org/10.1186/s12874-015-0022-1">https://doi.org/10.1186/s12874-015-0022-1</a>.
+</div>
 <div id="ref-hopewell2025consort" class="csl-entry" role="listitem">
 <span class="nocase">Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al.</span> 2025. <span>“<span>CONSORT</span> 2025 Statement: Updated Guideline for Reporting Randomised Trials.”</span> <em>PLOS Medicine</em> 22 (4): e1004587. <a href="https://doi.org/10.1371/journal.pmed.1004587">https://doi.org/10.1371/journal.pmed.1004587</a>.
+</div>
+<div id="ref-lee2021framework" class="csl-entry" role="listitem">
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. <span>“Framework for the Treatment and Reporting of Missing Data in Observational Studies: The <span class="nocase">Treatment And Reporting of Missing data in Observational Studies</span> Framework.”</span> <em>Journal of Clinical Epidemiology</em> 134: 79–88. <a href="https://doi.org/10.1016/j.jclinepi.2021.01.008">https://doi.org/10.1016/j.jclinepi.2021.01.008</a>.
 </div>
 <div id="ref-simera2010catalogue" class="csl-entry" role="listitem">
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. <span>“A Catalogue of Reporting Guidelines for Health Research.”</span> <em>European Journal of Clinical Investigation</em> 40 (1): 35–53. <a href="https://doi.org/10.1111/j.1365-2362.2009.02234.x">https://doi.org/10.1111/j.1365-2362.2009.02234.x</a>.
 </div>
 <div id="ref-steering1989final" class="csl-entry" role="listitem">
 Steering Committee of the Physicians’ Health Study Research Group. 1989. <span>“Final Report on the Aspirin Component of the Ongoing <span>Physicians’ Health Study</span>.”</span> <em>New England Journal of Medicine</em> 321 (3): 129–35. <a href="https://doi.org/10.1056/NEJM198907203210301">https://doi.org/10.1056/NEJM198907203210301</a>.
+</div>
+<div id="ref-sterne2009multiple" class="csl-entry" role="listitem">
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ</em> 338: b2393. <a href="https://doi.org/10.1136/bmj.b2393">https://doi.org/10.1136/bmj.b2393</a>.
 </div>
 <div id="ref-wasserstein2019moving" class="csl-entry" role="listitem">
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. <span>“Moving to a World Beyond <span>‘p &lt; 0.05’</span>.”</span> <em>The American Statistician</em> 73 (sup1): 1–19. <a href="https://doi.org/10.1080/00031305.2019.1583913">https://doi.org/10.1080/00031305.2019.1583913</a>.
