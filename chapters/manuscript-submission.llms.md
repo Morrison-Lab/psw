@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:16:40 (PST)
+Last modified: 2026-12-25 00:28:00 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -60,6 +60,7 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - Most limits fall between 250 and 350 words.
 - The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
 - The Conclusions follow from the results and match the design. Use causal language only when the identification strategy supports it, and name that strategy.
+- If a [limitation](#limitations) could change the main finding, state it in the abstract.
 - [Check the abstract](../chapters/citations-evidence.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
@@ -136,12 +137,56 @@ Give enough detail that another analyst could reproduce the analysis:
 
 ## 4.3 Results
 
+### 4.3.1 Put the results in order
+
 - Open with the analytic sample and its characteristics (Table 1).
 - Report the primary outcome, then secondary outcomes, then sensitivity analyses, in the same order that the Methods introduced them.
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
 - Report the [missing data](#missing-data), and whether they change the answer.
+
+### 4.3.2 Report a regression model for its purpose
+
+Say what the model is for, because the purpose decides which numbers belong in the paper ([Carlin and Moreno-Betancur 2025](#ref-carlin2025uses)):
+
+- **To describe:** report the difference between groups, with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), and justify each variable that you adjusted for.
+- **To predict:** report how well the model predicts new data. Give the whole model too, with the [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) and all the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter), so that other people can use it.
+- **To estimate a causal effect:** report the estimate with its confidence interval, name the variables that you chose to handle [confounding](https://morrison-lab.github.io/rme/chapters/causal-inference.html#def-confounding-obs), and state the assumptions behind that choice.
+
+When the model compares groups on one variable of interest, give the reader these details with the estimate:
+
+- the outcome, with its units;
+- the two values being compared, such as smokers and nonsmokers, or the size of the increase, such as 10 pounds;
+- the other variables in the model, and how each was coded;
+- the reference group of each [categorical variable](https://morrison-lab.github.io/sds/data.html#def-categorical-var) that the table shows;
+- the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) that the model used.
+
+A review of 95 health papers published in *PLOS ONE* in 2019 that used [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) found that 58% reported a measure of uncertainty, such as an interval or a standard error ([Jones et al. 2025](#ref-jones2025regression)).
+
+Do not interpret the coefficients of the other variables as findings. You chose those variables for the comparison of interest, not for comparisons of their own. Westreich and Greenland ([2013](#ref-westreich2013table2)) call this mistake the “Table 2 [fallacy](../chapters/citations-evidence.llms.md#def-fallacy)”, after the table where such coefficients usually appear. Two causes are common:
+
+- **The coefficient answers a different question:** it compares people who have the same values of every other variable in the model, so it leaves out any part of an effect that passes through those variables.
+- **A confounder may be missing:** the variables that handle confounding for one comparison may not handle it for another.
+
+Reporting advice differs on whether to show those coefficients at all. Westreich and Greenland ([2013](#ref-westreich2013table2)) suggest a main table that has only the estimates for the variable of interest, with a footnote that lists the other variables. The [SAMPL guidelines](https://www.equator-network.org/reporting-guidelines/sampl/) ask for the coefficient of every variable. Do both:
+
+- keep the main table to the variable of interest;
+- put the full model in the [supplement](#supplement), and say there that the other coefficients are not estimates of effects.
+
+If a second variable matters to your question, choose the adjustment variables for it separately. If the model has an [interaction](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-interaction), report the comparison at stated values of the other variable.
+
+> **NOTE:**
+>
+> **Example 2 (Reporting a model of birth weight)**  
+>
+> Suppose a study describes the difference in birth weight between mothers who smoked during pregnancy and mothers who did not. It fits a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) to the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+>
+> > ❌ Smoking lowered birth weight by 402 g, and each extra pound of the mother’s weight raised it by 4 g.
+> >
+> > ✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because our question compares mothers who are alike in them. This difference describes the two groups, and we do not claim that smoking caused it. *Table note:* Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects.
+>
+> The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.
 
 ## 4.4 Missing data
 
@@ -161,7 +206,7 @@ In the Results, give:
 
 > **NOTE:**
 >
-> **Example 2 (Reporting missing ozone readings)**  
+> **Example 3 (Reporting missing ozone readings)**  
 >
 > R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
 >
@@ -173,22 +218,89 @@ In the Results, give:
 
 ## 4.5 Discussion
 
+### 4.5.1 Order of the Discussion
+
 A standard Discussion runs through:
 
 1.  the principal findings, in one paragraph, without repeating the numbers;
 2.  comparison with prior work, with citations;
 3.  interpretation and possible mechanisms, labeled as interpretation;
-4.  limitations, each with its likely direction and what was done about it, covering whichever of these apply:
+4.  [limitations](#limitations), each with its likely direction and size and what was done about it, covering whichever of these apply:
     - confounding;
     - selection;
     - measurement;
     - generalizability; and
-    - power; and
+    - power, when the interval includes effects that would matter in practice; and
 5.  implications for practice, policy, or research.
+
+### 4.5.2 Limitations
+
+A limitation is useful to a reader when it says how the finding could be wrong. A list of possible problems does not tell the reader how. For each limitation, give:
+
+- **The problem in this study**: Say what happened here, not what can happen in studies of this kind.
+- **The finding that it affects**: Name the estimate or the claim.
+- **The likely direction and size of the error**: The STROBE guidelines for observational studies ask for [both the direction and the magnitude of any potential bias](https://med.uth.edu/internalmedicine/strobe-guidelines/) (item 19). If you do not know the direction, say so.
+- **What you did about it**: Report the check, or say that you could not check.
+
+Then change the paper’s Conclusions to fit. Stating a limitation and then concluding as if it did not exist helps nobody. In a review of 300 biomedical articles published in 2007 ([ter Riet et al. 2013](#ref-terriet2013limitations)), 219 stated at least one limitation, and 183 of those (84%) did not make their conclusions more cautious. The other 81 did not mention any limitation.
+
+Put the most serious limitation first. If it could change the main finding, put it in the abstract too. Leave out a limitation that every study shares, such as sampling error, which the interval already shows.
+
+> **NOTE:**
+>
+> **Example 4 (Reporting a limitation of self-reported heights)**  
+>
+> Suppose a paper estimates the mean height of male statistics students at the University of Adelaide from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS. The students answered a questionnaire. The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
+>
+> > ❌ This study has several limitations. The data were self-reported, the sample was small, and some values were missing.
+> >
+> > ✅ The students reported their own heights, and we did not measure them. A national survey in 2017–18 did both. In it, Australians aged 18 to 24 overstated their height by 1.0% on average, and men of all ages overstated theirs by a median of 1.3% ([Australian Bureau of Statistics 2018](#ref-abs2018selfreported)). If our students did the same, our mean of 178.8 cm is about 2 cm too high, which is more than the distance from the mean to either end of its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). Another 12 men gave no height. Their writing hands spanned 18.4 cm on average, against 19.9 cm for the men who gave a height, and taller men tended to have wider hands. So the 12 were probably shorter than the rest, and leaving them out also makes our mean too high. Estimating their heights from their hands lowers the mean by only 0.3 cm.
+> >
+> > *In the Conclusions:* The mean height that the men reported was 178.8 cm, and their mean measured height is probably about 2 cm lower.
+>
+> The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, uses the data that the authors have on the men who gave no height, and changes the Conclusions to match.
 
 ## 4.6 Conclusions
 
 Write two to four sentences that the data support, with no new results.
+
+## 4.7 State a causal aim as causal
+
+An association between an exposure and an outcome says that the outcome differs between exposed and unexposed people. A [causal effect](https://morrison-lab.github.io/rme/chapters/causal-inference.html#def-ate) says how the outcome would change if the same people were exposed or not. If the study asks about a causal effect, say so, even when the study did not randomize anyone:
+
+- **Title and Introduction.** Name the causal effect that the study aims to estimate.
+- **Methods.** Say which association estimates that effect. Then say how the analysis handles [confounding](https://morrison-lab.github.io/rme/chapters/causal-inference.html#def-confounding-obs), and state its other assumptions.
+- **Results.** Report the association as an estimate. When the study did not randomize, use a causal verb only in a sentence that names the assumptions, as the [Statistics and numbers](#statistics-and-numbers) section shows.
+- **Discussion.** Argue for and against reading the association as the causal effect.
+
+Hernán ([2018](#ref-hernan2018cword)) recommends causal words in the same sections, except that the Results should never say “causal effect”.
+
+If the question is only descriptive or predictive, say that instead, and do not end with advice to change the exposure. Such advice assumes that the exposure causes the outcome.
+
+> **NOTE:**
+>
+> **Example 5 (Stating a causal aim)**  
+>
+> The [`nlschools` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/nlschools.html) in the R package MASS record the language test scores of 2287 Dutch pupils, aged about 11, and whether each pupil’s class also held pupils from the grade below. Both reports below use the same regression model.
+>
+> > ❌ We studied the association between multi-grade classes and language scores. Multi-grade classes were associated with lower scores, so schools should teach each grade separately.
+> >
+> > ✅ We aimed to estimate the effect of a multi-grade class on a pupil’s language score. We compared pupils with the same verbal IQ and family socioeconomic status, and allowed for differences between classes. We assumed that the class type affects neither of those two measures, that the class type and the score share no other cause, and that the regression model is correct. We estimated that the mean score was 2.0 points lower in multi-grade classes (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 0.8 to 3.2). The comparison removes the part of the difference that comes from verbal IQ and family status. However, small schools may combine grades more often, and the data do not record school size. If small schools differ in other ways that affect scores, the estimate is biased, and we cannot say in which direction.
+>
+> The ❌ report gives causal advice, but it never states a causal aim or an assumption that a reader could question.
+
+Published advice about these words disagrees:
+
+- **Keep causal words for experiments.** In 2017, a manuscript editor at the JAMA Network [told authors](https://amastyleinsider.com/2017/09/19/use-cause-effect-language-jama-network-journals/) to replace all cause-and-effect wording in observational studies, for example with “association”. In 2026, the reporting requirements that JAMA sent to one group of authors still kept causal language for randomized trials ([Gelman 2026](#ref-gelman2026jama)).
+- **Judge the design and its assumptions.** A JAMA editor’s note from 2026 says that a difference-in-differences study can support a causal conclusion when its main assumption holds ([Dahabreh and Lewis 2026](#ref-dahabreh2026causal)).
+- **State the causal aim.** Hernán ([2018](#ref-hernan2018cword)) argues that avoiding the word “causal” makes the question of a study ambiguous.
+
+The cautious words do not remove the causal message. Haber et al. ([2022](#ref-haber2022causal)) rated how strongly the wording of 1170 articles implied causation. None of the articles reported a randomized trial.
+
+- More than half of the raters (26 of 47) judged that “associate” itself carries some causal meaning.
+- Of the 400 articles that recommended an action, 44.5% worded the recommendation with a stronger causal claim than the sentence that linked the exposure to the outcome.
+
+This guide sides with stating the aim, because a reader can question an assumption only after the paper states it. The journal’s instructions still come first, and they can change, so read the current ones. If the journal reserves “effect” for trials, ask the question in other words, such as “Do pupils learn less language in a multi-grade class than they would in a single-grade class?”, and still state the assumptions.
 
 # 5 Reporting guidelines
 
@@ -283,7 +395,7 @@ Report the estimate, its interval, and its [*P* value](https://morrison-lab.gith
 
 > **NOTE:**
 >
-> **Example 3 (Reporting an estimate with a P value above .05)**  
+> **Example 6 (Reporting an estimate with a P value above .05)**  
 >
 > The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -306,7 +418,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 > **NOTE:**
 >
-> **Example 4 (Reporting the rate of heart attack in each group)**  
+> **Example 7 (Reporting the rate of heart attack in each group)**  
 >
 > In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -331,7 +443,7 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 
 > **NOTE:**
 >
-> **Example 5 (Comparing two groups whose intervals overlap)**  
+> **Example 8 (Comparing two groups whose intervals overlap)**  
 >
 > The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
 >
@@ -367,7 +479,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 
 > **NOTE:**
 >
-> **Example 6 (Replacing “unlikely” with a count)**  
+> **Example 9 (Replacing “unlikely” with a count)**  
 >
 > The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
 >
@@ -428,7 +540,7 @@ The authors of a package may ask you to cite a paper or a book about it. That re
 
 > **NOTE:**
 >
-> **Example 7 (Citing the software behind an estimate)**  
+> **Example 10 (Citing the software behind an estimate)**  
 >
 > > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) the model in R.
 > >
@@ -455,7 +567,7 @@ A copy of a dataset often comes with a package or a website. Name the copy that 
 
 > **NOTE:**
 >
-> **Example 8 (Citing data that come with a package)**  
+> **Example 11 (Citing data that come with a package)**  
 >
 > > ❌ We used the `penguins` data in R.
 > >
@@ -467,7 +579,7 @@ A copy of a dataset often comes with a package or a website. Name the copy that 
 
 - Follow the rest of this guide: plain words, short sentences, and the [active voice](../chapters/defining-terms.llms.md#def-active-voice).
 - Use the past tense for what was done and found (Methods and Results) and the present tense for established knowledge and for what the findings mean.
-- Match causal language to the design. Write “was associated with” for associations, and use causal verbs only when the design and its stated assumptions justify them.
+- Match causal language to the design. Write “was associated with” for associations, and use causal verbs only when the design and its stated assumptions justify them (see the [State a causal aim as causal](#causal-claims) section).
 - Avoid stock phrases and [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), such as “novel”, “groundbreaking”, “delve”, “crucial”, and “not just X but Y” constructions. See [Avoiding clichés](../chapters/avoid-cliches.llms.md).
 - Keep pipeline, audit, and process notes out of the main text. These belong in the supplement or nowhere:
   - scripts and file names;
@@ -526,13 +638,19 @@ Back to top
 
 ## References
 
+Australian Bureau of Statistics. 2018. *Self-Reported Height and Weight*. <https://www.abs.gov.au/articles/self-reported-height-and-weight>.
+
 Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA President’s Task Force Statement on Statistical Significance and Replicability.” *The Annals of Applied Statistics* 15 (3): 1084–85. <https://doi.org/10.1214/21-AOAS1501>.
 
 Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. “The Interpretation of IPCC Probabilistic Statements Around the World.” *Nature Climate Change* 4 (6): 508–12. <https://doi.org/10.1038/nclimate2194>.
 
 Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. “Framing the Numerical Findings of Cochrane Plain Language Summaries: Two Randomized Controlled Trials.” *BMC Medical Research Methodology* 20: 101. <https://doi.org/10.1186/s12874-020-00990-4>.
 
+Carlin, John B., and Margarita Moreno-Betancur. 2025. “On the Uses and Abuses of Regression Models: A Call for Reform of Statistical Practice and Teaching.” *Statistics in Medicine* 44 (13-14): e10244. <https://doi.org/10.1002/sim.10244>.
+
 Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Dahabreh, Issa J., and Roger J. Lewis. 2026. “Causal Language for Studies Using Difference-in-Differences Analyses.” *JAMA* 336 (6): 462–63. <https://doi.org/10.1001/jama.2026.12553>.
 
 Data Citation Synthesis Group. 2014. *Joint Declaration of Data Citation Principles*. Edited by M. Martone. FORCE11. <https://doi.org/10.25490/a97f-egyk>.
 
@@ -540,17 +658,25 @@ Du, Caifan, Johanna Cohoon, Patrice Lopez, and James Howison. 2022. “Understan
 
 Gainey, Karen, Jenna Smith, Kirsten McCaffery, Sharon Clifford, and Danielle Muscat. 2024. “Are Plain Language Summaries Published in Health Journals Written According to Instructions and Health Literacy Principles? A Systematic Environmental Scan.” *BMJ Open* 14 (11): e086464. <https://doi.org/10.1136/bmjopen-2024-086464>.
 
+Gelman, Andrew. 2026. *JAMA Rules of Engagement*. Statistical Modeling, Causal Inference, and Social Science (blog). <https://statmodeling.stat.columbia.edu/2026/10/12/jama-rules-of-engagement/>.
+
 Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. “‘A 30% Chance of Rain Tomorrow’: How Does the Public Understand Probabilistic Weather Forecasts?” *Risk Analysis* 25 (3): 623–29. <https://doi.org/10.1111/j.1539-6924.2005.00608.x>.
 
 Gorman, Kristen B., Tony D. Williams, and William R. Fraser. 2014. “Ecological Sexual Dimorphism and Environmental Variability Within a Community of Antarctic Penguins (Genus Pygoscelis).” *PLoS ONE* 9 (3): e90081. <https://doi.org/10.1371/journal.pone.0090081>.
 
 Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
 
+Haber, Noah A., Sarah E. Wieten, Julia M. Rohrer, et al. 2022. “Causal and Associational Language in Observational Health Research: A Systematic Evaluation.” *American Journal of Epidemiology* 191 (12): 2084–97. <https://doi.org/10.1093/aje/kwac137>.
+
 Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.” *BMC Medical Research Methodology* 15: 30. <https://doi.org/10.1186/s12874-015-0022-1>.
+
+Hernán, Miguel A. 2018. “The C-Word: Scientific Euphemisms Do Not Improve Causal Inference from Observational Data.” *American Journal of Public Health* 108 (5): 616–19. <https://doi.org/10.2105/AJPH.2018.304337>.
 
 Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al. 2025. “CONSORT 2025 Statement: Updated Guideline for Reporting Randomised Trials.” *PLOS Medicine* 22 (4): e1004587. <https://doi.org/10.1371/journal.pmed.1004587>.
 
 Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. *palmerpenguins: Palmer Archipelago (Antarctica) Penguin Data*. <https://doi.org/10.5281/zenodo.3960218>.
+
+Jones, Lee, Adrian Barnett, and Dimitrios Vagenas. 2025. “Linear Regression Reporting Practices for Health Researchers, a Cross-Sectional Meta-Research Study.” *PLOS ONE* 20 (3): e0305150. <https://doi.org/10.1371/journal.pone.0305150>.
 
 Kruschke, John K. 2021. “Bayesian Analysis Reporting Guidelines.” *Nature Human Behaviour* 5 (10): 1282–91. <https://doi.org/10.1038/s41562-021-01177-7>.
 
@@ -580,9 +706,13 @@ Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple I
 
 Stoll, Marlene, Martin Kerwer, Klaus Lieb, and Anita Chasiotis. 2022. “Plain Language Summaries: A Systematic Review of Theory, Guidelines and Empirical Research.” *PLOS ONE* 17 (6): e0268789. <https://doi.org/10.1371/journal.pone.0268789>.
 
+ter Riet, Gerben, Paula Chesley, Alan G. Gross, et al. 2013. “All That Glitters Isn’t Gold: A Survey on Acknowledgment of Limitations in Biomedical Studies.” *PLoS ONE* 8 (11): e73623. <https://doi.org/10.1371/journal.pone.0073623>.
+
 van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
 
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
+
+Westreich, Daniel, and Sander Greenland. 2013. “The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients.” *American Journal of Epidemiology* 177 (4): 292–98. <https://doi.org/10.1093/aje/kws412>.
 
 Wikipedia contributors. 2026. *Plain Language — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Plain-language>.
 
