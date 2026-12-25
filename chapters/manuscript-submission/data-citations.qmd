@@ -1,0 +1,32 @@
+When a claim rests on a dataset, cite the dataset beside the claim [@force112014data].
+Give:
+
+- who made it;
+- its title;
+- its year, and its version if it has one;
+- the repository that holds it; and
+- its [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier) or another permanent identifier.
+
+If you collected the data yourself,
+deposit them in a repository that assigns a DOI, when the participants' consent and the law allow it,
+and cite the deposit in the same way.
+
+A copy of a dataset often comes with a package or a website.
+Name the copy that you used, and also cite the work that first published the data.
+
+::: {#exm-data-citation}
+
+# Citing data that come with a package
+
+<!-- no-figure: the example compares the wording of two sentences from a Methods section -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+> ❌ We used the `nlschools` data in the R package MASS.
+>
+> ✅ We used the `nlschools` data in the R package MASS, version 7.3-60.0.1 [@venables2002mass].
+> The data are from @snijders1999multilevel.
+
+The help page of [`nlschools`](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/nlschools.html) names the book that the data come from.
+A reader needs that book to learn how the pupils were chosen.
+
+:::

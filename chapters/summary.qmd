@@ -230,6 +230,12 @@ Follow its link for the reasons and the exceptions.
 - [Link the words that name a theorem, method, or dataset](citations-evidence.qmd#link-the-words)
   to its source's page, not a trailing citation.
   A name that a definition defines takes a citation instead.
+- [Cite the software](manuscript-submission.qmd#cite-software) behind each number, table, and figure, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and give its version in the Methods.
+  Cite the software itself as well as the paper or book that its authors ask for.
+  [Cite each dataset](manuscript-submission.qmd#cite-datasets) beside the claim that rests on it, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  with a permanent identifier.
+  If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](citations-evidence.qmd#link-the-part),
   through its heading id, not the top of the page.
 - [List related courses at your institution](citations-evidence.qmd#list-related-courses-at-your-institution)

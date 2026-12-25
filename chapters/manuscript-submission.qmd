@@ -386,6 +386,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 # References
 
+## Reference list
+
 - Use the journal's reference style.
   AMA and Vancouver, numbered in order of first citation,
   are the usual defaults.
@@ -398,7 +400,14 @@ Check the EQUATOR Network website for the current version of a guideline before 
   attached to, and check for retractions.
   See [Citations and evidence](citations-evidence.qmd).
 - Include DOIs when the style allows them.
-- Cite the software and R packages that the analysis relied on.
+
+## Software {#cite-software}
+
+{{< include manuscript-submission/software-citations.qmd >}}
+
+## Datasets {#cite-datasets}
+
+{{< include manuscript-submission/data-citations.qmd >}}
 
 # Prose
 

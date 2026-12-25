@@ -1,0 +1,44 @@
+Another version of the same software can give a different answer.
+For example, R 3.6.0 [changed how `sample()` draws at random](https://developer.r-project.org/blosxom.cgi/R-3-6-branch/NEWS/2019/04/19),
+so the same code and seed can pick different records in an older version.
+Yet many papers leave the version out.
+A study took one mention of software from each of 210 papers on coronaviruses,
+and 46% of the mentions gave a version [@du2022software].
+
+For each program or package that produced a number, table, or figure in the paper:
+
+- give its name and version in the Methods, and say what you used it for; and
+- cite it in the reference list, as you would cite a paper.
+
+In R, `citation("nlme")` prints the reference that the authors of the nlme package ask for,
+and `packageVersion("nlme")` prints the installed version.
+Call `citation()` with no package name for the reference to R itself.
+
+You need not cite every package that the code loads.
+List the rest, with versions, in the supplement or in a lock file that you share with the code,
+such as the `renv.lock` file that the R package [renv](https://rstudio.github.io/renv/) writes.
+
+The authors of a package may ask you to cite a paper or a book about it.
+That reference alone may not say which version you used:
+`citation("MASS")` prints a book from 2002.
+@smith2016software advise citing the software itself as well as the paper that its authors ask for.
+If the journal limits the number of references,
+cite what the authors ask for, and give the version in the Methods.
+
+::: {#exm-software-citation}
+
+# Citing the software behind an estimate
+
+<!-- no-figure: the example compares the wording of two sentences from a Methods section -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The versions and references are the output of packageVersion("nlme"), R.version.string, citation("nlme"), and citation(). -->
+
+> ❌ We [fitted](@sds:def-fitted-model) the model in R.
+>
+> ✅ We fitted the model with the `lme()` function of the nlme package,
+> version 3.1-164 [@pinheiro2023nlme],
+> in R 4.3.3 [@rcoreteam2024].
+
+A reader of the ❌ version cannot tell which of R's many packages fitted the model.
+
+:::
