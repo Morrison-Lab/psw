@@ -227,6 +227,13 @@ class ComparesWithTheBase(Findings):
         found = messages({PAGE: CHAPTER, OTHER: "# Old\n"}, base={PAGE: CHAPTER + "\n# Old\n"})
         self.assertEqual(found, [])
 
+    def test_a_rule_that_moved_to_another_chapter_keeps_its_row(self):
+        moved = {PART_FILE: "", OTHER: "# Name it (always) {#name-it}\n"}
+        found = messages({**moved, check_rules.RULES: HEADER + FIRST + FOLDED}, base={})
+        self.assert_one(found, "other.qmd#name-it is new and has no row")
+        rules = HEADER + FIRST + FOLDED + NAMED.replace("page.qmd", "other.qmd")
+        self.assertEqual(messages({**moved, check_rules.RULES: rules}, base={}), [])
+
     def test_a_deleted_row(self):
         self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), "the row named is gone")
 
