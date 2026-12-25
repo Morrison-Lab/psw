@@ -120,10 +120,54 @@ All four have the same mean of $x$ (9), the same mean of $y$ (7.5),
 the same correlation (0.82 to two decimal places)
 and the same least-squares line, with slope 0.5.
 A table of these summaries cannot tell the datasets apart.
-A scatterplot of each can: one is roughly linear with scatter,
-one follows a smooth curve,
-one is an exact line with a single outlier,
-and one has all but one of its points at the same $x$.
+A scatterplot of each can, as @fig-anscombe shows:
+
+- Dataset 1 is roughly linear, with scatter.
+- Dataset 2 follows a smooth curve.
+- Dataset 3 is an exact line with a single outlier.
+- Dataset 4 has the same first value in all but one of its pairs.
+
+```{r}
+#| label: fig-anscombe
+#| fig-cap: >-
+#|   Four datasets with the same means, correlation, and least-squares line look
+#|   nothing alike. Each panel plots one of Anscombe's datasets, with its fitted
+#|   line in orange.
+#| fig-alt: >-
+#|   Four scatterplots of 11 points each, on the same axes, with the same rising
+#|   line. In dataset 1 the points scatter around the line. In dataset 2 they
+#|   follow an arch that rises, peaks, and then falls slightly. In dataset 3 ten
+#|   points lie on a slightly flatter line and one lies far above it. In dataset
+#|   4 ten points share x = 8 and one lies at x = 19, on the line.
+#| fig-width: 6.5
+#| fig-height: 5.5
+#| echo: false
+
+# stack the four datasets, which R stores as columns x1 to x4 and y1 to y4
+x_columns <- anscombe[, 1:4]
+y_columns <- anscombe[, 5:8]
+dataset_names <- paste("Dataset", 1:4)
+quartet <- tibble::tibble(
+  `First variable, x` = unlist(x_columns),
+  `Second variable, y` = unlist(y_columns),
+  dataset = rep(dataset_names, each = 11)
+)
+
+quartet |>
+  ggplot2::ggplot() +
+  ggplot2::aes(x = `First variable, x`, y = `Second variable, y`) +
+  ggplot2::geom_smooth(
+    method = "lm",
+    formula = y ~ x,
+    se = FALSE,
+    fullrange = TRUE,
+    color = "darkorange"
+  ) +
+  ggplot2::geom_point(size = 2) +
+  ggplot2::expand_limits(x = 0, y = 0) +
+  ggplot2::facet_wrap(ggplot2::vars(dataset)) +
+  ggplot2::theme_bw(base_size = 12)
+```
 
 :::
 
