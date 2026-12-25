@@ -43,8 +43,7 @@ The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set's estimate of
 With the estimand defined first,
 name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition.
 Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
-A closing note on the hat tells the reader at length what a few words of the first sentence can say.
-This answers Ezra's review question "over explaining?" on such a note in lds (2026-12-24).
+A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24).
 Where the estimand is still defined later in the document, move its definition first.
 
 > ❌ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
