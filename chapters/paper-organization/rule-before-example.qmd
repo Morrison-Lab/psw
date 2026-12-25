@@ -1,0 +1,56 @@
+A rule usually starts with one case:
+a mistake that a reviewer caught, or a method that failed on one dataset.
+When you write the rule down, that case is the one you remember,
+so the first draft often gives the case as if it were the rule.
+A reader with a different case then cannot tell whether the rule applies to them.
+
+- **Name the general rule in the heading.**
+  The heading says what to do in every case that the rule covers,
+  not only in the case that prompted it.
+- **State the rule and its scope before the case.**
+  The scope says which situations the rule covers.
+  If you know of situations that it does not cover, name them.
+- **Present the case as one example.**
+  List a few other cases when the reader might think that the rule stops at the first one.
+- **Reread the rule without its example.**
+  If the rule no longer makes sense,
+  or if it still uses a word that fits only that case,
+  rewrite it.
+
+State the rule only as widely as you can support it.
+One case shows that a problem can happen.
+It does not show that the same fix works everywhere,
+so [claim only what the argument needs](citations-evidence.qmd#claim-only-what-the-argument-needs).
+
+This order is for text that readers consult,
+such as a style guide, a protocol, or a Methods section.
+Course notes that introduce an idea for the first time [open with a motivating problem](teaching.qmd#order-each-page-from-its-problem-to-its-answer) instead,
+so that the reader wants the general statement before it arrives.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-rule-before-example}
+
+# Widening a rule about gradients
+
+<!-- no-figure: the example compares the wording of two versions of a rule -->
+
+This guide's section on [writing a quantity's symbol on the left](notation.qmd#writing-a-quantitys-symbol-on-the-left)
+began as a rule about gradients,
+because a gradient was the case that prompted it.
+
+> ❌ **Writing a gradient with its symbol.**
+> When you state a gradient, write its symbol as the left-hand side of its expression. <!-- check-term-links: allow: quote of the first version of the rule -->
+>
+> ✅ **Writing a quantity's symbol on the left.**
+> When you state the value of a quantity,
+> write the quantity's symbol as the left-hand side of the expression.
+> The rule holds for any quantity that later steps use,
+> such as a gradient, a Hessian, or a derivative.
+
+Someone who is writing down a Hessian could skip the ❌ version.
+The ✅ version covers that case,
+and the section still uses a gradient as its worked example.
+[A review question](https://github.com/Morrison-Lab/psw/pull/489#discussion_r4485844094) prompted the change:
+"should we focus on the general principle, rather than the motivating example?"
+
+:::
