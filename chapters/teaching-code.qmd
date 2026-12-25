@@ -25,7 +25,7 @@ A lab is a set of exercises that students do with code.
 These rules cover what a lab contains, how its instructions are worded,
 and which languages and computers it supports.
 
-## Write labs for both languages and any computer <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+## Write labs for both languages and any computer <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#write-labs-for-both-languages-and-any-computer}
 
 {{< include teaching-code/labs.qmd >}}
 
@@ -42,7 +42,7 @@ and which languages and computers it supports.
 These rules cover the code itself:
 how to divide it into chunks, where to keep it, which packages to use, and what to explain.
 
-## Keep each step's code in one chunk, and put parallel chunks in a language tabset <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+## Keep each step's code in one chunk, and put parallel chunks in a language tabset <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset}
 
 {{< include teaching-code/one-chunk-per-step.qmd >}}
 
@@ -58,7 +58,7 @@ how to divide it into chunks, where to keep it, which packages to use, and what 
 
 {{< include teaching-code/include-code-files.qmd >}}
 
-## Comment every code chunk to say what and why <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+## Comment every code chunk to say what and why <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#comment-every-code-chunk-to-say-what-and-why}
 
 {{< include teaching-code/comments.qmd >}}
 
@@ -89,7 +89,7 @@ in every course and every teaching repository, in every language.
 
 {{< include teaching-code/no-messages.qmd >}}
 
-## Set `code-fold` by what the code does and whether the prose mentions it <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+## Set `code-fold` by what the code does and whether the prose mentions it <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it}
 
 {{< include teaching-code/code-fold.qmd >}}
 
