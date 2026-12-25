@@ -18,40 +18,43 @@ this section applies that advice to the layout of a displayed derivation.
 
 ### Splitting a combined step
 
+<!-- no-figure: the example is about how to lay out the steps of a derivation, which no plot shows -->
 Suppose a derivation has reached
-$-2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)$.
+$-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$. <!-- check-macro-expansions: allow: a sum of three terms, not one deviation -->
 
 > ❌
 > $$
 > \begin{aligned}
-> -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
+> &-2 \sumin \paren{\outvari
+> - \intcoef - \coef{\predvar} \predvari}\\
+> &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
 > \end{aligned}
-> $$
+> $$ {#eq-steps-combined}
 >
 > ✅
 > $$
 > \begin{aligned}
-> -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> &= -2 \left(\sum_{i=1}^n y_i - \sum_{i=1}^n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> &-2 \sumin \paren{\outvari
+> - \intcoef - \coef{\predvar} \predvari}\\
+> &= -2 \paren{\sumin \outvari - \sumin \intcoef - \sumin \coef{\predvar} \predvari}
 > && \text{(distribute the sum over the terms)}\\
-> &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> &= -2 \paren{\sumin \outvari - \nobs \intcoef - \sumin \coef{\predvar} \predvari}
 > && \text{(sum of a constant)}\\
-> &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
+> &= -2 \paren{\sumin \outvari - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
 > && \text{(factor the constant out of the sum)}\\
-> &= -2 \left(n \bar{y} - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
-> && \text{(}\sum_{i} y_i = n \bar{y}\text{)}\\
-> &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-> && \text{(}\sum_{i} x_i = n \bar{x}\text{)}
+> &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
+> && \text{(}\sumin \outvari = \nobs \outbar\text{)}\\
+> &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+> && \text{(}\sumin \predvari = \nobs \predbar\text{)}
 > \end{aligned}
-> $$
+> $$ {#eq-steps-split}
 
 The ❌ version does five operations in one line:
 it distributes the sum over the terms, <!-- check-term-links: allow -->
 sums a constant,
 factors a constant out of a sum,
-substitutes $n \bar{y}$,
-and substitutes $n \bar{x}$.
+substitutes $\nobs \outbar$,
+and substitutes $\nobs \predbar$.
 The ✅ version gives each of the five its own line.
 
 :::
