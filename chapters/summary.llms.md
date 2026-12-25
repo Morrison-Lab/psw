@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:43:32 (PST)
+Last modified: 2026-12-25 10:52:39 (PST)
 
 > **NOTE:**
 >
@@ -169,6 +169,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
   - a [conclusion that does not follow](../chapters/citations-evidence.llms.md#avoid-non-sequiturs)
 - [Cite a relevant source](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) that is [trustworthy](../chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
+- [Keep the unit that the source counted](../chapters/citations-evidence.llms.md#keep-the-sources-unit) when you restate a number: “half of the papers” is not “half of the p-values”.
+- [Open each DOI](../chapters/citations-evidence.llms.md#verify-each-bibliography-entry), and check that the title and the authors match your bibliography entry.
 - [Check each summary](../chapters/citations-evidence.llms.md#check-summaries) against the text that it summarizes. Examples are an abstract and a list of key points. A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
 - [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
@@ -176,6 +178,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
 - [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage).
+- [Find the pages again](../chapters/citations-evidence.llms.md#recheck-split-citations) after you split a cited sentence, and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
 - [Link the name of a set of notes, a book, or a website](../chapters/citations-evidence.llms.md#link-named-sites) to its home page, even when the same sentence links to one of its pages, and put a word between the two links.

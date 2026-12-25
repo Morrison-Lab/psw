@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:43:32 (PST)
+Last modified: 2026-12-25 10:52:39 (PST)
 
 Every claim in scientific writing should be supported by either citations to relevant sources or direct evidence from data or experiments. This principle is fundamental to maintaining credibility, enabling verification, and building on the accumulated knowledge of the scientific community.
 
@@ -328,7 +328,11 @@ The word has one defensible use, which is describing how a general expression re
 
 # 5 What makes a citation relevant
 
-A relevant citation is one that actually supports the specific claim you are making. Common problems with citation relevance include:
+A relevant citation is one that actually supports the specific claim you are making.
+
+## 5.1 Match the source to the claim
+
+Common problems with citation relevance include:
 
 - **Citing review papers indiscriminately**: While review papers are valuable for general background, cite the original research when making specific claims about particular findings
 - **Citing papers that don’t address the claim**: Ensure the cited work actually discusses the point you’re making
@@ -336,12 +340,34 @@ A relevant citation is one that actually supports the specific claim you are mak
 - **Using outdated sources**: When current knowledge has superseded older findings, cite more recent work
 - **Claiming more than the source shows**: Make the claim no stronger than what the cited work reports. A report of a prototype that was built and dropped supports “a model was built for hiring”, not “models take part in hiring”. A study of scores used before trial supports a claim about pretrial decisions, not one about sentencing. Weaken the claim to what the source shows, or find a source for the stronger claim (lds#3728, a review of the ethics chapter’s citations, 2026-12-04).
 
+A review of 28 studies of medical journals estimated that about one in four references was cited for a statement that it did not fully support ([Jergas and Baethge 2015](#ref-jergas2015quotation)).
+
 To ensure relevance:
 
 - Read the papers you cite (at least the relevant sections)
 - Verify that the cited work actually supports your specific claim
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
+
+## 5.2 Keep the unit that the source counted
+
+When you restate a number from a source, keep its unit: the kind of item that the source counted, such as papers, patients, or clinic visits. For a percentage, also keep the group that it is a percentage of. One paper can report many [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value), so “half of the papers” and “half of the p-values” are different claims, and a source that supports one may contradict the other. The unit often changes when a writer shortens the source’s sentence.
+
+If you need the number in another unit, look for it in the source, or compute it from the source’s data. Do not get it by changing the noun.
+
+The rule to [check each summary](#check-summaries) asks for the same care with the numbers in your own text.
+
+> **NOTE:**
+>
+> **Example 11 (Restating a result about papers)**  
+>
+> Nuijten et al. ([2016](#ref-nuijten2016prevalence)) used a program to recalculate the [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value) in papers from eight psychology journals.
+>
+> > ❌ About half of the p-values did not match the [test statistic](https://morrison-lab.github.io/sds/inference.html#def-test-statistic) and degrees of freedom printed beside them.
+> >
+> > ✅ In about half of the papers where the program found test results, at least one p-value did not match the test statistic and degrees of freedom printed beside it.
+>
+> The study found a mismatch in 49.6% of those papers, but in only 9.7% of the p-values. The ❌ version puts the first percentage on the second noun, so it overstates the share of p-values about fivefold.
 
 # 6 What makes a source trustworthy
 
@@ -418,7 +444,7 @@ Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term
 
 > **NOTE:**
 >
-> **Example 11 (Paraphrasing a sentence about plagiarism)**  
+> **Example 12 (Paraphrasing a sentence about plagiarism)**  
 >
 > Suppose that two writers need the claim in this quotation:
 >
@@ -446,7 +472,7 @@ When you cannot trace a passage, do one of these:
 
 > **NOTE:**
 >
-> **Example 12 (Replacing a claim that nobody can trace)**  
+> **Example 13 (Replacing a claim that nobody can trace)**  
 >
 > A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
 >
@@ -479,7 +505,7 @@ A service can store the documents that it receives and share them with others ([
 
 > **NOTE:**
 >
-> **Example 13 (Reading a similarity report)**  
+> **Example 14 (Reading a similarity report)**  
 >
 > An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
 >
@@ -510,7 +536,7 @@ The last step lets your coauthors look for other text with the same origin. If y
 
 > **NOTE:**
 >
-> **Example 14 (Reporting a copied passage to coauthors)**  
+> **Example 15 (Reporting a copied passage to coauthors)**  
 >
 > One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
 >
@@ -539,7 +565,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 15 (Linking a reference back to earlier content)**  
+> **Example 16 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -553,7 +579,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 16 (Correcting a claim about a model that no page fits)**  
+> **Example 17 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -571,7 +597,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 17 (Adding links a reader would use)**  
+> **Example 18 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -581,7 +607,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 18 (Linking a prerequisite course)**  
+> **Example 19 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -593,7 +619,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 19 (Linking the name of a set of notes)**  
+> **Example 20 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -609,7 +635,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 20 (Ordering a Further reading list on additive models)**  
+> **Example 21 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -626,7 +652,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 21 (Linking a term that no notes site covers)**  
+> **Example 22 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -647,7 +673,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 22 (Citing a definition’s Wikipedia article)**  
+> **Example 23 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -663,7 +689,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 23 (Linking a named theorem to its Wikipedia article)**  
+> **Example 24 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -673,7 +699,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 24 (Linking the claim instead of pointing to it)**  
+> **Example 25 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -685,7 +711,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 25 (Crediting one section of another course’s syllabus)**  
+> **Example 26 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -703,7 +729,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 26 (Citing the figure that a layout follows)**  
+> **Example 27 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -717,7 +743,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 27 (Placing a citation after a definition)**  
+> **Example 28 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -733,7 +759,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 28 (Citing one source once in a definition)**  
+> **Example 29 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -747,7 +773,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 29 (Crediting the source of a definition)**  
+> **Example 30 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -756,6 +782,26 @@ When a citation only credits the source of a definition or a [result](https://mo
 > Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.
 
 This rule covers a citation that only credits a source. A page that adapts another course’s material still credits it in a collapsed “Source” callout, as the [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) section asks.
+
+## 14.3 Find the pages again after you split a cited sentence
+
+A page range beside a sentence covers everything in that sentence. It does not say which part of the sentence is on which page. So when you split a cited sentence in two, or turn it into a list, the old page range may be wrong for each new part.
+
+Open the source again, find each part, and give it its own pages. If two parts rest on the same page, cite it once, after the second part. Do not divide the old page range among the parts by guessing.
+
+If the parts are the items of a list in the source, count the source’s items too. A bulleted list looks complete, so say when it leaves some of them out.
+
+> **NOTE:**
+>
+> **Example 31 (Splitting a sentence about grid search)**  
+>
+> A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
+>
+> > ❌ The number of trials in a grid search grows exponentially with the number of hyperparameters (pp. 282–283). Grid search is simple to implement, and it is reliable when there are only one or two hyperparameters (pp. 282–283).
+> >
+> > ✅ The number of trials in a grid search grows exponentially with the number of hyperparameters (p. 282). Grid search is simple to implement, and it is reliable when there are only one or two hyperparameters (p. 283).
+>
+> The paper makes the first point on page 282 and the second on page 283. The ❌ version copies the old page range to both sentences, so the reader has to search two pages for each point.
 
 # 15 Best practices
 
@@ -791,7 +837,7 @@ When a bibliography entry names an organization, copy the name from the organiza
 
 # 18 Verify each bibliography entry
 
-Check each detail of a bibliography entry against an official source. Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/), check the title, volume, issue and pages against the record, and add the DOI. Check a constant in a cited theorem, such as the factors in an inequality, against a second free, official source, and say in the pull request what you checked against what.
+Check each detail of a bibliography entry against an official source. Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/), check the title, volume, issue and pages against the record, and add the DOI. Then open the DOI, and check that the title and the authors on the page match the entry. A DOI can open without an error and still belong to a different work. Check a constant in a cited theorem, such as the factors in an inequality, against a second free, official source, and say in the pull request what you checked against what.
 
 # 19 Cite an alias directly
 
@@ -805,7 +851,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 29](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 30](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -831,7 +877,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 30 (Crediting Chebyshev’s inequality)**  
+> **Example 32 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -933,7 +979,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 31 (Naming the author who uses a word)**  
+> **Example 33 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -958,7 +1004,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 32 (Dating a claim about a package)**  
+> **Example 34 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -1017,6 +1063,8 @@ Back to top
 
 ## References
 
+Bergstra, James, and Yoshua Bengio. 2012. “Random Search for Hyper-Parameter Optimization.” *Journal of Machine Learning Research* 13: 281–305. <https://www.jmlr.org/papers/v13/bergstra12a.html>.
+
 Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découverte de Laplace Sur La Loi de Probabilité Dans La Méthode Des Moindres Carrés.” *Comptes Rendus de l’Académie Des Sciences* 37: 309–24. <https://www.numdam.org/item/JMPA_1867_2_12__158_0/>.
 
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
@@ -1031,9 +1079,13 @@ Hawkins, Douglas M. 2004. “The Problem of Overfitting.” *Journal of Chemical
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
 
+Jergas, Hannah, and Christopher Baethge. 2015. “Quotation Accuracy in Medical Journal Articles—a Systematic Review and Meta-Analysis.” *PeerJ* 3: e1364. <https://doi.org/10.7717/peerj.1364>.
+
 Knuth, Donald E. 1984. “Literate Programming.” *Comput. J.* (USA) 27 (2): 97–111. <https://doi.org/10.1093/comjnl/27.2.97>.
 
 Mitchell, Tom M. 1997. *Machine Learning*. McGraw-Hill.
+
+Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. “The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).” *Behavior Research Methods* 48 (4): 1205–26. <https://doi.org/10.3758/s13428-015-0664-2>.
 
 Pitkin, R. M., M. A. Branagan, and L. F. Burmeister. 1999. “Accuracy of Data in Abstracts of Published Research Articles.” *JAMA* 281 (12): 1110–11. <https://doi.org/10.1001/jama.281.12.1110>.
 
