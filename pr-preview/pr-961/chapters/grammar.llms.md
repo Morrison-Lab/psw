@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:35:06 (PST)
+Last modified: 2026-12-25 00:46:48 (PST)
 
 > **NOTE:**
 >
@@ -226,7 +226,7 @@ A limiting word such as “only” or “even” can attach to more than one par
 >
 > **Example 12 (Placing “only” before what it limits)**  
 >
-> > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
+> > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) to zero.
 > >
 > > ✅ The lasso sets only some coefficients to zero.
 >
@@ -343,7 +343,9 @@ Fronting is a stylistic choice, with costs and benefits.
 >
 > The fronted version is shorter and puts the category first. It works here because “a disease complex with a multifactorial etiology” describes BRD, the subject that follows it, and the subject is named, not a pronoun. If the multifactorial etiology is what the paper is about, the plain form states it as a claim the reader can challenge, and is the better choice.
 
-# 7 Put a comma before the last item of a list
+# 7 Punctuation
+
+## 7.1 Put a comma before the last item of a list
 
 In a list of three or more items, put a comma before the “and” or “or” that closes the list. This comma is called the *serial comma*, or the *Oxford comma*. With it, the reader sees where each item ends, and does not have to guess whether the last two items form a pair.
 
@@ -362,6 +364,34 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 A list of two items takes no comma: “the mean and the median”. A phrase that opens a sentence is set off by its own comma, and it does not make a list: “In practice, the mean and the median agree.”
 
 A line that must keep a list without the serial comma, such as a quotation or the ❌ half of an example, takes the marker `<!-- check-serial-comma: allow -->`.
+
+## 7.2 Join two independent clauses with more than a comma
+
+An *independent clause* has its own subject and verb, and can stand alone as a sentence. Do not join two of them with only a comma ([Strunk 1920](#ref-strunk1920elements), rule 5). Strunk allows only a comma between very short clauses of the same form, as in “Man proposes, God disposes.” Anywhere else, the lone comma is an error called a *comma splice*. Repair it in one of three ways:
+
+- Write two sentences.
+- Put a comma and a conjunction, such as “and”, “but”, or “so”, between the clauses. The conjunction tells the reader how the second clause relates to the first.
+- Put a semicolon between two short clauses whose relation is plain without a conjunction.
+
+“However” and “therefore” are adverbs, not conjunctions. Put a period or a semicolon before one that starts an independent clause, and a comma after it.
+
+> **NOTE:**
+>
+> **Example 19 (Repairing a comma splice)**  
+>
+> These sentences describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html), which record the weights of 50 chicks as they grew.
+>
+> > ❌ Chick 18 has only two weighings, we kept it in the analysis.
+> >
+> > ✅ Chick 18 has only two weighings, but we kept it in the analysis.
+>
+> The word “but” says that the two weighings were a reason to leave the chick out. The ❌ version leaves the reader to work out that relation.
+
+The opposite error splits one sentence in two ([Strunk 1920](#ref-strunk1920elements), rule 6). A *dependent clause* has a subject and a verb, but cannot stand alone as a sentence. It often starts with a word such as “although”, “because”, or “which”. Keep it in the sentence that it belongs to:
+
+> ❌ We kept chick 18 in the analysis. Although it has only two weighings.
+>
+> ✅ We kept chick 18 in the analysis, although it has only two weighings.
 
 Back to top
 
