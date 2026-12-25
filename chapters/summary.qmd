@@ -304,10 +304,13 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
-- [Report a regression model for its purpose](manuscript-submission.qmd#regression-models).
-  Give the estimate for the variable of interest with its interval,
-  and name the other variables and how each was coded.
-  Do not interpret the [coefficients](@lds:def-parameter) of those other variables as findings.
+- [Report each regression model](manuscript-submission.qmd#regression-models) for its purpose:
+  to describe, to predict, or to estimate a causal effect.
+  - For a comparison, give the estimate for the variable of interest with its interval,
+    and name the other variables and how each was coded.
+  - When the model predicts, say how well it predicts new data, and give the whole model.
+  - Put the full model in the supplement,
+    and do not interpret the [coefficients](@lds:def-parameter) of the other variables as findings.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.

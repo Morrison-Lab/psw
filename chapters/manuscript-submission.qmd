@@ -153,7 +153,7 @@ Give enough detail that another analyst could reproduce the analysis:
 
 ## Results
 
-### Order of the Results
+### Put the results in order
 
 - Open with the analytic sample and its characteristics (Table 1).
 - Report the primary outcome, then secondary outcomes,
@@ -165,7 +165,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
 
-### Estimates from a regression model {#regression-models}
+### Report a regression model for its purpose {#regression-models}
 
 {{< include manuscript-submission/regression-models.qmd >}}
 
