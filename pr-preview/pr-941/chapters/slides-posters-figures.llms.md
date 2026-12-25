@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:01:00 (PST)
+Last modified: 2026-12-24 17:12:03 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -19,7 +19,7 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - **Prefer visual evidence**: Audiences cannot read dense paragraphs while listening to a speaker. Use clean charts, diagrams, and annotated figures instead of text-heavy bullet lists.
 - **Direct attention**: Use callouts, annotations, or a sequential reveal so the audience looks at the part of the figure you are discussing.
 - **Explain each figure aloud in three steps** ([Leek 2016](#ref-leek2016talks), What you should say out loud about figures in your talk): Say what the figure is meant to show, as in “this figure shows that our method is more accurate”. Then say what each axis shows. Then say what pattern to look for. You have seen the figure many times, and the audience has not.
-- **Explain the data before each equation** ([Leek 2016](#ref-leek2016talks), About equations in your talks): Then say what the equation is for, what each symbol means, and how the equation relates them. Wherever you can, write words instead of symbols on the slide, as in “Expression = Noise + Signal”.
+- **Explain the data before each equation** ([Leek 2016](#ref-leek2016talks), About equations in your talks): After the data, say what the equation is for, what each symbol means, and how the equation relates them. Wherever you can, write words instead of symbols on the slide, as in “Expression = Noise + Signal”.
 - **Show software working**: When you present a package or a pipeline, show live output, reproducible code, or a screenshot instead of only listing its features.
 - **Ensure high contrast and readability**: Use large fonts and high-contrast colors. Check that axis labels, legends, and annotations can be read from the back of a large room or on a low-resolution projector.
 - **Finish on time**: If you speak last and the speakers before you ran over, shorten your talk ([Leek 2016](#ref-leek2016talks), Finishing on time).
@@ -27,7 +27,7 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 
 # 2 Presentation and poster resources
 
-- [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour
+- [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations ([Kirchoff 2021](#ref-kirchoff2021))
 - The science of storytelling: the David Attenborough style of scientific presentation ([Ratcliff 2023](#ref-ratcliff2023))
 - [How to create a better research poster in less time](https://www.youtube.com/watch?v=1RwJbhkCA58) - Mike Morrison’s video introducing the \#betterposter template
