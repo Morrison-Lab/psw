@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:10:44 (PST)
+Last modified: 2026-12-24 18:24:47 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -250,7 +250,7 @@ A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-baye
 - **Choice of prior.** Give a prior for every parameter, with the reason for it, and a [prior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check).
 - **Computation.** Name the software and its version. For [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc), give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.
 - **Posterior.** Check that the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) can reproduce the data with a [posterior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check). Then summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior) of each parameter of interest with a central value and a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval). Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.
-- **Decisions.** If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the Bayes factor or the posterior probability of each model.
+- **Decisions.** If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the posterior probability of each model or the Bayes factor, which says how many times as probable the data are under one model as under the other.
 - **Sensitivity.** Show how the estimates, and any decisions, change under other reasonable priors.
 - **Code and data.** Share both, with simulated data if you cannot share the real data.
 

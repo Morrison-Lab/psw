@@ -272,11 +272,11 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 18:10:44 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 18:24:47 (PST)</p>
 </section>
 <section class="slide level2">
 
-<!-- check-page-figures: allow: psw's chapters draw no figures yet, its build installs no plotting package, and the examples compare the wording of sentences -->
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
 <p>This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.</p>
 <p>The target journal’s <em>Instructions for Authors</em> override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the <a href="https://www.icmje.org/recommendations/">ICMJE Recommendations</a> and the <em>AMA Manual of Style</em>, which most clinical and health-services journals use.</p>
 </section>
@@ -604,7 +604,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 </ul>
 <div id="exm-interval-misreadings" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
-<!-- no-figure: psw's chapters draw no figures yet, and its build installs no plotting package; the example gives all three intervals in the text -->
+<!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
 <!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
 <!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
 <p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).</p>
@@ -624,7 +624,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <li><strong>Choice of prior.</strong> Give a prior for every parameter, with the reason for it, and a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check" class="cross-site-xref">prior predictive check</a>.</li>
 <li><strong>Computation.</strong> Name the software and its version. For <a href="https://morrison-lab.github.io/sds/mcmc.html#def-mcmc" class="cross-site-xref">Markov chain Monte Carlo</a>, give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.</li>
 <li><strong>Posterior.</strong> Check that the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a> can reproduce the data with a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check" class="cross-site-xref">posterior predictive check</a>. Then summarize the <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior" class="cross-site-xref">posterior distribution</a> of each parameter of interest with a central value and a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval" class="cross-site-xref">credible interval</a>. Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.</li>
-<li><strong>Decisions.</strong> If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the Bayes factor or the posterior probability of each model.</li>
+<li><strong>Decisions.</strong> If you decide whether an effect is present, give the rule, its threshold, and the reason for the threshold. If you compare models, give the posterior probability of each model or the Bayes factor, which says how many times as probable the data are under one model as under the other.</li>
 <li><strong>Sensitivity.</strong> Show how the estimates, and any decisions, change under other reasonable priors.</li>
 <li><strong>Code and data.</strong> Share both, with simulated data if you cannot share the real data.</li>
 </ul>
