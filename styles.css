@@ -179,6 +179,35 @@ body.quarto-dark code:not(pre > code) {
   color: #e6e6e6;
 }
 
+/* On narrow screens the chapter list sits behind an icon that does not say what
+   it opens. Show the button's accessible name beside it; `toggle-sidebar` in
+   _quarto-website.yml sets that name. */
+.quarto-secondary-nav .quarto-btn-toggle {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.quarto-secondary-nav .quarto-btn-toggle::after {
+  content: attr(aria-label);
+  margin-left: 0.4em;
+  padding-right: 0.75em;
+  border-right: 1px solid currentcolor;
+}
+
+/* The label leaves a phone too little room for the group and the page title, so
+   show the title alone; the sidebar shows which group it is in. */
+@media (max-width: 575.98px) {
+  .quarto-secondary-nav .breadcrumb-item:not(:last-child),
+  .quarto-secondary-nav .breadcrumb-item:last-child::before {
+    display: none;
+  }
+
+  .quarto-secondary-nav .breadcrumb-item:last-child {
+    padding-left: 0;
+  }
+}
+
 .equation-anchor-target {
   --equation-anchor-offset: 1.2rem;
   position: relative;
