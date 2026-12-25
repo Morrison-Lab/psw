@@ -43,7 +43,7 @@ because a gradient was the case that prompted it.
 >
 > ✅ **Writing a quantity's symbol on the left.**
 > When you state the value of a quantity,
-> write the quantity's symbol as the left-hand side of the expression.
+> write the quantity's symbol as the left-hand side of the expression. <!-- check-term-links: allow: quote of the current rule, which that section links -->
 > The rule holds for any quantity that later steps use,
 > such as a gradient, a Hessian, or a derivative.
 
