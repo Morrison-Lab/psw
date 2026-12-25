@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:24:59 (PST)
+Last modified: 2026-12-24 23:47:39 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -422,7 +422,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.
 
-- **Open from what the reader has:** begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
+- **Open from what the reader has:** begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and move from there to the new idea. A paragraph that shares nothing with the one before it is a [non sequitur](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before).
 - **Answer the question that the text raised:** each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset comes after the text that raises the question, and says what in that question needs the data.
 - **Introduce everything before it is used:** an exercise or example comes after every table, figure, [term](../chapters/defining-terms.llms.md#def-term), and dataset that it needs. A table, figure, term, or dataset that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it. The [rule to ask before defining](../chapters/exercises.llms.md#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose. Such an exercise uses the idea without the term or theorem that the following div states. The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given. Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them, and that rule’s exceptions hold too. When no order works, add or keep a working link that says where the content is.
 - **Name every referent:** “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a [presupposition](../chapters/defining-terms.llms.md#def-presupposition) that the text does not support. The [guidance on what a reader has encountered](../chapters/defining-terms.llms.md#do-not-presuppose-what-the-reader-has-not-encountered) forbids such a presupposition.
@@ -475,7 +475,29 @@ A program can do part of the read-through. The [`check-forward-crossrefs`](https
 
 On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
-## 7.5 Links to videos and other media
+## 7.5 Begin a paragraph with its topic sentence
+
+Give each paragraph one topic, and begin it with a *topic sentence* that states the topic or the paragraph’s main claim ([Strunk 1920](#ref-strunk1920elements), rules 8, 9). Every later sentence supports, explains, or limits that first one. The rule to [open from what the reader has](#make-each-paragraph-follow-from-the-one-before) applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.
+
+> **NOTE:**
+>
+> **Example 11 (Moving the finding to the start of a paragraph)**  
+>
+> These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
+>
+> > ❌ We estimated each chick’s daily weight gain by fitting a line to its weights with [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares). We then averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4. Chicks on diet 3 gained weight fastest.
+> >
+> > ✅ Of the four diets, diet 3 had the fastest estimated weight gain. We estimated each chick’s daily weight gain by fitting a line to its weights with least squares, and averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.
+>
+> The ❌ version makes the reader hold four numbers before learning what they show. Both versions leave out the intervals of the four averages to keep the example short, and a paper needs them.
+
+To check a draft, read only the first sentence of each paragraph, in order. Together, those sentences should give the argument of the section. Where those sentences do not, look for a cause and repair it:
+
+- **The claim is buried:** move it to the start of its paragraph.
+- **The paragraph holds two topics:** split it.
+- **The paragraph supports no claim of the section:** move it or delete it.
+
+## 7.6 Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material in a short note right after the text the material supports. Do not collect the links in a list at the end of the document. If the material covers several sections, put the note after the first section the material supports. If the text the note supports is a question followed by its answer, put the note after the answer, not between them.
 
@@ -495,3 +517,5 @@ Back to top
 ## References
 
 Lamport, Leslie. 2019. *Think and Write with Leslie Lamport*. Podcast interview, Mentors.fm. <https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/>.
+
+Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.

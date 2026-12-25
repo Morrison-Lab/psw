@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 23:24:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 23:47:39 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -733,9 +733,10 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the page is about the order of a text, which no figure would show -->
 <p>A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to <a href="../chapters/conciseness.html#start-a-sentence-from-what-the-reader-already-knows">start a sentence from what the reader already knows</a> orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.</p>
 <ul>
-<li><strong>Open from what the reader has:</strong> begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and end the paragraph with the new idea. A paragraph that shares nothing with the one before it is a <a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">non sequitur</a>.</li>
+<li><strong>Open from what the reader has:</strong> begin each paragraph with an idea that the reader already has, usually one that the text before it ended on, and move from there to the new idea. A paragraph that shares nothing with the one before it is a <a href="../chapters/conciseness.html#connect-each-sentence-to-the-one-before">non sequitur</a>.</li>
 <li><strong>Answer the question that the text raised:</strong> each paragraph answers a question that the text before it made the reader ask. A paragraph that introduces a dataset comes after the text that raises the question, and says what in that question needs the data.</li>
 <li><strong>Introduce everything before it is used:</strong> an exercise or example comes after every table, figure, <a href="../chapters/defining-terms.html#def-term">term</a>, and dataset that it needs. A table, figure, term, or dataset that appears only in the exercise’s solution does not count, since the reader meets the exercise first. An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it. The <a href="../chapters/exercises.html#ask-before-defining">rule to ask before defining</a> puts an exercise before the definition or theorem that answers it, on purpose. Such an exercise uses the idea without the term or theorem that the following div states. The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given. Ordering exercises and examples this way is the rule to <a href="#/avoid-forward-references">avoid forward references</a> applied to them, and that rule’s exceptions hold too. When no order works, add or keep a working link that says where the content is.</li>
 <li><strong>Name every referent:</strong> “the question”, “the examples”, and “this data” each refer to something, so the text must state the question, the examples, or the data before the phrase. A figure does not ask a question: the text asks it, and the figure answers it. A sentence that refers to something the reader never met carries a <a href="../chapters/defining-terms.html#def-presupposition">presupposition</a> that the text does not support. The <a href="../chapters/defining-terms.html#do-not-presuppose-what-the-reader-has-not-encountered">guidance on what a reader has encountered</a> forbids such a presupposition.</li>
@@ -785,7 +786,29 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <li>a plain mention of a term whose definition comes later (by default, only a term of two or more words).</li>
 </ul>
 <p>On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.</p>
-<h3 data-number="7.5" id="links-to-videos-and-other-media"><span class="header-section-number">7.5</span> Links to videos and other media</h3>
+<h3 data-number="7.5" id="begin-a-paragraph-with-its-topic-sentence"><span class="header-section-number">7.5</span> Begin a paragraph with its topic sentence</h3>
+</section>
+<section class="slide level2">
+
+<p>Give each paragraph one topic, and begin it with a <em>topic sentence</em> that states the topic or the paragraph’s main claim <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rules 8, 9)</span>. Every later sentence supports, explains, or limits that first one. The rule to <a href="#/make-each-paragraph-follow-from-the-one-before">open from what the reader has</a> applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-topic-sentence" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about the order of sentences, and a plot of the weights would not show it -->
+<p>These paragraphs describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>.</p>
+<blockquote>
+<p>❌ We estimated each chick’s daily weight gain by fitting a line to its weights with <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>. We then averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4. Chicks on diet 3 gained weight fastest.</p>
+<p>✅ Of the four diets, diet 3 had the fastest estimated weight gain. We estimated each chick’s daily weight gain by fitting a line to its weights with least squares, and averaged those gains within each diet. The averages were 5.8, 8.6, 11.4, and 9.5 grams per day on diets 1, 2, 3, and 4.</p>
+</blockquote>
+<p>The ❌ version makes the reader hold four numbers before learning what they show. Both versions leave out the intervals of the four averages to keep the example short, and a paper needs them.</p>
+</div>
+<p>To check a draft, read only the first sentence of each paragraph, in order. Together, those sentences should give the argument of the section. Where those sentences do not, look for a cause and repair it:</p>
+<ul>
+<li><strong>The claim is buried:</strong> move it to the start of its paragraph.</li>
+<li><strong>The paragraph holds two topics:</strong> split it.</li>
+<li><strong>The paragraph supports no claim of the section:</strong> move it or delete it.</li>
+</ul>
+<h3 data-number="7.6" id="links-to-videos-and-other-media"><span class="header-section-number">7.6</span> Links to videos and other media</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -1195,6 +1218,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-lamport2019think" class="csl-entry" role="listitem">
 Lamport, Leslie. 2019. <em>Think and Write with <span>Leslie Lamport</span></em>. Podcast interview, Mentors.fm. <a href="https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/">https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/</a>.
+</div>
+<div id="ref-strunk1920elements" class="csl-entry" role="listitem">
+Strunk, William, Jr. 1920. <em>The Elements of Style</em>. Harcourt, Brace; Howe. <a href="https://www.gutenberg.org/ebooks/37134">https://www.gutenberg.org/ebooks/37134</a>.
 </div>
 </div>
 </section>
