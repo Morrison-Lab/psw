@@ -11,7 +11,7 @@ A claim that says more than the step uses causes one of two problems:
   even when a weaker claim would have supported the same step.
 - If the extra part is true,
   the reader still has to check that part,
-  and then looks for a step that uses it.
+  and then has to look for a step that uses it.
 
 Words that often add an unused claim include
 "only", "always", "all", "no", and "exactly".
@@ -28,7 +28,10 @@ If the stronger claim is a finding that you want to report,
 state the finding separately, with its own support.
 
 This rule is about the claims that a step uses, not about the statement that you set out to prove.
-[State a result as generally as its proof allows](word-choice.qmd#avoid-vague-and-metaphorical-language).
+For that statement,
+the [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language) section gives the opposite advice:
+state a result at the generality it holds, <!-- check-term-links: allow: quotes the linked section, which uses the term -->
+no narrower than its argument needs.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-unused-true-claim}
