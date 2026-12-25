@@ -616,6 +616,10 @@ so the example reads as an application of the result.
 
 {{< include paper-organization/narrative-flow.qmd >}}
 
+## Check that the document does not contradict itself {#check-for-contradictions}
+
+{{< include paper-organization/check-for-contradictions.qmd >}}
+
 ## Links to videos and other media
 
 Put each link to a video, podcast, demo or other external material

@@ -1,0 +1,59 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+Two sentences in one document can each read well and still contradict each other.
+A reader who notices has a reason to doubt both.
+A reader who does not notice may remember the false one.
+So compare the document's statements with each other before you share it.
+
+Contradictions reach print.
+@nuijten2016prevalence checked papers from eight psychology journals, published from 1985 to 2013.
+In about half of the papers that reported null hypothesis tests,
+at least one [p-value](@sds:def-p-value) did not match the test statistic and degrees of freedom printed beside it.
+
+Make three comparisons:
+
+- **General statements with numbers.**
+  Find each sentence that says how a quantity behaves in general,
+  and check it against every number, table, and figure in the document that it covers.
+  If a number does not fit the sentence, check the number against its source.
+  Correct the number if it is wrong, and otherwise correct the sentence.
+- **Confident statements with limitations.**
+  First list every limitation, every "may", and every claim that the document calls uncertain.
+  Then read each other sentence,
+  and ask whether it would still be true if the uncertain claim turned out to be false.
+  A search for the words of the limitation can miss the contradiction,
+  because the confident sentence often uses different words.
+- **New passages with old ones.**
+  After you add a passage, reread the whole section that it joins.
+  Look for a sentence that limits or denies what the new passage says.
+  A reviewer who reads only the changed lines will not see that sentence.
+
+If two statements differ on purpose, say so where the reader meets the second one, and give the reason.
+
+::: {#exm-check-for-contradictions}
+
+# Matching a general statement to the reported means
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences, shown as quoted text -->
+
+R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html)
+give the length of the cells that grow teeth in 60 guinea pigs.
+Each animal received vitamin C at one of three doses,
+from one of two sources: orange juice or ascorbic acid.
+A report on the data contains two sentences, a page apart:
+
+> ❌ The animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
+>
+> At 2 mg per day, the average length was 26.1 units with each source.
+
+The first sentence states no limit,
+so the reader takes it to hold at every dose.
+The second sentence reports a dose where it fails.
+The number is correct, so the general statement has to change:
+
+> ✅ At 0.5 and 1 mg per day,
+> the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
+>
+> At 2 mg per day, the average length was 26.1 units with each source.
+
+:::
