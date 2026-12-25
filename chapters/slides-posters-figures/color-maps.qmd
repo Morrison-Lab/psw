@@ -99,7 +99,8 @@ volcano_map + ggplot2::scale_fill_viridis_c()
 :::
 
 Use a [sequential color map](#def-sequential-map) for values that run from low to high.
-In ggplot2, `scale_fill_viridis_c()` is one.
+
+In ggplot2, `scale_fill_viridis_c()` uses a sequential color map.
 
 Avoid the classic rainbow map for such values.
 Its lightness rises and falls along the scale,
@@ -253,6 +254,7 @@ mean_weights |>
 :::
 
 Use a [qualitative color map](#def-qualitative-map) for categories with no order.
-In ggplot2, `scale_color_brewer(palette = "Dark2")` is one.
+
+In ggplot2, `scale_color_brewer(palette = "Dark2")` uses a qualitative color map.
 Always add a second cue, such as a shape, a line type, or a direct label,
 because some pairs of colors are hard to tell apart.
