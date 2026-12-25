@@ -39,13 +39,23 @@ so the lightest area is the highest part of the crater's rim.
 
 ```{r}
 #| label: fig-sequential-map
-#| fig-cap: "A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid."
+#| fig-cap: >-
+#|   A sequential color map shows at a glance which ground is higher, and a
+#|   rainbow map makes the reader check the key. Both panels show the height of
+#|   the Maunga Whau volcano on the same grid.
 #| fig-subcap:
 #|   - "❌ Rainbow map."
 #|   - "✅ Sequential map."
 #| fig-alt:
-#|   - "Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green."
-#|   - "Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it."
+#|   - >-
+#|     Map of the volcano in rainbow colors. Low ground is red and orange, the
+#|     sides pass through yellow, green, and light blue, and the rim is dark
+#|     blue and purple, with magenta at its highest part. The crater floor is
+#|     light blue-green.
+#|   - >-
+#|     Map of the volcano in colors from dark purple to light yellow. Lightness
+#|     rises steadily from the low ground to the rim. The crater floor is darker
+#|     than the rim around it.
 #| layout-ncol: 2
 #| fig-width: 4
 #| fig-height: 4.2
@@ -114,8 +124,14 @@ so zero means a usual month, and zero has the neutral color.
 
 ```{r}
 #| label: fig-diverging-map
-#| fig-cap: "A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."
-#| fig-alt: "Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell."
+#| fig-cap: >-
+#|   A diverging color map separates the months that were warmer than usual from
+#|   the months that were colder. Each cell is the temperature at Nottingham
+#|   Castle minus the 1920 to 1939 mean for that month.
+#| fig-alt: >-
+#|   Grid with one row per month and one column per year from 1920 to 1939.
+#|   Warmer months are red, colder months are blue, and months near the mean are
+#|   white. February 1929 is the darkest blue cell.
 #| fig-width: 7
 #| fig-height: 4
 #| echo: false
@@ -182,8 +198,14 @@ so each has its own hue and its own line type.
 
 ```{r}
 #| label: fig-qualitative-map
-#| fig-cap: "A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."
-#| fig-alt: "Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest."
+#| fig-cap: >-
+#|   A qualitative color map tells the four diets apart without ranking them,
+#|   and line type repeats the cue. Each line is the mean weight of the chicks
+#|   on one diet that were weighed that day.
+#| fig-alt: >-
+#|   Line chart of mean chick weight in grams against days since hatching, from
+#|   0 to 21, with one line per diet. Each line has its own color and line type.
+#|   All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.
 #| fig-width: 6
 #| fig-height: 4
 #| echo: false

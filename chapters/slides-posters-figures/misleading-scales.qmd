@@ -43,13 +43,21 @@ and 2772 g for the 74 mothers who did.
 
 ```{r}
 #| label: fig-misleading-scales
-#| fig-cap: "A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy."
+#| fig-cap: >-
+#|   A cut axis makes a 10% difference in mean birth weight look like a fivefold
+#|   one. Both panels show the same two means, by whether the mother smoked
+#|   during pregnancy.
 #| fig-subcap:
 #|   - "❌ The axis starts at 2700 g."
 #|   - "✅ The axis starts at 0 g."
 #| fig-alt:
-#|   - "Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked."
-#|   - "Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams."
+#|   - >-
+#|     Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The
+#|     bar for mothers who did not smoke is about 5 times as tall as the bar for
+#|     mothers who smoked.
+#|   - >-
+#|     Bar chart of the same two means on an axis from 0 to 3100 grams. The two
+#|     bars are almost the same height, at 3056 and 2772 grams.
 #| layout-ncol: 2
 #| fig-width: 3.5
 #| fig-height: 3
