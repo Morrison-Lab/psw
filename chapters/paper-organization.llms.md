@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:38:08 (PST)
+Last modified: 2026-12-24 20:49:27 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -257,7 +257,7 @@ How the “and” joins its parts says how likely the pair is one unit.
 - “Writing a paper”, with a second section “Giving a talk”
 - “Say why each change was made”, since the answer to why also says what changed
 
-The advisory check `check-and-in-titles` lists each heading and div title that a pull request adds with an “and” in it, strong cases first. It reports notices and never fails a pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to mute it.
+A pull request can add headings and div titles with an “and” in them to a Quarto file. The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction) lists these titles, strong cases first. The list is on the summary page of the pull request’s “Content checks” run. An “and” in a title never fails the pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to leave it out of the list.
 
 ## 5.3 Give each page one topic
 
