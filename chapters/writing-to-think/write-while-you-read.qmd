@@ -1,0 +1,40 @@
+Highlighting alone is a weak way to learn from a paper:
+a review of ten study techniques gave highlighting its lowest rating for helping students learn [@dunlosky2013].
+Writing a summary got the same low rating.
+Practice testing, which includes writing down what you remember without looking,
+was one of two techniques with the highest rating.
+So use marks to find passages again,
+and write from memory to test what you understood.
+
+While you read, decide what role each passage plays before you mark it.
+One [color system for highlighting](https://medium.com/@LearnChangeDo/the-highlight-color-system-for-understanding-and-remembering-everything-you-read-26757dfdaf1c)
+gives each role its own color:
+
+- yellow for a fact or a [premise](@mcs:def-premise) that supports an argument;
+- green for a definition or an explanation of a [term](defining-terms.qmd#def-term);
+- blue for the main claim, or for advice to do or avoid something;
+- pink for an analogy or a framework;
+- purple for a quotation from someone else.
+
+The labels matter more than the colors.
+Naming the role makes you ask what the author is doing.
+If you reach the end of a paper and have marked nothing as its main claim,
+you have not found that claim yet.
+
+When you copy a passage into your notes, take two steps while the source is open:
+
+- record the citation and the page number;
+- put quotation marks around the copied words.
+
+A copied sentence without quotation marks looks like your own sentence a month later,
+which is one way that [copied wording](citations-evidence.qmd#trace-every-passage) gets into a draft.
+
+After you read, close the source and write from memory:
+
+- what the source claims;
+- what evidence it gives;
+- what you would need to know to believe the claim.
+
+Then reopen the source, and correct what you wrote.
+Each correction shows you something that you had missed or forgotten.
+The same steps help you [paraphrase a passage](citations-evidence.qmd#paraphrase-in-your-own-structure) in your own sentences.
