@@ -38,7 +38,8 @@ Read four chapters before you edit prose:
 - [Defining terms](https://morrison-lab.github.io/psw/chapters/defining-terms.html)
 - [Linking terms](chapters/referring-to-terms.qmd)
 
-A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html).
+A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html)
+and the [derivations chapter](chapters/derivations.qmd).
 The [summary chapter](https://morrison-lab.github.io/psw/chapters/summary.html) lists the main rules in one place.
 
 Follow four habits as you edit:

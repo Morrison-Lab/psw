@@ -112,6 +112,12 @@ Follow its link for the reasons and the exceptions.
   $(x \in A) \lor (x \in B)$ rather than $x \in A \lor x \in B$. <!-- check-precedence-parens: allow -->
 - [Abstract each sub-expression you are not manipulating](notation.qmd#abstract-unused-subexpressions)
   to a symbol, such as $\mu$ for $\E{X}$.
+- [State each assumption before the step that uses it](derivations.qmd#stating-assumptions-before-using-them),
+  and list the assumptions apart from the names that you introduce.
+- [Use each verb for its own job](derivations.qmd#choosing-the-verb-for-each-step-let-suppose-by-and-denote):
+  "let" introduces an object, "suppose" states a condition, "by" names the source of a consequence, and "denote" names notation.
+- [Put the setup in one paragraph and the conclusions in the next](derivations.qmd#separating-the-framing-from-the-conclusions).
+- [Write a quantity's symbol on the left](derivations.qmd#writing-a-quantitys-symbol-on-the-left) when you state its value.
 - [Do one operation per step](derivations.qmd#one-operation-per-step)
   in a derivation, and justify each step.
 - In a derivation, link each reason that names a definition or a result inside the math, as in

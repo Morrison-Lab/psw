@@ -16,7 +16,8 @@ format:
 A [derivation](@mcs:def-derivation) convinces a reader one step at a time,
 so the reader needs to see what each step assumes, what it does, and why it holds.
 This chapter gives the rules for setting up a derivation and for writing its steps.
-The [Mathematical notation](notation.qmd) chapter gives the rules for the symbols in it.
+The [Mathematical notation](notation.qmd) chapter gives the rules for the symbols in a derivation,
+and the [Presenting a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
 
 # Setting up a derivation
 
@@ -24,7 +25,7 @@ The [Mathematical notation](notation.qmd) chapter gives the rules for the symbol
 
 {{< include notation/assumptions-first.qmd >}}
 
-## Choosing the verb for each step: let, suppose, by, and denote <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#choosing-the-verb-for-each-step-let-suppose-by-and-denote}
+## Choosing the verb for each step: let, suppose, by, and denote <!-- check-and-in-titles: allow: the "and" ends a list of the verbs to choose from, which is one topic --> {#choosing-the-verb-for-each-step-let-suppose-by-and-denote}
 
 {{< include notation/verbs-for-each-step.qmd >}}
 
@@ -46,4 +47,4 @@ The [Mathematical notation](notation.qmd) chapter gives the rules for the symbol
 
 {{< include notation/one-equals-per-line.qmd >}}
 
-<!-- check-page-figures: allow: the page is about the layout of derivations, and its examples are paired rewordings that a figure cannot show -->
+<!-- check-page-figures: allow: the examples show how to word and lay out derivations, and a plot would show neither -->
