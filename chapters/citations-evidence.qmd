@@ -34,6 +34,8 @@ When you make a claim,
 you are asking readers to accept it as true.
 They deserve to know why they should trust that claim.
 
+{{< include citations-evidence/claim-only-what-the-argument-needs.qmd >}}
+
 # What constitutes adequate support
 
 Different types of claims require different types of support:

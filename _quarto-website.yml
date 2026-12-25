@@ -25,11 +25,16 @@ project:
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
+    - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/teaching/"
+    - "!chapters/teaching-code/"
+    - "!chapters/exercises/"
+    - "!chapters/note-units/"
     - "!chapters/word-choice/"
+    - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
@@ -98,6 +103,9 @@ website:
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/note-units.qmd
+          - chapters/exercises.qmd
+          - chapters/teaching-code.qmd
           - chapters/assessment.qmd
           - chapters/software-text.qmd
           - chapters/writing-to-think.qmd

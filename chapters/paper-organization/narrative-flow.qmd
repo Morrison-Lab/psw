@@ -21,7 +21,7 @@ what the reader already knows comes first, and new information comes last.
   A table, figure, term, or dataset that appears only in the exercise's solution does not count,
   since the reader meets the exercise first.
   An exercise or example that needs a later table, figure, term, or dataset breaks this rule even when it never cites it.
-  The [rule to ask before defining](teaching.qmd#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose.
+  The [rule to ask before defining](exercises.qmd#ask-before-defining) puts an exercise before the definition or theorem that answers it, on purpose.
   Such an exercise uses the idea without the term or theorem that the following div states.
   The rule to introduce everything before its first use still forbids an exercise or example that needs a table, figure, term, or dataset that the page has not yet given.
   Ordering exercises and examples this way is the rule to [avoid forward references](#avoid-forward-references) applied to them,

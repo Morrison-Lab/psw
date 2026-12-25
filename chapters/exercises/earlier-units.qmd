@@ -1,0 +1,15 @@
+Include in each problem set a few exercises that use methods from earlier units.
+Students remember material longer when they meet it again after a delay,
+and answering questions on earlier material helps more than rereading it.
+The practice guide from the Institute of Education Sciences
+rates the evidence for spacing as moderate
+and for quizzes that re-expose students to key content as strong
+[@pashler2007, recommendations 1 and 5b].
+Of ten study techniques in one review,
+only practice testing and distributed practice earned the top rating of high utility [@dunlosky2013].
+
+- Give each problem set at least one exercise that needs a method from an earlier unit.
+- Link that exercise's hint to the earlier section,
+  as for any other exercise.
+- In a review sheet or a quiz,
+  mix questions from several units instead of grouping them by unit.
