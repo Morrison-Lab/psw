@@ -12,7 +12,9 @@ For each program or package that produced a number, table, or figure in the pape
 
 Give the authors, the name, the version, the year, and the DOI of that version.
 If the version has no DOI,
-give the web address of the software and its version number, or the commit if it has no version number.
+give the web address of the software and its version number,
+or the commit
+if it has no version number.
 
 In R, `citation("nlme")` prints the references that the authors of the nlme package ask for,
 and `packageVersion("nlme")` prints the installed version.

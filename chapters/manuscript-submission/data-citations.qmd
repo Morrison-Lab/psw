@@ -9,8 +9,9 @@ Give:
 - its [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier) or another permanent identifier.
 
 If you collected the data yourself,
-deposit them in a repository that assigns a DOI, when the participants' consent and the law allow it,
-and cite the deposit in the same way.
+deposit them in a repository that assigns a DOI,
+if the participants' consent and the law allow it.
+Cite the deposit in the same way.
 
 A web page can link the name of the dataset instead,
 as the [Link the words, not a trailing citation](citations-evidence.qmd#link-the-words) section says.
@@ -29,7 +30,7 @@ Name the copy that you used, and also cite the work that first published the dat
 
 > ❌ We used the `penguins` data in R.
 >
-> ✅ We used the `penguins` data in the R package palmerpenguins, version 0.1.1 [@horst2020palmerpenguins].
+> ✅ We used the `penguins` data in the R package palmerpenguins, version 0.1.0 [@horst2020palmerpenguins].
 > The data were first published by @gorman2014penguins.
 
 The [help page of `penguins`](https://allisonhorst.github.io/palmerpenguins/reference/penguins.html) names the paper that first published the data.

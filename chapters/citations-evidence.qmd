@@ -703,7 +703,8 @@ Keep the numbered `[@key]` citation for a claim that no phrase names,
 for a source without a stable page, such as a book, and for a locator such as `p. 5`.
 Where a link replaces the citation, the link is the credit,
 so the page needs no bibliography entry.
-A manuscript for a journal does need one, as the [Datasets](manuscript-submission.qmd#cite-datasets) section explains. <!-- check-forward-crossrefs: allow: the exception belongs beside the rule that it limits, and its section is in a later chapter -->
+A manuscript for a journal does need one,
+as the [Datasets](manuscript-submission.qmd#cite-datasets) section explains. <!-- check-forward-crossrefs: allow: the exception belongs beside the rule that it limits, and its section is in a later chapter -->
 
 ::: {#exm-link-the-words}
 
