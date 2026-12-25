@@ -56,14 +56,16 @@ FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
 DIV = re.compile(r"^\s*:{3,}\s*(.*?)\s*:*\s*$")
 HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
 ATTRIBUTES = re.compile(r"\s*\{([^{}]*)\}\s*$")
-COMMENT = re.compile(r"<!--.*?-->")
-NOT_A_RULE = re.compile(r"<!--\s*not-a-rule:\s*\S.*?-->")
+COMMENT = re.compile(r"<!--.*?-->", re.DOTALL)
+NOT_A_RULE = re.compile(r"<!--\s*not-a-rule:\s*\S.*?-->", re.DOTALL)
 SPAN = re.compile(r"\[\]\{#([\w-]+)[^}]*\}")
 EMPHASIS = re.compile(r"(?<!\w)_(\S(?:.*?\S)?)_(?!\w)")
 # Pandoc prints an `{#id}` that a comment follows, and drops the id.
 ID_BEFORE_COMMENT = re.compile(r"\{#[^{}]*\}\s*<!--")
 LINK = re.compile(r"\[([^\[\]]*)\]\([^()]*\)")
 SUMMARY_LINK = re.compile(r"\]\(([\w-]+\.qmd)#([^()\s]+)\)")
+# A Summary line can also link an example or a definition, which is not a rule.
+DIV_PREFIXES = ("exm-", "def-", "fig-", "tbl-", "thm-", "exr-", "sol-", "eq-", "rem-")
 
 
 @dataclasses.dataclass
@@ -295,12 +297,8 @@ def check_summary(rows, pages, read):
     return problems
 
 
-# A Summary line can also link an example or a definition, which is not a rule.
-DIV_PREFIXES = ("exm-", "def-", "fig-", "tbl-", "thm-", "exr-", "sol-", "eq-", "rem-")
-
-
 def rule_anchors(section):
-    """The anchors of a section that need a row when they are new."""
+    """The anchors of a section that state a rule."""
     own = [] if section.exempt or section.only_groups else [section.anchor]
     return own + [span for span in section.spans if span not in section.exempt_spans]
 
@@ -335,7 +333,8 @@ def check_lost_rows(rows, pages, base_rows):
         if place in by_place:
             problems.append((RULES, by_place[place]["line"],
                              f"the id of this row was {old['id']}; ids never change"))
-        elif old["anchor"] in anchors_of(pages.get(f"chapters/{old['chapter']}", [])):
+        elif any(old["anchor"] in rule_anchors(section)
+                 for section in pages.get(f"chapters/{old['chapter']}", [])):
             problems.append((RULES, 1, f"the row {old['id']} is gone, "
                                        f"but {old['chapter']}#{old['anchor']} is still there"))
     return problems

@@ -209,6 +209,16 @@ class ComparesWithTheBase(Findings):
         self.assertEqual(self.added("\n# New group\n" + child), [])
         self.assert_one(self.added("\n# New rule\n\nGrade twice.\n" + child), "page.qmd#new-rule is new")
 
+    def test_a_group_may_hold_a_comment_an_old_anchor_and_a_div(self):
+        child = "\n## Example <!-- not-a-rule: an example -->\n"
+        old_anchor = "\n<!-- Two rules. -->\n[]{#old} <!-- not-a-rule: a link target -->\n"
+        div = "\n::: {.callout-note}\nA note.\n:::\n"
+        self.assertEqual(self.added("\n# New group\n" + old_anchor + div + child), [])
+
+    def test_a_section_that_holds_only_a_div_is_not_a_group(self):
+        text = "\n# New rule\n\n::: {.callout-note}\nA note.\n:::\n\n# Next <!-- not-a-rule: links -->\n"
+        self.assert_one(self.added(text), "page.qmd#new-rule is new")
+
     def test_an_anchor_that_another_chapter_already_has_is_still_new(self):
         found = messages({OTHER: "# First rule\n"}, base={})
         self.assert_one(found, "other.qmd#first-rule is new")
@@ -222,6 +232,13 @@ class ComparesWithTheBase(Findings):
 
     def test_a_deleted_rule_may_lose_its_row(self):
         self.assertEqual(messages({PART_FILE: "", check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), [])
+
+    def test_text_that_stops_stating_a_rule_may_lose_its_row(self):
+        for part in ["## Name it <!-- not-a-rule: now a note --> {#name-it}\n",
+                     "## More\n\n[]{#name-it} <!-- not-a-rule: a link target -->\n",
+                     "## Name it {#name-it}\n\n### More\n"]:
+            base = {PART_FILE: PART + "\n## More\n\n### More\n"}
+            self.assertEqual(messages({PART_FILE: part, check_rules.RULES: HEADER + FIRST + FOLDED}, base=base), [])
 
     def test_a_changed_id(self):
         self.assert_one(messages({check_rules.RULES: RULES.replace("named,", "renamed,")}, base={}),

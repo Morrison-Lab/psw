@@ -25,6 +25,7 @@ Separate several values with a space.
   It follows the setting in this repository's workflow, or the check's default when this repository sets none.
   `check-avoided-words` is listed as `warns`, but it always fails on three of its rules:
   the vague noun for an unnamed item, vague attribution, and a parenthetical link that repeats the words before it.
+  `check-note-sheet-rows` is also listed as `warns`, but it always fails on prose in a note sheet.
   This repository's `annotation-gate` check also fails a pull request on a warning.
 - `runs_in_psw` is `no` when only other repositories run the check.
 
@@ -32,6 +33,8 @@ Separate several values with a space.
 
 - **Add a rule:** add its row beside the other rows of its chapter.
 - **Move or rename a rule:** update `title`, `chapter`, and `anchor`, and keep `id`.
+  When both the heading and the anchor change, update `added` and `source` too.
+- **Turn a rule into text that states no rule:** mark its line as in the next step, and delete its row.
 - **Add a section that states no rule:** put `<!-- not-a-rule: the reason -->` on its heading line, before any `{#id}`.
   Pandoc drops an id that a comment follows.
   A heading that only groups other headings needs neither a row nor a comment.
