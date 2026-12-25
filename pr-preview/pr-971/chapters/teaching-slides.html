@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 20:37:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:15:54 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -412,7 +412,7 @@
 <li><strong>Test the reader’s understanding.</strong> Teaching materials include exercises and solutions. A paper does not.</li>
 <li><strong>Use the same notation throughout, and state its alternatives.</strong> A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.</li>
 </ul>
-<p>The rest of this chapter gives the rules for teaching materials. The <a href="../chapters/exercises.html">Writing exercises</a> chapter gives the rules for exercises and their solutions. The <a href="../chapters/teaching-code.html">Writing code for teaching</a> chapter gives the rules for labs and for the code that readers see. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
+<p>The rest of this chapter gives the rules for teaching materials. The <a href="../chapters/note-units.html">Dividing notes into units</a> chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The <a href="../chapters/exercises.html">Writing exercises</a> chapter gives the rules for exercises and their solutions. The <a href="../chapters/teaching-code.html">Writing code for teaching</a> chapter gives the rules for labs and for the code that readers see. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
 </section>
 <section id="build-the-lecture-from-exercises-and-solutions" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Build the lecture from exercises and solutions</h2>
@@ -439,7 +439,7 @@
 <li>the formal statement, in a definition div or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> div;</li>
 <li>the statement applied to the problem.</li>
 </ol>
-<p>This order combines the rules to <a href="../chapters/exercises.html#ask-before-defining">ask before defining</a>, to <a href="#/lead-with-the-simplest-correct-form-of-a-definition">lead with the simplest correct form of a definition</a>, and to <a href="#/show-each-idea-applied-and-in-a-figure">show each idea applied and in a figure</a>.</p></li>
+<p>This order combines the rules to <a href="../chapters/exercises.html#ask-before-defining">ask before defining</a>, to <a href="../chapters/note-units.html#lead-with-the-simplest-correct-form-of-a-definition">lead with the simplest correct form of a definition</a>, and to <a href="#/show-each-idea-applied-and-in-a-figure">show each idea applied and in a figure</a>.</p></li>
 <li><p><strong>Close the page by answering its motivating problem.</strong> After the last section, return to the problem in a short exercise and solution, and answer it with the ideas the page defined. Do not end with a recap that restates the page: the answer to the problem is the recap.</p></li>
 </ul>
 <p>To check a page, read only these parts of it, in order:</p>
@@ -605,184 +605,8 @@
 </div>
 </div>
 </section>
-<section id="build-every-unit-from-smaller-atomic-units" class="slide level2" data-number="3">
-<h2><span class="header-section-number">3</span> Build every unit from smaller atomic units</h2>
-</section>
-<section class="slide level2">
-
-<p>Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.</p>
-<p>This is the compositional approach of <a href="https://en.wikipedia.org/wiki/Modular_programming">modular programming</a>: a program is built from small, single-purpose modules that call one another, and a maintainer changes one module without reading the rest. The notes work the same way. A theorem links to the definitions it uses, a proof links to the lemmas it uses, and an expression is written with the named pieces it is built from.</p>
-<ul>
-<li>A display holds one idea. Name each meaningful sub-expression, give it a macro, and build the display from the names (see <a href="../chapters/notation.html#making-expressions-concise">Making expressions concise</a>).</li>
-<li>A div holds one <a href="../chapters/defining-terms.html#def-term">term</a> or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a>).</li>
-<li>A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.</li>
-<li>Never put a result in a <code>#rem-</code> div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, or <code>#prp-</code> div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an <code>#exm-</code> div.</li>
-<li>A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).</li>
-<li>A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.</li>
-<li>Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as <span class="math inline">\(\E{Z^2} = \var{Z} + \sqf{\E{Z}}\)</span> for any random variable <span class="math inline">\(Z\)</span>, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic (<a href="https://morrison-lab.github.io/mds/">mds</a>, <a href="https://morrison-lab.github.io/pds/">pds</a> or <a href="https://morrison-lab.github.io/sds/">sds</a>), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.</li>
-<li>A link replaces a repeated explanation. If a piece is already written, link to it instead of writing it a second time.</li>
-</ul>
-<p>When a unit still looks long, ask what could be named and moved out.</p>
-<div id="exm-atomic-units" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Splitting one long definition)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
-<blockquote>
-<p>❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients. <!-- check-term-links: allow: the quoted counter-example shows the wording to avoid, and the terms are not the point --></p>
-<p>✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both. <!-- check-term-links: allow: the quoted example names the estimator without defining it --></p>
-</blockquote>
-<p>The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.</p>
-</div>
-<div id="exm-one-point-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Splitting a remark that makes two points)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ One remark says that the prediction error of a <a href="../chapters/notation.html#def-fitted-value">fitted value</a> is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.</p>
-<p>✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.</p>
-</blockquote>
-<p>The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.</p>
-</div>
-</section>
-<section id="choose-a-remark-or-a-callout-by-what-the-block-is-about" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Choose a remark or a callout by what the block is about</h2>
-</section>
-<section class="slide level2">
-
-<p>A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.</p>
-<ul>
-<li>A remark (<code>#rem-</code>) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the <a href="../chapters/defining-terms.html#def-term">term</a> it names, as the “Name the synonyms” guideline in the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</li>
-<li>A callout (<code>.callout-*</code>) holds guidance to the reader that is not part of the mathematical development:
-<ul>
-<li><code>.callout-warning</code> holds a common mistake the reader might make.</li>
-<li><code>.callout-tip</code> holds study or software advice, such as an R idiom.</li>
-<li><code>.callout-note</code> holds course logistics or a note about the document itself.</li>
-</ul></li>
-</ul>
-<p>A limit on what a result says is a remark, because it is about the math. A mistake that readers often make when they apply the result is a callout, because it speaks to the reader.</p>
-<div id="exm-remark-or-callout" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Moving a software tip out of a remark)</strong></span> &nbsp;</p>
-<!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
-<blockquote>
-<p>❌ After the definition of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function">logistic function</a>, a remark says: “R’s <code>plogis()</code> computes this function.”</p>
-<p>✅ That sentence goes in a <code>.callout-tip</code> after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.</p>
-</blockquote>
-<p>The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.</p>
-</div>
-<p><span id="choose-unboxed-prose-or-a-div"></span></p>
-<!-- check-page-figures: allow: the examples are paired text rules about where a block goes, which no figure shows -->
-<p>What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> finds it by its frame. A frame around every paragraph tells the reader nothing.</p>
-<p>Give a block a div or a callout when it is one of these:</p>
-<ul>
-<li><strong>A definition</strong>: a <code>#def-</code> div, one <a href="../chapters/defining-terms.html#def-term">term</a> per div.</li>
-<li><strong>A result</strong>: a <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, <code>#prp-</code>, or <code>#cnj-</code> div. A claim that a later passage relies on is a result, even when the text states it in passing.</li>
-<li><strong>A proof</strong>: a <code>proof</code> div right after the result it proves.</li>
-<li><strong>An example</strong>: an <code>#exm-</code> div after the definition or result it illustrates.</li>
-<li><strong>An exercise and its solution</strong>: an <code>#exr-</code> div followed by a <code>#sol-</code> div.</li>
-<li><strong>Commentary on one block</strong>: a <code>#rem-</code> div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the <a href="#/choose-a-remark-or-a-callout-by-what-the-block-is-about">Choose a remark or a callout by what the block is about</a> section explains.</li>
-<li><strong>A definition from another page, restated in the notation of the page that uses it</strong>: a <code>.recall</code> div, as the <a href="../chapters/defining-terms.html#restate-a-definition-in-a-recall-div">recall div</a> rule describes.</li>
-<li><strong>A figure or a table</strong>: a <code>#fig-</code> or <code>#tbl-</code> div.</li>
-<li><strong>A recurring kind of block that no type above fits</strong>, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.</li>
-</ul>
-<p>Leave a block as unboxed prose when it does one of these:</p>
-<ul>
-<li><strong>Opens a page or a section</strong>: it says what the section covers and why the reader needs it.</li>
-<li><strong>Joins two blocks</strong>: it says how the next block follows from the last one.</li>
-<li><strong>Motivates a group of blocks</strong>: it gives the reason for studying a topic as a whole, not the reason for one definition or result.</li>
-<li><strong>Places the material in the course</strong>: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.</li>
-</ul>
-<p>To decide a borderline sentence, ask what it is about.</p>
-<ul>
-<li><strong>About one block</strong>: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.</li>
-<li><strong>About the passage</strong>: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.</li>
-<li><strong>A claim the notes rely on</strong>: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a> section later in this chapter).</li>
-</ul>
-<p>Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a <code>#def-</code> div followed by a <code>.callout-warning</code>. Two checks catch parts of this rule: <code>check-def-commentary</code> flags commentary inside a definition div, and <code>check-results-in-remarks</code> flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.</p>
-<div id="exm-course-overview-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Leaving a course overview unboxed)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the markup of two versions of one paragraph -->
-<p>A course page on machine learning opens with an overview that compares the field with statistics.</p>
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a aria-label="1"></a>::: {#rem-ml-and-statistics}</span>
-<span id="cb1-2"><a aria-label="2"></a>Machine learning and statistics both fit models to data.</span>
-<span id="cb1-3"><a aria-label="3"></a>This course emphasizes prediction rather than inference about parameters.</span>
-<span id="cb1-4"><a aria-label="4"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a aria-label="1"></a>Machine learning and statistics both fit models to data.</span>
-<span id="cb2-2"><a aria-label="2"></a>This course emphasizes prediction rather than inference about parameters.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a <a href="../chapters/defining-terms.html#def-term">term</a> in bold, such as <strong>supervised learning</strong>, <!-- check-term-links: allow: a markup example of a bolded keyword, not a use of the term --> that term would move to its own <code>#def-</code> div after the paragraph.</p>
-</div>
-<div id="exm-definition-out-of-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Moving a definition out of an opening paragraph)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the markup of two versions of one passage -->
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><a aria-label="1"></a>We now check how well a fitted line describes the data.</span>
-<span id="cb3-2"><a aria-label="2"></a>The **residual** of an observation is its outcome minus its fitted value.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a aria-label="1"></a>We now check how well a fitted line describes the data.</span>
-<span id="cb4-2"><a aria-label="2"></a></span>
-<span id="cb4-3"><a aria-label="3"></a>::: {#def-residual}</span>
-<span id="cb4-4"><a aria-label="4"></a><span class="fu"># Residual</span></span>
-<span id="cb4-5"><a aria-label="5"></a>The **residual** of an observation is its outcome minus its fitted value.</span>
-<span id="cb4-6"><a aria-label="6"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The first sentence opens the section, so it stays unboxed. The second sentence defines a <a href="../chapters/defining-terms.html#def-term">term</a> that later blocks use, so it moves to a <code>#def-</code> div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to <a href="../chapters/exercises.html#ask-before-defining">ask before defining</a> requires, and as the <a href="#/show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section later in this chapter requires. <!-- removed-content-ok: the sentence now links the two rules that it relies on, one of which moved to exercises.qmd --></p>
-</div>
-<div id="exm-transition-out-of-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Taking a transition out of a remark)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the markup of two versions of one sentence -->
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a aria-label="1"></a>::: {#rem-loss-to-risk}</span>
-<span id="cb5-2"><a aria-label="2"></a>A loss scores one prediction.</span>
-<span id="cb5-3"><a aria-label="3"></a>To compare models, we need a score for a whole model.</span>
-<span id="cb5-4"><a aria-label="4"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb6-1"><a aria-label="1"></a>A loss scores one prediction.</span>
-<span id="cb6-2"><a aria-label="2"></a>To compare models, we need a score for a whole model.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.</p>
-</div>
-</section>
-<section id="give-each-defined-term-its-own-div" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Give each defined term its own div</h2>
-</section>
-<section class="slide level2">
-
-<p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Defining terms clearly</a> covers what a good definition contains. For teaching materials, four further rules keep definitions findable.</p>
-<ul>
-<li>Replace a bolded keyword in running prose with a <code>#def-</code> div. A bolded keyword usually marks an inline definition.</li>
-<li>Define one term per <code>#def-</code> div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.</li>
-<li>Never nest one theorem-type div inside another. The rule covers <code>#def-</code>, <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, <code>#prp-</code>, <code>#cnj-</code>, <code>#exm-</code>, <code>#rem-</code>, <code>#exr-</code>, and <code>#sol-</code>. A special case, such as a linear evaluation <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, <!-- check-term-links: allow --> gets its own div after the general case, and the two link to each other.</li>
-<li>Keep only the definition in a <code>#def-</code> div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate <code>#thm-</code>, <code>#lem-</code> or <code>#prp-</code> div after it, with a proof where one is known. Each abstract div then gets its own example, as the rule below requires.</li>
-</ul>
-<p>Every <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, and <code>#prp-</code> div links each defined <a href="../chapters/defining-terms.html#def-term">term</a> that it uses to that term’s definition (Ezra, 2026-11-09), with <code>@def-id</code> or a link to the <code>#def-id</code> anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an <code>&lt;!-- check-result-definition-links: allow: reason --&gt;</code> comment. The <code>check-result-definition-links</code> check warns on a result div a pull request edits that links no definition.</p>
-<p>Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.</p>
-</section>
-<section id="state-the-notation-and-its-alternatives" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> State the notation and its alternatives</h2>
-</section>
-<section class="slide level2">
-
-<p>When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as <span class="math inline">\(\nonnegints\)</span> or <span class="math inline">\(\posints\)</span> to make the choice explicit.</p>
-</section>
-<section id="lead-with-the-simplest-correct-form-of-a-definition" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Lead with the simplest correct form of a definition</h2>
-</section>
-<section class="slide level2">
-
-<p>Define a quantity in the form that needs the fewest symbols, and state the textbook form as a theorem that follows. For example, define <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> as the mean squared deviation <span class="math inline">\(\operatorname{E}\left[\operatorname{devn}(X)^2\right]\)</span>, where <span class="math inline">\(\operatorname{devn}(X) = X - \operatorname{E}[X]\)</span>, and then prove that it equals <span class="math inline">\(\operatorname{E}[X^2] - (\operatorname{E}[X])^2\)</span>.</p>
-<p>Parsimony outranks convention when choosing a primary definition. The conventional form still appears in the notes, as a named result.</p>
-</section>
-<section id="reuse-one-written-version-of-each-result" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Reuse one written version of each result</h2>
-</section>
-<section class="slide level2">
-
-<p>When several courses or repositories have already written the same definition, theorem, or exercise, compare the versions on notation, decomposition, parsimony, and clarity. Use the best one, or merge them, and make it the single copy. Other places include or link to that copy instead of keeping a second wording that can drift.</p>
-</section>
-<section id="match-datasets-and-assignments-to-the-reference-texts" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Match datasets and assignments to the reference texts</h2>
+<section id="match-datasets-and-assignments-to-the-reference-texts" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Match datasets and assignments to the reference texts</h2>
 </section>
 <section class="slide level2">
 
@@ -795,8 +619,8 @@
 </ul>
 <p>Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.</p>
 </section>
-<section id="use-real-data-and-compute-every-number" class="slide level2" data-number="10">
-<h2><span class="header-section-number">10</span> Use real data and compute every number</h2>
+<section id="use-real-data-and-compute-every-number" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Use real data and compute every number</h2>
 </section>
 <section class="slide level2">
 
@@ -817,7 +641,7 @@
 </div>
 </div>
 <div id="exm-toy-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
+<p><span class="theorem-title"><strong>Example 7 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
 </div>
 <ul>
 <li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.</li>
@@ -830,7 +654,7 @@
 <li>Never type or paste output. The page shows what the code printed when the page was rendered, and each number in the prose comes from inline code. A number typed into prose goes stale when the data or the code changes.</li>
 </ul>
 <div id="exm-show-data-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Showing the data at first mention)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Showing the data at first mention)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Slides 3 to 9 discuss the spam data’s 57 predictors, its class imbalance, and the loss <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> we will minimize. Slide 10 shows a table of the first rows.</p>
 <p>✅ Slide 3 introduces the spam data and shows a table of its first rows and a plot of one predictor by class. Slides 4 to 10 discuss the predictors, the class imbalance, and the loss function, and refer back to that table and plot.</p>
@@ -838,7 +662,7 @@
 <p>The ✅ version lets every later slide refer to something the reader has already seen.</p>
 </div>
 <div id="exm-toy-data-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Showing a toy dataset as a table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The dataset has one input: <span class="math inline">\(x = 0, 1\)</span> with <span class="math inline">\(y = 0\)</span>, and <span class="math inline">\(x = 3, 4\)</span> with <span class="math inline">\(y = 1\)</span>.</p>
 <p>✅ <a href="#/tbl-toy-dataset" class="quarto-xref">Table&nbsp;1</a> shows the toy dataset, which has one input.</p>
@@ -886,8 +710,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ✅ version puts each observation’s input and outcome side by side in one row, and gives the table a label and a caption, as every table needs.</p>
 </div>
 </section>
-<section id="store-structured-data-in-structured-formats" class="slide level2" data-number="11">
-<h2><span class="header-section-number">11</span> Store structured data in structured formats</h2>
+<section id="store-structured-data-in-structured-formats" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Store structured data in structured formats</h2>
 </section>
 <section class="slide level2">
 
@@ -900,8 +724,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>A short list that no other page reads can stay as prose.</li>
 </ul>
 </section>
-<section id="pair-exploratory-data-analysis-with-plots" class="slide level2" data-number="12">
-<h2><span class="header-section-number">12</span> Pair exploratory data analysis with plots</h2>
+<section id="pair-exploratory-data-analysis-with-plots" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Pair exploratory data analysis with plots</h2>
 </section>
 <section class="slide level2">
 
@@ -915,8 +739,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Give each plot the figure treatment in <a href="#/make-figures-accessible">Make figures accessible</a>.</li>
 </ul>
 </section>
-<section id="show-each-idea-applied-and-in-a-figure" class="slide level2" data-number="13">
-<h2><span class="header-section-number">13</span> Show each idea applied and in a figure</h2>
+<section id="show-each-idea-applied-and-in-a-figure" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Show each idea applied and in a figure</h2>
 </section>
 <section class="slide level2">
 
@@ -950,8 +774,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><p>Pair every geometric claim with a figure nearby (Ezra, 2026-11-16). A claim such as “the loss function has elliptical contours” or “the penalty function has circular contours centered at the origin” asks the reader to see a shape, so show the shape in a plot or diagram within a few lines of the claim, and cite it with <code>@fig-id</code>. The <code>check-geometric-figures</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> reports, in a pull request, each added line that has no figure within 40 lines or in an enclosing div and says one of these: contour, ellipse, circle, level set, tangent line, hyperplane, decision boundary, perpendicular, “projects onto”, “geometrically”, or right angle. A <code>&lt;!-- no-figure: reason --&gt;</code> comment nearby exempts a claim that no figure can show (<a href="https://github.com/Morrison-Lab/gha/issues/2044">gha#2044</a>). A check sees only that some figure is near. It cannot see that the figure shows the claim, so the Claude review checks that the figure draws the shapes the sentence names.</p></li>
 </ul>
 </section>
-<section id="introduce-a-specific-case-as-a-specific-case" class="slide level2" data-number="14">
-<h2><span class="header-section-number">14</span> Introduce a specific case as a specific case</h2>
+<section id="introduce-a-specific-case-as-a-specific-case" class="slide level2" data-number="8">
+<h2><span class="header-section-number">8</span> Introduce a specific case as a specific case</h2>
 </section>
 <section class="slide level2">
 
@@ -967,8 +791,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>✅ Consider a binary logistic regression classifier in two dimensions with parameter vector <span class="math inline">\([-2, 1, 0.5]'\)</span>.</p>
 </blockquote>
 </section>
-<section id="make-figures-accessible" class="slide level2" data-number="15">
-<h2><span class="header-section-number">15</span> Make figures accessible</h2>
+<section id="make-figures-accessible" class="slide level2" data-number="9">
+<h2><span class="header-section-number">9</span> Make figures accessible</h2>
 </section>
 <section class="slide level2">
 
@@ -979,8 +803,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not cross-reference an interactive figure from prose, because the PDF format renders no figure for it, so the reference has no target there (observed when rendering lecture notes to PDF).</li>
 </ul>
 </section>
-<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="16">
-<h2><span class="header-section-number">16</span> Split a page before it grows too long</h2>
+<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="10">
+<h2><span class="header-section-number">10</span> Split a page before it grows too long</h2>
 </section>
 <section class="slide level2">
 
@@ -1006,8 +830,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.</li>
 </ul>
 </section>
-<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="17">
-<h2><span class="header-section-number">17</span> Keep sibling headings to about five</h2>
+<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="11">
+<h2><span class="header-section-number">11</span> Keep sibling headings to about five</h2>
 </section>
 <section class="slide level2">
 
@@ -1021,8 +845,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The <code>check-heading-siblings</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1390">gha#1390</a>) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.</p>
 </section>
-<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="18">
-<h2><span class="header-section-number">18</span> Fold a one-paragraph section into its neighbor</h2>
+<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="12">
+<h2><span class="header-section-number">12</span> Fold a one-paragraph section into its neighbor</h2>
 </section>
 <section class="slide level2">
 
@@ -1035,8 +859,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not delete the content: move it to the section it belongs to.</li>
 </ul>
 </section>
-<section id="structure-slides-for-the-reader" class="slide level2" data-number="19">
-<h2><span class="header-section-number">19</span> Structure slides for the reader</h2>
+<section id="structure-slides-for-the-reader" class="slide level2" data-number="13">
+<h2><span class="header-section-number">13</span> Structure slides for the reader</h2>
 </section>
 <section class="slide level2">
 
@@ -1056,12 +880,12 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.</li>
 </ul>
 </section>
-<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="20">
-<h2><span class="header-section-number">20</span> Give each concept in a note sheet its own row</h2>
+<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="14">
+<h2><span class="header-section-number">14</span> Give each concept in a note sheet its own row</h2>
 </section>
 <section class="slide level2">
 
-<p>A note sheet is a reference table of formulas with brief labels and no prose. This is one case of <a href="#/build-every-unit-from-smaller-atomic-units">building every unit from smaller atomic units</a>. Give each concept its own row. A row holds one formula and one short label.</p>
+<p>A note sheet is a reference table of formulas with brief labels and no prose. This is one case of <a href="../chapters/note-units.html#build-every-unit-from-smaller-atomic-units">building every unit from smaller atomic units</a>. Give each concept its own row. A row holds one formula and one short label.</p>
 <ul>
 <li>Never put two definitions in one row.</li>
 <li>Never merge rows to save space. Find the room another way, such as a smaller table font or a second table beside the first.</li>
@@ -1070,7 +894,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1078,8 +902,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.</p>
 </div>
 </section>
-<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="21">
-<h2><span class="header-section-number">21</span> Order a note sheet from complex sections to atomic rows</h2>
+<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="15">
+<h2><span class="header-section-number">15</span> Order a note sheet from complex sections to atomic rows</h2>
 </section>
 <section class="slide level2">
 
@@ -1093,7 +917,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1101,8 +925,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.</p>
 </div>
 </section>
-<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="22">
-<h2><span class="header-section-number">22</span> Talk about the ideas, not the notes</h2>
+<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="16">
+<h2><span class="header-section-number">16</span> Talk about the ideas, not the notes</h2>
 </section>
 <section class="slide level2">
 
@@ -1138,8 +962,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>where to get a copy of the data.</li>
 </ul>
 </section>
-<section id="refute-common-misconceptions" class="slide level2" data-number="23">
-<h2><span class="header-section-number">23</span> Refute common misconceptions</h2>
+<section id="refute-common-misconceptions" class="slide level2" data-number="17">
+<h2><span class="header-section-number">17</span> Refute common misconceptions</h2>
 </section>
 <section class="slide level2">
 
@@ -1151,7 +975,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1159,8 +983,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.</p>
 </div>
 </section>
-<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="24">
-<h2><span class="header-section-number">24</span> Write grading rubrics as checklists</h2>
+<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="18">
+<h2><span class="header-section-number">18</span> Write grading rubrics as checklists</h2>
 </section>
 <section class="slide level2">
 
@@ -1175,24 +999,24 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><span id="turn-a-rubric-into-a-peer-review-checklist"></span>Turn the rubric of a report or project into a checklist for peer review <span class="citation" data-cites="timbers2026ten">(<a href="#/references" role="doc-biblioref" onclick="">Timbers and Çetinkaya-Rundel 2026</a>, rule 8)</span>. Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb7-1"><a aria-label="1"></a>Grading (6 points):</span>
-<span id="cb7-2"><a aria-label="2"></a></span>
-<span id="cb7-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
-<span id="cb7-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
-<span id="cb7-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
-<span id="cb7-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a aria-label="1"></a>Grading (6 points):</span>
+<span id="cb1-2"><a aria-label="2"></a></span>
+<span id="cb1-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
+<span id="cb1-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
+<span id="cb1-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
+<span id="cb1-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>
 </section>
-<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="25">
-<h2><span class="header-section-number">25</span> Credit other courses without summarizing them</h2>
+<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="19">
+<h2><span class="header-section-number">19</span> Credit other courses without summarizing them</h2>
 </section>
 <section class="slide level2">
 
@@ -1203,23 +1027,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.</li>
 </ul>
 </section>
-<section id="finish-each-unit-completely" class="slide level2" data-number="26">
-<h2><span class="header-section-number">26</span> Finish each unit completely</h2>
-</section>
-<section class="slide level2">
-
-<p>Complete each sentence, step, <a href="../chapters/defining-terms.html#def-term">term</a>, result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:</p>
-<ul>
-<li><strong>Sentence.</strong> Write each sentence <a href="../chapters/mathematical-writing.html#write-each-sentence-in-words-or-in-math-not-both">in words or in math, not both</a>, so a hybrid becomes one complete sentence of each kind.</li>
-<li><strong>Step.</strong> Give each operation <a href="notation/one-operation-per-step.qmd">its own line and justification</a>, and do not “cancel” several operations as one step.</li>
-<li><strong>Term.</strong> <!-- check-term-links: allow --> <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a>, and keep equalities and equivalences out of the definition by stating them as results.</li>
-<li><strong>Result.</strong> <a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Restate a result</a> first derived in a solution as a theorem after the exercise, so the result stands alone.</li>
-<li><strong>Exercise.</strong> <a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Split an exercise with several parts</a>, so each exercise asks for one thing.</li>
-</ul>
-<p>When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.</p>
-</section>
-<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="27">
-<h2><span class="header-section-number">27</span> Rules that apply to all writing</h2>
+<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="20">
+<h2><span class="header-section-number">20</span> Rules that apply to all writing</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
