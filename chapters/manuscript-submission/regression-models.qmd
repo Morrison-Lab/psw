@@ -1,0 +1,68 @@
+Say what the model is for,
+because the purpose decides which numbers belong in the paper [@carlin2025uses]:
+
+- **To describe a difference or an effect of one variable:**
+  report the estimate for that variable, with its interval.
+- **To predict:**
+  report how well the model predicts new data.
+  The model's [coefficients](@lds:def-parameter) do not show how well it predicts.
+
+When the model describes one variable of interest,
+give the reader these details with the estimate:
+
+- the outcome, with its units;
+- the two values being compared, such as smokers and nonsmokers,
+  or the size of the increase, such as 10 pounds;
+- the other variables in the model, and how each was coded;
+- the reference group of each [categorical variable](@sds:def-categorical-var) that the table shows;
+- the number of [observations](@sds:def-observation) that the model used.
+
+A review of 95 health papers from 2019 that used [linear regression](@sds:def-linear-regression)
+found that 58% reported a measure of uncertainty, such as an interval or a standard error [@jones2025regression].
+
+Do not interpret the coefficients of the other variables as if each were a main finding.
+You chose those variables to make the comparison of interest fair,
+not to make their own comparisons fair.
+@westreich2013table2 call this mistake the "Table 2 [fallacy](citations-evidence.qmd#def-fallacy)",
+after the table where such coefficients usually appear.
+It has two causes:
+
+- **The coefficient answers a different question:**
+  a coefficient holds every other variable in the model fixed,
+  so it leaves out whatever part of an effect passes through them.
+- **Its confounders may be missing:**
+  the variables that make one comparison fair need not make another one fair.
+
+They advise showing only the estimates for the variable of interest,
+and naming the other variables in a footnote.
+If a second variable matters to your question,
+choose a model for it separately.
+
+::: {#exm-regression-report}
+
+### Reporting a model of birth weight
+
+<!-- no-figure: the example compares two sentences about one fitted model -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R: lm(bwt ~ smoke + age + lwt + factor(race), MASS::birthwt), n = 189. smoke: -401.7 (-617.3, -186.2); lwt: 4.0 per pound (0.6, 7.4). -->
+
+Suppose a study asks how birth weight differs between mothers who smoke and mothers who do not.
+It fits a [linear regression](@sds:def-linear-regression) to the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+
+> ❌ Smoking lowered birth weight by 402 g,
+> and each extra pound of the mother's weight raised it by 4 g.
+>
+> ✅ Among mothers of the same age, weight, and race,
+> we estimated that babies of mothers who smoked during pregnancy
+> weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not.
+> *Table note:* Linear regression of birth weight in grams on 189 births,
+> with age in years and weight in pounds as straight lines,
+> and three race categories.
+> We chose these variables to compare smokers with similar nonsmokers,
+> so we do not report their coefficients. <!-- check-term-links: allow: linked in the text above the example -->
+
+The ❌ version gives no interval and does not name the other variables.
+It also reads the coefficient of the mother's weight as an effect,
+although nobody checked which variables that comparison needs.
+
+:::

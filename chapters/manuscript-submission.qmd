@@ -153,6 +153,8 @@ Give enough detail that another analyst could reproduce the analysis:
 
 ## Results
 
+### Order of the Results
+
 - Open with the analytic sample and its characteristics (Table 1).
 - Report the primary outcome, then secondary outcomes,
   then sensitivity analyses,
@@ -162,6 +164,10 @@ Give enough detail that another analyst could reproduce the analysis:
   Do not restate every cell.
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
+
+### Estimates from a regression model {#regression-models}
+
+{{< include manuscript-submission/regression-models.qmd >}}
 
 ## Discussion
 
