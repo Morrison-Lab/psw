@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 19:02:22 (PST)
+Last modified: 2026-12-24 22:35:06 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -483,7 +483,7 @@ Choose the type of a result by the role the result plays, following the standard
 
 - `#thm-`, a theorem: a central result of the page, one that the reader should remember and that later results build on.
 - `#prp-`, a proposition: a result worth stating for its own sake, but smaller or more elementary than a theorem.
-- `#lem-`, a lemma: a result stated mainly as a step in the proof of another result. A general fact extracted from a proof, as the section [Build every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units) asks, is a lemma while proofs are its only use, and becomes a proposition once readers need it for its own sake.
+- `#lem-`, a lemma: a result stated mainly as a step in the proof of another result. A general fact extracted from a proof, as the section [Build every unit from smaller atomic units](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units) asks, is a lemma while proofs are its only use, and becomes a proposition once readers need it for its own sake.
 - `#cor-`, a corollary: a result that follows directly from one earlier result, with little or no further proof, such as a special case of that result. Name that earlier result in the corollary’s statement or its proof.
 
 When more than one name fits, test the names in the order corollary, lemma, theorem, proposition, and use the first one that fits. For example, on a page about [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression), the symmetry of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), ${\operatorname{expit}\mathopen{}\left(-\eta\right)\mathclose{}} = 1 - {\operatorname{expit}\mathopen{}\left(\eta\right)\mathclose{}}$, is a proposition. The identity is elementary, but readers need it for its own sake, because it shows that the model treats the two classes alike. State each result once, with one type, and link to that div instead of restating the result under another type.
