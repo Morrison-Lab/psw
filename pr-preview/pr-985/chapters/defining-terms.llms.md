@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:45:55 (PST)
+Last modified: 2026-12-25 10:03:42 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -38,13 +38,13 @@ Clear definitions are essential to effective scientific writing. Every specializ
 
 # 1 Guidelines for defining terms
 
-Follow these principles when introducing new [term](#def-term)s:
+The [Linking terms and making assumptions explicit](../chapters/referring-to-terms.llms.md) chapter gives the rules for linking a [term](#def-term) to its definition, and for stating each fact that a sentence relies on. The [Naming statistical quantities](../chapters/statistical-terms.llms.md) chapter adds rules for statistical terms, such as “error” and “mean”. Follow these principles when introducing new terms:
 
 - **Provide explicit definitions:** State clearly what a term means, rather than assuming readers will understand from context.
 
 - **Be concise:** Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the principle *Follow every definition with an example that has a figure*), and the HTML comments that exempt it from checks, listed in that principle. The reader never sees these comments.
 
-- **State technical definitions and results in both prose and a display equation:** Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “a value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](#def-rss)” *and* as
+- **State technical definitions and results in both prose and a display equation:** Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “a value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](#def-rss)” *and* as
 
   $$\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}}\in \arg \min_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} \operatorname{RSS}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}), \tag{1}$$
 
@@ -58,7 +58,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Open a definition with the bold [term](#def-term) as its subject:** Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The **[variance](#def-variance-expression-and-prose)** of a random variable $X$ is the [population](#def-population) mean of the squared deviation of $X$ from its population mean,” followed by the equation ${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$. Do not open with the expression and name the term afterward, as in “${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$ is the variance of $X$.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.
 
-- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 19](#exm-activity-quality-estimation)).
+- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 14](#exm-activity-quality-estimation)).
 
 - **Name a function’s inputs as arguments, and make the analyst’s choice the subject:** Do not say that a function’s inputs “vary”. The word suggests that they are random variables (Ezra, 2026-11-19, on lds#3003). Do not call the data “fixed” or “held fixed” either, because that is idiom and not a term. Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead. When the analyst picks the object being defined, such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), open the definition with that choice, and say “optimizes” in place of “minimizes or maximizes.” For example, write “An objective function is a function of a model’s parameters that we choose, and that training then optimizes. Its only arguments are the parameters, although its defining expression can use the data.” Do not write “the quantity training optimizes as the parameters vary while the data are fixed.” That sentence hides the analyst’s choice, makes the parameters sound random, and leaves the reader to guess what “fixed” means.
 
@@ -121,7 +121,7 @@ Follow these principles when introducing new [term](#def-term)s:
 
   which is symmetric in $X$ and $Y$ at a glance, and not as ${\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). The other forms are results that follow from the definition.
 
-- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $k$ degrees of freedom by its pdf
+- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $k$ degrees of freedom by its probability density function
 
   $$f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),$$
 
@@ -152,79 +152,12 @@ Follow these principles when introducing new [term](#def-term)s:
 
 - **Give a definition a symbol when the object recurs in formulas:** Introduce a new symbol or macro for a defined term when the term appears in at least two formulas. A term that appears only in words, such as “pairwise disjoint”, needs no symbol. A term that recurs in formulas, such as a level set, needs one, so the reader sees the same object written the same way each time. Give the term its own macro even when the macro prints an expression built from other symbols (Ezra, 2026-11-12). For example, the squared prediction error gets its own macro, which prints the prediction-error symbol squared. Every use then goes through that macro, so a single glyph can replace the expression later by editing one line. Define the symbol by the term’s most literal meaning, such as the preimage of a single value for a level set. No check can decide this rule, because whether a term “recurs” depends on how the notes use it, so a reviewer judges it.
 
-- **Define and link every technical term at its first use in each div:** Inside a definition, theorem, example or other div, link a technical term to its formal definition the first time it appears in that div. Outside divs, link it the first time it appears in each prose passage. A link in an earlier div does not carry over, because readers jump into the middle of a page. Link once per div or passage, not at every mention. If the term has no formal definition yet, write the definition in its own definition div, then link to it. Never define a term inline inside another div, because an inline definition cannot be linked to from anywhere else. In a series of related documents, such as course notes, first look for a definition in an earlier document and link to it if one exists. Otherwise write the definition in the earliest document that needs the term. A passage is the prose outside divs between one heading and the next, and each div counts separately from the passage around it and from every other div. For example, if a div defines noise as the outcome minus the “true function”, link the term as `[true function](#def-true-function)`, and first add a definition div with that ID if the document lacks one. A counterexample: the definition of noise links “mean”. The example block after it also uses “mean”, but without a link, wrongly assuming the earlier link carries over. The example block should link “mean” at its own first use.
-
-- **Link the longest defined phrase:** When a longer phrase has its own definition, link the whole phrase to that definition, not a shorter term inside it. For example, link `[logistic regression](#def-logistic-regression)`, not “logistic `[regression](#def-regression)`”. The shorter term names a different concept, so linking it sends the reader to the wrong definition. Link the shorter term only where it stands alone. The same holds when the definition is on another page or site: write `[likelihood ratio test](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lrt-stat)`, not “`[likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik)` ratio test”, which sends the reader to the definition of likelihood, a different concept. If no definition titled with the whole phrase exists, link the phrase to the closest definition that covers it, here the likelihood ratio statistic, and the check then learns the phrase. The `check-term-links` check in [gha](https://github.com/Morrison-Lab/gha/pull/1220) flags a partial link.
-
-- **Link a flagged term; never delete it:** When a check reports a technical [term](#def-term) as unlinked, link the term to its definition, and write the definition first if none exists. Never delete the term, or replace it with a vaguer word, to quiet the check (Ezra, 2026-11-20). For example, write “a `[finite set](#def-finite-set)`”, not “a set” because the check flagged “finite set”. The sentence needs the term, so deleting it passes the check and makes the sentence less precise.
-
-- **Link the term where the sentence uses it, not in a parenthetical list:** Write the name as a link inside the sentence that needs it. Do not name the concepts in the sentence and then list their definitions in a parenthetical after it. For example, write `the expected squared prediction error is the sum of the squared [bias](#def-bias), the [variance](#def-variance), and the [residual variance](#def-residual-variance)`, not `the expected squared prediction error is the sum of the squared bias, the variance, and the residual variance (definitions: [bias](#def-bias), [variance](#def-variance), [residual variance](#def-residual-variance))`. The same holds for a source: link the term’s words to the source’s page instead of adding a numbered citation after them, as [Link the words, not a trailing citation](../chapters/citations-evidence.llms.md#link-the-words) describes. The parenthetical makes the reader read each term twice, and it separates the link from the place where the term does its work. If a term sits inside math, where a link cannot go, name the term in words in the sentence and link those words. The same holds for a single term: write `[gradient descent](gradient-descent.qmd)`, not `gradient descent ([Gradient Descent](gradient-descent.qmd))`. The `check-quarto-prose` check in [gha](https://github.com/Morrison-Lab/gha/pull/1271) flags a parenthetical that opens with `(definition:` or `(definitions:`, and the `check-avoided-words` check flags a parenthetical that holds only a link ([gha#2034](https://github.com/Morrison-Lab/gha/issues/2034)).
-
-- **Name the content type when you refer to a title:** When text refers to a section, subsection, chapter, page, book, article, or video by its title, name the type of content beside the title, and link only the title. The type tells the reader what they will land on, and a bare title reads as a term or a name, not as a place to go. In the PDF, where a link is plain text, the type word still says what the title names.
-
-  > ❌ For the trade-offs, see `[Practical considerations](#practical-considerations)`.
-  >
-  > ✅ For the trade-offs, see the `[Practical considerations](#practical-considerations)` section.
-
-  The same holds off-site: write “the book *Title*” or “the article [Title](https://example.org)”, not the title alone. A `@sec-` crossref renders its own “Section n” label. It needs no type word. The `check-title-references` check in gha ([gha#2048](https://github.com/Morrison-Lab/gha/pull/2048)) flags a link whose text is the title of the heading or page it targets, written in the title’s case, with no type word beside it. It cannot see a book, article, or video. Their titles live off-site, so check those by hand.
-
-- **Do not presuppose what the reader has not encountered:** A definite noun phrase, one that starts with “the”, presupposes that the reader already knows what it refers to. “Fit a line to the synthetic data” is unjustified if no earlier sentence has said which data these are, or where they came from. Check each “the …” phrase for a referent the reader has already seen. If there is none, introduce the referent first, or write “a” or “some” in place of “the”. Then link each definite noun phrase to what it refers to, with a cross-reference such as `[the synthetic data](#exm-synthetic-data)`, so that a reader who has forgotten or skipped the referent can find it. Skip the link when the referent is introduced in the same div, or in the same prose passage, as the phrase. Inside a div, the antecedent has to be in that div: an earlier div does not count, because readers jump into the middle of a page. For example, an exercise that says “Explain the labels” with no labels named in it has no antecedent, even if an earlier exercise names some. Name the labels in the exercise, or link them to where they are introduced. A personal pronoun (“it”, “its”, “they”, “them”, or “their”) follows the same rule, and a link cannot repair it, so name the referent in the div. For example, a solution that opens “It fails.” or that says “the relationship between them” sends the reader back through earlier divs. Write “The step fails.” or “the relationship between the email and its label” instead. The `check-definite-antecedents` check in [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
-
-- **Write “the” in mathematics only for an object shown to be unique:** In a mathematical statement, “the” also claims that exactly one such object exists, as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic. Write “a minimizer of the loss function $L$” until the text has shown that $L$ has exactly one minimizer, and “the minimizer of $L$” only after the proof of uniqueness. A loss function with two minimizers has no “the minimizer”, so a sentence about “the minimizer” claims a fact that is false for that loss.
-
-- **Turn a [presupposition](#def-presupposition) into an explicit [entailment](#def-entailment):** A sentence can carry a fact as an entailment or as a presupposition.
-
-  > **NOTE:**
-  > **Definition 3 (Entailment)** An **entailment** of a sentence is a statement that must be true if the sentence is true, and need not be true if the sentence is false.
-
-  > **NOTE:**
-  > **Example 5 (A test error that entails a bound)** The sentence “the model’s test error is 0.12” has the [entailment](#def-entailment) “the model’s test error is below 0.2”. Its negation, “the model’s test error is not 0.12”, leaves open a test error of 0.3, so the bound need not hold when the sentence is false.
-
-  > **NOTE:**
-  > **Definition 4 (Presupposition)** A **presupposition** of a sentence is a statement that must be true whether the sentence is true or false.
-
-  > **NOTE:**
-  > **Example 6 (A test error that presupposes a test set)** The sentence “the model’s test error is 0.12” has the [presupposition](#def-presupposition) “the model was evaluated on a test set”. Its negation, “the model’s test error is not 0.12”, still speaks of the model’s test error, so it takes the test set for granted too. The bound “the model’s test error is below 0.2” from [Example 5](#exm-entailment) is not a presupposition, because the negation does not imply it. The test set is not an [entailment](#def-entailment) of the sentence, because it does not depend on whether the sentence is true.
-
-  To tell the two apart, negate the sentence: an [entailment](#def-entailment) does not survive the negation, but a [presupposition](#def-presupposition) does. A reader can miss a presupposition, and cannot check or dispute a claim that the text never makes. Wherever you can, state the presupposed fact as a claim of its own, before the sentence that relies on it, so that the text asserts it as an entailment, as the [Stating assumptions before using them](../chapters/notation.llms.md#stating-assumptions-before-using-them) section describes.
-
-  > **NOTE:**
-  > **Example 7 (Asserting a categorical outcome)**  
-  >
-  > > ❌ Let $Y\in \{0, 1\}$ be the individual’s true class of the outcome.
-  > >
-  > > ✅ Assume the outcome is binary, with its two classes labeled 0 and 1. Let $Y\in \{0, 1\}$ be the individual’s true class.
-  >
-  > The phrase “the individual’s true class of the outcome” has the [presupposition](#def-presupposition) that the outcome is categorical, because only a categorical outcome has classes. The negation, “$Y$ is not the individual’s true class of the outcome”, still takes the classes for granted. The ✅ version asserts the assumption, and a reader can see from it that the definition does not cover a numeric outcome.
-
-  > **NOTE:**
-  > **Example 8 (Asserting that functional programming is a style)**  
-  >
-  > [“Previewing functional programming”](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#what-functional-programming-is), a section of the ifp notes, had this opening sentence as of 2026-12-24, shown with its rewrite:
-  >
-  > > ❌ This section previews the whole style.
-  > >
-  > > ✅ Functional programming is a style of programming, one of several ways to write a program.
-  >
-  > The heading tells the reader what “the whole style” refers to, and a reader can accept the phrase without noticing what it takes for granted. The phrase has the [presupposition](#def-presupposition) that functional programming is a style, which nothing before it says. The negation, “This section does not preview the whole style”, still takes that for granted. The ✅ version makes the classification the claim of the sentence, and the phrase “what the style does well”, later in the same section, can then rely on it. The ✅ version also drops “This section previews”, because a sentence should be [about the subject, not about the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text).
-
-- **Use a deductive connective only before an entailment:** Write “so”, “thus”, “therefore”, “hence”, or “it follows that” before a claim only when the claim is an [entailment](#def-entailment) of the claims before it. A deductive connective tells the reader that the new claim must be true whenever the earlier claims are. When the new claim adds a choice, a convention, or a further assumption, state it as a claim of its own, joined by “and”, “with”, or a new sentence.
-
-  > **NOTE:**
-  > **Example 9 (Coding a binary outcome)**  
-  >
-  > > ❌ Suppose the outcome is a binary variable, so its two classes are 0 and 1.
-  > >
-  > > ✅ Suppose the outcome is a binary variable, with its two classes coded as 0 and 1.
-  >
-  > A binary variable has two classes, but being binary does not fix the numbers that name them: a coding of $-1$ and $1$, or of “no” and “yes”, fits a binary variable too. The 0/1 coding is a choice and not an [entailment](#def-entailment) of “binary”. The ✅ version states the coding as a second assumption, joined by “with”.
-
 - **Provide examples and counterexamples:** Every definition should include at least one concrete example that illustrates how the term is used, and at least one counterexample: a case that looks as if it fits the definition but does not. The example shows what the term covers; the counterexample shows where its boundary is, which is often where readers misapply it. Put each in its own example block after the definition.
 
 - **Give each term its own definition block:** In a Quarto document, put every definition in its own `#def-` div (see [Using theorem environments in Quarto](#using-theorem-environments-in-quarto)), one term per div, with commentary after the div rather than inside it, in a remark block (`#rem-`) when it is about the concept. Never nest one theorem-type block (any of the prefixes listed in [Using theorem environments in Quarto](#using-theorem-environments-in-quarto), such as `#def-`, `#exm-`, `#exr-`, `#sol-` or `#rem-`) inside another; give each its own div, in order. A bolded term in running prose is usually an inline definition that belongs in a div, including a term defined in passing. Give closely related terms separate divs too: only full synonyms share one (see *Name the synonyms* below). For example, the left and right distributive laws are two properties, each with its own identifier, example and exercise, so define them in two divs. A reader who needs one of them can then link to exactly that one.
 
   > **NOTE:**
-  > **Example 10 (Splitting two related definitions)**  
+  > **Example 5 (Splitting two related definitions)**  
   >
   > > ❌ **Definition (distributive laws).** Multiplication *distributes over addition on the left* if $a(b + c) = ab + ac$ and *on the right* if $(a + b)c = ac + bc$.
   > >
@@ -280,84 +213,35 @@ Follow these principles when introducing new [term](#def-term)s:
 
   No pattern check can tell a misleading name from an accurate one, so a reviewer enforces this rule (see the [Name a quantity for what it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is) section).
 
-- **Distinguish estimands from estimators:** An *estimand* is the quantity a study is after, defined on the population or the data-generating distribution; an *estimator* is the rule that computes an estimate of it from a sample. Define a quantity first as its estimand, then give the estimator that targets it, and keep the two in separate notation (for example, $\theta$ and $\hat\theta$). A definition that gives only the sample formula hides what the formula estimates, and invites the reader to treat one sample’s value as the quantity itself. Keep that order across the whole document, not only within one definition: the estimand’s definition, with its exercise and example, comes before the estimator’s, and the estimator’s definition links back to it. For example, define the risk of a model, its expected loss on new data, before the empirical risk, its average loss on the training data; define the population mean before the sample mean, and a parameter before its maximum likelihood estimate. Reading the estimator first leaves the reader with a formula and no answer to the question of what it is for. When several related quantities are defined together, give a table with one row per quantity and a column each for its name, its estimand and its estimator. For a binary classifier with prediction $\hat Y$ of the true class $Y$, and counts $\text{TP}$, $\text{FP}$, $\text{FN}$ and $\text{TN}$ from a test set of size $n$:
-
-  | Name | Estimand | Estimator |
-  |----|----|----|
-  | Accuracy | $\Pr(\hat Y = Y)$ | $(\text{TP} + \text{TN}) / n$ |
-  | Precision | $\Pr(Y = 1 \mid \hat Y = 1)$ | $\text{TP} / (\text{TP} + \text{FP})$ |
-  | Recall | $\Pr(\hat Y = 1 \mid Y = 1)$ | $\text{TP} / (\text{TP} + \text{FN})$ |
-
-  The precision of a classifier is a property of the classifier and the population it is used on; $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
-
-  With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say. This answers Ezra’s review question “over explaining?” on such a note in lds (2026-12-24). Where the estimand is still defined later in the document, move its definition first.
-
-  > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\widehat{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
-  >
-  > ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\widehat{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
-
-  Three places still explain the hat:
-
-  - a page that introduces the hat convention for estimates;
-  - an exercise that asks what the hat means;
-  - a note on a clash between the hat and another use of the same mark.
-
-  Writers and reviewers apply the rule in these steps:
-
-  - **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example, unless it is one of the three places above.
-  - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
-
-- **Name the target of every estimator and predictor:** Every estimator has one target estimand, and the definition says which. A prediction is not an estimator of a mean. Its estimand is the observed outcome value of a new data point, not the population mean of that outcome. For example, the fitted model at $x$ is an estimator of the mean function value $\mu(x)$, so its bias is measured against that mean, while the prediction at $x$ has the new outcome $Y_{*}$ as its estimand, so its prediction error is measured against $Y_{*}$. Write “the fitted model at $x$ as an estimator of the mean function value”, or “the prediction of the new outcome”, and never leave the target implicit.
-
-- **Say which error:** A bare “error” does not say what is measured, on which data, or whether it is a value computed from one sample or an expectation. Every use of “error” (and of “loss”) names three things: the quantity measured, such as the squared prediction error; the data that it is computed on, such as the training set, the validation set, the test set or the population; and whether it is a sample value or an expectation. For example, write “the prediction error on the validation set”, or “the expected squared prediction error”, and never “the error” or “the smallest error”. A term that already carries all three, such as the generalization error, can stand alone after its definition.
-
-- **Tell the [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept) of a function from the [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) of an expression:** The two are different objects (Ezra, 2026-11-22). The intercept of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\mu$ is one of its values: the number ${\mu\mathopen{}\left(0\right)\mathclose{}}$, where the graph of $\mu$ crosses the vertical axis. The intercept term of an expression is one of its terms: the constant term, such as $\beta_{0}$ in $\beta_{0}+ \beta_{x} x$. The two are equal only when every other term is zero at zero input. With age centered at 40, as in ${\mu\mathopen{}\left(x\right)\mathclose{}} \stackrel{\text{def}}{=}\beta_{0}+ \beta_{x} \mathopen{}\left(x- 40\right)\mathclose{}$, the intercept term $\beta_{0}$ is the mean outcome at age 40, and the intercept of $\mu$ is ${\mu\mathopen{}\left(0\right)\mathclose{}} = \beta_{0}- 40 \beta_{x}$, the mean outcome at age 0. So never write a bare “intercept”: write “the intercept term”, or “the intercept term $\beta_{0}$”, for the term or its parameter, including the constant parameter of a neural network unit; write “the intercept of $\mu$”, “${\mu\mathopen{}\left(0\right)\mathclose{}}$”, or “the y-intercept” for the value.
-
-  > ❌ Center age at 40, so that the intercept is the mean outcome at age 40.
-  >
-  > ✅ Center age at 40, so that the intercept term $\beta_{0}$ is the mean outcome at age 40.
-
-  The ❌ sentence is true of the intercept term and false of the intercept of $\mu$, so a reader who takes the second meaning reads a false claim. The [`check-avoided-words`](https://github.com/Morrison-Lab/gha/tree/main/check-avoided-words) check warns on a bare “intercept” in a line that a pull request adds ([gha#2181](https://github.com/Morrison-Lab/gha/pull/2181)).
-
-- **Make the fitted model the subject, not the fitting procedure:** A prediction, an error, a bias and a [variance](#def-variance-expression-and-prose) are all properties of fitted models, so a sentence about them has a fitted model as its subject, and a choice among candidates is a choice among fitted models. Write “the fitted model predicts”, “the prediction of the fitted model at $x$”, and “choose among fitted models”, and never “the procedure predicts” or “choose among procedures”. Name the fitting procedure only when the sentence is about how a fitted model is built: the inputs that the procedure needs, what it costs, or an expectation over the training sets to which it is applied. In math, denote the fitted model by ${\hat{y}_{\mathcal{T}}}$, the model that the procedure produces from the training set, and reserve $g$ for the procedure itself. Where the training set is not salient, write the fitted model as $\hat{y}$ instead, the symbol that the predicted-value bullet below builds on. For example, write “the bias of the prediction $\hat{y}$”, not “the bias of $g$”.
-
-- **Use “prediction rule” only for a fitted model in its role as a predictor:** Not every fitted model is used to predict outcomes, so “prediction rule” is a narrower term, not another name for “fitted model”. Define it in its own `#def-prediction-rule` div as a fitted model that is used to predict outcomes at a new covariate value, and link it to that definition at its first use. Write “the fitted model” for a sentence about the model itself, such as its form, its coefficients or its fit to the training set. Write “the prediction rule” only where the sentence needs the role of predicting a new outcome to tell it from other uses of the fitted model. The verb does not change the term: keep writing “the fitted model predicts”, as the bullet above requires. For example, write “the fitted model has slope 2” and “a clinic uses the prediction rule for new patients”, and not “the prediction rule has slope 2”. If the notes once defined “prediction rule” as a span inside the fitted model’s definition, keep that anchor on the new div, so that links to it still land there.
-
-- **Write a predicted value with the predicted-value macro:** A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro `\predval` takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro `\predvalf{x}` takes a covariate value $x$ and prints the prediction $\hat{y}\mathopen{}\left(x\right)\mathclose{}$, a value of the outcome’s type. The macro `\candpredvalf{l}{x}` takes a candidate index $l$ and a covariate value $x$, and prints the prediction of candidate $l$’s fitted model at $x$. Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere, as [Show the argument on both sides](../chapters/notation.llms.md#exm-argument-both-sides) requires, and write its population mean over training sets as `\Epredvalf{x}`, not `\Epredval`. For example, write ${\operatorname{Bias}\mathopen{}\left({\hat{y}\mathopen{}\left(x\right)\mathclose{}}\right)\mathclose{}} = {\mu_{\hat{y}}\mathopen{}\left(x\right)\mathclose{}} - {\mu\mathopen{}\left(x\right)\mathclose{}}$, not ${\operatorname{Bias}\mathopen{}\left(\hat{y}\right)\mathclose{}} = {\mu_{\hat{y}}\mathopen{}\left(x\right)\mathclose{}} - {\mu\mathopen{}\left(x\right)\mathclose{}}$. Write `\predval` only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction $\hat{y}$” in a sentence about predictions in general. Never write $g\mathopen{}\left(x; \mathcal{T}\right)\mathclose{}$ or $g_{\mathcal{M}}\mathopen{}\left(x; \mathcal{T}\right)\mathclose{}$.
-
-- **Apply a function to its argument with the macro’s f form:** Where a macro names a function, such as a fitting procedure, the macro with an `f` ending applies it to its argument, so write the application with that macro and not with a hand-typed `\paren`. For example, the fitted model that $g$ gives on the training set $\mathcal{T}$ is ${g\mathopen{}\left(\mathcal{T}\right)\mathclose{}}$, and never $g\mathopen{}\left(\mathcal{T}\right)\mathclose{}$. The same holds for an operator and every delimiter macro (`\paren`, `\sb`, `\cb`, `\set`, `\abs`, `\norm` and `\angb`), and for an alias of the operator: write ${\mathbb{E}\mathopen{}\left[y\right]\mathclose{}}$, and never $\mathbb{E}\mathopen{}\left[y\right]\mathclose{}$. Before adding an f form, check that no macro already prints the notation: `\candfitted{l}` already prints the fitted model of candidate $l$, and a second macro for the same notation is not an f form. When no macro prints the notation, create the f form in the macros repository first, in the same session, then bump the pin and use it, as for any new macro. A missing f form is never a reason to type the operator and the delimiter separately.
-
-- **Qualify “mean” and “average” as population or sample:** A bare “mean” or “average” does not say whether it is a quantity of the population or a value computed from one sample. Write “population mean” for the expected value of a distribution, and “sample mean” for the average of the observed values; write “population average” and “sample average” in the same way. Prefer “mean” with the qualifier to “average”. Keep the qualifier in each full term: “population mean squared error”, “sample root mean squared error”, “population mean absolute error” ([do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term)). A term that already says which, such as “mean function” or “running mean”, needs no extra word, and neither does expected value notation such as ${\mathbb{E}\mathopen{}\left[Y\right]\mathclose{}}$. For example, write “the sample mean of the training outcomes estimates the population mean of the outcome”, not “the mean estimates the mean”. Drop the qualifier only when it is completely clear from context, such as inside a definition that has just said which one it concerns. When in doubt, keep it.
-
 # 2 Examples of term definitions
 
 Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Definition 5 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
+> **Definition 3 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
 >
 > $$\Pr(\theta \in [L, U]) = 1 - \alpha.$$
 
 > **NOTE:**
 >
-> **Example 11 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 5](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
+> **Example 6 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
 
 > **NOTE:**
 >
-> **Example 12 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 5](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
+> **Example 7 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
 
 > **NOTE:**
 >
-> **Definition 6 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
+> **Definition 4 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
 
 > **NOTE:**
 >
-> **Example 13 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 6](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
+> **Example 8 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 4](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
 
 > **NOTE:**
 >
-> **Example 14 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 6](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
+> **Example 9 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 4](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
 # 3 Order: general definition, then examples
 
@@ -365,24 +249,24 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Definition 7 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
+> **Definition 5 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
 >
 > $$\text{RSS} = \sum_{i=1}^n r_i^2.$$
 
 > **NOTE:**
 >
-> **Example 15 (Residual sum of squares of a straight line)** For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/notation.llms.md#def-fitted-value) of observation $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
+> **Example 10 (Residual sum of squares of a straight line)** For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/notation.llms.md#def-fitted-value) of observation $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 >
 > $$\operatorname{RSS}\mathopen{}\left(\beta_{0}, \beta_{x}\right)\mathclose{} = \sum_{i=1}^{n} \mathopen{}\left(y_{i} - \beta_{0}- \beta_{x} x_{i}\right)\mathclose{}^2.
 > \tag{2}$$
 
 > **NOTE:**
 >
-> **Example 16 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 15](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
+> **Example 11 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 10](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
 
 > **NOTE:**
 >
-> **Example 17 (A sum of squares that is not a residual sum of squares)** For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 7](#def-rss)) of the line in [Example 16](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/notation.llms.md#def-fitted-value)s.
+> **Example 12 (A sum of squares that is not a residual sum of squares)** For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 5](#def-rss)) of the line in [Example 11](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/notation.llms.md#def-fitted-value)s.
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
@@ -392,11 +276,11 @@ When a [term](#def-term) names a quantity with a mathematical form, the definiti
 
 > **NOTE:**
 >
-> **Definition 8 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
+> **Definition 6 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
 
 > **NOTE:**
 >
-> **Example 18 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
+> **Example 13 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 6](#def-variance-expression-and-prose) gives both.
 
 # 5 Define an activity separately from doing it well
 
@@ -408,15 +292,15 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
 > **NOTE:**
 >
-> **Example 19 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+> **Example 14 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
 
 > **NOTE:**
 >
-> **Example 20 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+> **Example 15 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
 
 > **NOTE:**
 >
-> **Example 21 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+> **Example 16 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
 
 # 6 Why examples matter
 
@@ -452,7 +336,7 @@ Examples serve several crucial purposes:
 
   **Incorrect:** “The gamma distribution has the kernel $x^{a-1} e^{-x}$, so maximizing it finds the mode.”
 
-  **Correct:** “The gamma density function has the kernel $x^{a-1} e^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density, not for a distribution.
+  **Correct:** “The gamma density function has the kernel $x^{a-1} e^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
 
 - **Missing examples:** Never leave a definition without at least one example.
 
@@ -517,7 +401,7 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 22 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
+> **Example 17 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
@@ -527,11 +411,11 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Definition 9 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
+> **Definition 7 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
 
 > **NOTE:**
 >
-> **Example 23 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+> **Example 18 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
 >
 > If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
@@ -551,7 +435,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Definition 10 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
+> **Definition 8 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
 >
 > $${\bar{x}}:= \frac{1}{n} \sum_{i=1}^n x_i.$$
 
@@ -587,7 +471,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 24 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
+> **Example 19 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
 >
 > > ❌ $$\begin{aligned}
 > > Y_i
@@ -619,7 +503,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 25 (Splitting a theorem that states two results)**  
+> **Example 20 (Splitting a theorem that states two results)**  
 >
 > > ❌ **Theorem.** Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: $$Y_i = \mu_i + \varepsilon_i,
 > > \qquad
