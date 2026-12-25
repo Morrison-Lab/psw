@@ -302,7 +302,9 @@ Follow its link for the reasons and the exceptions.
   before you submit.
 - [State a causal aim as causal](manuscript-submission.qmd#causal-claims),
   with the assumptions that it needs,
-  and report the association in the Results without a causal verb.
+  and report the association in the Results as an estimate.
+  If the study did not randomize,
+  use a causal verb there only in a sentence that names the assumptions.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.

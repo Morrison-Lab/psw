@@ -1,18 +1,26 @@
-If the question of the study is causal, say so,
-even when the study did not randomize anyone.
-Then say what must be true for the data to answer it.
-@hernan2018cword gives each part of the paper its own wording:
+An association between an exposure and an outcome says
+that the outcome differs between exposed and unexposed people.
+A [causal effect](@rme:def-ate) says
+how the outcome would change if the same people were exposed or not.
+If the study asks about a causal effect, say so,
+even when the study did not randomize anyone:
 
 - **Title and Introduction.**
   Name the causal effect that the study aims to estimate.
 - **Methods.**
-  Say which association estimates that effect,
-  how the analysis handles [confounding](https://en.wikipedia.org/wiki/Confounding),
-  and which assumptions it needs.
+  Say which association estimates that effect.
+  Then say how the analysis handles [confounding](@rme:def-confounding-obs),
+  and state its other assumptions.
 - **Results.** <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result -->
-  Report the association that the analysis measured, without a causal verb.
+  Report the association as an estimate.
+  When the study did not randomize,
+  use a causal verb only in a sentence that names the assumptions,
+  as the [Statistics and numbers](#statistics-and-numbers) section shows.
 - **Discussion.**
-  Argue for and against reading that association as the causal effect.
+  Argue for and against reading the association as the causal effect.
+
+@hernan2018cword recommends causal words in the same sections,
+except that the Results should never say "causal effect". <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result -->
 
 If the question is only descriptive or predictive, say that instead,
 and do not end with advice to change the exposure.
@@ -24,50 +32,61 @@ Such advice assumes that the exposure causes the outcome.
 
 <!-- no-figure: the example compares the wording of two reports of one estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
-<!-- The estimate is from the birthwt data in the R package MASS: lm(bwt ~ smoke + age + lwt + factor(race) + ptl + ht). -->
+<!-- The estimate is from the nlschools data in the R package MASS: nlme::lme(lang ~ COMB + IQ + SES, random = ~ 1 | class). -->
 
-The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS
-record 189 births at one hospital,
-and whether each mother smoked during pregnancy.
-Both reports below use the same [linear regression](@sds:def-linear-regression).
+The [`nlschools` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/nlschools.html) in the R package MASS
+record the language test scores of 2287 Dutch pupils, aged about 11,
+and whether each pupil's class also held pupils from the grade below.
+Both reports below use the same regression model.
 
-> ❌ We studied the association between smoking and birth weight.
-> Smoking was associated with lower birth weight,
-> so women should stop smoking before they become pregnant.
+> ❌ We studied the association between multi-grade classes and language scores.
+> Multi-grade classes were associated with lower scores,
+> so schools should teach each grade separately.
 >
-> ✅ We aimed to estimate the effect of smoking during pregnancy on birth weight.
-> We adjusted for the mother's age, race, weight before pregnancy,
-> history of hypertension, and number of previous premature labors.
-> We assumed that smoking and birth weight share no other cause.
-> The adjusted mean birth weight was 363 g lower for the mothers who smoked (95% CI, 146 to 579).
-> The data do not record income,
-> which could affect both smoking and birth weight,
-> so the estimate may be biased.
+> ✅ We aimed to estimate the effect of a multi-grade class on a pupil's language score.
+> We compared pupils with the same verbal IQ and family socioeconomic status,
+> and allowed for differences between classes.
+> We assumed that the class type affects neither of those two measures,
+> that the class type and the score share no other cause,
+> and that the regression model is correct.
+> We estimated that the mean score was 2.0 points lower in multi-grade classes <!-- check-term-links: allow: test points, not points in a space -->
+> (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 0.8 to 3.2).
+> The comparison removes the part of the difference
+> that comes from verbal IQ and family status.
+> However, small schools may combine grades more often,
+> and the data do not record school size.
+> If small schools differ in other ways that affect scores,
+> the estimate is biased,
+> and we cannot say in which direction.
 
 The ❌ report gives causal advice,
-but it never states a causal aim or an assumption that a reader could check.
+but it never states a causal aim or an assumption that a reader could question.
 
 :::
 
-[]{#causal-wording-disagreement}Published advice about these words disagrees:
+Published advice about these words disagrees:
 
 - **Keep causal words for experiments.**
-  An editor at the JAMA Network [advises authors](https://amastyleinsider.com/category/types-of-studies)
-  to use cause-and-effect wording for randomized trials and controlled laboratory experiments,
-  and "association" for observational studies.
+  A manuscript editor's [post for JAMA Network authors](https://amastyleinsider.com/tag/clinical-trial-registration)
+  allows cause-and-effect wording in reports of randomized trials and controlled laboratory experiments.
+  For observational studies, it says to replace all such wording,
+  for example with "association".
 - **State the causal aim.**
   @hernan2018cword argues that avoiding the word "causal" makes the question of a study ambiguous.
 
-@haber2022causal tested whether the cautious words work.
-They rated 1170 articles, none of them a randomized trial, from 18 journals:
+The cautious words do not remove the causal message.
+@haber2022causal rated how strongly the wording of 1170 articles implied causation.
+None of the articles reported a randomized trial.
 
 - More than half of the raters (26 of 47) judged that "associate" itself carries some causal meaning.
-- In 44.5% of the articles,
-  the advice to act implied a stronger causal claim than the sentence that linked the exposure to the outcome.
+- Of the 400 articles that recommended an action,
+  44.5% worded the recommendation with a stronger causal claim
+  than the sentence that linked the exposure to the outcome.
 
 This guide sides with stating the aim,
-because a reader can check a stated assumption but cannot check one that the wording only suggests.
+because a reader can question an assumption only after the paper states it.
 The journal's instructions still come first.
 If the journal reserves "effect" for trials,
-use its wording,
-and still state the question and the assumptions.
+ask the question in other words,
+such as "Do pupils learn less language in a multi-grade class than they would in a single-grade class?",
+and still state the assumptions.
