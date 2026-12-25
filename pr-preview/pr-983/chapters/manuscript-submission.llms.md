@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:21:01 (PST)
+Last modified: 2026-12-24 23:58:47 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -15,7 +15,7 @@ The target journal’s *Instructions for Authors* override everything here: word
 Assemble the main document in this order:
 
 1.  Title page.
-2.  Structured abstract, then keywords and, if the journal uses them, Key Points.
+2.  Structured abstract, then keywords and, if the journal uses them, Key Points. Put a [plain-language summary](#plain-language-summary) here too if the journal asks for one.
 3.  Main text in IMRaD order: Introduction, Methods, Results, Discussion (with a limitations paragraph), and Conclusions. See [Paper organization](../chapters/paper-organization.llms.md).
 4.  Back matter:
     - acknowledgments;
@@ -35,7 +35,7 @@ Tables and figures go at the end of the main text, not inline. For page breaks a
 
 The title page carries:
 
-- A specific, informative **title** that names the [population](../chapters/defining-terms.llms.md#def-population), the exposure or intervention, the outcome, and the design where they fit. Avoid abbreviations, questions, and puns, and check the character limit.
+- A specific, informative **title** that names the [population](../chapters/defining-terms.llms.md#def-population), the exposure or intervention, the outcome, and the design where they fit. State the paper’s [one contribution](../chapters/paper-organization.llms.md#one-contribution) in it. Avoid abbreviations, questions, and puns, and check the character limit.
 - A **running head** (short title), if the journal asks for one.
 - **Authors**: full names, degrees if required, affiliations, and ORCID iDs. The authors agree on the byline order among themselves.
 - The **corresponding author**’s name, postal address, and email.
@@ -54,6 +54,8 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 
 # 3 Abstract
 
+## 3.1 Structured abstract
+
 - Use a **structured** abstract with the journal’s headings. A generic set is Background, Objective, Methods, Results, and Conclusions. Clinical journals often split Methods into Design, Setting, and Participants; Exposures; and Main Outcomes and Measures.
 - Most limits fall between 250 and 350 words.
 - The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
@@ -63,11 +65,54 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
 
+## 3.2 Plain-language summary
+
+Some journals and funders ask for a second summary beside the abstract:
+
+> **NOTE:**
+>
+> **Definition 1 (Plain-language summary, lay summary)**  
+>
+> A **plain-language summary**, or **lay summary**, is a short account of a paper for readers from outside its field, such as patients, journalists, and policy makers ([Wikipedia contributors 2026](#ref-wikipedia_plain-language); [Wiktionary contributors 2026a](#ref-wiktionary_lay), [2026b](#ref-wiktionary_summary)).
+
+Write it as a new text. An abstract with a few words swapped still has the abstract’s order, detail, and assumptions about the reader.
+
+- **Follow the instructions for length**: Published guidelines set limits from 50 to 750 words ([Stoll et al. 2022](#ref-stoll2022plain)), so check what your journal or funder asks for.
+- **Answer the reader’s questions in order**: Say what you wanted to know and why it matters, what you did, what you found, how sure you are, and what the finding does not show.
+- **Make the same claim as the paper**: [Compare the summary with the paper](../chapters/citations-evidence.llms.md#check-summaries), as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.
+- **Give the main number, and say what it counts**: Leave the test statistics and the model’s name in the paper. The [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean) section shows how to explain a number.
+- **Ask someone from outside the field to read it**: Use the [paraphrase test](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader), and rewrite each part that the reader explains differently from what you meant.
+
+> **NOTE:**
+>
+> **Example 1 (Summarizing a comparison of two means)**  
+>
+> Suppose a paper compares ozone on warm and cooler days, using R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Its abstract might say:
+>
+> > Among 116 days with an ozone measurement at Roosevelt Island, New York, we estimated that mean early-afternoon ozone was 39.8 parts per billion higher on days with a maximum temperature of at least 80 °F than on cooler days (95% CI, 30.0 to 49.7).
+>
+> Two [plain-language summaries](#def-plain-language-summary) of that finding:
+>
+> > ❌ Hot weather nearly triples smog, a new study proves.
+> >
+> > ✅ Breathing ozone, one of the gases in smog, can irritate the lungs. We wanted to know whether the air had more ozone on warm days. We compared early-afternoon measurements from one place in New York City on 116 days between May and September 1973. On days that reached 80 °F, the air had about 40 more parts of ozone in every billion parts of air than on cooler days. That number is an estimate: a difference anywhere from about 30 to 50 parts also fits our measurements. We did not test why the two kinds of days differ, so we cannot say that the heat itself raised the ozone.
+>
+> The ❌ version turns an association into a cause, says “proves” about one estimate, and names smog, although the paper measured only ozone. The ✅ version opens with why ozone matters, which the [Environmental Protection Agency explains](https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution).
+
+Published advice about numbers disagrees. Some guidelines recommend natural frequencies, such as “3 in 100 people”, and some advice is to leave out every number ([Stoll et al. 2022](#ref-stoll2022plain)). In a randomized trial with 245 participants, Buljan et al. ([2020](#ref-buljan2020framing)) did not find a difference in understanding between summaries that used natural frequencies and summaries that used percentages. This guide keeps the main number, because a reader cannot judge the size of a finding without it.
+
+In two studies, most summaries scored as hard to read:
+
+- Lang et al. ([2025](#ref-lang2025jargon)) scored 1,241 summaries of research paid for by one funder in the United Kingdom. Only 2.8% reached the level that the score calls plain English.
+- Gainey et al. ([2024](#ref-gainey2024plain)) scored 53 summaries from 20 health journals. On average they needed a reading level of about grade 16, and none met the grade 8 level recommended for a general audience.
+
+A readability score counts features such as word length and sentence length. It cannot tell whether a reader understood the summary, so use it to find long sentences, not in place of a reader.
+
 # 4 Main text
 
 ## 4.1 Introduction
 
-Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results.
+Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results. The abstract has already given them. Advice differs on this point: Mensh and Kording ([2017](#ref-mensh2017ten), rule 6) advise ending the introduction with a compact summary of the findings. If recent articles in your journal do the same, follow the journal.
 
 ## 4.2 Methods
 
@@ -117,7 +162,7 @@ In the Results, give:
 
 > **NOTE:**
 >
-> **Example 1 (Reporting missing ozone readings)**  
+> **Example 2 (Reporting missing ozone readings)**  
 >
 > R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
 >
@@ -159,7 +204,7 @@ Put the most serious limitation first. If it could change the main finding, put 
 
 > **NOTE:**
 >
-> **Example 2 (Reporting a limitation of self-reported heights)**  
+> **Example 3 (Reporting a limitation of self-reported heights)**  
 >
 > Suppose a paper estimates the mean height of male statistics students at the University of Adelaide from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS. The students answered a questionnaire. The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 >
@@ -226,15 +271,40 @@ Table 1: Common reporting guidelines by study design
 ## 8.1 Format each number
 
 - Give each estimate with its 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.
+
 - Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.
+
 - Report exact *P* values to 2 or 3 decimal places (“*P* = .03”), and “*P* \< .001” below that. AMA style uses a capital italic *P* and no leading zero. Never write “*P* = 0.000” or “NS”.
+
 - Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.
+
 - When an interval is wide, say that the estimate **had more uncertainty**, rather than calling it “less precise” or “imprecise”. An interval that crosses the null is compatible with both benefit and harm, so say that too, rather than reporting “no effect”.
+
 - Summarize roughly symmetric data with the mean (SD), skewed data with the median (IQR), and categorical data with counts and percentages.
+
+- When you summarize data with a mean, describe how much the data vary with the [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd), not with the standard error of the mean, and write “mean (SD)”, not “mean ± SD” ([Lang and Altman 2015](#ref-lang2015sampl)). The standard error of the mean is the estimated standard deviation of the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) over repeated samples. It says how precisely the sample estimates the mean, and it shrinks as the sample grows. A reader who sees “±” cannot tell which of the two follows it. For the lengths of tooth-growth cells (odontoblasts) in 60 guinea pigs, from R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html):
+
+  > ❌ The mean cell length was 18.8 ± 1.0.
+  >
+  > ✅ The mean (SD) cell length was 18.8 (7.6).
+
+  The ❌ version gives the standard error without saying so, and makes the lengths seem far less varied than they are.
+
 - Report no more decimal places than the data support. Give percentages to one decimal place, or whole numbers when n \< 100, and ratios to two decimal places. Use the same precision for the same quantity everywhere, and give a point estimate and both bounds of its interval the same number of decimal places: “1.26 (95% CI, 0.68 to 1.84)”, not “1.26 (95% CI, 0.675 to 1.84)”.
+
 - Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.
+
 - Follow the journal’s conventions for units and thousands separators, with a space between a number and its unit (“5 mg”).
+
+- Report how you did the analysis as well as its numbers ([Lang and Altman 2015](#ref-lang2015sampl)):
+
+  - which analyses you planned before you saw the data, and which are exploratory;
+  - how you treated outliers;
+  - whether each test was one-sided or two-sided, with the reason for a one-sided test;
+  - when you can state it, the smallest effect that would matter in practice (in a clinical study, the smallest clinically important difference).
+
 - Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.
+
 - Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
 
 ## 8.2 Do not sort results by significance
@@ -243,7 +313,7 @@ Report the estimate, its interval, and its [*P* value](https://morrison-lab.gith
 
 > **NOTE:**
 >
-> **Example 3 (Reporting an estimate with a P value above .05)**  
+> **Example 4 (Reporting an estimate with a P value above .05)**  
 >
 > The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -266,7 +336,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 > **NOTE:**
 >
-> **Example 4 (Reporting the rate of heart attack in each group)**  
+> **Example 5 (Reporting the rate of heart attack in each group)**  
 >
 > In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -291,7 +361,7 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 
 > **NOTE:**
 >
-> **Example 5 (Comparing two groups whose intervals overlap)**  
+> **Example 6 (Comparing two groups whose intervals overlap)**  
 >
 > The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
 >
@@ -327,7 +397,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 
 > **NOTE:**
 >
-> **Example 6 (Replacing “unlikely” with a count)**  
+> **Example 7 (Replacing “unlikely” with a count)**  
 >
 > The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
 >
@@ -361,12 +431,67 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 
 # 11 References
 
+## 11.1 Reference list
+
 - Use the journal’s reference style. AMA and Vancouver, numbered in order of first citation, are the usual defaults.
 - Generate the reference list from a `.bib` file with a CSL style, rather than formatting it by hand.
 - A citation inside a table or figure is numbered at the point where that table or figure is first cited.
 - Cite primary sources. Check that every reference exists and supports the sentence it is attached to, and check for retractions. See [Citations and evidence](../chapters/citations-evidence.llms.md).
 - Include DOIs when the style allows them.
-- Cite the software and R packages that the analysis relied on.
+
+## 11.2 Software
+
+Another version of the same software can give a different answer. For example, R 3.6.0 [changed how `sample()` draws at random](https://developer.r-project.org/blosxom.cgi/R-3-6-branch/NEWS/2019/04/19), so the same code and seed can pick different records in an older version. Yet many papers leave the version out. A study took one mention of software from each of 210 papers on coronaviruses, and 46% of the mentions gave a version ([Du et al. 2022](#ref-du2022software)).
+
+For each program or package that produced a number, table, or figure in the paper:
+
+- give its name and version in the Methods, and say what you used it for; and
+- cite it in the reference list, as you would cite a paper.
+
+Give the authors, the name, the version, the year, and the DOI of that version. If the version has no DOI, give the web address of the software and its version number, or the commit if it has no version number.
+
+In R, `citation("nlme")` prints the references that the authors of the nlme package ask for, and `packageVersion("nlme")` prints the installed version. Call `citation()` with no package name for the reference to R itself.
+
+You need not cite every package that the code loads. List the rest, with versions, in the supplement or in a lock file that you share with the code, such as the `renv.lock` file that the R package [renv](https://rstudio.github.io/renv/) writes.
+
+The authors of a package may ask you to cite a paper or a book about it. That reference alone may not say which version you used: `citation("MASS")` prints a book from 2002. Smith et al. ([2016](#ref-smith2016software)) advise citing the software itself as well as the paper that its authors ask for. If the journal limits the number of references, cite what the authors ask for, and give the version in the Methods.
+
+> **NOTE:**
+>
+> **Example 8 (Citing the software behind an estimate)**  
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) the model in R.
+> >
+> > ✅ We fitted the model with the `lme()` function of the nlme package, version 3.1-164 ([Pinheiro et al. 2023](#ref-pinheiro2023nlme); [Pinheiro and Bates 2000](#ref-pinheiro2000mixed)), in R 4.3.3 ([R Core Team 2024](#ref-rcoreteam2024)).
+>
+> A reader of the ❌ version cannot tell which of R’s many packages fitted the model. The ✅ version cites both references that the authors of nlme ask for: the package and a book about it.
+
+## 11.3 Datasets
+
+When a claim rests on a dataset, cite the dataset beside the claim ([Data Citation Synthesis Group 2014](#ref-force112014data)). Give:
+
+- who made it;
+- its title;
+- its year;
+- its version, or the date you downloaded it if it has none;
+- the repository that holds it; and
+- its [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier) or another permanent identifier.
+
+If you collected the data yourself, deposit them in a repository that assigns a DOI, if the participants’ consent and the law allow it. Cite the deposit in the same way.
+
+A web page can link the name of the dataset instead, as the [Link the words, not a trailing citation](../chapters/citations-evidence.llms.md#link-the-words) section says. A manuscript needs the entry in the reference list, because a printed page has no links.
+
+A copy of a dataset often comes with a package or a website. Name the copy that you used, and also cite the work that first published the data.
+
+> **NOTE:**
+>
+> **Example 9 (Citing data that come with a package)**  
+>
+> > ❌ We used the `penguins` data in R.
+> >
+> > ✅ We used the `penguins` data in the R package palmerpenguins, version 0.1.0 ([Horst et al. 2020](#ref-horst2020palmerpenguins)). The data were first published by Gorman et al. ([2014](#ref-gorman2014penguins)).
+>
+> The [help page of `penguins`](https://allisonhorst.github.io/palmerpenguins/reference/penguins.html) names the paper that first published the data.
 
 # 12 Prose
 
@@ -435,9 +560,19 @@ Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA Pre
 
 Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. “The Interpretation of IPCC Probabilistic Statements Around the World.” *Nature Climate Change* 4 (6): 508–12. <https://doi.org/10.1038/nclimate2194>.
 
+Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. “Framing the Numerical Findings of Cochrane Plain Language Summaries: Two Randomized Controlled Trials.” *BMC Medical Research Methodology* 20: 101. <https://doi.org/10.1186/s12874-020-00990-4>.
+
 Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
 
+Data Citation Synthesis Group. 2014. *Joint Declaration of Data Citation Principles*. Edited by M. Martone. FORCE11. <https://doi.org/10.25490/a97f-egyk>.
+
+Du, Caifan, Johanna Cohoon, Patrice Lopez, and James Howison. 2022. “Understanding Progress in Software Citation: A Study of Software Citation in the CORD-19 Corpus.” *PeerJ Computer Science* 8: e1022. <https://doi.org/10.7717/peerj-cs.1022>.
+
+Gainey, Karen, Jenna Smith, Kirsten McCaffery, Sharon Clifford, and Danielle Muscat. 2024. “Are Plain Language Summaries Published in Health Journals Written According to Instructions and Health Literacy Principles? A Systematic Environmental Scan.” *BMJ Open* 14 (11): e086464. <https://doi.org/10.1136/bmjopen-2024-086464>.
+
 Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. “‘A 30% Chance of Rain Tomorrow’: How Does the Public Understand Probabilistic Weather Forecasts?” *Risk Analysis* 25 (3): 623–29. <https://doi.org/10.1111/j.1539-6924.2005.00608.x>.
+
+Gorman, Kristen B., Tony D. Williams, and William R. Fraser. 2014. “Ecological Sexual Dimorphism and Environmental Variability Within a Community of Antarctic Penguins (Genus Pygoscelis).” *PLoS ONE* 9 (3): e90081. <https://doi.org/10.1371/journal.pone.0090081>.
 
 Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
 
@@ -445,22 +580,46 @@ Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Ris
 
 Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al. 2025. “CONSORT 2025 Statement: Updated Guideline for Reporting Randomised Trials.” *PLOS Medicine* 22 (4): e1004587. <https://doi.org/10.1371/journal.pmed.1004587>.
 
+Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. *palmerpenguins: Palmer Archipelago (Antarctica) Penguin Data*. <https://doi.org/10.5281/zenodo.3960218>.
+
 Kruschke, John K. 2021. “Bayesian Analysis Reporting Guidelines.” *Nature Human Behaviour* 5 (10): 1282–91. <https://doi.org/10.1038/s41562-021-01177-7>.
+
+Lang, Iain A., Angela King, Kate Boddy, et al. 2025. “Jargon and Readability in Plain Language Summaries of Health Research: Cross-Sectional Observational Study.” *Journal of Medical Internet Research* 27: e50862. <https://doi.org/10.2196/50862>.
+
+Lang, Thomas A., and Douglas G. Altman. 2015. “Basic Statistical Reporting for Articles Published in Biomedical Journals: The ‘Statistical Analyses and Methods in the Published Literature’ or the SAMPL Guidelines.” *International Journal of Nursing Studies* 52 (1): 5–9. <https://www.equator-network.org/reporting-guidelines/sampl/>.
 
 Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework for the Treatment and Reporting of Missing Data in Observational Studies: The Treatment And Reporting of Missing data in Observational Studies Framework.” *Journal of Clinical Epidemiology* 134: 79–88. <https://doi.org/10.1016/j.jclinepi.2021.01.008>.
 
 Mastrandrea, Michael D., Christopher B. Field, Thomas F. Stocker, et al. 2010. *Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties*. Intergovernmental Panel on Climate Change. <https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf>.
 
+Mensh, Brett, and Konrad Kording. 2017. “Ten Simple Rules for Structuring Papers.” *PLOS Computational Biology* 13 (9): e1005619. <https://doi.org/10.1371/journal.pcbi.1005619>.
+
+Pinheiro, José C., and Douglas M. Bates. 2000. *Mixed-Effects Models in S and S-PLUS*. Springer. <https://doi.org/10.1007/b98882>.
+
+Pinheiro, José, Douglas Bates, and R Core Team. 2023. *nlme: Linear and Nonlinear Mixed Effects Models*. <https://CRAN.R-project.org/package=nlme>.
+
+R Core Team. 2024. *R: A Language and Environment for Statistical Computing*. R Foundation for Statistical Computing. <https://www.R-project.org/>.
+
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
+
+Smith, Arfon M., Daniel S. Katz, Kyle E. Niemeyer, and FORCE11 Software Citation Working Group. 2016. “Software Citation Principles.” *PeerJ Computer Science* 2: e86. <https://doi.org/10.7717/peerj-cs.86>.
 
 Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
 
 Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ* 338: b2393. <https://doi.org/10.1136/bmj.b2393>.
+
+Stoll, Marlene, Martin Kerwer, Klaus Lieb, and Anita Chasiotis. 2022. “Plain Language Summaries: A Systematic Review of Theory, Guidelines and Empirical Research.” *PLOS ONE* 17 (6): e0268789. <https://doi.org/10.1371/journal.pone.0268789>.
 
 ter Riet, Gerben, Paula Chesley, Alan G. Gross, et al. 2013. “All That Glitters Isn’t Gold: A Survey on Acknowledgment of Limitations in Biomedical Studies.” *PLoS ONE* 8 (11): e73623. <https://doi.org/10.1371/journal.pone.0073623>.
 
 van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
 
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
+
+Wikipedia contributors. 2026. *Plain Language — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Plain-language>.
+
+Wiktionary contributors. 2026a. *Lay — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/lay>.
+
+Wiktionary contributors. 2026b. *Summary — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/summary>.
 
 Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. “Variability in the Interpretation of Probability Phrases Used in Dutch News Articles: A Risk for Miscommunication.” *JCOM: Journal of Science Communication* 19 (2): A03. <https://doi.org/10.22323/2.19020203>.
