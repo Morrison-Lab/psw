@@ -186,7 +186,7 @@ A standard Discussion runs through:
 Write two to four sentences that the data support,
 with no new results.
 
-## Causal claims {#causal-claims}
+## State a causal aim as causal {#causal-claims}
 
 {{< include manuscript-submission/causal-claims.qmd >}}
 
@@ -416,7 +416,7 @@ Check the EQUATOR Network website for the current version of a guideline before 
   Write "was associated with" for associations,
   and use causal verbs only when the design and its stated assumptions
   justify them
-  (see the [Causal claims](#causal-claims) section).
+  (see the [State a causal aim as causal](#causal-claims) section).
 - Avoid stock phrases and [AI tells](avoid-cliches.qmd#def-ai-tell),
   such as "novel", "groundbreaking", "delve", "crucial",
   and "not just X but Y" constructions.
