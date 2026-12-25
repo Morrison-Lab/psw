@@ -30,6 +30,7 @@ project:
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
+    - "!chapters/referring-to-terms/"
     - "!chapters/slides-posters-figures/"
     - "!chapters/statistical-terms/"
     - "!chapters/teaching/"
@@ -89,6 +90,7 @@ website:
       - section: "Terms, notation, and evidence"
         contents:
           - chapters/defining-terms.qmd
+          - chapters/referring-to-terms.qmd
           - chapters/statistical-terms.qmd
           - chapters/notation.qmd
           - chapters/mathematical-writing.qmd
