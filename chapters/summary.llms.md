@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 07:31:52 (PST)
+Last modified: 2026-12-25 09:44:40 (PST)
 
 > **NOTE:**
 >
@@ -60,11 +60,23 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
-- [Turn a presupposition into an explicit entailment](../chapters/defining-terms.llms.md#def-presupposition): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+- [Define and link every technical term at its first use](../chapters/referring-to-terms.llms.md#define-and-link-every-technical-term-at-its-first-use-in-each-div) in each div and in each prose passage.
 
-- [Write “the” in mathematics only for an object shown to be unique](../chapters/defining-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
+- [Link the longest phrase that has a definition](../chapters/referring-to-terms.llms.md#link-the-longest-defined-phrase), not a shorter term inside it.
 
-- [Write “so” or “therefore” only before an entailment](../chapters/defining-terms.llms.md#exm-deductive-connective) of the claims before it; state a choice or a further assumption as a claim of its own.
+- [Link a term that a check flags](../chapters/referring-to-terms.llms.md#link-a-flagged-term-never-delete-it) instead of deleting the term.
+
+- [Link the term where the sentence uses it](../chapters/referring-to-terms.llms.md#link-the-term-where-the-sentence-uses-it-not-in-a-parenthetical-list), not in a parenthetical list after the sentence.
+
+- [Name the type of content beside a title](../chapters/referring-to-terms.llms.md#name-the-content-type-when-you-refer-to-a-title): “the *Title* chapter”, not the title alone.
+
+- [Turn a presupposition into an explicit entailment](../chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment): state a presupposed fact as a claim of its own, before the sentence that relies on it.
+
+- [Presuppose only what the reader has encountered](../chapters/referring-to-terms.llms.md#do-not-presuppose-what-the-reader-has-not-encountered): introduce what a “the …” phrase refers to before the phrase, and link the phrase to it when the two are in different divs or passages. In a div, name a referent that sits outside the div instead of writing “it” or “they” for the referent.
+
+- [Write “the” in mathematics only for an object shown to be unique](../chapters/referring-to-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
+
+- [Write “so” or “therefore” only before an entailment](../chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) of the claims before it; state a choice or a further assumption as a claim of its own.
 
 - [Prefer interval notation to a double inequality](../chapters/notation.llms.md#avoiding-double-inequalities): $x \in (a, b)$ rather than $a < x < b$.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 07:31:52 (PST)
+Last modified: 2026-12-25 09:44:40 (PST)
 
 > **NOTE:**
 >
@@ -92,7 +92,7 @@ Express a minimizer, or a maximizer, with arg min, or arg max. Do not compare it
 The arg min form helps the reader in two ways:
 
 - It names the objective function once, as one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) the reader can find, and it matches the word “minimizes” in the prose.
-- It is a set, so it does not claim that the minimizer exists or is unique. A sentence about “the minimizer” claims both, as the [uniqueness rule](../chapters/defining-terms.llms.md#the-claims-uniqueness) says.
+- It is a set, so it does not claim that the minimizer exists or is unique. A sentence about “the minimizer” claims both, as the [uniqueness rule](../chapters/referring-to-terms.llms.md#the-claims-uniqueness) says.
 
 > **NOTE:**
 >
