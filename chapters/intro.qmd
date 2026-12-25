@@ -124,6 +124,7 @@ and the other chapters in four groups:
   - [Choosing writing tools](writing-tools.qmd) <!-- check-title-references: allow -->
 - Other kinds of writing:
   - [Writing for teaching](teaching.qmd)
+  - [Writing code for teaching](teaching-code.qmd) <!-- check-title-references: allow -->
   - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
   - [Writing for code review and software](software-text.qmd)
   - [Writing to clarify your thinking](writing-to-think.qmd)

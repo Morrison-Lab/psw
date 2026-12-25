@@ -438,16 +438,16 @@ Follow its link for the reasons and the exceptions.
 - [Refute common misconceptions](teaching.qmd#refute-common-misconceptions)
   where the concept is defined or first used.
 - [Revisit earlier units in later exercises](teaching.qmd#revisit-earlier-units-in-later-exercises).
-- [Make a lab section's exercises apply the method in its heading](teaching.qmd#write-labs-for-both-languages-and-any-computer):
+- [Make a lab section's exercises apply the method in its heading](teaching-code.qmd#write-labs-for-both-languages-and-any-computer):
   fit and interpret the model that the heading names, after any data loading and exploration.
-- [Write labs in both R and Python](teaching.qmd#write-labs-for-both-languages-and-any-computer)
+- [Write labs in both R and Python](teaching-code.qmd#write-labs-for-both-languages-and-any-computer)
   that run on any computer.
 - Keep definitions and results out of labs:
   a lab links to the definitions and results that it uses,
-  as the [Keep expository content out of labs](teaching.qmd#keep-expository-content-out-of-labs) section explains.
+  as the [Keep expository content out of labs](teaching-code.qmd#keep-expository-content-out-of-labs) section explains.
 - Hide a chunk that checks the page's own claims with `#| include: false`,
   and show the analysis itself
-  (the [Hide a chunk that checks the page](teaching.qmd#hide-a-chunk-that-checks-the-page) section).
+  (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).
 - [Make figures accessible](teaching.qmd#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
   and in the 3D plot draw the plane at the level,

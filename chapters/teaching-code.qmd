@@ -1,0 +1,95 @@
+---
+title: "Writing code for teaching"
+format:
+  html: default
+  revealjs:
+    output-file: teaching-code-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: teaching-code-handout.pdf
+  docx:
+    output-file: teaching-code.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states writing rules, and its examples are code listings, which no figure shows -->
+
+Many lecture notes, slides, and labs show code that students read, run, and change.
+This chapter gives the rules for that code and for the labs that use it.
+The [Writing for teaching](teaching.qmd) chapter gives the rules for the notes themselves.
+
+# Writing labs
+
+A lab is a set of exercises that students do with code.
+These rules cover what a lab contains and which languages and computers it supports.
+
+## Write labs for both languages and any computer <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+
+{{< include teaching-code/labs.qmd >}}
+
+## Keep expository content out of labs
+
+{{< include teaching-code/exposition-out-of-labs.qmd >}}
+
+## Phrase optional steps as conditions
+
+{{< include teaching-code/optional-steps.qmd >}}
+
+# Writing the code
+
+These rules cover the code itself:
+how to divide it into chunks, which packages to use, and what to explain.
+
+## Keep each step's code in one chunk, and put parallel chunks in a language tabset <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+
+{{< include teaching-code/one-chunk-per-step.qmd >}}
+
+## Present R results with modern packages
+
+{{< include teaching-code/modern-packages.qmd >}}
+
+## Manipulate data with dplyr, not base R
+
+{{< include teaching-code/dplyr.qmd >}}
+
+## Include code from files instead of copying it
+
+{{< include teaching-code/include-code-files.qmd >}}
+
+## Comment every code chunk to say what and why <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+
+{{< include teaching-code/comments.qmd >}}
+
+## Introduce every function in a programming primer
+
+{{< include teaching-code/primer.qmd >}}
+
+# Displaying the code
+
+These rules cover what the reader sees on the rendered page.
+
+## Make every visible code chunk show a result
+
+This rule applies to every executed code chunk in teaching materials,
+in every course and every teaching repository, in every language.
+
+### Show a result from each visible chunk
+
+{{< include teaching-code/visible-results.qmd >}}
+
+### Hide a chunk that checks the page
+
+{{< include teaching-code/hidden-checks.qmd >}}
+
+## Show output without warnings or messages
+
+{{< include teaching-code/no-messages.qmd >}}
+
+## Set `code-fold` by what the code does and whether the prose mentions it <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
+
+{{< include teaching-code/code-fold.qmd >}}
+
+## Put a full command in a code block, not in inline code
+
+{{< include teaching-code/command-blocks.qmd >}}
