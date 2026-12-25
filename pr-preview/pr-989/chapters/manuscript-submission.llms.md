@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:44:25 (PST)
+Last modified: 2026-12-24 21:56:29 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -133,7 +133,7 @@ If a second variable matters to your question, choose the adjustment variables f
 >
 > **Example 1 (Reporting a model of birth weight)**  
 >
-> Suppose a study describes how birth weight differs between mothers who smoked during pregnancy and mothers who did not. It fits a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) to the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+> Suppose a study describes the difference in birth weight between mothers who smoked during pregnancy and mothers who did not. It fits a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) to the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
 >
 > > ❌ Smoking lowered birth weight by 402 g, and each extra pound of the mother’s weight raised it by 4 g.
 > >
