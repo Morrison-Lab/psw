@@ -51,7 +51,7 @@ In between, each section answers a question that the problem or the section befo
 
   This order combines the rules to [ask before defining](exercises.qmd#ask-before-defining),
   to [lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition),
-  and to [show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure).
+  and to [show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure).
 - **Close the page by answering its motivating problem.**
   After the last section, return to the problem in a short exercise and solution,
   and answer it with the ideas the page defined.

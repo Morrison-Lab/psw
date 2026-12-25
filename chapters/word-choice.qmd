@@ -25,6 +25,8 @@ Use words that your readers already know, that set the tone you want, and that a
 
 ## Prefer words from Old English
 
+## Prefer Old English words
+
 I recommend trying to replace Latin-derived words and phrases 
 with Old English-derived equivalents (["Anglish"](https://anglish.org/wiki/Anglish) words) 
 where possible; 
@@ -109,6 +111,8 @@ and the relatively-recent hybridization of the English language.
 {{< slidebreak >}}
 
 ## Minimize unnecessary jargon
+
+### Replace jargon with a normal word
 
 Jargon is vocabulary specific to a field.
 Some jargon is necessary:
