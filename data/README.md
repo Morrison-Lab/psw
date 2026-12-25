@@ -53,6 +53,9 @@ It also lists the rules with no check, and the checks that no rule names.
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
 that names a check with no row in `checks.csv`,
 or that fills in both or neither of `checks` and `possible_check`.
+It misses a rule that moves and also gets a new `id`,
+because that looks the same as deleting one rule and adding another.
+Reviewers check that each moved rule keeps its `id`.
 Reviewers check that the `source`, `maxim`, `fragment`, `checks`, and `possible_check` values are true.
 They read each `possible_check` value beside its rule:
 the script must flag what the rule forbids, and no check in gha may do it already.

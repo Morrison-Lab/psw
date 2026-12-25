@@ -336,7 +336,11 @@ def check_new_rules(rows, pages, base_pages):
 
 
 def check_lost_rows(rows, pages, base_rows):
-    """Rows of the base branch that are gone or have a new id, while their rule remains."""
+    """Rows of the base branch that are gone or have a new id, while their rule remains.
+
+    A row whose id and place both change looks the same as one rule deleted and another added,
+    so reviewers check for that case.
+    """
     ids = {row["id"] for row in rows}
     by_place = {(row["chapter"], row["anchor"]): row for row in rows}
     problems = []
