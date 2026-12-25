@@ -66,6 +66,7 @@ The title page carries:
 - A specific, informative **title** that names the [population](defining-terms.qmd#def-population), <!-- check-term-links: allow -->
   the exposure or intervention, the outcome,
   and the design where they fit.
+  State the paper's [one contribution](paper-organization.qmd#one-contribution) in it.
   Avoid abbreviations, questions, and puns,
   and check the character limit.
 - A **running head** (short title), if the journal asks for one. <!-- check-term-links: allow -->
