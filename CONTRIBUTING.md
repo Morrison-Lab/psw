@@ -21,6 +21,8 @@ and say what you expected.
    and read the result.
    You need Quarto and Python 3,
    and R for a page that runs R code.
+   In R, install the packages that the pages use:
+   `install.packages(c("ggplot2", "knitr", "MASS", "rmarkdown", "tibble"))`.
 4. Open a pull request that makes one kind of change,
    and say why the change helps a reader.
 
@@ -31,11 +33,12 @@ and in the list in `chapters/intro.qmd`.
 ## Write in the style of the guide
 
 The guide follows its own rules.
-Read three chapters before you edit prose:
+Read four chapters before you edit prose:
 
 - [Conciseness](https://morrison-lab.github.io/psw/chapters/conciseness.html)
 - [Grammar](https://morrison-lab.github.io/psw/chapters/grammar.html)
 - [Defining terms](https://morrison-lab.github.io/psw/chapters/defining-terms.html)
+- [Linking terms](chapters/referring-to-terms.qmd)
 
 A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html).
 The [summary chapter](https://morrison-lab.github.io/psw/chapters/summary.html) lists the main rules in one place.

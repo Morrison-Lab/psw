@@ -19,7 +19,7 @@ The [Palmer penguins data](https://allisonhorst.github.io/palmerpenguins/) hold 
 ::: {#tbl-penguins-overall}
 
 | Mean (mm) | Overall (n = 342) |
-| --- | --- |
+| :--- | ---: |
 | Bill length | 43.9 |
 | Bill depth | 17.2 |
 
@@ -33,7 +33,7 @@ Palmer Archipelago, Antarctica, 2007 to 2009.
 ::: {#tbl-penguins-by-species}
 
 | Mean (mm) | Overall (n = 342) | Adelie (n = 151) | Chinstrap (n = 68) | Gentoo (n = 123) |
-| --- | --- | --- | --- | --- |
+| :--- | ---: | ---: | ---: | ---: |
 | Bill length | 43.9 | 38.8 | 48.8 | 47.5 |
 | Bill depth | 17.2 | 18.3 | 18.4 | 15.0 |
 

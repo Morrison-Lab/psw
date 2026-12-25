@@ -23,6 +23,9 @@ output, CI workflows).
   div-anchors, equation-anchors, slidebreak)
 - `docx-math-macros.lua` — expands the shared math macros in Word output,
   which has no MathJax or LaTeX preamble to define them
+- `docx-panel-widths.lua`: shrinks side-by-side panels in Word output,
+  where the cell margins would cut off their right edge
+- `pdf-code-breaks.lua` — lets long inline code break across lines in the PDF handouts
 - `references.bib` — BibTeX bibliography
 - `offwhite.scss` and `theme-picker.html` — the website's theme dropdown (Light, Off-white, Parchment, and Dark), saved under `lds-theme` with `mln-theme` read as a legacy fallback;
   the slides and the other sites on this origin share the choice
@@ -178,7 +181,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
   or map the character in the `newunicodechar` block in `_quarto.yml`.
 - **Term links**: link a defined term once per div and once per passage,
   where a passage is the prose between one heading and the next
-  (see "Define and link every technical term" in `chapters/defining-terms.qmd`).
+  (see "Define and link every technical term" in `chapters/referring-to-terms.qmd`).
   gha's `check-term-links` treats every blank-line paragraph as a passage,
   so on a changed line it can ask for a link the rule does not need;
   answer that with `<!-- check-term-links: allow: <reason> -->` on the line, not a second link
@@ -210,6 +213,52 @@ callouts (config + color palette live in `_quarto-website.yml`).
 - Explain the *why* in commit messages and PR descriptions.
 - Don't bypass CI failures (spell check, link check, lint) — fix the cause.
 - Don't commit `_site/` or `_freeze/` changes unless that is the intent.
+
+## Merging many pull requests at once
+
+These rules come from the night of 2026-12-24,
+when one session drove about 27 pull requests to merge together (psw#999).
+They cover only the order and the checks.
+Who may merge is set by ai-config's
+[merge policy](https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/strict-merge-policy.md),
+and its [batch-merge guide](https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/batch-merge-and-resolve.md)
+covers the rest of the procedure.
+
+- **Push in small groups**:
+  every new preview and every merge starts a GitHub Pages build, which usually takes two to three minutes.
+  A new build cancels the one before it.
+  ai-config's `scripts/check-pr-fully-clean.py` fails every pull request in this repository
+  until its latest commit has a published preview, even one that changes no page,
+  so a steady stream of pushes holds up every pull request that waits for one.
+  That night, no build finished between 22:51 and 23:43 PST.
+  Push two or three branches,
+  then wait until ai-config's `scripts/check-preview-deployed.py <N> -R Morrison-Lab/psw` passes for each one
+  before you push the next group.
+- **Give each branch its own place in shared files**:
+  two branches that add text at the same spot conflict.
+  Put a new entry in `references.bib` beside a related entry, never at the end of the file.
+  Put a new entry in `chapters/summary.qmd` beside the entry for the closest rule, not at the end of its list.
+- **Do not trust a local conflict test on a branch with two merge bases**:
+  a branch that merged a neighboring branch can have two merge bases with `main`.
+  `git merge-tree --write-tree` combines the two bases and can report no conflict where GitHub reports one.
+  It did so for `chapters/summary.qmd` on psw#966, psw#983, psw#987, and psw#989.
+  Fetch `main` and the branch, then run `git merge-base --all origin/main origin/<branch>`.
+  If it prints more than one commit, only GitHub's answer counts.
+  Read `mergeable_state` with `gh api repos/Morrison-Lab/psw/pulls/<N>` for every branch, whatever the local test says:
+  `dirty` means a conflict, and `unknown` means that you must ask again.
+  Neither test compares two open branches with each other, so also run the pairwise test in the batch-merge guide.
+  Two open branches can also have two merge bases with each other, which can mislead that test too.
+  So after each merge, read `mergeable_state` again for the pull requests that remain.
+- **Merge pull requests that change `.github/workflows/` last**:
+  after such a merge, the other open pull requests may have to merge `main` and run their checks again.
+  An exception to this order is a workflow change that other pull requests need, such as a package that their figures load (psw#958).
+  Then merge the pull requests that do not need the change first, the workflow change next, and the ones that need it last.
+  After the workflow change, merge `main` only into the next pull request in the order, not into all of them at once.
+- **Read the batch merged together before you merge any of it**:
+  a review of one pull request cannot see that its section contradicts or repeats a section in another one.
+  The reviews missed about 20 such clashes in that batch.
+  Merge all the branches into a scratch worktree, and never push that merge.
+  Read each changed page there, and fix each clash in the pull request that owns the text.
 
 ## Things to avoid
 
