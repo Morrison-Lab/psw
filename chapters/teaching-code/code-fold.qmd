@@ -1,0 +1,24 @@
+This rule applies to every executed code chunk in teaching materials,
+in every course and every teaching repository.
+
+Set `#| code-fold:` on each chunk to `show` or `true`.
+Never set `false`: it removes the toggle and gains nothing,
+because `show` also keeps the code and its output together.
+The choice depends on one question:
+does the prose mention the code?
+
+- `#| code-fold: show` when the prose mentions the code.
+  The choice of `show` holds whether the code produces output outside the chunk or not,
+  and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)s or objects that later chunks use.
+  Such a chunk still ends by showing what it defined
+  (see [Make every visible code chunk show a result](#make-every-visible-code-chunk-show-a-result)).
+  The code starts open, and a reader who wants to focus on the output can hide it.
+- `#| code-fold: true` when the prose does not mention the code.
+  The code starts hidden, and a reader who wants it can open it.
+
+For example:
+
+- A chunk that fits a model the text walks through and prints its coefficients is `show`.
+- A chunk that draws a figure the text discusses is `show`.
+- A chunk that defines the helper functions a section introduces is `show`. <!-- check-term-links: allow -->
+- A chunk that loads a package the text never mentions is `true`.

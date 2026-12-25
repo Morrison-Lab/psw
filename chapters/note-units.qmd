@@ -1,0 +1,66 @@
+---
+title: "Dividing notes into units"
+format:
+  html: default
+  revealjs:
+    output-file: note-units-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: note-units-handout.pdf
+  docx:
+    output-file: note-units.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, which no figure shows -->
+
+Lecture notes are built from blocks,
+such as definitions, theorems, proofs, examples, exercises, and remarks.
+This chapter gives the rules for choosing the type of each block
+and for writing each unit of the notes, from one [expression](@mcs:def-expression) to a whole block.
+The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching materials.
+
+# Choosing the type of each block
+
+These rules cover which blocks go in a div or callout, and which type each one takes.
+
+## Choose a remark or a callout by what the block is about
+
+{{< include note-units/remark-or-callout.qmd >}}
+
+## Choose unboxed prose or a div
+
+{{< include note-units/prose-or-div.qmd >}}
+
+# Writing each unit
+
+These rules cover how much one unit holds,
+how the notes state their notation and its alternatives,
+which form of a definition comes first,
+when to reuse a written definition, theorem, or exercise,
+and what makes a unit complete.
+
+## Build every unit from smaller atomic units
+
+{{< include note-units/atomic-units.qmd >}}
+
+## Give each defined term its own div
+
+{{< include note-units/one-term-per-div.qmd >}}
+
+## State the notation and its alternatives <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#state-the-notation-and-its-alternatives}
+
+{{< include note-units/notation-alternatives.qmd >}}
+
+## Lead with the simplest correct form of a definition
+
+{{< include note-units/simplest-form.qmd >}}
+
+## Reuse one written version of each result
+
+{{< include note-units/reuse-results.qmd >}}
+
+## Finish each unit completely
+
+{{< include note-units/finish-units.qmd >}}
