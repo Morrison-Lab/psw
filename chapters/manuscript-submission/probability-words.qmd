@@ -21,8 +21,8 @@ and statisticians varied about as much as everyone else [@willems2020variability
   In the IPCC's scale, "likely" means 66% to 100% [@mastrandrea2010guidance],
   so write "likely (66% to 100%)".
 - Do not write that a hypothesis is "unlikely"
-  because its [p-value](@sds:def-p-value) is small.
-  A p-value [is not the probability that the hypothesis is true](@sds:rem-p-value-not-posterior).
+  because its [*P* value](@sds:def-p-value) is small.
+  A *P* value [is not the probability that the hypothesis is true](@sds:rem-p-value-not-posterior).
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-probability-words}
