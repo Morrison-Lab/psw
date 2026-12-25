@@ -1,4 +1,4 @@
-A reader compares numbers faster in a column than in a row
+It is simpler to compare numbers in a column than in a row
 [@gss2018tables, p. 8].
 So lay out each column of numbers for that comparison:
 
