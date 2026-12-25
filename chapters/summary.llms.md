@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:59:50 (PST)
+Last modified: 2026-12-24 19:55:08 (PST)
 
 > **NOTE:**
 >
@@ -121,6 +121,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 # 2 Claims and evidence
 
 - [Support every claim](../chapters/citations-evidence.llms.md#why-claims-need-support) with a citation or with data.
+- [Claim only what the argument needs](../chapters/citations-evidence.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](../chapters/citations-evidence.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Do not substitute flippancy for support](../chapters/citations-evidence.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Check each argument for reasoning errors](../chapters/citations-evidence.llms.md#check-for-fallacies):
