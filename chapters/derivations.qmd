@@ -15,7 +15,8 @@ format:
 
 A [derivation](@mcs:def-derivation) convinces a reader one step at a time,
 so the reader needs to see what each step assumes, what it does, and why it holds.
-So state the assumptions and name the quantities first, and then do one operation in each step.
+So state the assumptions and name the quantities first,
+and then do one operation in each step.
 The [Mathematical notation](notation.qmd) chapter gives the rules for the symbols in a derivation,
 and the [Presenting a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
 
