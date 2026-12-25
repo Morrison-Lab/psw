@@ -145,7 +145,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -164,6 +164,11 @@ Give enough detail that another analyst could reproduce the analysis:
   Do not restate every cell.
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
+
+## Missing data {#missing-data}
+
+{{< include manuscript-submission/missing-data.qmd >}}
 
 ## Discussion
 
@@ -509,8 +514,9 @@ Before calling a manuscript ready:
 7. Every abbreviation is defined at first use
    in the abstract, the text, and each table and figure.
 8. Every estimate has a 95% CI,
+   or a [credible interval](#bayesian-analysis) in a Bayesian analysis,
    is phrased as an estimate,
-   and shares its decimal places with its CI,
+   and shares its decimal places with its interval,
    and *P* values and decimals follow
    [Statistics and numbers](#statistics-and-numbers).
 9. The main text has no pipeline or audit notes,

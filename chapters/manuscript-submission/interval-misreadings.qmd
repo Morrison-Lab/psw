@@ -17,7 +17,7 @@ Four of them, with their numbers, are:
   An interval for the difference that includes zero does not show that the groups are the same either
   (see the [Do not sort results by significance](#significance) section).
 - **"This interval excludes the null value and that one includes it, so this one is more precise"** (misreading 23).
-  The width of an interval shows how precise the estimate is.
+  The width of an interval shows how much uncertainty the estimate has.
   Whether the interval includes the null value does not.
 
 ::: {#exm-interval-misreadings}
