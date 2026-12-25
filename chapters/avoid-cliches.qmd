@@ -1,9 +1,11 @@
 ---
 title: "Avoiding clichés"
-aliases:
-  - avoid-ai-tells.html
 format:
-  html: default
+  html:
+    # Keep the alias here: at the top level it also applies to the slides, and
+    # the old address can open them instead of this page.
+    aliases:
+      - avoid-ai-tells.html
   revealjs:
     output-file: avoid-cliches-slides.html
     shift-heading-level-by: 1

@@ -467,6 +467,15 @@ Follow its link for the reasons and the exceptions.
   before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers)
   before you submit.
+- [Protect each typed word that depends on a computed number](writing-tools.qmd#words-around-numbers),
+  such as "fell" or "most".
+  For a word that the document argues from,
+  add a check that stops the build if the word is false.
+  In a routine report, let code choose the word.
+  If you replace a number by hand,
+  reread the whole sentence.
+- [Reverse the signs of a confidence interval's ends, and swap the ends](writing-tools.qmd#reverse-the-interval),
+  when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](writing-tools.qmd#keep-one-copy-that-everyone-edits),
   and make accepted changes in the source, not in the output.
 - [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)
@@ -794,13 +803,20 @@ Follow its link for the reasons and the exceptions.
   Start each question on its own page by default.
 - [Work the exam from the student copy](assessment.qmd#work-the-exam-as-a-student)
   before you give it,
-  then compare your answers with the key.
+  then compare your answers with the key,
+  and ask a colleague to review the questions.
 - [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
-  Two good wrong options are enough.
+  Two good wrong options are enough,
+  and more help only
+  when each one matches a mistake.
+  Allow for guesses
+  when you set the pass mark.
 - [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
   such as a correct option that is longer than the others,
   an option that does not fit the grammar of the question,
   "all of the above", "always", or "never".
+  Check that no question helps to answer another,
+  and vary the position of the correct option.
 - [Ask each multiple-choice question in full](assessment.qmd#remove-clues-to-the-answer),
   without a negative such as "not true" and without information that no option needs.
 - [Count how often students chose each option](assessment.qmd#learn-from-the-wrong-answers),

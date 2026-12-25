@@ -62,8 +62,14 @@ callouts (config + color palette live in `_quarto-website.yml`).
   so a diff shows what changed.
   The rule holds in every notes repo (Ezra, 2026-10-16).
 - **Read the prose pages before editing prose**:
-  check a prose change against `chapters/conciseness.qmd`,
-  `chapters/grammar/relative-pronouns.qmd` and `chapters/defining-terms.qmd` in the same push.
+  in the same push, check a prose change against these chapters
+  and against the files they include, which hold some of their rules:
+  - `chapters/conciseness.qmd`
+  - `chapters/grammar/relative-pronouns.qmd`
+  - `chapters/defining-terms.qmd`
+  - `chapters/statistical-terms.qmd`
+  - `chapters/referring-to-terms.qmd`
+
   A paragraph edit on psc#39 (2026-10-15) missed filler, a dropped "that" and a duplicate link plus citation.
   Check the whole section, not only the flagged line.
   When the edit contains math, also check the `chapters/notation/` pages
@@ -111,6 +117,10 @@ callouts (config + color palette live in `_quarto-website.yml`).
   Include the AI-authorship notice that names the tool that drafted the chapter:
   `_claude-disclaimer.qmd` for Claude, `_copilot-disclaimer.qmd` for GitHub Copilot (psw#902).
   Reviewers check that the notice is true.
+- **Renamed chapters**: list the old address under `aliases:` inside `format: html:`, not at the top level of the front matter.
+  A top-level alias also applies to the slides,
+  so the old address can open the slide deck, which has no menu bar or sidebar.
+  `chapters/avoid-cliches.qmd` shows the layout.
 - **Spell check**: two checks read psw's prose, each on its own files. <!-- removed-content-ok: the old spell-check bullet is reworded into the two sub-bullets below, with the WORDLIST steps kept under Root pages -->
   Fix the cause or extend the check's word list rather than disabling either check.
   Update any count in the prose that names the size of a list you extended, such as "four groups" for a four-item list.
