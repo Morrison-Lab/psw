@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:42:58 (PST)
+Last modified: 2026-12-24 18:55:00 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 
@@ -82,7 +82,7 @@ This guide suggests working from the largest parts to the smallest, because a se
 
 If a later pass shows a problem with the argument, go back to the first pass.
 
-The novelist Stephen King leaves the first draft of a book for at least six weeks before he rereads it, and aims for a second draft that is 10% shorter ([King 2000](#ref-king2000writing)). A break may help you see your own errors, but the evidence is weak:
+The novelist Stephen King leaves the first draft of a book for about six weeks before he rereads it, and aims for a second draft that is 10% shorter ([King 2000](#ref-king2000writing)). A break may help you see your own errors, but the evidence is weak:
 
 - In one study, students missed more errors in their own essays than in unfamiliar essays by others. The authors blamed extreme familiarity with the text ([Daneman and Stainton 1993](#ref-daneman1993generation)).
 - Two later experiments found no clear difference between the writer’s own essay and another’s, and a one-week delay did not improve proofreading ([Burgoyne et al. 2023](#ref-burgoyne2023revisiting)).
