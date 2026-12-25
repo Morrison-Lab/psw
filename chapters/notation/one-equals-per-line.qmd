@@ -22,7 +22,8 @@ as the [One operation per step](#one-operation-per-step) section asks.
 Consider a [linear regression](@sds:def-linear-regression) of $\noutvars$ outcomes,
 with a [matrix](@lads:def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients,
 and a [design matrix](@sds:def-design-matrix) $\design$ of [full column rank](@lads:def-full-column-rank),
-so that the [least squares solution](@lads:thm-qr-least-squares) for each outcome is unique:
+so that the [least squares solution](@lads:def-least-squares) for each outcome
+is [unique](@lads:thm-qr-least-squares):
 
 > ❌
 > $$
