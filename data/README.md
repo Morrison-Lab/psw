@@ -43,6 +43,9 @@ Separate several values with a space.
 
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
 or that names a check with no row in `checks.csv`.
+It misses a rule that moves and also gets a new `id`,
+because that looks the same as deleting one rule and adding another.
+Reviewers check that each moved rule keeps its `id`.
 Reviewers check that the `source`, `maxim`, `fragment`, and `checks` values are true.
 Run it before the first push:
 
