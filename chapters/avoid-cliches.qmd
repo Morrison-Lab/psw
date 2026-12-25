@@ -193,8 +193,8 @@ Two more families recur, and each member should give way to the literal claim:
   - "more than just"
 
 []{#mixed-metaphors}
-Two metaphors for the same subject can also contradict each other,
-and the sentence is then said to *mix* its metaphors.
+Two metaphors for the same subject can also contradict each other.
+A sentence that holds two such metaphors is said to *mix* its metaphors.
 Picture both images at once.
 If no single object could match both,
 the reader has to guess what you mean,
