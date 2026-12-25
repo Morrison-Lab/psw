@@ -125,7 +125,7 @@ A scatterplot of each can, as @fig-anscombe shows:
 - Dataset 1 is roughly linear, with scatter.
 - Dataset 2 follows a smooth curve.
 - Dataset 3 is an exact line with a single outlier.
-- Dataset 4 has the same $x$-coordinate in all but one of its pairs.
+- Dataset 4 has the same x-coordinate in all but one of its pairs.
 
 ```{r}
 #| label: fig-anscombe
