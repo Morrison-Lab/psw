@@ -1,0 +1,44 @@
+A rule often starts from one case,
+such as a comment on one sentence of a draft.
+A section that opens with that case seems to cover only that case,
+so a reader with a different case may not apply the rule.
+
+Order the section this way:
+
+1. State the rule in its general form.
+2. Give its scope,
+   as a list of the cases that it covers.
+3. Show the case that prompted it as an example.
+
+To find the general form,
+ask why the rule holds in the first case,
+and then name every case that the same reason covers.
+If the reason covers only the first case,
+state the narrow rule.
+
+::: {#exm-rule-before-case}
+
+# Widening a rule about gradients
+
+<!-- no-figure: the example compares two openings of a section -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+
+The [Writing a quantity's symbol on the left](notation.qmd#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about gradients.
+A review comment asked for the general principle instead
+([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
+
+> ❌ When you state a gradient, write its symbol as the left-hand side of its expression. <!-- check-term-links: allow: quoted text of an earlier draft -->
+>
+> ✅ When you state the value of a quantity, write the quantity's symbol as the left-hand side of the expression. <!-- check-term-links: allow: quoted text of the revised section -->
+
+The reason for the rule is that later steps need a symbol to cite,
+and that reason covers a Hessian and a mean function too.
+The revised section lists those cases,
+and keeps the gradient as its example.
+
+:::
+
+A lesson is different,
+because its reader learns the idea by working toward it.
+There, start from a problem,
+as the [Order each page from its problem to its answer](teaching.qmd#order-each-page-from-its-problem-to-its-answer) section says.

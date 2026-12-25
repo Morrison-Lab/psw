@@ -281,6 +281,9 @@ Follow its link for the reasons and the exceptions.
   move the content ahead of the sentence that uses it.
 - [Lead with what is true](paper-organization.qmd#lead-with-what-is-true):
   do not state a claim and then retract it.
+- [State a rule in its general form](paper-organization.qmd#rule-before-case),
+  then its scope, and then the case that prompted it.
+  A lesson starts from a problem instead.
 - Keep the narrative intact when you insert or remove content
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,

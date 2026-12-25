@@ -546,6 +546,10 @@ Where you can only edit the comment,
 replace its text with what is now true,
 and do not describe what it used to say.
 
+## State a rule before the case that prompted it {#rule-before-case}
+
+{{< include paper-organization/rule-before-case.qmd >}}
+
 ## Keep the narrative intact when you insert or remove content
 
 An edit that inserts or removes a passage also changes the text around it
