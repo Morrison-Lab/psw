@@ -66,14 +66,14 @@ Follow its link for the reasons and the exceptions.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
-- [Name the target of every estimator and predictor](statistical-terms.qmd#name-the-target-of-every-estimator-and-predictor):
-  a prediction targets the new outcome, not the population mean.
-- [Say which error](statistical-terms.qmd#say-which-error):
-  the quantity measured, the data, and whether it is a sample value or an expectation.
+- [Name the target of each estimator and predictor](statistical-terms.qmd#name-the-target-of-every-estimator-and-predictor):
+  a [prediction](@lds:def-predicted-value) targets the new outcome, not the [population mean](@pds:def-expectation).
+- [Say which error you mean](statistical-terms.qmd#say-which-error):
+  the quantity measured, the data, and whether it is a sample value or an [expectation](@pds:def-expectation).
 - [Qualify "mean" and "average"](statistical-terms.qmd#qualify-mean-and-average-as-population-or-sample) as population or sample.
 - [Make the fitted model the subject](statistical-terms.qmd#make-the-fitted-model-the-subject-not-the-fitting-procedure),
   not the fitting procedure.
-- [Write "prediction rule"](statistical-terms.qmd#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor. <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term -->
+- [Write "prediction rule"](statistical-terms.qmd#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor. <!-- prose-allow: prediction rule -->
 - [Write a predicted value](statistical-terms.qmd#write-a-predicted-value-with-the-predicted-value-macro) with `\predval` or `\predvalf`.
 - [Apply a function to its argument](statistical-terms.qmd#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro's `f` form.
 - [Write "the intercept term"](statistical-terms.qmd#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression,
