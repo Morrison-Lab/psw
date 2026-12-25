@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:24:47 (PST)
+Last modified: 2026-12-24 21:58:05 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -246,7 +246,7 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 
 A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analysis needs choices that a [frequentist](https://morrison-lab.github.io/sds/bayesian-inference.html#def-frequentist-paradigm) analysis does not, such as a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), so report them along with the usual details. The main items in the Bayesian Analysis Reporting Guidelines ([Kruschke 2021](#ref-kruschke2021bayesian)) are:
 
-- **Model.** Give the outcome, the predictors, and the [likelihood](https://morrison-lab.github.io/sds/#def-likelihood), and say what each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) means.
+- **Model.** Give the outcome, the predictors, and the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik), and say what each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) means.
 - **Choice of prior.** Give a prior for every parameter, with the reason for it, and a [prior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior-predictive-check).
 - **Computation.** Name the software and its version. For [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc), give the evidence that the chains converged, meaning that they agree on where the parameter lies, and the effective sample size for each parameter, which is the number of independent draws that would be as precise.
 - **Posterior.** Check that the [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) can reproduce the data with a [posterior predictive check](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior-predictive-check). Then summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior) of each parameter of interest with a central value and a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval). Say which central value and which kind of interval you used, such as a median with an equal-tailed interval, and what probability the interval holds.
