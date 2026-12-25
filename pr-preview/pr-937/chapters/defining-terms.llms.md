@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 16:36:17 (PST)
+Last modified: 2026-12-24 17:41:38 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -289,6 +289,23 @@ Follow these principles when introducing new [term](#def-term)s:
   | Recall | $\Pr(\hat Y = 1 \mid Y = 1)$ | $\text{TP} / (\text{TP} + \text{FN})$ |
 
   The precision of a classifier is a property of the classifier and the population it is used on; $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
+
+  With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say. This answers Ezra’s review question “over explaining?” on such a note in lds (2026-12-24). Where the estimand is still defined later in the document, move its definition first.
+
+  > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\widehat{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
+  >
+  > ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\widehat{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+
+  Three places still explain the hat:
+
+  - a page that introduces the hat convention for estimates;
+  - an exercise that asks what the hat means;
+  - a note on a clash between the hat and another use of the same mark.
+
+  Writers and reviewers apply the rule in these steps:
+
+  - **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example, unless it is one of the three places above.
+  - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
 
 - **Name the target of every estimator and predictor:** Every estimator has one target estimand, and the definition says which. A prediction is not an estimator of a mean. Its estimand is the observed outcome value of a new data point, not the population mean of that outcome. For example, the fitted model at $x$ is an estimator of the mean function value $\mu(x)$, so its bias is measured against that mean, while the prediction at $x$ has the new outcome $Y_{*}$ as its estimand, so its prediction error is measured against $Y_{*}$. Write “the fitted model at $x$ as an estimator of the mean function value”, or “the prediction of the new outcome”, and never leave the target implicit.
 

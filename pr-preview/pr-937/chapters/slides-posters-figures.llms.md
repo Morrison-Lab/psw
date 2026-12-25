@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 16:36:17 (PST)
+Last modified: 2026-12-24 17:41:38 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -12,16 +12,22 @@ Talks, posters, and figures carry the same research as a paper, but the reader s
 
 When preparing slides for a lab meeting, conference, qualifying exam, or thesis defense, follow these guidelines:
 
+- **Open with the problem**: State the problem that you work on in one or two sentences that every listener can follow, before you describe the data or the method. Assume that the audience knows less than you expect: Leek reports frequent complaints from listeners who got lost, and few about talks that were too basic ([Leek 2016](#ref-leek2016talks), Structure of your talk).
 - **Always include slide numbers**: Slide numbers make feedback specific. During questions or a practice run, listeners need to refer back to a slide quickly (e.g., “On slide 14, how was that variable defined?”) instead of describing it or guessing where a topic occurred.
 - **Complete, record, and review practice runs**: Before any significant presentation, rehearse the complete talk out loud, record the practice run (with screen recording software, a webcam, or your phone), and watch the recording. The recording shows your pacing, timing, filler words, and transitions, and whether slide text and figures stay legible on screen.
 - **One main point per slide**: Limit the cognitive load of each slide. If a slide presents several findings or a complex argument, split it across consecutive slides so the audience can follow each point.
 - **Prefer visual evidence**: Audiences cannot read dense paragraphs while listening to a speaker. Use clean charts, diagrams, and annotated figures instead of text-heavy bullet lists.
 - **Direct attention**: Use callouts, annotations, or a sequential reveal so the audience looks at the part of the figure you are discussing.
+- **Explain each figure aloud in three steps** ([Leek 2016](#ref-leek2016talks), What you should say out loud about figures in your talk): Say what the figure is meant to show, as in “this figure shows that our method is more accurate”. Then say what each axis shows. Then say what pattern to look for. You have seen the figure many times, and the audience has not.
+- **Explain the data before each equation** ([Leek 2016](#ref-leek2016talks), About equations in your talks): After the data, say what the equation is for, what each symbol means, and how the equation relates them. Wherever you can, write words instead of symbols on the slide, as in “Expression = Noise + Signal”.
 - **Show software working**: When you present a package or a pipeline, show live output, reproducible code, or a screenshot instead of only listing its features.
 - **Ensure high contrast and readability**: Use large fonts and high-contrast colors. Check that axis labels, legends, and annotations can be read from the back of a large room or on a low-resolution projector.
+- **Finish on time**: If you speak last and the speakers before you ran over, shorten your talk ([Leek 2016](#ref-leek2016talks), Finishing on time).
+- **Post the slides online**: Listeners will not write down the links in your slides ([Leek 2016](#ref-leek2016talks), Where you should put your talk), so put the slides at one short address that listeners can remember, and show that address on the last slide.
 
 # 2 Presentation and poster resources
 
+- [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations ([Kirchoff 2021](#ref-kirchoff2021))
 - The science of storytelling: the David Attenborough style of scientific presentation ([Ratcliff 2023](#ref-ratcliff2023))
 - [How to create a better research poster in less time](https://www.youtube.com/watch?v=1RwJbhkCA58) - Mike Morrison’s video introducing the \#betterposter template
@@ -253,6 +259,8 @@ Back to top
 Anscombe, F. J. 1973. “Graphs in Statistical Analysis.” *The American Statistician* 27 (1): 17–21. <https://doi.org/10.1080/00031305.1973.10478966>.
 
 Kirchoff, Bruce. 2021. “How to Tell a Compelling Story in Scientific Presentations.” *Nature* 600 (7890): S88–89. <https://doi.org/10.1038/d41586-021-03603-2>.
+
+Leek, Jeff. 2016. *The Leek Group Guide to Giving Talks*. GitHub repository. <https://github.com/jtleek/talkguide>.
 
 Ratcliff, William C. 2023. “The Science of Storytelling: The David Attenborough Style of Scientific Presentation.” *Trends in Molecular Medicine* 29 (9): 675–77. <https://doi.org/10.1016/j.molmed.2023.05.002>.
 

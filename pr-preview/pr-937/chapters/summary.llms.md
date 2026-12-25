@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 16:36:17 (PST)
+Last modified: 2026-12-24 17:41:38 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
+
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/defining-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
@@ -88,6 +90,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Give each covariate a letter that suggests what it measures](../chapters/notation.llms.md#naming-covariates-and-their-coefficients), and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters, as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
 
+- [Develop the notation for an analysis from its data and its question](../chapters/notation.llms.md#developing-the-notation-for-one-analysis): index each level of the data, write the question in symbols before you choose a model, and list every symbol in a table with its units and its column.
+
 - [Write out notational shorthands](../chapters/notation.llms.md#writing-out-notational-shorthands), such as the limits of a sum.
 
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
@@ -107,6 +111,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 
 - [Keep every formula](../chapters/mathematical-writing.llms.md#keep-the-formula-when-you-reword-the-passage) when you reword a passage: change a symbol that is out of date, and leave the rest of the formula as it was.
+
+- [Give the formula when you ask a person or an AI assistant for code](../chapters/mathematical-writing.llms.md#state-an-analysis-as-a-formula-when-you-ask-for-code): define each symbol, with its units and the name of its column in the data, state each assumption that the formula does not show, and state the quantity to report in terms of the model’s parameters.
 
 - [Lead in to each stage of a sequence with a sentence](../chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence), not a fragment that reads as a label.
 
@@ -164,6 +170,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/teaching.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
+- [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
+- [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
 - [Restart a notebook and run all its cells](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
@@ -183,6 +191,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
 - [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
 - [Edit out clusters of clichéd words and sentence shapes](../chapters/avoid-cliches.llms.md), which make prose seem generic or machine-drafted.
+- [Picture both images when two metaphors describe the same subject](../chapters/avoid-cliches.llms.md#mixed-metaphors). If no single object could match both, write the literal claim.
 - [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
 - [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
 - [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
@@ -200,6 +209,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean).
 - [Use examples that every reader knows](../chapters/inclusive-writing.llms.md#use-examples-that-every-reader-knows).
 - [Keep a predictable structure](../chapters/inclusive-writing.llms.md#keep-a-predictable-structure).
+- [Aim for at most 150 words in a paragraph](../chapters/inclusive-writing.llms.md#keep-paragraphs-short), and split a paragraph of more than 250 words.
 - [Present ideas in more than one form](../chapters/inclusive-writing.llms.md#present-ideas-in-more-than-one-form).
 - [Test your writing with a reader](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader).
 
@@ -235,6 +245,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Start the course with one whole analysis](../chapters/teaching.llms.md#start-the-course-with-a-whole-analysis) that answers a real question in the first lesson.
 - [Choose data that every student quickly understands](../chapters/teaching.llms.md#choose-data-that-every-student-can-picture): its rows, its columns, and its question.
 - [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
+- [Practice a hard step on its own](../chapters/teaching.llms.md#practice-the-hard-step), and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.
+- [Give each group one private Git repository](../chapters/teaching.llms.md#group-repository) for a group project. Wait until the second half of the course to teach Git to students who have not programmed before.
 - [Give the reason for an odd feature of a tool](../chapters/teaching.llms.md#explain-the-odd-parts-of-a-tool), with a source.
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/mathematical-writing.llms.md#cite-results-not-solutions) is enough.
@@ -296,6 +308,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write the question down first](../chapters/writing-to-think.llms.md#write-the-question-down-first).
 - [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
+- [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
 - [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
 
 Back to top

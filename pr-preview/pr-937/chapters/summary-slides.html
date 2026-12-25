@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 16:36:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 17:41:38 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -290,6 +290,7 @@
 <li><p><a href="../chapters/defining-terms.html#choose-the-definition-the-name-means">Among equivalent definitions, define a concept by the one its name means</a>, judged by the name’s plain-language meaning and etymology, and state the others as results.</p></li>
 <li><p><a href="../chapters/defining-terms.html#definition-equations-have-a-left-hand-side">Give every equation in a definition a left-hand side</a>: the defined symbol on the left, as in <span class="math inline">\(\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}\)</span>, never a bare <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression">expression</a>.</p></li>
 <li><p><a href="../chapters/defining-terms.html#implicit-or-generative-definition">Define a set by one of the two kinds of description, and state the other as a result</a>: choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.</p></li>
+<li><p><a href="../chapters/defining-terms.html#name-the-estimand-in-the-estimator">Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition</a>, and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.</p></li>
 <li><p><a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Keep an entrenched misnomer, and explain it at its definition</a>, in the definition div or in a remark right after it.</p></li>
 <li><p><a href="../chapters/defining-terms.html#def-presupposition">Turn a presupposition into an explicit entailment</a>: state a presupposed fact as a claim of its own, before the sentence that relies on it.</p></li>
 <li><p><a href="../chapters/defining-terms.html#the-claims-uniqueness">Write “the” in mathematics only for an object shown to be unique</a>: “a minimizer” until there is exactly one, “the minimizer” after.</p></li>
@@ -315,6 +316,7 @@
 <li><p><a href="../chapters/notation.html#defining-a-group-variable-from-several-attributes">Define a group variable from several attributes</a>: say which attributes define the groups and how they combine.</p></li>
 <li><p><a href="../chapters/notation.html#naming-covariate-groups-and-outcome-classes">Call a covariate’s categories groups and the outcome’s categories classes</a>.</p></li>
 <li><p><a href="../chapters/notation.html#naming-covariates-and-their-coefficients">Give each covariate a letter that suggests what it measures</a>, and subscript its coefficient, its <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model">fitted</a> coefficient, and any interaction coefficient with the same letters, as <span class="math inline">\(\coef{w}\)</span>, <span class="math inline">\(\hcoef{w}\)</span>, and <span class="math inline">\(\hcoef{wa}\)</span>, not <span class="math inline">\(\coef{1}\)</span>.</p></li>
+<li><p><a href="../chapters/notation.html#developing-the-notation-for-one-analysis">Develop the notation for an analysis from its data and its question</a>: index each level of the data, write the question in symbols before you choose a model, and list every symbol in a table with its units and its column.</p></li>
 <li><p><a href="../chapters/notation.html#writing-out-notational-shorthands">Write out notational shorthands</a>, such as the limits of a sum.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#keep-formulas-inside-sentences">Put words between formulas, and start a sentence with a word</a>, not a symbol.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#name-predicates-in-formulas">Name each predicate inside a formula</a>, <!-- check-literal-math-letters: allow --> as in <span class="math inline">\(\neg E(n)\)</span> with <span class="math inline">\(E(n)\)</span> defined, not as a phrase in words.</p></li>
@@ -325,6 +327,7 @@
 <li><p><a href="../chapters/mathematical-writing.html#state-every-hypothesis-that-the-result-needs">State every hypothesis that the result needs</a>, <!-- check-title-references: allow: the entry states the rule itself --> and give the counterexample that shows why in a remark. Title the remark with what can happen without the hypothesis, not with “the condition is needed”.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#translate-by-meaning-not-symbol-by-symbol">Translate between a formula and a sentence by meaning</a>: name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#keep-the-formula-when-you-reword-the-passage">Keep every formula</a> when you reword a passage: change a symbol that is out of date, and leave the rest of the formula as it was.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#state-an-analysis-as-a-formula-when-you-ask-for-code">Give the formula when you ask a person or an AI assistant for code</a>: define each symbol, with its units and the name of its column in the data, state each assumption that the formula does not show, and state the quantity to report in terms of the model’s parameters.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#lead-in-each-stage-with-a-sentence">Lead in to each stage of a sequence with a sentence</a>, not a fragment that reads as a label.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#write-numbers-according-to-how-they-are-used">Spell out a number used as an adjective</a>, and write the numeral for a number used as a name.</p></li>
 </ul>
@@ -392,6 +395,8 @@
 <li>Make each paragraph follow from the one before (see the <a href="../chapters/paper-organization.html#make-each-paragraph-follow-from-the-one-before">Make each paragraph follow from the one before</a> section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it --> An exercise that leads into a definition or theorem, as the <a href="../chapters/teaching.html#ask-before-defining">rule to ask before defining</a> requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above --> Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.</li>
 <li><a href="../chapters/paper-organization.html#links-to-videos-and-other-media">Put each link to a video next to the text that it supports</a>.</li>
 <li>Follow the <a href="../chapters/manuscript-submission.html">journal’s conventions for a manuscript</a>, and check the <a href="../chapters/manuscript-submission.html#submission-checklist">submission checklist</a> before you submit.</li>
+<li><a href="../chapters/slides-posters-figures.html#sec-slide-deck-guidelines">Open a talk with the problem</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.</li>
+<li><a href="../chapters/slides-posters-figures.html#sec-slide-deck-guidelines">Finish a talk on time, and post its slides</a> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> at one short address that the last slide shows.</li>
 <li><a href="../chapters/writing-tools.html#start-from-what-the-document-needs">Choose a writing tool</a> by the journal, the coauthors, and whether the numbers come from code.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Restart a notebook and run all its cells</a> before you share it or copy a number from it.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Force a new run of stored Quarto output</a> before you submit.</li>
@@ -416,6 +421,7 @@
 <li>In the <a href="../chapters/word-choice.html#write-the-full-phrase">Write the full phrase</a> section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.</li>
 <li><a href="../chapters/word-choice.html#write-about-people-in-a-formal-register">Write about people in a formal register</a>: no “whatever your background”, and no list of the reader’s traits that the text after it never uses.</li>
 <li><a href="../chapters/avoid-cliches.html">Edit out clusters of clichéd words and sentence shapes</a>, which make prose seem generic or machine-drafted.</li>
+<li><a href="../chapters/avoid-cliches.html#mixed-metaphors">Picture both images when two metaphors describe the same subject</a>. If no single object could match both, write the literal claim.</li>
 <li><a href="../chapters/avoid-cliches.html#match-quantifiers-to-the-facts">Match quantifiers such as “some” to the facts</a>: understating your own role misleads as much as overstating it.</li>
 <li><a href="../chapters/avoid-cliches.html#say-what-it-is-before-what-it-is-not">Say what something is before what it is not</a>.</li>
 <li><a href="../chapters/avoid-cliches.html#state-the-claim-instead-of-denying-its-opposite">Replace a denial with the claim that it points toward</a>.</li>
@@ -438,6 +444,7 @@
 <li><a href="../chapters/inclusive-writing.html#say-what-numbers-and-symbols-mean">Say what numbers and symbols mean</a>.</li>
 <li><a href="../chapters/inclusive-writing.html#use-examples-that-every-reader-knows">Use examples that every reader knows</a>.</li>
 <li><a href="../chapters/inclusive-writing.html#keep-a-predictable-structure">Keep a predictable structure</a>.</li>
+<li><a href="../chapters/inclusive-writing.html#keep-paragraphs-short">Aim for at most 150 words in a paragraph</a>, and split a paragraph of more than 250 words.</li>
 <li><a href="../chapters/inclusive-writing.html#present-ideas-in-more-than-one-form">Present ideas in more than one form</a>.</li>
 <li><a href="../chapters/inclusive-writing.html#test-your-writing-with-a-reader">Test your writing with a reader</a>.</li>
 </ul>
@@ -485,6 +492,8 @@
 <li><a href="../chapters/teaching.html#start-the-course-with-a-whole-analysis">Start the course with one whole analysis</a> that answers a real question in the first lesson.</li>
 <li><a href="../chapters/teaching.html#choose-data-that-every-student-can-picture">Choose data that every student quickly understands</a>: its rows, its columns, and its question.</li>
 <li><a href="../chapters/teaching.html#vary-the-practice-on-one-skill">Give several exercises on each skill</a>, each with a case that changes what the student must do. Where code can check an answer, supply the check.</li>
+<li><a href="../chapters/teaching.html#practice-the-hard-step">Practice a hard step on its own</a>, and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.</li>
+<li><a href="../chapters/teaching.html#group-repository">Give each group one private Git repository</a> for a group project. Wait until the second half of the course to teach Git to students who have not programmed before.</li>
 <li><a href="../chapters/teaching.html#explain-the-odd-parts-of-a-tool">Give the reason for an odd feature of a tool</a>, with a source.</li>
 <li><a href="../chapters/teaching.html#prepare-the-notes-for-live-coding">Type code live in class</a>, and put the finished code in the notes.</li>
 <li><a href="../chapters/defining-terms.html#presenting-a-derivation-exercise-solution-theorem-proof">Present a derivation</a> as an exercise and solution, then the theorem and its proof. A proof that only <a href="../chapters/mathematical-writing.html#cite-results-not-solutions">cites the solution just before the theorem</a> is enough.</li>
@@ -559,6 +568,7 @@
 <ul>
 <li><a href="../chapters/writing-to-think.html#write-the-question-down-first">Write the question down first</a>.</li>
 <li><a href="../chapters/writing-to-think.html#send-a-written-question">Send a written question that gives the reader the context to answer it</a>.</li>
+<li><a href="../chapters/writing-to-think.html#write-while-you-read">Write notes while you read a source</a>: decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.</li>
 <li><a href="../chapters/writing-to-think.html#keep-writing-as-the-work-grows">Draft the plan before you run the analysis</a>.</li>
 </ul>
 

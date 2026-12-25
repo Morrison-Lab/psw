@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 16:36:17 (PST)
+Last modified: 2026-12-24 17:41:38 (PST)
 
 > **NOTE:**
 >
@@ -1012,7 +1012,54 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 # 6 Introducing notation and stating assumptions
 
-## 6.1 Writing out notational shorthands
+## 6.1 Developing the notation for one analysis
+
+Choose the notation for an analysis before you write its Methods section or its code. Start from the data and the question, not from the formula of a model that you already know. Work in this order:
+
+1.  **Rows.** Say what one row of the data is, and give an index to each level of the data. Repeated measurements need two indices: one for the person or animal, and one for the measurement.
+2.  **Outcome.** Name what you measured and its units, and choose its symbol.
+3.  **[Covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate)s.** Give each one a letter that suggests what it measures, as the [Naming covariates and their coefficients](#naming-covariates-and-their-coefficients) section asks. Give it only the indices that it depends on.
+4.  **Question.** Express in symbols the quantity that answers the question, before you choose a model.
+5.  **Model.** State the model with those symbols, and give each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) a [Greek letter](#writing-parameters-with-greek-letters) and a meaning in words, with its units.
+6.  **Answer.** Express the quantity from step 4 again, now with the model’s parameters.
+
+Then list the symbols in a table, with the meaning, the units, and the data column of each, and delete any symbol that the text uses only where it is defined.
+
+> **NOTE:**
+>
+> **Example 45 (Notation for the growth of chicks on four diets)**  
+>
+> R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) have 578 rows. Each row is one weighing of one of 50 chicks. Each chick ate one of four diets. The weighings were at birth, every second day until day 20, and on day 21. Five chicks have fewer than the full 12 weighings. The question is whether chicks grow faster on some diets than on others.
+>
+> > ❌ Let $y_i$ be the outcome and let $x_{i1}$ and $x_{i2}$ be the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate)s, for $i = 1, \ldots, 578$.
+> >
+> > ✅ Let $i = 1, \ldots, 50$ index the chicks (column `Chick`), and let $j = 1, \ldots, 12$ index the scheduled weighings. Let $t$ be a value of age, and let $d$ be a value of diet. [Table 1](#tbl-notation-for-an-analysis) defines the other symbols.
+>
+> | Symbol | Meaning | Units or values | Column |
+> |----|----|----|----|
+> | $\Outvar_{ij}$ | weight of chick $i$ at weighing $j$ | grams | `weight` |
+> | $T_j$ | age of the chicks at weighing $j$ | days since birth | `Time` |
+> | $D_i$ | diet of chick $i$ | 1, 2, 3, or 4 | `Diet` |
+>
+> Table 1: Symbols for the analysis of chick growth, with the column of the data that holds each variable
+>
+> The question asks how fast the mean weight grows on each diet, so the quantity of interest is the mean weight gained in the day after age $t$, for each diet $d$:
+>
+> $$\condE{\Outvar_{ij}}{T_j = t + 1, D_i = d} - \condE{\Outvar_{ij}}{T_j = t, D_i = d}.
+> \tag{7}$$
+>
+> One simple model gives each diet its own line:
+>
+> $$\condE{\Outvar_{ij}}{T_j = t, D_i = d} = \coef{0,d} + \coef{T,d} \, t.
+> \tag{8}$$
+>
+> Here $\coef{0,d}$ is the mean weight at age 0, or birth, on diet $d$, in grams, and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day. Under this model, the quantity in [Equation 7](#eq-notation-for-an-analysis-question) is $\coef{T,d}$ at every age $t$. Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
+>
+> The ❌ version numbers the rows from 1 to 578, so nothing in it shows that 12 of those rows can come from one chick. In the ✅ version, two weights with the same $i$ come from the same chick, which warns the analyst not to treat them as independent. The symbol $D_i$ has no $j$, which says that a chick’s diet does not change between weighings. The symbol $T_j$ has no $i$, which says that every chick was weighed on the same schedule.
+
+Use the indices to check the code too. The column that identifies the person or animal, such as `Chick`, matches the first index in the notation. A variable whose symbol has only that index, such as the diet in [Table 1](#tbl-notation-for-an-analysis), has one value for each person or animal.
+
+## 6.2 Writing out notational shorthands
 
 A notational shorthand drops part of an expression that the writer expects the reader to fill in. The commonest case is leaving the limits off a sum, product, or integral, as in $\sum_x f(x)$. In permanent writing (notes, papers, and published slides), write the full form instead: $\sum_{x \in \rangef{X}} f(x)$, where $\rangef{X}$ is the set of values that $X$ can take.
 
@@ -1022,7 +1069,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 45 (Writing out the limits of a sum and the range of an index)**  
+> **Example 46 (Writing out the limits of a sum and the range of an index)**  
 >
 > For a discrete random variable $X$:
 >
@@ -1038,7 +1085,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 >
 > Each full form tells the reader the set the operator runs over: the values $X$ can take, and the indices of the $n$ observations.
 
-## 6.2 Stating assumptions before using them
+## 6.3 Stating assumptions before using them
 
 State each assumption before the step that uses it. A reader processes a derivation line by line, and a condition that arrives after the line it governs forces them to go back and reread that line with the condition in mind. A first-time reader may not realize the line was incomplete, and may conclude that the step is wrong or unjustified.
 
@@ -1062,7 +1109,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 46 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
+> **Example 47 (Stating the restriction on** $x$ before using it) To show that $x = 2$ is a strict local minimizer of $f(x) = (x - 2)^2$, we show that $f(x) > f(2)$ for every $x$ near 2 other than 2 itself.
 >
 > > ❌ $$\begin{aligned}
 > > f(x) - f(2)
@@ -1083,7 +1130,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 47 (Writing several assumptions as one list)**  
+> **Example 48 (Writing several assumptions as one list)**  
 >
 > > ❌ Assume the sample size $n$ is larger than $30$. Assume the observations are independent. Assume the population variance $\sigma^2$ is finite.
 > >
@@ -1097,7 +1144,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 48 (Writing several names as one list)**  
+> **Example 49 (Writing several names as one list)**  
 >
 > > ❌ Let $n$ be the sample size. Let $\bar{y}$ be the sample mean. Let $s$ be the sample standard deviation.
 > >
@@ -1111,7 +1158,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 
 > **NOTE:**
 >
-> **Example 49 (Defining the noise is a parametrization, not an assumption)**  
+> **Example 50 (Defining the noise is a parametrization, not an assumption)**  
 >
 > > ❌ Assume:
 > >
@@ -1127,7 +1174,7 @@ Write the lead-in word once, before the list, and make each bullet complete the 
 >
 > In the ❌ version, the reader is told that the decomposition and the zero mean are conditions on the data. They are not. Defining $\noise = \Outvar - \truemeanf{\predvar}$ makes both statements true for every distribution of $\Outvar$ that has a finite population mean. The ✅ version puts the definitions under “Let:” and derives the zero mean. A real assumption, such as the noise variable being independent of the input value, can fail, so it belongs under “Assume:”.
 
-## 6.3 Choosing the verb for each step: let, suppose, by, and denote
+## 6.4 Choosing the verb for each step: let, suppose, by, and denote
 
 Each verb that opens a mathematical statement tells the reader what kind of statement follows. Use each verb only for its own job:
 
@@ -1140,7 +1187,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 
 > **NOTE:**
 >
-> **Example 50 (Stating a consequence with “by”)**  
+> **Example 51 (Stating a consequence with “by”)**  
 >
 > > ❌ Choose an input value $\predvar$, and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 > >
@@ -1152,7 +1199,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 > **NOTE:**
 >
-> **Example 51 (Naming notation with “denote”)**  
+> **Example 52 (Naming notation with “denote”)**  
 >
 > > ❌ Choose the number of features before fitting the network. Write $L$ for that number.
 > >
@@ -1162,7 +1209,7 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 The [`check-avoided-words` workflow](https://morrison-lab.github.io/gha/reference/check-avoided-words.html) in Morrison-Lab/gha flags “write $X$ for”, “writing $X$ for”, and “is written $X$” on the lines that a pull request adds. No check can tell a consequence from an assumption, because the answer depends on what the text has already defined, so a reviewer reads for the “let” and “suppose” rules.
 
-## 6.4 Separating the framing from the conclusions
+## 6.5 Separating the framing from the conclusions
 
 Put the framing in one paragraph and the conclusions drawn from it in the next. The framing is the setup that the conclusions rest on:
 
@@ -1177,7 +1224,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 52 (Separating the function and its gradient from the stationary point)**  
+> **Example 53 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -1189,7 +1236,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 >
 > In the ❌ version, one sentence defines $f$, computes its gradient, locates its zero, and concludes. In the ✅ version, the first paragraph holds the framing, which is $f$ and its gradient, and the second holds the conclusion.
 
-## 6.5 Writing a quantity’s symbol on the left
+## 6.6 Writing a quantity’s symbol on the left
 
 When you state the value of a quantity, write the quantity’s symbol as the left-hand side of the expression. A sentence such as “its value is” followed by an expression gives the expression a name in words only, so the reader has no symbol to cite in the steps that follow. Writing the symbol, an equals sign, and the expression names the quantity and gives its value together. Give the equation its own display when later steps refer to it.
 
@@ -1202,7 +1249,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 53 (Writing the gradient with its symbol)**  
+> **Example 54 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -1212,7 +1259,7 @@ The rule holds for any quantity that later steps use:
 >
 > The ✅ version supplies $\gradf{f}(\vx)$, which a later line can set equal to $\vzero_{2 \times 1}$.
 
-## 6.6 Choosing delimiters and scripts
+## 6.7 Choosing delimiters and scripts
 
 Choose each delimiter and each script by what it says, so a reader can tell the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a group of [term](../chapters/defining-terms.llms.md#def-term)s, and an index from a power.
 
@@ -1238,7 +1285,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 54 (A characteristic with its own symbol)**  
+> **Example 55 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
