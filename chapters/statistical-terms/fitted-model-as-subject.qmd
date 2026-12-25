@@ -5,12 +5,12 @@ Write "the fitted model predicts", "the prediction of the fitted model at $\pred
 and "choose among fitted models",
 and never "the procedure predicts" or "choose among procedures".
 Name the fitting procedure only when the sentence is about how a fitted model is built:
-the inputs that the procedure needs, what it costs,
+the inputs that the procedure needs, the computing time it takes,
 or an expectation over the training sets to which it is applied.
 In math, denote the fitted model by $\fitmodf{\trainset}$,
 the model that the procedure produces from the training set,
 and reserve $\fitproc$ for the procedure itself.
-Where the training set is not salient, write the fitted model as $\fitted$ instead,
+Where the training set is not salient, denote the fitted model by $\fitted$ instead,
 the symbol that the [Write a predicted value with the predicted-value macro](#write-a-predicted-value-with-the-predicted-value-macro) section builds on.
 For example, write
 "the bias of the prediction $\predval$",
