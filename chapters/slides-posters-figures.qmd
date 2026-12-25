@@ -78,6 +78,10 @@ follow these guidelines:
   so put the slides at one short address that listeners can remember,
   and show that address on the last slide.
 
+# Guidelines for posters {#sec-poster-guidelines}
+
+{{< include slides-posters-figures/posters.qmd >}}
+
 # Presentation and poster resources {#sec-presentation-resources}
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) -
@@ -120,10 +124,62 @@ All four have the same mean of $x$ (9), the same mean of $y$ (7.5),
 the same correlation (0.82 to two decimal places)
 and the same least-squares line, with slope 0.5.
 A table of these summaries cannot tell the datasets apart.
-A scatterplot of each can: one is roughly linear with scatter,
-one follows a smooth curve,
-one is an exact line with a single outlier,
-and one has all but one of its points at the same $x$.
+A scatterplot of each can, as @fig-anscombe shows:
+
+- Dataset 1 is roughly linear, with scatter.
+- Dataset 2 follows a smooth curve.
+- Dataset 3 is an exact line with a single outlier.
+- Dataset 4 has the same x-coordinate in all but one of its pairs.
+
+```{r}
+#| label: fig-anscombe
+#| fig-cap: >-
+#|   Four datasets with the same means, correlation, and least-squares line look
+#|   nothing alike. Each panel plots one of Anscombe's datasets, with its fitted
+#|   line in orange.
+#| fig-alt: >-
+#|   Four scatterplots of 11 points each, on the same axes, with the same rising
+#|   line. In dataset 1, the points scatter around the line. In dataset 2, they
+#|   follow an arch that rises, peaks, and then falls slightly. In dataset 3,
+#|   ten points lie on a slightly flatter line and one lies far above it. In
+#|   dataset 4, ten points share x = 8 and one lies at x = 19, on the line.
+#| fig-width: 6.5
+#| fig-height: 5.5
+#| echo: false
+
+# stack the four datasets, which R stores as columns x1 to x4 and y1 to y4
+x_values <- c(anscombe$x1, anscombe$x2, anscombe$x3, anscombe$x4)
+y_values <- c(anscombe$y1, anscombe$y2, anscombe$y3, anscombe$y4)
+n_pairs <- nrow(anscombe)
+dataset_names <- paste("Dataset", 1:4) |> rep(each = n_pairs)
+quartet <- tibble::tibble(
+  `First variable, x` = x_values,
+  `Second\nvariable, y` = y_values,
+  dataset = dataset_names
+)
+
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+
+quartet |>
+  ggplot2::ggplot() +
+  ggplot2::aes(x = `First variable, x`, y = `Second\nvariable, y`) +
+  # extend each line across its panel, to show that all four are the same line
+  ggplot2::geom_smooth(
+    method = "lm",
+    formula = y ~ x,
+    se = FALSE,
+    fullrange = TRUE,
+    color = "darkorange"
+  ) +
+  # let overlapping points show through each other in dataset 4
+  ggplot2::geom_point(size = 2, alpha = 0.5) +
+  # both variables have a true zero
+  ggplot2::expand_limits(x = 0, y = 0) +
+  ggplot2::facet_wrap(ggplot2::vars(dataset)) +
+  ggplot2::theme_bw(base_size = 12) +
+  ggplot2::theme(axis.title.y = horizontal_title)
+```
 
 :::
 
@@ -226,7 +282,7 @@ Before you share a figure:
   however the model is parametrized and the axis is spaced.
   If a fit uses scaled or standardized values,
   place the ticks at round original values and label them with those,
-  so a horsepower axis reads 50, 100, 150 and 200, not 0 to 1.
+  so a horsepower axis reads 0, 100, 200, and 300, not 0 to 1.
   Report numbers such as an error in the response's units too.
 - Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation.
   A logarithmic axis is fine.
@@ -295,6 +351,14 @@ For more:
 - [Tufte CSS](https://edwardtufte.github.io/tufte-css/) -
   style HTML articles like Edward Tufte's books and handouts,
   with sidenotes, typography, and tight integration of graphics with text
+
+## Match sizes on the page to the numbers {#sec-misleading-scales}
+
+{{< include slides-posters-figures/misleading-scales.qmd >}}
+
+## Match the color map to the data {#sec-color-maps}
+
+{{< include slides-posters-figures/color-maps.qmd >}}
 
 ## Combine panels with Quarto layout or in code {#sec-combine-panels}
 

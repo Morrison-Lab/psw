@@ -21,6 +21,8 @@ and say what you expected.
    and read the result.
    You need Quarto and Python 3,
    and R for a page that runs R code.
+   In R, install the packages that the pages use:
+   `install.packages(c("ggplot2", "knitr", "MASS", "rmarkdown", "tibble"))`.
 4. Open a pull request that makes one kind of change,
    and say why the change helps a reader.
 

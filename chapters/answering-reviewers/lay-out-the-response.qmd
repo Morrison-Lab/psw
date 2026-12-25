@@ -1,0 +1,7 @@
+- **Start with an overview.**
+  Summarize the main changes,
+  and name the concerns that several reviewers raised.
+- **Copy every comment in full.**
+  Put your answer directly under it.
+- **Give the comments, your answers, and the quoted manuscript text different styles.**
+  Explain the styles at the start.
