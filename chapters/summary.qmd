@@ -246,6 +246,12 @@ Follow its link for the reasons and the exceptions.
 - [Link the words that name a theorem, method, or dataset](citations-evidence.qmd#link-the-words)
   to its source's page, not a trailing citation.
   A name that a definition defines takes a citation instead.
+- [Cite the software](manuscript-submission.qmd#cite-software) behind each number, table, and figure, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and give its version in the Methods.
+  Cite the software itself as well as the paper or book that its authors ask for.
+- In a manuscript, [cite each dataset](manuscript-submission.qmd#cite-datasets) beside the claim that rests on it, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  with a permanent identifier, and with its version or the date you downloaded it.
+  If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](citations-evidence.qmd#link-the-part),
   through its heading id, not the top of the page.
 - [List related courses at your institution](citations-evidence.qmd#list-related-courses-at-your-institution)
@@ -270,6 +276,15 @@ Follow its link for the reasons and the exceptions.
   write each question or idea down as it comes.
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
   of a research paper.
+- [Choose one contribution for the paper](paper-organization.qmd#one-contribution),
+  and state it in the title.
+  Outline the paper with one sentence for each paragraph before you draft it.
+- [Answer the question on the first page](paper-organization.qmd#analysis-reports) of a data analysis report,
+  with the uncertainty and with what the data cannot settle.
+  Give each question its own section,
+  and put code, diagnostic plots, and full tables in an appendix.
+  List there each analysis that you tried and dropped,
+  and say in the main text how many there were.
 - [Keep a road map in step with the document](paper-organization.qmd#keep-a-road-map-in-step-with-the-document):
   a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
@@ -281,6 +296,12 @@ Follow its link for the reasons and the exceptions.
   when the text compares the groups.
   Show the number of [observation](@sds:def-observation)s in each column's heading,
   and give the table its own label and caption.
+- [Line up the numbers in a table for comparison](paper-organization.qmd#comparable-numbers): <!-- check-title-references: allow -->
+  align them to the right, with the same number of decimal places down a column,
+  and separate thousands with a comma.
+  Order the rows by the numbers,
+  unless the rows have an order of their own or their differences could be due to chance,
+  and keep one order in every table that lists the same groups.
 - [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
   write a verb phrase or a statement of the result.
   Never write a question or a bare prepositional phrase,
@@ -301,13 +322,16 @@ Follow its link for the reasons and the exceptions.
   move the content ahead of the sentence that uses it.
 - [Lead with what is true](paper-organization.qmd#lead-with-what-is-true):
   do not state a claim and then retract it.
+- [State a rule in its general form](paper-organization.qmd#rule-before-case),
+  then its scope, and then the case that prompted it.
+  A lesson starts from a problem instead.
 - Keep the narrative intact when you insert or remove content
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,
   and open an example whose definition or result moved away with a linked statement of it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
-  open each paragraph from an idea that the reader already has, and end it with the new idea.
+  open each paragraph from an idea that the reader already has, and move from there to the new idea.
   Each paragraph answers a question that the text before it raised.
   Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it -->
   An exercise that leads into a definition or theorem, as the [rule to ask before defining](exercises.qmd#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above -->
@@ -316,10 +340,26 @@ Follow its link for the reasons and the exceptions.
   Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
   State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
   Read the page top to bottom as a student meeting it for the first time.
+- [Give each paragraph one topic, and state it in the first sentence](paper-organization.qmd#begin-a-paragraph-with-its-topic-sentence).
+  Start that sentence from an idea that the reader already has.
+  To check a draft, read only the first sentence of each paragraph.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
+- When you summarize data with a mean,
+  [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
+  and write "mean (SD)", not "mean ± SD".
+- [Say which analyses were planned and which are exploratory](manuscript-submission.qmd#planned-or-exploratory),
+  how outliers were treated,
+  whether each test was one-sided or two-sided,
+  and, when you can state it, the smallest effect that would matter in practice.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
+  Keep to the length that the journal sets,
+  say why the question matters before what you found,
+  give the main number with its meaning,
+  make the same claim as the paper with the same certainty,
+  and ask someone from outside the field to read it.
 - [Report the missing data](manuscript-submission.qmd#missing-data):
   how many values are missing and why, which records lack them,
   what you did about them, what you assumed,
@@ -438,6 +478,8 @@ Follow its link for the reasons and the exceptions.
 - [State what a necessity word is for](grammar.qmd#state-what-a-necessity-word-is-for): <!-- check-title-references: allow -->
   next to a word such as "must" or "should",
   name the purpose or the condition that makes the action necessary.
+- [Do not join two independent clauses with only a comma](grammar.qmd#join-two-independent-clauses-with-more-than-a-comma),
+  and do not write a dependent clause as a sentence of its own.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
@@ -536,12 +578,12 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
-- [Split a page](teaching.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
+- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
   and put separate topics on separate pages.
   Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](teaching.qmd#open-each-page-with-its-prerequisites),
+- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
   each linked to the div that states it.
-- Follow the [Structure slides for the reader](teaching.qmd#structure-slides-for-the-reader) section,
+- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
   and aim to fit each slide on one screen, even in a deck that can scroll.
   Do not force it: split, shrink, or trim a slide only where that improves it,
   and otherwise leave it long, with a reason.
@@ -615,3 +657,6 @@ Follow its link for the reasons and the exceptions.
   put quotation marks around it,
   and record the citation and the page number.
 - [Draft the plan before you run the analysis](writing-to-think.qmd#keep-writing-as-the-work-grows).
+- [Give each revision pass one main job](writing-to-think.qmd#revise-in-passes):
+  the argument first, then the paragraphs, and then the sentences.
+  Ask someone who has not seen the draft to read it.
