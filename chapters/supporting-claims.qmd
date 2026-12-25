@@ -11,7 +11,15 @@ format:
     output-file: supporting-claims.docx
 ---
 
-{{< include _claude-disclaimer.qmd >}}
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Two AI tools drafted this chapter.
+GitHub Copilot drafted the introduction to "Why claims need support"
+and the kinds of claim in "What constitutes adequate support".
+Claude, an AI model made by Anthropic, drafted the rest.
+The author reviews each change to the chapter before it is published.
+:::
 
 Support every claim in scientific writing with a citation to a relevant source,
 with data, or with an argument that the reader can check.

@@ -85,7 +85,7 @@ The chapters serve the maxims as follows:
   [Supporting claims](supporting-claims.qmd), <!-- check-title-references: allow -->
   which asks for support for each claim,
   [Citations and evidence](citations-evidence.qmd),
-  which asks for checking each source,
+  which gives the rules for choosing, checking, and citing sources,
   and [Avoiding clichés](avoid-cliches.qmd).
 - **Relation:**
   the sections of [Conciseness](conciseness.qmd)

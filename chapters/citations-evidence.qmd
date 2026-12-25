@@ -1003,7 +1003,7 @@ so the reader knows to look at CRAN before following the advice.
 
 - **Citation needed**: Making claims without any supporting citation or evidence
 - **Vague attribution**: Using phrases like "studies have shown" or "some authors" without naming the studies or authors (see [Name the source of every attribution](#name-the-source))
-- **Appeal to obviousness**: Using "obviously", "clearly", or "as everyone knows" in place of a derivation or a citation
+- **Appeal to obviousness**: Using "obviously", "clearly", or "as everyone knows" in place of a derivation or a citation (see [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support))
 - **Circular citation**: Citing a paper that doesn't contain the claimed information but cites another paper that does (cite the original source)
 - **Redundant citation**: Citing the same source more than once in one div or passage (see [Cite a source once per passage](#cite-once-per-passage))
 - **Citation padding**: Adding citations that don't actually support your claims just to appear well-referenced

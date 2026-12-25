@@ -204,7 +204,7 @@ Follow its link for the reasons and the exceptions.
 # Claims and evidence
 
 - [Support every claim](supporting-claims.qmd#why-claims-need-support)
-  with a citation or with data.
+  with a citation, with data, or with an argument that the reader can check.
 - [Claim only what the argument needs](supporting-claims.qmd#claim-only-what-the-argument-needs).
   In a claim that supports later steps,
   delete a word such as "only" or "always"

@@ -93,6 +93,6 @@ The ✅ version claims only that fact.
 
 :::
 
-Later on this page,
+In the next chapter,
 the [What makes a citation relevant](citations-evidence.qmd#what-makes-a-citation-relevant) section limits a claim by its source instead of by its use:
 claim no more than the cited source shows.
