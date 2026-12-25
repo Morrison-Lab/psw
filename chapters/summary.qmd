@@ -323,6 +323,13 @@ Follow its link for the reasons and the exceptions.
   Start that sentence from an idea that the reader already has.
   To check a draft, read only the first sentence of each paragraph.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
+- When you summarize data with a mean,
+  [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
+  and write "mean (SD)", not "mean ± SD".
+- [Say which analyses were planned and which are exploratory](manuscript-submission.qmd#planned-or-exploratory),
+  how outliers were treated,
+  whether each test was one-sided or two-sided,
+  and, when you can state it, the smallest effect that would matter in practice.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
