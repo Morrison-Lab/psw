@@ -354,6 +354,9 @@ Follow its link for the reasons and the exceptions.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](manuscript-submission.qmd#bayesian-analysis) of a Bayesian analysis,
   and share the code and the data.
   Call its interval a credible interval.
+- [Give the number](manuscript-submission.qmd#probability-words) beside a word such as "likely",
+  and say what the number counts.
+  If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
