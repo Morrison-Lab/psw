@@ -1,0 +1,5 @@
+When several courses or repositories have already written the same definition, theorem, or exercise,
+compare the versions on notation, decomposition, parsimony, and clarity.
+Use the best one, or merge them, and make it the single copy.
+Other places include or link to that copy
+instead of keeping a second wording that can drift.

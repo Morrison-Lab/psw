@@ -1,0 +1,50 @@
+Within a unit, give the reader less of each successive solution.
+A novice who solves a problem without guidance
+spends working memory on searching for a solution
+and has little left for learning the method [@sweller1988],
+so worked examples teach a new method better than unguided practice [@atkinson2000].
+As learners gain skill, the advantage reverses:
+a fully worked solution adds reading without adding learning,
+and can make learning worse.
+The reversal is called the *expertise reversal effect* [@kalyuga2003].
+
+- Give the first example of a method as a fully worked solution.
+- Leave one or more steps of the next example to the reader, as a short exercise.
+- Give the last case as an exercise only, followed by its solution.
+- In a later unit that uses the method again,
+  link to the first worked example instead of working it again.
+
+::: {#exm-faded-examples}
+
+# Fading three cases of one method
+
+> ✅
+>
+> ```markdown
+> ::: {#exm-mean-height}
+> (the average height, with every step worked)
+> :::
+>
+> ::: {#exr-mean-weight}
+> Compute the average weight.
+> The sum of the weights is given; divide it by the number of people.
+> :::
+>
+> ::: {#sol-mean-weight}
+> (the division, computed by a code chunk)
+> :::
+>
+> ::: {#exr-mean-age}
+> Compute the average age.
+> :::
+>
+> ::: {#sol-mean-age}
+> (every step, computed by a code chunk)
+> :::
+> ```
+
+The reader sees the method once in full,
+then supplies one step,
+then does every step.
+
+:::

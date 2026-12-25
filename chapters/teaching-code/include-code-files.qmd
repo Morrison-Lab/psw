@@ -3,7 +3,7 @@ This rule applies to code that appears in more than one place in teaching materi
 - When the same code appears in several pages, or in a page and a script,
   keep one source file and include it where it is shown.
   A copy in each place drifts when one copy is fixed and the others are not
-  (see [Reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result)).
+  (see [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result)).
 - Code that the page runs should be [an executed chunk](teaching.qmd#use-real-data-and-compute-every-number).
   For code that is displayed but not executed on the page,
   such as a standalone script or a configuration file,
