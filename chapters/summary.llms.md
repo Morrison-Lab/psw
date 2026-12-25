@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 > **NOTE:**
 >
@@ -86,17 +86,25 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Abstract each sub-expression you are not manipulating](../chapters/notation.llms.md#abstract-unused-subexpressions) to a symbol, such as $\mu$ for $\E{X}$.
 
-- [Do one operation per step](../chapters/notation.llms.md#one-operation-per-step) in a derivation, and justify each step.
+- [State each assumption before the step that uses it](../chapters/derivations.llms.md#stating-assumptions-before-using-them), and list the assumptions apart from the names that you introduce.
 
-- In a derivation, link each reason that names a definition or a result inside the math, as in the [Link each reason inside the math](../chapters/notation.llms.md#link-each-reason-inside-the-math) section, and do not also list the reasons in prose.
+- [Use each verb for its own job](../chapters/derivations.llms.md#choosing-the-verb-for-each-step-let-suppose-by-and-denote): “let” introduces an object, “suppose” states a condition, “by” names the source of a consequence, and “denote” names notation.
+
+- [Give the definitions and the data one paragraph, and the conclusions the next](../chapters/derivations.llms.md#separating-the-framing-from-the-conclusions).
+
+- [Write a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) when you state its value.
+
+- [Do one operation per step](../chapters/derivations.llms.md#one-operation-per-step) in a derivation, and justify each step.
+
+- In a derivation, link each reason that names a definition or a result inside the math, as in the [Link each reason inside the math](../chapters/derivations.llms.md#link-each-reason-inside-the-math) section, and do not also list the reasons in prose.
 
 - [Start a derivation from the side that simplifies](../chapters/defining-terms.llms.md#start-from-the-side-that-simplifies), instead of bringing in a term from nowhere.
 
-- [Give applying a definition its own step](../chapters/notation.llms.md#applying-a-definition-is-a-step); never skip it.
+- [Give applying a definition its own step](../chapters/derivations.llms.md#applying-a-definition-is-a-step); never skip it.
 
-- [Show why you need a result before you derive it](../chapters/notation.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/notation.llms.md#color-where-a-result-is-used).
+- [Show why you need a result before you derive it](../chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/derivations.llms.md#color-where-a-result-is-used).
 
-- [Put one equals sign on each line](../chapters/notation.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display. Set three or more equations listed one after another in a sentence as a display, one equation on each row, not as a bullet list unless each equation needs words of its own.
+- [Put one equals sign on each line](../chapters/derivations.llms.md#one-equals-sign-per-line): split a chain such as $a = b = c$ into the rows of an aligned display. Set three or more equations listed one after another in a sentence as a display, one equation on each row, not as a bullet list unless each equation needs words of its own.
 
 - [Distinguish a function from its value](../chapters/notation.llms.md#functions-and-their-values).
 

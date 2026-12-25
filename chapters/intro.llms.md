@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 > **NOTE:**
 >
@@ -55,7 +55,7 @@ The chapters serve the maxims as follows:
   - Obscurity: [Word choice](../chapters/word-choice.llms.md).
   - Ambiguity: [Grammar](../chapters/grammar.llms.md).
   - Brevity: [Conciseness](../chapters/conciseness.llms.md).
-  - Order: the sections on assumptions first in [Mathematical notation](../chapters/notation.llms.md), on forward references in [Paper organization](../chapters/paper-organization.llms.md), and on giving the general definition before examples in [Defining terms clearly](../chapters/defining-terms.llms.md).
+  - Order: the sections on assumptions first in [Writing derivations](../chapters/derivations.llms.md), on forward references in [Paper organization](../chapters/paper-organization.llms.md), and on giving the general definition before examples in [Defining terms clearly](../chapters/defining-terms.llms.md).
 
 The maxims describe what a reader expects. They are not a checklist, because whether a sentence is relevant or informative enough depends on the reader and the purpose of the document. This book therefore states each rule as a check that does not depend on the reader, as the previous section describes, and uses the maxims to explain why each rule exists.
 
@@ -68,6 +68,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Linking terms and making assumptions explicit](../chapters/referring-to-terms.llms.md)
   - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
+  - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
 - Words and sentences:

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -522,7 +522,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 >
 > **Example 10 (Widening a rule about gradients)**  
 >
-> The [Writing a quantity’s symbol on the left](../chapters/notation.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
+> The [Writing a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 >
 > > ❌ When you state a gradient, write its symbol as the left-hand side of its expression.
 > >

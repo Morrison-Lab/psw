@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -429,7 +429,7 @@ Follow these principles:
 - **The solution follows its exercise.** Put each solution directly after its exercise, and give it an id named after the exercise (`#exr-foo` and `#sol-foo`), so a reader who wants to check one step can find its working.
 - **The theorem states the result; the proof cites results.** The theorem gives the result in prose and as a display equation. Its proof is a few sentences that cite the results it rests on, not a second copy of their working. A proof that does no derivation of its own is one line citing the solution of the exercise that asks for the result, and every later argument cites the theorem, never the solution (see [Cite results, not solutions](../chapters/mathematical-writing.llms.md#cite-results-not-solutions)).
 - **Define notation first.** Introduce any notation the exercises use in its own definition before them, not inside the theorem that follows them.
-- **One operation per line.** Inside each solution, write every displayed line with a single operation and its justification (see [One operation per step](../chapters/notation.llms.md#one-operation-per-step)).
+- **One operation per line.** Inside each solution, write every displayed line with a single operation and its justification (see [One operation per step](../chapters/derivations.llms.md#one-operation-per-step)).
 - **One result per theorem.** Give each theorem, corollary or lemma block a single result, with its own exercise and proof. Two results joined by a semicolon, or set side by side in one display equation, usually belong in two blocks: each can then be cited on its own, and each proof cites only the result it rests on.
 - **Start from the side that simplifies.** When a derivation would add and subtract a term to turn one side into the other, start from the other side instead. Simplifying an expression needs only definitions and algebra, while adding and subtracting a term asks the reader to accept a step whose purpose shows only later: the term comes out of nowhere. A step can hide the move inside a square, as in rewriting ${\mathopen{}\left(Y- \hat{y}\right)\mathclose{}}^{2}$ by adding and subtracting the average fit, or inside parentheses, as in writing an outcome as its mean plus the outcome minus its mean. Reversing the direction usually removes the step. Another route is to solve a definition for the term you want: add $\mu_i$ to both sides of $\varepsilon_i = Y_i - \mu_i$, then simplify the right-hand side to $Y_i$, one operation per line. Adding a term to both sides of an equation is an ordinary step, not the pattern to avoid. gha’s [`check-derivations`](https://github.com/Morrison-Lab/gha/tree/main/check-derivations) fails such a step in a checked derivation, whatever its justification says, and `check-avoided-words` flags the phrase “adding and subtracting” on any page.
 
@@ -499,7 +499,7 @@ Follow these principles:
 > > && \text{(} a + 0 = a\text{)}
 > > \end{aligned}$$
 >
-> The ❌ version’s first line adds a term the reader has no reason to expect. The ✅ version starts from $\mu_i + \varepsilon_i$, which a definition expands, and every line after that rewrites or simplifies what is already there. The ✅ version is longer because it gives a line to each step that a single “cancel” justification would hide (see [One operation per step](../chapters/notation.llms.md#one-operation-per-step)).
+> The ❌ version’s first line adds a term the reader has no reason to expect. The ✅ version starts from $\mu_i + \varepsilon_i$, which a definition expands, and every line after that rewrites or simplifies what is already there. The ✅ version is longer because it gives a line to each step that a single “cancel” justification would hide (see [One operation per step](../chapters/derivations.llms.md#one-operation-per-step)).
 
 > **NOTE:**
 >

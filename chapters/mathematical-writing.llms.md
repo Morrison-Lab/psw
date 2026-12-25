@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 > **NOTE:**
 >
@@ -598,7 +598,7 @@ No check can tell that a statement is missing a hypothesis, or that a title leav
 |----|----|
 | Define every variable when you introduce it | [Defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) |
 | Use one notation for one thing, and one thing for each notation | [Mathematical notation](../chapters/notation.llms.md#matching-names-and-notation) |
-| Motivate a result before you derive it | [Show why you need a result before you derive it](../chapters/notation.llms.md#show-why-you-need-a-result-before-you-derive-it) |
+| Motivate a result before you derive it | [Show why you need a result before you derive it](../chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it) |
 | Avoid strings of nouns used as adjectives | [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) |
 | Avoid unnecessary jargon | [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon) |
 | Keep “this” and “also” out of consecutive sentences | [Keep “this” and “also” out of consecutive sentences](../chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) |

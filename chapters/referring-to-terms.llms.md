@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 10:09:30 (PST)
+Last modified: 2026-12-25 10:43:32 (PST)
 
 > **NOTE:**
 >
@@ -74,7 +74,7 @@ A sentence can carry a fact as an [entailment](#def-entailment) or as a [presupp
 >
 > The sentence “the model’s test error is 0.12” has the [presupposition](#def-presupposition) “the model was evaluated on a test set”. Its negation, “the model’s test error is not 0.12”, still speaks of the model’s test error, so it takes the test set for granted too. The bound “the model’s test error is below 0.2” from [Example 1](#exm-entailment) is not a presupposition, because the negation does not imply it. The test set is not an [entailment](#def-entailment) of the sentence, because it does not depend on whether the sentence is true.
 
-To tell the two apart, negate the sentence: an [entailment](#def-entailment) does not survive the negation, but a [presupposition](#def-presupposition) does. A reader can miss a presupposition, and cannot check or dispute a claim that the text never makes. Wherever you can, state the presupposed fact as a claim of its own, before the sentence that relies on it, so that the text asserts it as an entailment, as the [Stating assumptions before using them](../chapters/notation.llms.md#stating-assumptions-before-using-them) section describes.
+To tell the two apart, negate the sentence: an [entailment](#def-entailment) does not survive the negation, but a [presupposition](#def-presupposition) does. A reader can miss a presupposition, and cannot check or dispute a claim that the text never makes. Wherever you can, state the presupposed fact as a claim of its own, before the sentence that relies on it, so that the text asserts it as an entailment, as the [Stating assumptions before using them](../chapters/derivations.llms.md#stating-assumptions-before-using-them) section describes.
 
 > **NOTE:**
 >
