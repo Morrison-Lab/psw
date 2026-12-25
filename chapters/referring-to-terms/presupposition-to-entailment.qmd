@@ -1,8 +1,13 @@
+<!-- check-page-figures: allow: the definitions and examples are about the wording of sentences -->
+
 A sentence can carry a fact as an entailment or as a presupposition.
 
 ::: {#def-entailment}
 
 ## Entailment
+
+<!-- def-prose-ok: a relation between sentences, stated in words -->
+<!-- check-informal-definitions: allow: the words it uses have no definition in the lab's notes -->
 
 An **entailment** of a sentence is a statement
 that must be true if the sentence is true,
@@ -13,6 +18,8 @@ and need not be true if the sentence is false.
 ::: {#exm-entailment}
 
 ## A test error that entails a bound
+
+<!-- no-figure: the example is about the wording of a sentence, so there is no data to plot -->
 
 The sentence "the model's test error is 0.12" has the [entailment](#def-entailment)
 "the model's test error is below 0.2".
@@ -26,6 +33,9 @@ so the bound need not hold when the sentence is false.
 
 ## Presupposition
 
+<!-- def-prose-ok: a relation between sentences, stated in words -->
+<!-- check-informal-definitions: allow: the words it uses have no definition in the lab's notes -->
+
 A **presupposition** of a sentence is a statement
 that must be true whether the sentence is true or false.
 
@@ -34,6 +44,8 @@ that must be true whether the sentence is true or false.
 ::: {#exm-presupposition}
 
 ## A test error that presupposes a test set
+
+<!-- no-figure: the example is about the wording of a sentence, so there is no data to plot -->
 
 The sentence "the model's test error is 0.12" has the [presupposition](#def-presupposition)
 "the model was evaluated on a test set".
@@ -61,6 +73,8 @@ as the [Stating assumptions before using them](notation.qmd#stating-assumptions-
 ::: {#exm-presupposition-to-entailment}
 
 ## Asserting a categorical outcome
+
+<!-- no-figure: the example is about the wording of a sentence, so there is no data to plot -->
 
 > ❌ Let $\Outvar \in \{0, 1\}$ be the individual's true class of the outcome.
 >

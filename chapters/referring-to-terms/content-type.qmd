@@ -2,6 +2,7 @@ When text refers to a section, subsection, chapter, page, book, article, or vide
 name the type of content beside the title, and link only the title.
 The type tells the reader what they will land on,
 and a bare title reads as a term or a name, not as a place to go.
+<!-- check-self-reference: allow: the sentence is about how a link reads in a PDF -->
 In the PDF, where a link is plain text, the type word still says what the title names.
 
 > ❌ For the trade-offs, see `[Practical considerations](#practical-considerations)`.

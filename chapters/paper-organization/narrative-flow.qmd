@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the examples are about the order of paragraphs, which no figure shows -->
+
 A page reads as one argument
 when each paragraph starts from what the reader already has
 and answers a question that the text before it raised.

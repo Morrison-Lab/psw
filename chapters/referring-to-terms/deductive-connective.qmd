@@ -10,6 +10,10 @@ joined by "and", "with", or a new sentence.
 
 ## Coding a binary outcome
 
+<!-- no-figure: the example is about the wording of a sentence, so there is no data to plot -->
+
+<!-- check-example-placement: allow: the example illustrates the rule above it -->
+
 > ❌ Suppose the outcome is a binary variable, so its two classes are 0 and 1.
 >
 > ✅ Suppose the outcome is a binary variable, with its two classes coded as 0 and 1.
