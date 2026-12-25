@@ -329,7 +329,7 @@ Check the EQUATOR Network website for the current version of a guideline before 
   describe how much the data vary with the [standard deviation](@pds:def-sd),
   not with the standard error of the mean,
   and write "mean (SD)", not "mean ± SD" [@lang2015sampl].
-  The standard error of the mean is the estimated standard deviation of the sample mean over repeated samples.
+  The standard error of the mean is the estimated standard deviation of the [sample mean](defining-terms.qmd#def-sample-mean) over repeated samples.
   It says how precisely the sample estimates the mean,
   and it shrinks as the sample grows.
   A reader who sees "±" cannot tell which of the two follows it.
