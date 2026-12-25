@@ -62,6 +62,10 @@ Before you run the analysis, draft:
 A draft shows which parts of the plan you cannot yet state clearly,
 and those parts are where you need to think more.
 
+# Write the analysis plan before you see the outcomes {#analysis-plan}
+
+{{< include writing-to-think/analysis-plan.qmd >}}
+
 # Revise in several passes {#revise-in-passes}
 
 {{< include writing-to-think/revise-in-passes.qmd >}}
