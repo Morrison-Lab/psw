@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 13:45:00 (PST)
+Last modified: 2026-12-24 16:38:07 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
+
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/defining-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
