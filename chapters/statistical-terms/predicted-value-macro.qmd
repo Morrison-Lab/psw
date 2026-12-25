@@ -9,7 +9,7 @@ The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and
 and prints the prediction of candidate $\icand$'s fitted model at $\predvar$.
 Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere,
 as [Show the argument on both sides](notation.qmd#exm-argument-both-sides) requires,
-and write its [population](defining-terms.qmd#def-population) mean over training sets as `\Epredvalf{\predvar}`, not `\Epredval`.
+and write its [population mean](@pds:def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`.
 For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$,
 not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$.
 Write `\predval` only where nothing in the equation or the sentence names the covariate value,

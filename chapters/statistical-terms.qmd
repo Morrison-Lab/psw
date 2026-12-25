@@ -41,7 +41,7 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 # Fitted models and predictions
 
-These rules cover the words and symbols for a [fitted model](@lds:def-fitted-model), its parts, and its [predictions](@lds:def-predicted-value).
+These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds:def-fitted-model), its parts, and its [predictions](@lds:def-predicted-value).
 
 ## Make the fitted model the subject, not the fitting procedure
 

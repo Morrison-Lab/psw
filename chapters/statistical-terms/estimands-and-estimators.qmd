@@ -1,9 +1,9 @@
-An *estimand* is the quantity a study is after,
+An *[estimand](@sds:def-estimand)* is the quantity a study is after,
 defined on the [population](defining-terms.qmd#def-population) or the data-generating [distribution](@pds:def-distribution). <!-- check-serial-comma: allow: a sentence with clauses, not a list -->
 An *[estimator](@sds:def-estimator)* is the rule that computes an estimate of it from a sample.
 Define a quantity first as its estimand,
 then give the estimator that targets it,
-and keep the two in separate notation (for example, $\param$ and $\Est{\param}$). <!-- check-serial-comma: allow: a sentence with clauses, not a list -->
+and keep the two in separate notation (for example, $\param$ and $\eparam$). <!-- check-serial-comma: allow: a sentence with clauses, not a list -->
 A definition that gives only the sample formula
 hides what the formula estimates,
 and invites the reader to treat one sample's value as the quantity itself.
@@ -19,18 +19,17 @@ and no answer to the question of what it is for.
 When several related quantities are defined together,
 give a table with one row per quantity and a column each for its name,
 its estimand, and its estimator.
-@tbl-estimands-and-estimators is such a table for a binary [classifier](@lds:def-classification) with [prediction](@lds:def-predicted-value) $\Est{\Outvar}$ of the true class $\Outvar$,
-with counts $\text{TP}$, $\text{FP}$, $\text{FN}$, and $\text{TN}$ from a test set of size $\nobs$.
+@tbl-estimands-and-estimators is such a table for a binary [classifier](@sds:def-classification-rule) with [prediction](@lds:def-predicted-value) $\est{\Outvar}$ of the true class $\Outvar$.
 
 ::: {#tbl-estimands-and-estimators}
 
 | Name | Estimand | Estimator |
 | --- | --- | --- |
-| Accuracy | $\Prf{\Est{\Outvar} = \Outvar}$ | $(\text{TP} + \text{TN}) / \nobs$ |
-| [Precision](@lds:def-precision) | $\condPr{\Outvar = 1}{\Est{\Outvar} = 1}$ | $\text{TP} / (\text{TP} + \text{FP})$ |
-| Recall | $\condPr{\Est{\Outvar} = 1}{\Outvar = 1}$ | $\text{TP} / (\text{TP} + \text{FN})$ |
+| [Accuracy](@lds:def-accuracy-probability) | $\Prf{\est{\Outvar} = \Outvar}$ | $(\text{TP} + \text{TN}) / \nobs$ |
+| [Precision](@lds:def-precision) | $\condPr{\Outvar = 1}{\est{\Outvar} = 1}$ | $\text{TP} / (\text{TP} + \text{FP})$ |
+| [Recall](@lds:def-recall) | $\condPr{\est{\Outvar} = 1}{\Outvar = 1}$ | $\text{TP} / (\text{TP} + \text{FN})$ |
 
-The estimand and the estimator of three measures of a binary [classifier](@lds:def-classification).
+The estimand and the estimator of three measures of a binary [classifier](@sds:def-classification-rule).
 TP, FP, FN, and TN count the true positives, false positives, false negatives, and true negatives
 in a test set of $\nobs$ examples.
 
