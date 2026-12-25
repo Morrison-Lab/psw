@@ -186,6 +186,10 @@ A standard Discussion runs through:
 Write two to four sentences that the data support,
 with no new results.
 
+## Causal claims {#causal-claims}
+
+{{< include manuscript-submission/causal-claims.qmd >}}
+
 # Reporting guidelines
 
 Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website,
@@ -411,7 +415,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Match causal language to the design.
   Write "was associated with" for associations,
   and use causal verbs only when the design and its stated assumptions
-  justify them.
+  justify them
+  (see the [Causal claims](#causal-claims) section).
 - Avoid stock phrases and [AI tells](avoid-cliches.qmd#def-ai-tell),
   such as "novel", "groundbreaking", "delve", "crucial",
   and "not just X but Y" constructions.
