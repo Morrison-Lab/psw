@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:36:59 (PST)
+Last modified: 2026-12-24 22:26:40 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -39,7 +39,7 @@ Choose the one contribution that a reader should remember, and state it in the t
 
 Before you draft, write an outline with one sentence for each paragraph that you plan ([Mensh and Kording 2017](#ref-mensh2017ten), rule 9). The sentence says what the paragraph will tell the reader, not only its topic. Then read the sentences in order:
 
-- **A sentence that does not support the contribution**: cut its paragraph, or move it to the supplement.
+- **A sentence that does not support the contribution**: cut its paragraph, or move it to the supplement. Keep the description of the sample and every analysis that you planned, even one that does not support the contribution.
 - **A sentence that does not follow from the one before it**: reorder the paragraphs, or add the missing step.
 
 > **NOTE:**
@@ -56,11 +56,12 @@ Before you draft, write an outline with one sentence for each paragraph that you
 > >
 > > ✅ Title: “At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid”
 > >
-> > 1.  The mean cell length was greater at each higher dose, whichever source the animals received.
-> > 2.  At 0.5 and 1 mg per day, the mean was 5 to 6 units greater with orange juice than with ascorbic acid.
-> > 3.  At 2 mg per day, the two means were nearly equal, 26.1 units with each source.
+> > 1.  The study had 60 guinea pigs, 10 at each combination of dose and source.
+> > 2.  The mean cell length was greater at each higher dose, whichever source the animals received.
+> > 3.  At 0.5 and 1 mg per day, the mean was 5 to 6 units greater with orange juice than with ascorbic acid.
+> > 4.  At 2 mg per day, the two means were nearly equal, 26.1 units with each source.
 >
-> The ❌ outline lists topics, so it does not show what the paper contributes. The ✅ outline states findings, and each one supports the title. Sentence 1 shows that the mean cell length varied with the dose, which is why sentences 2 and 3 compare the two sources one dose at a time.
+> The ❌ outline lists topics, so it does not show what the paper contributes. The ✅ outline states findings, and each one after the first supports the title. Sentence 1 describes the sample. Sentence 2 shows that the mean cell length varied with the dose, which is why sentences 3 and 4 compare the two sources one dose at a time.
 
 ## 2.3 Answer first in a data analysis report
 

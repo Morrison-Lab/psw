@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:36:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:26:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -312,7 +312,7 @@
 
 <p>The title page carries:</p>
 <ul>
-<li>A specific, informative <strong>title</strong> that names the <a href="../chapters/defining-terms.html#def-population">population</a>, <!-- check-term-links: allow --> the exposure or intervention, the outcome, and the design where they fit. Avoid abbreviations, questions, and puns, and check the character limit.</li>
+<li>A specific, informative <strong>title</strong> that names the <a href="../chapters/defining-terms.html#def-population">population</a>, <!-- check-term-links: allow --> the exposure or intervention, the outcome, and the design where they fit. State the paper’s <a href="../chapters/paper-organization.html#one-contribution">one contribution</a> in it. Avoid abbreviations, questions, and puns, and check the character limit.</li>
 <li>A <strong>running head</strong> (short title), if the journal asks for one. <!-- check-term-links: allow --></li>
 <li><strong>Authors</strong>: full names, degrees if required, affiliations, and ORCID iDs. The authors agree on the byline order among themselves.</li>
 <li>The <strong>corresponding author</strong>’s name, postal address, and email. <!-- check-term-links: allow --></li>
@@ -370,7 +370,7 @@
 <ul>
 <li>the estimand;</li>
 <li>the model, its assumptions, and how they were checked;</li>
-<li>handling of missing data;</li>
+<li><a href="#/missing-data">how you handled missing data</a>;</li>
 <li>clustering or other correlation;</li>
 <li>multiple comparisons;</li>
 <li>sensitivity analyses; and</li>
@@ -389,8 +389,38 @@
 <li>Report the numbers and save interpretation for the Discussion.</li>
 <li>Give the key estimates in the text and point to the table for the rest. Do not restate every cell.</li>
 <li>Cite every table and figure in the text, in numerical order, at its first relevant mention.</li>
+<li>Report the <a href="#/missing-data">missing data</a>, and whether they change the answer.</li>
 </ul>
-<h3 data-number="4.4" id="discussion"><span class="header-section-number">4.4</span> Discussion</h3>
+<h3 data-number="4.4" id="missing-data"><span class="header-section-number">4.4</span> Missing data</h3>
+</section>
+<section class="slide level2">
+
+<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
+<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
+<ul>
+<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
+<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
+</ul>
+<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
+<ul>
+<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
+<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
+<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
+<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.</li>
+</ul>
+<div id="exm-missing-data" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
+<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.</p>
+</blockquote>
+<p>A reader of the ❌ version may assume that every day counted.</p>
+</div>
+<h3 data-number="4.5" id="discussion"><span class="header-section-number">4.5</span> Discussion</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -409,7 +439,7 @@
 </ul></li>
 <li>implications for practice, policy, or research.</li>
 </ol>
-<h3 data-number="4.5" id="conclusions"><span class="header-section-number">4.5</span> Conclusions</h3>
+<h3 data-number="4.6" id="conclusions"><span class="header-section-number">4.6</span> Conclusions</h3>
 </section>
 <section class="slide level2">
 
@@ -1065,11 +1095,23 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
+<div id="ref-rezvan2015rise" class="csl-entry" role="listitem">
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. <span>“The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.”</span> <em>BMC Medical Research Methodology</em> 15: 30. <a href="https://doi.org/10.1186/s12874-015-0022-1">https://doi.org/10.1186/s12874-015-0022-1</a>.
+</div>
+<div id="ref-lee2021framework" class="csl-entry" role="listitem">
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. <span>“Framework for the Treatment and Reporting of Missing Data in Observational Studies: The <span class="nocase">Treatment And Reporting of Missing data in Observational Studies</span> Framework.”</span> <em>Journal of Clinical Epidemiology</em> 134: 79–88. <a href="https://doi.org/10.1016/j.jclinepi.2021.01.008">https://doi.org/10.1016/j.jclinepi.2021.01.008</a>.
+</div>
 <div id="ref-mensh2017ten" class="csl-entry" role="listitem">
 Mensh, Brett, and Konrad Kording. 2017. <span>“Ten Simple Rules for Structuring Papers.”</span> <em>PLOS Computational Biology</em> 13 (9): e1005619. <a href="https://doi.org/10.1371/journal.pcbi.1005619">https://doi.org/10.1371/journal.pcbi.1005619</a>.
 </div>
 <div id="ref-simera2010catalogue" class="csl-entry" role="listitem">
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. <span>“A Catalogue of Reporting Guidelines for Health Research.”</span> <em>European Journal of Clinical Investigation</em> 40 (1): 35–53. <a href="https://doi.org/10.1111/j.1365-2362.2009.02234.x">https://doi.org/10.1111/j.1365-2362.2009.02234.x</a>.
+</div>
+<div id="ref-sterne2009multiple" class="csl-entry" role="listitem">
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ</em> 338: b2393. <a href="https://doi.org/10.1136/bmj.b2393">https://doi.org/10.1136/bmj.b2393</a>.
 </div>
 </div>
 </section>
