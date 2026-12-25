@@ -70,7 +70,8 @@ callouts (config + color palette live in `_quarto-website.yml`).
   - `chapters/referring-to-terms.qmd`
 
   Some of these pages keep their rules in include files, such as `chapters/statistical-terms/*.qmd`.
-  Read those files too, because the page itself shows only their headings.
+  Read those files too,
+  because the chapter's own `.qmd` file holds only the headings of those rules.
   A paragraph edit on psc#39 (2026-10-15) missed filler, a dropped "that" and a duplicate link plus citation.
   Check the whole section, not only the flagged line.
   When the edit contains math, also check the `chapters/notation/` pages
