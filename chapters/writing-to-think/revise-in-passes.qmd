@@ -1,32 +1,39 @@
 Revise a draft more than once,
-and give each pass one job.
+and give each pass one main job.
 @sommers1980revision compared 20 first-year college students with 20 experienced writers.
 The students mostly changed words.
-The experienced writers first looked for the shape of their argument,
-and left most of the wording for later passes.
+The experienced writers changed the draft at every level,
+but they looked first for the shape of their argument
+and worried less about wording until later passes.
 
-Work from the largest parts to the smallest,
+This guide suggests working from the largest parts to the smallest,
 because a sentence that you polish early may be cut later:
 
 1. **Argument.**
    Check that the sections lead to your main point
-   in an order that a new reader can follow.
+   in an order that a new reader can follow
+   (see the [Paper organization](paper-organization.qmd) chapter).
    Move, add, or cut whole sections.
 2. **Paragraphs.**
-   Check that each paragraph makes one point that the argument needs,
-   and cut what it does not need.
-   The novelist Stephen King aims for a second draft that is 10% shorter than the first [@king2000writing].
+   Check that each paragraph makes one point,
+   and cut any point that the argument does not need.
 3. **Sentences.**
-   Use the checklist on the [Summary](summary.qmd) page,
-   and read the draft once for each group of rules.
+   Check the wording against the chapters on [conciseness](conciseness.qmd), [grammar](grammar.qmd), and [word choice](word-choice.qmd).
 
-Plan a break before a pass if the deadline allows.
-King leaves the first draft of a book for at least six weeks before he rereads it [@king2000writing].
-The evidence that you miss errors in your own text because you know it too well is mixed:
+If a later pass shows a problem with the argument,
+go back to the first pass.
 
-- **For:** students found fewer errors in their own essays than in essays by others,
-  and the authors blamed familiarity [@daneman1993generation].
-- **Against:** a later pair of experiments found no significant difference [@burgoyne2023revisiting].
+The novelist Stephen King leaves the first draft of a book for at least six weeks before he rereads it,
+and aims for a second draft that is 10% shorter [@king2000writing].
+A break may help you see your own errors,
+but the evidence is weak:
 
-So do not rely on a break alone.
-Ask a reader who has not seen the draft to say where they got lost.
+- In one study, students missed more errors in their own essays than in unfamiliar essays by others.
+  The authors blamed extreme familiarity with the text [@daneman1993generation].
+- Two later experiments found no clear difference between the writer's own essay and another's,
+  and a one-week delay did not improve proofreading [@burgoyne2023revisiting].
+
+So take a break if the deadline allows,
+but do not rely on it.
+Also ask someone who has not seen the draft to read it,
+because that reader knows only what the page says.
