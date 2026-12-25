@@ -1,0 +1,102 @@
+Some journals and funders ask for a second summary beside the abstract:
+
+<!-- check-example-placement: allow: the example illustrates the rules that follow the definition, so it comes after them -->
+::: {#def-plain-language-summary}
+
+# Plain-language summary, lay summary
+
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **plain-language summary**, or **lay summary**,
+is a short account of a paper for readers from outside its field,
+such as patients, journalists, and policy makers
+[@wikipedia_plain-language; @wiktionary_lay; @wiktionary_summary].
+
+:::
+
+Write it as a new text.
+An abstract with a few words swapped still has the abstract's order, detail, and assumptions about the reader.
+
+- **Follow the instructions for length**:
+  Published guidelines set limits from 50 to 750 words [@stoll2022plain],
+  so check what your journal or funder asks for.
+- **Answer the reader's questions in order**:
+  Say what you wanted to know and why it matters,
+  what you did,
+  what you found,
+  how sure you are,
+  and what the finding does not show.
+- **Make the same claim as the paper**:
+  [Compare the summary with the paper](citations-evidence.qmd#check-summaries),
+  as you would an abstract.
+  Everyday words can drop a limit that the technical words carried:
+  "is associated with" often turns into "raises".
+- **Give the main number, and say what it counts**:
+  Leave the test statistics and the model's name in the paper.
+  The [Say what numbers and symbols mean](inclusive-writing.qmd#say-what-numbers-and-symbols-mean) section shows how to explain a number.
+- **Ask someone from outside the field to read it**:
+  Use the [paraphrase test](inclusive-writing.qmd#test-your-writing-with-a-reader),
+  and rewrite each part that the reader explains differently from what you meant.
+
+::: {#exm-plain-language-summary}
+
+### Summarizing a comparison of two means
+
+<!-- no-figure: the example compares two texts -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R's airquality data: t.test(Ozone ~ I(Temp >= 80)) on the 116 days with an Ozone value, out of 153 days. -->
+
+Suppose a paper compares ozone on warm and cooler days,
+using R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical].
+Its abstract might say:
+
+> Among 116 days with an ozone measurement at Roosevelt Island, New York,
+> we estimated that mean early-afternoon ozone was 39.8 parts per billion higher
+> on days with a maximum temperature of at least 80 °F
+> than on cooler days (95% CI, 30.0 to 49.7).
+
+Two [plain-language summaries](#def-plain-language-summary) of that finding:
+
+> ❌ Hot weather nearly triples smog, a new study proves.
+>
+> ✅ Breathing ozone, one of the gases in smog, can irritate the lungs.
+> We wanted to know whether the air had more ozone on warm days.
+> We compared early-afternoon measurements from one place in New York City
+> on 116 days between May and September 1973.
+> On days that reached 80 °F,
+> the air had about 40 more parts of ozone in every billion parts of air
+> than on cooler days.
+> That number is an estimate:
+> a difference anywhere from about 30 to 50 parts also fits our measurements.
+> We did not test why the two kinds of days differ,
+> so we cannot say that the heat itself raised the ozone.
+
+The ❌ version turns an association into a cause,
+says "proves" about one estimate,
+and names smog, although the paper measured only ozone.
+The ✅ version opens with why ozone matters,
+which the [Environmental Protection Agency explains](https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution).
+
+:::
+
+Published advice about numbers disagrees.
+Some guidelines recommend natural frequencies, such as "3 in 100 people",
+and some advice is to leave out every number [@stoll2022plain].
+In a randomized trial with 245 participants,
+@buljan2020framing did not find a difference in understanding
+between summaries that used natural frequencies and summaries that used percentages.
+This guide keeps the main number,
+because a reader cannot judge the size of a finding without it.
+
+In two studies, most summaries scored as hard to read:
+
+- @lang2025jargon scored 1,241 summaries of research
+  paid for by one funder in the United Kingdom.
+  Only 2.8% reached the level that the score calls plain English.
+- @gainey2024plain scored 53 summaries from 20 health journals.
+  On average they needed a reading level of about grade 16,
+  and none met the grade 8 level recommended for a general audience.
+
+A readability score counts features such as word length and sentence length.
+It cannot tell whether a reader understood the summary,
+so use it to find long sentences,
+not in place of a reader.
