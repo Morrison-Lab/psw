@@ -30,6 +30,8 @@ and the [Writing derivations](derivations.qmd) chapter gives the rules for the s
 
 These rules cover the title and the statement of a [result](@mcs:def-result).
 
+{{< slidebreak >}}
+
 ## State a theorem in one short sentence
 
 {{< include theorems/one-short-sentence.qmd >}}
@@ -73,6 +75,8 @@ These rules cover the title and the statement of a [result](@mcs:def-result).
 # Proving and citing results <!-- check-and-in-titles: allow: a proof is where one result cites another --> {#proving-and-citing-results}
 
 These rules cover the choice of a proof and what the proof may cite.
+
+{{< slidebreak >}}
 
 ## Choose the proof that fits the claim
 

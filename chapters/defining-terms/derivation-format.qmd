@@ -25,7 +25,7 @@ Follow these principles:
   and give it an id named after the exercise
   (`#exr-foo` and `#sol-foo`),
   so a reader who wants to check one step can find its working.
-- **The theorem states the result; the proof cites results.**
+- **The theorem states the result, and the proof cites results.**
   The theorem gives the result in prose and as a display equation.
   Its proof is a few sentences that cite the results it rests on,
   not a second copy of their working.
