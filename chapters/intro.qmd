@@ -158,7 +158,7 @@ These shorter guides cover some of the same ground:
 - Novelist Cormac McCarthy's tips on how to write a great science paper [@savage2019]
 - Elements of style [@natphys2007elements] - a *Nature Physics* editorial on scientific writing
 - The Pathway to Publishing: A Guide to Quantitative Writing in the Health Sciences [@luby2022pathway]
-- [The Science of Scientific Writing](https://www.americanscientist.org/node/924) [@gopen1990] - <!-- check-title-references: allow: the title of an article, not of a section -->
+- The Science of Scientific Writing [@gopen1990] -
   George Gopen and Judith Swan's essay on where readers expect to find each kind of information in a sentence.
   It asks writers to put the verb soon after its subject,
   familiar information at the start,
