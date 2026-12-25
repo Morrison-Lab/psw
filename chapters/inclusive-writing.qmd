@@ -52,7 +52,7 @@ instead of repeating them.
 
 # Choose words that every reader can understand
 
-A reader should not have to look up, decode, or guess the meaning of a word.
+Each word should give the reader the meaning you intend, without a lookup or a guess.
 
 {{< slidebreak >}}
 
@@ -294,7 +294,7 @@ only for the value of a function at a specific input.
 
 # Shape sentences that every reader can follow
 
-A reader follows a sentence best when it states one idea directly.
+A reader should not have to untangle a sentence before using it.
 
 {{< slidebreak >}}
 
@@ -420,7 +420,7 @@ give more examples.
 
 # Leave no gap for the reader to fill
 
-A reader should not have to supply a missing step, a missing meaning, or background knowledge.
+A reader should not have to supply a step, the meaning of a number, or knowledge of a culture that an example assumes.
 
 {{< slidebreak >}}
 
@@ -515,8 +515,7 @@ Use "they" for a person whose gender you do not know:
 
 # Design the whole text for its readers
 
-Readers differ in how they read and learn.
-Plan the whole text for those differences, and check it with a reader.
+Check the text as a whole too: its arrangement, the forms it uses, and whether a reader understands it.
 
 {{< slidebreak >}}
 
