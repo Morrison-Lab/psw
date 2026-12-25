@@ -189,7 +189,7 @@ and it leaves the other cases to review.
 
 Before you submit, reread each formula next to the sentence that describes it.
 Do the same after every edit to either one.
-Related rules cover [using one notation for one thing](functions-variables.qmd#matching-names-and-notation)
+Related rules cover [using one notation for one quantity](functions-variables.qmd#matching-names-and-notation)
 and [defining every variable when you introduce it](defining-terms.qmd#guidelines-for-defining-terms).
 
 ## Pair words with formulas

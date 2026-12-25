@@ -453,7 +453,8 @@ and then say what the formula does in a sentence:
 > that makes the sum of squared prediction errors on the training data
 > as small as possible.
 
-The [Mathematical notation](notation.qmd) chapter has more rules for notation.
+The [Label every inline symbol](functions-variables.qmd#label-every-inline-symbol) section gives the matching rule for one symbol,
+and the [Mathematical notation](notation.qmd) chapter has more rules for notation.
 
 # Use examples that every reader knows
 

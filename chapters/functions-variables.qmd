@@ -11,22 +11,28 @@ format:
     output-file: functions-variables.docx
 ---
 
+<!-- check-sources-record: allow: a split of an existing page of the lab's own guidance, not a new page of course content -->
+
 {{< include _claude-disclaimer.qmd >}}
 
-A symbol can stand for a function or for one of its values,
+A symbol can stand for a [function](@mcs:def-function) or for one of its values,
 and for a [random variable](@pds:def-random-variable) or for one of its values.
-This chapter gives the rules for writing symbols and names that tell the reader which one you mean.
+This chapter gives the rules for telling the reader which one you mean,
+for matching a symbol to its name,
+and for giving each quantity its own symbol.
 The [Mathematical notation](notation.qmd) chapter gives the other rules for symbols.
 
 # Symbols for functions
 
-These rules cover a function, its value at an input, and the inputs that a quantity depends on.
+[]{#writing-functions-variables-and-their-names}
 
-## Functions and their values
+These rules cover a [function](@mcs:def-function), its value at an input, its [domain](@mcs:def-domain), and the inputs that a quantity depends on.
+
+## Functions and their values <!-- check-and-in-titles: allow: the rule is about telling the two apart --> {#functions-and-their-values}
 
 {{< include notation/functions-and-values.qmd >}}
 
-## Types of functions and procedures
+## Types of functions and procedures <!-- check-and-in-titles: allow: one rule covers both kinds of map --> {#types-of-functions-and-procedures}
 
 {{< include notation/function-types.qmd >}}
 
@@ -38,7 +44,7 @@ These rules cover a function, its value at an input, and the inputs that a quant
 
 These rules cover [random variables](@pds:def-random-variable), their values, and the names that go with symbols.
 
-## Random variables and their values
+## Random variables and their values <!-- check-and-in-titles: allow: the rule is about telling the two apart --> {#random-variables-and-their-values}
 
 {{< include notation/random-variables.qmd >}}
 
