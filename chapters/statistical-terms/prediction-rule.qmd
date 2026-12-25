@@ -1,10 +1,11 @@
+<!-- prose-allow: prediction rule -->
 Not every fitted model is used to predict outcomes,
 so "prediction rule" is a narrower term, not another name for "fitted model".
 Define it in its own `#def-prediction-rule` div
 as a fitted model that is used to predict outcomes at a new covariate value,
 and link it to that definition at its first use.
 Write "the fitted model" for a sentence about the model itself,
-such as its form, its coefficients, or its fit to the training set.
+such as its form, its [coefficients](@lds:def-parameter), or its fit to the [training set](@lds:def-training-set).
 Write "the prediction rule" only where the sentence needs the role of predicting a new outcome
 to tell it from other uses of the fitted model.
 The verb does not change the term:

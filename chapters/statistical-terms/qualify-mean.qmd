@@ -1,7 +1,7 @@
 A bare "mean" or "average" does not say whether it is a quantity of the population
 or a value computed from one sample.
 Write "population mean" for the expected value of a distribution,
-and "sample mean" for the average of the observed values.
+and "[sample mean](defining-terms.qmd#def-sample-mean)" for the average of the observed values.
 Write "population average" and "sample average" in the same way.
 Prefer "mean" with the qualifier to "average".
 Keep the qualifier in each full term: <!-- check-term-links: allow -->

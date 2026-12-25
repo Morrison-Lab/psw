@@ -3,8 +3,8 @@ on which data,
 or whether it is a value computed from one sample or an expectation.
 Every use of "error" (and of "loss") states three facts:
 
-- the quantity measured, such as the squared prediction error
-- the data that it is computed on, such as the training set, the validation set, the test set, or the population
+- the quantity measured, such as the squared [prediction](@lds:def-predicted-value) error
+- the data that it is computed on, such as the [training set](@lds:def-training-set), the validation set, the test set, or the [population](defining-terms.qmd#def-population)
 - whether it is a sample value or an expectation
 
 For example, write "the prediction error on the validation set",

@@ -1,11 +1,11 @@
-The [intercept](@mds:def-intercept) of a function and the [intercept term](@mds:def-intercept-term) of an expression are different objects
+The [intercept](@mds:def-intercept) of a function and the [intercept term](@mds:def-intercept-term) of an [expression](@mcs:def-expression) are different objects
 (Ezra, 2026-11-22).
 The intercept of a [function](@mcs:def-function) $\truemeanfn$ is one of its values:
 the number $\truemeanfnf{0}$, where the graph of $\truemeanfn$ crosses the vertical axis.
 The intercept term of an expression is one of its terms:
 the constant term, such as $\intcoef$ in $\intcoef + \coef{\predvar} \predvar$.
 The two are equal only when every other term is zero at zero input.
-With age centered at 40, as in $\truemeanfnf{\predvar} = \intcoef + \coef{\predvar} \paren{\predvar - 40}$, <!-- check-macro-expansions: allow: 40 is a centering age, not a mean, so this is no deviation -->
+With age centered at 40, as in $\truemeanfnf{\predvar} \eqdef \intcoef + \coef{\predvar} \paren{\predvar - 40}$, <!-- check-macro-expansions: allow: 40 is a centering age, not a mean, so this is no deviation --> <!-- check-informal-definitions: allow: an example function, not a term -->
 the intercept term $\intcoef$ is the mean outcome at age 40,
 and the intercept of $\truemeanfn$ is $\truemeanfnf{0} = \intcoef - 40 \coef{\predvar}$, the mean outcome at age 0.
 So never write a bare "intercept":
