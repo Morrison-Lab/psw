@@ -1,0 +1,222 @@
+# Dividing notes into units
+
+Code
+
+Published
+
+Last modified: 2026-12-24 21:26:28 (PST)
+
+> **NOTE:**
+>
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
+
+Lecture notes are built from blocks, such as definitions, theorems, proofs, examples, exercises, and remarks. This chapter gives the rules for choosing the type of each block and for writing each unit of the notes, from one [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) to a whole block. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives other rules for teaching materials.
+
+# 1 Choosing the type of each block
+
+These rules cover which blocks go in a div or callout, and which type each one takes.
+
+## 1.1 Choose a remark or a callout by what the block is about
+
+A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.
+
+- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the [term](../chapters/defining-terms.llms.md#def-term) it names, as the “Name the synonyms” guideline in the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+- A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
+  - `.callout-warning` holds a common mistake the reader might make.
+  - `.callout-tip` holds study or software advice, such as an R idiom.
+  - `.callout-note` holds course logistics or a note about the document itself.
+
+A limit on what a result says is a remark, because it is about the math. A mistake that readers often make when they apply the result is a callout, because it speaks to the reader.
+
+> **NOTE:**
+>
+> **Example 1 (Moving a software tip out of a remark)**  
+>
+> > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
+> >
+> > ✅ That sentence goes in a `.callout-tip` after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.
+>
+> The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.
+
+## 1.2 Choose unboxed prose or a div
+
+What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
+
+Give a block a div or a callout when it is one of these:
+
+- **A definition**: a `#def-` div, one [term](../chapters/defining-terms.llms.md#def-term) per div.
+- **A result**: a `#thm-`, `#lem-`, `#cor-`, `#prp-`, or `#cnj-` div. A claim that a later passage relies on is a result, even when the text states it in passing.
+- **A proof**: a `proof` div right after the result it proves.
+- **An example**: an `#exm-` div after the definition or result it illustrates.
+- **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
+- **Commentary on one block**: a `#rem-` div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
+- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div, as the [recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div) rule describes.
+- **A figure or a table**: a `#fig-` or `#tbl-` div.
+- **A recurring kind of block that no type above fits**, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.
+
+Leave a block as unboxed prose when it does one of these:
+
+- **Opens a page or a section**: it says what the section covers and why the reader needs it.
+- **Joins two blocks**: it says how the next block follows from the last one.
+- **Motivates a group of blocks**: it gives the reason for studying a topic as a whole, not the reason for one definition or result.
+- **Places the material in the course**: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.
+
+To decide a borderline sentence, ask what it is about.
+
+- **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.
+- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.
+- **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
+
+Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a `#def-` div followed by a `.callout-warning`. Two checks catch parts of this rule: `check-def-commentary` flags commentary inside a definition div, and `check-results-in-remarks` flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.
+
+> **NOTE:**
+>
+> **Example 2 (Leaving a course overview unboxed)**  
+>
+> A course page on machine learning opens with an overview that compares the field with statistics.
+>
+> > ❌
+> >
+> > ``` markdown
+> > ::: {#rem-ml-and-statistics}
+> > Machine learning and statistics both fit models to data.
+> > This course emphasizes prediction rather than inference about parameters.
+> > :::
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > Machine learning and statistics both fit models to data.
+> > This course emphasizes prediction rather than inference about parameters.
+> > ```
+>
+> The paragraph compares the field with statistics and says what the course emphasizes. It comments on no single block, so it is narrative and stays unboxed. If it introduced a [term](../chapters/defining-terms.llms.md#def-term) in bold, such as **supervised learning**, that term would move to its own `#def-` div after the paragraph.
+
+> **NOTE:**
+>
+> **Example 3 (Moving a definition out of an opening paragraph)**  
+>
+> > ❌
+> >
+> > ``` markdown
+> > We now check how well a fitted line describes the data.
+> > The **residual** of an observation is its outcome minus its fitted value.
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > We now check how well a fitted line describes the data.
+> >
+> > ::: {#def-residual}
+> > # Residual
+> > The **residual** of an observation is its outcome minus its fitted value.
+> > :::
+> > ```
+>
+> The first sentence opens the section, so it stays unboxed. The second sentence defines a [term](../chapters/defining-terms.llms.md#def-term) that later blocks use, so it moves to a `#def-` div. The excerpt shows only the choice of box: in full notes, an exercise comes before the definition and an example follows it, as the rule to [ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, and as the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
+
+> **NOTE:**
+>
+> **Example 4 (Taking a transition out of a remark)**  
+>
+> > ❌
+> >
+> > ``` markdown
+> > ::: {#rem-loss-to-risk}
+> > A loss scores one prediction.
+> > To compare models, we need a score for a whole model.
+> > :::
+> > ```
+> >
+> > ✅
+> >
+> > ``` markdown
+> > A loss scores one prediction.
+> > To compare models, we need a score for a whole model.
+> > ```
+>
+> The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.
+
+# 2 Writing each unit
+
+These rules cover how much one unit holds, how the notes state their notation and its alternatives, which form of a definition comes first, when to reuse a written definition, theorem, or exercise, and what makes a unit complete.
+
+## 2.1 Build every unit from smaller atomic units
+
+Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.
+
+This is the compositional approach of [modular programming](https://en.wikipedia.org/wiki/Modular_programming): a program is built from small, single-purpose modules that call one another, and a maintainer changes one module without reading the rest. The notes work the same way. A theorem links to the definitions it uses, a proof links to the lemmas it uses, and an expression is written with the named pieces it is built from.
+
+- A display holds one idea. Name each meaningful sub-expression, give it a macro, and build the display from the names (see [Making expressions concise](../chapters/notation.llms.md#making-expressions-concise)).
+- A div holds one [term](../chapters/defining-terms.llms.md#def-term) or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
+- A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.
+- Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
+- A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
+- A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
+- Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.
+- A link replaces a repeated explanation. If a piece is already written, link to it instead of writing it a second time.
+
+When a unit still looks long, ask what could be named and moved out.
+
+> **NOTE:**
+>
+> **Example 5 (Splitting one long definition)**  
+>
+> > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
+> >
+> > ✅ Three divs: a definition of the penalty function, a definition of the ridge estimator that links to the penalty function, and a theorem on shrinkage that links to both.
+>
+> The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.
+
+> **NOTE:**
+>
+> **Example 6 (Splitting a remark that makes two points)**  
+>
+> > ❌ One remark says that the prediction error of a [fitted value](../chapters/notation.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
+> >
+> > ✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.
+>
+> The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.
+
+## 2.2 Give each defined term its own div
+
+[Defining terms clearly](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) covers what a good definition contains. For teaching materials, four further rules keep definitions findable.
+
+- Replace a bolded keyword in running prose with a `#def-` div. A bolded keyword usually marks an inline definition.
+- Define one term per `#def-` div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.
+- Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), gets its own div after the general case, and the two link to each other.
+- Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
+
+Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../chapters/defining-terms.llms.md#def-term) that it uses to that term’s definition (Ezra, 2026-11-09), with `@def-id` or a link to the `#def-id` anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an `<!-- check-result-definition-links: allow: reason -->` comment. The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
+
+Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.
+
+## 2.3 State the notation and its alternatives
+
+When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
+
+## 2.4 Lead with the simplest correct form of a definition
+
+Define a quantity in the form that needs the fewest symbols, and state the textbook form as a theorem that follows. For example, define [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) as the mean squared deviation $\operatorname{E}\left[\operatorname{devn}(X)^2\right]$, where $\operatorname{devn}(X) = X - \operatorname{E}[X]$, and then prove that it equals $\operatorname{E}[X^2] - (\operatorname{E}[X])^2$.
+
+Parsimony outranks convention when choosing a primary definition. The conventional form still appears in the notes, as a named result.
+
+## 2.5 Reuse one written version of each result
+
+When several courses or repositories have already written the same definition, theorem, or exercise, compare the versions on notation, decomposition, parsimony, and clarity. Use the best one, or merge them, and make it the single copy. Other places include or link to that copy instead of keeping a second wording that can drift.
+
+## 2.6 Finish each unit completely
+
+Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
+
+- **Sentence.** Write each sentence [in words or in math, not both](../chapters/mathematical-writing.llms.md#write-each-sentence-in-words-or-in-math-not-both), so a hybrid becomes one complete sentence of each kind.
+- **Step.** Give each operation [its own line and justification](notation/one-operation-per-step.qmd), and do not “cancel” several operations as one step.
+- **Term.** [Give each defined term its own div](#give-each-defined-term-its-own-div), and keep equalities and equivalences out of the definition by stating them as results.
+- **Result.** [Restate a result](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) first derived in a solution as a theorem after the exercise, so the result stands alone.
+- **Exercise.** [Split an exercise with several parts](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), so each exercise asks for one thing.
+
+When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
+
+Back to top
