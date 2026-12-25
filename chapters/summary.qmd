@@ -313,7 +313,8 @@ Follow its link for the reasons and the exceptions.
   even when you believe that it was clear.
 - [Run an analysis that a reviewer asks for](answering-reviewers.qmd#decide-what-to-change)
   when it is feasible,
-  and give your reason
+  and report it in the paper as an analysis that you did not plan.
+  Give your reason
   when you disagree or decline.
 - [Stay polite to every reviewer](answering-reviewers.qmd#decide-what-to-change),
   and write to the editor separately about a reviewer who seems unfair.

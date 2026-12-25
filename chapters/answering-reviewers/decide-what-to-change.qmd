@@ -4,9 +4,10 @@
   even when you believe that it was clear.
 - **Run an analysis that a reviewer asks for**
   when it is feasible.
-  Report the outcome in the response,
-  and give your reason
-  if you leave it out of the paper.
+  Report the outcome in the response and in the paper,
+  and say in the paper that a reviewer asked for the analysis,
+  because you did not plan it.
+  If it does not fit in the main text, put it in the supplement.
 - **Say so when you disagree or decline a request.**
   Give your reason in the response,
   such as that the request goes beyond the scope of the paper.
