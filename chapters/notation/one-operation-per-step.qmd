@@ -25,7 +25,7 @@ $-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$. <!-- check-
 > ❌
 > $$
 > \begin{aligned}
-> &-2 \sumin \paren{\outvari
+> &{-2} \sumin \paren{\outvari
 > - \intcoef - \coef{\predvar} \predvari}\\
 > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
 > \end{aligned}
@@ -34,7 +34,7 @@ $-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$. <!-- check-
 > ✅
 > $$
 > \begin{aligned}
-> &-2 \sumin \paren{\outvari
+> &{-2} \sumin \paren{\outvari
 > - \intcoef - \coef{\predvar} \predvari}\\
 > &= -2 \paren{\sumin \outvari - \sumin \intcoef - \sumin \coef{\predvar} \predvari}
 > && \text{(distribute the sum over the terms)}\\
