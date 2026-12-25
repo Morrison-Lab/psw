@@ -647,6 +647,8 @@ Follow these principles when introducing new terms:
 
   ## Splitting two related definitions
 
+  <!-- no-figure: the example is about how to lay out two definitions, so there is nothing to plot -->
+
   <!-- check-example-placement: allow: the example illustrates the rule above it -->
 
   > ❌ **Definition (distributive laws).**
