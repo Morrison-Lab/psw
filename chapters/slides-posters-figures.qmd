@@ -125,7 +125,7 @@ A scatterplot of each can, as @fig-anscombe shows:
 - Dataset 1 is roughly linear, with scatter.
 - Dataset 2 follows a smooth curve.
 - Dataset 3 is an exact line with a single outlier.
-- Dataset 4 has the same first value in all but one of its pairs.
+- Dataset 4 has the same x-coordinate in all but one of its pairs.
 
 ```{r}
 #| label: fig-anscombe
@@ -135,27 +135,32 @@ A scatterplot of each can, as @fig-anscombe shows:
 #|   line in orange.
 #| fig-alt: >-
 #|   Four scatterplots of 11 points each, on the same axes, with the same rising
-#|   line. In dataset 1 the points scatter around the line. In dataset 2 they
-#|   follow an arch that rises, peaks, and then falls slightly. In dataset 3 ten
-#|   points lie on a slightly flatter line and one lies far above it. In dataset
-#|   4 ten points share x = 8 and one lies at x = 19, on the line.
+#|   line. In dataset 1, the points scatter around the line. In dataset 2, they
+#|   follow an arch that rises, peaks, and then falls slightly. In dataset 3,
+#|   ten points lie on a slightly flatter line and one lies far above it. In
+#|   dataset 4, ten points share x = 8 and one lies at x = 19, on the line.
 #| fig-width: 6.5
 #| fig-height: 5.5
 #| echo: false
 
 # stack the four datasets, which R stores as columns x1 to x4 and y1 to y4
-x_columns <- anscombe[, 1:4]
-y_columns <- anscombe[, 5:8]
-dataset_names <- paste("Dataset", 1:4)
+x_values <- anscombe[, 1:4] |> unlist()
+y_values <- anscombe[, 5:8] |> unlist()
+n_pairs <- nrow(anscombe)
+dataset_names <- paste("Dataset", 1:4) |> rep(each = n_pairs)
 quartet <- tibble::tibble(
-  `First variable, x` = unlist(x_columns),
-  `Second variable, y` = unlist(y_columns),
-  dataset = rep(dataset_names, each = 11)
+  `First variable, x` = x_values,
+  `Second\nvariable, y` = y_values,
+  dataset = dataset_names
 )
+
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
 
 quartet |>
   ggplot2::ggplot() +
-  ggplot2::aes(x = `First variable, x`, y = `Second variable, y`) +
+  ggplot2::aes(x = `First variable, x`, y = `Second\nvariable, y`) +
+  # extend each line across its panel, to show that all four are the same line
   ggplot2::geom_smooth(
     method = "lm",
     formula = y ~ x,
@@ -163,10 +168,13 @@ quartet |>
     fullrange = TRUE,
     color = "darkorange"
   ) +
-  ggplot2::geom_point(size = 2) +
+  # let overlapping points show through each other in dataset 4
+  ggplot2::geom_point(size = 2, alpha = 0.5) +
+  # both variables have a true zero
   ggplot2::expand_limits(x = 0, y = 0) +
   ggplot2::facet_wrap(ggplot2::vars(dataset)) +
-  ggplot2::theme_bw(base_size = 12)
+  ggplot2::theme_bw(base_size = 12) +
+  ggplot2::theme(axis.title.y = horizontal_title)
 ```
 
 :::
