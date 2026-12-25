@@ -15,12 +15,13 @@ The [Physicians' Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly as
 Its report gives a [relative risk](@sds:def-risk-ratio) of ulcer of 1.22,
 with a 95% [confidence interval](defining-terms.qmd#def-confidence-interval) from 0.98 to 1.53
 and a *P* value of .08,
-from 169 cases of ulcer with aspirin and 138 with placebo [@steering1989final].
+from 169 cases of ulcer among 11,037 men given aspirin
+and 138 among 11,034 given placebo [@steering1989final].
 
 > ❌ Aspirin did not increase the risk of ulcer (*P* = .08).
 >
 > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo
-> (169 and 138 cases; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08).
+> (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08).
 > The interval runs from a 2% lower risk to a 53% higher risk.
 
 The ❌ version reads a *P* value above .05 as proof of no effect,
