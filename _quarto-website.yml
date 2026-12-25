@@ -47,6 +47,11 @@ project:
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"
 
+# The name of the button that opens the sidebar on narrow screens. Screen
+# readers announce it, and styles.css shows it beside the icon.
+language:
+  toggle-sidebar: "Chapters"
+
 website:
   title: "Principles of Scientific Writing"
   site-url: https://morrison-lab.github.io/psw/
