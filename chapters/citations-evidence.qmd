@@ -477,7 +477,7 @@ in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this cl
 > ✅ Everything in this lecture is built on a linear (strictly, affine) classifier, such as a logistic regression. <!-- check-term-links: allow: quote of the corrected lds exercise -->
 > Suppose a logistic regression fit on two inputs returned ... <!-- check-term-links: allow: quote of the corrected lds exercise -->
 
-No page of the notes fit a model with the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) that the exercise went on to list,
+No page of the notes fit a model with the [coefficients](@lds:def-parameter) that the exercise went on to list,
 so a reader who went looking for the fit would not find one.
 The ✅ version poses the coefficients as an assumption,
 which is all that the exercise needs (lds#2356).
