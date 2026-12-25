@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:50:02 (PST)
+Last modified: 2026-12-25 01:01:13 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -76,7 +76,16 @@ A figure often shows a pattern, an outlier or a comparison faster and more relia
 
 > **NOTE:**
 >
-> **Example 2 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can: one is roughly linear with scatter, one follows a smooth curve, one is an exact line with a single outlier, and one has all but one of its points at the same $x$.
+> **Example 2 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can, as [Figure 1](#fig-anscombe) shows:
+>
+> - Dataset 1 is roughly linear, with scatter.
+> - Dataset 2 follows a smooth curve.
+> - Dataset 3 is an exact line with a single outlier.
+> - Dataset 4 has the same x-coordinate in all but one of its pairs.
+>
+> [![Four scatterplots of 11 points each, on the same axes, with the same rising line. In dataset 1, the points scatter around the line. In dataset 2, they follow an arch that rises, peaks, and then falls slightly. In dataset 3, ten points lie on a slightly flatter line and one lies far above it. In dataset 4, ten points share x = 8 and one lies at x = 19, on the line.](slides-posters-figures_files/figure-html/fig-anscombe-1.png)](slides-posters-figures_files/figure-html/fig-anscombe-1.png "Figure 1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange.")
+>
+> Figure 1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange.
 
 # 5 Scientific figures
 
@@ -162,22 +171,22 @@ A figure can mislead even when its title, tick marks, and labels are all correct
 >
 > **Example 3 (The same two means on two axes)**  
 >
-> [Figure 1](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.
+> [Figure 2](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.
 >
 > - ❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
 > - ✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.
 >
 > The second panel repairs only the axis. A paper should also plot the difference of 284 g with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), as the second rule above says.
 >
-> [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png "Figure 1 (a): ❌ The axis starts at 2700 g.")
+> [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png "Figure 2 (a): ❌ The axis starts at 2700 g.")
 >
 > \(a\) ❌ The axis starts at 2700 g.
 >
-> [![Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams.](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png "Figure 1 (b): ✅ The axis starts at 0 g.")
+> [![Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams.](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png "Figure 2 (b): ✅ The axis starts at 0 g.")
 >
 > \(b\) ✅ The axis starts at 0 g.
 >
-> Figure 1: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+> Figure 2: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
 
 ## 5.2 Match the color map to the data
 
@@ -193,17 +202,17 @@ A figure that shows data by color needs a rule that turns each value into a colo
 
 > **NOTE:**
 >
-> **Example 4 (One volcano in two color maps)** [Figure 2](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
+> **Example 4 (One volcano in two color maps)** [Figure 3](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
 >
-> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](slides-posters-figures_files/figure-html/fig-sequential-map-1.png)](slides-posters-figures_files/figure-html/fig-sequential-map-1.png "Figure 2 (a): ❌ Rainbow map.")
+> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](slides-posters-figures_files/figure-html/fig-sequential-map-1.png)](slides-posters-figures_files/figure-html/fig-sequential-map-1.png "Figure 3 (a): ❌ Rainbow map.")
 >
 > \(a\) ❌ Rainbow map.
 >
-> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](slides-posters-figures_files/figure-html/fig-sequential-map-2.png)](slides-posters-figures_files/figure-html/fig-sequential-map-2.png "Figure 2 (b): ✅ Sequential map.")
+> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](slides-posters-figures_files/figure-html/fig-sequential-map-2.png)](slides-posters-figures_files/figure-html/fig-sequential-map-2.png "Figure 3 (b): ✅ Sequential map.")
 >
 > \(b\) ✅ Sequential map.
 >
-> Figure 2: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+> Figure 3: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
 
 Use a [sequential color map](#def-sequential-map) for values that run from low to high.
 
@@ -217,11 +226,11 @@ Avoid the classic rainbow map for such values. Its lightness rises and falls alo
 
 > **NOTE:**
 >
-> **Example 5 (Months warmer or colder than usual)** [Figure 3](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
+> **Example 5 (Months warmer or colder than usual)** [Figure 4](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
 >
-> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](slides-posters-figures_files/figure-html/fig-diverging-map-1.png)](slides-posters-figures_files/figure-html/fig-diverging-map-1.png "Figure 3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
+> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](slides-posters-figures_files/figure-html/fig-diverging-map-1.png)](slides-posters-figures_files/figure-html/fig-diverging-map-1.png "Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
 >
-> Figure 3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+> Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
 
 Use a [diverging color map](#def-diverging-map) for values on both sides of a meaningful midpoint, such as gains and losses. In ggplot2, `scale_fill_gradient2(midpoint = 0)` is one. Put its neutral color at the midpoint, not halfway between the smallest and largest values.
 
@@ -231,11 +240,11 @@ Use a [diverging color map](#def-diverging-map) for values on both sides of a me
 
 > **NOTE:**
 >
-> **Example 6 (Chicks on four diets)** [Figure 4](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
+> **Example 6 (Chicks on four diets)** [Figure 5](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
 >
-> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png)](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png "Figure 4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
+> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png)](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png "Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
 >
-> Figure 4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+> Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
 
 Use a [qualitative color map](#def-qualitative-map) for categories with no order.
 

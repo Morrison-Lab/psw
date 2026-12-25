@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 00:50:02 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 01:01:13 (PST)</p>
 </section><section class="slide level2"><p>Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.</p>
 </section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="1"><h2>
 <span class="header-section-number">1</span> Guidelines for slide decks</h2>
@@ -432,7 +432,25 @@
 <li>Use a table instead when readers need exact values to look up or compute with.</li>
 </ul>
 <div id="exm-anscombe" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Four datasets with the same summaries)</strong></span> <span class="citation" data-cites="anscombe1973">Anscombe (<a href="#/references" role="doc-biblioref" onclick="">1973</a>)</span> constructed four small datasets of <span class="math inline">\((x, y)\)</span> pairs (<a href="https://en.wikipedia.org/wiki/Anscombe%27s_quartet">Wikipedia: Anscombe’s quartet</a>). All four have the same mean of <span class="math inline">\(x\)</span> (9), the same mean of <span class="math inline">\(y\)</span> (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can: one is roughly linear with scatter, one follows a smooth curve, one is an exact line with a single outlier, and one has all but one of its points at the same <span class="math inline">\(x\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 2 (Four datasets with the same summaries)</strong></span> <span class="citation" data-cites="anscombe1973">Anscombe (<a href="#/references" role="doc-biblioref" onclick="">1973</a>)</span> constructed four small datasets of <span class="math inline">\((x, y)\)</span> pairs (<a href="https://en.wikipedia.org/wiki/Anscombe%27s_quartet">Wikipedia: Anscombe’s quartet</a>). All four have the same mean of <span class="math inline">\(x\)</span> (9), the same mean of <span class="math inline">\(y\)</span> (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can, as <a href="#/fig-anscombe" class="quarto-xref">Figure&nbsp;1</a> shows:</p>
+<ul>
+<li>Dataset 1 is roughly linear, with scatter.</li>
+<li>Dataset 2 follows a smooth curve.</li>
+<li>Dataset 3 is an exact line with a single outlier.</li>
+<li>Dataset 4 has the same x-coordinate in all but one of its pairs.</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-anscombe" class="quarto-float quarto-figure quarto-figure-center" alt="Four scatterplots of 11 points each, on the same axes, with the same rising line. In dataset 1, the points scatter around the line. In dataset 2, they follow an arch that rises, peaks, and then falls slightly. In dataset 3, ten points lie on a slightly flatter line and one lies far above it. In dataset 4, ten points share x = 8 and one lies at x = 19, on the line.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-anscombe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange.
+</figcaption><div aria-describedby="fig-anscombe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="slides-posters-figures_files/figure-html/fig-anscombe-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange."><img data-src="slides-posters-figures_files/figure-html/fig-anscombe-1.png" alt="Four scatterplots of 11 points each, on the same axes, with the same rising line. In dataset 1, the points scatter around the line. In dataset 2, they follow an arch that rises, peaks, and then falls slightly. In dataset 3, ten points lie on a slightly flatter line and one lies far above it. In dataset 4, ten points share x = 8 and one lies at x = 19, on the line." width="624"></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
 </div>
 </section><section id="sec-scientific-figures" class="slide level2" data-number="5"><h2>
 <span class="header-section-number">5</span> Scientific figures</h2>
@@ -515,7 +533,7 @@
 <div id="exm-misleading-scales" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (The same two means on two axes)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the first rule of the list above it, which is not a definition or a result -->
-<p><a href="#/fig-misleading-scales" class="quarto-xref">Figure&nbsp;1</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.</p>
+<p><a href="#/fig-misleading-scales" class="quarto-xref">Figure&nbsp;2</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.</p>
 <ul>
 <li>❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.</li>
 <li>✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.</li>
@@ -523,7 +541,7 @@
 <p>The second panel repairs only the axis. A paper should also plot the difference of 284 g with its <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, as the second rule above says.</p>
 <div id="fig-misleading-scales" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-misleading-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
 </figcaption><div aria-describedby="fig-misleading-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="quarto-layout-row">
 <div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-misleading-scales" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -531,7 +549,7 @@ Figure&nbsp;1: A cut axis makes a 10% difference in mean birth weight look like 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-misleading-scales-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) ❌ The axis starts at 2700 g.
 </figcaption><div aria-describedby="fig-misleading-scales-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;1&nbsp;(a): ❌ The axis starts at 2700 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked." width="336"></a>
+<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;2&nbsp;(a): ❌ The axis starts at 2700 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked." width="336"></a>
 </div>
 </figure>
 </div>
@@ -541,7 +559,7 @@ Figure&nbsp;1: A cut axis makes a 10% difference in mean birth weight look like 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-misleading-scales-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) ✅ The axis starts at 0 g.
 </figcaption><div aria-describedby="fig-misleading-scales-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;1&nbsp;(b): ✅ The axis starts at 0 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams." width="336"></a>
+<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;2&nbsp;(b): ✅ The axis starts at 0 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams." width="336"></a>
 </div>
 </figure>
 </div>
@@ -566,10 +584,10 @@ Figure&nbsp;1: A cut axis makes a 10% difference in mean birth weight look like 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-sequential-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (One volcano in two color maps)</strong></span> <a href="#/fig-sequential-map" class="quarto-xref">Figure&nbsp;2</a> draws the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html"><code>volcano</code> data</a> in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.</p>
+<p><span class="theorem-title"><strong>Example 4 (One volcano in two color maps)</strong></span> <a href="#/fig-sequential-map" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html"><code>volcano</code> data</a> in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.</p>
 <div id="fig-sequential-map" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-sequential-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+Figure&nbsp;3: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
 </figcaption><div aria-describedby="fig-sequential-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="quarto-layout-row">
 <div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-sequential-map" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -577,7 +595,7 @@ Figure&nbsp;2: A sequential color map shows at a glance which ground is higher, 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-sequential-map-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) ❌ Rainbow map.
 </figcaption><div aria-describedby="fig-sequential-map-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;2&nbsp;(a): ❌ Rainbow map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green." width="384"></a>
+<a href="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;3&nbsp;(a): ❌ Rainbow map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green." width="384"></a>
 </div>
 </figure>
 </div>
@@ -587,7 +605,7 @@ Figure&nbsp;2: A sequential color map shows at a glance which ground is higher, 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-sequential-map-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) ✅ Sequential map.
 </figcaption><div aria-describedby="fig-sequential-map-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;2&nbsp;(b): ✅ Sequential map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it." width="384"></a>
+<a href="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;3&nbsp;(b): ✅ Sequential map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it." width="384"></a>
 </div>
 </figure>
 </div>
@@ -606,14 +624,14 @@ Figure&nbsp;2: A sequential color map shows at a glance which ground is higher, 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-diverging-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Months warmer or colder than usual)</strong></span> <a href="#/fig-diverging-map" class="quarto-xref">Figure&nbsp;3</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html"><code>nottem</code> data</a> in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.</p>
+<p><span class="theorem-title"><strong>Example 5 (Months warmer or colder than usual)</strong></span> <a href="#/fig-diverging-map" class="quarto-xref">Figure&nbsp;4</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html"><code>nottem</code> data</a> in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-diverging-map" class="quarto-float quarto-figure quarto-figure-center" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-diverging-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+Figure&nbsp;4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
 </figcaption><div aria-describedby="fig-diverging-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."><img data-src="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell." width="672"></a>
+<a href="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."><img data-src="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell." width="672"></a>
 </div>
 </figure>
 </div>
@@ -627,14 +645,14 @@ Figure&nbsp;3: A diverging color map separates the months that were warmer than 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-qualitative-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Chicks on four diets)</strong></span> <a href="#/fig-qualitative-map" class="quarto-xref">Figure&nbsp;4</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.</p>
+<p><span class="theorem-title"><strong>Example 6 (Chicks on four diets)</strong></span> <a href="#/fig-qualitative-map" class="quarto-xref">Figure&nbsp;5</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-qualitative-map" class="quarto-float quarto-figure quarto-figure-center" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-qualitative-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+Figure&nbsp;5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
 </figcaption><div aria-describedby="fig-qualitative-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."><img data-src="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest." width="576"></a>
+<a href="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."><img data-src="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest." width="576"></a>
 </div>
 </figure>
 </div>
