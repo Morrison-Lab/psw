@@ -124,7 +124,7 @@ with a different hue on each side.
 
 ::: {#exm-diverging-map}
 
-# Months warmer and colder than usual
+# Months warmer or colder than usual
 
 @fig-diverging-map uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R,
 the average air temperature at Nottingham Castle in each month from 1920 to 1939.
