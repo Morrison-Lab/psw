@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:56:29 (PST)
+Last modified: 2026-12-24 23:20:15 (PST)
 
 > **NOTE:**
 >
@@ -38,7 +38,25 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
-- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/defining-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+- [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
+
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+
+- [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
+
+- [Say which error you mean](../chapters/statistical-terms.llms.md#say-which-error): the quantity measured, the data, and whether it is a sample value or an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
+
+- [Qualify “mean” and “average”](../chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) as population or sample.
+
+- [Make the fitted model the subject](../chapters/statistical-terms.llms.md#make-the-fitted-model-the-subject-not-the-fitting-procedure), not the fitting procedure.
+
+- [Write “prediction rule”](../chapters/statistical-terms.llms.md#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor.
+
+- [Write a predicted value](../chapters/statistical-terms.llms.md#write-a-predicted-value-with-the-predicted-value-macro) with `\predvalf` or `\candpredvalf` where the equation or the sentence names the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) value, and with `\predval` only where neither does.
+
+- [Apply a function to its argument](../chapters/statistical-terms.llms.md#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro’s `f` form.
+
+- [Write “the intercept term”](../chapters/statistical-terms.llms.md#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression, and “the intercept of” a named function for its value at 0.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 
@@ -171,10 +189,12 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and end it with the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
+- [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report each regression model](../chapters/manuscript-submission.llms.md#regression-models) for its purpose: to describe, to predict, or to estimate a causal effect.
   - For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.
   - When the model predicts, say how well it predicts new data, and give the whole model.
   - Put the full model in the supplement, and do not interpret the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) of the other variables as findings.
+- [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer.
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
@@ -260,11 +280,11 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).
-- [Use real data and compute every number](../chapters/teaching.llms.md#use-real-data-and-compute-every-number).
-- [Check whether a dataset is simulated](../chapters/teaching.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
-- [Pair exploratory data analysis with plots](../chapters/teaching.llms.md#pair-exploratory-data-analysis-with-plots).
-- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
-- [Draw each structure](../chapters/teaching.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
+- [Use real data and compute every number](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number).
+- [Check whether a dataset is simulated](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
+- [Pair exploratory data analysis with plots](../chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots).
+- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
+- [Draw each structure](../chapters/teaching-illustrations.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
 - [Fade worked examples into exercises](../chapters/exercises.llms.md#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Refute common misconceptions](../chapters/teaching.llms.md#refute-common-misconceptions) where the concept is defined or first used.
@@ -273,14 +293,14 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Write labs in both R and Python](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - Keep definitions and results out of labs: a lab links to the definitions and results that it uses, as the [Keep expository content out of labs](../chapters/teaching-code.llms.md#keep-expository-content-out-of-labs) section explains.
 - Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
-- [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible).
+- [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
 - [Plot a quantity that depends on another variable against that variable](../chapters/slides-posters-figures.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
-- [Split a page](../chapters/teaching.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](../chapters/teaching.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
-- Follow the [Structure slides for the reader](../chapters/teaching.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.
+- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
+- [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
+- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.
 - [Credit another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.

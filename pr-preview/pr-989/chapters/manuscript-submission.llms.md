@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:56:29 (PST)
+Last modified: 2026-12-24 23:20:15 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -15,7 +15,7 @@ The target journal’s *Instructions for Authors* override everything here: word
 Assemble the main document in this order:
 
 1.  Title page.
-2.  Structured abstract, then keywords and, if the journal uses them, Key Points.
+2.  Structured abstract, then keywords and, if the journal uses them, Key Points. Put a [plain-language summary](#plain-language-summary) here too if the journal asks for one.
 3.  Main text in IMRaD order: Introduction, Methods, Results, Discussion (with a limitations paragraph), and Conclusions. See [Paper organization](../chapters/paper-organization.llms.md).
 4.  Back matter:
     - acknowledgments;
@@ -54,6 +54,8 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 
 # 3 Abstract
 
+## 3.1 Structured abstract
+
 - Use a **structured** abstract with the journal’s headings. A generic set is Background, Objective, Methods, Results, and Conclusions. Clinical journals often split Methods into Design, Setting, and Participants; Exposures; and Main Outcomes and Measures.
 - Most limits fall between 250 and 350 words.
 - The Results give the sample size and the main effect estimates with their [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, not only *P* values. Phrase each effect estimate as an estimate (“we estimated that …”), per [Statistics and numbers](#statistics-and-numbers). Report the primary outcome first.
@@ -61,6 +63,49 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - [Check the abstract](../chapters/citations-evidence.llms.md#check-summaries) against the main text, and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
+
+## 3.2 Plain-language summary
+
+Some journals and funders ask for a second summary beside the abstract:
+
+> **NOTE:**
+>
+> **Definition 1 (Plain-language summary, lay summary)**  
+>
+> A **plain-language summary**, or **lay summary**, is a short account of a paper for readers from outside its field, such as patients, journalists, and policy makers ([Wikipedia contributors 2026](#ref-wikipedia_plain-language); [Wiktionary contributors 2026a](#ref-wiktionary_lay), [2026b](#ref-wiktionary_summary)).
+
+Write it as a new text. An abstract with a few words swapped still has the abstract’s order, detail, and assumptions about the reader.
+
+- **Follow the instructions for length**: Published guidelines set limits from 50 to 750 words ([Stoll et al. 2022](#ref-stoll2022plain)), so check what your journal or funder asks for.
+- **Answer the reader’s questions in order**: Say what you wanted to know and why it matters, what you did, what you found, how sure you are, and what the finding does not show.
+- **Make the same claim as the paper**: [Compare the summary with the paper](../chapters/citations-evidence.llms.md#check-summaries), as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.
+- **Give the main number, and say what it counts**: Leave the test statistics and the model’s name in the paper. The [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean) section shows how to explain a number.
+- **Ask someone from outside the field to read it**: Use the [paraphrase test](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader), and rewrite each part that the reader explains differently from what you meant.
+
+> **NOTE:**
+>
+> **Example 1 (Summarizing a comparison of two means)**  
+>
+> Suppose a paper compares ozone on warm and cooler days, using R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Its abstract might say:
+>
+> > Among 116 days with an ozone measurement at Roosevelt Island, New York, we estimated that mean early-afternoon ozone was 39.8 parts per billion higher on days with a maximum temperature of at least 80 °F than on cooler days (95% CI, 30.0 to 49.7).
+>
+> Two [plain-language summaries](#def-plain-language-summary) of that finding:
+>
+> > ❌ Hot weather nearly triples smog, a new study proves.
+> >
+> > ✅ Breathing ozone, one of the gases in smog, can irritate the lungs. We wanted to know whether the air had more ozone on warm days. We compared early-afternoon measurements from one place in New York City on 116 days between May and September 1973. On days that reached 80 °F, the air had about 40 more parts of ozone in every billion parts of air than on cooler days. That number is an estimate: a difference anywhere from about 30 to 50 parts also fits our measurements. We did not test why the two kinds of days differ, so we cannot say that the heat itself raised the ozone.
+>
+> The ❌ version turns an association into a cause, says “proves” about one estimate, and names smog, although the paper measured only ozone. The ✅ version opens with why ozone matters, which the [Environmental Protection Agency explains](https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution).
+
+Published advice about numbers disagrees. Some guidelines recommend natural frequencies, such as “3 in 100 people”, and some advice is to leave out every number ([Stoll et al. 2022](#ref-stoll2022plain)). In a randomized trial with 245 participants, Buljan et al. ([2020](#ref-buljan2020framing)) did not find a difference in understanding between summaries that used natural frequencies and summaries that used percentages. This guide keeps the main number, because a reader cannot judge the size of a finding without it.
+
+In two studies, most summaries scored as hard to read:
+
+- Lang et al. ([2025](#ref-lang2025jargon)) scored 1,241 summaries of research paid for by one funder in the United Kingdom. Only 2.8% reached the level that the score calls plain English.
+- Gainey et al. ([2024](#ref-gainey2024plain)) scored 53 summaries from 20 health journals. On average they needed a reading level of about grade 16, and none met the grade 8 level recommended for a general audience.
+
+A readability score counts features such as word length and sentence length. It cannot tell whether a reader understood the summary, so use it to find long sentences, not in place of a reader.
 
 # 4 Main text
 
@@ -81,7 +126,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -98,6 +143,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
 
 ### 4.3.2 Report a regression model for its purpose
 
@@ -131,17 +177,45 @@ If a second variable matters to your question, choose the adjustment variables f
 
 > **NOTE:**
 >
-> **Example 1 (Reporting a model of birth weight)**  
+> **Example 2 (Reporting a model of birth weight)**  
 >
 > Suppose a study describes the difference in birth weight between mothers who smoked during pregnancy and mothers who did not. It fits a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) to the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
 >
 > > ❌ Smoking lowered birth weight by 402 g, and each extra pound of the mother’s weight raised it by 4 g.
 > >
-> > ✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because smokers and nonsmokers may differ in them. This difference describes the two groups, and we do not claim that smoking caused it. *Table note:* Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects.
+> > ✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because our question compares mothers who are alike in them. This difference describes the two groups, and we do not claim that smoking caused it. *Table note:* Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects.
 >
-> The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking.
+> The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.
 
-## 4.4 Discussion
+## 4.4 Missing data
+
+By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
+
+Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
+
+- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
+- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
+
+In the Results, give:
+
+- **How many.** Count the missing values of each variable, and the records that each analysis used.
+- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
+- **Which records.** Say how the records with missing values differ from the complete ones.
+- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.
+
+> **NOTE:**
+>
+> **Example 3 (Reporting missing ozone readings)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
+> >
+> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.
+>
+> A reader of the ❌ version may assume that every day counted.
+
+## 4.5 Discussion
 
 A standard Discussion runs through:
 
@@ -156,7 +230,7 @@ A standard Discussion runs through:
     - power; and
 5.  implications for practice, policy, or research.
 
-## 4.5 Conclusions
+## 4.6 Conclusions
 
 Write two to four sentences that the data support, with no new results.
 
@@ -312,10 +386,32 @@ Back to top
 
 ## References
 
+Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. “Framing the Numerical Findings of Cochrane Plain Language Summaries: Two Randomized Controlled Trials.” *BMC Medical Research Methodology* 20: 101. <https://doi.org/10.1186/s12874-020-00990-4>.
+
 Carlin, John B., and Margarita Moreno-Betancur. 2025. “On the Uses and Abuses of Regression Models: A Call for Reform of Statistical Practice and Teaching.” *Statistics in Medicine* 44 (13-14): e10244. <https://doi.org/10.1002/sim.10244>.
+
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Gainey, Karen, Jenna Smith, Kirsten McCaffery, Sharon Clifford, and Danielle Muscat. 2024. “Are Plain Language Summaries Published in Health Journals Written According to Instructions and Health Literacy Principles? A Systematic Environmental Scan.” *BMJ Open* 14 (11): e086464. <https://doi.org/10.1136/bmjopen-2024-086464>.
+
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.” *BMC Medical Research Methodology* 15: 30. <https://doi.org/10.1186/s12874-015-0022-1>.
 
 Jones, Lee, Adrian Barnett, and Dimitrios Vagenas. 2025. “Linear Regression Reporting Practices for Health Researchers, a Cross-Sectional Meta-Research Study.” *PLOS ONE* 20 (3): e0305150. <https://doi.org/10.1371/journal.pone.0305150>.
 
+Lang, Iain A., Angela King, Kate Boddy, et al. 2025. “Jargon and Readability in Plain Language Summaries of Health Research: Cross-Sectional Observational Study.” *Journal of Medical Internet Research* 27: e50862. <https://doi.org/10.2196/50862>.
+
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework for the Treatment and Reporting of Missing Data in Observational Studies: The Treatment And Reporting of Missing data in Observational Studies Framework.” *Journal of Clinical Epidemiology* 134: 79–88. <https://doi.org/10.1016/j.jclinepi.2021.01.008>.
+
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
 
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ* 338: b2393. <https://doi.org/10.1136/bmj.b2393>.
+
+Stoll, Marlene, Martin Kerwer, Klaus Lieb, and Anita Chasiotis. 2022. “Plain Language Summaries: A Systematic Review of Theory, Guidelines and Empirical Research.” *PLOS ONE* 17 (6): e0268789. <https://doi.org/10.1371/journal.pone.0268789>.
+
 Westreich, Daniel, and Sander Greenland. 2013. “The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients.” *American Journal of Epidemiology* 177 (4): 292–98. <https://doi.org/10.1093/aje/kws412>.
+
+Wikipedia contributors. 2026. *Plain Language — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Plain-language>.
+
+Wiktionary contributors. 2026a. *Lay — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/lay>.
+
+Wiktionary contributors. 2026b. *Summary — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/summary>.

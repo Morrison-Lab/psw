@@ -272,10 +272,11 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:56:29 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 23:20:15 (PST)</p>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
 <p>This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.</p>
 <p>The target journal’s <em>Instructions for Authors</em> override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the <a href="https://www.icmje.org/recommendations/">ICMJE Recommendations</a> and the <em>AMA Manual of Style</em>, which most clinical and health-services journals use.</p>
 </section>
@@ -287,7 +288,7 @@
 <p>Assemble the main document in this order:</p>
 <ol type="1">
 <li>Title page.</li>
-<li>Structured abstract, then keywords and, if the journal uses them, Key Points.</li>
+<li>Structured abstract, then keywords and, if the journal uses them, Key Points. Put a <a href="#/plain-language-summary">plain-language summary</a> here too if the journal asks for one.</li>
 <li>Main text in IMRaD order: Introduction, Methods, Results, Discussion (with a limitations paragraph), and Conclusions. See <a href="../chapters/paper-organization.html">Paper organization</a>.</li>
 <li>Back matter:
 <ul>
@@ -334,6 +335,10 @@
 </section>
 <section class="slide level2">
 
+<h3 data-number="3.1" id="structured-abstract"><span class="header-section-number">3.1</span> Structured abstract</h3>
+</section>
+<section class="slide level2">
+
 <ul>
 <li>Use a <strong>structured</strong> abstract with the journal’s headings. <!-- check-term-links: allow --> A generic set is Background, Objective, Methods, Results, and Conclusions. Clinical journals often split Methods into Design, Setting, and Participants; Exposures; and Main Outcomes and Measures.</li>
 <li>Most limits fall between 250 and 350 words.</li>
@@ -343,6 +348,48 @@
 <li>Leave out citations, undefined abbreviations, and references to tables or figures.</li>
 <li>Give 3 to 6 keywords, preferably <a href="https://meshb.nlm.nih.gov/">MeSH</a> <a href="../chapters/defining-terms.html#def-term">term</a>s.</li>
 </ul>
+<h3 data-number="3.2" id="plain-language-summary"><span class="header-section-number">3.2</span> Plain-language summary</h3>
+</section>
+<section class="slide level2">
+
+<p>Some journals and funders ask for a second summary beside the abstract:</p>
+<!-- check-example-placement: allow: the example illustrates the rules that follow the definition, so it comes after them -->
+<div id="def-plain-language-summary" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Plain-language summary, lay summary)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+<p>A <strong>plain-language summary</strong>, or <strong>lay summary</strong>, is a short account of a paper for readers from outside its field, such as patients, journalists, and policy makers <span class="citation" data-cites="wikipedia_plain-language wiktionary_lay wiktionary_summary">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>; <a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>, <a href="#/references" role="doc-biblioref" onclick="">2026b</a>)</span>.</p>
+</div>
+<p>Write it as a new text. An abstract with a few words swapped still has the abstract’s order, detail, and assumptions about the reader.</p>
+<ul>
+<li><strong>Follow the instructions for length</strong>: Published guidelines set limits from 50 to 750 words <span class="citation" data-cites="stoll2022plain">(<a href="#/references" role="doc-biblioref" onclick="">Stoll et al. 2022</a>)</span>, so check what your journal or funder asks for.</li>
+<li><strong>Answer the reader’s questions in order</strong>: Say what you wanted to know and why it matters, what you did, what you found, how sure you are, and what the finding does not show.</li>
+<li><strong>Make the same claim as the paper</strong>: <a href="../chapters/citations-evidence.html#check-summaries">Compare the summary with the paper</a>, as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.</li>
+<li><strong>Give the main number, and say what it counts</strong>: Leave the test statistics and the model’s name in the paper. The <a href="../chapters/inclusive-writing.html#say-what-numbers-and-symbols-mean">Say what numbers and symbols mean</a> section shows how to explain a number.</li>
+<li><strong>Ask someone from outside the field to read it</strong>: Use the <a href="../chapters/inclusive-writing.html#test-your-writing-with-a-reader">paraphrase test</a>, and rewrite each part that the reader explains differently from what you meant.</li>
+</ul>
+<div id="exm-plain-language-summary" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Summarizing a comparison of two means)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two texts -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The numbers are from R's airquality data: t.test(Ozone ~ I(Temp >= 80)) on the 116 days with an Ozone value, out of 153 days. -->
+<p>Suppose a paper compares ozone on warm and cooler days, using R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. Its abstract might say:</p>
+<blockquote>
+<p>Among 116 days with an ozone measurement at Roosevelt Island, New York, we estimated that mean early-afternoon ozone was 39.8 parts per billion higher on days with a maximum temperature of at least 80 °F than on cooler days (95% CI, 30.0 to 49.7).</p>
+</blockquote>
+<p>Two <a href="#/def-plain-language-summary">plain-language summaries</a> of that finding:</p>
+<blockquote>
+<p>❌ Hot weather nearly triples smog, a new study proves.</p>
+<p>✅ Breathing ozone, one of the gases in smog, can irritate the lungs. We wanted to know whether the air had more ozone on warm days. We compared early-afternoon measurements from one place in New York City on 116 days between May and September 1973. On days that reached 80 °F, the air had about 40 more parts of ozone in every billion parts of air than on cooler days. That number is an estimate: a difference anywhere from about 30 to 50 parts also fits our measurements. We did not test why the two kinds of days differ, so we cannot say that the heat itself raised the ozone.</p>
+</blockquote>
+<p>The ❌ version turns an association into a cause, says “proves” about one estimate, and names smog, although the paper measured only ozone. The ✅ version opens with why ozone matters, which the <a href="https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution">Environmental Protection Agency explains</a>.</p>
+</div>
+<p>Published advice about numbers disagrees. Some guidelines recommend natural frequencies, such as “3 in 100 people”, and some advice is to leave out every number <span class="citation" data-cites="stoll2022plain">(<a href="#/references" role="doc-biblioref" onclick="">Stoll et al. 2022</a>)</span>. In a randomized trial with 245 participants, <span class="citation" data-cites="buljan2020framing">Buljan et al. (<a href="#/references" role="doc-biblioref" onclick="">2020</a>)</span> did not find a difference in understanding between summaries that used natural frequencies and summaries that used percentages. This guide keeps the main number, because a reader cannot judge the size of a finding without it.</p>
+<p>In two studies, most summaries scored as hard to read:</p>
+<ul>
+<li><span class="citation" data-cites="lang2025jargon">Lang et al. (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span> scored 1,241 summaries of research paid for by one funder in the United Kingdom. Only 2.8% reached the level that the score calls plain English.</li>
+<li><span class="citation" data-cites="gainey2024plain">Gainey et al. (<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span> scored 53 summaries from 20 health journals. On average they needed a reading level of about grade 16, and none met the grade 8 level recommended for a general audience.</li>
+</ul>
+<p>A readability score counts features such as word length and sentence length. It cannot tell whether a reader understood the summary, so use it to find long sentences, not in place of a reader.</p>
 </section>
 <section id="main-text" class="slide level2" data-number="4">
 <h2><span class="header-section-number">4</span> Main text</h2>
@@ -370,7 +417,7 @@
 <ul>
 <li>the estimand;</li>
 <li>the model, its assumptions, and how they were checked;</li>
-<li>handling of missing data;</li>
+<li><a href="#/missing-data">how you handled missing data</a>;</li>
 <li>clustering or other correlation;</li>
 <li>multiple comparisons;</li>
 <li>sensitivity analyses; and</li>
@@ -390,6 +437,7 @@
 <li>Report the numbers and save interpretation for the Discussion.</li>
 <li>Give the key estimates in the text and point to the table for the rest. Do not restate every cell.</li>
 <li>Cite every table and figure in the text, in numerical order, at its first relevant mention.</li>
+<li>Report the <a href="#/missing-data">missing data</a>, and whether they change the answer.</li>
 </ul>
 <h4 id="regression-models">Report a regression model for its purpose</h4>
 <p>Say what the model is for, because the purpose decides which numbers belong in the paper <span class="citation" data-cites="carlin2025uses">(<a href="#/references" role="doc-biblioref" onclick="">Carlin and Moreno-Betancur 2025</a>)</span>:</p>
@@ -419,18 +467,47 @@
 </ul>
 <p>If a second variable matters to your question, choose the adjustment variables for it separately. If the model has an <a href="https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-interaction" class="cross-site-xref">interaction</a>, report the comparison at stated values of the other variable.</p>
 <div id="exm-regression-report" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Reporting a model of birth weight)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 2 (Reporting a model of birth weight)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one fitted model -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <!-- The numbers are from R: lm(bwt ~ smoke + age + lwt + factor(race), MASS::birthwt), n = 189. smoke: -401.7 (-617.3, -186.2); lwt: 4.0 per pound (0.6, 7.4). -->
 <p>Suppose a study describes the difference in birth weight between mothers who smoked during pregnancy and mothers who did not. It fits a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> to the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS.</p>
 <blockquote>
 <p>❌ Smoking lowered birth weight by 402 g, and each extra pound of the mother’s weight raised it by 4 g.</p>
-<p>✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because smokers and nonsmokers may differ in them. This difference describes the two groups, and we do not claim that smoking caused it. <em>Table note:</em> Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects. <!-- check-term-links: allow: linked in the text above the example --></p>
+<p>✅ We estimated that babies of mothers who smoked during pregnancy weighed 402 g less on average (95% CI, 186 to 617) than babies of mothers who did not, among mothers of the same age, race, and weight before pregnancy. We adjusted for these three variables because our question compares mothers who are alike in them. This difference describes the two groups, and we do not claim that smoking caused it. <em>Table note:</em> Linear regression of birth weight in grams on 189 births, with straight lines for age in years and for weight in pounds at the last menstrual period, and with three race categories. eTable 2 gives the full model. Its other coefficients are not estimates of effects. <!-- check-term-links: allow: linked in the text above the example --></p>
 </blockquote>
-<p>The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking.</p>
+<p>The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.</p>
 </div>
-<h3 data-number="4.4" id="discussion"><span class="header-section-number">4.4</span> Discussion</h3>
+<h3 data-number="4.4" id="missing-data"><span class="header-section-number">4.4</span> Missing data</h3>
+</section>
+<section class="slide level2">
+
+<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
+<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
+<ul>
+<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
+<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
+</ul>
+<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
+<ul>
+<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
+<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
+<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
+<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.</li>
+</ul>
+<div id="exm-missing-data" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
+<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.</p>
+</blockquote>
+<p>A reader of the ❌ version may assume that every day counted.</p>
+</div>
+<h3 data-number="4.5" id="discussion"><span class="header-section-number">4.5</span> Discussion</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -449,7 +526,7 @@
 </ul></li>
 <li>implications for practice, policy, or research.</li>
 </ol>
-<h3 data-number="4.5" id="conclusions"><span class="header-section-number">4.5</span> Conclusions</h3>
+<h3 data-number="4.6" id="conclusions"><span class="header-section-number">4.6</span> Conclusions</h3>
 </section>
 <section class="slide level2">
 
@@ -1105,17 +1182,50 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-buljan2020framing" class="csl-entry" role="listitem">
+Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. <span>“Framing the Numerical Findings of <span>Cochrane</span> Plain Language Summaries: Two Randomized Controlled Trials.”</span> <em>BMC Medical Research Methodology</em> 20: 101. <a href="https://doi.org/10.1186/s12874-020-00990-4">https://doi.org/10.1186/s12874-020-00990-4</a>.
+</div>
 <div id="ref-carlin2025uses" class="csl-entry" role="listitem">
 Carlin, John B., and Margarita Moreno-Betancur. 2025. <span>“On the Uses and Abuses of Regression Models: A Call for Reform of Statistical Practice and Teaching.”</span> <em>Statistics in Medicine</em> 44 (13-14): e10244. <a href="https://doi.org/10.1002/sim.10244">https://doi.org/10.1002/sim.10244</a>.
+</div>
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
+<div id="ref-gainey2024plain" class="csl-entry" role="listitem">
+Gainey, Karen, Jenna Smith, Kirsten McCaffery, Sharon Clifford, and Danielle Muscat. 2024. <span>“Are Plain Language Summaries Published in Health Journals Written According to Instructions and Health Literacy Principles? <span>A</span> Systematic Environmental Scan.”</span> <em>BMJ Open</em> 14 (11): e086464. <a href="https://doi.org/10.1136/bmjopen-2024-086464">https://doi.org/10.1136/bmjopen-2024-086464</a>.
+</div>
+<div id="ref-rezvan2015rise" class="csl-entry" role="listitem">
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. <span>“The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.”</span> <em>BMC Medical Research Methodology</em> 15: 30. <a href="https://doi.org/10.1186/s12874-015-0022-1">https://doi.org/10.1186/s12874-015-0022-1</a>.
 </div>
 <div id="ref-jones2025regression" class="csl-entry" role="listitem">
 Jones, Lee, Adrian Barnett, and Dimitrios Vagenas. 2025. <span>“Linear Regression Reporting Practices for Health Researchers, a Cross-Sectional Meta-Research Study.”</span> <em>PLOS ONE</em> 20 (3): e0305150. <a href="https://doi.org/10.1371/journal.pone.0305150">https://doi.org/10.1371/journal.pone.0305150</a>.
 </div>
+<div id="ref-lang2025jargon" class="csl-entry" role="listitem">
+Lang, Iain A., Angela King, Kate Boddy, et al. 2025. <span>“Jargon and Readability in Plain Language Summaries of Health Research: Cross-Sectional Observational Study.”</span> <em>Journal of Medical Internet Research</em> 27: e50862. <a href="https://doi.org/10.2196/50862">https://doi.org/10.2196/50862</a>.
+</div>
+<div id="ref-lee2021framework" class="csl-entry" role="listitem">
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. <span>“Framework for the Treatment and Reporting of Missing Data in Observational Studies: The <span class="nocase">Treatment And Reporting of Missing data in Observational Studies</span> Framework.”</span> <em>Journal of Clinical Epidemiology</em> 134: 79–88. <a href="https://doi.org/10.1016/j.jclinepi.2021.01.008">https://doi.org/10.1016/j.jclinepi.2021.01.008</a>.
+</div>
 <div id="ref-simera2010catalogue" class="csl-entry" role="listitem">
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. <span>“A Catalogue of Reporting Guidelines for Health Research.”</span> <em>European Journal of Clinical Investigation</em> 40 (1): 35–53. <a href="https://doi.org/10.1111/j.1365-2362.2009.02234.x">https://doi.org/10.1111/j.1365-2362.2009.02234.x</a>.
 </div>
+<div id="ref-sterne2009multiple" class="csl-entry" role="listitem">
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ</em> 338: b2393. <a href="https://doi.org/10.1136/bmj.b2393">https://doi.org/10.1136/bmj.b2393</a>.
+</div>
+<div id="ref-stoll2022plain" class="csl-entry" role="listitem">
+Stoll, Marlene, Martin Kerwer, Klaus Lieb, and Anita Chasiotis. 2022. <span>“Plain Language Summaries: A Systematic Review of Theory, Guidelines and Empirical Research.”</span> <em>PLOS ONE</em> 17 (6): e0268789. <a href="https://doi.org/10.1371/journal.pone.0268789">https://doi.org/10.1371/journal.pone.0268789</a>.
+</div>
 <div id="ref-westreich2013table2" class="csl-entry" role="listitem">
 Westreich, Daniel, and Sander Greenland. 2013. <span>“The <span>Table</span> 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients.”</span> <em>American Journal of Epidemiology</em> 177 (4): 292–98. <a href="https://doi.org/10.1093/aje/kws412">https://doi.org/10.1093/aje/kws412</a>.
+</div>
+<div id="ref-wikipedia_plain-language" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026. <em>Plain Language — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Plain-language">https://en.wikipedia.org/wiki/Plain-language</a>.
+</div>
+<div id="ref-wiktionary_lay" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026a. <em>Lay — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/lay">https://en.wiktionary.org/wiki/lay</a>.
+</div>
+<div id="ref-wiktionary_summary" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026b. <em>Summary — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/summary">https://en.wiktionary.org/wiki/summary</a>.
 </div>
 </div>
 </section>
