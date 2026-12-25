@@ -1,0 +1,262 @@
+---
+title: "Supporting claims"
+format:
+  html: default
+  revealjs:
+    output-file: supporting-claims-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: supporting-claims-handout.pdf
+  docx:
+    output-file: supporting-claims.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+Support every claim in scientific writing with a citation to a relevant source,
+with data, or with an argument that the reader can check.
+This chapter says what counts as support and how to check that a claim has it.
+The [Citations and evidence](citations-evidence.qmd) chapter says how to choose, cite, and link the sources.
+
+# Why claims need support
+
+Scientific writing aims to convey truthful,
+verifiable information.
+Unsupported claims undermine this goal in several ways:
+
+- **Credibility**: Readers cannot assess the reliability of assertions without knowing their basis
+- **Verification**: Claims without support cannot be independently verified or challenged
+- **Reproducibility**: Other researchers need sources to understand the foundation of your work
+- **Intellectual honesty**: Proper attribution gives credit where it is due and distinguishes your original contributions from existing knowledge
+- **Learning pathway**: Citations provide readers a roadmap to learn more about a topic
+
+When you make a claim,
+you are asking readers to accept it as true.
+They deserve to know why they should trust that claim.
+
+{{< include citations-evidence/claim-only-what-the-argument-needs.qmd >}}
+
+# What constitutes adequate support
+
+Different types of claims require different types of support:
+
+## Empirical claims
+
+Claims about observable phenomena or data should be supported by:
+
+- Direct presentation of the data (tables, figures, statistical analyses)
+- Citations to published studies that collected the relevant data
+- Description of experimental methods that generated the evidence
+- Links to publicly accessible datasets
+
+## Theoretical claims
+
+Claims about concepts, models, or interpretations should be supported by:
+
+- Citations to papers that developed or validated the theory
+- Logical arguments with clearly stated premises
+- Mathematical derivations or proofs
+- References to review articles that synthesize relevant theoretical work
+
+## Methodological claims
+
+Claims about appropriate methods or best practices should be supported by:
+
+- Citations to methodological papers or textbooks
+- Empirical evidence of method performance
+- Expert consensus statements
+- Validation studies
+
+## Common knowledge
+
+Not every statement requires citation.
+Well-established facts that are common knowledge within your field
+(for example, "DNA is a double helix" in molecular biology)
+can be stated without citation.
+However,
+when in doubt,
+provide a citation—over-citing is preferable to under-citing.
+
+## Back each claim with an example or a linked result {#back-claims-with-examples}
+
+{{< include citations-evidence/back-claims-with-examples.qmd >}}
+
+## Check each argument for a fallacy {#check-for-fallacies}
+
+{{< include citations-evidence/check-for-fallacies.qmd >}}
+
+## Check each summary against the text it summarizes {#check-summaries}
+
+{{< include citations-evidence/check-summaries.qmd >}}
+
+# Explain every arbitrary analysis choice {#explain-analysis-choices}
+
+An analysis choice is arbitrary
+when the data do not force it
+and another defensible value exists.
+Common arbitrary choices include:
+
+- bin edges and widths;
+- smoothing bandwidths and spans;
+- thresholds and cutoffs;
+- random seeds;
+- splits into training and test data;
+- subsets, exclusions, and transformations;
+- grids of tuning-parameter values.
+
+Each one is a claim that this value suits the analysis,
+so it needs support like any other claim.
+Every time you make an arbitrary analysis choice,
+explain the decision in the prose next to it (Ezra, 2026-11-03).
+The explanation states:
+
+- what you chose;
+- what the alternatives were;
+- why you chose this one,
+  with numbers from the data where they bear on it.
+
+If you cannot give a reason for a choice,
+remove the choice.
+
+::: {#exm-explain-analysis-choices}
+
+# Removing an unexplained binning choice
+
+The [logistic regression figure](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#fig-logistic-regression)
+in the DATA 571 notes plots the proportion of men with coronary heart disease against age at enrollment,
+in the Western Collaborative Group Study data.
+An earlier version grouped the ages into bins,
+and its caption listed the bins without saying why they were there:
+
+> ❌ ... with the proportion of men who had coronary heart disease in each age group ...
+> The groups are ages 39 to 41, 42 to 44, 45 to 47, 48 to 50, 51 to 53 and 54 to 59. <!-- check-serial-comma: allow: verbatim quote of the old lds caption -->
+
+The data did not force the bins.
+Each age from 39 to 59 has between 17 and 144 men in each behavior pattern,
+enough to estimate a proportion at each age,
+and neither the caption nor the commit that added the bins
+said why the groups were three years wide,
+or why the last one was six.
+So the bins were removed,
+and the figure now plots one proportion per age:
+
+> ✅ ... with the proportion of men who had coronary heart disease at each age ...
+
+Had the bins stayed,
+the prose would have needed to give their edges,
+the widths considered,
+and a reason drawn from the data,
+such as the number of men in each bin.
+
+:::
+
+# Do not substitute flippancy for support
+
+Some phrases assert that a claim needs no support
+instead of supplying any:
+
+- "it is obvious that"
+- "clearly, it follows that"
+- "it should be familiar to you that"
+- "the familiar formula"
+- "of course"
+- "as everyone knows"
+
+The problem is the appeal, not the individual words.
+"Clearly" is fine as an adverb of manner
+("the methods section clearly describes the sampling frame"),
+and "of course" is fine when it flags an assumption
+you have already established.
+Each becomes a problem only when it stands in
+for an argument you have not made.
+
+These phrases do no work for the reader.
+A reader who already knows the result gains nothing
+from being told that it is familiar,
+and a reader who does not
+is told that the gap is their own fault,
+without being given any way to close it.
+They also cost the writer something.
+Working a step out is how you find out whether it holds;
+calling it obvious settles the question by assertion,
+and leaves any error in the step where it is.
+So if you cannot supply a derivation or a citation for a step,
+treat that as a reason to work the step out,
+not as a reason to call it obvious.
+
+Replace such phrases with one of the following:
+
+- **A direct derivation.**
+  Show the intermediate steps,
+  or state which identity or algebraic manipulation takes you from one line to the next.
+- **A specific citation.**
+  Name the source that establishes the result,
+  and give a chapter, section, page, or equation number
+  whenever the source is long enough
+  that a bare citation would leave the reader searching.
+- **A cross-reference.**
+  When you established the result earlier in the same document,
+  point to it by number
+  (see [Defining terms clearly](defining-terms.qmd)
+  for the Quarto cross-reference syntax).
+
+Deleting the phrase and keeping the claim
+is also usually an improvement:
+"the log-likelihood function is a sum of three terms" <!-- check-term-links: allow: "terms" here are summands, not the defined term -->
+makes the same claim about the log-likelihood function as
+"the log-likelihood function is obviously a sum of three terms",
+and it invites the reader to check the claim
+rather than to defer to it.
+
+:::{#exm-flippant-derivation}
+
+# Replacing an appeal to familiarity
+
+> ❌ Substituting the normal density function into the likelihood function
+> gives the familiar three-term formula.
+>
+> ✅ For an independent sample $x_1, \ldots, x_n$
+> from a normal distribution with mean $\mu$ and variance $\sigma^2$, <!-- check-term-links: allow -->
+> substituting the normal density function into the likelihood function
+> and taking logarithms gives
+> $$
+> \ell(\mu, \sigma^2) =
+> -\frac{n}{2}\log(2\pi)
+> - \frac{n}{2}\log\left(\sigma^2\right)
+> - \frac{1}{2\sigma^2}\sum_{i=1}^{n}\left(x_i - \mu\right)^2.
+> $$
+> The three terms are, <!-- check-term-links: allow -->
+> in order:
+>
+> - a constant that does not involve the parameters;
+> - a term that depends on $\sigma^2$ but not on $\mu$;
+> - the sum of squared deviations of the data from $\mu$,
+>   divided by $-2\sigma^2$.
+
+The second version gives the reader the formula and where it came from,
+so they can check the algebra themselves.
+The first version asks them to take the writer's word for it,
+and offers no help to anyone who has not seen the result before.
+
+:::
+
+## "Trivial" and "trivially"
+
+"Trivial" and "trivially" usually work the same way:
+they announce that a step is too small to write down,
+which relieves the writer of writing it down.
+Treat them as a prompt to check the step,
+and to write it out if it takes only a line.
+
+The word has one defensible use,
+which is describing how a general expression reduces to a simpler one
+in a special case.
+For example,
+a weighted average reduces to an ordinary average
+when all of the weights are equal.
+Even in that use,
+"minimal case" or "degenerate case"
+names the situation more precisely,
+and avoids the dismissive tone that "trivial" carries.
+
+<!-- check-page-figures: allow: the examples show wording and arguments, which a figure cannot show -->

@@ -235,7 +235,7 @@ Some single words cause a different problem.
 Words such as "obviously", "clearly" and "trivially"
 can assert that a claim needs no support
 instead of supplying any.
-[Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support)
+[Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support)
 says when those words are a problem
 and what to write instead.
 
@@ -607,7 +607,7 @@ and says to try eliminating "easy" and "easily"
 [@google2025style, entries "just" and "easy, easily"].
 "Easy" also judges the reader:
 a reader who finds the step hard is told the difficulty is their own.
-[Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support)
+[Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support)
 covers the same problem for "obvious" and "clearly".
 
 Keep the word when it carries meaning.

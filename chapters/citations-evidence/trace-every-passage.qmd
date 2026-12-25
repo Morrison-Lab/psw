@@ -3,7 +3,7 @@
 For every passage in your draft,
 be able to say where it came from:
 your own reasoning, your own data, a source that you can name,
-or [common knowledge](#common-knowledge) in your field.
+or [common knowledge](supporting-claims.qmd#common-knowledge) in your field.
 A passage that you can neither derive nor trace is a warning sign.
 The passage may be another author's sentence
 that you copied into old notes without a citation.

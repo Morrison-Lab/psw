@@ -89,6 +89,7 @@ website:
           - chapters/notation.qmd
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
+          - chapters/supporting-claims.qmd
           - chapters/citations-evidence.qmd
       - section: "Words and sentences"
         contents:

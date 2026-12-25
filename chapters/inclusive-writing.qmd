@@ -417,7 +417,7 @@ greatly improved what students recalled of it [@britton1991].
 The first version implies a reason and never states it.
 A reader who does not already know the reason learns nothing.
 Words like "obviously" and "clearly" hide a step in the same way;
-[Do not substitute flippancy for support](citations-evidence.qmd#do-not-substitute-flippancy-for-support)
+[Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support)
 explains what to write instead.
 
 # Say what numbers and symbols mean

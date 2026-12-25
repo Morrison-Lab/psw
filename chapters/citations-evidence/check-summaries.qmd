@@ -55,7 +55,7 @@ reread every summary of it.
 A summary does not change when its source does.
 
 The same comparison applies when you summarize someone else's work:
-[claim no more than the cited source shows](#what-makes-a-citation-relevant).
+[claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant).
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-check-summaries}

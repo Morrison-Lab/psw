@@ -82,8 +82,10 @@ The chapters serve the maxims as follows:
     and the sections of [Word choice](word-choice.qmd)
     on naming the object a sentence refers to and following an abstract statement with an example.
 - **Quality:**
+  [Supporting claims](supporting-claims.qmd), <!-- check-title-references: allow -->
+  which asks for support for each claim,
   [Citations and evidence](citations-evidence.qmd),
-  which asks for support for each claim and for checking each source,
+  which asks for checking each source,
   and [Avoiding clichés](avoid-cliches.qmd).
 - **Relation:**
   the sections of [Conciseness](conciseness.qmd)
@@ -117,6 +119,7 @@ and the other chapters in four groups:
   - [Mathematical notation](notation.qmd)
   - [Writing derivations](derivations.qmd) <!-- check-title-references: allow -->
   - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
+  - [Supporting claims](supporting-claims.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
 - Words and sentences:
   - [Word choice](word-choice.qmd)
