@@ -18,25 +18,25 @@ as the [One operation per step](#one-operation-per-step) section asks.
 
 ### Splitting a chain into rows
 
-Consider a linear regression of $\noutvars$ outcomes,
-with outcome matrix $\moutvar$, coefficient matrix $\mcoef$,
-and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$
-of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank),
-so the [least squares solution is unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
+<!-- no-figure: the example lays out a derivation, which has nothing to plot -->
+Consider a [linear regression](@sds:def-linear-regression) of $\noutvars$ outcomes,
+with a [matrix](@lads:def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients,
+and a [design matrix](@sds:def-design-matrix) $\design$ of [full column rank](@lads:def-full-column-rank),
+so that the [least squares solution](@lads:thm-qr-least-squares) for each outcome is unique:
 
 > ❌
 > $$
-> \est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sum_{k=1}^{\noutvars} \normsq{\moutvar_{*,k} - \design \mcoef_{*,k}}
-> $$
+> \est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
+> $$ {#eq-chain-on-one-row}
 >
 > ✅
 > $$
 > \begin{aligned}
 > \est{\mcoef}
 > &= \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} \\
-> &= \amin_{\mcoef} \sum_{k=1}^{\noutvars} \normsq{\moutvar_{*,k} - \design \mcoef_{*,k}}
+> &= \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
 > \end{aligned}
-> $$
+> $$ {#eq-chain-on-two-rows}
 
 The ❌ version makes the reader find the second equals sign
 in a long line before they can compare the two expressions.

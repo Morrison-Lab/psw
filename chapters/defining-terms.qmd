@@ -474,10 +474,11 @@ Follow these principles when introducing new terms:
   For example, define the chi-square distribution with $\df$ degrees of freedom
   by its probability density function
 
-  $$f(x) := \frac{x^{\df/2 - 1} e^{-x/2}}{2^{\df/2}\,\Gamma(\df/2)}, \quad x \in (0, \infty),$$
+  <!-- check-literal-math-letters: allow: a generic density function and its argument -->
+  $$f(x) := \frac{x^{\df/2 - 1} \e{-x/2}}{2^{\df/2}\,\gammafn\paren{\df/2}}, \quad x \in (0, \infty),$$ {#eq-chi-square-density-example}
 
   and state as a theorem that, for a positive integer $\df$,
-  the sum of the squares of $\df$ independent standard normal random variables
+  the sum of the squares of $\df$ independent standard Gaussian random variables
   has this distribution.
   <!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
   The density function is defined for every real $\df > 0$.
@@ -996,11 +997,13 @@ Examples serve several crucial purposes:
   not by definition.
 
   **Incorrect:**
-  "The gamma distribution has the kernel $x^{\shape-1} e^{-x}$,
+  <!-- check-literal-math-letters: allow: x is the generic argument of a density function -->
+  "The gamma distribution has the kernel $x^{\shape-1} \e{-x}$,
   so maximizing it finds the mode."
 
   **Correct:**
-  "The gamma density function has the kernel $x^{\shape-1} e^{-x}$, <!-- check-term-links: allow -->
+  <!-- check-literal-math-letters: allow: x is the generic argument of a density function -->
+  "The gamma density function has the kernel $x^{\shape-1} \e{-x}$,
   so maximizing the kernel finds the mode of the density function."
   A kernel is defined for a density function, not for a distribution.
 

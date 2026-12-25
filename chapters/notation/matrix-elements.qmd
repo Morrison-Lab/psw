@@ -1,6 +1,6 @@
 Write an element of a matrix in bold,
 with the matrix's own letter and its subscripts:
-$\mnnwt_{ij}$, not $\nnwt_{ij}$.
+$\mnnwt_{\rowidx\colidx}$, not $\nnwt_{\rowidx\colidx}$.
 The bold letter then marks every symbol that stands for a matrix or a part of one,
 so the reader never has to look up whether a letter names a matrix or a number.
 
@@ -12,7 +12,7 @@ Keep the bold form in every file you edit:
 notes, assignments, solutions, slides, and note sheets.
 
 In a group that uses shared macros (see [Using shared macros](#using-shared-macros)),
-write the element with the matrix's macro: `\mnnwt_{ij}`.
+write the element with the matrix's macro: `\mnnwt_{\rowidx\colidx}`.
 Write a row or a column of a matrix, or a slice of it, the same way,
 as in `\matr{U}_{1:L,\,:}`.
 
@@ -20,11 +20,13 @@ as in `\matr{U}_{1:L,\,:}`.
 
 ### Writing a matrix element
 
-> ❌ The hidden-layer weight $\nnwt_{ij}$ connects input $i$ to hidden unit $j$.
->
-> ✅ The hidden-layer weight $\mnnwt_{ij}$ connects input $i$ to hidden unit $j$.
+<!-- no-figure: the example compares two ways to print one symbol -->
 
-The ✅ version uses the same bold letter as the weight matrix $\mnnwt$,
+> ❌ The hidden-layer weight $\nnwt_{\rowidx\colidx}$ connects input $\rowidx$ to hidden unit $\colidx$.
+>
+> ✅ The hidden-layer weight $\mnnwt_{\rowidx\colidx}$ connects input $\rowidx$ to hidden unit $\colidx$.
+
+The ✅ version uses the same bold letter as the weight [matrix](@lads:def-matrix) $\mnnwt$,
 so the element is visibly a part of that matrix.
 
 :::
