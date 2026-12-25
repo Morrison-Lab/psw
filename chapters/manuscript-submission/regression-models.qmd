@@ -30,7 +30,7 @@ found that 58% reported a measure of uncertainty, such as an interval or a stand
 Do not interpret the coefficients of the other variables as findings.
 You chose those variables for the comparison of interest,
 not for comparisons of their own.
-@westreich2013table2 call this mistake the "Table 2 [fallacy](citations-evidence.qmd#def-fallacy)",
+@westreich2013table2 call this mistake the "Table 2 [fallacy](supporting-claims.qmd#def-fallacy)",
 after the table
 where such coefficients usually appear.
 Two causes are common:
