@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:33:02 (PST)
+Last modified: 2026-12-24 21:50:44 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 
@@ -103,7 +103,7 @@ Then give the plan to a colleague. If the colleague could make a choice that you
 > >   - age in years, as a straight line;
 > >   - weight in pounds at the last menstrual period, as a straight line;
 > >   - race, in the three recorded categories.
-> > - **Check:** We will plot the [residual](https://morrison-lab.github.io/sds/#def-residual)s against age and against weight. If either plot shows a curve, we will report it, and add a squared term in a secondary analysis.
+> > - **Check:** We will plot the [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual)s against age and against weight. If either plot shows a curve, we will report it, and add a squared term in a secondary analysis.
 > > - **Main finding:** the smoking difference from the first model, with its usual 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). Every other analysis is secondary.
 >
 > Two people who follow the ❌ plan could choose different covariates, code them differently, and report different answers. Two people who follow the ✅ plan would report the same interval.
