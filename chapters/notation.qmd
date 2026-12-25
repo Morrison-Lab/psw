@@ -134,6 +134,10 @@ that make quantitative writing easier to read.
 
 # Introducing notation and stating assumptions
 
+## Developing the notation for one analysis
+
+{{< include notation/notation-for-an-analysis.qmd >}}
+
 ## Writing out notational shorthands
 
 {{< include notation/notational-shorthands.qmd >}}

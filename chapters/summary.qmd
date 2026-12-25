@@ -126,6 +126,10 @@ Follow its link for the reasons and the exceptions.
 - [Give each covariate a letter that suggests what it measures](notation.qmd#naming-covariates-and-their-coefficients),
   and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters,
   as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
+- [Develop the notation for an analysis from its data and its question](notation.qmd#developing-the-notation-for-one-analysis):
+  index each level of the data,
+  write the question in symbols before you choose a model,
+  and list every symbol in a table with its units and its column.
 - [Write out notational shorthands](notation.qmd#writing-out-notational-shorthands),
   such as the limits of a sum.
 
@@ -154,6 +158,10 @@ Follow its link for the reasons and the exceptions.
   Compare that translation with the original.
 - [Keep every formula](mathematical-writing.qmd#keep-the-formula-when-you-reword-the-passage) when you reword a passage:
   change a symbol that is out of date, and leave the rest of the formula as it was.
+- [Give the formula when you ask a person or an AI assistant for code](mathematical-writing.qmd#state-an-analysis-as-a-formula-when-you-ask-for-code):
+  define each symbol, with its units and the name of its column in the data,
+  state each assumption that the formula does not show,
+  and state the quantity to report in terms of the model's parameters.
 - [Lead in to each stage of a sequence with a sentence](mathematical-writing.qmd#lead-in-each-stage-with-a-sentence),
   not a fragment that reads as a label.
 - [Spell out a number used as an adjective](mathematical-writing.qmd#write-numbers-according-to-how-they-are-used),
@@ -299,6 +307,14 @@ Follow its link for the reasons and the exceptions.
   how outliers were treated,
   whether each test was one-sided or two-sided,
   and, when you can state it, the smallest effect that would matter in practice.
+- [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  in words that every listener can follow.
+  Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
+  Before each equation, explain the data.
+  Then say what the equation is for, what its symbols mean, and how it relates them.
+  On the slide, write words instead of symbols where you can.
+- [Finish a talk on time, and post its slides](slides-posters-figures.qmd#sec-slide-deck-guidelines) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  at one short address that the last slide shows.
 - [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
   and whether the numbers come from code.
 - [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)
@@ -359,6 +375,8 @@ Follow its link for the reasons and the exceptions.
 - [Say what numbers and symbols mean](inclusive-writing.qmd#say-what-numbers-and-symbols-mean).
 - [Use examples that every reader knows](inclusive-writing.qmd#use-examples-that-every-reader-knows).
 - [Keep a predictable structure](inclusive-writing.qmd#keep-a-predictable-structure).
+- [Aim for at most 150 words in a paragraph](inclusive-writing.qmd#keep-paragraphs-short),
+  and split a paragraph of more than 250 words.
 - [Present ideas in more than one form](inclusive-writing.qmd#present-ideas-in-more-than-one-form).
 - [Test your writing with a reader](inclusive-writing.qmd#test-your-writing-with-a-reader).
 
@@ -544,4 +562,10 @@ Follow its link for the reasons and the exceptions.
 
 - [Write the question down first](writing-to-think.qmd#write-the-question-down-first).
 - [Send a written question that gives the reader the context to answer it](writing-to-think.qmd#send-a-written-question).
+- [Write notes while you read a source](writing-to-think.qmd#write-while-you-read):
+  decide what role each passage plays before you mark it,
+  then close the source and write what it says from memory.
+  When you copy a passage into your notes,
+  put quotation marks around it,
+  and record the citation and the page number.
 - [Draft the plan before you run the analysis](writing-to-think.qmd#keep-writing-as-the-work-grows).

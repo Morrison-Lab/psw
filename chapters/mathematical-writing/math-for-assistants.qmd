@@ -1,0 +1,76 @@
+<!-- check-sources-record: allow: this file is a section of the mathematical-writing page, not a page of its own -->
+
+When you ask a person or an AI assistant to implement an analysis,
+give the formula as well as the sentence.
+A phrase such as "adjusting for sex" fits several models,
+and each model leads to different code.
+Whoever writes the code picks one of them,
+and may not tell you that there was a choice.
+A formula with every symbol defined makes that choice yours.
+It also gives you a statement to check the code against.
+
+A request for an analysis gives:
+
+- the outcome and each [covariate](@sds:def-covariate),
+  with its symbol, its units, and the name of its column in the data;
+- the model as a displayed formula;
+- each assumption that the formula does not show,
+  such as which [observation](@sds:def-observation)s are independent;
+- the quantity to report,
+  as an [expression](@mcs:def-expression) in the model's [parameter](@lds:def-parameter)s.
+
+::: {#exm-math-for-assistants}
+
+#### Specifying the model in a request for code
+
+<!-- no-figure: the example compares two requests, and there is no quantity to plot -->
+
+::: {.notation}
+
+Example 2.2.2 of @dobson4e gives the birthweight, the estimated gestational age, and the sex of infants born in one hospital.
+Suppose that you have stored the data with one row per infant,
+in columns named `weight`, `age`, and `male`.
+
+> ❌ Regress birthweight on gestational age, adjusting for sex, and report the effect of age.
+>
+> ✅ Let $\Outvar$ be the birthweight in grams (column `weight`),
+> let $A$ be the estimated gestational age in weeks (column `age`),
+> and let $M$ be 1 for a male infant and 0 for a female infant (column `male`).
+> Fit this [linear regression model](@sds:def-linear-regression) by [least squares](@lads:def-least-squares):
+>
+> $$
+> \condE{\Outvar}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a + \coef{MA} \, m a.
+> $$ {#eq-math-for-assistants}
+>
+> Here $m$ and $a$ are values of $M$ and $A$,
+> and $\intcoef$, $\coef{M}$, $\coef{A}$, and $\coef{MA}$ are the [parameter](@lds:def-parameter)s to estimate.
+> Treat the infants as independent.
+>
+> Report the estimated [slope](@mds:def-slope) in gestational age for each sex, in grams per week:
+> $\hcoef{A}$ for female infants and $\hcoef{A} + \hcoef{MA}$ for male infants.
+
+The ❌ request does not say whether the slope in age may differ between the sexes.
+A model without the product $m a$ has one slope,
+and the model in @eq-math-for-assistants has two,
+so "the effect of age" does not say how many numbers to report.
+The ✅ request answers both questions.
+
+:::
+
+:::
+
+Type the LaTeX directly into the request.
+GitHub [renders LaTeX math](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)
+in issues, discussions, pull requests, wikis, and Markdown files,
+so a collaborator reads the formula in the same issue that an assistant works from.
+GitHub does not load the [shared macros](notation.qmd#using-shared-macros) of your notes.
+Write standard LaTeX there:
+
+```markdown
+$$E[Y \mid M = m, A = a] = \beta_0 + \beta_M m + \beta_A a + \beta_{MA} m a$$
+```
+
+When the code comes back,
+match each part of the formula to the line that computes it.
+If a part has no line, or a line has no part,
+find out why before you use the output.

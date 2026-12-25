@@ -312,6 +312,10 @@ The ✅ revision changes one letter and keeps the relationship.
 When you review a revision, look at each formula on the removed lines,
 and find it again on the added lines or at the place the passage now links to.
 
+### State an analysis as a formula when you ask for code
+
+{{< include mathematical-writing/math-for-assistants.qmd >}}
+
 # Introduce a theorem with a sentence
 
 The line before a theorem, lemma or algorithm should be a complete sentence,

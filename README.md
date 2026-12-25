@@ -10,7 +10,7 @@ the links are on each chapter's page.
 ## Building the site
 
 The site is a [Quarto](https://quarto.org/) website,
-built from the [`qwt`](https://github.com/d-morrison/qwt) template.
+built from the [`qwt`](https://github.com/Morrison-Lab/qwt) template.
 The shared math macros come from the `latex-macros` submodule
 ([Morrison-Lab/macros](https://github.com/Morrison-Lab/macros)),
 so clone with submodules:
