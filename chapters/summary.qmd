@@ -319,6 +319,9 @@ Follow its link for the reasons and the exceptions.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](manuscript-submission.qmd#bayesian-analysis) of a Bayesian analysis,
   and share the code and the data.
   Call its interval a credible interval.
+- [Give the number](manuscript-submission.qmd#probability-words) beside a word such as "likely",
+  and say what the number counts.
+  If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
 - [Choose a writing tool](writing-tools.qmd#start-from-what-the-document-needs) by the journal, the coauthors,
   and whether the numbers come from code.
 - [Restart a notebook and run all its cells](writing-tools.qmd#let-code-write-the-numbers)

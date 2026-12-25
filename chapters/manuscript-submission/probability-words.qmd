@@ -1,0 +1,40 @@
+Readers turn the same word into very different numbers.
+In a survey of 881 Dutch speakers,
+the readings of the Dutch word for "probable" ran from 40% to 95%,
+and statisticians varied about as much as everyone else [@willems2020variability].
+
+- State the number, and keep the word only beside the number.
+  A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC).
+  Readers took them to mean probabilities closer to 50% than the authors intended,
+  and printing a range of numbers beside each word narrowed the gap <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  [@budescu2014interpretation].
+- Say what the number counts.
+  A forecast of "a 30% chance of rain tomorrow" means rain on 30% of the days with such a forecast.
+  People in four European cities preferred to read it as rain for 30% of the time [@gigerenzer2005rain].
+- If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  Across a set of experiments, a range lowered readers' trust in a number less <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  than words such as "it could be somewhat higher or lower" did [@vanderbles2020effects].
+- If a report needs the same words many times,
+  define each word once by its range, and keep to those ranges. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  In the IPCC's scale, "likely" means a probability of at least 66% [@mastrandrea2010guidance].
+- Do not write that a hypothesis is "unlikely" because its [p-value](@sds:def-p-value) is small.
+  A p-value [is not the probability that the hypothesis is true](@sds:rem-p-value-not-posterior).
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-probability-words}
+
+# Replacing "unlikely" with a count
+
+<!-- no-figure: the example compares the wording of two sentences about one count -->
+
+The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R
+count who survived when the ship sank.
+
+> ❌ Third-class passengers were unlikely to survive.
+>
+> ✅ Of the 706 third-class passengers, 178 (25%) survived.
+
+In the Dutch survey, the average reading of the word for "unlikely" was 16%,
+so a reader of the ❌ version may guess too low.
+
+:::

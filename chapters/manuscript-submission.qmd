@@ -369,6 +369,10 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 {{< include manuscript-submission/bayesian-analysis.qmd >}}
 
+## Give the number beside a word such as "likely" {#probability-words}
+
+{{< include manuscript-submission/probability-words.qmd >}}
+
 # Supplement
 
 - Prepare the supplement as a separate document,
