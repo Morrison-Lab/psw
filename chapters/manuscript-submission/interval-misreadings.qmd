@@ -24,7 +24,7 @@ Four of them, with their numbers, are:
 
 # Comparing two groups whose intervals overlap
 
-<!-- no-figure: psw's chapters draw no figures yet, and its build installs no plotting package; the example gives all three intervals in the text -->
+<!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
 <!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
 <!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
 

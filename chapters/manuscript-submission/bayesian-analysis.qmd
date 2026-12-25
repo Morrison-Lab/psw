@@ -13,7 +13,8 @@ The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayes
 - **Computation.**
   Name the software and its version.
   For [Markov chain Monte Carlo](@sds:def-mcmc),
-  give the evidence that the chains converged, meaning that they agree on where the parameter lies,
+  give the evidence that the chains converged,
+  meaning that they agree on where the parameter lies,
   and the effective sample size for each parameter,
   which is the number of independent draws that would be as precise.
 - **Posterior.**
@@ -27,7 +28,10 @@ The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayes
 - **Decisions.**
   If you decide whether an effect is present,
   give the rule, its threshold, and the reason for the threshold.
-  If you compare models, give the Bayes factor or the posterior probability of each model.
+  If you compare models,
+  give the posterior probability of each model
+  or the Bayes factor,
+  which says how many times as probable the data are under one model as under the other.
 - **Sensitivity.**
   Show how the estimates, and any decisions, change under other reasonable priors.
 - **Code and data.**
