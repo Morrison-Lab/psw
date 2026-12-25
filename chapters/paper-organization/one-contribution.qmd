@@ -12,8 +12,8 @@ Then read the sentences in order:
 - **A sentence that does not support the contribution**:
   cut its paragraph,
   or move it to the supplement.
-  Keep the description of the sample and the result of every analysis that you planned,
-  even when a result does not support the contribution.
+  Keep the description of the sample and every analysis that you planned,
+  even one that does not support the contribution.
 - **A sentence that does not follow from the one before it**:
   reorder the paragraphs,
   or add the missing step.
