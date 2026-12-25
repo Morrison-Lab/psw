@@ -44,9 +44,10 @@ from R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datas
 
 The ❌ version names the topic,
 so a visitor must read the poster to learn what it found.
-The ✅ version is one plain sentence,
-so the poster gives the intervals beside it,
-and says there that 37 of the 153 days have no ozone reading.
+The ✅ version states the finding in one plain sentence.
+Beside that sentence,
+the poster also gives the uncertainty of each average,
+and says that 37 of the 153 days have no ozone reading.
 
 :::
 
