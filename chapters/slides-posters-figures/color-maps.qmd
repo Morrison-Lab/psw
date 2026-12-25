@@ -1,3 +1,8 @@
+A figure that shows data by color needs a rule that turns each value into a color.
+The wrong rule can hide a pattern
+or suggest one that the data do not have.
+So choose the rule by the kind of data [@rougier2014, rule 6].
+
 ::: {#def-color-map}
 
 # Color map
@@ -6,7 +11,7 @@ A **color map** is a [function](@mcs:def-function)
 that takes a data value and returns a color.
 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
-<!-- check-example-placement: allow: the list after these definitions names a ggplot2 example of each kind, and the volcano example compares two maps -->
+<!-- check-example-placement: allow: the three definitions below each name one kind of color map and are followed by a figure of it -->
 
 :::
 
@@ -19,101 +24,50 @@ whose lightness changes steadily in one direction,
 so a higher value is always lighter, or always darker.
 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
-<!-- check-example-placement: allow: the list after these definitions names a ggplot2 example of each kind, and the volcano example compares two maps -->
 
 :::
 
-::: {#def-diverging-map}
+::: {#exm-sequential-map}
 
-# Diverging color map
+# One volcano in two color maps
 
-A **diverging color map** is a [color map](#def-color-map)
-whose lightness changes steadily in one direction up to a midpoint
-and in the other direction after it,
-with a different hue on each side.
-
-<!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
-<!-- check-example-placement: allow: the list after these definitions names a ggplot2 example of each kind, and the volcano example compares two maps -->
-
-:::
-
-::: {#def-qualitative-map}
-
-# Qualitative color map
-
-A **qualitative color map** is a [color map](#def-color-map)
-that gives each category its own hue
-and suggests no order among the categories.
-
-<!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
-<!-- check-example-placement: allow: the list after these definitions names a ggplot2 example of each kind, and the volcano example compares two maps -->
-
-:::
-
-Choose the kind of map by the kind of data [@rougier2014, rule 6]:
-
-- **Values that run from low to high:**
-  use a [sequential color map](#def-sequential-map),
-  such as `scale_fill_viridis_c()` in ggplot2.
-- **Values on both sides of a meaningful midpoint**, such as gains and losses:
-  use a [diverging color map](#def-diverging-map),
-  such as `scale_fill_gradient2(midpoint = 0)`.
-  Put its neutral color at the midpoint,
-  not halfway between the smallest and largest values.
-- **Categories with no order:**
-  use a [qualitative color map](#def-qualitative-map),
-  such as `scale_fill_brewer(palette = "Dark2")`.
-  With more than 3 or 4 categories,
-  add a shape, a line type, or a direct label,
-  because some pairs of its colors are hard to tell apart.
-
-Avoid a rainbow map for values that run from low to high.
-Its lightness rises and falls along the scale,
-so some equal steps in the data look large and others are hard to see.
-@ware2023rainbow agree that the classic rainbow maps have this fault,
-but they defend rainbow maps that are designed to avoid it,
-because many distinct hues help a reader match a color to its value in the key.
-
-::: {#exm-rainbow-map}
-
-# One hill in two color maps
-
-@fig-rainbow-map draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R,
-the height of the ground on a grid over the Maunga Whau volcano in Auckland.
-In the rainbow [color map](#def-color-map), the bright bands are partway up the hill.
-In the [sequential color map](#def-sequential-map), lighter always means higher,
+@fig-sequential-map draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R,
+which give the height of the ground on a grid over the Maunga Whau volcano in Auckland.
+In the rainbow map, the bright bands are partway up the sides.
+In the sequential map, lighter always means higher,
 so the lightest area is the highest part of the crater's rim.
 
 ```{r}
-#| label: fig-rainbow-map
-#| fig-cap: "A sequential color map shows which ground is higher, and a rainbow map does not. Both panels show the height of the Maunga Whau volcano on the same grid."
+#| label: fig-sequential-map
+#| fig-cap: "A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid."
 #| fig-subcap:
 #|   - "❌ Rainbow map."
 #|   - "✅ Sequential map."
 #| fig-alt:
-#|   - "Map of the volcano in rainbow colors. Low ground is red, the sides pass through yellow, green, and blue, and the rim is magenta. The brightest bands are partway up the hill."
-#|   - "Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim of the crater."
+#|   - "Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green."
+#|   - "Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it."
 #| layout-ncol: 2
 #| fig-width: 4
 #| fig-height: 4.2
 #| echo: false
 
 # one row per grid cell, with 10 m between neighboring cells
-row_number <- as.vector(row(volcano))
-column_number <- as.vector(col(volcano))
+row_number <- row(volcano) |> as.vector()
+column_number <- col(volcano) |> as.vector()
+cell_height <- as.vector(volcano)
 heights <- tibble::tibble(
-  along_rows = 10 * row_number,
+  across_rows = 10 * row_number,
   across_columns = 10 * column_number,
-  height = as.vector(volcano)
+  height = cell_height
 )
 
 volcano_map <- ggplot2::ggplot(heights) +
-  ggplot2::aes(x = across_columns, y = along_rows, fill = height) +
+  ggplot2::aes(x = across_columns, y = across_rows, fill = height) +
   ggplot2::geom_raster() +
   ggplot2::coord_equal(expand = FALSE) +
   ggplot2::labs(
     x = "Distance across the grid's columns (m)",
-    y = "Distance along the grid's rows (m)",
+    y = "Distance across the grid's rows (m)",
     fill = "Height (m)"
   ) +
   ggplot2::theme_minimal(base_size = 12) +
@@ -126,3 +80,130 @@ volcano_map + ggplot2::scale_fill_viridis_c()
 ```
 
 :::
+
+Use a [sequential color map](#def-sequential-map) for values that run from low to high.
+In ggplot2, `scale_fill_viridis_c()` is one.
+
+Avoid the classic rainbow map for such values.
+Its lightness rises and falls along the scale,
+so some equal steps in the data look large and others are hard to see.
+@ware2023rainbow agree that the classic rainbow maps have this fault.
+They argue that a well-designed rainbow map is still useful for reading a value from the key.
+
+::: {#def-diverging-map}
+
+# Diverging color map
+
+A **diverging color map** is a [color map](#def-color-map)
+whose lightness changes steadily in one direction up to a midpoint
+and in the other direction after it,
+with a different hue on each side.
+
+<!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
+
+:::
+
+::: {#exm-diverging-map}
+
+# Months warmer and colder than usual
+
+@fig-diverging-map uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R,
+the average air temperature at Nottingham Castle in each month from 1920 to 1939.
+Each value is subtracted from by the 20-year mean for its month,
+so zero means a usual month, and zero has the neutral color.
+
+```{r}
+#| label: fig-diverging-map
+#| fig-cap: "A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."
+#| fig-alt: "Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell."
+#| fig-width: 7
+#| fig-height: 4
+#| echo: false
+
+# one row per month of each year
+month_number <- cycle(nottem) |> as.integer()
+year <- floor(time(nottem) + 0.01) |> as.integer()
+temperature <- as.vector(nottem)
+usual <- ave(temperature, month_number)
+month_labels <- rev(month.abb)
+month_name <- factor(month_number, levels = 12:1, labels = month_labels)
+months <- tibble::tibble(
+  year = year,
+  month = month_name,
+  difference = temperature - usual
+)
+
+ggplot2::ggplot(months) +
+  ggplot2::aes(x = year, y = month, fill = difference) +
+  ggplot2::geom_tile(color = "gray85") +
+  ggplot2::scale_fill_gradient2(
+    low = "#2166ac",
+    mid = "white",
+    high = "#b2182b",
+    midpoint = 0
+  ) +
+  ggplot2::labs(
+    x = "Year",
+    y = "Month",
+    fill = "Difference from the month's mean (degrees F)"
+  ) +
+  ggplot2::theme_minimal(base_size = 12) +
+  ggplot2::theme(legend.position = "bottom")
+```
+
+:::
+
+Use a [diverging color map](#def-diverging-map) for values on both sides of a meaningful midpoint,
+such as gains and losses.
+In ggplot2, `scale_fill_gradient2(midpoint = 0)` is one.
+Put its neutral color at the midpoint,
+not halfway between the smallest and largest values.
+
+::: {#def-qualitative-map}
+
+# Qualitative color map
+
+A **qualitative color map** is a [color map](#def-color-map)
+that gives each category its own hue
+and suggests no order among the categories.
+
+<!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
+
+:::
+
+::: {#exm-qualitative-map}
+
+# Chicks on four diets
+
+@fig-qualitative-map uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R,
+the weights of chicks on four diets from hatching to day 21.
+The diets have no order,
+so each has its own hue and its own line type.
+
+```{r}
+#| label: fig-qualitative-map
+#| fig-cap: "A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."
+#| fig-alt: "Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest."
+#| fig-width: 6
+#| fig-height: 4
+#| echo: false
+
+# mean weight for each diet on each day
+mean_weights <- aggregate(weight ~ Time + Diet, data = ChickWeight, FUN = mean)
+
+ggplot2::ggplot(mean_weights) +
+  ggplot2::aes(x = Time, y = weight, color = Diet, linetype = Diet) +
+  ggplot2::geom_line(linewidth = 0.9) +
+  ggplot2::expand_limits(y = 0) +
+  ggplot2::scale_color_brewer(palette = "Dark2") +
+  ggplot2::labs(x = "Days since hatching", y = "Mean weight (g)") +
+  ggplot2::theme_minimal(base_size = 12) +
+  ggplot2::theme(legend.position = "bottom")
+```
+
+:::
+
+Use a [qualitative color map](#def-qualitative-map) for categories with no order.
+In ggplot2, `scale_color_brewer(palette = "Dark2")` is one.
+Always add a second cue, such as a shape, a line type, or a direct label,
+because some pairs of colors are hard to tell apart.

@@ -494,7 +494,7 @@ Follow its link for the reasons and the exceptions.
   and use bars or dots, not a pie chart, to compare parts.
 - [Pick the kind of color map by the kind of data](slides-posters-figures.qmd#sec-color-maps): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   sequential for low to high, diverging around a midpoint, and qualitative for unordered categories.
-  Avoid a rainbow map for values that run from low to high.
+  Avoid the classic rainbow map for values that run from low to high.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.

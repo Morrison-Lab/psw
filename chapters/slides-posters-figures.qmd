@@ -226,7 +226,7 @@ Before you share a figure:
   however the model is parametrized and the axis is spaced.
   If a fit uses scaled or standardized values,
   place the ticks at round original values and label them with those,
-  so a horsepower axis reads 50, 100, 150 and 200, not 0 to 1.
+  so a horsepower axis reads 0, 100, 200, and 300, not 0 to 1.
   Report numbers such as an error in the response's units too.
 - Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation.
   A logarithmic axis is fine.

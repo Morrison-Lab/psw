@@ -21,8 +21,8 @@ Make those match the numbers:
   A circle with twice the radius has four times the area.
   In ggplot2, use `scale_size_area()`,
   which also gives a value of zero no area.
-- **Use bars or dots on one axis, not a pie chart**,
-  when the reader must compare the parts [@rougier2014, rule 7].
+- **Do not use a pie chart when the reader must compare the parts** [@rougier2014, rule 7].
+  Use bars or dots on one axis instead.
 
 ::: {#exm-misleading-scales}
 
@@ -57,11 +57,12 @@ and 2772 g for the 74 mothers who did.
 
 # mean birth weight in each group
 births <- MASS::birthwt
+mean_template <- numeric(1)
 weight_by_group <- split(births$bwt, births$smoke)
-weights <- tibble::tibble(
-  smoked = c("No", "Yes"),
-  mean_weight = vapply(weight_by_group, mean, numeric(1))
-)
+group_means <- vapply(weight_by_group, mean, mean_template)
+group_labels <- c("No", "Yes")
+weights <- tibble::tibble(smoked = group_labels, mean_weight = group_means)
+no_padding <- c(0, 0)
 
 bars <- ggplot2::ggplot(weights) +
   ggplot2::aes(x = smoked, y = mean_weight) +
@@ -70,15 +71,17 @@ bars <- ggplot2::ggplot(weights) +
     x = "Smoked during pregnancy",
     y = "Mean birth weight (g)"
   ) +
-  ggplot2::scale_y_continuous(expand = c(0, 0)) +
+  ggplot2::scale_y_continuous(expand = no_padding) +
   ggplot2::theme_minimal(base_size = 13)
 
 # the misleading version cuts the axis on purpose, to show the error
 # axis-zero: allow this panel is the counter-example
-bars + ggplot2::coord_cartesian(ylim = c(2700, 3100))
+cut_limits <- c(2700, 3100)
+bars + ggplot2::coord_cartesian(ylim = cut_limits)
 
 # the honest version starts at zero
-bars + ggplot2::coord_cartesian(ylim = c(0, 3100))
+full_limits <- c(0, 3100)
+bars + ggplot2::coord_cartesian(ylim = full_limits)
 ```
 
 :::
