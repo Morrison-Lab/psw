@@ -34,25 +34,37 @@ These rules cover the title and the statement of a [result](@mcs:def-result).
 
 {{< include theorems/one-short-sentence.qmd >}}
 
+{{< slidebreak >}}
+
 ## Title a result with the sentence it states
 
 {{< include theorems/title-a-result.qmd >}}
+
+{{< slidebreak >}}
 
 ## State the title's sentence again in the statement, in words and in symbols <!-- check-and-in-titles: allow: each statement needs both forms --> {#state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols}
 
 {{< include theorems/restate-the-title.qmd >}}
 
+{{< slidebreak >}}
+
 ## Name every hypothesis in words
 
 {{< include theorems/name-every-hypothesis.qmd >}}
+
+{{< slidebreak >}}
 
 ## State every hypothesis that the result needs
 
 {{< include theorems/state-every-hypothesis.qmd >}}
 
+{{< slidebreak >}}
+
 ## Use no symbol that the statement does not need
 
 {{< include theorems/no-superfluous-symbols.qmd >}}
+
+{{< slidebreak >}}
 
 ## Repeat the wording of parallel results, then point out the difference
 
@@ -66,15 +78,21 @@ These rules cover the choice of a proof and what the proof may cite.
 
 {{< include theorems/choose-the-proof.qmd >}}
 
+{{< slidebreak >}}
+
 ## Cite results, not solutions
 
 {{< include theorems/cite-results-not-solutions.qmd >}}
+
+{{< slidebreak >}}
 
 ## Cite each reusable step as its own result
 
 []{#keep-each-div-minimal-cite-never-inline}
 
 {{< include theorems/cite-each-reusable-step.qmd >}}
+
+{{< slidebreak >}}
 
 ## Frame a result as a case of a standard result, and cite it <!-- check-and-in-titles: allow: the citation is the purpose of the framing --> {#frame-a-result-as-a-case-of-a-standard-result-and-cite-it}
 
