@@ -17,7 +17,7 @@ give the reader these details with the estimate:
 - the reference group of each [categorical variable](@sds:def-categorical-var) that the table shows;
 - the number of [observations](@sds:def-observation) that the model used.
 
-A review of 95 health papers from 2019 that used [linear regression](@sds:def-linear-regression)
+A review of 95 health papers published in *PLOS ONE* in 2019 that used [linear regression](@sds:def-linear-regression)
 found that 58% reported a measure of uncertainty, such as an interval or a standard error [@jones2025regression].
 
 Do not interpret the coefficients of the other variables as if each were a main finding.
