@@ -5,29 +5,42 @@ A reader who does not notice may remember the false one.
 So compare the document's statements with each other before you share it.
 
 Contradictions reach print.
-@nuijten2016prevalence checked papers from eight psychology journals, published from 1985 to 2013.
-In about half of the papers that reported null hypothesis tests,
-at least one [p-value](@sds:def-p-value) did not match the test statistic and degrees of freedom printed beside it.
+@nuijten2016prevalence used a program to recalculate p-values from papers in eight psychology journals, published from 1985 to 2013.
+In about half of the papers where the program found tests of a [null hypothesis](@sds:def-null-hypothesis),
+at least one [p-value](@sds:def-p-value) did not match the [test statistic](@sds:def-test-statistic) and degrees of freedom printed beside it.
 
-Make three comparisons:
+Make four comparisons:
 
+- **Numbers with each other.**
+  Check that a number given in two places is the same in both,
+  that parts add up to their total,
+  and that each p-value fits the test statistic and degrees of freedom beside it.
+  If two numbers disagree, go back to the analysis to find the right one.
 - **General statements with numbers.**
   Find each sentence that says how a quantity behaves in general,
-  and check it against every number, table, and figure in the document that it covers.
+  and check it against every number, table, and figure that it covers, anywhere in the document.
   If a number does not fit the sentence, check the number against its source.
   Correct the number if it is wrong, and otherwise correct the sentence.
 - **Confident statements with limitations.**
   First list every limitation, every "may", and every claim that the document calls uncertain.
   Then read each other sentence,
   and ask whether it would still be true if the uncertain claim turned out to be false.
+  If it would not, weaken the sentence, or state the limitation in it.
   A search for the words of the limitation can miss the contradiction,
   because the confident sentence often uses different words.
 - **New passages with old ones.**
-  After you add a passage, reread the whole section that it joins.
+  After you add a passage, reread the section that it joins
+  and every other place that discusses the same subject, such as the abstract and the limitations.
   Look for a sentence that limits or denies what the new passage says.
-  A reviewer who reads only the changed lines will not see that sentence.
+  If you find one, decide from the evidence which statement is right, and correct the other.
+  A reviewer who reads only the changed lines will not see the old sentence.
 
 If two statements differ on purpose, say so where the reader meets the second one, and give the reason.
+
+Two other rules ask for a similar reading.
+[Checking a summary](citations-evidence.qmd#check-summaries) compares the summary with the text that it summarizes,
+and [keeping the narrative intact](#keep-the-narrative-intact-when-you-insert-or-remove-content) asks whether the text still flows after an edit.
+The four comparisons apply to any two statements in the document.
 
 ::: {#exm-check-for-contradictions}
 
@@ -42,13 +55,12 @@ Each animal received vitamin C at one of three doses,
 from one of two sources: orange juice or ascorbic acid.
 A report on the data contains two sentences, a page apart:
 
-> ❌ The animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
+> ❌ At every dose, the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
 >
 > At 2 mg per day, the average length was 26.1 units with each source.
 
-The first sentence states no limit,
-so the reader takes it to hold at every dose.
-The second sentence reports a dose where it fails.
+The first sentence covers every dose,
+and the second reports a dose where the two averages are nearly equal.
 The number is correct, so the general statement has to change:
 
 > ✅ At 0.5 and 1 mg per day,
