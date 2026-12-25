@@ -308,6 +308,9 @@ Follow its link for the reasons and the exceptions.
   say what the problem was in this study and which finding it affects.
   Give the likely direction and size of the error,
   and say what you did about it.
+  Put the most serious limitation first,
+  and in the abstract too if it could change the main finding.
+  Leave out a limitation that every study shares.
   Then change the Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.

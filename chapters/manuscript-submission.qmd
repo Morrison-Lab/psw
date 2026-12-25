@@ -113,6 +113,8 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 - The Conclusions follow from the results and match the design.
   Use causal language only when the identification strategy supports it,
   and name that strategy.
+- If a [limitation](#limitations) could change the main finding,
+  state it in the abstract.
 - [Check the abstract](citations-evidence.qmd#check-summaries) against the main text,
   and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations,
@@ -173,7 +175,7 @@ A standard Discussion runs through:
    without repeating the numbers;
 2. comparison with prior work, with citations;
 3. interpretation and possible mechanisms, labeled as interpretation;
-4. [limitations](#limitations), each with its likely direction
+4. [limitations](#limitations), each with its likely direction and size
    and what was done about it,
    covering whichever of these apply:
    - confounding;
