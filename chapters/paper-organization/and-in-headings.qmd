@@ -28,10 +28,11 @@ How the "and" joins its parts says how likely the pair is one unit.
 - "Writing a paper", with a second section "Giving a talk"
 - "Say why each change was made", since the answer to why also says what changed
 
-The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd)
-lists each heading and div title that a pull request adds with an "and" in it,
+The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction)
+lists each heading and div title with an "and" in it
+that a pull request adds to a Quarto file,
 strong cases first.
 The list is on the summary page of the pull request's "Content checks" run.
-It never fails a pull request,
+An "and" in a title never fails the pull request,
 because only you can tell whether a pair is one unit.
 Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading's line to leave it out of the list.
