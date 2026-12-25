@@ -233,8 +233,8 @@ Follow its link for the reasons and the exceptions.
 - [Cite the software](manuscript-submission.qmd#cite-software) behind each number, table, and figure, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and give its version in the Methods.
   Cite the software itself as well as the paper or book that its authors ask for.
-  [Cite each dataset](manuscript-submission.qmd#cite-datasets) beside the claim that rests on it, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  with a permanent identifier.
+- In a manuscript, [cite each dataset](manuscript-submission.qmd#cite-datasets) beside the claim that rests on it, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  with a permanent identifier, and with its version or the date you downloaded it.
   If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](citations-evidence.qmd#link-the-part),
   through its heading id, not the top of the page.
