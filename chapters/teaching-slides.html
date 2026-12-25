@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 17:36:02 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 17:59:50 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -412,7 +412,7 @@
 <li><strong>Test the reader’s understanding.</strong> Teaching materials include exercises and solutions. A paper does not.</li>
 <li><strong>Use the same notation throughout, and state its alternatives.</strong> A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.</li>
 </ul>
-<p>The rest of this chapter gives the rules for teaching materials. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
+<p>The rest of this chapter gives the rules for teaching materials. The <a href="../chapters/teaching-code.html">Writing code for teaching</a> chapter gives the rules for labs and for the code that readers see. The chapters on <a href="../chapters/paper-organization.html">paper organization</a> and <a href="../chapters/manuscript-submission.html">manuscript submission</a> give the rules for papers.</p>
 </section>
 <section id="build-the-lecture-from-exercises-and-solutions" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Build the lecture from exercises and solutions</h2>
@@ -1148,59 +1148,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><strong>Advanced course:</strong> a routine step of a derivation may go to the reader, posed as an <code>#exr-</code> div with its <code>#sol-</code> div. Do not write “the reader can verify” in place of the exercise.</li>
 </ul>
 </section>
-<section id="write-labs-for-both-languages-and-any-computer" class="slide level2" data-number="20">
-<h2><span class="header-section-number">20</span> Write labs for both languages and any computer</h2>
-</section>
-<section class="slide level2">
-
-<p>These rules apply to all teaching materials, in every course and every teaching repository, not only to one course.</p>
-<ul>
-<li>Give labs and code exercises in both R and Python, side by side.</li>
-<li>Put each step’s Python and R pair in its own tabset with <code>group="language"</code>. Start a new tabset whenever prose or a new step sits between code chunks, so the reader sees one step’s code in one language at a time. The shared group makes one choice of language apply to every tabset on the page, as long as the tab headings use identical text in every tabset, such as always “R” and “Python”.</li>
-<li>When the versions of an analysis in different languages draw random numbers, draw them with <a href="https://github.com/GjjvdBurg/SyncRNG"><code>SyncRNG</code></a> from the same seed, or synchronize them by a similar method, so that every tab draws the same numbers (Ezra, 2026-11-15). <code>SyncRNG</code> runs the same generator in R and in Python. Each language’s own generator draws different numbers from the same seed, so R’s <code>set.seed()</code> and the <code>random_state</code> argument in pandas would give the tabs different samples, splits, and results.</li>
-<li>Write the R code with <a href="https://www.tidymodels.org/">tidymodels</a>, or show tidymodels and base R side by side. Do not give base R alone. <a href="https://github.com/Morrison-Lab/ISLR-tidymodels-labs">ISLR-tidymodels-labs</a> shows the style.</li>
-<li>When a lab follows a textbook’s lab, use the book’s exercises, data and fitting functions, <!-- check-term-links: allow --> in the book’s order. For the ISL labs, fit Python models with <code>statsmodels</code>’ <code>sm.OLS</code>, as <a href="https://github.com/intro-stat-learning/ISLP_labs">ISLP_labs</a> does. If an exercise departs from the book, say why in the lab.</li>
-<li>Never throw away an exercise you replace. Either keep both exercises, or keep the replaced one as an outtake: leave its file in place and stop including it.</li>
-<li>Make a lab section’s exercises apply the method in its heading (Ezra, 2026-11-12). A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it. Loading and exploring the data come before those exercises, not instead of them. A lab section whose exercises never use its method gives the reader no practice with that method.</li>
-<li>Tell students where to get the data.</li>
-<li>Point students only to places they can open. Students read a course’s published site, not its repository, which is often private. So never send them to a file in the repository, to a <code>github.com</code> link into a private repository, or to “the copy in this repository”. Link a data file from the published site, from a public repository or package, or from the data’s original public source.</li>
-<li>Do not assume that students own a laptop. Assume only that they can use some computer, so setup steps must work on a shared or hosted machine.</li>
-</ul>
-</section>
-<section id="keep-expository-content-out-of-labs" class="slide level2" data-number="21">
-<h2><span class="header-section-number">21</span> Keep expository content out of labs</h2>
-</section>
-<section class="slide level2">
-
-<p>A lab applies what the exposition pages teach, and teaches nothing new itself (Ezra, 2026-11-19). A definition or a result that first appears in a lab is missed by every reader who studies only the exposition page, and is hard to find again, because readers do not look for theory in a lab.</p>
-<ul>
-<li>Put every definition, theorem, lemma, proposition, corollary, remark, and explanation of a concept on the exposition page for its topic.</li>
-<li>In the lab, link to that content where a step uses it, as in <code>compute the [standard errors](linear-regression.qmd#def-standard-error)</code>.</li>
-<li>When a lab step needs a concept that no exposition page covers yet, add the concept to the exposition page first, and link it from the lab.</li>
-<li>When a whole section of a lab page is exposition, move the section, with its examples and exercises, to an exposition page, and leave the lab with the applied exercises and their solutions.</li>
-</ul>
-<p>A check can see a definition or result div in a lab, so gha’s <code>check-lab-exposition</code> check, proposed in <a href="https://github.com/Morrison-Lab/gha/pull/2136">gha#2136</a>, fails a pull request that adds one to a lab page in a repository that runs it. Until a repository runs it, a reviewer enforces the whole rule there. No check can tell an explanation from an instruction, so a reviewer always enforces the rest of the rule.</p>
-</section>
-<section id="phrase-optional-steps-as-conditions" class="slide level2" data-number="22">
-<h2><span class="header-section-number">22</span> Phrase optional steps as conditions</h2>
-</section>
-<section class="slide level2">
-
-<p>An instruction that applies to only some readers reads as an order to all of them. Put the condition first, then the instruction, as in “If you use a language other than R or Python, …”.</p>
-<ul>
-<li>State the condition at the start of the sentence, as “If you …, do …”. The reader who is not in that case can stop reading at the comma.</li>
-<li>Do not open with a bare imperative that only some readers should follow.</li>
-<li>Where a step can be skipped, say what the reader loses or what to do instead.</li>
-<li>Give each case its own sentence.</li>
-</ul>
-<p>The labs in the reference text write optional work this way. They state the condition first and then the consequence: “If you have not installed ggplot2, then the code below will still run, but the plot will be less attractive” <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021, sec. 10.9</a>, p.&nbsp;445)</span>. They give an alternative to the reader who is short of time: “If you are in a rush, then you could set B equal to a smaller value (e.g.&nbsp;B = 500)” <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021, sec. 13.6</a>, p.&nbsp;587)</span>. They label a step that has no condition and say when to do it: “this step is optional and should be performed only if we want each gene to be on the same scale” <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021, sec. 12.5</a>, p.&nbsp;543)</span>.</p>
-<blockquote>
-<p>❌ In another language, use a port of <code>SyncRNG</code> to get the same data; without one, draw your own data from the same model.</p>
-<p>✅ If you use a language other than R or Python, use a port of <code>SyncRNG</code> to get the same data. If no port exists, draw your own data from the same model; your numbers will differ slightly from the key’s.</p>
-</blockquote>
-</section>
-<section id="introduce-a-specific-case-as-a-specific-case" class="slide level2" data-number="23">
-<h2><span class="header-section-number">23</span> Introduce a specific case as a specific case</h2>
+<section id="introduce-a-specific-case-as-a-specific-case" class="slide level2" data-number="20">
+<h2><span class="header-section-number">20</span> Introduce a specific case as a specific case</h2>
 </section>
 <section class="slide level2">
 
@@ -1216,245 +1165,20 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>✅ Consider a binary logistic regression classifier in two dimensions with parameter vector <span class="math inline">\([-2, 1, 0.5]'\)</span>.</p>
 </blockquote>
 </section>
-<section id="keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset" class="slide level2" data-number="24">
-<h2><span class="header-section-number">24</span> Keep each step’s code in one chunk, and put parallel chunks in a language tabset</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.</p>
-<ul>
-<li>Put parallel versions of one computation in one language tabset, never one chunk after another. A reader should see one language at a time.</li>
-<li>Write one chunk for each step of the computation. A figure’s code is one chunk, even when it takes ten lines.</li>
-<li>Split a chunk only for a reason that the reader can see:
-<ul>
-<li><strong>Own label or options</strong>: the second part needs its own label, caption or chunk options.</li>
-<li><strong>Separate output</strong>: the second part shows output that the first part should not.</li>
-<li><strong>Dependent prose</strong>: prose between the parts needs the first part’s output.</li>
-</ul></li>
-<li>Do not split a chunk to name its parts, or to keep it short. Comments name the parts (see <a href="#/comment-every-code-chunk-to-say-what-and-why">Comment every code chunk to say what and why</a>).</li>
-<li>Give a chunk that only stores values for later code or inline code <code>#| include: false</code>. When the chunk that computes those values is already hidden, merge the storing code into that chunk.</li>
-<li>Check for output that splits a chunk without a reason. In Python, reticulate prints the value of each top-level call that returns something other than <code>None</code> and shows the chunk as one code block per printed value, such as a <code>&lt;matplotlib.lines.Line2D object at 0x...&gt;</code> line after every <code>ax.plot(...)</code>. End each such call with a semicolon, or assign its value.</li>
-</ul>
-</section>
-<section id="make-every-visible-code-chunk-show-a-result" class="slide level2" data-number="25">
-<h2><span class="header-section-number">25</span> Make every visible code chunk show a result</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.</p>
-<h3 data-number="25.1" id="show-a-result-from-each-visible-chunk"><span class="header-section-number">25.1</span> Show a result from each visible chunk</h3>
-</section>
-<section class="slide level2">
-
-<p>A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:</p>
-<ul>
-<li><strong>Loaded data</strong>: show its first rows, such as <code>hers |&gt; head()</code>, which stays short whether the object is a tibble or a data frame.</li>
-<li><strong>A computed value</strong>: print it.</li>
-<li><strong>A defined <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a></strong>: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.</li>
-<li><strong>Set-up code</strong>: show what it set up, such as a summary of the variables or settings that it created.</li>
-<li><strong>A result that the next chunk displays</strong>: merge the two chunks, rather than printing the result twice.</li>
-</ul>
-<p>A chunk <a href="#/hide-a-chunk-that-checks-the-page">hidden</a> with <code>#| include: false</code> is exempt, because the reader never sees its code.</p>
-<div id="exm-visible-chunk-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb12-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb13-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span>
-<span id="cb13-3"><a aria-label="3"></a>hers <span class="sc">|&gt;</span> <span class="fu">head</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.</p>
-</div>
-<h3 data-number="25.2" id="hide-a-chunk-that-checks-the-page"><span class="header-section-number">25.2</span> Hide a chunk that checks the page</h3>
-</section>
-<section class="slide level2">
-
-<!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
-<p>A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with <code>#| include: false</code>. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones <!-- check-term-links: allow: quotation --> you wrote in reader facing content?”).</p>
-<p>Hide a chunk when its only job is one of these:</p>
-<ul>
-<li><strong>Check the page’s own claims</strong>: a <code>stopifnot()</code> call or an <code>assert</code> statement that fails the build unless a number quoted in the prose matches the number the code computes, such as an <code>identical()</code> or <code>all.equal()</code> comparison, or a tolerance for floating-point values.</li>
-<li><strong>Check that two versions agree</strong>: a check that fails the build unless the Python tab matches the R tab.</li>
-<li><strong>Compute values for inline prose</strong>: the values that <code>`r`</code> or <code>`{python}`</code> inline code reads.</li>
-</ul>
-<p>Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.</p>
-<div id="exm-hidden-check" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Hiding a check of the page’s own claim)</strong></span> &nbsp;</p>
-<!-- no-figure: the example contrasts two code chunks, and there is no data to plot -->
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a aria-label="1"></a><span class="co"># check that the prose quotes the right mean</span></span>
-<span id="cb14-2"><a aria-label="2"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a aria-label="1"></a><span class="co">#| include: false</span></span>
-<span id="cb15-2"><a aria-label="2"></a><span class="co"># check that the prose quotes the right mean</span></span>
-<span id="cb15-3"><a aria-label="3"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The first chunk shows the reader an assertion that guards the page against its own numbers. The second still stops the build when the quoted mean drifts, and the reader sees only the analysis.</p>
-</div>
-<p>When the chunk that computes the values is already hidden, merge the check into it.</p>
-</section>
-<section id="show-output-without-warnings-or-messages" class="slide level2" data-number="26">
-<h2><span class="header-section-number">26</span> Show output without warnings or messages</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.</p>
-<p>Rendered code shows its output and nothing else. A reader should never see a line such as “<code>geom_smooth()</code> using formula = ‘y ~ x’”, a package-loading banner, or a deprecation warning under a chunk. Fix the cause rather than the display:</p>
-<ul>
-<li><strong>Name the argument whose default prints a message</strong>: give <code>geom_smooth()</code> both <code>method</code> and <code>formula</code>, and give <code>geom_histogram()</code> one of <code>bins</code>, <code>binwidth</code>, or <code>breaks</code>.</li>
-<li><strong>Fix the code that raises a warning</strong>, unless the warning is the expected result of what the page shows.</li>
-<li><strong>Silence a message only when it cannot be avoided and tells the reader nothing</strong>: set <code>#| message: false</code> on the chunk that loads a package, rather than wrapping <code>library()</code> in <code>suppressPackageStartupMessages()</code>, so the code that readers see stays plain. The option silences every message in its chunk, so keep that chunk to the package load.</li>
-<li><strong>Hide a warning only when it is expected and understood</strong>: set <code>#| warning: false</code> on the chunk, and check the result that the warning concerns, such as <code>stopifnot(fit$converged)</code>, in a chunk hidden with <code>#| include: false</code>.</li>
-<li><strong>Never hide a message or warning that you have not read</strong>, whether by a chunk option or by a wrapper such as <code>suppressWarnings()</code> or <code>warnings.filterwarnings("ignore")</code>, because that hides a defect from the author as well as from the reader.</li>
-</ul>
-<div id="exm-no-code-messages" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb16-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb16-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb16-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb17-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb17-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb17-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The first chunk prints “<code>geom_smooth()</code> using formula = ‘y ~ x’” above its figure. The second names the formula, so the chunk shows the figure alone.</p>
-</div>
-</section>
-<section id="present-r-results-with-modern-packages" class="slide level2" data-number="27">
-<h2><span class="header-section-number">27</span> Present R results with modern packages</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to all R code in teaching materials, in every course and every teaching repository.</p>
-<ul>
-<li>Even when you fit a model with a base R function such as <code>lm()</code> or <code>glm()</code>, <!-- check-term-links: allow --> show its results with modern packages, not with base R output.</li>
-<li>Show coefficient tables with <a href="https://easystats.github.io/parameters/">parameters</a> (<code>parameters() |&gt; print_md()</code>) or <a href="https://cran.r-project.org/package=gtsummary">gtsummary</a> (<code>tbl_regression()</code>), not with <code>summary()</code> or <code>coef(summary())</code> printouts.</li>
-<li>Draw figures with <a href="https://ggplot2.tidyverse.org/">ggplot2</a>, not with base graphics such as <code>plot()</code>, <code>lines()</code> and <code>abline()</code>.</li>
-<li>Draw model plots with packages built on ggplot2: <a href="https://strengejacke.github.io/sjPlot/">sjPlot</a> or <a href="https://strengejacke.github.io/ggeffects/">ggeffects</a> for predictions, and <a href="https://easystats.github.io/performance/">performance</a>’s <code>check_model()</code> for diagnostic plots.</li>
-<li>Show model fit statistics with performance’s <code>model_performance()</code> or <a href="https://cran.r-project.org/package=broom">broom</a>’s <code>glance()</code>.</li>
-<li>Ezra’s <a href="https://github.com/d-morrison/rme">rme</a> notes show the style.</li>
-</ul>
-</section>
-<section id="manipulate-data-with-dplyr-not-base-r" class="slide level2" data-number="28">
-<h2><span class="header-section-number">28</span> Manipulate data with dplyr, not base R</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to all R code in teaching materials, in every course and every teaching repository.</p>
-<ul>
-<li>Select columns with <a href="https://dplyr.tidyverse.org/">dplyr</a>’s <code>select()</code>, not with <code>df[, c("a", "b")]</code> or <code>df[c("a", "b")]</code>.</li>
-<li>Filter rows with <code>filter()</code>, not with <code>df[df$x &gt; 0, ]</code> or <code>subset()</code>.</li>
-<li>Add or change columns with <code>mutate()</code>, not with <code>df$new &lt;- ...</code>.</li>
-<li>Drop rows with missing values with <a href="https://tidyr.tidyverse.org/">tidyr</a>’s <code>drop_na()</code>, not with <code>df[complete.cases(df), ]</code>.</li>
-<li>Stack data frames with <code>bind_rows()</code>, not with <code>rbind()</code>.</li>
-<li>Build data frames with <a href="https://tibble.tidyverse.org/">tibble</a>’s <code>tibble()</code>, not with <code>data.frame()</code>.</li>
-<li>Chain steps with the native pipe <code>|&gt;</code>.</li>
-<li>Do not nest function calls. <!-- check-term-links: allow --> Write <code>tibble(x, y) |&gt; pander()</code>, not <code>pander(tibble(x, y))</code>, and <code>sizes |&gt; lapply(f) |&gt; bind_rows()</code>, not <code>bind_rows(lapply(sizes, f))</code>. Give a call that would sit inside an argument, such as <code>data = filter(df, train)</code> in a model call, a name on its own line first.</li>
-<li>Reading one value out of a data frame for inline code is fine, as is indexing a matrix or a vector. The rule is about selecting, filtering and building data frames.</li>
-</ul>
-</section>
-<section id="include-code-from-files-instead-of-copying-it" class="slide level2" data-number="29">
-<h2><span class="header-section-number">29</span> Include code from files instead of copying it</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to code that appears in more than one place in teaching materials.</p>
-<ul>
-<li>When the same code appears in several pages, or in a page and a script, keep one source file and include it where it is shown. A copy in each place drifts when one copy is fixed and the others are not (see <a href="#/reuse-one-written-version-of-each-result">Reuse one written version of each result</a>).</li>
-<li>Code that the page runs should be an executed chunk, as above. For code that is displayed but not executed on the page, such as a standalone script or a configuration file, Quarto’s <a href="https://github.com/quarto-ext/include-code-files">include-code-files</a> extension fills a code block from a file. Add <code>filters: [include-code-files]</code> to the front matter, then write a code block with an <code>include</code> attribute, such as <code>```{.python include="script.py"}</code>.</li>
-<li>The extension also takes <code>start-line</code> and <code>end-line</code>, to show part of a file. Prefer a range that names the lines you want over a copy of those lines.</li>
-<li>The extension is a new dependency of the site: install it with <code>quarto add quarto-ext/include-code-files</code>, and commit the <code>_extensions</code> directory it creates.</li>
-</ul>
-</section>
-<section id="comment-every-code-chunk-to-say-what-and-why" class="slide level2" data-number="30">
-<h2><span class="header-section-number">30</span> Comment every code chunk to say what and why</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to all reader-facing code in teaching materials, in every course and every teaching repository, in every language.</p>
-<ul>
-<li>Put comments in each code chunk that explain both what the code is doing and why it does it.</li>
-<li>Leave out a comment that would give away the solution in an exercise prompt. Add the comments to the solution’s code instead.</li>
-<li>A comment that only restates the code, such as <code># add 1 to x</code> above <code>x &lt;- x + 1</code>, gives the <em>what</em> without the <em>why</em>. Say what the step accomplishes and why the analysis needs it, for example <code># center age so the intercept is the mean outcome at the average age</code>.</li>
-<li>Comment each step that a student could not reconstruct from its name, such as a transformation, a modeling choice, a tuning value or a random seed.</li>
-</ul>
-</section>
-<section id="set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it" class="slide level2" data-number="31">
-<h2><span class="header-section-number">31</span> Set <code>code-fold</code> by what the code does and whether the prose mentions it</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository.</p>
-<p>Set <code>#| code-fold:</code> on each chunk to <code>show</code> or <code>true</code>. Never set <code>false</code>: it removes the toggle and gains nothing, because <code>show</code> also keeps the code and its output together. The choice depends on one question: does the prose mention the code?</p>
-<ul>
-<li><code>#| code-fold: show</code> when the prose mentions the code. The choice of <code>show</code> holds whether the code produces output outside the chunk or not, and it covers a chunk that defines <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>s or objects that later chunks use. Such a chunk still ends by showing what it defined (see <a href="#/make-every-visible-code-chunk-show-a-result">Make every visible code chunk show a result</a>). The code starts open, and a reader who wants to focus on the output can hide it.</li>
-<li><code>#| code-fold: true</code> when the prose does not mention the code. The code starts hidden, and a reader who wants it can open it.</li>
-</ul>
-<p>For example:</p>
-<ul>
-<li>A chunk that fits a model the text walks through and prints its coefficients is <code>show</code>.</li>
-<li>A chunk that draws a figure the text discusses is <code>show</code>.</li>
-<li>A chunk that defines the helper functions a section introduces is <code>show</code>. <!-- check-term-links: allow --></li>
-<li>A chunk that loads a package the text never mentions is <code>true</code>.</li>
-</ul>
-</section>
-<section id="put-a-full-command-in-a-code-block-not-in-inline-code" class="slide level2" data-number="32">
-<h2><span class="header-section-number">32</span> Put a full command in a code block, not in inline code</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to all teaching materials that name commands, in every course and every teaching repository.</p>
-<ul>
-<li>Put a full command that a reader will run, such as an install command, in its own fenced code block with a language, such as <code>r</code> or <code>python</code>. A rendered code block has a copy button, and inline code does not.</li>
-<li>Do not run the block when its output is not the point. Open the fence with the language alone, as in <code>r</code>, and not in braces, as in <code>{r}</code>, so Quarto shows the code and does not evaluate it.</li>
-<li>Keep inline code for a name inside a sentence, such as the name of a package, a variable or an argument.</li>
-<li>Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.</li>
-</ul>
-<div id="exm-command-block" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Moving an install command out of a sentence)</strong></span> &nbsp;</p>
-<blockquote>
-<p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
-<p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</blockquote>
-<p>The package names stay inline because they sit in the sentence. The install command moves to a block, so the reader copies it with one click.</p>
-</div>
-</section>
-<section id="introduce-every-function-in-a-programming-primer" class="slide level2" data-number="33">
-<h2><span class="header-section-number">33</span> Introduce every function in a programming primer</h2>
-</section>
-<section class="slide level2">
-
-<p>This rule applies to all teaching materials that run code, in every course and every teaching repository.</p>
-<ul>
-<li>Give the course a programming primer that introduces each package function the course’s chapters call. <!-- check-term-links: allow --> A student encounters the function there first, in a short note, a worked example and an exercise, and then sees it used in the chapters.</li>
-<li>Keep the primer complete by computing the list of functions, not by remembering it. Scan the code chunks of the chapters for the functions they call, and compare the list with the functions the primer mentions. Run the scan when a chapter adds a function, and again before a term starts. <!-- check-term-links: allow --></li>
-<li>Add the missing functions in separate pull requests, one per package. A pull request that adds a function to a chapter adds it to the primer too, or links the primer entry that already introduces it.</li>
-<li>Functions that a chapter defines for itself are not package functions. A chapter introduces those where it defines them.</li>
-</ul>
-</section>
-<section id="make-figures-accessible" class="slide level2" data-number="34">
-<h2><span class="header-section-number">34</span> Make figures accessible</h2>
+<section id="make-figures-accessible" class="slide level2" data-number="21">
+<h2><span class="header-section-number">21</span> Make figures accessible</h2>
 </section>
 <section class="slide level2">
 
 <ul>
 <li>Wrap each figure, including an interactive one, in a <code>#fig-</code> div with a caption.</li>
 <li>Give every plot alt text. For Observable Plot, set <code>ariaLabel</code>.</li>
-<li>Show the code that makes each figure, and let readers fold it away. Code folding does nothing for a cell that does not echo its code, so do not set <code>echo: false</code> on a cell you want students to read.</li>
+<li>Show the code that makes each figure, and let readers <a href="../chapters/teaching-code.html#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it">fold it away</a>. Code folding does nothing for a cell that does not echo its code, so do not set <code>echo: false</code> on a cell you want students to read.</li>
 <li>Do not cross-reference an interactive figure from prose, because the PDF format renders no figure for it, so the reference has no target there (observed when rendering lecture notes to PDF).</li>
 </ul>
 </section>
-<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="35">
-<h2><span class="header-section-number">35</span> Split a page before it grows too long</h2>
+<section id="split-a-page-before-it-grows-too-long" class="slide level2" data-number="22">
+<h2><span class="header-section-number">22</span> Split a page before it grows too long</h2>
 </section>
 <section class="slide level2">
 
@@ -1480,8 +1204,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.</li>
 </ul>
 </section>
-<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="36">
-<h2><span class="header-section-number">36</span> Keep sibling headings to about five</h2>
+<section id="keep-sibling-headings-to-about-five" class="slide level2" data-number="23">
+<h2><span class="header-section-number">23</span> Keep sibling headings to about five</h2>
 </section>
 <section class="slide level2">
 
@@ -1495,8 +1219,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The <code>check-heading-siblings</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1390">gha#1390</a>) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.</p>
 </section>
-<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="37">
-<h2><span class="header-section-number">37</span> Fold a one-paragraph section into its neighbor</h2>
+<section id="fold-a-one-paragraph-section-into-its-neighbor" class="slide level2" data-number="24">
+<h2><span class="header-section-number">24</span> Fold a one-paragraph section into its neighbor</h2>
 </section>
 <section class="slide level2">
 
@@ -1509,8 +1233,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Do not delete the content: move it to the section it belongs to.</li>
 </ul>
 </section>
-<section id="structure-slides-for-the-reader" class="slide level2" data-number="38">
-<h2><span class="header-section-number">38</span> Structure slides for the reader</h2>
+<section id="structure-slides-for-the-reader" class="slide level2" data-number="25">
+<h2><span class="header-section-number">25</span> Structure slides for the reader</h2>
 </section>
 <section class="slide level2">
 
@@ -1530,8 +1254,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.</li>
 </ul>
 </section>
-<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="39">
-<h2><span class="header-section-number">39</span> Give each concept in a note sheet its own row</h2>
+<section id="give-each-concept-in-a-note-sheet-its-own-row" class="slide level2" data-number="26">
+<h2><span class="header-section-number">26</span> Give each concept in a note sheet its own row</h2>
 </section>
 <section class="slide level2">
 
@@ -1544,7 +1268,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>The same rule applies to every other reference table, such as a table of notation.</p>
 <div id="exm-note-sheet-rows" class="theorem example">
-<p><span class="theorem-title"><strong>Example 25 (Splitting a merged row)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Splitting a merged row)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Row: <code>Dot product, sample mean</code>, with both formulas in one cell.</p>
 <p>✅ Rows: <code>Dot product</code> with its formula, then <code>Sample mean</code> with its formula.</p>
@@ -1552,8 +1276,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.</p>
 </div>
 </section>
-<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="40">
-<h2><span class="header-section-number">40</span> Order a note sheet from complex sections to atomic rows</h2>
+<section id="order-a-note-sheet-from-complex-sections-to-atomic-rows" class="slide level2" data-number="27">
+<h2><span class="header-section-number">27</span> Order a note sheet from complex sections to atomic rows</h2>
 </section>
 <section class="slide level2">
 
@@ -1567,7 +1291,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>Atomic rows come first within a table because a reader scans a table from the top, and a row that uses a symbol defined below it sends the reader down the table to find it.</p>
 <div id="exm-note-sheet-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 26 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Reordering a gradient descent table)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Rows: <code>Gradient descent update</code>, <code>Step size</code>, <code>Gradient</code>, <code>Power rule</code>.</p>
 <p>✅ Rows: <code>Power rule</code>, <code>Gradient</code>, <code>Step size</code>, <code>Gradient descent update</code>.</p>
@@ -1575,8 +1299,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.</p>
 </div>
 </section>
-<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="41">
-<h2><span class="header-section-number">41</span> Talk about the ideas, not the notes</h2>
+<section id="talk-about-the-ideas-not-the-notes" class="slide level2" data-number="28">
+<h2><span class="header-section-number">28</span> Talk about the ideas, not the notes</h2>
 </section>
 <section class="slide level2">
 
@@ -1612,8 +1336,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>where to get a copy of the data.</li>
 </ul>
 </section>
-<section id="refute-common-misconceptions" class="slide level2" data-number="42">
-<h2><span class="header-section-number">42</span> Refute common misconceptions</h2>
+<section id="refute-common-misconceptions" class="slide level2" data-number="29">
+<h2><span class="header-section-number">29</span> Refute common misconceptions</h2>
 </section>
 <section class="slide level2">
 
@@ -1625,7 +1349,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Put the refutation where the concept is defined or first used, so the reader meets the correction together with the concept.</li>
 </ul>
 <div id="exm-refutation-text" class="theorem example">
-<p><span class="theorem-title"><strong>Example 27 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Refuting a misreading of the p-value)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.</p>
 <p>✅ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed. A common misreading takes the p-value to be the probability that the null hypothesis is true. That misreading is wrong. The p-value is computed by assuming that the null hypothesis is true, so it cannot also be the probability that the null hypothesis is true.</p>
@@ -1633,8 +1357,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <p>The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.</p>
 </div>
 </section>
-<section id="revisit-earlier-units-in-later-exercises" class="slide level2" data-number="43">
-<h2><span class="header-section-number">43</span> Revisit earlier units in later exercises</h2>
+<section id="revisit-earlier-units-in-later-exercises" class="slide level2" data-number="30">
+<h2><span class="header-section-number">30</span> Revisit earlier units in later exercises</h2>
 </section>
 <section class="slide level2">
 
@@ -1645,8 +1369,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>In a review sheet or a quiz, mix questions from several units instead of grouping them by unit.</li>
 </ul>
 </section>
-<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="44">
-<h2><span class="header-section-number">44</span> Write grading rubrics as checklists</h2>
+<section id="write-grading-rubrics-as-checklists" class="slide level2" data-number="31">
+<h2><span class="header-section-number">31</span> Write grading rubrics as checklists</h2>
 </section>
 <section class="slide level2">
 
@@ -1661,24 +1385,24 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li><span id="turn-a-rubric-into-a-peer-review-checklist"></span>Turn the rubric of a report or project into a checklist for peer review <span class="citation" data-cites="timbers2026ten">(<a href="#/references" role="doc-biblioref" onclick="">Timbers and Çetinkaya-Rundel 2026</a>, rule 8)</span>. Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.</li>
 </ul>
 <div id="exm-rubric-checklist" class="theorem example">
-<p><span class="theorem-title"><strong>Example 28 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (A rubric as a checklist)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
 </blockquote>
 <blockquote>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb19-1"><a aria-label="1"></a>Grading (6 points):</span>
-<span id="cb19-2"><a aria-label="2"></a></span>
-<span id="cb19-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
-<span id="cb19-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
-<span id="cb19-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
-<span id="cb19-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb12-1"><a aria-label="1"></a>Grading (6 points):</span>
+<span id="cb12-2"><a aria-label="2"></a></span>
+<span id="cb12-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
+<span id="cb12-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
+<span id="cb12-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
+<span id="cb12-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
 </div>
 </section>
-<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="45">
-<h2><span class="header-section-number">45</span> Credit other courses without summarizing them</h2>
+<section id="credit-other-courses-without-summarizing-them" class="slide level2" data-number="32">
+<h2><span class="header-section-number">32</span> Credit other courses without summarizing them</h2>
 </section>
 <section class="slide level2">
 
@@ -1689,8 +1413,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 <li>Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.</li>
 </ul>
 </section>
-<section id="finish-each-unit-completely" class="slide level2" data-number="46">
-<h2><span class="header-section-number">46</span> Finish each unit completely</h2>
+<section id="finish-each-unit-completely" class="slide level2" data-number="33">
+<h2><span class="header-section-number">33</span> Finish each unit completely</h2>
 </section>
 <section class="slide level2">
 
@@ -1704,8 +1428,8 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul>
 <p>When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.</p>
 </section>
-<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="47">
-<h2><span class="header-section-number">47</span> Rules that apply to all writing</h2>
+<section id="rules-that-apply-to-all-writing" class="slide level2" data-number="34">
+<h2><span class="header-section-number">34</span> Rules that apply to all writing</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 

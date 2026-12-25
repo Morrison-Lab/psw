@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:36:02 (PST)
+Last modified: 2026-12-24 17:59:50 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Four consequences follow for how you write.
 - **Test the reader’s understanding.** Teaching materials include exercises and solutions. A paper does not.
 - **Use the same notation throughout, and state its alternatives.** A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.
 
-The rest of this chapter gives the rules for teaching materials. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
+The rest of this chapter gives the rules for teaching materials. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
 
 # 2 Build the lecture from exercises and solutions
 
@@ -740,48 +740,7 @@ Write every step in the exposition. When you want readers to work out a step for
 - **Introductory course:** work each step in the text, then add exercises after it.
 - **Advanced course:** a routine step of a derivation may go to the reader, posed as an `#exr-` div with its `#sol-` div. Do not write “the reader can verify” in place of the exercise.
 
-# 20 Write labs for both languages and any computer
-
-These rules apply to all teaching materials, in every course and every teaching repository, not only to one course.
-
-- Give labs and code exercises in both R and Python, side by side.
-- Put each step’s Python and R pair in its own tabset with `group="language"`. Start a new tabset whenever prose or a new step sits between code chunks, so the reader sees one step’s code in one language at a time. The shared group makes one choice of language apply to every tabset on the page, as long as the tab headings use identical text in every tabset, such as always “R” and “Python”.
-- When the versions of an analysis in different languages draw random numbers, draw them with [`SyncRNG`](https://github.com/GjjvdBurg/SyncRNG) from the same seed, or synchronize them by a similar method, so that every tab draws the same numbers (Ezra, 2026-11-15). `SyncRNG` runs the same generator in R and in Python. Each language’s own generator draws different numbers from the same seed, so R’s `set.seed()` and the `random_state` argument in pandas would give the tabs different samples, splits, and results.
-- Write the R code with [tidymodels](https://www.tidymodels.org/), or show tidymodels and base R side by side. Do not give base R alone. [ISLR-tidymodels-labs](https://github.com/Morrison-Lab/ISLR-tidymodels-labs) shows the style.
-- When a lab follows a textbook’s lab, use the book’s exercises, data and fitting functions, in the book’s order. For the ISL labs, fit Python models with `statsmodels`’ `sm.OLS`, as [ISLP_labs](https://github.com/intro-stat-learning/ISLP_labs) does. If an exercise departs from the book, say why in the lab.
-- Never throw away an exercise you replace. Either keep both exercises, or keep the replaced one as an outtake: leave its file in place and stop including it.
-- Make a lab section’s exercises apply the method in its heading (Ezra, 2026-11-12). A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it. Loading and exploring the data come before those exercises, not instead of them. A lab section whose exercises never use its method gives the reader no practice with that method.
-- Tell students where to get the data.
-- Point students only to places they can open. Students read a course’s published site, not its repository, which is often private. So never send them to a file in the repository, to a `github.com` link into a private repository, or to “the copy in this repository”. Link a data file from the published site, from a public repository or package, or from the data’s original public source.
-- Do not assume that students own a laptop. Assume only that they can use some computer, so setup steps must work on a shared or hosted machine.
-
-# 21 Keep expository content out of labs
-
-A lab applies what the exposition pages teach, and teaches nothing new itself (Ezra, 2026-11-19). A definition or a result that first appears in a lab is missed by every reader who studies only the exposition page, and is hard to find again, because readers do not look for theory in a lab.
-
-- Put every definition, theorem, lemma, proposition, corollary, remark, and explanation of a concept on the exposition page for its topic.
-- In the lab, link to that content where a step uses it, as in `compute the [standard errors](linear-regression.qmd#def-standard-error)`.
-- When a lab step needs a concept that no exposition page covers yet, add the concept to the exposition page first, and link it from the lab.
-- When a whole section of a lab page is exposition, move the section, with its examples and exercises, to an exposition page, and leave the lab with the applied exercises and their solutions.
-
-A check can see a definition or result div in a lab, so gha’s `check-lab-exposition` check, proposed in [gha#2136](https://github.com/Morrison-Lab/gha/pull/2136), fails a pull request that adds one to a lab page in a repository that runs it. Until a repository runs it, a reviewer enforces the whole rule there. No check can tell an explanation from an instruction, so a reviewer always enforces the rest of the rule.
-
-# 22 Phrase optional steps as conditions
-
-An instruction that applies to only some readers reads as an order to all of them. Put the condition first, then the instruction, as in “If you use a language other than R or Python, …”.
-
-- State the condition at the start of the sentence, as “If you …, do …”. The reader who is not in that case can stop reading at the comma.
-- Do not open with a bare imperative that only some readers should follow.
-- Where a step can be skipped, say what the reader loses or what to do instead.
-- Give each case its own sentence.
-
-The labs in the reference text write optional work this way. They state the condition first and then the consequence: “If you have not installed ggplot2, then the code below will still run, but the plot will be less attractive” ([James et al. 2021, sec. 10.9](#ref-james2021islr2), p. 445). They give an alternative to the reader who is short of time: “If you are in a rush, then you could set B equal to a smaller value (e.g. B = 500)” ([James et al. 2021, sec. 13.6](#ref-james2021islr2), p. 587). They label a step that has no condition and say when to do it: “this step is optional and should be performed only if we want each gene to be on the same scale” ([James et al. 2021, sec. 12.5](#ref-james2021islr2), p. 543).
-
-> ❌ In another language, use a port of `SyncRNG` to get the same data; without one, draw your own data from the same model.
->
-> ✅ If you use a language other than R or Python, use a port of `SyncRNG` to get the same data. If no port exists, draw your own data from the same model; your numbers will differ slightly from the key’s.
-
-# 23 Introduce a specific case as a specific case
+# 20 Introduce a specific case as a specific case
 
 A sentence with an indefinite subject and a bare verb states a general fact: “A [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) classifier has a decision boundary” holds for every such classifier. Used for one particular case, the same form claims something false, and the reader must guess that you meant only one.
 
@@ -795,227 +754,14 @@ This applies Grice’s maxims of Quality, because the sentence is not true as wr
 >
 > ✅ Consider a binary logistic regression classifier in two dimensions with parameter vector $[-2, 1, 0.5]'$.
 
-# 24 Keep each step’s code in one chunk, and put parallel chunks in a language tabset
-
-This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.
-
-- Put parallel versions of one computation in one language tabset, never one chunk after another. A reader should see one language at a time.
-- Write one chunk for each step of the computation. A figure’s code is one chunk, even when it takes ten lines.
-- Split a chunk only for a reason that the reader can see:
-  - **Own label or options**: the second part needs its own label, caption or chunk options.
-  - **Separate output**: the second part shows output that the first part should not.
-  - **Dependent prose**: prose between the parts needs the first part’s output.
-- Do not split a chunk to name its parts, or to keep it short. Comments name the parts (see [Comment every code chunk to say what and why](#comment-every-code-chunk-to-say-what-and-why)).
-- Give a chunk that only stores values for later code or inline code `#| include: false`. When the chunk that computes those values is already hidden, merge the storing code into that chunk.
-- Check for output that splits a chunk without a reason. In Python, reticulate prints the value of each top-level call that returns something other than `None` and shows the chunk as one code block per printed value, such as a `<matplotlib.lines.Line2D object at 0x...>` line after every `ax.plot(...)`. End each such call with a semicolon, or assign its value.
-
-# 25 Make every visible code chunk show a result
-
-This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.
-
-## 25.1 Show a result from each visible chunk
-
-A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:
-
-- **Loaded data**: show its first rows, such as `hers |> head()`, which stays short whether the object is a tibble or a data frame.
-- **A computed value**: print it.
-- **A defined [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)**: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.
-- **Set-up code**: show what it set up, such as a summary of the variables or settings that it created.
-- **A result that the next chunk displays**: merge the two chunks, rather than printing the result twice.
-
-A chunk [hidden](#hide-a-chunk-that-checks-the-page) with `#| include: false` is exempt, because the reader never sees its code.
-
-> **NOTE:**
->
-> **Example 21 (Showing the data that a chunk loads)**  
->
-> > ❌
-> >
-> > ``` r
-> > # load the HERS trial data, with labeled values as factors
-> > hers <- rmb::hers |> haven::as_factor()
-> > ```
-> >
-> > ✅
-> >
-> > ``` r
-> > # load the HERS trial data, with labeled values as factors
-> > hers <- rmb::hers |> haven::as_factor()
-> > hers |> head()
-> > ```
->
-> The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.
-
-## 25.2 Hide a chunk that checks the page
-
-A chunk that exists for the author and the build is not part of the analysis that the reader learns from. Hide it with `#| include: false`. Ezra put the case as a question (2026-11-14, on Morrison-Lab/lds#2513’s thread: “have you ever seen a textbook put results checks like the ones you wrote in reader facing content?”).
-
-Hide a chunk when its only job is one of these:
-
-- **Check the page’s own claims**: a `stopifnot()` call or an `assert` statement that fails the build unless a number quoted in the prose matches the number the code computes, such as an `identical()` or `all.equal()` comparison, or a tolerance for floating-point values.
-- **Check that two versions agree**: a check that fails the build unless the Python tab matches the R tab.
-- **Compute values for inline prose**: the values that `` `r` `` or `` `{python}` `` inline code reads.
-
-Keep a chunk visible when it shows the analysis itself: a fit, a table, a figure, or output that the prose discusses. A check that teaches, such as a residual plot that tests a model assumption, is part of the analysis, so it stays visible.
-
-> **NOTE:**
->
-> **Example 22 (Hiding a check of the page’s own claim)**  
->
-> > ❌
-> >
-> > ``` r
-> > # check that the prose quotes the right mean
-> > stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
-> > ```
-> >
-> > ✅
-> >
-> > ``` r
-> > #| include: false
-> > # check that the prose quotes the right mean
-> > stopifnot(abs(mean(hers$age) - 66.6) < 0.05)
-> > ```
->
-> The first chunk shows the reader an assertion that guards the page against its own numbers. The second still stops the build when the quoted mean drifts, and the reader sees only the analysis.
-
-When the chunk that computes the values is already hidden, merge the check into it.
-
-# 26 Show output without warnings or messages
-
-This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository, in every language.
-
-Rendered code shows its output and nothing else. A reader should never see a line such as “`geom_smooth()` using formula = ‘y ~ x’”, a package-loading banner, or a deprecation warning under a chunk. Fix the cause rather than the display:
-
-- **Name the argument whose default prints a message**: give `geom_smooth()` both `method` and `formula`, and give `geom_histogram()` one of `bins`, `binwidth`, or `breaks`.
-- **Fix the code that raises a warning**, unless the warning is the expected result of what the page shows.
-- **Silence a message only when it cannot be avoided and tells the reader nothing**: set `#| message: false` on the chunk that loads a package, rather than wrapping `library()` in `suppressPackageStartupMessages()`, so the code that readers see stays plain. The option silences every message in its chunk, so keep that chunk to the package load.
-- **Hide a warning only when it is expected and understood**: set `#| warning: false` on the chunk, and check the result that the warning concerns, such as `stopifnot(fit$converged)`, in a chunk hidden with `#| include: false`.
-- **Never hide a message or warning that you have not read**, whether by a chunk option or by a wrapper such as `suppressWarnings()` or `warnings.filterwarnings("ignore")`, because that hides a defect from the author as well as from the reader.
-
-> **NOTE:**
->
-> **Example 23 (Removing the message under a fitted line)**  
->
-> > ❌
-> >
-> > ``` r
-> > # draw the data with its least-squares line
-> > ggplot(hers, aes(x = age, y = glucose)) +
-> >   geom_point() +
-> >   geom_smooth(method = "lm")
-> > ```
-> >
-> > ✅
-> >
-> > ``` r
-> > # draw the data with its least-squares line
-> > ggplot(hers, aes(x = age, y = glucose)) +
-> >   geom_point() +
-> >   geom_smooth(method = "lm", formula = y ~ x)
-> > ```
->
-> The first chunk prints “`geom_smooth()` using formula = ‘y ~ x’” above its figure. The second names the formula, so the chunk shows the figure alone.
-
-# 27 Present R results with modern packages
-
-This rule applies to all R code in teaching materials, in every course and every teaching repository.
-
-- Even when you fit a model with a base R function such as `lm()` or `glm()`, show its results with modern packages, not with base R output.
-- Show coefficient tables with [parameters](https://easystats.github.io/parameters/) (`parameters() |> print_md()`) or [gtsummary](https://cran.r-project.org/package=gtsummary) (`tbl_regression()`), not with `summary()` or `coef(summary())` printouts.
-- Draw figures with [ggplot2](https://ggplot2.tidyverse.org/), not with base graphics such as `plot()`, `lines()` and `abline()`.
-- Draw model plots with packages built on ggplot2: [sjPlot](https://strengejacke.github.io/sjPlot/) or [ggeffects](https://strengejacke.github.io/ggeffects/) for predictions, and [performance](https://easystats.github.io/performance/)’s `check_model()` for diagnostic plots.
-- Show model fit statistics with performance’s `model_performance()` or [broom](https://cran.r-project.org/package=broom)’s `glance()`.
-- Ezra’s [rme](https://github.com/d-morrison/rme) notes show the style.
-
-# 28 Manipulate data with dplyr, not base R
-
-This rule applies to all R code in teaching materials, in every course and every teaching repository.
-
-- Select columns with [dplyr](https://dplyr.tidyverse.org/)’s `select()`, not with `df[, c("a", "b")]` or `df[c("a", "b")]`.
-- Filter rows with `filter()`, not with `df[df$x > 0, ]` or `subset()`.
-- Add or change columns with `mutate()`, not with `df$new <- ...`.
-- Drop rows with missing values with [tidyr](https://tidyr.tidyverse.org/)’s `drop_na()`, not with `df[complete.cases(df), ]`.
-- Stack data frames with `bind_rows()`, not with `rbind()`.
-- Build data frames with [tibble](https://tibble.tidyverse.org/)’s `tibble()`, not with `data.frame()`.
-- Chain steps with the native pipe `|>`.
-- Do not nest function calls. Write `tibble(x, y) |> pander()`, not `pander(tibble(x, y))`, and `sizes |> lapply(f) |> bind_rows()`, not `bind_rows(lapply(sizes, f))`. Give a call that would sit inside an argument, such as `data = filter(df, train)` in a model call, a name on its own line first.
-- Reading one value out of a data frame for inline code is fine, as is indexing a matrix or a vector. The rule is about selecting, filtering and building data frames.
-
-# 29 Include code from files instead of copying it
-
-This rule applies to code that appears in more than one place in teaching materials.
-
-- When the same code appears in several pages, or in a page and a script, keep one source file and include it where it is shown. A copy in each place drifts when one copy is fixed and the others are not (see [Reuse one written version of each result](#reuse-one-written-version-of-each-result)).
-- Code that the page runs should be an executed chunk, as above. For code that is displayed but not executed on the page, such as a standalone script or a configuration file, Quarto’s [include-code-files](https://github.com/quarto-ext/include-code-files) extension fills a code block from a file. Add `filters: [include-code-files]` to the front matter, then write a code block with an `include` attribute, such as ```` ```{.python include="script.py"} ````.
-- The extension also takes `start-line` and `end-line`, to show part of a file. Prefer a range that names the lines you want over a copy of those lines.
-- The extension is a new dependency of the site: install it with `quarto add quarto-ext/include-code-files`, and commit the `_extensions` directory it creates.
-
-# 30 Comment every code chunk to say what and why
-
-This rule applies to all reader-facing code in teaching materials, in every course and every teaching repository, in every language.
-
-- Put comments in each code chunk that explain both what the code is doing and why it does it.
-- Leave out a comment that would give away the solution in an exercise prompt. Add the comments to the solution’s code instead.
-- A comment that only restates the code, such as `# add 1 to x` above `x <- x + 1`, gives the *what* without the *why*. Say what the step accomplishes and why the analysis needs it, for example `# center age so the intercept is the mean outcome at the average age`.
-- Comment each step that a student could not reconstruct from its name, such as a transformation, a modeling choice, a tuning value or a random seed.
-
-# 31 Set `code-fold` by what the code does and whether the prose mentions it
-
-This rule applies to every executed code chunk in teaching materials, in every course and every teaching repository.
-
-Set `#| code-fold:` on each chunk to `show` or `true`. Never set `false`: it removes the toggle and gains nothing, because `show` also keeps the code and its output together. The choice depends on one question: does the prose mention the code?
-
-- `#| code-fold: show` when the prose mentions the code. The choice of `show` holds whether the code produces output outside the chunk or not, and it covers a chunk that defines [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)s or objects that later chunks use. Such a chunk still ends by showing what it defined (see [Make every visible code chunk show a result](#make-every-visible-code-chunk-show-a-result)). The code starts open, and a reader who wants to focus on the output can hide it.
-- `#| code-fold: true` when the prose does not mention the code. The code starts hidden, and a reader who wants it can open it.
-
-For example:
-
-- A chunk that fits a model the text walks through and prints its coefficients is `show`.
-- A chunk that draws a figure the text discusses is `show`.
-- A chunk that defines the helper functions a section introduces is `show`.
-- A chunk that loads a package the text never mentions is `true`.
-
-# 32 Put a full command in a code block, not in inline code
-
-This rule applies to all teaching materials that name commands, in every course and every teaching repository.
-
-- Put a full command that a reader will run, such as an install command, in its own fenced code block with a language, such as `r` or `python`. A rendered code block has a copy button, and inline code does not.
-- Do not run the block when its output is not the point. Open the fence with the language alone, as in `r`, and not in braces, as in `{r}`, so Quarto shows the code and does not evaluate it.
-- Keep inline code for a name inside a sentence, such as the name of a package, a variable or an argument.
-- Introduce the block with a sentence that ends in a colon. Do not follow a semicolon or a colon in the sentence with inline code that the reader has to select by hand.
-
-> **NOTE:**
->
-> **Example 24 (Moving an install command out of a sentence)**  
->
-> > ❌ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`: `install.packages(c("readr", "dplyr", "ggplot2", "purrr"))`.
-> >
-> > ✅ The R tabs need `readr`, `dplyr`, `ggplot2` and `purrr`:
-> >
-> > ``` r
-> > install.packages(c("readr", "dplyr", "ggplot2", "purrr"))
-> > ```
->
-> The package names stay inline because they sit in the sentence. The install command moves to a block, so the reader copies it with one click.
-
-# 33 Introduce every function in a programming primer
-
-This rule applies to all teaching materials that run code, in every course and every teaching repository.
-
-- Give the course a programming primer that introduces each package function the course’s chapters call. A student encounters the function there first, in a short note, a worked example and an exercise, and then sees it used in the chapters.
-- Keep the primer complete by computing the list of functions, not by remembering it. Scan the code chunks of the chapters for the functions they call, and compare the list with the functions the primer mentions. Run the scan when a chapter adds a function, and again before a term starts.
-- Add the missing functions in separate pull requests, one per package. A pull request that adds a function to a chapter adds it to the primer too, or links the primer entry that already introduces it.
-- Functions that a chapter defines for itself are not package functions. A chapter introduces those where it defines them.
-
-# 34 Make figures accessible
+# 21 Make figures accessible
 
 - Wrap each figure, including an interactive one, in a `#fig-` div with a caption.
 - Give every plot alt text. For Observable Plot, set `ariaLabel`.
-- Show the code that makes each figure, and let readers fold it away. Code folding does nothing for a cell that does not echo its code, so do not set `echo: false` on a cell you want students to read.
+- Show the code that makes each figure, and let readers [fold it away](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it). Code folding does nothing for a cell that does not echo its code, so do not set `echo: false` on a cell you want students to read.
 - Do not cross-reference an interactive figure from prose, because the PDF format renders no figure for it, so the reference has no target there (observed when rendering lecture notes to PDF).
 
-# 35 Split a page before it grows too long
+# 22 Split a page before it grows too long
 
 A page should load and finish rendering its math in under 5 seconds, and its scroll bar should not shrink to its smallest length (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish. A page tall enough to shrink the scroll bar to its minimum leaves the reader no way to see where they are in it.
 
@@ -1039,7 +785,7 @@ Once the material spans several pages, open each page with a list of its prerequ
 - Fold the list in a collapsed callout, so a reader who knows the material can pass over it.
 - Generate the list from the cross-references the page already makes, as lds does from its dependency graph, rather than typing it, so it stays in step with the page.
 
-# 36 Keep sibling headings to about five
+# 23 Keep sibling headings to about five
 
 Aim for at most about five sibling headings under one parent heading, and split or group the headings when there are more than seven (Ezra, 2026-11-02). Sibling headings are headings of the same level under the same parent. The top-level headings of a page or book chapter count as siblings under the page.
 
@@ -1052,7 +798,7 @@ A reader who scans a list of headings holds the whole list in mind while choosin
 
 The `check-heading-siblings` check in [`gha`](https://github.com/Morrison-Lab/gha) ([gha#1390](https://github.com/Morrison-Lab/gha/pull/1390)) warns when a pull request adds a heading to a group of more than seven siblings. It warns only on pages a pull request touches, so regroup a page when you next edit it, and do not sweep the others.
 
-# 37 Fold a one-paragraph section into its neighbor
+# 24 Fold a one-paragraph section into its neighbor
 
 Give a heading to a point that can stand alone, and fold a section of a single short paragraph into the section it qualifies or follows (Ezra, 2026-11-02). A heading that opens a one-paragraph section adds an entry to the list of headings and gives the reader nothing to find there. This is a guideline, not a minimum length: a definition, a distinct step or a named result can be short.
 
@@ -1062,7 +808,7 @@ Give a heading to a point that can stand alone, and fold a section of a single s
 - If a point is one of several parallel points, make it an item in the parent’s list.
 - Do not delete the content: move it to the section it belongs to.
 
-# 38 Structure slides for the reader
+# 25 Structure slides for the reader
 
 - Check the rendered slides, not only the web page. Slides need the same boxes and colors on theorem-type and callout divs that the web page has, so a reader can see where a definition ends and the commentary begins.
 - Put a list of three or more phrases in a bullet list, as [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) describes.
@@ -1076,7 +822,7 @@ Give a heading to a point that can stand alone, and fold a section of a single s
   - **Reviewer:** flag a slide that scrolls in the rendered deck of a page the pull request changed only when you can name a change of the kind above that keeps its content whole. Accept a long slide whose pull request’s description says why it stays long. As of 2026-12-16, gha’s `check-slide-overflow` check, proposed in [gha#2478](https://github.com/Morrison-Lab/gha/pull/2478), is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.
 - Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.
 
-# 39 Give each concept in a note sheet its own row
+# 26 Give each concept in a note sheet its own row
 
 A note sheet is a reference table of formulas with brief labels and no prose. This is one case of [building every unit from smaller atomic units](#build-every-unit-from-smaller-atomic-units). Give each concept its own row. A row holds one formula and one short label.
 
@@ -1089,7 +835,7 @@ The same rule applies to every other reference table, such as a table of notatio
 
 > **NOTE:**
 >
-> **Example 25 (Splitting a merged row)**  
+> **Example 21 (Splitting a merged row)**  
 >
 > > ❌ Row: `Dot product, sample mean`, with both formulas in one cell.
 > >
@@ -1097,7 +843,7 @@ The same rule applies to every other reference table, such as a table of notatio
 >
 > The ❌ row makes the reader find where one concept ends and the next begins. The ✅ rows let the reader find one formula by one label.
 
-# 40 Order a note sheet from complex sections to atomic rows
+# 27 Order a note sheet from complex sections to atomic rows
 
 A note sheet’s sections and its rows run in opposite directions (Ezra, 2026-11-12):
 
@@ -1111,7 +857,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 
 > **NOTE:**
 >
-> **Example 26 (Reordering a gradient descent table)**  
+> **Example 22 (Reordering a gradient descent table)**  
 >
 > > ❌ Rows: `Gradient descent update`, `Step size`, `Gradient`, `Power rule`.
 > >
@@ -1119,7 +865,7 @@ Atomic rows come first within a table because a reader scans a table from the to
 >
 > The ❌ table opens with an update rule that uses the step size and the gradient, which only the rows below it define. In the ✅ table, every row uses only the rows above it.
 
-# 41 Talk about the ideas, not the notes
+# 28 Talk about the ideas, not the notes
 
 When a [term](../chapters/defining-terms.llms.md#def-term) is defined on another page or in another site, state the idea in the sentence and link the term. Do not write about where the definition lives.
 
@@ -1144,7 +890,7 @@ Describe each dataset once, in its own dataset callout with a linkable id (`#dat
 - the outcome and the predictors, described in words;
 - where to get a copy of the data.
 
-# 42 Refute common misconceptions
+# 29 Refute common misconceptions
 
 When a topic has a well-known misconception, state the misconception, say that it is wrong, and explain the correct idea. A text written this way is a *refutation text*. Across two decades of science-education studies, students who read refutation texts were more likely to give up a misconception than students who read an ordinary explanation of the correct idea ([Tippett 2010](#ref-tippett2010)). An explanation that never mentions the misconception lets the reader keep both ideas.
 
@@ -1155,7 +901,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 > **NOTE:**
 >
-> **Example 27 (Refuting a misreading of the p-value)**  
+> **Example 23 (Refuting a misreading of the p-value)**  
 >
 > > ❌ The p-value is the probability, computed under the null hypothesis, of a test statistic at least as extreme as the one observed.
 > >
@@ -1163,7 +909,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 >
 > The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.
 
-# 43 Revisit earlier units in later exercises
+# 30 Revisit earlier units in later exercises
 
 Include in each problem set a few exercises that use methods from earlier units. Students remember material longer when they meet it again after a delay, and answering questions on earlier material helps more than rereading it. The practice guide from the Institute of Education Sciences rates the evidence for spacing as moderate and for quizzes that re-expose students to key content as strong ([Pashler et al. 2007](#ref-pashler2007), recommendations 1 and 5b). Of ten study techniques in one review, only practice testing and distributed practice earned the top rating of high utility ([Dunlosky et al. 2013](#ref-dunlosky2013)).
 
@@ -1171,7 +917,7 @@ Include in each problem set a few exercises that use methods from earlier units.
 - Link that exercise’s hint to the earlier section, as for any other exercise.
 - In a review sheet or a quiz, mix questions from several units instead of grouping them by unit.
 
-# 44 Write grading rubrics as checklists
+# 31 Write grading rubrics as checklists
 
 Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
 
@@ -1185,7 +931,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 
 > **NOTE:**
 >
-> **Example 28 (A rubric as a checklist)**  
+> **Example 24 (A rubric as a checklist)**  
 >
 > > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
 >
@@ -1202,14 +948,14 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 >
 > The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
 
-# 45 Credit other courses without summarizing them
+# 32 Credit other courses without summarizing them
 
 - Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.
 - Title a section by its topic, not by its author or course. [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.
 
-# 46 Finish each unit completely
+# 33 Finish each unit completely
 
 Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
 
@@ -1221,7 +967,7 @@ Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term
 
 When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
 
-# 47 Rules that apply to all writing
+# 34 Rules that apply to all writing
 
 These rules from the other chapters apply to teaching materials as to any other writing:
 
