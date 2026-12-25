@@ -18,3 +18,5 @@ claus = "claus"
 nonsignificant = "nonsignificant"
 # The NoDerivatives term of the CC BY-NC-ND license.
 nd = "nd"
+# The label of the sds site's definition of a likelihood, as in @sds:def-lik.
+lik = "lik"

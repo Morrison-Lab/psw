@@ -26,7 +26,7 @@ following the standard usage of the four names [@wikipedia_theorem]:
   but smaller or more elementary than a theorem.
 - `#lem-`, a lemma: a result stated mainly as a step in the proof of another result.
   A general fact extracted from a proof,
-  as the section [Build every unit from smaller atomic units](teaching.qmd#build-every-unit-from-smaller-atomic-units) asks,
+  as the section [Build every unit from smaller atomic units](note-units.qmd#build-every-unit-from-smaller-atomic-units) asks,
   is a lemma while proofs are its only use,
   and becomes a proposition once readers need it for its own sake.
 - `#cor-`, a corollary: a result that follows directly from one earlier result,
