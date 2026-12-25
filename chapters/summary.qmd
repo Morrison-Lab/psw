@@ -116,7 +116,7 @@ Follow its link for the reasons and the exceptions.
   and list the assumptions apart from the names that you introduce.
 - [Use each verb for its own job](derivations.qmd#choosing-the-verb-for-each-step-let-suppose-by-and-denote):
   "let" introduces an object, "suppose" states a condition, "by" names the source of a consequence, and "denote" names notation.
-- [Put the setup in one paragraph and the conclusions in the next](derivations.qmd#separating-the-framing-from-the-conclusions).
+- [Give the definitions and the data one paragraph, and the conclusions the next](derivations.qmd#separating-the-framing-from-the-conclusions).
 - [Write a quantity's symbol on the left](derivations.qmd#writing-a-quantitys-symbol-on-the-left) when you state its value.
 - [Do one operation per step](derivations.qmd#one-operation-per-step)
   in a derivation, and justify each step.
