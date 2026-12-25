@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:01:54 (PST)
+Last modified: 2026-12-24 17:12:28 (PST)
 
 > **NOTE:**
 >
@@ -22,7 +22,7 @@ AI writing assistants often produce these patterns in clusters, and many readers
 >
 > **Definition 2 (AI tell)** An **AI tell** is a [cliché](#def-cliche) that readers associate with text written by an AI assistant.
 
-Human drafts use the same patterns, so this chapter is for any writer, including anyone editing a draft that an assistant helped write. It catalogs the most common clichés so you can remove them.
+Human drafts use the same patterns, so this chapter is for any writer, including anyone editing a draft that an assistant helped write. It catalogs the most common clichés so you can remove them. Use the catalog to fix a sentence, not to decide who wrote it. The description of linguist Taylor Jones’s video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA) says that sentence constructions, favorite words, and groups of three are not the best signs of text that a machine wrote.
 
 # 1 Terms used in this chapter
 
@@ -113,15 +113,13 @@ Whole phrases recur too. “In today’s fast-paced world”, “it is important
   - “the key takeaway”
   - “more than just”
 
-Two metaphors for the same subject can also contradict each other. Picture both images at once. If no single object could match both, the reader has to guess what you mean, so replace both metaphors with the literal claim, as the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section describes. If you do not know what the literal claim is, work it out before you reword the sentence.
+Two metaphors for the same subject can also contradict each other. A sentence that holds two such metaphors is said to *mix* its metaphors. Picture both images at once. If no single object could match both, the reader has to guess what you mean, so replace both metaphors with the literal claim, as the [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language) section describes. If you do not know what the literal claim is, work it out before you reword the sentence.
 
 > ❌ The cornerstone of our method paves the way for faster model fitting.
 >
 > ✅ Our method stores only the nonzero entries of the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix), so it fits the model faster.
 
 A cornerstone is a fixed block in a building’s foundation, so it cannot pave a road. The ❌ sentence also never says what makes the fitting faster.
-
-In the video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA&t=446s) (from 7:26), linguist Taylor Jones discusses how to recognize machine-drafted prose. He argues that favorite words, sentence constructions, and groups of three are not the best signs. People mix metaphors too, so use the test to fix a sentence, not to decide who wrote it.
 
 ## 2.2 Rhetorical reflexes
 
