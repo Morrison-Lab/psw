@@ -72,16 +72,20 @@ group_means <- vapply(weight_by_group, mean, mean_template)
 group_labels <- c("No", "Yes")
 weights <- tibble::tibble(
   `Smoked during pregnancy` = group_labels,
-  `Mean birth weight (g)` = group_means
+  `Mean\nbirth\nweight\n(g)` = group_means
 )
 no_padding <- c(0, 0)
 
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+
 bars <- weights |>
   ggplot2::ggplot() +
-  ggplot2::aes(x = `Smoked during pregnancy`, y = `Mean birth weight (g)`) +
+  ggplot2::aes(x = `Smoked during pregnancy`, y = `Mean\nbirth\nweight\n(g)`) +
   ggplot2::geom_col(fill = "steelblue", width = 0.6) +
   ggplot2::scale_y_continuous(expand = no_padding) +
-  ggplot2::theme_minimal(base_size = 13)
+  ggplot2::theme_minimal(base_size = 13) +
+  ggplot2::theme(axis.title.y = horizontal_title)
 
 # the misleading version cuts the axis on purpose, to show the error
 # axis-zero: allow this panel is the counter-example

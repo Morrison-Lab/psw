@@ -71,22 +71,24 @@ row_number <- row(volcano) |> as.vector()
 column_number <- col(volcano) |> as.vector()
 cell_height <- as.vector(volcano)
 heights <- tibble::tibble(
-  `Distance across the grid's rows (m)` = 10 * row_number,
+  `Distance\nacross\nthe grid's\nrows (m)` = 10 * row_number,
   `Distance across the grid's columns (m)` = 10 * column_number,
   `Height (m)` = cell_height
 )
 
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
 volcano_map <- heights |>
   ggplot2::ggplot() +
   ggplot2::aes(
     x = `Distance across the grid's columns (m)`,
-    y = `Distance across the grid's rows (m)`,
+    y = `Distance\nacross\nthe grid's\nrows (m)`,
     fill = `Height (m)`
   ) +
   ggplot2::geom_raster() +
   ggplot2::coord_equal(expand = FALSE) +
   ggplot2::theme_minimal(base_size = 12) +
-  ggplot2::theme(legend.position = "bottom")
+  ggplot2::theme(legend.position = "bottom", axis.title.y = horizontal_title)
 
 rainbow_colors <- rainbow(12, end = 0.85)
 volcano_map + ggplot2::scale_fill_gradientn(colors = rainbow_colors)
@@ -156,6 +158,9 @@ months <- tibble::tibble(
   `Difference from the month's mean (degrees F)` = temperature - usual
 )
 
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+
 months |>
   ggplot2::ggplot() +
   ggplot2::aes(
@@ -171,7 +176,7 @@ months |>
     midpoint = 0
   ) +
   ggplot2::theme_minimal(base_size = 12) +
-  ggplot2::theme(legend.position = "bottom")
+  ggplot2::theme(legend.position = "bottom", axis.title.y = horizontal_title)
 ```
 
 :::
@@ -223,15 +228,18 @@ so each has its own hue and its own line type.
 day_means <- aggregate(weight ~ Time + Diet, data = ChickWeight, FUN = mean)
 mean_weights <- tibble::tibble(
   `Days since hatching` = day_means$Time,
-  `Mean weight (g)` = day_means$weight,
+  `Mean\nweight (g)` = day_means$weight,
   Diet = day_means$Diet
 )
+
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
 
 mean_weights |>
   ggplot2::ggplot() +
   ggplot2::aes(
     x = `Days since hatching`,
-    y = `Mean weight (g)`,
+    y = `Mean\nweight (g)`,
     color = Diet,
     linetype = Diet
   ) +
@@ -239,7 +247,7 @@ mean_weights |>
   ggplot2::expand_limits(y = 0) +
   ggplot2::scale_color_brewer(palette = "Dark2") +
   ggplot2::theme_minimal(base_size = 12) +
-  ggplot2::theme(legend.position = "bottom")
+  ggplot2::theme(legend.position = "bottom", axis.title.y = horizontal_title)
 ```
 
 :::
