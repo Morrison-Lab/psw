@@ -1,0 +1,31 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+When you restate a number from a source, keep the noun that the source counted.
+For a percentage, also keep the group that it is a percentage of.
+One paper can report many p-values,
+so "half of the papers" and "half of the p-values" are different claims,
+and a source that supports one may contradict the other.
+The unit often changes when a writer shortens the source's sentence.
+
+If you need the number in another unit,
+look for it in the source, or compute it from the source's data.
+Do not get it by changing the noun.
+
+::: {#exm-keep-the-sources-unit}
+
+# Restating a result about papers
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences, shown as quoted text -->
+
+@nuijten2016prevalence recalculated the p-values in papers from eight psychology journals.
+
+> ❌ About half of the p-values did not match the test statistic and degrees of freedom printed beside them.
+>
+> ✅ About half of the papers had at least one p-value that did not match the test statistic and degrees of freedom printed beside it.
+
+The study found a mismatch in 49.6% of the papers that had tests to check,
+but in only 9.7% of the p-values.
+The ❌ version puts the first percentage on the second noun,
+so it overstates the share of p-values about fivefold.
+
+:::

@@ -277,12 +277,24 @@ Common problems with citation relevance include:
   or find a source for the stronger claim
   (lds#3728, a review of the ethics chapter's citations, 2026-12-04).
 
+Citations that do not support their claims are common.
+A review of 28 studies of medical journals estimated that the cited source did not fully support the statement
+in about 25% of the citations checked [@jergas2015quotation].
+
 To ensure relevance:
 
 - Read the papers you cite (at least the relevant sections)
 - Verify that the cited work actually supports your specific claim
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
+
+## Keep the unit that the source counted {#keep-the-sources-unit}
+
+{{< include citations-evidence/keep-the-sources-unit.qmd >}}
+
+## Find the pages again after you split a cited sentence {#recheck-split-citations}
+
+{{< include citations-evidence/recheck-split-citations.qmd >}}
 
 # What makes a source trustworthy
 
@@ -938,6 +950,8 @@ Check each detail of a bibliography entry against an official source.
 Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/),
 check the title, volume, issue and pages against the record,
 and add the DOI.
+Then open the DOI, and check that the title and the authors on the page match the entry.
+A DOI can open without an error and still belong to a different work.
 Check a constant in a cited theorem, such as the factors in an inequality,
 against a second free, official source,
 and say in the pull request what you checked against what.

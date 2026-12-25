@@ -188,6 +188,13 @@ Follow its link for the reasons and the exceptions.
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
   weaken the claim, or find a source for the stronger one.
+- [Keep the unit that the source counted](citations-evidence.qmd#keep-the-sources-unit) <!-- check-title-references: allow: the entry states the rule itself -->
+  when you restate a number:
+  "half of the papers" is not "half of the p-values".
+- [Find the pages again](citations-evidence.qmd#recheck-split-citations) after you split a cited sentence,
+  and give each new part its own.
+- [Open each DOI](citations-evidence.qmd#verify-each-bibliography-entry),
+  and check that the title and the authors match your bibliography entry.
 - [Check each summary](citations-evidence.qmd#check-summaries) against the text that it summarizes.
   Examples are an abstract and a list of key points. <!-- check-term-links: allow: a key point is an item in a list, not a point in a space -->
   A summary claims no more than the text that it summarizes.
