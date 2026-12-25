@@ -37,7 +37,7 @@ jobs:
       issues: write
       id-token: write
       actions: write       # dispatch the review workflow via `gh workflow run`
-    uses: Morrison-Lab/gha/.github/workflows/claude.yml@v1
+    uses: Morrison-Lab/gha/.github/workflows/claude.yml@v3
     secrets: inherit
     with:
       setup-r: false          # psw is a Quarto book with no R package code

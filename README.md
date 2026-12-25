@@ -10,7 +10,7 @@ the links are on each chapter's page.
 ## Building the site
 
 The site is a [Quarto](https://quarto.org/) website,
-built from the [`qwt`](https://github.com/d-morrison/qwt) template.
+built from the [`qwt`](https://github.com/Morrison-Lab/qwt) template.
 The shared math macros come from the `latex-macros` submodule
 ([Morrison-Lab/macros](https://github.com/Morrison-Lab/macros)),
 so clone with submodules:
@@ -45,6 +45,8 @@ Each build first runs `tools/build_math_macros.py`, which needs Python 3.
 ## Contributing
 
 Open an issue or a pull request.
+[`CONTRIBUTING.md`](CONTRIBUTING.md) says how to suggest a change
+and which conventions to follow.
 The writing and formatting conventions are listed in [`CLAUDE.md`](CLAUDE.md),
 and the pull-request checks enforce some of them.
 Two that the checks enforce:
