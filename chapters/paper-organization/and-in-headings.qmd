@@ -28,9 +28,9 @@ How the "and" joins its parts says how likely the pair is one unit.
 - "Writing a paper", with a second section "Giving a talk"
 - "Say why each change was made", since the answer to why also says what changed
 
+A pull request can add headings and div titles with an "and" in them to a Quarto file.
 The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction)
-lists each heading and div title with an "and" in it
-that a pull request adds to a Quarto file,
+lists these titles,
 strong cases first.
 The list is on the summary page of the pull request's "Content checks" run.
 An "and" in a title never fails the pull request,
