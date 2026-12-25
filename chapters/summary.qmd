@@ -180,7 +180,7 @@ Follow its link for the reasons and the exceptions.
   for what the text states, defines, and shows: "we show", not "we will show".
 - [Introduce a theorem with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence),
   and state it so that it stands alone.
-- [State every hypothesis that the result needs](mathematical-writing.qmd#state-every-hypothesis-that-the-result-needs), <!-- check-title-references: allow: the entry states the rule itself -->
+- [State every hypothesis that the result needs](theorems.qmd#state-every-hypothesis-that-the-result-needs), <!-- check-title-references: allow: the entry states the rule itself -->
   and give the counterexample that shows why in a remark.
   Title the remark with what can happen without the hypothesis,
   not with "the condition is needed".
@@ -486,7 +486,7 @@ Follow its link for the reasons and the exceptions.
   and put the finished code in the notes.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
-  A proof that only [cites the solution just before the theorem](mathematical-writing.qmd#cite-results-not-solutions) is enough.
+  A proof that only [cites the solution just before the theorem](theorems.qmd#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](teaching.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,

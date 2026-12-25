@@ -24,7 +24,7 @@
     It derives the result step by step, or cites earlier results,
     or says only `By @sol-x.`,
     where `@sol-x` derives this result just before the theorem (Ezra, 2026-12-23).
-    The [Cite results, not solutions](mathematical-writing.qmd#cite-results-not-solutions) section says when that citation is enough.
+    The [Cite results, not solutions](theorems.qmd#cite-results-not-solutions) section says when that citation is enough.
   - **The statement uses only defined symbols.**
     Every symbol in it is defined in the statement itself or in an earlier div.
   - **The first use of each [term](defining-terms.qmd#def-term) is linked** to the div that defines it.

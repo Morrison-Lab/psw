@@ -1,0 +1,53 @@
+Name every hypothesis of a result in words,
+and write the condition in math beside the words.
+The same holds for every condition in a definition.
+Write "a nonnegative random variable $X$ ($X \ge 0$)"
+and "a positive number $a$ ($a > 0$)",
+not "a random variable $X$ with $X \ge 0$" and "for every $a > 0$".
+A reader who meets a result first asks when it applies.
+A condition written only as an inequality answers that question in symbols,
+which the reader has to translate before reading on.
+The word ("nonnegative", "finite", "nonzero") also names a property
+that the reader can recognize in other results,
+and look up when it is new.
+The formula for a condition must follow its words,
+because it states the condition exactly
+and gives a proof or a later step the inequality it uses.
+
+::: {#exm-hypotheses-in-words}
+
+### Markov's inequality with its hypotheses in words
+
+<!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
+
+> ❌ Let $X$ be a random variable with $X \ge 0$ and $\E{X} < \infty$.
+> Then for every $a > 0$:
+>
+> $$
+> \Prf{X \ge a} \le \frac{\E{X}}{a}.
+> $$ {#eq-markov-hypotheses-symbols}
+>
+> ✅ Let $X$ be a nonnegative random variable ($X \ge 0$)
+> with a finite expected value ($\E{X} < \infty$),
+> and let $a$ be a positive number ($a > 0$).
+> Then the probability that $X$ is at least $a$ is at most $\E{X}$ divided by $a$:
+>
+> $$
+> \Prf{X \ge a} \le \frac{\E{X}}{a}.
+> $$ {#eq-markov-hypotheses-words}
+
+The ❌ statement gives all three hypotheses as inequalities,
+so the reader has to translate each one to learn what the result needs:
+a nonnegative random variable, a finite expected value, and a positive threshold.
+The ✅ statement names each condition in words,
+writes the same condition in math beside the words,
+and says the conclusion in words before the formula.
+
+:::
+
+The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-result-titles.qmd)
+flags a result statement that gives a hypothesis as an inline inequality
+right after a word such as "with", "where", "if", "let", or "for every".
+It cannot tell whether a condition is named in words elsewhere in the sentence,
+and it does not read definitions,
+so those parts of the rule are applied in review.

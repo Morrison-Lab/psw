@@ -1,0 +1,4 @@
+Do not use proof by contradiction where a direct proof will do.
+A worked example in the notes of a Stanford course on mathematical writing proves a lemma both ways [@knuth1987mathematical].
+The direct proof is shorter,
+and it does not assume that the entries are integers or restate their ordering.

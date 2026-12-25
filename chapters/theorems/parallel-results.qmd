@@ -1,0 +1,33 @@
+When a later result treats a parallel or more general case,
+Halmos advises that "it is a big help to the reader
+if you use the same words in the same order for as long as possible,
+and then, with a proper roll of drums, emphasize the difference"
+[@halmos1970write, section 11].
+He adds that listing the shared conditions and dropping one is not enough;
+say which condition changed
+[@halmos1970write, section 11].
+
+:::{#exm-parallel-wording}
+
+### Defining the lasso in the words of the ridge definition
+
+<!-- no-figure: the example compares two pairs of definitions in words, so there is no data, model, or result to plot -->
+
+> ❌ The ridge estimate minimizes the [residual sum of squares](defining-terms.qmd#def-rss) plus a penalty on the size of the coefficients, which is the sum of their squares.
+> The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.
+>
+> ✅ The ridge estimate minimizes the residual sum of squares plus a penalty equal to the sum of the squared coefficients.
+> The lasso estimate minimizes the residual sum of squares plus a penalty equal to the sum of the absolute values of the coefficients.
+> The two definitions differ only in the penalty.
+
+The ❌ pair varies every phrase, so the reader must compare them clause by clause to find that only the penalty differs.
+The ✅ pair repeats the shared words and ends by naming the one change.
+
+:::
+
+Rewording is for the places where the meaning differs.
+Do not repeat a result for the sake of repetition;
+[reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result) covers that case.
+
+No check can decide that two results are parallel,
+so this stays a writing rule that review enforces.

@@ -687,7 +687,7 @@ The same point of the notes says to "use parallelism when parallel concepts are 
 [@knuth1987mathematical, point 9].
 A word repeated to make two statements parallel is repeated on purpose,
 so keep it,
-as [Repeat the wording of parallel results, then point out the difference](mathematical-writing.qmd#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
+as [Repeat the wording of parallel results, then point out the difference](theorems.qmd#repeat-the-wording-of-parallel-results-then-point-out-the-difference) describes.
 
 # Minimize unnecessary jargon
 

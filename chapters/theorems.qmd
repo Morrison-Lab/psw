@@ -1,0 +1,81 @@
+---
+title: "Writing theorems and proofs"
+format:
+  html: default
+  revealjs:
+    output-file: theorems-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: theorems-handout.pdf
+  docx:
+    output-file: theorems.docx
+---
+
+<!-- check-sources-record: allow: a split of an existing page of the lab's own guidance, not a new page of course content -->
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
+
+A reader uses a [theorem](@mcs:def-theorem) in two ways:
+to learn what is true and when,
+and to support a later step without repeating the argument.
+This chapter gives the rules for stating a [result](@mcs:def-result) so that it stands alone,
+and for writing a proof that cites the results it needs.
+The same rules hold for a lemma, a corollary, and a proposition.
+The [Writing mathematics in sentences](mathematical-writing.qmd) chapter gives the rules for each formula and the sentence around it,
+and the [Writing derivations](derivations.qmd) chapter gives the rules for the steps.
+
+# Stating a result
+
+These rules cover the title and the statement of a [result](@mcs:def-result).
+
+## State a theorem in one short sentence
+
+{{< include theorems/one-short-sentence.qmd >}}
+
+## Title a result with the sentence it states
+
+{{< include theorems/title-a-result.qmd >}}
+
+## State the title's sentence again in the statement, in words and in symbols <!-- check-and-in-titles: allow: each statement needs both forms --> {#state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols}
+
+{{< include theorems/restate-the-title.qmd >}}
+
+## Name every hypothesis in words
+
+{{< include theorems/name-every-hypothesis.qmd >}}
+
+## State every hypothesis that the result needs
+
+{{< include mathematical-writing/state-every-hypothesis.qmd >}}
+
+## Use no symbol that the statement does not need
+
+{{< include theorems/no-superfluous-symbols.qmd >}}
+
+## Repeat the wording of parallel results, then point out the difference
+
+{{< include theorems/parallel-results.qmd >}}
+
+# Proving and citing results <!-- check-and-in-titles: allow: a proof is where one result cites another --> {#proving-and-citing-results}
+
+These rules cover the choice of a proof and what the proof may cite.
+
+## Choose the proof that fits the claim
+
+{{< include theorems/choose-the-proof.qmd >}}
+
+## Cite results, not solutions
+
+{{< include theorems/cite-results-not-solutions.qmd >}}
+
+## Cite each reusable step as its own result
+
+[]{#keep-each-div-minimal-cite-never-inline}
+
+{{< include theorems/cite-each-reusable-step.qmd >}}
+
+## Frame a result as a case of a standard result, and cite it <!-- check-and-in-titles: allow: the citation is the purpose of the framing --> {#frame-a-result-as-a-case-of-a-standard-result-and-cite-it}
+
+{{< include mathematical-writing/frame-as-standard-result.qmd >}}

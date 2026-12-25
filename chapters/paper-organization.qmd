@@ -236,7 +236,7 @@ as a result's title often does:
 These rules hold for the title of an example, exercise, or remark div too.
 A definition's title names the [term](defining-terms.qmd#def-term) it defines,
 and a result's title is a sentence
-(see the [Title a result with the sentence it states](mathematical-writing.qmd#title-a-result-with-the-sentence-it-states) section).
+(see the [Title a result with the sentence it states](theorems.qmd#title-a-result-with-the-sentence-it-states) section).
 
 **Poor headings**:
 

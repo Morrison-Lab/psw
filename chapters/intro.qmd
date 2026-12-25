@@ -121,6 +121,7 @@ and the other chapters in four groups:
   - [Mathematical notation](notation.qmd)
   - [Writing derivations](derivations.qmd) <!-- check-title-references: allow -->
   - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
+  - [Writing theorems and proofs](theorems.qmd) <!-- check-title-references: allow -->
   - [Supporting claims](supporting-claims.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
 - Words and sentences:

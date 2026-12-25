@@ -26,6 +26,7 @@ project:
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
     - "!chapters/mathematical-writing/"
+    - "!chapters/theorems/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
@@ -92,6 +93,7 @@ website:
           - chapters/notation.qmd
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
+          - chapters/theorems.qmd
           - chapters/supporting-claims.qmd
           - chapters/citations-evidence.qmd
       - section: "Words and sentences"
