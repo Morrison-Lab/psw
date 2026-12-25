@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:58:05 (PST)
+Last modified: 2026-12-24 22:28:37 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -81,7 +81,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - the statistical analysis:
   - the estimand;
   - the model, its assumptions, and how they were checked;
-  - handling of missing data;
+  - [how you handled missing data](#missing-data);
   - clustering or other correlation;
   - multiple comparisons;
   - sensitivity analyses; and
@@ -96,8 +96,37 @@ Give enough detail that another analyst could reproduce the analysis:
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
+- Report the [missing data](#missing-data), and whether they change the answer.
 
-## 4.4 Discussion
+## 4.4 Missing data
+
+By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
+
+Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
+
+- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
+- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
+
+In the Results, give:
+
+- **How many.** Count the missing values of each variable, and the records that each analysis used.
+- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
+- **Which records.** Say how the records with missing values differ from the complete ones.
+- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting missing ozone readings)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
+> >
+> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.
+>
+> A reader of the ❌ version may assume that every day counted.
+
+## 4.5 Discussion
 
 A standard Discussion runs through:
 
@@ -112,7 +141,7 @@ A standard Discussion runs through:
     - power; and
 5.  implications for practice, policy, or research.
 
-## 4.5 Conclusions
+## 4.6 Conclusions
 
 Write two to four sentences that the data support, with no new results.
 
@@ -184,13 +213,13 @@ Report the estimate, its interval, and its [*P* value](https://morrison-lab.gith
 
 > **NOTE:**
 >
-> **Example 1 (Reporting an estimate with a P value above .05)**  
+> **Example 2 (Reporting an estimate with a P value above .05)**  
 >
-> The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer with aspirin and 138 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
+> The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
 > > ❌ Aspirin did not increase the risk of ulcer (*P* = .08).
 > >
-> > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 and 138 cases; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08). The interval runs from a 2% lower risk to a 53% higher risk.
+> > ✅ We estimated that the risk of ulcer was 22% higher with aspirin than with placebo (169 of 11,037 men and 138 of 11,034, or 1.5% and 1.3%; relative risk, 1.22; 95% CI, 0.98 to 1.53; *P* = .08). The interval runs from a 2% lower risk to a 53% higher risk.
 >
 > The ❌ version reads a *P* value above .05 as proof of no effect, and hides an estimate that a patient would want to know.
 
@@ -207,7 +236,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 > **NOTE:**
 >
-> **Example 2 (Reporting the rate of heart attack in each group)**  
+> **Example 3 (Reporting the rate of heart attack in each group)**  
 >
 > In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -228,11 +257,11 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 - **“The true value has a 95% probability of lying in this interval”** (misreading 19). The 95% describes the method: over many valid studies, 95% of the intervals would contain the true value. For a probability statement about the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) itself, report a [credible interval](https://morrison-lab.github.io/sds/bayesian-inference.html#def-credible-interval), which needs a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior).
 - **“The data rule out every value outside the interval”** (misreading 20). The interval depends on the assumptions of the model and on the choice of 95%.
 - **“The two intervals overlap, so the difference is not significant”** (misreading 21). Two intervals can overlap even though the interval for the difference excludes zero. Estimate the difference and report its own interval. An interval for the difference that includes zero does not show that the groups are the same either (see the [Do not sort results by significance](#significance) section).
-- **“This interval excludes the null value and that one includes it, so this one is more precise”** (misreading 23). The width of an interval shows how precise the estimate is. Whether the interval includes the null value does not.
+- **“This interval excludes the null value and that one includes it, so this one is more precise”** (misreading 23). The width of an interval shows how much uncertainty the estimate has. Whether the interval includes the null value does not.
 
 > **NOTE:**
 >
-> **Example 3 (Comparing two groups whose intervals overlap)**  
+> **Example 4 (Comparing two groups whose intervals overlap)**  
 >
 > The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
 >
@@ -334,7 +363,7 @@ A document that renders without errors is not ready to submit. The first item is
 5.  The output has no broken cross-references (`??`, `@fig-`, `Table ?`), raw Markdown, code output, warnings, or stray “NA” cells.
 6.  The numbers in the abstract match the Results, tables, and figures.
 7.  Every abbreviation is defined at first use in the abstract, the text, and each table and figure.
-8.  Every estimate has a 95% CI, is phrased as an estimate, and shares its decimal places with its CI, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
+8.  Every estimate has a 95% CI, or a [credible interval](#bayesian-analysis) in a Bayesian analysis, is phrased as an estimate, and shares its decimal places with its interval, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
 9.  The main text has no pipeline or audit notes, file names, or to-do notes.
 10. The reporting-guideline checklist is complete, with page numbers.
 11. Every reference resolves, appears in order, and supports its sentence.
@@ -350,14 +379,22 @@ Back to top
 
 Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA President’s Task Force Statement on Statistical Significance and Replicability.” *The Annals of Applied Statistics* 15 (3): 1084–85. <https://doi.org/10.1214/21-AOAS1501>.
 
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
 Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
+
+Hayati Rezvan, Panteha, Katherine J. Lee, and Julie A. Simpson. 2015. “The Rise of Multiple Imputation: A Review of the Reporting and Implementation of the Method in Medical Research.” *BMC Medical Research Methodology* 15: 30. <https://doi.org/10.1186/s12874-015-0022-1>.
 
 Hopewell, Sally, An-Wen Chan, Gary S. Collins, et al. 2025. “CONSORT 2025 Statement: Updated Guideline for Reporting Randomised Trials.” *PLOS Medicine* 22 (4): e1004587. <https://doi.org/10.1371/journal.pmed.1004587>.
 
 Kruschke, John K. 2021. “Bayesian Analysis Reporting Guidelines.” *Nature Human Behaviour* 5 (10): 1282–91. <https://doi.org/10.1038/s41562-021-01177-7>.
 
+Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework for the Treatment and Reporting of Missing Data in Observational Studies: The Treatment And Reporting of Missing data in Observational Studies Framework.” *Journal of Clinical Epidemiology* 134: 79–88. <https://doi.org/10.1016/j.jclinepi.2021.01.008>.
+
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
 
 Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
+
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, et al. 2009. “Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ* 338: b2393. <https://doi.org/10.1136/bmj.b2393>.
 
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
