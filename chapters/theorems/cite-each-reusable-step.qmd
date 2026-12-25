@@ -1,0 +1,28 @@
+Every result div states one result and every solution div answers one exercise, and each does no more.
+When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div.
+Never derive the step inline.
+A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.
+
+::: {#exm-never-inline}
+
+### Citing a step instead of deriving it
+
+<!-- no-figure: the example compares two proofs in words, so there is no data, model, or result to plot -->
+
+> ❌ **Proof.**
+> By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
+>
+> ✅ **Proof.**
+> Lemma 4 gives the gradient of each summand,
+> and Lemma 5 says that the gradient of a sum is the sum of the gradients,
+> so the gradient of the total is the sum of $2 \resid_i \vfeatmap(\vx_i)$ over $i$.
+
+The ❌ proof derives inline the result that Lemma 4 states, so a reader who needs that step elsewhere has nowhere to cite.
+
+:::
+
+No div repeats reasoning that it could cite instead.
+Two arguments that share a step cite one result div, so a correction to the step is made once.
+
+No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces.
+The `check-solution-citations` workflow covers only the citation of solutions.
