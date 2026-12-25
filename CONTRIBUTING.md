@@ -42,9 +42,14 @@ Read six chapters before you edit prose:
 - [Linking terms](https://morrison-lab.github.io/psw/chapters/referring-to-terms.html)
 - [Naming terms](https://morrison-lab.github.io/psw/chapters/naming-terms.html)
 
-A page with math also follows the [notation chapter](https://morrison-lab.github.io/psw/chapters/notation.html),
-the [chapter on notation for functions and variables](chapters/functions-variables.qmd),
-and the [derivations chapter](chapters/derivations.qmd).
+A page with math also follows these chapters:
+
+- [Mathematical notation](https://morrison-lab.github.io/psw/chapters/notation.html)
+- [Notation for functions and variables](https://morrison-lab.github.io/psw/chapters/functions-variables.html)
+- [Writing derivations](https://morrison-lab.github.io/psw/chapters/derivations.html)
+- [Writing theorems and proofs](https://morrison-lab.github.io/psw/chapters/theorems.html)
+- [Writing mathematics in sentences](https://morrison-lab.github.io/psw/chapters/mathematical-writing.html)
+
 The [summary chapter](https://morrison-lab.github.io/psw/chapters/summary.html) lists the main rules in one place.
 
 Follow four habits as you edit:
