@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:45:52 (PST)
+Last modified: 2026-12-25 07:07:37 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 Write simple, direct prose that every reader can follow. Some of your readers learned English as a second language. Some are neurodiverse. For example, some autistic readers take jokes and similes literally ([W3C Cognitive and Learning Disabilities Accessibility Task Force 2021](#ref-w3c_coga), Use Literal Language). Some readers have a memory impairment, so a long sentence with nested clauses is hard for them to follow ([W3C Cognitive and Learning Disabilities Accessibility Task Force 2021](#ref-w3c_coga), Avoid Double Negatives or Nested Clauses). Plain wording helps these readers most, and it helps every other reader too.
 

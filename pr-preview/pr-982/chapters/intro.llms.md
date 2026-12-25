@@ -4,22 +4,24 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:45:52 (PST)
+Last modified: 2026-12-25 07:07:37 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 This book is a style guide for writing in science, technology, engineering, and mathematics (STEM). Most of its examples come from statistics and data analysis, because statistics and data analysis are the fields that I work in. Most of its rules apply to any writing that explains technical ideas.
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Nine chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Ten chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
+- [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
 - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) covers the data, examples, and figures in teaching materials.
+- [Laying out teaching materials](../chapters/teaching-layout.llms.md) covers the pages, headings, slides, and note sheets of teaching materials.
 - [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
@@ -63,6 +65,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 
 - Terms, notation, and evidence:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
+  - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
@@ -75,12 +78,14 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 - Papers and presentations:
   - [Paper organization](../chapters/paper-organization.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
+  - [Answering reviewers](../chapters/answering-reviewers.llms.md)
   - [Slides, posters, and figures](../chapters/slides-posters-figures.llms.md)
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
 - Other kinds of writing:
   - [Writing for teaching](../chapters/teaching.llms.md)
   - [Dividing notes into units](../chapters/note-units.llms.md)
   - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md)
+  - [Laying out teaching materials](../chapters/teaching-layout.llms.md)
   - [Writing exercises](../chapters/exercises.llms.md)
   - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)

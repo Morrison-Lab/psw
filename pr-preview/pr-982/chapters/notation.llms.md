@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:45:52 (PST)
+Last modified: 2026-12-25 07:07:37 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 Notation is part of your prose, and readers parse it the same way they parse a sentence. This chapter collects notational habits that make quantitative writing easier to read.
 
@@ -157,28 +157,34 @@ Combining steps saves the writer a line and costs every reader a calculation. A 
 
 > **NOTE:**
 >
-> **Example 7 (Splitting a combined step)** Suppose a derivation has reached $-2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)$.
+> **Example 7 (Splitting a combined step)**  
+>
+> Suppose a derivation has reached $-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$.
 >
 > > ❌ $$\begin{aligned}
-> > -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> > &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-> > \end{aligned}$$
+> > &{-2} \sumin \paren{\outvari
+> > - \intcoef - \coef{\predvar} \predvari}\\
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+> > \end{aligned}
+> > \tag{1}$$
 > >
 > > ✅ $$\begin{aligned}
-> > -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> > &= -2 \left(\sum_{i=1}^n y_i - \sum_{i=1}^n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> > &{-2} \sumin \paren{\outvari
+> > - \intcoef - \coef{\predvar} \predvari}\\
+> > &= -2 \paren{\sumin \outvari - \sumin \intcoef - \sumin \coef{\predvar} \predvari}
 > > && \text{(distribute the sum over the terms)}\\
-> > &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> > &= -2 \paren{\sumin \outvari - \nobs \intcoef - \sumin \coef{\predvar} \predvari}
 > > && \text{(sum of a constant)}\\
-> > &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
+> > &= -2 \paren{\sumin \outvari - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
 > > && \text{(factor the constant out of the sum)}\\
-> > &= -2 \left(n \bar{y} - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
-> > && \text{(}\sum_{i} y_i = n \bar{y}\text{)}\\
-> > &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-> > && \text{(}\sum_{i} x_i = n \bar{x}\text{)}
-> > \end{aligned}$$
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
+> > && \text{(}\sumin \outvari = \nobs \outbar\text{)}\\
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+> > && \text{(}\sumin \predvari = \nobs \predbar\text{)}
+> > \end{aligned}
+> > \tag{2}$$
 >
-> The ❌ version does five operations in one line: it distributes the sum over the terms, sums a constant, factors a constant out of a sum, substitutes $n \bar{y}$, and substitutes $n \bar{x}$. The ✅ version gives each of the five its own line.
+> The ❌ version does five operations in one line: it distributes the sum over the terms, sums a constant, factors a constant out of a sum, substitutes $\nobs \outbar$, and substitutes $\nobs \predbar$. The ✅ version gives each of the five its own line.
 
 Common ways to combine steps without noticing:
 
@@ -237,7 +243,7 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > &= a \E{X} + \E{b} && \text{(linearity)}\\
 > > &= a \E{X} + b && \text{(constant)}
 > > \end{aligned}
-> > \tag{1}$$
+> > \tag{3}$$
 >
 > > ✅ $$\begin{aligned}
 > > \E{aX + b}
@@ -248,7 +254,7 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > &= a \E{X} + b
 > > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > > \end{aligned}
-> > \tag{2}$$
+> > \tag{4}$$
 >
 > The ❌ version states each reason in the sentence and again in the display. The ✅ version states each reason once, as a link at its step.
 
@@ -342,7 +348,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 > > &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 > > &= 81
 > > \end{aligned}
-> > \tag{3}$$
+> > \tag{5}$$
 >
 > The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
 
@@ -414,9 +420,7 @@ A function’s argument is not part of what specifies the function. Give the arg
 
 > **NOTE:**
 >
-> **Example 15**  
->
-> ### 2.2.1 Typing a procedure’s inputs and output
+> **Example 15 (Typing a procedure)**  
 >
 > > ❌ A fitting procedure is a rule that takes data and produces a prediction.
 > >
@@ -617,7 +621,7 @@ One attribute can supply both. In the audit of gender classifiers by Buolamwini 
 >
 > $$\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
 > \quad \text{for all groups } a \text{ and } b,
-> \tag{4}$$
+> \tag{6}$$
 >
 > where $a$ and $b$ are groups, and $1$ is a class.
 
@@ -827,12 +831,12 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
-> > \tag{5}$$
+> > \tag{7}$$
 > >
 > > ✅ Write $\inv{\covmat}$ in vermillion, $\vm_1$ in blue, and $\vm_0$ in violet: $$\bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermb{\vm_1}}
 > > - \bform{\colorterma{\inv{\covmat}}}{\vx}{\colortermc{\vm_0}}
 > > - \frac12 \paren{\qform{\colorterma{\inv{\covmat}}}{\colortermb{\vm_1}} - \qform{\colorterma{\inv{\covmat}}}{\colortermc{\vm_0}}}
-> > \tag{6}$$
+> > \tag{8}$$
 >
 > In the ✅ version, the eye finds the four copies of $\inv{\covmat}$ at once, and sees that each of the four terms pairs $\inv{\covmat}$ with one blue vector or one violet vector.
 
@@ -857,7 +861,7 @@ When no rule covers a case, ask the same question: which symbol, name and form b
 
 ## 4.6 Writing parameters with Greek letters
 
-Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
+Write each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) with a Greek letter, through the shared macro that names its role (see the [Using shared macros](#using-shared-macros) section). A parameter is a constant that picks out one member of a family: the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) of a regression model, the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable), or a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane)’s [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset). The values it can take form the [parameter space](https://morrison-lab.github.io/sds/bayesian-inference.html#def-parameter-space). Keep Latin letters for variables and their values, such as $\predvar$ and $\Outvar$, for indices and counts, such as $i$, $n$, and $p$, and for [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as $f$. A reader can then tell from the alphabet which symbols pick out the member and which ones vary within it.
 
 > **NOTE:**
 >
@@ -867,7 +871,7 @@ Write each [parameter](https://morrison-lab.github.io/lds/chapters/big-ideas.htm
 > >
 > > ✅ A hyperplane in $\reals^p$ is the set of points $\vx$ with $\dprod{\vcoef}{\vx} + \intcoef = 0$, for some vector $\vcoef \ne \vzero$ and number $\intcoef$.
 >
-> The [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the lads definition does.
+> The [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) and the [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) pick out one hyperplane, while $\vx$ ranges over its points. In the ❌ version, $\vec{w}$ and $b$ look like $\vx$, so the letters do not show which symbols are [parameters](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter). The ✅ version writes the parameters as $\vcoef$ and $\intcoef$, as the lads definition does.
 
 A [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) that picks out one map from a family is a parameter too, such as the matrix of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map). Write it with a capital Greek letter, even one that looks like a Latin letter: the matrix of an affine map is a capital Alpha (`\mapmat`), which prints as a bold upright A. For example, a linear map sends $\vx$ to $\mapmat \vx$, where $\mapmat$ prints the same as $\matr{A}$.
 
@@ -1046,14 +1050,14 @@ Then list the symbols in a table, with the meaning, the units, and the data colu
 > The question asks how fast the mean weight grows on each diet, so the quantity of interest is the mean weight gained in the day after age $t$, for each diet $d$:
 >
 > $$\condE{\Outvar_{ij}}{T_j = t + 1, D_i = d} - \condE{\Outvar_{ij}}{T_j = t, D_i = d}.
-> \tag{7}$$
+> \tag{9}$$
 >
 > One simple model gives each diet its own line:
 >
 > $$\condE{\Outvar_{ij}}{T_j = t, D_i = d} = \coef{0,d} + \coef{T,d} \, t.
-> \tag{8}$$
+> \tag{10}$$
 >
-> Here $\coef{0,d}$ is the mean weight at age 0, or birth, on diet $d$, in grams, and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day. Under this model, the quantity in [Equation 7](#eq-notation-for-an-analysis-question) is $\coef{T,d}$ at every age $t$. Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
+> Here $\coef{0,d}$ is the mean weight at age 0, or birth, on diet $d$, in grams, and $\coef{T,d}$ is the mean weight gained per day on diet $d$, in grams per day. Under this model, the quantity in [Equation 9](#eq-notation-for-an-analysis-question) is $\coef{T,d}$ at every age $t$. Diets 3 and 1 then differ in growth rate by $\coef{T,3} - \coef{T,1}$, in grams per day.
 >
 > The ❌ version numbers the rows from 1 to 578, so nothing in it shows that 12 of those rows can come from one chick. In the ✅ version, two weights with the same $i$ come from the same chick, which warns the analyst not to treat them as independent. The symbol $D_i$ has no $j$, which says that a chick’s diet does not change between weighings. The symbol $T_j$ has no $i$, which says that every chick was weighed on the same schedule.
 
