@@ -308,7 +308,7 @@ Follow its link for the reasons and the exceptions.
   On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](slides-posters-figures.qmd#sec-slide-deck-guidelines) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   at one short address that the last slide shows.
-- [Report each estimate with its interval and its *P* value](manuscript-submission.qmd#significance),
+- [Report each estimate with its interval, and its *P* value if you computed one](manuscript-submission.qmd#significance),
   and do not sort findings into significant and nonsignificant.
 - [Give the rate or risk in each group](manuscript-submission.qmd#absolute-and-relative) beside a ratio,
   and say whether a change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space -->
