@@ -40,6 +40,7 @@ link-out-of-scope-phrases,Link a phrase that no notes site covers,citations-evid
 cite-wikipedia-beside-the-primary-source,"Cite Wikipedia, beside the primary source",citations-evidence.qmd,cite-wikipedia-beside-the-primary-source,2026-10-16,psw#245,Quality,,
 link-the-words,"Link the words, not a trailing citation",citations-evidence.qmd,link-the-words,2026-11-03,psw#477,Quality,,
 link-the-part,Link the part of the page you drew on,citations-evidence.qmd,link-the-part,2026-12-15,psw#831,Quality,,
+name-outside-results,"Name a theorem, figure, or section in another online document",citations-evidence.qmd,name-outside-results,2026-12-25,psw#1010,Quality,,
 number-bracketed-citations,Number bracketed citations,citations-evidence.qmd,number-bracketed-citations,2026-10-18,psw#267,Quality,,
 let-citation-name-source,Let the citation name the source,citations-evidence.qmd,let-citation-name-source,2026-11-19,psw#679,Quality,shared/writing/citations.md,check-citation-authors
 place-citation-after-claim,Place a citation right after the claim it supports,citations-evidence.qmd,place-citation-after-claim,2026-11-03,psw#476,Quality,shared/writing/citations.md,check-citation-placement
