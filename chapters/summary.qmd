@@ -304,6 +304,10 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Report the missing data](manuscript-submission.qmd#missing-data):
+  how many values are missing and why, which records lack them,
+  what you did about them, what you assumed,
+  and whether another method or assumption changes the answer.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
@@ -577,3 +581,6 @@ Follow its link for the reasons and the exceptions.
   before you see the outcomes.
   Make it specific enough that a colleague would run the same analysis.
   Report each departure from it, with the reason.
+- [Give each revision pass one main job](writing-to-think.qmd#revise-in-passes):
+  the argument first, then the paragraphs, and then the sentences.
+  Ask someone who has not seen the draft to read it.
