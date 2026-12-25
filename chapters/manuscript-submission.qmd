@@ -119,6 +119,8 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 - The Conclusions follow from the results and match the design.
   Use causal language only when the identification strategy supports it,
   and name that strategy.
+- If a [limitation](#limitations) could change the main finding,
+  state it in the abstract.
 - [Check the abstract](citations-evidence.qmd#check-summaries) against the main text,
   and check it again after each correction to the text.
 - Leave out citations, undefined abbreviations,
@@ -191,21 +193,27 @@ Give enough detail that another analyst could reproduce the analysis:
 
 ## Discussion
 
+### Order of the Discussion
+
 A standard Discussion runs through:
 
 1. the principal findings, in one paragraph,
    without repeating the numbers;
 2. comparison with prior work, with citations;
 3. interpretation and possible mechanisms, labeled as interpretation;
-4. limitations, each with its likely direction
+4. [limitations](#limitations), each with its likely direction and size
    and what was done about it,
    covering whichever of these apply:
    - confounding;
    - selection;
    - measurement;
    - generalizability; and
-   - power; and
+   - power, when the interval includes effects that would matter in practice; and
 5. implications for practice, policy, or research.
+
+### Limitations
+
+{{< include manuscript-submission/limitations.qmd >}}
 
 ## Conclusions
 
