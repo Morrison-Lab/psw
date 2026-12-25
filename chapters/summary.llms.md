@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:47:39 (PST)
+Last modified: 2026-12-24 23:55:33 (PST)
 
 > **NOTE:**
 >
@@ -161,6 +161,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Link the name of a set of notes, a book, or a website](../chapters/citations-evidence.llms.md#link-named-sites) to its home page, even when the same sentence links to one of its pages, and put a word between the two links.
 - When a sentence says that the notes already did something, [link the words that name the work](../chapters/citations-evidence.llms.md#link-claims-about-earlier-work) to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.
 - [Link the words that name a theorem, method, or dataset](../chapters/citations-evidence.llms.md#link-the-words) to its source’s page, not a trailing citation. A name that a definition defines takes a citation instead.
+- [Cite the software](../chapters/manuscript-submission.llms.md#cite-software) behind each number, table, and figure, and give its version in the Methods. Cite the software itself as well as the paper or book that its authors ask for.
+- In a manuscript, [cite each dataset](../chapters/manuscript-submission.llms.md#cite-datasets) beside the claim that rests on it, with a permanent identifier, and with its version or the date you downloaded it. If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Order each list of resources from introductory to advanced](../chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty).
@@ -173,10 +175,13 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write to clarify your thinking](../chapters/paper-organization.llms.md#write-to-clarify-your-thinking): write each question or idea down as it comes.
 - [Follow the standard structure](../chapters/paper-organization.llms.md#standard-paper-structure) of a research paper.
+- [Choose one contribution for the paper](../chapters/paper-organization.llms.md#one-contribution), and state it in the title. Outline the paper with one sentence for each paragraph before you draft it.
+- [Answer the question on the first page](../chapters/paper-organization.llms.md#analysis-reports) of a data analysis report, with the uncertainty and with what the data cannot settle. Give each question its own section, and put code, diagnostic plots, and full tables in an appendix. List there each analysis that you tried and dropped, and say in the main text how many there were.
 - [Keep a road map in step with the document](../chapters/paper-organization.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
 - [Give a summary table one column per group](../chapters/paper-organization.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
+- [Line up the numbers in a table for comparison](../chapters/paper-organization.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): write a verb phrase or a statement of the result. Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Keep hyperlinks out of div titles](../chapters/paper-organization.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Terms and evidence”.
@@ -185,12 +190,21 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Link a one-page module directly in the navigation](../chapters/paper-organization.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
+- [State a rule in its general form](../chapters/paper-organization.llms.md#rule-before-case), then its scope, and then the case that prompted it. A lesson starts from a problem instead.
 - Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and move from there to the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Give each paragraph one topic, and state it in the first sentence](../chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence). Start that sentence from an idea that the reader already has. To check a draft, read only the first sentence of each paragraph.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
+- When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
+- [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
+- [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer.
+- [Report each estimate with its interval, and its *P* value if you computed one](../chapters/manuscript-submission.llms.md#significance), and do not sort findings into significant and nonsignificant.
+- [Give the rate or risk in each group](../chapters/manuscript-submission.llms.md#absolute-and-relative) beside a ratio, and say whether a change is in percentage points or in percent.
+- [Describe a confidence interval by its method](../chapters/manuscript-submission.llms.md#interval-misreadings), not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.
+- [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/manuscript-submission.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
+- [Give the number](../chapters/manuscript-submission.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
@@ -332,5 +346,6 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
 - [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
 - [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
+- [Give each revision pass one main job](../chapters/writing-to-think.llms.md#revise-in-passes): the argument first, then the paragraphs, and then the sentences. Ask someone who has not seen the draft to read it.
 
 Back to top

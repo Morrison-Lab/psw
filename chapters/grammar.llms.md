@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:47:39 (PST)
+Last modified: 2026-12-24 23:55:33 (PST)
 
 > **NOTE:**
 >
@@ -226,7 +226,7 @@ A limiting word such as “only” or “even” can attach to more than one par
 >
 > **Example 12 (Placing “only” before what it limits)**  
 >
-> > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter) to zero.
+> > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) to zero.
 > >
 > > ✅ The lasso sets only some coefficients to zero.
 >
