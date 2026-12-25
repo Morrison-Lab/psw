@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 11:05:31 (PST)
+Last modified: 2026-12-25 11:16:09 (PST)
 
 > **NOTE:**
 >
@@ -416,9 +416,9 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Supply a new number](../chapters/assessment.llms.md#ask-for-one-task-per-question) when one part needs the answer to an earlier part.
 - [Write the solution and its rubric](../chapters/assessment.llms.md#ask-for-one-task-per-question) with the question.
 - [Leave room for a complete answer](../chapters/assessment.llms.md#match-the-space-to-the-answer), and check it in the rendered student PDF. Start each question on its own page by default.
-- [Work the exam from the student copy](../chapters/assessment.llms.md#work-the-exam-as-a-student) before you give it, then compare your answers with the key.
-- [Tie each wrong option to a mistake](../chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) that students make. Two good wrong options are enough.
-- [Remove wording that gives the answer away](../chapters/assessment.llms.md#remove-clues-to-the-answer), such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, “always”, or “never”.
+- [Work the exam from the student copy](../chapters/assessment.llms.md#work-the-exam-as-a-student) before you give it, then compare your answers with the key, and ask a colleague to review the questions.
+- [Tie each wrong option to a mistake](../chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) that students make. Two good wrong options are enough, and more help only when each one matches a mistake. Allow for guesses when you set the pass mark.
+- [Remove wording that gives the answer away](../chapters/assessment.llms.md#remove-clues-to-the-answer), such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, “always”, or “never”. Check that no question helps to answer another, and vary the position of the correct option.
 - [Ask each multiple-choice question in full](../chapters/assessment.llms.md#remove-clues-to-the-answer), without a negative such as “not true” and without information that no option needs.
 - [Count how often students chose each option](../chapters/assessment.llms.md#learn-from-the-wrong-answers), then explain common mistakes in class and in the notes. Replace a wrong option that almost no one chose, or drop it. Check the key, and then the wording, of a question that strong students missed as often as the others did.
 - [Compare the alignment plan with the course](../chapters/assessment.llms.md#learn-from-the-wrong-answers) when most students missed every question on one objective.

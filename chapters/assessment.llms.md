@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 11:05:31 (PST)
+Last modified: 2026-12-25 11:16:09 (PST)
 
 > **NOTE:**
 >
@@ -102,6 +102,8 @@ Give each question room for a complete answer.
 
 Work the whole exam from the student copy, without the key, before you give it. Working it can reveal missing information, ambiguous wording, and wrong numbers while you can still fix them. Compare your answers with the key when you finish.
 
+Then ask a colleague to review the questions, because the author can miss a flaw that another reader sees. Jennings et al. ([2013, 48–50](#ref-jennings2013assessment)) give this advice for multiple-choice questions.
+
 # 5 Give each wrong option a specific error
 
 > **NOTE:**
@@ -133,6 +135,10 @@ The same chapter suggests where to look for mistakes:
 
 Two good distractors are enough, and questions on one exam can have different numbers of options. A literature review found that questions with three options were of similar quality to questions with four or five, and took less time to write and to answer ([Vyas and Supe 2008](#ref-vyas2008multiple)). A later study of exams written by veterinary faculty found no gain from a fourth distractor: questions with four were neither harder than questions with three nor better at separating strong students from weak ones ([Rush et al. 2016](#ref-rush2016impact)). Do not add a distractor that no student would choose, only to reach four or five options.
 
+Jennings et al. ([2013, 49](#ref-jennings2013assessment)) advise at least five options, because a guess is then less often right, but only if you can write four good distractors for the question. On a single question, a guess is right one time in three with three options, and one time in five with five. Guesses alone seldom pass a whole exam: if passing takes 12 right answers out of 20, a student who guesses every answer has about a 1% chance with three options each. Guesses help more when a student knows some of the answers. A student who knows 8 of the 20 answers and guesses the other 12 has about a 61% chance of passing with three options each, and about a 21% chance with five.
+
+This guide’s own advice follows from those numbers. Add an option when you can name the mistake behind it, and allow for guesses when you set the pass mark.
+
 # 6 Remove clues to the answer
 
 A multiple-choice question should be hard only for a student who has not learned the objective. A clue in the wording lets a student find the answer without that knowledge. In the study of veterinary exams, questions with an implausible [distractor](#def-distractor) were easier and separated strong students from weak ones less well ([Rush et al. 2016](#ref-rush2016impact), Results).
@@ -144,6 +150,11 @@ Guidelines for writing questions also warn about these flaws ([Rush et al. 2016]
 - **The correct option repeats a word from the question.** Use the word in every option or in none.
 - **An option is “all of the above”.** A student who recognizes two correct options can choose it without judging the rest. List only specific options.
 - **An option contains “always” or “never”.** Students learn that such options are usually false. Reword the option without the absolute word.
+
+Two more clues show only when you read the exam as a whole ([Jennings et al. 2013, 48–49](#ref-jennings2013assessment)):
+
+- **One question helps to answer another.** Write each question so that no other question supplies its context or its answer.
+- **The correct option is often in the same position.** Vary its position from question to question.
 
 > **NOTE:**
 >
@@ -179,6 +190,8 @@ Back to top
 Biggs, John. 1996. “Enhancing Teaching Through Constructive Alignment.” *Higher Education* 32 (3): 347–64. <https://doi.org/10.1007/BF00138871>.
 
 Ezekiel, Mordecai. 1930. *Methods of Correlation Analysis*. Wiley.
+
+Jennings, David, Tim McMahon, and Paul Surgenor. 2013. *Assessment in Practice*. UCD Teaching; Learning, University College Dublin. <https://hub.teachingandlearning.ie/resource/assessment-in-practice/>.
 
 Rush, Bonnie R., David C. Rankin, and Brad J. White. 2016. “The Impact of Item-Writing Flaws and Item Complexity on Examination Item Difficulty and Discrimination Value.” *BMC Medical Education* 16 (1): 250. <https://doi.org/10.1186/s12909-016-0773-3>.
 
