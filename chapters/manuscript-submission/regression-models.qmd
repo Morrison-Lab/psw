@@ -78,7 +78,7 @@ It fits a [linear regression](@sds:def-linear-regression) to the [`birthwt` data
 > than babies of mothers who did not,
 > among mothers of the same age, race, and weight before pregnancy.
 > We adjusted for these three variables
-> because smokers and nonsmokers may differ in them.
+> because our question compares mothers who are alike in them.
 > This difference describes the two groups,
 > and we do not claim that smoking caused it.
 > *Table note:* Linear regression of birth weight in grams on 189 births,
@@ -90,5 +90,7 @@ It fits a [linear regression](@sds:def-linear-regression) to the [`birthwt` data
 The ❌ version states both estimates as facts, with causal verbs and no interval.
 It also gives the coefficient of the mother's weight as a second finding,
 although the study chose that variable for the comparison by smoking.
+Without the adjustment, the estimated difference is 284 g, not 402 g,
+which is one more reason to name the variables that you adjusted for.
 
 :::
