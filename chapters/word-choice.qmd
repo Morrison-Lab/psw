@@ -217,7 +217,7 @@ no narrower than its argument needs.
 A fact that a proof proves only for one case,
 when the argument works for all cases,
 is a lemma left unextracted
-([Extract a lemma wherever feasible](teaching.qmd)).
+([Extract a lemma wherever feasible](note-units.qmd#build-every-unit-from-smaller-atomic-units)).
 
 > ❌ The mode is an element of the set A at which the density is largest.
 >

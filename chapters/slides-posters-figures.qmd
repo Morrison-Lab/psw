@@ -78,6 +78,10 @@ follow these guidelines:
   so put the slides at one short address that listeners can remember,
   and show that address on the last slide.
 
+# Guidelines for posters {#sec-poster-guidelines}
+
+{{< include slides-posters-figures/posters.qmd >}}
+
 # Presentation and poster resources {#sec-presentation-resources}
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) -
@@ -531,7 +535,7 @@ A contour plot needs its surface beside it, but a surface plot can stand alone.
   but static formats such as PDF, Word, and PowerPoint show no interactive plot,
   so render a static view at a fixed angle there
   (see [Scientific figures](#sec-scientific-figures)
-  and [Make figures accessible](teaching.qmd#make-figures-accessible)).
+  and [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible)).
 - In a Python tab, draw the interactive 3D plot with [plotly](https://plotly.com/python/3d-charts/) too,
   so the R and Python tabs of a figure look alike.
   Keep the `matplotlib` version for the static formats,

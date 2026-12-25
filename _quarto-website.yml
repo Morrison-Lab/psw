@@ -26,12 +26,17 @@ project:
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
+    - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
+    - "!chapters/slides-posters-figures/"
+    - "!chapters/statistical-terms/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
+    - "!chapters/note-units/"
+    - "!chapters/teaching-illustrations/"
     - "!chapters/word-choice/"
     - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
@@ -83,6 +88,7 @@ website:
       - section: "Terms, notation, and evidence"
         contents:
           - chapters/defining-terms.qmd
+          - chapters/statistical-terms.qmd
           - chapters/notation.qmd
           - chapters/mathematical-writing.qmd
           - chapters/citations-evidence.qmd
@@ -103,6 +109,8 @@ website:
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/note-units.qmd
+          - chapters/teaching-illustrations.qmd
           - chapters/exercises.qmd
           - chapters/teaching-code.qmd
           - chapters/assessment.qmd
