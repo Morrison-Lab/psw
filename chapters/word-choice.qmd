@@ -21,6 +21,8 @@ A reader understands a text sooner when its words are plain, precise, and used t
 
 Use words that your readers already know, that set the tone you want, and that add something to the sentence.
 
+{{< slidebreak >}}
+
 ## Prefer words from Old English
 
 I recommend trying to replace Latin-derived words and phrases 
@@ -186,6 +188,8 @@ cut it:
 # Precise words
 
 Each word and each statement should tell the reader exactly what you mean.
+
+{{< slidebreak >}}
 
 ## Avoid vague and metaphorical language
 
@@ -428,6 +432,8 @@ such as *in* for location and *by* for the agent of a passive verb.
 
 A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time.
 
+{{< slidebreak >}}
+
 ## Give a technical word one meaning
 
 A word that names a technical concept keeps that one meaning on every page.
@@ -651,6 +657,8 @@ The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
 
 Words such as "it", "above", "now", and "also" get their meaning from the text or the time around them,
 so a reader can take a different meaning from the one you intend.
+
+{{< slidebreak >}}
 
 ## Name the referent when a closer noun could take the pronoun
 
