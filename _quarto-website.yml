@@ -20,20 +20,26 @@ project:
     # standalone pages, so don't render them directly.
     # A new partial directory needs its own line here, or the site build fails
     # renaming '{stem}-slides.html' (2026-12-02: two partial directories had none).
+    - "!chapters/answering-reviewers/"
     - "!chapters/assessment/"
     - "!chapters/citations-evidence/"
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
     - "!chapters/grammar/"
+    - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/notation/"
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
     - "!chapters/referring-to-terms/"
+    - "!chapters/slides-posters-figures/"
     - "!chapters/statistical-terms/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
+    - "!chapters/note-units/"
+    - "!chapters/teaching-illustrations/"
+    - "!chapters/teaching-layout/"
     - "!chapters/word-choice/"
     - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
@@ -104,11 +110,15 @@ website:
         contents:
           - chapters/paper-organization.qmd
           - chapters/manuscript-submission.qmd
+          - chapters/answering-reviewers.qmd
           - chapters/slides-posters-figures.qmd
           - chapters/writing-tools.qmd
       - section: "Other kinds of writing"
         contents:
           - chapters/teaching.qmd
+          - chapters/note-units.qmd
+          - chapters/teaching-illustrations.qmd
+          - chapters/teaching-layout.qmd
           - chapters/exercises.qmd
           - chapters/teaching-code.qmd
           - chapters/assessment.qmd

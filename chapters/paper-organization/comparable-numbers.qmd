@@ -1,0 +1,86 @@
+Numbers are simpler to compare in a column than in a row
+[@gss2018tables, p. 8].
+So lay out each column of numbers for that comparison:
+
+- **Align the numbers to the right**, and align the column's heading with them.
+  Text is aligned to the left. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
+- **Give every number in a column the same number of decimal places**
+  when the column holds one quantity.
+  Add a trailing zero where a number needs one.
+- **Use a font whose digits all have the same width**, if the format lets you choose.
+  In a column that follows these three rules,
+  ones sit under ones and tens under tens,
+  so a longer positive number is always larger than a shorter one.
+- **Separate thousands with a comma:** write "21,198", not "21198",
+  unless the journal asks for another separator.
+- **Order the rows by the numbers** that the text discusses,
+  unless the rows have an order of their own, such as age groups or doses.
+  An alphabetical order helps only a reader who looks up one row.
+- **Keep one order of rows.**
+  When several tables list the same groups,
+  choose one order and keep it in all of them.
+
+A table that has [one column per group](#summary-table-by-group) follows these rules in part.
+Each of its rows holds a different variable,
+so its rows keep the order in which the text discusses the variables.
+
+Guidelines for tables in ecology ask for the first three rules [@remshard2023design].
+The same paper checked the tables in published articles:
+"only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns".
+The guidance for British official statistics asks for alignment to the right,
+equal decimal places, and commas between thousands [@gaf2022tables].
+
+Ranking the rows emphasizes the relative positions of the entries,
+even when random variation largely determines those positions [@gss2018tables, p. 10].
+So when the differences between neighboring rows could be due to chance,
+keep a standard order instead, such as the one that earlier papers on the topic use.
+
+::: {#exm-comparable-numbers}
+
+# The populations of the Pacific states
+
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example is about setting numbers in a table, so the reader compares two tables -->
+R's `state.x77` data give the estimated population of each US state in 1975. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+
+❌ @tbl-states-uneven lists the states alphabetically,
+with its numbers aligned to the left and its shares rounded unevenly. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
+
+::: {#tbl-states-uneven}
+
+| State | Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --> | Share of the five states (%) |
+| :--- | :--- | :--- |
+| Alaska | 365 | 1.29 |
+| California | 21198 | 75 |
+| Hawaii | 868 | 3.07 |
+| Oregon | 2284 | 8.1 |
+| Washington | 3559 | 12.6 |
+
+Estimated populations of the five Pacific states of the US, 1975, in alphabetical order. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+
+:::
+
+✅ @tbl-states-lined-up holds the same data, ordered by population. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+
+::: {#tbl-states-lined-up}
+
+| State | Population (thousands) <!-- check-term-links: allow: the number of people in a state, not a statistical population --> | Share of the five states (%) |
+| :--- | ---: | ---: |
+| California | 21,198 | 75.0 |
+| Washington | 3,559 | 12.6 |
+| Oregon | 2,284 | 8.1 |
+| Hawaii | 868 | 3.1 |
+| Alaska | 365 | 1.3 |
+
+Estimated populations of the five Pacific states of the US, 1975, from largest to smallest. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+The shares add to 100.1
+because each one is rounded.
+
+:::
+
+In @tbl-states-lined-up, the lengths of the numbers already show
+that California has far more people than the other four states.
+In @tbl-states-uneven, the 8 of Hawaii's 868 sits above the 2 of Oregon's 2284,
+so the reader has to count digits to see which population is larger. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+
+:::

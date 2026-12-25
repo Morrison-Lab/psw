@@ -32,6 +32,8 @@ who thinks without writing only thinks that they are thinking [@lamport2019think
 
 # Standard paper structure
 
+## Put the sections in the usual order
+
 Most scientific papers follow the IMRaD structure:
 
 - **Introduction**: Present the research question and background
@@ -56,6 +58,14 @@ or cut it to what does not change,
 as psc's rule to
 [avoid hard-coding data](https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data)
 says of every prose list.
+
+## Build the paper around one contribution {#one-contribution}
+
+{{< include paper-organization/one-contribution.qmd >}}
+
+## Answer first in a data analysis report {#analysis-reports}
+
+{{< include paper-organization/analysis-reports.qmd >}}
 
 # Organizing the Results section
 
@@ -153,6 +163,10 @@ when figures are added, removed, or reordered.
 ## Give a summary table one column per group {#summary-table-by-group}
 
 {{< include paper-organization/summary-table-by-group.qmd >}}
+
+## Line up the numbers in a table for comparison {#comparable-numbers}
+
+{{< include paper-organization/comparable-numbers.qmd >}}
 
 ## Manuscript layout for journal submission {#sec-submission-layout}
 
@@ -546,6 +560,10 @@ Where you can only edit the comment,
 replace its text with what is now true,
 and do not describe what it used to say.
 
+## State a rule before the case that prompted it {#rule-before-case}
+
+{{< include paper-organization/rule-before-case.qmd >}}
+
 ## Keep the narrative intact when you insert or remove content
 
 An edit that inserts or removes a passage also changes the text around it
@@ -612,9 +630,22 @@ so the example reads as an application of the result.
 
 :::
 
-## Make each paragraph follow from the one before
+## Order paragraphs for the reader
+
+The start of each paragraph should show the reader what the paragraph is about
+and why it comes next.
+
+### Make each paragraph follow from the one before
 
 {{< include paper-organization/narrative-flow.qmd >}}
+
+### Begin a paragraph with its topic sentence
+
+{{< include paper-organization/topic-sentence.qmd >}}
+
+## Check that the document does not contradict itself {#check-for-contradictions}
+
+{{< include paper-organization/check-for-contradictions.qmd >}}
 
 ## Links to videos and other media
 
