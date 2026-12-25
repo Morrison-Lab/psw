@@ -126,6 +126,10 @@ Follow its link for the reasons and the exceptions.
 - [Give each covariate a letter that suggests what it measures](notation.qmd#naming-covariates-and-their-coefficients),
   and subscript its coefficient, its [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient, and any interaction coefficient with the same letters,
   as $\coef{w}$, $\hcoef{w}$, and $\hcoef{wa}$, not $\coef{1}$.
+- [Develop the notation for an analysis from its data and its question](notation.qmd#developing-the-notation-for-one-analysis):
+  index each level of the data,
+  write the question in symbols before you choose a model,
+  and list every symbol in a table with its units and its column.
 - [Write out notational shorthands](notation.qmd#writing-out-notational-shorthands),
   such as the limits of a sum.
 
