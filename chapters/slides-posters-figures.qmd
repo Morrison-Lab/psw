@@ -125,7 +125,7 @@ A scatterplot of each can, as @fig-anscombe shows:
 - Dataset 1 is roughly linear, with scatter.
 - Dataset 2 follows a smooth curve.
 - Dataset 3 is an exact line with a single outlier.
-- Dataset 4 has the same x-coordinate in all but one of its pairs.
+- Dataset 4 has the same $x$-coordinate in all but one of its pairs.
 
 ```{r}
 #| label: fig-anscombe
@@ -144,8 +144,8 @@ A scatterplot of each can, as @fig-anscombe shows:
 #| echo: false
 
 # stack the four datasets, which R stores as columns x1 to x4 and y1 to y4
-x_values <- anscombe[, 1:4] |> unlist()
-y_values <- anscombe[, 5:8] |> unlist()
+x_values <- c(anscombe$x1, anscombe$x2, anscombe$x3, anscombe$x4)
+y_values <- c(anscombe$y1, anscombe$y2, anscombe$y3, anscombe$y4)
 n_pairs <- nrow(anscombe)
 dataset_names <- paste("Dataset", 1:4) |> rep(each = n_pairs)
 quartet <- tibble::tibble(
