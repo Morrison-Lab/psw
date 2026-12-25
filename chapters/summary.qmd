@@ -301,9 +301,10 @@ Follow its link for the reasons and the exceptions.
   State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
   Read the page top to bottom as a student meeting it for the first time.
 - [Compare the document's statements with each other](paper-organization.qmd#check-for-contradictions):
+  numbers with each other,
   general statements with the numbers that they cover,
   confident statements with the stated limitations,
-  and each new passage with the section that it joins.
+  and each new passage with the old text on the same subject.
 - [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
