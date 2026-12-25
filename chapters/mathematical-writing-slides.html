@@ -33,6 +33,72 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -272,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 17:27:30 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 17:36:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -502,6 +568,36 @@
 <!-- no-figure: the wording of a comment has nothing to plot -->
 </div>
 <p>When you review a revision, look at each formula on the removed lines, and find it again on the added lines or at the place the passage now links to.</p>
+<h4 id="state-an-analysis-as-a-formula-when-you-ask-for-code">State an analysis as a formula when you ask for code</h4>
+<!-- check-sources-record: allow: this file is a section of the mathematical-writing page, not a page of its own -->
+<p>When you ask a person or an AI assistant to implement an analysis, give the formula as well as the sentence. A phrase such as “adjusting for sex” fits several models, and each model leads to different code. Whoever writes the code picks one of them, and may not tell you that there was a choice. A formula with every symbol defined makes that choice yours. It also gives you a statement to check the code against.</p>
+<p>A request for an analysis gives:</p>
+<ul>
+<li>the outcome and each <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate" class="cross-site-xref">covariate</a>, with its symbol, its units, and the name of its column in the data;</li>
+<li>the model as a displayed formula;</li>
+<li>each assumption that the formula does not show, such as which <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>s are independent;</li>
+<li>the quantity to report, as an <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression" class="cross-site-xref">expression</a> in the model’s <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a>s.</li>
+</ul>
+<div id="exm-math-for-assistants" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Specifying the model in a request for code)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two requests, and there is no quantity to plot -->
+<div class="notation">
+<p>Example 2.2.2 of <span class="citation" data-cites="dobson4e">Dobson and Barnett (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span> gives the birthweight, the estimated gestational age, and the sex of infants born in one hospital. Suppose that you have stored the data with one row per infant, in columns named <code>weight</code>, <code>age</code>, and <code>male</code>.</p>
+<blockquote>
+<p>❌ Regress birthweight on gestational age, adjusting for sex, and report the effect of age.</p>
+<p>✅ Let <span class="math inline">\(\Outvar\)</span> be the birthweight in grams (column <code>weight</code>), let <span class="math inline">\(A\)</span> be the estimated gestational age in weeks (column <code>age</code>), and let <span class="math inline">\(M\)</span> be 1 for a male infant and 0 for a female infant (column <code>male</code>). Fit this <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression model</a> by <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>:</p>
+<p><span id="eq-math-for-assistants"><span class="math display">\[
+\condE{\Outvar}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a + \coef{MA} \, m a.
+\tag{4}\]</span></span></p>
+<p>Here <span class="math inline">\(m\)</span> and <span class="math inline">\(a\)</span> are values of <span class="math inline">\(M\)</span> and <span class="math inline">\(A\)</span>, and <span class="math inline">\(\intcoef\)</span>, <span class="math inline">\(\coef{M}\)</span>, <span class="math inline">\(\coef{A}\)</span>, and <span class="math inline">\(\coef{MA}\)</span> are the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a>s to estimate. Treat the infants as independent.</p>
+<p>Report the estimated <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope" class="cross-site-xref">slope</a> in gestational age for each sex, in grams per week: <span class="math inline">\(\hcoef{A}\)</span> for female infants and <span class="math inline">\(\hcoef{A} + \hcoef{MA}\)</span> for male infants.</p>
+</blockquote>
+<p>The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product <span class="math inline">\(m a\)</span> has one slope, and the model in <a href="#/eq-math-for-assistants" class="quarto-xref">Equation&nbsp;4</a> has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.</p>
+</div>
+</div>
+<p>Type the LaTeX directly into the request. GitHub <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions">renders LaTeX math</a> in issues, discussions, pull requests, wikis, and Markdown files, so a collaborator reads the formula in the same issue that an assistant works from. GitHub does not load the <a href="../chapters/notation.html#using-shared-macros">shared macros</a> of your notes. Write standard LaTeX there:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a aria-label="1"></a>$$E<span class="co">[</span><span class="ot">Y \mid M = m, A = a</span><span class="co">]</span> = \beta_0 + \beta_M m + \beta_A a + \beta_{MA} m a$$</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>When the code comes back, match each part of the formula to the line that computes it. If a part has no line, or a line has no part, find out why before you use the output.</p>
 </section>
 <section id="introduce-a-theorem-with-a-sentence" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Introduce a theorem with a sentence</h2>
@@ -510,7 +606,7 @@
 
 <p>The line before a theorem, lemma or algorithm should be a complete sentence, or end with a colon. Do not let a heading such as “Theorem” finish a sentence that began above it.</p>
 <div id="exm-introduce-theorem" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Introducing a theorem)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Introducing a theorem)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This gives the following <strong>Theorem.</strong> <span class="math inline">\(G(x)\)</span> is increasing.</p>
 <p>✅ Next we prove a result about monotonicity. <strong>Theorem.</strong> The function <span class="math inline">\(G(x)\)</span> defined in equation (3) is increasing. <!-- check-term-links: allow --></p>
@@ -539,24 +635,24 @@
 </ul>
 <p>In a proof, a sentence such as “so <span class="math inline">\(A = B\)</span>” or “this gives <span class="math inline">\(A = B\)</span>” hides the result in the middle of a line. Put the equation in a display and let the sentence introduce it. Use inline math for symbols and short expressions inside a sentence, not for the equation the reader is meant to remember.</p>
 <div id="exm-key-equation-displayed" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Displaying the normal equations)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Displaying the normal equations)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Setting the gradient to zero yields <span class="math inline">\(\stprod{\design} \vcoef = \tp{\design} \vy\)</span>.</p>
 <p>✅ Setting the gradient to zero yields the normal equations:</p>
-<p><span id="eq-normal-equations-displayed"><span class="math display">\[\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{4}\]</span></span></p>
+<p><span id="eq-normal-equations-displayed"><span class="math display">\[\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{5}\]</span></span></p>
 </blockquote>
 <p>In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.</p>
 <!-- no-figure: where an equation sits on the page has nothing to plot -->
 </div>
 <p><span id="punctuate-displayed-formulas"></span> A displayed formula is part of the sentence around it, so it ends with the punctuation that the sentence needs at that point: a comma when the sentence goes on after the display, and a period when the sentence ends with it <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. Put a colon before a display only where the sentence would take one with the formula written inline, such as after the complete clause “Setting the gradient to zero yields the normal equations” above.</p>
 <div id="exm-punctuate-display" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Punctuating a display)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Punctuating a display)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> of the outcomes is:</p>
-<p><span id="eq-punctuate-display-bad"><span class="math display">\[\smean{\outvar} = \avgin \outvari \tag{5}\]</span></span></p>
+<p><span id="eq-punctuate-display-bad"><span class="math display">\[\smean{\outvar} = \avgin \outvari \tag{6}\]</span></span></p>
 <p>where <span class="math inline">\(\nobs\)</span> is the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observations</a>.</p>
 <p>✅ The sample mean of the outcomes is</p>
-<p><span id="eq-punctuate-display-good"><span class="math display">\[\smean{\outvar} = \avgin \outvari, \tag{6}\]</span></span></p>
+<p><span id="eq-punctuate-display-good"><span class="math display">\[\smean{\outvar} = \avgin \outvari, \tag{7}\]</span></span></p>
 <p>where <span class="math inline">\(\nobs\)</span> is the number of observations.</p>
 </blockquote>
 <p>In the ❌ version the colon splits the verb “is” from what follows it, and the display has no comma before the “where” clause that finishes the sentence. Read aloud, the ✅ version is one sentence.</p>
@@ -600,7 +696,7 @@
 
 <p>A proof, or any derivation that supports a result, never cites a solution to an exercise. A solution answers an exercise for the reader who attempted the exercise, so the solution is not a result that other arguments can build on. Follow each solution that contains a reusable result with a result div (a theorem, lemma, corollary or proposition) that states the claim. The test is whether the solution contains a result that other arguments could use, not whether any later argument currently relies on it. Cite that result div in every argument that uses the claim.</p>
 <div id="exm-cite-results" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Citing a result div)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Citing a result div)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>Proof.</strong> By Solution 9 and Solution 10, the claim holds.</p>
 <p>✅ <strong>Proof.</strong> By Lemma 4 and Lemma 5, the claim holds.</p>
@@ -622,7 +718,7 @@
 
 <p>Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.</p>
 <div id="exm-never-inline" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>Proof.</strong> By the chain rule, <span class="math inline">\(\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)\)</span>, where <span class="math inline">\(\resid_i\)</span> is the residual and <span class="math inline">\(\vfeatmap(\vx_i)\)</span> the design vector, and summing over <span class="math inline">\(i\)</span> gives the claim.</p>
 <p>✅ <strong>Proof.</strong> Lemma 4 gives the gradient of each summand, and Lemma 5 says that the gradient of a sum is the sum of the gradients, so the gradient of the total is the sum of <span class="math inline">\(2 \resid_i \vfeatmap(\vx_i)\)</span> over <span class="math inline">\(i\)</span>.</p>
@@ -637,7 +733,7 @@
 
 <p>When a new <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimators</a>.</p>
 <div id="exm-frame-as-standard-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero. <!-- check-term-links: allow: a cross term is a summand of an expanded square, not a defined term --></p>
 <p>✅ The prediction <span class="math inline">\(\predvalf{\predvar}\)</span> is a one-dimensional <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a> of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> mean <span class="math inline">\(\truemeanf{\predvar}\)</span>, and its expected squared estimation error <span class="math inline">\(\ESEE{\predvalf{\predvar}}\)</span> is its <a href="https://morrison-lab.github.io/sds/estimation.html#def-mse">mean squared error</a> as that estimator. So the <a href="https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance">mean squared error decomposition</a> splits that estimation error into the squared <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a> plus the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of the prediction.</p>
@@ -653,7 +749,7 @@
 
 <p>Halmos advises “avoid the use of irrelevant symbols” and states the rule in its showy form as “use no letter only once” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A symbol that appears once, in the sentence that introduces it, adds a name for the reader to hold and nothing to use it for. Delete the symbol, or use it in the statement that needs it.</p>
 <div id="exm-superfluous-symbol" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Deleting a symbol that is named and never used)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Deleting a symbol that is named and never used)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Every continuous real-valued <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <span class="math inline">\(f\)</span> on a compact space is bounded.</p>
 <p>✅ Every continuous real-valued function on a compact space is bounded.</p>
@@ -662,7 +758,7 @@
 </div>
 <p>When you apply a displayed relation to a second object, name the relation or restate it, rather than citing its tag. Halmos calls “<span class="math inline">\(g\)</span> also satisfies (<em>)” ”logical and alphabetical nonsense” and advises ”(</em>) remains satisfied if <span class="math inline">\(f\)</span> is replaced by <span class="math inline">\(g\)</span>”, or, better, giving the relation a name <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 15</a>)</span>. A named relation also lets the reader find it without hunting for a tag.</p>
 <div id="exm-name-the-relation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Naming the relation instead of tagging it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Naming the relation instead of tagging it)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> satisfies Equation 3, which says that the estimator’s expected value equals the parameter. The sample <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> also satisfies Equation 3.</p>
 <p>✅ The sample mean is an unbiased estimator of the <a href="../chapters/defining-terms.html#def-population">population</a> mean. The sample variance is an unbiased estimator of the population variance.</p>
@@ -678,7 +774,7 @@
 
 <p>When a later result treats a parallel or more general case, Halmos advises that “it is a big help to the reader if you use the same words in the same order for as long as possible, and then, with a proper roll of drums, emphasize the difference” <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>. He adds that listing the shared conditions and dropping one is not enough; say which condition changed <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 11</a>)</span>.</p>
 <div id="exm-parallel-wording" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Defining the lasso in the words of the ridge definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Defining the lasso in the words of the ridge definition)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The ridge estimate minimizes the <a href="../chapters/defining-terms.html#def-rss">residual sum of squares</a> plus a penalty on the size of the coefficients, which is the sum of their squares. The lasso estimate is the vector of coefficients with the smallest penalized fit, where the penalty adds up the absolute values.</p>
 <p>✅ The ridge estimate minimizes the residual sum of squares plus a penalty equal to the sum of the squared coefficients. The lasso estimate minimizes the residual sum of squares plus a penalty equal to the sum of the absolute values of the coefficients. The two definitions differ only in the penalty.</p>
@@ -695,7 +791,7 @@
 
 <p>Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem <span class="citation" data-cites="halmos1970write">(<a href="#/references" role="doc-biblioref" onclick="">Halmos 1970, sec. 10</a>)</span>. A reasoning word in a statement (“so”, “because”) is a separate fault, and <a href="../chapters/teaching.html#build-every-unit-from-smaller-atomic-units">Build every unit from smaller atomic units</a> covers it.</p>
 <div id="exm-one-sentence-statement" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Moving an aside out of a statement)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Moving an aside out of a statement)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Without loss of generality, let <span class="math inline">\(x &gt; 0\)</span>. Moreover, the sequence converges.</p>
 <p>✅ If <span class="math inline">\(x &gt; 0\)</span>, then the sequence converges.</p>
@@ -714,7 +810,7 @@
 <p>When a result has a customary name, such as “Hoeffding’s inequality” or “the bias-variance decomposition”, put the name first, then a colon, then the sentence. The name lets a reader find the result under the name other sources use, and the sentence says what the result states.</p>
 <p>The title may leave out hypotheses that the statement gives, such as “if the step size is small enough”. The statement itself still stands alone, as the <a href="#/state-a-theorem-in-one-short-sentence">State a theorem in one short sentence</a> section asks. This rule covers results only: a definition’s title names the <a href="../chapters/defining-terms.html#def-term">term</a> it defines, and an example’s title names what the example does.</p>
 <div id="exm-result-title-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Turning result titles into sentences)</strong></span> These titles come from the <a href="https://morrison-lab.github.io/lds/">machine learning notes</a>.</p>
+<p><span class="theorem-title"><strong>Example 22 (Turning result titles into sentences)</strong></span> These titles come from the <a href="https://morrison-lab.github.io/lds/">machine learning notes</a>.</p>
 <blockquote>
 <p>❌ Derivative of the logistic function <!-- check-term-links: allow: quoted title, not a use of the term --></p>
 <p>✅ The derivative of the logistic function is its value times one minus its value <!-- check-term-links: allow: quoted title, not a use of the term --></p>
@@ -732,7 +828,7 @@
 
 <p>The statement of a result says what its title says twice more: once in words, as a sentence close to the title’s, and once in full mathematical notation. The sentence in words lets a reader check that the statement is the result the title promises, and the formula is what a reader uses in a calculation or a proof. Put the sentence first, then the formula in a display. The sentence adds the hypotheses the title leaves out, in words and in math. It also names its symbols, so that the formula after it needs no further explanation.</p>
 <div id="exm-result-statement-two-forms" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (The logistic derivative in words and in symbols)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (The logistic derivative in words and in symbols)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>The derivative of the logistic function is its value times one minus its value</strong> <!-- check-term-links: allow: quoted title, not a use of the term --></p>
 <p>For every <span class="math inline">\(\predvar\)</span>, <span class="math inline">\(\dexpitf{\predvar} = \expitf{\predvar}\paren{1 - \expitf{\predvar}}\)</span>.</p>
@@ -751,16 +847,16 @@
 
 <p>Name every hypothesis of a result in words, and write the condition in math beside the words. The same holds for every condition in a definition. Write “a nonnegative random variable <span class="math inline">\(X\)</span> (<span class="math inline">\(X \ge 0\)</span>)” and “a positive number <span class="math inline">\(a\)</span> (<span class="math inline">\(a &gt; 0\)</span>)”, not “a random variable <span class="math inline">\(X\)</span> with <span class="math inline">\(X \ge 0\)</span>” and “for every <span class="math inline">\(a &gt; 0\)</span>”. A reader who meets a result first asks when it applies. A condition written only as an inequality answers that question in symbols, which the reader has to translate before reading on. The word (“nonnegative”, “finite”, “nonzero”) also names a property that the reader can recognize in other results, and look up when it is new. The formula for a condition must follow its words, because it states the condition exactly and gives a proof or a later step the inequality it uses.</p>
 <div id="exm-hypotheses-in-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 23 (Markov’s inequality with its hypotheses in words)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 24 (Markov’s inequality with its hypotheses in words)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Let <span class="math inline">\(X\)</span> be a random variable with <span class="math inline">\(X \ge 0\)</span> and <span class="math inline">\(\E{X} &lt; \infty\)</span>. Then for every <span class="math inline">\(a &gt; 0\)</span>:</p>
 <p><span id="eq-markov-hypotheses-symbols"><span class="math display">\[
 \Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{7}\]</span></span></p>
+\tag{8}\]</span></span></p>
 <p>✅ Let <span class="math inline">\(X\)</span> be a nonnegative random variable (<span class="math inline">\(X \ge 0\)</span>) with a finite expected value (<span class="math inline">\(\E{X} &lt; \infty\)</span>), and let <span class="math inline">\(a\)</span> be a positive number (<span class="math inline">\(a &gt; 0\)</span>). Then the probability that <span class="math inline">\(X\)</span> is at least <span class="math inline">\(a\)</span> is at most <span class="math inline">\(\E{X}\)</span> divided by <span class="math inline">\(a\)</span>:</p>
 <p><span id="eq-markov-hypotheses-words"><span class="math display">\[
 \Prf{X \ge a} \le \frac{\E{X}}{a}.
-\tag{8}\]</span></span></p>
+\tag{9}\]</span></span></p>
 </blockquote>
 <p>The ❌ statement gives all three hypotheses as inequalities, so the reader has to translate each one to learn what the result needs: a nonnegative random variable, a finite expected value, and a positive threshold. The ✅ statement names each condition in words, writes the same condition in math beside the words, and says the conclusion in words before the formula.</p>
 </div>
@@ -771,7 +867,7 @@
 
 <p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say <a href="../chapters/grammar.html#state-what-a-necessity-word-is-for">what it is needed for</a>. When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the <a href="../chapters/defining-terms.html#guidelines-for-defining-terms">Guidelines for defining terms</a> section says.</p>
 <div id="exm-state-every-hypothesis" class="theorem example">
-<p><span class="theorem-title"><strong>Example 24 (Adding convexity to the one-sided derivative test)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 25 (Adding convexity to the one-sided derivative test)</strong></span> &nbsp;</p>
 <!-- check-page-figures: allow: the page states writing rules about mathematical statements, and no figure shows one -->
 <!-- no-figure: the example compares two statements of a result, so there is no data, model, or result to plot -->
 <blockquote>
@@ -781,7 +877,7 @@
 <p>The cube function, <span class="math inline">\(f(x) = x^3\)</span>, meets every hypothesis of the ❌ statement at <span class="math inline">\(c = 0\)</span>, because both of its one-sided derivatives there are <span class="math inline">\(0\)</span>. Yet <span class="math inline">\(f(x) &lt; f(0)\)</span> for every negative <span class="math inline">\(x\)</span>, so <span class="math inline">\(0\)</span> is not even a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-local-minimizer">local minimizer</a>. The cube function is not convex, so the ✅ statement does not apply to it. The two statements differ only in the convexity hypothesis. <a href="https://github.com/Morrison-Lab/mds/pull/950">mds#950</a> adds the ✅ version to the <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a>, with this counterexample in a remark after it. The symbols <span class="math inline">\(f\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(x\)</span> are generic, because no shared macro names an arbitrary function or point.</p>
 </div>
 <div id="exm-title-a-counterexample-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 25 (Titling a remark about graphs with loops)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 26 (Titling a remark about graphs with loops)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two titles, so there is no data, model, or result to plot -->
 <p>The <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-paths">theorem on tree paths</a> covers only graphs with no loops. <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#rem-tree-paths-loops">A remark after it</a> gives the counterexample: a graph with one vertex and one loop.</p>
 <blockquote>
@@ -1249,6 +1345,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-clement1982algebra" class="csl-entry" role="listitem">
 Clement, John. 1982. <span>“Algebra Word Problem Solutions: Thought Processes Underlying a Common Misconception.”</span> <em>Journal for Research in Mathematics Education</em> 13 (1): 16–30. <a href="https://doi.org/10.2307/748434">https://doi.org/10.2307/748434</a>.
+</div>
+<div id="ref-dobson4e" class="csl-entry" role="listitem">
+Dobson, Annette J., and Adrian G. Barnett. 2018. <em>An Introduction to Generalized Linear Models</em>. 4th ed. CRC Press. <a href="https://doi.org/10.1201/9781315182780">https://doi.org/10.1201/9781315182780</a>.
 </div>
 <div id="ref-halmos1970write" class="csl-entry" role="listitem">
 Halmos, Paul R. 1970. <span>“How to Write Mathematics.”</span> <em>L’Enseignement Math<span>é</span>matique</em> 16. <a href="https://doi.org/10.5169/seals-43857">https://doi.org/10.5169/seals-43857</a>.

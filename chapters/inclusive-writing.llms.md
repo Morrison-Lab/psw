@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 17:27:30 (PST)
+Last modified: 2026-12-24 17:36:02 (PST)
 
 > **NOTE:**
 >
@@ -253,6 +253,13 @@ Readers find text easier to follow when each part has one purpose, and when part
 > ❌ A paragraph that starts with the history of the method, moves on to its assumptions, and states its main use in the last sentence.
 >
 > ✅ A paragraph that starts with “Use cross-validation to choose a tuning parameter”, and then explains how.
+
+Aim for at most 150 words in a paragraph, and split a paragraph of more than 250 words. The U.S. federal plain language guidelines give both limits, and they recommend three to eight sentences in a paragraph ([Plain Language Action and Information Network 2026](#ref-plainlanguage_gov), Write short paragraphs). Treat a long paragraph as a sign that it may hold two topics:
+
+- **Two topics:** start a new paragraph where the second topic starts.
+- **One topic:** look for a list, a table, or an aside that you can take out of the paragraph.
+
+Vary the length of your paragraphs within those limits. The same guidelines accept “an occasional one-sentence paragraph”, and they warn that [paragraphs of equal length](../chapters/avoid-cliches.llms.md#formatting-habits) make writing choppy.
 
 [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) and the [Paper organization](../chapters/paper-organization.llms.md) chapter cover lists and headings in more detail.
 
