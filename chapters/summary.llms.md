@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 13:37:36 (PST)
+Last modified: 2026-12-25 13:51:29 (PST)
 
 > **NOTE:**
 >
@@ -188,6 +188,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Cite the software](../chapters/manuscript-submission.llms.md#cite-software) behind each number, table, and figure, and give its version in the Methods. Cite the software itself as well as the paper or book that its authors ask for.
 - In a manuscript, [cite each dataset](../chapters/manuscript-submission.llms.md#cite-datasets) beside the claim that rests on it, with a permanent identifier, and with its version or the date you downloaded it. If you used a copy from a package or a website, name the copy and cite the work that first published the data.
 - [Link the part of the page you drew on](../chapters/citations-evidence.llms.md#link-the-part), through its heading id, not the top of the page.
+- [Name a theorem, figure, or section in another online document](../chapters/citations-evidence.llms.md#name-outside-results). Do not type its number, which can change when the document’s author adds, moves, or removes an item. Give a number only for a fixed version, such as one edition of a book.
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Order each list of resources from introductory to advanced](../chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty).
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.

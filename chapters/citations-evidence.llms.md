@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 13:37:36 (PST)
+Last modified: 2026-12-25 13:51:29 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -401,6 +401,31 @@ When a link credits or supports one part of a long web page, such as a section o
 >
 > The second version takes the reader straight to the section it names.
 
+When you link to a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), figure, or section in another online document, write the item’s name. Do not type its number. A tool such as [Quarto](https://quarto.org/) numbers these items by their order in the document. When the document’s author adds, moves, or removes an item, the number of the item that you cite can change. Your sentence keeps the old number. A link checker reports no error if the link still opens the right item. If the item has no name, say what the item states or shows.
+
+A name also helps a reader who meets a broken link, because the reader can search for the name.
+
+A number is safe in two cases:
+
+- **The source is a fixed version.** Examples are a published paper and one edition of a book. The numbers in a fixed version do not change, so cite the source with the number as a locator, such as `Theorem 2.1`. If you need a number from a document that can change, link a saved version of the document, such as a tagged release or an archived copy.
+- **The item is in the document that you are writing.** Use a cross-reference, such as `@thm-log-prod`. Quarto then prints the current number each time it builds the document.
+
+For an item on another page of your own website, link to the item’s anchor and write the item’s name.
+
+On the lab’s notes sites, a reference such as `@mds:thm-log-prod` links to an item on another site and prints a label such as “Theorem 3 in Exponentials and Logarithms (Math for Data Science)”. You do not type that number. A filter that these sites add to Quarto looks up the number when your site is built, so the number can be out of date until your next build. To avoid an out-of-date number, type the name as the link text, as in `[logarithm of a product](@mds:thm-log-prod)`.
+
+> **NOTE:**
+>
+> **Example 17 (Naming a theorem in another set of notes)**  
+>
+> The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number) in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes as “Theorem 15”. A sentence that uses the theorem can cite it by number or by name:
+>
+> > ❌ By [Theorem 15](https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-log-prod), the logarithm of 6 is the sum of the logarithms of 2 and 3.
+> >
+> > ✅ By the [logarithm of a product](https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-log-prod) theorem, the logarithm of 6 is the sum of the logarithms of 2 and 3.
+>
+> The theorem later moved to the [Math for Data Science](https://morrison-lab.github.io/mds/) notes, which gave the theorem a new address and a new number. The links in both versions open the theorem at the new address. On 2026-12-25 the theorem was Theorem 3 on its new page, and that page had no Theorem 15. The theorem’s title on the new page was “Logarithm of a product”, so a reader who knew only the name could still find the theorem.
+
 # 7 Number bracketed citations
 
 On the lab’s notes sites, a bracketed citation, `[@key]`, prints as a number, such as \[1\] or \[1, p. 5\]. An in-text citation, `@key`, prints the author name and the number, such as “Hastie et al. \[2\]”. Write `[@key]` when the source supports a claim, and `@key` when the author is the subject of the sentence. Never start a sentence or a list item with a bare `@key` unless the author is its subject. The author list becomes the subject, so a list of such items prints the same author name, such as “Wikipedia contributors \[3\]”, again and again. Write the description first, and end the sentence with the bracketed `[@key]`. The sites get this from the shared citation style and filter in [Morrison-Lab/macros](https://github.com/Morrison-Lab/macros/blob/main/citations/README.md).
@@ -411,7 +436,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 17 (Citing the figure that a layout follows)**  
+> **Example 18 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -425,7 +450,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 18 (Placing a citation after a definition)**  
+> **Example 19 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -441,7 +466,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 19 (Citing one source once in a definition)**  
+> **Example 20 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
 >
@@ -455,7 +480,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 20 (Crediting the source of a definition)**  
+> **Example 21 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
 > >
@@ -475,7 +500,7 @@ If the parts are the items of a list in the source, count the source’s items t
 
 > **NOTE:**
 >
-> **Example 21 (Splitting a sentence about grid search)**  
+> **Example 22 (Splitting a sentence about grid search)**  
 >
 > A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
 >
@@ -533,7 +558,7 @@ When a source uses another name for a defined [term](../chapters/defining-terms.
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 20](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 21](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -559,7 +584,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 22 (Crediting Chebyshev’s inequality)**  
+> **Example 23 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -661,7 +686,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 23 (Naming the author who uses a word)**  
+> **Example 24 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -686,7 +711,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 24 (Dating a claim about a package)**  
+> **Example 25 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
