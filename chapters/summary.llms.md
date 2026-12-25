@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:41:39 (PST)
+Last modified: 2026-12-24 22:54:30 (PST)
 
 > **NOTE:**
 >
@@ -38,7 +38,25 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
-- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/defining-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+- [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
+
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+
+- [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
+
+- [Say which error you mean](../chapters/statistical-terms.llms.md#say-which-error): the quantity measured, the data, and whether it is a sample value or an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
+
+- [Qualify “mean” and “average”](../chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) as population or sample.
+
+- [Make the fitted model the subject](../chapters/statistical-terms.llms.md#make-the-fitted-model-the-subject-not-the-fitting-procedure), not the fitting procedure.
+
+- [Write “prediction rule”](../chapters/statistical-terms.llms.md#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor.
+
+- [Write a predicted value](../chapters/statistical-terms.llms.md#write-a-predicted-value-with-the-predicted-value-macro) with `\predvalf` or `\candpredvalf` where the equation or the sentence names the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) value, and with `\predval` only where neither does.
+
+- [Apply a function to its argument](../chapters/statistical-terms.llms.md#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro’s `f` form.
+
+- [Write “the intercept term”](../chapters/statistical-terms.llms.md#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression, and “the intercept of” a named function for its value at 0.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
 

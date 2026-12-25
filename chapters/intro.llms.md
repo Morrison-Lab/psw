@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 22:41:39 (PST)
+Last modified: 2026-12-24 22:54:30 (PST)
 
 > **NOTE:**
 >
@@ -63,6 +63,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
 
 - Terms, notation, and evidence:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
+  - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
