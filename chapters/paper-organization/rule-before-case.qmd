@@ -1,14 +1,16 @@
+State a rule in its general form first,
+then list the cases that it covers,
+and then show the case that prompted it as an example.
+This order holds for any text that tells its reader what to do:
+
+- a section of a style guide,
+- a coding standard, and
+- a laboratory protocol.
+
 A rule often starts from one case,
 such as a comment on one sentence of a draft.
 A section that opens with that case seems to cover only that case,
 so a reader with a different case may not apply the rule.
-
-Order the section this way:
-
-1. State the rule in its general form.
-2. Give its scope,
-   as a list of the cases that it covers.
-3. Show the case that prompted it as an example.
 
 To find the general form,
 ask why the rule holds in the first case,
@@ -23,7 +25,7 @@ state the narrow rule.
 <!-- no-figure: the example compares two openings of a section -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 
-The [Writing a quantity's symbol on the left](notation.qmd#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about gradients.
+The [Writing a quantity's symbol on the left](notation.qmd#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](@vcods:def-vector-derivative)s.
 A review comment asked for the general principle instead
 ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 
@@ -32,8 +34,11 @@ A review comment asked for the general principle instead
 > ✅ When you state the value of a quantity, write the quantity's symbol as the left-hand side of the expression. <!-- check-term-links: allow: quoted text of the revised section -->
 
 The reason for the rule is that later steps need a symbol to cite,
-and that reason covers a Hessian and a mean function too.
-The revised section lists those cases,
+and that reason covers a [Hessian](@vcods:def-hessian) and a [mean function](@sds:def-mean-function) too.
+The ❌ draft listed those cases,
+but only after several sentences about gradients.
+The ✅ version opens with the rule for every quantity,
+lists the cases next,
 and keeps the gradient as its example.
 
 :::
