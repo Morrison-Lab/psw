@@ -1,0 +1,18 @@
+Not every fitted model is used to predict outcomes,
+so "prediction rule" is a narrower [term](defining-terms.qmd#def-term), not another name for "fitted model". <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term, which this section tells writers to define -->
+Define it in its own `#def-prediction-rule` div
+as a fitted model that is used to predict outcomes at a new covariate value,
+and link it to that definition at its first use.
+Write "the fitted model" for a sentence about the model itself,
+such as its form, its [coefficients](@lds:def-parameter), or its fit to the [training set](@lds:def-training-set).
+Write "the prediction rule" only where the sentence needs the role of predicting a new outcome <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term -->
+to tell it from other uses of the fitted model.
+The verb does not change the term:
+keep writing "the fitted model predicts",
+as the [Make the fitted model the subject, not the fitting procedure](#make-the-fitted-model-the-subject-not-the-fitting-procedure) section requires.
+For example, write "the fitted model has slope 2"
+and "a clinic uses the prediction rule for new patients", <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term -->
+and not "the prediction rule has slope 2". <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term -->
+If the notes once defined "prediction rule" as a span inside the fitted model's definition, <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term -->
+keep that anchor on the new div,
+so that links to it still land there.

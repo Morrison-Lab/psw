@@ -61,11 +61,27 @@ Follow its link for the reasons and the exceptions.
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
-- [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](defining-terms.qmd#name-the-estimand-in-the-estimator),
+- [Define the estimand before its estimator](statistical-terms.qmd#distinguish-estimands-from-estimators):
+  give the two separate notation, and keep that order across the document.
+- [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](statistical-terms.qmd#name-the-estimand-in-the-estimator),
   and add no sentence there, or in a remark right after it, that explains the hat.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
+- [Name the target of each estimator and predictor](statistical-terms.qmd#name-the-target-of-every-estimator-and-predictor):
+  a [prediction](@lds:def-predicted-value) targets the new outcome, not the [population mean](@pds:def-expectation).
+- [Say which error you mean](statistical-terms.qmd#say-which-error):
+  the quantity measured, the data, and whether it is a sample value or an [expectation](@pds:def-expectation).
+- [Qualify "mean" and "average"](statistical-terms.qmd#qualify-mean-and-average-as-population-or-sample) as population or sample.
+- [Make the fitted model the subject](statistical-terms.qmd#make-the-fitted-model-the-subject-not-the-fitting-procedure),
+  not the fitting procedure.
+- [Write "prediction rule"](statistical-terms.qmd#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor. <!-- prose-allow: prediction rule -->
+- [Write a predicted value](statistical-terms.qmd#write-a-predicted-value-with-the-predicted-value-macro)
+  with `\predvalf` or `\candpredvalf` where the equation or the sentence names the [covariate](@sds:def-covariate) value,
+  and with `\predval` only where neither does.
+- [Apply a function to its argument](statistical-terms.qmd#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro's `f` form.
+- [Write "the intercept term"](statistical-terms.qmd#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression,
+  and "the intercept of" a named function for its value at 0.
 - [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
   in the definition div or in a remark right after it.
 - [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
@@ -461,15 +477,15 @@ Follow its link for the reasons and the exceptions.
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
-- [Use real data and compute every number](teaching.qmd#use-real-data-and-compute-every-number).
-- [Check whether a dataset is simulated](teaching.qmd#use-real-data-and-compute-every-number) before presenting it as real,
+- [Use real data and compute every number](teaching-illustrations.qmd#use-real-data-and-compute-every-number).
+- [Check whether a dataset is simulated](teaching-illustrations.qmd#use-real-data-and-compute-every-number) before presenting it as real,
   and give a classification example an outcome whose classes are recorded in the data,
   not classes cut from a continuous variable.
-- [Pair exploratory data analysis with plots](teaching.qmd#pair-exploratory-data-analysis-with-plots).
-- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](teaching.qmd#show-each-idea-applied-and-in-a-figure) section),
+- [Pair exploratory data analysis with plots](teaching-illustrations.qmd#pair-exploratory-data-analysis-with-plots).
+- Show each idea applied and in a figure (see the [Show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) section),
   with one example per div:
   an example that illustrates two divs is split, each half after its own div.
-- [Draw each structure](teaching.qmd#draw-each-structure) that a definition or example names when it has a standard picture,
+- [Draw each structure](teaching-illustrations.qmd#draw-each-structure) that a definition or example names when it has a standard picture,
   such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
 - [Fade worked examples into exercises](exercises.qmd#fade-worked-examples-into-exercises) within a unit.
 - [Leave a step to the reader only as an exercise](exercises.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
@@ -486,7 +502,7 @@ Follow its link for the reasons and the exceptions.
 - Hide a chunk that checks the page's own claims with `#| include: false`,
   and show the analysis itself
   (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).
-- [Make figures accessible](teaching.qmd#make-figures-accessible).
+- [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible).
 - [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
   and in the 3D plot draw the plane at the level,
   so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
