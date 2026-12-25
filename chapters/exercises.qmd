@@ -1,0 +1,66 @@
+---
+title: "Writing exercises"
+format:
+  html: default
+  revealjs:
+    output-file: exercises-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: exercises-handout.pdf
+  docx:
+    output-file: exercises.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, which no figure shows -->
+
+Lecture notes, labs, and problem sets ask students to work through exercises.
+This chapter gives the rules for writing those exercises and their solutions,
+and for placing them in the notes.
+The [Writing for teaching](teaching.qmd#build-the-lecture-from-exercises-and-solutions) chapter
+explains why a lecture is built from exercises.
+The [Designing assessments](assessment.qmd) chapter gives the rules for exam questions.
+
+# Writing one exercise
+
+These rules cover how to word an exercise, how to write its solution,
+and which definition or theorem follows the pair.
+
+## Pair each exercise with its solution
+
+{{< include exercises/pair-with-solution.qmd >}}
+
+## Say what a yes-or-no answer means
+
+{{< include exercises/yes-or-no.qmd >}}
+
+## Give each question's answer its own paragraph
+
+{{< include exercises/one-paragraph-per-answer.qmd >}}
+
+# Placing exercises in the notes
+
+These rules cover when to pose an exercise instead of giving an example or a step,
+which exercises follow each example,
+and how later problem sets return to earlier units.
+
+## Keep each question an exercise, and give examples to definitions and results <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results}
+
+{{< include exercises/question-or-example.qmd >}}
+
+## Leave a step to the reader only as an exercise
+
+{{< include exercises/steps-for-the-reader.qmd >}}
+
+## Follow every example with an exercise and solution <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#follow-every-example-with-an-exercise-and-solution}
+
+{{< include exercises/practice-after-example.qmd >}}
+
+## Fade worked examples into exercises
+
+{{< include exercises/fading.qmd >}}
+
+## Revisit earlier units in later exercises
+
+{{< include exercises/earlier-units.qmd >}}

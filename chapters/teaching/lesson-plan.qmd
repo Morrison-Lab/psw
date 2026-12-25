@@ -14,7 +14,7 @@ have students answer one real question from start to finish:
 3. plot the answer.
 
 Students cannot write this code yet,
-so the first lesson is an exception to the [rule that code belongs in the solution](#pair-each-exercise-with-its-solution).
+so the first lesson is an exception to the [rule that code belongs in the solution](exercises.qmd#pair-each-exercise-with-its-solution).
 Supply the code,
 and explain only as much of it as the question needs.
 Later lessons return to each step in detail.
@@ -114,7 +114,7 @@ and change the case each time in a way that changes what the student must do.
 A student can finish ten copies of one exercise
 by repeating the first answer.
 Spread the exercises over class, lab, and homework,
-as the [rule to revisit earlier units](#revisit-earlier-units-in-later-exercises) asks for whole units.
+as the [rule to revisit earlier units](exercises.qmd#revisit-earlier-units-in-later-exercises) asks for whole units.
 
 For example, exercises on choosing rows can ask for these cases:
 
