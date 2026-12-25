@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 20:13:27 (PST)
+Last modified: 2026-12-24 22:35:01 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -47,7 +47,7 @@ A visitor decides from a few steps away whether to stop at a poster, and often r
 > >
 > > ✅ Ozone in New York averaged 62 parts per billion on days that reached 80 degrees Fahrenheit, and 23 parts per billion on cooler days.
 >
-> The ❌ version names the topic, so a visitor must read the poster to learn what it found.
+> The ❌ version names the topic, so a visitor must read the poster to learn what it found. The ✅ version is one plain sentence, so the poster gives the intervals beside it, and says there that 37 of the 153 days have no ozone reading.
 
 People disagree about how much of a poster the main finding should fill. Mike Morrison’s billboard design, often called \#betterposter, puts one plain sentence across the middle. The geoscientist Martin Trauth [objects](https://www.insidehighered.com/news/2019/06/24/theres-movement-better-scientific-posters-are-they-really-better) that the sentence wastes space that the content needs. Two studies compared the design with traditional posters:
 
