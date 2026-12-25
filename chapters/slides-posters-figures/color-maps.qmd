@@ -1,0 +1,21 @@
+When color shows a value, choose the kind of color map by the kind of data
+[@rougier2014, rule 6]:
+
+- **Values that run from low to high:**
+  for a count, for example, use a sequential map,
+  which goes from light to dark in one hue or a few related hues.
+- **Values on both sides of a meaningful midpoint:**
+  for gains and losses, for example, use a diverging map,
+  which has a neutral color in the middle and a different hue on each side.
+  Set the neutral color at the midpoint, such as zero, not halfway between the smallest and largest values.
+- **Categories with no order:**
+  for species, for example, use a qualitative map,
+  which gives each category a distinct color and suggests no order.
+
+Do not use a rainbow map for ordered values.
+Its colors have no obvious order,
+and its sharp changes of hue look like boundaries that the data may not have.
+
+In ggplot2, `scale_fill_viridis_c()` is a sequential map,
+`scale_fill_gradient2(midpoint = 0)` is a diverging map,
+and `scale_fill_brewer(palette = "Dark2")` is a qualitative map.

@@ -1,0 +1,39 @@
+A reader judges a figure by lengths, positions, and areas before reading the axis labels.
+So choose a scale on which those lengths, positions, and areas match the numbers
+[@rougier2014, rule 7]:
+
+- **Start the axis of a bar chart at zero.**
+  The length of a bar stands for its value,
+  so an axis that starts higher exaggerates every difference.
+  If zero is far from the data, plot each estimate as a dot with its interval instead of a bar.
+- **Give panels that the reader compares the same axis limits.**
+  Software that fits each panel's limits to its own data
+  can make a small difference look as large as a big one.
+  If the panels need different limits, say so in the caption.
+- **Scale a circle's area, not its radius, by the value.**
+  A circle with twice the radius has four times the area.
+  In ggplot2, `scale_size_area()` scales the area,
+  and `scale_radius()` scales the radius.
+- **Avoid pie charts when the reader must compare the parts.**
+  Use dots or bars on one axis.
+
+::: {#exm-misleading-scales}
+
+# A bar chart whose axis does not start at zero
+
+<!-- check-example-placement: allow: the example illustrates the bar-chart rule just above it, which is not a definition or a result -->
+<!-- no-figure: psw's chapters draw no figures yet, and its build installs no plotting package; the example gives the bar heights in the text -->
+<!-- The means are from the birthwt data in the R package MASS: 3055.7 g (n = 115, smoke = 0) and 2771.9 g (n = 74, smoke = 1). -->
+
+In the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS,
+the mean birth weight was 3056 g for the mothers who did not smoke
+and 2772 g for the mothers who did.
+
+- ❌ On an axis that starts at 2700 g,
+  the bars have lengths of 356 and 72,
+  so the first bar is about 5 times as long as the second.
+- ✅ On an axis that starts at 0 g,
+  the first bar is 1.1 times as long as the second,
+  which is the ratio of the two means.
+
+:::

@@ -487,6 +487,11 @@ Follow its link for the reasons and the exceptions.
 - [Plot a quantity that depends on another variable against that variable](slides-posters-figures.qmd#plot-against-the-input), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   such as a conditional mean against its input,
   or against the input that the text discusses when a model has many.
+- [Keep a figure's scale from misleading](slides-posters-figures.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  start bars at zero, give compared panels the same limits,
+  and scale a circle's area, not its radius, by the value.
+- [Pick the kind of color map by the kind of data](slides-posters-figures.qmd#sec-color-maps): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  sequential for low to high, diverging around a midpoint, and qualitative for unordered categories.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.

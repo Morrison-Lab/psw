@@ -296,6 +296,14 @@ For more:
   style HTML articles like Edward Tufte's books and handouts,
   with sidenotes, typography, and tight integration of graphics with text
 
+## Choose a scale that does not mislead {#sec-misleading-scales}
+
+{{< include slides-posters-figures/misleading-scales.qmd >}}
+
+## Match the color map to the data {#sec-color-maps}
+
+{{< include slides-posters-figures/color-maps.qmd >}}
+
 ## Combine panels with Quarto layout or in code {#sec-combine-panels}
 
 A figure or table with several panels can be put together in two places:
