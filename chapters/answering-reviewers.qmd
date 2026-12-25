@@ -1,0 +1,89 @@
+---
+title: "Answering reviewers"
+format:
+  html: default
+  revealjs:
+    output-file: answering-reviewers-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: answering-reviewers-handout.pdf
+  docx:
+    output-file: answering-reviewers.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the example compares the wording of two answers, which no figure shows -->
+
+When a journal asks for a revision,
+you return the revised manuscript with a response to the reviewers.
+The editor reads the response first,
+to decide whether the revision answers the reviews.
+So write a response that the editor can check
+without searching the manuscript.
+Most rules in this chapter come from William Noble's
+"Ten simple rules for writing a response to reviewers" [@noble2017ten].
+
+# Lay out the response
+
+- **Start with an overview.**
+  Summarize the main changes,
+  and name the concerns that several reviewers raised.
+- **Copy every comment in full.**
+  Put your answer directly under it.
+- **Give the comments, your answers, and the quoted manuscript text different styles.**
+  Explain the styles at the start.
+
+# Answer each request
+
+- **Leave no request unanswered.**
+  When one comment makes two requests,
+  split it and answer each one.
+- **Open with the answer.**
+  Write "Yes" or "We agree",
+  and then explain.
+- **Quote the new text.**
+  If you give line numbers,
+  say whether they refer to the original or the revised manuscript.
+- **Say which text is new.**
+  The answer "The Methods section discusses the missing data" does not say
+  whether you added that discussion.
+
+::: {#exm-answering-reviewers}
+
+# Answering a question about notation
+
+<!-- no-figure: the example compares two written answers -->
+<!-- check-example-placement: allow: the example illustrates the practices listed just above it, which are not a definition or a result -->
+
+The numbers below come from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html),
+and the exchange is made up.
+A reviewer writes, "What does ± 1.0 mean in the first sentence of the Results?" <!-- check-term-links: allow: the Results section of a paper, not a mathematical result -->
+
+> ❌ We thank the reviewer, and we have clarified the sentence.
+>
+> ✅ The number 1.0 was the standard error of the mean,
+> and we agree that the sentence did not say so.
+> We now report the [standard deviation](@pds:def-sd) instead.
+> The revised sentence reads, "The mean (SD) cell length was 18.8 (7.6)."
+
+The ❌ version sends the editor to look for the change.
+The ✅ version answers the question, says what changed, and quotes the new sentence.
+
+:::
+
+# Decide what to change
+
+- **Treat a misreading as a problem with the text.**
+  Another reader may misread the sentence in the same way,
+  so revise it
+  even when you believe that it was clear.
+- **Run an analysis that a reviewer asks for**
+  when it is feasible.
+  Report the outcome in the response,
+  and give your reason
+  if you leave it out of the paper.
+- **Stay polite to every reviewer.**
+  If you suspect that a reviewer is biased,
+  write to the editor separately.
