@@ -42,6 +42,10 @@ and 2772 g for the 74 mothers who did.
   so the first bar is 1.1 times as long as the second,
   which is the ratio of the two means.
 
+The second panel repairs only the axis.
+A paper should also plot the difference of 284 g with its confidence interval,
+as the second rule above says.
+
 ```{r}
 #| label: fig-misleading-scales
 #| fig-cap: >-
