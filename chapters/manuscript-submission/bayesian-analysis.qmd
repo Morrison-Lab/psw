@@ -4,7 +4,7 @@ so report them along with the usual details.
 The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayesian] are:
 
 - **Model.**
-  Give the outcome, the predictors, and the [likelihood](@sds:def-likelihood),
+  Give the outcome, the predictors, and the [likelihood](@sds:def-lik),
   and say what each [parameter](@lds:def-parameter) means.
 - **Choice of prior.**
   Give a prior for every parameter,
