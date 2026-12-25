@@ -534,13 +534,16 @@ Follow its link for the reasons and the exceptions.
   Start each question on its own page by default.
 - [Work the exam from the student copy](assessment.qmd#work-the-exam-as-a-student)
   before you give it,
-  then compare your answers with the key.
+  then compare your answers with the key,
+  and ask a colleague to review the questions.
 - [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
   Two good wrong options are enough.
 - [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
   such as a correct option that is longer than the others,
   an option that does not fit the grammar of the question,
   "all of the above", "always", or "never".
+  Check that no question helps to answer another,
+  and vary the position of the correct option.
 - [Ask each multiple-choice question in full](assessment.qmd#remove-clues-to-the-answer),
   without a negative such as "not true" and without information that no option needs.
 - [Count how often students chose each option](assessment.qmd#learn-from-the-wrong-answers),

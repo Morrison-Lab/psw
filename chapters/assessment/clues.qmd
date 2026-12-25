@@ -22,6 +22,13 @@ Guidelines for writing questions also warn about these flaws [@rush2016impact, B
   Students learn that such options are usually false.
   Reword the option without the absolute word.
 
+Two more clues show only when you read the exam as a whole [@jennings2013assessment, pp. 48-49]:
+
+- **One question helps to answer another.**
+  Write each question so that no other question supplies its context or its answer.
+- **The correct option is often in the same position.**
+  Vary its position from question to question.
+
 ::: {#exm-option-clues}
 
 # Options that give the answer away
