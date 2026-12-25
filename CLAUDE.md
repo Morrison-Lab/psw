@@ -178,7 +178,7 @@ callouts (config + color palette live in `_quarto-website.yml`).
   or map the character in the `newunicodechar` block in `_quarto.yml`.
 - **Term links**: link a defined term once per div and once per passage,
   where a passage is the prose between one heading and the next
-  (see "Define and link every technical term" in `chapters/defining-terms.qmd`).
+  (see "Define and link every technical term" in `chapters/referring-to-terms.qmd`).
   gha's `check-term-links` treats every blank-line paragraph as a passage,
   so on a changed line it can ask for a link the rule does not need;
   answer that with `<!-- check-term-links: allow: <reason> -->` on the line, not a second link

@@ -84,12 +84,22 @@ Follow its link for the reasons and the exceptions.
   and "the intercept of" a named function for its value at 0.
 - [Keep an entrenched misnomer, and explain it at its definition](defining-terms.qmd#guidelines-for-defining-terms),
   in the definition div or in a remark right after it.
-- [Turn a presupposition into an explicit entailment](defining-terms.qmd#def-presupposition):
+- [Define and link every technical term at its first use](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)
+  in each div and in each prose passage.
+- [Link the longest defined phrase](referring-to-terms.qmd#link-the-longest-defined-phrase), not a shorter term inside it.
+- [Link a flagged term; never delete it](referring-to-terms.qmd#link-a-flagged-term-never-delete-it).
+- [Link the term where the sentence uses it](referring-to-terms.qmd#link-the-term-where-the-sentence-uses-it-not-in-a-parenthetical-list),
+  not in a parenthetical list after the sentence.
+- [Name the content type when you refer to a title](referring-to-terms.qmd#name-the-content-type-when-you-refer-to-a-title):
+  "the *Title* chapter", not the title alone.
+- [Do not presuppose what the reader has not encountered](referring-to-terms.qmd#do-not-presuppose-what-the-reader-has-not-encountered):
+  introduce what a "the ..." phrase refers to, or link the phrase to it.
+- [Turn a presupposition into an explicit entailment](referring-to-terms.qmd#turn-a-presupposition-into-an-explicit-entailment):
   state a presupposed fact as a claim of its own,
   before the sentence that relies on it.
-- [Write "the" in mathematics only for an object shown to be unique](defining-terms.qmd#the-claims-uniqueness):
+- [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
   "a minimizer" until there is exactly one, "the minimizer" after.
-- [Write "so" or "therefore" only before an entailment](defining-terms.qmd#exm-deductive-connective)
+- [Write "so" or "therefore" only before an entailment](referring-to-terms.qmd#use-a-deductive-connective-only-before-an-entailment)
   of the claims before it;
   state a choice or a further assumption as a claim of its own.
 - [Prefer interval notation to a double inequality](notation.qmd#avoiding-double-inequalities):

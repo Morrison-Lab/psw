@@ -1,0 +1,7 @@
+In a mathematical statement,
+"the" also claims that exactly one such object exists,
+as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic.
+Write "a minimizer of the loss function $\loss$" until the text has shown that $\loss$ has exactly one minimizer,
+and "the minimizer of $\loss$" only after the proof of uniqueness.
+A loss function with two minimizers has no "the minimizer",
+so a sentence about "the minimizer" claims a fact that is false for that loss.

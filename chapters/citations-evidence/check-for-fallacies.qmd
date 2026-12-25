@@ -177,7 +177,7 @@ that does not follow from its [premises](https://morrison-lab.github.io/mcs/chap
 
 Write "so" or "therefore"
 only when the [premises](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise) [logically entail](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-logical-entailment) the [conclusion](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-conclusion).
-The [binary outcome example](defining-terms.qmd#exm-deductive-connective) shows a "so" that fails this test.
+The [binary outcome example](referring-to-terms.qmd#exm-deductive-connective) shows a "so" that fails this test.
 The name [*non sequitur*](#def-non-sequitur) also has a second sense,
 a sentence that changes the topic with no link.
 [Another rule](conciseness.qmd#connect-each-sentence-to-the-one-before) shows how to link such a sentence to the text before it.

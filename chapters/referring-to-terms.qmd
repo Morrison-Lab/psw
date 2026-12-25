@@ -1,0 +1,64 @@
+---
+title: "Linking terms and making assumptions explicit"
+format:
+  html: default
+  revealjs:
+    output-file: referring-to-terms-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: referring-to-terms-handout.pdf
+  docx:
+    output-file: referring-to-terms.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and link markup, which no figure shows -->
+
+A reader can open a document in the middle, so a sentence can use a [term](defining-terms.qmd#def-term) or rely on a fact that this reader has not met.
+This chapter gives the rules for linking each term to its definition, and for stating each fact that a sentence relies on.
+The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for writing the definitions.
+
+# Linking terms and titles
+
+These rules say which words to link, where to put the link, and what to write beside it.
+
+## Define and link every technical term at its first use in each div
+
+{{< include referring-to-terms/link-first-use.qmd >}}
+
+## Link the longest defined phrase
+
+{{< include referring-to-terms/longest-phrase.qmd >}}
+
+## Link a flagged term; never delete it
+
+{{< include referring-to-terms/flagged-term.qmd >}}
+
+## Link the term where the sentence uses it, not in a parenthetical list
+
+{{< include referring-to-terms/link-in-sentence.qmd >}}
+
+## Name the content type when you refer to a title
+
+{{< include referring-to-terms/content-type.qmd >}}
+
+# Making assumptions explicit
+
+These rules cover the words "the", "so", and "therefore", which can carry a claim that the text never states.
+
+## Do not presuppose what the reader has not encountered
+
+{{< include referring-to-terms/do-not-presuppose.qmd >}}
+
+## Write "the" in mathematics only for an object shown to be unique {#the-claims-uniqueness}
+
+{{< include referring-to-terms/the-claims-uniqueness.qmd >}}
+
+## Turn a presupposition into an explicit entailment
+
+{{< include referring-to-terms/presupposition-to-entailment.qmd >}}
+
+## Use a deductive connective only before an entailment
+
+{{< include referring-to-terms/deductive-connective.qmd >}}
