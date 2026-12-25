@@ -223,9 +223,9 @@ class ComparesWithTheBase(Findings):
         found = messages({OTHER: "# First rule\n"}, base={})
         self.assert_one(found, "other.qmd#first-rule is new")
 
-    def test_a_section_that_moved_to_another_chapter_is_not_new(self):
+    def test_a_section_that_moved_to_another_chapter_needs_a_row(self):
         found = messages({PAGE: CHAPTER, OTHER: "# Old\n"}, base={PAGE: CHAPTER + "\n# Old\n"})
-        self.assertEqual(found, [])
+        self.assert_one(found, "other.qmd#old is new and has no row")
 
     def test_a_rule_that_moved_to_another_chapter_keeps_its_row(self):
         moved = {PART_FILE: "", OTHER: "# Name it (always) {#name-it}\n"}
