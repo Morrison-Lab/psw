@@ -1,0 +1,46 @@
+Choose the one contribution that a reader should remember,
+and state it in the title.
+Papers that present several contributions at once tend to be less convincing about each of them [@mensh2017ten, rule 1].
+To test a draft, ask a reader to give its contribution in one sentence.
+
+Before you draft, write an outline with one sentence for each paragraph that you plan [@mensh2017ten, rule 9].
+The sentence says what the paragraph will tell the reader, not only its topic.
+Then read the sentences in order:
+
+- **A sentence that does not support the contribution**:
+  cut its paragraph,
+  or move it to the supplement.
+- **A sentence that does not follow from the one before it**:
+  reorder the paragraphs,
+  or add the missing step.
+
+::: {#exm-one-contribution}
+
+# Outlining a Results section
+
+<!-- no-figure: the example compares two outlines, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+
+R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html)
+give the length of the cells that grow teeth in 60 guinea pigs.
+Each animal received vitamin C at one of three doses,
+as orange juice or as ascorbic acid,
+with 10 animals in each of the six groups.
+
+> ❌ Title: "Vitamin C and tooth growth in guinea pigs"
+>
+> 1. Descriptive statistics
+> 2. Effect of dose
+> 3. Orange juice and ascorbic acid
+>
+> ✅ Title: "Orange juice lengthened tooth-growth cells more than ascorbic acid did, except at the highest dose"
+>
+> 1. The mean cell length was greater at each higher dose, whichever source the animals received.
+> 2. At 0.5 and 1 mg per day, the mean was 5 to 6 units greater with orange juice than with ascorbic acid.
+> 3. At 2 mg per day, the two means were nearly equal, 26.1 units with each source.
+
+The ❌ outline lists topics,
+so it does not show what the paper contributes.
+The ✅ outline states the findings in an order that builds up to the title.
+
+:::
