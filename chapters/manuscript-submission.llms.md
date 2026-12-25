@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:39:36 (PST)
+Last modified: 2026-12-25 00:50:02 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -188,37 +188,9 @@ If a second variable matters to your question, choose the adjustment variables f
 >
 > The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.
 
-## 4.4 Missing data
+## 4.4 Discussion
 
-By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
-
-Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
-
-- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
-- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
-
-In the Results, give:
-
-- **How many.** Count the missing values of each variable, and the records that each analysis used.
-- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
-- **Which records.** Say how the records with missing values differ from the complete ones.
-- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.
-
-> **NOTE:**
->
-> **Example 3 (Reporting missing ozone readings)**  
->
-> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
->
-> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
-> >
-> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.
->
-> A reader of the ❌ version may assume that every day counted.
-
-## 4.5 Discussion
-
-### 4.5.1 Order of the Discussion
+### 4.4.1 Order of the Discussion
 
 A standard Discussion runs through:
 
@@ -233,7 +205,7 @@ A standard Discussion runs through:
     - power, when the interval includes effects that would matter in practice; and
 5.  implications for practice, policy, or research.
 
-### 4.5.2 Limitations
+### 4.4.2 Limitations
 
 A limitation is useful to a reader when it says how the finding could be wrong. A list of possible problems does not tell the reader how. For each limitation, give:
 
@@ -248,7 +220,7 @@ Put the most serious limitation first. If it could change the main finding, put 
 
 > **NOTE:**
 >
-> **Example 4 (Reporting a limitation of self-reported heights)**  
+> **Example 3 (Reporting a limitation of self-reported heights)**  
 >
 > Suppose a paper estimates the mean height of male statistics students at the University of Adelaide from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS. The students answered a questionnaire. The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 >
@@ -260,9 +232,41 @@ Put the most serious limitation first. If it could change the main finding, put 
 >
 > The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, uses the data that the authors have on the men who gave no height, and changes the Conclusions to match.
 
-## 4.6 Conclusions
+## 4.5 Conclusions
 
 Write two to four sentences that the data support, with no new results.
+
+## 4.6 Report the missing data
+
+By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
+
+Report the missing values so that readers can judge how much they matter ([Sterne et al. 2009](#ref-sterne2009multiple); [Lee et al. 2021](#ref-lee2021framework)). In the Methods, give:
+
+- **What you did.** Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.
+- **What you assumed.** Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.
+
+In the Results, give:
+
+- **How many.** Count the missing values of each variable, and the records that each analysis used.
+- **Why.** Give the reasons that you know, such as a broken instrument or a skipped visit.
+- **Which records.** Say how the records with missing values differ from the complete ones.
+- **Whether it matters.** Repeat the analysis with another method or another assumption, and report both answers.
+
+If the two answers differ, explain why in the Discussion, and say there which one you trust more.
+
+> **NOTE:**
+>
+> **Example 4 (Reporting missing ozone readings)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.
+>
+> > ❌ We [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.
+> >
+> > ✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. The readings suggest that the chance also depends on the month: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3).
+> >
+> > *In the Discussion:* The estimate without the month is lower because May was the coolest month but had the most ozone for its temperature, which flattened the line. We trust the estimate with the month more, because its assumption is more plausible.
+>
+> A reader of the ❌ version may assume that every day counted.
 
 ## 4.7 State a causal aim as causal
 
@@ -343,7 +347,7 @@ Table 1: Common reporting guidelines by study design
 - Label axes with units, and use the same fonts across figures.
 - Size each figure for the page. The plot should fill the available width, meaning the text width or the journal’s stated figure width, with no large blank margins or empty space inside the image. All of its text should meet the journal’s stated minimum size, and in any case be about 8 points or larger at the printed size. Set the figure’s width and height to that width and an aspect ratio that fits the content, rather than exporting at a default size and letting the document shrink it. In a Quarto document, set these with the chunk options `fig-width` and `fig-height`. Wide diagrams such as Sankey plots often fail the size rule: the plot ends up tiny in a field of white space. For a ggplot in R, the [ggview](https://github.com/idmn/ggview) package previews the plot at its exact final width and height (`canvas()`) and saves it at that size (`save_ggplot()`), so you can fix the layout before rendering the document. The preview needs the RStudio IDE; in another editor, save the plot with `save_ggplot()` and open the saved file instead. Remove `canvas()` from any plot that the document prints. A printed plot that still carries it goes to the IDE’s viewer pane instead of the document, so the render either stops with an error or leaves the figure out. A plot saved with `save_ggplot()` can keep its `canvas()`, since that is where the saved size comes from. Check each figure on the rendered page. Figure text far smaller than the caption beneath it is almost certainly below 8 points.
 - Use colorblind-safe palettes. Pair color with shape or line type, so that color is never the only way to tell groups apart.
-- Show the data where possible. Points with intervals usually say more than bars of means. When you do use bars, start the axis at zero.
+- Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the [Match sizes on the page to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales) section gives the reason).
 - Save plots in a vector format (PDF, EPS, or SVG). Save raster images at 300 dpi or more, or 600 to 1200 dpi for line art.
 - Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.
 - Add alt text when the journal supports it.
@@ -623,14 +627,16 @@ A document that renders without errors is not ready to submit. The first item is
 6.  The numbers in the abstract match the Results, tables, and figures.
 7.  Every abbreviation is defined at first use in the abstract, the text, and each table and figure.
 8.  Every estimate has a 95% CI, or a [credible interval](#bayesian-analysis) in a Bayesian analysis, is phrased as an estimate, and shares its decimal places with its interval, and *P* values and decimals follow [Statistics and numbers](#statistics-and-numbers).
-9.  The main text has no pipeline or audit notes, file names, or to-do notes.
-10. The reporting-guideline checklist is complete, with page numbers.
-11. Every reference resolves, appears in order, and supports its sentence.
-12. The title page is complete: authors, affiliations, corresponding author, and word counts.
-13. The required statements are present.
-14. The word, table, figure, and reference counts are within the journal’s limits.
-15. The prose has been checked for [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), and the claims and numbers have been fact-checked.
-16. The cover letter is drafted. It states the question, the main finding, why this journal, that the work is not under consideration elsewhere, and any suggested or excluded reviewers.
+9.  The [missing data](#missing-data) are counted, with the method that handled them and its assumption, and each [limitation](#limitations) says how the finding could be wrong.
+10. A [causal aim](#causal-claims) is stated with its assumptions, and the [full model](#regression-models) behind each regression estimate is in the paper or its supplement.
+11. The main text has no pipeline or audit notes, file names, or to-do notes.
+12. The reporting-guideline checklist is complete, with page numbers.
+13. Every reference resolves, appears in order, and supports its sentence. The reference list includes the [software](#cite-software) and [datasets](#cite-datasets).
+14. The title page is complete: authors, affiliations, corresponding author, and word counts.
+15. The required statements are present.
+16. The word, table, figure, and reference counts are within the journal’s limits.
+17. The prose has been checked for [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), and the claims and numbers have been fact-checked.
+18. The cover letter is drafted. It states the question, the main finding, why this journal, that the work is not under consideration elsewhere, and any suggested or excluded reviewers.
 
 The [Answering reviewers](../chapters/answering-reviewers.llms.md) chapter covers the response that you write when the reviews arrive.
 

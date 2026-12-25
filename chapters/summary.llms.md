@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:39:36 (PST)
+Last modified: 2026-12-25 00:50:02 (PST)
 
 > **NOTE:**
 >
@@ -203,7 +203,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
   - For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.
   - When the model predicts, say how well it predicts new data, and give the whole model.
   - Put the full model in the supplement, and do not interpret the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) of the other variables as findings.
-- [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer.
+- [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer. Give both answers in the Results, and explain in the Discussion why they differ and which one you trust more.
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Report each estimate with its interval, and its *P* value if you computed one](../chapters/manuscript-submission.llms.md#significance), and do not sort findings into significant and nonsignificant.
 - [Give the rate or risk in each group](../chapters/manuscript-submission.llms.md#absolute-and-relative) beside a ratio, and say whether a change is in percentage points or in percent.
@@ -320,6 +320,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
 - [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
 - [Plot a quantity that depends on another variable against that variable](../chapters/slides-posters-figures.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.
+- [Match the lengths, areas, and positions in a figure to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
+- [Pick the kind of color map by the kind of data](../chapters/slides-posters-figures.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
 - [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.

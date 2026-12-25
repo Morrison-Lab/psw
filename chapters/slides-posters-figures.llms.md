@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 00:39:36 (PST)
+Last modified: 2026-12-25 00:50:02 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -113,7 +113,7 @@ A clear figure lets a reader check a result without help from the text. Before y
 
 - Include enough tick marks and tick labels.
 
-- Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 50, 100, 150 and 200, not 0 to 1. Report numbers such as an error in the response’s units too.
+- Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 0, 100, 200, and 300, not 0 to 1. Report numbers such as an error in the response’s units too.
 
 - Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation. A logarithmic axis is fine. Only the label format matters, so write 1, 10, 100 and 1,000, not 1e+00 through 1e+03. When the numbers are huge or tiny, rescale the units and say so in the axis title, such as “dollars (millions)”.
 
@@ -148,7 +148,100 @@ For more:
 - [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) by Claus Wilke - a free online book on choosing the kind of figure, the colors, and the layout for a set of data
 - [Tufte CSS](https://edwardtufte.github.io/tufte-css/) - style HTML articles like Edward Tufte’s books and handouts, with sidenotes, typography, and tight integration of graphics with text
 
-## 5.1 Combine panels with Quarto layout or in code
+## 5.1 Match sizes on the page to the numbers
+
+A figure can mislead even when its title, tick marks, and labels are all correct ([Rougier et al. 2014](#ref-rougier2014), rule 7), because readers compare the lengths, areas, and positions that they see. Make those match the numbers:
+
+- **Include zero on the axis of every [ratio variable](https://en.wikipedia.org/wiki/Level_of_measurement#Ratio_scale)**, which is a variable whose zero means none of the quantity, such as a weight, a count, or a rate. The rule holds for bars, lines, and dots alike, and it matters most for bars, whose length stands for the value. A logarithmic axis cannot show zero, and a variable such as the calendar year has no true zero, so the rule does not apply to them.
+- **Plot a small difference itself.** Show it with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), instead of cutting the axis to make the difference look larger.
+- **Give panels that the reader compares the same axis limits.** Software that fits each panel’s limits to its own data can make a small change in one panel look like a large change in another. The [Combine panels with Quarto layout or in code](#sec-combine-panels) section shows how to share an axis.
+- **Scale a circle’s area, not its radius, by the value** ([Rougier et al. 2014](#ref-rougier2014), rule 7). A circle with twice the radius has four times the area. In ggplot2, use `scale_size_area()`, which also gives a value of zero no area.
+- **Do not use a pie chart when the reader must compare the parts** ([Rougier et al. 2014](#ref-rougier2014), rule 7). Use bars or dots on one axis instead.
+
+> **NOTE:**
+>
+> **Example 3 (The same two means on two axes)**  
+>
+> [Figure 1](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.
+>
+> - ❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
+> - ✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.
+>
+> The second panel repairs only the axis. A paper should also plot the difference of 284 g with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), as the second rule above says.
+>
+> [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png "Figure 1 (a): ❌ The axis starts at 2700 g.")
+>
+> \(a\) ❌ The axis starts at 2700 g.
+>
+> [![Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams.](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png "Figure 1 (b): ✅ The axis starts at 0 g.")
+>
+> \(b\) ✅ The axis starts at 0 g.
+>
+> Figure 1: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+
+## 5.2 Match the color map to the data
+
+A figure that shows data by color needs a rule that turns each value into a color. The wrong rule can hide a pattern or suggest one that the data do not have. So choose the rule by the kind of data ([Rougier et al. 2014](#ref-rougier2014), rule 6).
+
+> **NOTE:**
+>
+> **Definition 1 (Color map)** A **color map** is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that takes a data value and returns a color.
+
+> **NOTE:**
+>
+> **Definition 2 (Sequential color map)** A **sequential color map** is a [color map](#def-color-map) whose lightness changes steadily in one direction, so a higher value is always lighter, or always darker.
+
+> **NOTE:**
+>
+> **Example 4 (One volcano in two color maps)** [Figure 2](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
+>
+> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](slides-posters-figures_files/figure-html/fig-sequential-map-1.png)](slides-posters-figures_files/figure-html/fig-sequential-map-1.png "Figure 2 (a): ❌ Rainbow map.")
+>
+> \(a\) ❌ Rainbow map.
+>
+> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](slides-posters-figures_files/figure-html/fig-sequential-map-2.png)](slides-posters-figures_files/figure-html/fig-sequential-map-2.png "Figure 2 (b): ✅ Sequential map.")
+>
+> \(b\) ✅ Sequential map.
+>
+> Figure 2: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+
+Use a [sequential color map](#def-sequential-map) for values that run from low to high.
+
+In ggplot2, `scale_fill_viridis_c()` uses a sequential color map.
+
+Avoid the classic rainbow map for such values. Its lightness rises and falls along the scale, so some equal steps in the data look large and others are hard to see. Ware et al. ([2023](#ref-ware2023rainbow)) agree that the classic rainbow maps have this fault. They argue that a well-designed rainbow map is still useful for reading a value from the key.
+
+> **NOTE:**
+>
+> **Definition 3 (Diverging color map)** A **diverging color map** is a [color map](#def-color-map) whose lightness changes steadily in one direction up to a midpoint and in the other direction after it, with a different hue on each side.
+
+> **NOTE:**
+>
+> **Example 5 (Months warmer or colder than usual)** [Figure 3](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
+>
+> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](slides-posters-figures_files/figure-html/fig-diverging-map-1.png)](slides-posters-figures_files/figure-html/fig-diverging-map-1.png "Figure 3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
+>
+> Figure 3: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+
+Use a [diverging color map](#def-diverging-map) for values on both sides of a meaningful midpoint, such as gains and losses. In ggplot2, `scale_fill_gradient2(midpoint = 0)` is one. Put its neutral color at the midpoint, not halfway between the smallest and largest values.
+
+> **NOTE:**
+>
+> **Definition 4 (Qualitative color map)** A **qualitative color map** is a [color map](#def-color-map) that gives each category its own hue and suggests no order among the categories.
+
+> **NOTE:**
+>
+> **Example 6 (Chicks on four diets)** [Figure 4](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
+>
+> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png)](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png "Figure 4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
+>
+> Figure 4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+
+Use a [qualitative color map](#def-qualitative-map) for categories with no order.
+
+In ggplot2, `scale_color_brewer(palette = "Dark2")` uses a qualitative color map. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.
+
+## 5.3 Combine panels with Quarto layout or in code
 
 A figure or table with several panels can be put together in two places:
 
@@ -175,7 +268,7 @@ A panel combined in code has no label of its own for a cross-reference. Tag the 
 
 Keep panels in separate subfigures when they share nothing. Two 3D surfaces from two models, each with its own rotation, are two subfigures, not one widget with two scenes.
 
-### 5.1.1 A figure with one panel has no subfigures
+### 5.3.1 A figure with one panel has no subfigures
 
 A subfigure exists to be compared with the other subfigures of its figure, so a figure has no subfigures or at least two in every view a reader can pick, and a table has no subtables or at least two (Ezra, 2026-11-20). A lone subfigure labels the only panel “(a)”, splits one caption into a caption and an empty subcaption, and gives one picture two ids to cross-reference. It is the figure’s version of a heading with no sibling (see the [Heading levels](../chapters/paper-organization.llms.md#heading-levels) section of the Paper organization chapter).
 
@@ -187,7 +280,7 @@ A lone subfigure is usually made by accident, in one of three ways:
 
 Tables follow the same rule with `#tbl-`, `tbl-` labels, and `tbl-subcap`. A gha check for lone subfigures, `check-lone-subfloats`, is proposed in [gha#2173](https://github.com/Morrison-Lab/gha/issues/2173).
 
-### 5.1.2 Subfigures with language tabsets
+### 5.3.2 Subfigures with language tabsets
 
 Put a language tabset (`group="language"`) inside each subfigure, not the subfigures inside one tabset, when each panel has R and Python versions:
 
@@ -217,20 +310,20 @@ Fitted surfaces of the two models for fuel economy over weight and model year.
 :::
 ````
 
-Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 5.1.1](#sec-no-lone-subfigure)).
+Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 5.3.1](#sec-no-lone-subfigure)).
 
-### 5.1.3 Subtables
+### 5.3.3 Subtables
 
 The same choice holds for tables:
 
 - Put tables that a reader compares side by side, but that have different rows or columns, in subtables of a `#tbl-` div with `layout-ncol`, each with its own subcaption.
 - Put tables that share their rows in one table, with a header over each group of columns, such as a `tab_spanner()` in the R package [gt](https://gt.rstudio.com/), so the rows line up and each row label appears once.
 
-## 5.2 Combine several figures with patchwork
+## 5.4 Combine several figures with patchwork
 
 The R package [patchwork](https://patchwork.data-imaginist.com/) combines several ggplot2 figures into one figure with panel labels. The `+` operator places plots side by side, and the `/` operator stacks them. In this demo, `p1`, `p2`, and `p3` stand for three ggplot2 plots that you have already made:
 
-``` r
+``` downlit
 library(patchwork)
 
 (p1 + p2) / p3 +
@@ -304,3 +397,5 @@ Oronje, Benard, Mike Morrison, Chris Suharlim, Kimberly Folkman, Angela Glaude-H
 Ratcliff, William C. 2023. “The Science of Storytelling: The David Attenborough Style of Scientific Presentation.” *Trends in Molecular Medicine* 29 (9): 675–77. <https://doi.org/10.1016/j.molmed.2023.05.002>.
 
 Rougier, Nicolas P., Michael Droettboom, and Philip E. Bourne. 2014. “Ten Simple Rules for Better Figures.” *PLOS Computational Biology* 10 (9): e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>.
+
+Ware, Colin, Maureen Stone, and Danielle Albers Szafir. 2023. “Rainbow Colormaps Are Not All Bad.” *IEEE Computer Graphics and Applications* 43 (3): 88–93. <https://doi.org/10.1109/MCG.2023.3246111>.

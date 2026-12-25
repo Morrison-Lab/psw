@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 00:39:36 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 00:50:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -479,36 +479,7 @@
 </blockquote>
 <p>The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.</p>
 </div>
-<h3 data-number="4.4" id="missing-data"><span class="header-section-number">4.4</span> Missing data</h3>
-</section>
-<section class="slide level2">
-
-<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
-<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
-<ul>
-<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
-<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
-</ul>
-<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
-<ul>
-<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
-<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
-<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
-<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers. If they differ, explain why, and say which one you trust more.</li>
-</ul>
-<div id="exm-missing-data" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
-<!-- no-figure: the example compares the wording of two reports of one analysis -->
-<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
-<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
-<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
-<blockquote>
-<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
-<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. We doubt that assumption: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3). We trust the second estimate more, because its assumption is weaker.</p>
-</blockquote>
-<p>A reader of the ❌ version may assume that every day counted.</p>
-</div>
-<h3 data-number="4.5" id="discussion"><span class="header-section-number">4.5</span> Discussion</h3>
+<h3 data-number="4.4" id="discussion"><span class="header-section-number">4.4</span> Discussion</h3>
 </section>
 <section class="slide level2 scrollable">
 
@@ -539,7 +510,7 @@
 <p>Then change the paper’s Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --> Stating a limitation and then concluding as if it did not exist helps nobody. In a review of 300 biomedical articles published in 2007 <span class="citation" data-cites="terriet2013limitations">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">ter Riet et al.</span> 2013</a>)</span>, 219 stated at least one limitation, and 183 of those (84%) did not make their conclusions more cautious. <!-- check-term-links: allow: what a paper concludes, not the conclusion of an argument --> The other 81 did not mention any limitation.</p>
 <p>Put the most serious limitation first. If it could change the main finding, put it in the abstract too. Leave out a limitation that every study shares, such as sampling error, which the interval already shows.</p>
 <div id="exm-limitation-direction" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Reporting a limitation of self-reported heights)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Reporting a limitation of self-reported heights)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two texts -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <!-- The numbers are from MASS::survey in R: Height for the 118 students whose Sex is Male, 106 of whom gave a height. The mean is 178.8 cm, 95% CI 177.2 to 180.4. Wr.Hnd averages 18.4 cm for the 12 men with no height and 19.9 cm for the rest (one value missing). lm(Height ~ Wr.Hnd) has slope 1.9 (1.0, 2.8), and filling in the 12 heights from it gives a mean of 178.5. -->
@@ -551,11 +522,42 @@
 </blockquote>
 <p>The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, uses the data that the authors have on the men who gave no height, and changes the Conclusions to match. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --></p>
 </div>
-<h3 data-number="4.6" id="conclusions"><span class="header-section-number">4.6</span> Conclusions</h3>
+<h3 data-number="4.5" id="conclusions"><span class="header-section-number">4.5</span> Conclusions</h3>
 </section>
 <section class="slide level2">
 
 <p>Write two to four sentences that the data support, with no new results.</p>
+<h3 data-number="4.6" id="missing-data"><span class="header-section-number">4.6</span> Report the missing data</h3>
+</section>
+<section class="slide level2">
+
+<p>By default, R’s <code>lm()</code> drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the <em>Lancet</em> and the <em>New England Journal of Medicine</em> from 2008 to 2013 that filled in missing values by <a href="https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation">multiple imputation</a>. Of those papers, 34 gave no information on how much was missing <span class="citation" data-cites="rezvan2015rise">(<a href="#/references" role="doc-biblioref" onclick="">Hayati Rezvan et al. 2015</a>)</span>.</p>
+<p>Report the missing values so that readers can judge how much they matter <span class="citation" data-cites="sterne2009multiple lee2021framework">(<a href="#/references" role="doc-biblioref" onclick="">Sterne et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Lee et al. 2021</a>)</span>. In the Methods, give:</p>
+<ul>
+<li><strong>What you did.</strong> Name the method, such as dropping the incomplete records or multiple imputation, and say whether you chose it before you saw the data.</li>
+<li><strong>What you assumed.</strong> Say whether you assume that, among records that match on every value you observed, the chance that a value is missing depends on the value itself. The data cannot answer that question, so give your reason.</li>
+</ul>
+<p>In the Results, give: <!-- check-term-links: allow: the name of a manuscript section, not a mathematical result --></p>
+<ul>
+<li><strong>How many.</strong> Count the missing values of each variable, and the records that each analysis used.</li>
+<li><strong>Why.</strong> Give the reasons that you know, such as a broken instrument or a skipped visit.</li>
+<li><strong>Which records.</strong> Say how the records with missing values differ from the complete ones.</li>
+<li><strong>Whether it matters.</strong> Repeat the analysis with another method or another assumption, and report both answers.</li>
+</ul>
+<p>If the two answers differ, explain why in the Discussion, and say there which one you trust more.</p>
+<div id="exm-missing-data" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Reporting missing ozone readings)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares the wording of two reports of one analysis -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from R's airquality data: is.na(Ozone) by Month, lm(Ozone ~ Temp), and lm(Ozone ~ Temp + factor(Month)). -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have one row for each of the 153 days from May to September 1973, with the ozone level and the highest temperature in New York. Two reports describe how ozone rises with temperature.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted</a> a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of ozone on temperature. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit.</p>
+<p>✅ We fitted a linear regression of ozone on temperature. Ozone was missing on 37 of the 153 days, and temperature on none. The data do not say why. After we saw these counts, we chose to drop the 37 days, so the regression used 116. This method assumes that, among days with the same temperature, the chance of a missing reading does not depend on the ozone level. The readings suggest that the chance also depends on the month: 21 of the 37 missing readings are from June, and the June days that have readings had less ozone than May days at the same temperature. We therefore repeated the regression with the month as a second predictor. The second regression needs the assumption only among days with the same temperature in the same month. We estimated that ozone was 2.4 parts per billion higher for each additional degree Fahrenheit without the month (95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, 2.0 to 2.9) and 2.7 higher with it (2.1 to 3.3).</p>
+<p><em>In the Discussion:</em> The estimate without the month is lower because May was the coolest month but had the most ozone for its temperature, which flattened the line. We trust the estimate with the month more, because its assumption is more plausible.</p>
+</blockquote>
+<p>A reader of the ❌ version may assume that every day counted.</p>
+</div>
 <h3 data-number="4.7" id="causal-claims"><span class="header-section-number">4.7</span> State a causal aim as causal</h3>
 </section>
 <section class="slide level2">
@@ -701,7 +703,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <li>Label axes with units, and use the same fonts across figures.</li>
 <li>Size each figure for the page. The plot should fill the available width, meaning the text width or the journal’s stated figure width, with no large blank margins or empty space inside the image. All of its text should meet the journal’s stated minimum size, and in any case be about 8 points or larger at the printed size. Set the figure’s width and height to that width and an aspect ratio that fits the content, rather than exporting at a default size and letting the document shrink it. In a Quarto document, set these with the chunk options <code>fig-width</code> and <code>fig-height</code>. Wide diagrams such as Sankey plots often fail the size rule: the plot ends up tiny in a field of white space. For a ggplot in R, the <a href="https://github.com/idmn/ggview">ggview</a> package previews the plot at its exact final width and height (<code>canvas()</code>) and saves it at that size (<code>save_ggplot()</code>), so you can fix the layout before rendering the document. The preview needs the RStudio IDE; in another editor, save the plot with <code>save_ggplot()</code> and open the saved file instead. Remove <code>canvas()</code> from any plot that the document prints. A printed plot that still carries it goes to the IDE’s viewer pane instead of the document, so the render either stops with an error or leaves the figure out. A plot saved with <code>save_ggplot()</code> can keep its <code>canvas()</code>, since that is where the saved size comes from. Check each figure on the rendered page. Figure text far smaller than the caption beneath it is almost certainly below 8 points.</li>
 <li>Use colorblind-safe palettes. Pair color with shape or line type, so that color is never the only way to tell groups apart.</li>
-<li>Show the data where possible. Points with intervals usually say more than bars of means. When you do use bars, start the axis at zero.</li>
+<li>Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the <a href="../chapters/slides-posters-figures.html#sec-misleading-scales">Match sizes on the page to the numbers</a> section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs --></li>
 <li>Save plots in a vector format (PDF, EPS, or SVG). Save raster images at 300 dpi or more, or 600 to 1200 dpi for line art.</li>
 <li>Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.</li>
 <li>Add alt text when the journal supports it.</li>
@@ -1013,9 +1015,11 @@ Table&nbsp;1: Common reporting guidelines by study design
 <li>The numbers in the abstract match the Results, tables, and figures.</li>
 <li>Every abbreviation is defined at first use in the abstract, the text, and each table and figure.</li>
 <li>Every estimate has a 95% CI, or a <a href="#/bayesian-analysis">credible interval</a> in a Bayesian analysis, is phrased as an estimate, and shares its decimal places with its interval, and <em>P</em> values and decimals follow <a href="#/statistics-and-numbers">Statistics and numbers</a>.</li>
+<li>The <a href="#/missing-data">missing data</a> are counted, with the method that handled them and its assumption, and each <a href="#/limitations">limitation</a> says how the finding could be wrong.</li>
+<li>A <a href="#/causal-claims">causal aim</a> is stated with its assumptions, and the <a href="#/regression-models">full model</a> behind each regression estimate is in the paper or its supplement.</li>
 <li>The main text has no pipeline or audit notes, file names, or to-do notes.</li>
 <li>The reporting-guideline checklist is complete, with page numbers.</li>
-<li>Every reference resolves, appears in order, and supports its sentence.</li>
+<li>Every reference resolves, appears in order, and supports its sentence. The reference list includes the <a href="#/cite-software">software</a> and <a href="#/cite-datasets">datasets</a>.</li>
 <li>The title page is complete: authors, affiliations, corresponding author, and word counts.</li>
 <li>The required statements are present.</li>
 <li>The word, table, figure, and reference counts are within the journal’s limits.</li>
