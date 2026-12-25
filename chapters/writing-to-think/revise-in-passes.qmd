@@ -23,7 +23,7 @@ because a sentence that you polish early may be cut later:
 If a later pass shows a problem with the argument,
 go back to the first pass.
 
-The novelist Stephen King leaves the first draft of a book for at least six weeks
+The novelist Stephen King leaves the first draft of a book for about six weeks
 before he rereads it,
 and aims for a second draft that is 10% shorter [@king2000writing].
 A break may help you see your own errors,
