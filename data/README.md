@@ -20,7 +20,8 @@ An empty `maxim`, `fragment`, or `checks` value means that nobody has recorded o
 Separate several values with a space.
 
 [`checks.csv`](checks.csv) has one row for each check that `rules.csv` names.
-It also has a row for each check of a page's writing, math, or code that runs here and that no rule names, so that the gap shows.
+It also lists checks from gha that run here on a page's writing, math, or code and that no rule names, so that the gap shows.
+People keep that part of the list by hand, so a new check in gha can be missing from it.
 A check of how a pull request moves or removes text, such as `check-removed-content`, has no row.
 The columns are:
 
@@ -39,6 +40,7 @@ It also lists the rules with no check, and the checks that no rule names.
 ## Keep it current
 
 - **Add a rule:** add its row beside the other rows of its chapter.
+  Fill in `checks`, or fill in `possible_check` when no check looks for the rule.
 - **Move or rename a rule:** update `title`, `chapter`, and `anchor`, and keep `id`.
   When both the heading and the anchor change, update `added` and `source` too.
 - **Turn a rule into text that states no rule:** mark its line as in the next step, and delete its row.
@@ -49,8 +51,11 @@ It also lists the rules with no check, and the checks that no rule names.
 - **Add a check for a rule:** name it in `checks`, empty `possible_check`, and give the check a row in `checks.csv`.
 
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
-or that names a check with no row in `checks.csv`.
-Reviewers check that the `source`, `maxim`, `fragment`, and `checks` values are true.
+that names a check with no row in `checks.csv`,
+or that fills in both or neither of `checks` and `possible_check`.
+Reviewers check that the `source`, `maxim`, `fragment`, `checks`, and `possible_check` values are true.
+They read each `possible_check` value beside its rule:
+the script must flag what the rule forbids, and no check in gha may do it already.
 Run it before the first push:
 
 ```bash

@@ -151,7 +151,14 @@ class ChecksRows(Findings):
         self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", ",\n"), "possible_check must say")
 
     def test_another_spelling_of_no_fails(self):
-        self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", ",No \n"), "in lowercase")
+        for idea in ["No", "No.", "n/a", "TBD"]:
+            with self.subTest(idea=idea):
+                self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", f",{idea}\n"), "must be exactly no")
+
+    def test_a_space_around_a_note_fails(self):
+        for idea in [" ", "no ", " A listed word"]:
+            with self.subTest(idea=idea):
+                self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", f",{idea}\n"), "with a space")
 
     def test_a_rule_with_a_check_and_a_note_fails(self):
         self.assert_rules(HEADER + FIRST.replace("check-a,", "check-a,no"), "possible_check must be empty")

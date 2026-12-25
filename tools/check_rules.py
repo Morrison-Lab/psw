@@ -49,6 +49,7 @@ CHECK_VALUES = {
     "runs_in_psw": {"yes", "no"},
 }
 REQUIRED = ["id", "title", "chapter", "anchor", "added"]
+NOT_IDEAS = {"no", "none", "n/a", "na", "tbd", "todo", "yes", "?", "-"}
 MAXIMS = {"Quantity", "Quality", "Relation", "Manner"}
 # These pages explain or index the rules; they state none of their own.
 NOT_CHAPTERS = {"chapters/intro.qmd", SUMMARY}
@@ -238,6 +239,15 @@ def check_table(rows):
     return problems
 
 
+def check_idea(idea):
+    """What is wrong with the wording of a possible_check value."""
+    if idea != idea.strip():
+        return ["possible_check starts or ends with a space"]
+    if idea != "no" and idea.lower().rstrip(".") in NOT_IDEAS:
+        return ["possible_check must be exactly no, or say what a script could flag"]
+    return []
+
+
 def check_values(rows, known_checks):
     """Rows of the registry with a missing, repeated, or unknown value."""
     problems, ids, places = [], set(), set()
@@ -256,8 +266,7 @@ def check_values(rows, known_checks):
                      for check in row["checks"].split() if check not in known_checks]
         if not row["checks"] and not row["possible_check"]:
             messages.append("with no check, possible_check must say what a script could flag, or no")
-        if row["possible_check"] != "no" and row["possible_check"].strip().lower() in {"no", "none"}:
-            messages.append("write possible_check as no, in lowercase and with no spaces")
+        messages += check_idea(row["possible_check"])
         if row["checks"] and row["possible_check"]:
             messages.append("possible_check must be empty when a check exists")
         problems += [(RULES, row["line"], message) for message in messages]

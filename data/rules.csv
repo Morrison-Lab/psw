@@ -65,7 +65,7 @@ do-not-overexplain,Do not overexplain,conciseness.qmd,do-not-overexplain,2026-10
 let-a-self-describing-link-stand-alone,Let a self-describing link stand alone,conciseness.qmd,let-a-self-describing-link-stand-alone,2026-10-13,psw#179,Quantity Manner,,,A site or repository name beside a bare URL that already shows it
 write-in-the-active-voice,Write in the active voice,conciseness.qmd,write-in-the-active-voice,2026-10-13,psw#181,Quantity Manner,,,"A passive verb, found by a grammar parser"
 lead-with-the-subject,Lead with the subject,conciseness.qmd,lead-with-the-subject,2026-09-25,psw#59,Quantity Manner,shared/writing/plain-prose.md,,"A sentence that opens with ""when"", ""if"", or a phrase such as ""in this study"""
-make-the-actor-the-subject-not-a-clause,"Make the actor the subject, not a clause",conciseness.qmd,make-the-actor-the-subject-not-a-clause,2026-12-02,psw#734,Quantity Manner,shared/writing/plain-prose.md,,no
+make-the-actor-the-subject-not-a-clause,"Make the actor the subject, not a clause",conciseness.qmd,make-the-actor-the-subject-not-a-clause,2026-12-02,psw#734,Quantity Manner,shared/writing/plain-prose.md,,"A sentence that opens with ""Whether"" or ""That"" and has no comma after the clause"
 put-the-emphatic-words-at-the-end,Put the emphatic words at the end,conciseness.qmd,put-the-emphatic-words-at-the-end,2026-10-29,psw#418,Quantity Manner,,,"A sentence that ends with a weak phrase, such as ""as well"""
 start-a-sentence-from-what-the-reader-already-knows,Start a sentence from what the reader already knows,conciseness.qmd,start-a-sentence-from-what-the-reader-already-knows,2026-11-11,psw#582,Quantity Manner,,,no
 connect-each-sentence-to-the-one-before,Connect each sentence to the one before it,conciseness.qmd,connect-each-sentence-to-the-one-before,2026-12-10,psw#804,Quantity Manner,,,no
@@ -87,9 +87,9 @@ implicit-or-generative-definition,"Define a set by one of the two kinds of descr
 put-only-the-defining-equation-in-a-definition,Put only the defining equation in a definition,defining-terms.qmd,put-only-the-defining-equation-in-a-definition,2026-12-25,psw#988,Quantity,,check-definition-equations check-definition-expectation,
 definition-equations-have-a-left-hand-side,Give every equation in a definition a left-hand side,defining-terms.qmd,definition-equations-have-a-left-hand-side,2026-12-19,psw#859,Quantity,,check-definition-equations,
 order-general-definition-then-examples,"Order: general definition, then examples",defining-terms.qmd,order-general-definition-then-examples,2026-10-04,psw#88,Manner,,check-example-placement,
-give-a-defined-quantity-its-expression-and-its-prose-reading,Give a defined quantity its expression and its prose reading,defining-terms.qmd,give-a-defined-quantity-its-expression-and-its-prose-reading,2026-10-19,psw#299,Quantity,shared/writing/informal-definitions.md,,"A definition with a symbol and no display, or with a display and no sentence"
+give-a-defined-quantity-its-expression-and-its-prose-reading,Give a defined quantity its expression and its prose reading,defining-terms.qmd,give-a-defined-quantity-its-expression-and-its-prose-reading,2026-10-19,psw#299,Quantity,shared/writing/informal-definitions.md,check-definition-equations,
 define-an-activity-separately-from-doing-it-well,Define an activity separately from doing it well,defining-terms.qmd,define-an-activity-separately-from-doing-it-well,2026-11-02,psw#440,Quantity,,,no
-common-pitfalls-to-avoid,Common pitfalls to avoid,defining-terms.qmd,common-pitfalls-to-avoid,2026-01-19,psw#17,Quantity,,,no
+common-pitfalls-to-avoid,Common pitfalls to avoid,defining-terms.qmd,common-pitfalls-to-avoid,2026-01-19,psw#17,Quantity,,,"A definition that uses its bold term again after ""is"""
 mathematical-statements-require-examples,Mathematical statements require examples,defining-terms.qmd,mathematical-statements-require-examples,2026-01-19,psw#17,Quantity,,check-example-placement,
 using-theorem-environments-in-quarto,Using theorem environments in Quarto,defining-terms.qmd,using-theorem-environments-in-quarto,2026-01-20,psw#17,Quantity,,check-corollary-sources check-div-ids,
 presenting-a-derivation-exercise-solution-theorem-proof,"Presenting a derivation: exercise, solution, theorem, proof",defining-terms.qmd,presenting-a-derivation-exercise-solution-theorem-proof,2026-10-05,psw#94,Quantity,,check-exercise-before-result check-proof-statements,
@@ -108,16 +108,16 @@ show-why-you-need-a-result-before-you-derive-it,Show why you need a result befor
 color-where-a-result-is-used,Color where a result is used,derivations.qmd,color-where-a-result-is-used,2026-10-09,psw#142,,,,A colored result that loses its color in a later step
 one-equals-sign-per-line,One equals sign per line,derivations.qmd,one-equals-sign-per-line,2026-10-08,psw#144,,shared/writing/math-derivation-steps.md,check-equation-runs,
 pair-each-exercise-with-its-solution,Pair each exercise with its solution,exercises.qmd,pair-each-exercise-with-its-solution,2026-12-17,psw#854,,shared/writing/math-derivation-steps.md,check-exercise-question-paragraph check-exercise-background check-exercise-ends-with-task check-multipart-exercises check-restated-results check-split-solutions check-write-idiom,
-ask-before-defining,Ask before defining,exercises.qmd,ask-before-defining,2026-12-17,psw#820,,,,no
+ask-before-defining,Ask before defining,exercises.qmd,ask-before-defining,2026-12-17,psw#820,,,check-exercise-before-result,
 say-what-a-yes-or-no-answer-means,Say what a yes-or-no answer means,exercises.qmd,say-what-a-yes-or-no-answer-means,2026-10-28,psw#397,,,check-bare-yes-no,
 give-each-questions-answer-its-own-paragraph,Give each question's answer its own paragraph,exercises.qmd,give-each-questions-answer-its-own-paragraph,2026-10-28,psw#398,,,,no
-keep-each-question-an-exercise-and-give-examples-to-definitions-and-results,"Keep each question an exercise, and give examples to definitions and results",exercises.qmd,keep-each-question-an-exercise-and-give-examples-to-definitions-and-results,2026-11-20,psw#682,,shared/writing/lecture-conventions.md,,"An example that ends with a question, or that follows no definition or result"
+keep-each-question-an-exercise-and-give-examples-to-definitions-and-results,"Keep each question an exercise, and give examples to definitions and results",exercises.qmd,keep-each-question-an-exercise-and-give-examples-to-definitions-and-results,2026-11-20,psw#682,,shared/writing/lecture-conventions.md,check-example-placement,
 leave-a-step-to-the-reader-only-as-an-exercise,Leave a step to the reader only as an exercise,exercises.qmd,leave-a-step-to-the-reader-only-as-an-exercise,2026-11-11,psw#582,,,,"""left to the reader"" and similar phrases outside an exercise"
 follow-every-example-with-an-exercise-and-solution,Follow every example with an exercise and solution,exercises.qmd,follow-every-example-with-an-exercise-and-solution,2026-10-14,psw#193,,,,An example with no exercise and solution right after it
 fade-worked-examples-into-exercises,Fade worked examples into exercises,exercises.qmd,fade-worked-examples-into-exercises,2026-11-11,psw#582,,,,no
 revisit-earlier-units-in-later-exercises,Revisit earlier units in later exercises,exercises.qmd,revisit-earlier-units-in-later-exercises,2026-11-11,psw#582,,,,no
 functions-and-their-values,Functions and their values,functions-variables.qmd,functions-and-their-values,2026-10-05,psw#94,,,,"""the function $f(x)$"" and similar phrases"
-types-of-functions-and-procedures,Types of functions and procedures,functions-variables.qmd,types-of-functions-and-procedures,2026-10-16,psw#252,,shared/workflow/notes-pre-review-pass.md,,no
+types-of-functions-and-procedures,Types of functions and procedures,functions-variables.qmd,types-of-functions-and-procedures,2026-10-16,psw#252,,shared/workflow/notes-pre-review-pass.md,,"""a map from"" and ""the map"", for a reader to judge"
 naming-domain-and-codomain,"Name a function's domain and codomain in words, with ""from"" and ""to""",functions-variables.qmd,naming-domain-and-codomain,2026-12-17,psw#837,,,,"A function definition with no ""from"" and ""to"", or no arrow notation"
 writing-a-quantitys-argument-as-what-it-depends-on,Writing a quantity's argument as what it depends on,functions-variables.qmd,writing-a-quantitys-argument-as-what-it-depends-on,2026-12-02,psw#728,,,,no
 random-variables-and-their-values,Random variables and their values,functions-variables.qmd,random-variables-and-their-values,2026-10-16,psw#201,,,,"A capital letter called a value, or a lowercase letter called a random variable"
@@ -160,13 +160,13 @@ document-order,Document order,manuscript-submission.qmd,document-order,2026-10-0
 title-page,Title page,manuscript-submission.qmd,title-page,2026-10-02,psw#74,,,,A title page with a missing item
 structured-abstract,Structured abstract,manuscript-submission.qmd,structured-abstract,2026-12-25,psw#980,,,,"An abstract with a missing heading, or with too many words"
 plain-language-summary,Plain-language summary,manuscript-submission.qmd,plain-language-summary,2026-12-25,psw#980,,,,A plain-language summary that is too long or uses an undefined term
-introduction,Introduction,manuscript-submission.qmd,introduction,2026-10-02,psw#74,,,,no
+introduction,Introduction,manuscript-submission.qmd,introduction,2026-10-02,psw#74,,,,An introduction with more than three paragraphs
 methods,Methods,manuscript-submission.qmd,methods,2026-10-02,psw#74,,,,A result reported in the Methods
 put-the-results-in-order,Put the results in order,manuscript-submission.qmd,put-the-results-in-order,2026-12-25,psw#989,,,,no
 regression-models,Report a regression model for its purpose,manuscript-submission.qmd,regression-models,2026-12-25,psw#989,,,,A table of model coefficients with no intervals
 order-of-the-discussion,Order of the Discussion,manuscript-submission.qmd,order-of-the-discussion,2026-12-25,psw#983,,,,no
 limitations,Limitations,manuscript-submission.qmd,limitations,2026-12-25,psw#983,,,,A Discussion that never names a limitation
-conclusions,Conclusions,manuscript-submission.qmd,conclusions,2026-10-02,psw#74,,,,no
+conclusions,Conclusions,manuscript-submission.qmd,conclusions,2026-10-02,psw#74,,,,A conclusions section with more than four sentences
 missing-data,Report the missing data,manuscript-submission.qmd,missing-data,2026-12-25,psw#967,,,,A manuscript that never mentions missing data
 causal-claims,State a causal aim as causal,manuscript-submission.qmd,causal-claims,2026-12-25,psw#966,,,,"A causal verb, such as ""reduces"", in a sentence that names no assumption, for a reader to judge"
 reporting-guidelines,Reporting guidelines,manuscript-submission.qmd,reporting-guidelines,2026-10-02,psw#74,,,,A manuscript that names no reporting guideline
@@ -186,7 +186,7 @@ abbreviations,Abbreviations,manuscript-submission.qmd,abbreviations,2026-10-02,p
 reference-list,Reference list,manuscript-submission.qmd,reference-list,2026-12-25,psw#975,,,check-bibliography-dois,
 cite-software,Software,manuscript-submission.qmd,cite-software,2026-12-25,psw#975,,,,A named package with no citation or no version
 cite-datasets,Datasets,manuscript-submission.qmd,cite-datasets,2026-12-25,psw#975,,,,A named dataset with no citation
-prose,Prose,manuscript-submission.qmd,prose,2026-10-02,psw#74,,,,no
+prose,Prose,manuscript-submission.qmd,prose,2026-10-02,psw#74,,,check-ai-tells,
 required-statements,Required statements,manuscript-submission.qmd,required-statements,2026-10-02,psw#74,,,,"A manuscript with a missing statement, such as the funding statement"
 rendering-and-layout-in-quarto,Rendering and layout in Quarto,manuscript-submission.qmd,rendering-and-layout-in-quarto,2026-10-02,psw#74,,,,A rendered file with a broken cross-reference or a missing caption
 submission-checklist,Submission checklist,manuscript-submission.qmd,submission-checklist,2026-10-02,psw#74,,,,no
@@ -196,7 +196,7 @@ do-not-start-a-sentence-with-a-symbol,Do not start a sentence with a symbol,math
 write-logical-symbols-as-words,Write logical symbols as words,mathematical-writing.qmd,write-logical-symbols-as-words,2026-10-16,psw#204,,,,"A logical symbol, such as $\Rightarrow$, in a sentence"
 put-quantifiers-first,Put each quantifier before the statement it governs,mathematical-writing.qmd,put-quantifiers-first,2026-12-17,psw#843,,,,"A trailing ""for every"" in a sentence that has a second quantifier"
 test-the-sentence-with-the-formulas-removed,Test the sentence with the formulas removed,mathematical-writing.qmd,test-the-sentence-with-the-formulas-removed,2026-10-16,psw#204,,,,no
-tie-formulas-together-with-commentary,Tie formulas together with commentary,mathematical-writing.qmd,tie-formulas-together-with-commentary,2026-10-16,psw#204,,,,no
+tie-formulas-together-with-commentary,Tie formulas together with commentary,mathematical-writing.qmd,tie-formulas-together-with-commentary,2026-10-16,psw#204,,,,Two displayed equations with no words between them
 translate-by-meaning-not-symbol-by-symbol,"Translate by meaning, not symbol by symbol",mathematical-writing.qmd,translate-by-meaning-not-symbol-by-symbol,2026-12-23,psw#904,,,,no
 check-the-finished-pair-symbol-by-symbol,Check the finished pair symbol by symbol,mathematical-writing.qmd,check-the-finished-pair-symbol-by-symbol,2026-12-23,psw#904,,,check-prose-math-relations,
 write-each-sentence-in-words-or-in-math-not-both,"Write each sentence in words or in math, not both",mathematical-writing.qmd,write-each-sentence-in-words-or-in-math-not-both,2026-10-29,psw#419,,,check-hybrid-sentences,
@@ -279,7 +279,7 @@ begin-a-paragraph-with-its-topic-sentence,Begin a paragraph with its topic sente
 check-for-contradictions,Check that the document does not contradict itself,paper-organization.qmd,check-for-contradictions,2026-12-25,psw#982,,,,Two different values for one named number
 links-to-videos-and-other-media,Links to videos and other media,paper-organization.qmd,links-to-videos-and-other-media,2026-10-05,psw#83,,shared/writing/media-links-beside-content.md,check-nested-resource-callouts,
 define-and-link-every-technical-term-at-its-first-use-in-each-div,Define and link every technical term at its first use in each div,referring-to-terms.qmd,define-and-link-every-technical-term-at-its-first-use-in-each-div,2026-12-25,psw#974,,shared/writing/definition-crossrefs.md,check-term-links,
-define-in-the-earliest-document,Define a term in the earliest document that needs it,referring-to-terms.qmd,define-in-the-earliest-document,2026-12-17,psw#820,,,,A definition here of a term that an earlier site already defines
+define-in-the-earliest-document,Define a term in the earliest document that needs it,referring-to-terms.qmd,define-in-the-earliest-document,2026-12-17,psw#820,,,check-duplicate-definitions,
 link-the-longest-defined-phrase,Link the longest defined phrase,referring-to-terms.qmd,link-the-longest-defined-phrase,2026-12-25,psw#974,,,check-term-links,
 link-a-flagged-term-never-delete-it,Link a flagged term; never delete it,referring-to-terms.qmd,link-a-flagged-term-never-delete-it,2026-12-25,psw#974,,,check-term-links,
 link-the-term-where-the-sentence-uses-it-not-in-a-parenthetical-list,"Link the term where the sentence uses it, not in a parenthetical list",referring-to-terms.qmd,link-the-term-where-the-sentence-uses-it-not-in-a-parenthetical-list,2026-12-25,psw#974,,,check-avoided-words check-quarto-prose,
@@ -298,12 +298,12 @@ sec-misleading-scales,Match sizes on the page to the numbers,slides-posters-figu
 sec-color-maps,Match the color map to the data,slides-posters-figures.qmd,sec-color-maps,2026-12-25,psw#959,,,,A rainbow color map in the code of a figure
 sec-combine-panels,Combine panels with Quarto layout or in code,slides-posters-figures.qmd,sec-combine-panels,2026-11-11,psw#579,,,,A chunk with `fig-subcap` inside a parent figure div
 sec-no-lone-subfigure,A figure with one panel has no subfigures,slides-posters-figures.qmd,sec-no-lone-subfigure,2026-11-20,psw#697,,,check-lone-subfloats,
-subfigures-with-language-tabsets,Subfigures with language tabsets,slides-posters-figures.qmd,subfigures-with-language-tabsets,2026-11-11,psw#579,,,,A tabset inside a subfigure div
+subfigures-with-language-tabsets,Subfigures with language tabsets,slides-posters-figures.qmd,subfigures-with-language-tabsets,2026-11-11,psw#579,,,,Subfigure divs inside a language tabset
 subtables,Subtables,slides-posters-figures.qmd,subtables,2026-11-11,psw#579,,,,A subtable with no caption of its own
 combine-several-figures-with-patchwork,Combine several figures with patchwork,slides-posters-figures.qmd,combine-several-figures-with-patchwork,2026-11-09,psw#535,,,,no
 sec-3d-graphs,Three-dimensional graphs,slides-posters-figures.qmd,sec-3d-graphs,2026-10-14,psw#196,,shared/writing/graph-and-equation-defaults.md,check-contour-3d,
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
-settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"A review comment that ends with a question mark, for a reader to judge"
+settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
 decide-writing-style-here-not-by-imitation,"Decide writing style here, not by imitation",software-text.qmd,decide-writing-style-here-not-by-imitation,2026-11-10,psw#562,,shared/workflow/ad-hoc-choices-are-not-conventions.md,,no
 comment-code-sparingly,Comment code sparingly,software-text.qmd,comment-code-sparingly,2026-10-15,psw#210,,,,A comment that repeats the words of the line under it
 check-cran-before-you-name-an-r-package,Check CRAN before you name an R package,software-text.qmd,check-cran-before-you-name-an-r-package,2026-10-16,psw#231,,,,A new package whose name is already on CRAN
@@ -314,8 +314,8 @@ name-the-estimand-in-the-estimator,"Name the estimand, with a link, in the first
 name-the-target-of-every-estimator-and-predictor,Name the target of every estimator and predictor,statistical-terms.qmd,name-the-target-of-every-estimator-and-predictor,2026-12-25,psw#973,,shared/workflow/notes-pre-review-pass.md,,"""estimator"" or ""predictor"" with no ""of"" after it"
 say-which-error,Say which error,statistical-terms.qmd,say-which-error,2026-12-25,psw#973,,,,"""error"" with no word before it that says which one"
 qualify-mean-and-average-as-population-or-sample,"Qualify ""mean"" and ""average"" as population or sample",statistical-terms.qmd,qualify-mean-and-average-as-population-or-sample,2026-12-25,psw#973,,,,"""mean"" or ""average"" with no ""population"" or ""sample"" beside it"
-make-the-fitted-model-the-subject-not-the-fitting-procedure,"Make the fitted model the subject, not the fitting procedure",statistical-terms.qmd,make-the-fitted-model-the-subject-not-the-fitting-procedure,2026-12-25,psw#973,,,,no
-use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,"Use ""prediction rule"" only for a fitted model in its role as a predictor",statistical-terms.qmd,use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,2026-12-25,psw#973,,,,"""prediction rule"", for a reader to judge"
+make-the-fitted-model-the-subject-not-the-fitting-procedure,"Make the fitted model the subject, not the fitting procedure",statistical-terms.qmd,make-the-fitted-model-the-subject-not-the-fitting-procedure,2026-12-25,psw#973,,,,"""the procedure predicts"" and ""choose among procedures"""
+use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,"Use ""prediction rule"" only for a fitted model in its role as a predictor",statistical-terms.qmd,use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,2026-12-25,psw#973,,,check-quarto-prose,
 write-a-predicted-value-with-the-predicted-value-macro,Write a predicted value with the predicted-value macro,statistical-terms.qmd,write-a-predicted-value-with-the-predicted-value-macro,2026-12-25,psw#973,,,check-fform-paren,
 apply-a-function-to-its-argument-with-the-macros-f-form,Apply a function to its argument with the macro's f form,statistical-terms.qmd,apply-a-function-to-its-argument-with-the-macros-f-form,2026-12-25,psw#973,,,check-fform-paren,
 tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression,Tell the intercept of a function from the intercept term of an expression,statistical-terms.qmd,tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression,2026-12-25,psw#973,,,check-avoided-words,
@@ -393,7 +393,7 @@ choose-the-proof-that-fits-the-claim,Choose the proof that fits the claim,theore
 cite-results-not-solutions,"Cite results, not solutions",theorems.qmd,cite-results-not-solutions,2026-10-26,psw#351,,shared/writing/lecture-conventions.md,check-solution-citations,
 cite-each-reusable-step-as-its-own-result,Cite each reusable step as its own result,theorems.qmd,cite-each-reusable-step-as-its-own-result,2026-12-02,psw#729,,,check-solution-citations check-extracted-lemmas,
 frame-a-result-as-a-case-of-a-standard-result-and-cite-it,"Frame a result as a case of a standard result, and cite it",theorems.qmd,frame-a-result-as-a-case-of-a-standard-result-and-cite-it,2026-12-02,psw#729,,,,no
-prefer-old-english-words,Prefer Old English words,word-choice.qmd,prefer-old-english-words,2026-12-25,psw#1001,Manner,,,"A listed word, such as ""utilize"", that has a plainer synonym"
+prefer-old-english-words,Prefer Old English words,word-choice.qmd,prefer-old-english-words,2026-12-25,psw#1001,Manner,,check-ai-tells,
 minimize-unnecessary-jargon,Minimize unnecessary jargon,word-choice.qmd,minimize-unnecessary-jargon,2026-06-18,psw#34,Manner,,,A listed jargon word
 leave-out-words-that-judge-difficulty-or-add-nothing,Leave out words that judge difficulty or add nothing,word-choice.qmd,leave-out-words-that-judge-difficulty-or-add-nothing,2026-10-29,psw#418,Manner,,check-avoided-words,
 write-about-people-in-a-formal-register,Write about people in a formal register,word-choice.qmd,write-about-people-in-a-formal-register,2026-12-09,psw#794,Manner,,,"A listed phrase, such as ""whatever your background"""
