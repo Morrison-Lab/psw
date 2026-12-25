@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:49:34 (PST)
+Last modified: 2026-12-25 12:31:52 (PST)
 
 > **NOTE:**
 >
@@ -60,7 +60,43 @@ Before you share a notebook or copy a number from it:
 
 Quarto can also turn a notebook into a paper. By default it [does not run the cells](https://quarto.org/docs/tools/jupyter-lab.html) of an `.ipynb` file, so add the `--execute` flag to `quarto render`.
 
-# 4 Keep one copy that everyone edits
+# 4 Check the words around a computed number
+
+A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:
+
+- words for a direction, such as “increase”, “reduction”, or “fell”;
+- words for a comparison, such as “most”, “the largest”, or “more than half”.
+
+The build gives no warning, because a false sentence renders as well as a true one. So protect each such word in one of two ways:
+
+- **Stop the build if the word is false.** Use a check such as R’s `stopifnot()` or Python’s `assert`, in a [hidden chunk](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page). Choose this way for a word that the document argues from, such as a word in the title, the abstract, or the conclusions. If that word becomes false, the argument needs a new look, and a different word is not enough.
+- **Let code choose the word.** Choose this way for a routine report that states the number and argues nothing from it. Give the code a word for every case, including no change.
+
+If you paste the numbers by hand, reread the whole sentence each time you replace a number.
+
+Some direction words need a number with the opposite sign: an estimate of $-3$ reads “a reduction of 3”. Reverse the sign of each end of the [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) too, and then swap the two ends. An estimate of $-3$ with an interval from $-5$ to $-1$ becomes a reduction of 3 with an interval from 1 to 5.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting the level of a lake each year)**  
+>
+> R’s [`LakeHuron` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html) give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:
+>
+> > Lake Huron fell by 0.93 feet from 1963 to 1964.
+>
+> The next year, the lake rose, and the same source file produces a sentence that makes no sense:
+>
+> > ❌ Lake Huron fell by $-0.84$ feet from 1964 to 1965.
+>
+> This report argues nothing from the word, so code can choose between “rose” and “fell”, and print the size of the change without its sign:
+>
+> > ✅ Lake Huron rose by 0.84 feet from 1964 to 1965.
+>
+> For two years with equal levels, such as 1925 and 1926, code needs a sentence without a number, such as “The level of Lake Huron did not change from 1925 to 1926.”
+>
+> A report that goes on to explain the year’s drop needs a check that stops the build. The check is `stopifnot(drop > 0)`, where `drop` is the earlier level minus the later level. The check stops the build of the 1965 report, and the author rewrites the explanation. The check tests only the direction, so the author still rereads the explanation after every drop.
+
+# 5 Keep one copy that everyone edits
 
 Keep one copy of the draft that holds the current text, and tell every coauthor which copy it is. When two people edit copies that they got by email, someone must combine the changes by hand, and edits can get lost.
 
@@ -73,7 +109,7 @@ Pick the way of sharing that fits the tool:
 
 Some coauthors will want a Word file of a Quarto paper. Send them the Word output for comments, and make each change that you accept in the Quarto source. Never edit the output itself: the next build overwrites it, as the [Rendering and layout in Quarto](../chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto) section says.
 
-# 5 Test every conversion early
+# 6 Test every conversion early
 
 Moving a document between tools can change it. Equations, tables, figures, cross-references, citations, and tracked changes are the parts to check. LibreOffice’s help says that [converted Word files need some manual reformatting](https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_import_export_limitations.html), and it lists revision marks, tables, and frames among the parts that cause trouble.
 
@@ -86,7 +122,7 @@ Test the whole route in the first week of writing:
 
 A problem is easier to find on one page than in a finished paper, and you still have time to pick another route.
 
-# 6 Keep references in a reference manager
+# 7 Keep references in a reference manager
 
 A reference manager stores the details of each source once. It then writes the citations and the reference list in the style that you choose. Typing references by hand means retyping all of them when you submit to a journal with another style.
 

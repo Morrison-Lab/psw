@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:49:34 (PST)
+Last modified: 2026-12-25 12:31:52 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 > **NOTE:**
 >
@@ -240,7 +240,7 @@ Four more habits blur the referent or delay the claim. Other chapters cover each
 
 Some clichés are typographic rather than verbal.
 
-- **The em-dash as a default connector.** Some writers, and many AI drafts, use the em-dash to join almost any two clauses. Vary your punctuation: a period, a comma, or a semicolon is often the better fit.
+- **The em-dash as a default connector.** Some writers, and many AI drafts, use the em-dash to join almost any two clauses. Vary your punctuation: a period, a semicolon, or a comma with a conjunction is often the better fit.
 - **Bold-leading bullets everywhere.** A `**Term:** explanation` bullet is fine once, but applying the pattern to every list turns it into a tic. Use it when the label earns emphasis, plain bullets otherwise.
 - **Emoji section headers.** Emoji in headings signal a blog post, not a scientific document. Leave them out.
 - **Uniform paragraph rhythm.** Paragraphs of near-identical length, each three or four sentences, seem monotonous. Let paragraph length follow the ideas.

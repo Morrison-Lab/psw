@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:49:34 (PST)
+Last modified: 2026-12-25 12:31:52 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-A [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. This chapter gives the rules for setting up a derivation and for writing its steps. The [Notation for functions and variables](../chapters/functions-variables.llms.md) chapter and the [Mathematical notation](../chapters/notation.llms.md) chapter give the rules for the symbols in a derivation, and the [Presenting a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
+A [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) convinces a reader one step at a time, so the reader needs to see what each step assumes, what it does, and why it holds. So state the assumptions and name the quantities first, and then do one operation in each step. The [Notation for functions and variables](../chapters/functions-variables.llms.md) chapter and the [Mathematical notation](../chapters/notation.llms.md) chapter give the rules for the symbols in a derivation, and the [Presenting a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) section says how to present one in teaching materials.
 
 # 1 Setting up a derivation
 
@@ -198,28 +198,34 @@ Combining steps saves the writer a line and costs every reader a calculation. A 
 
 > **NOTE:**
 >
-> **Example 9 (Splitting a combined step)** Suppose a derivation has reached $-2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)$.
+> **Example 9 (Splitting a combined step)**  
+>
+> Suppose a derivation has reached $-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$.
 >
 > > ❌ $$\begin{aligned}
-> > -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> > &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-> > \end{aligned}$$
+> > &{-2} \sumin \paren{\outvari
+> > - \intcoef - \coef{\predvar} \predvari}\\
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+> > \end{aligned}
+> > \tag{1}$$
 > >
 > > ✅ $$\begin{aligned}
-> > -2 \sum_{i=1}^n (y_i - \beta_0 - \beta_x x_i)
-> > &= -2 \left(\sum_{i=1}^n y_i - \sum_{i=1}^n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> > &{-2} \sumin \paren{\outvari
+> > - \intcoef - \coef{\predvar} \predvari}\\
+> > &= -2 \paren{\sumin \outvari - \sumin \intcoef - \sumin \coef{\predvar} \predvari}
 > > && \text{(distribute the sum over the terms)}\\
-> > &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \sum_{i=1}^n \beta_x x_i\right)
+> > &= -2 \paren{\sumin \outvari - \nobs \intcoef - \sumin \coef{\predvar} \predvari}
 > > && \text{(sum of a constant)}\\
-> > &= -2 \left(\sum_{i=1}^n y_i - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
+> > &= -2 \paren{\sumin \outvari - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
 > > && \text{(factor the constant out of the sum)}\\
-> > &= -2 \left(n \bar{y} - n \beta_0 - \beta_x \sum_{i=1}^n x_i\right)
-> > && \text{(}\sum_{i} y_i = n \bar{y}\text{)}\\
-> > &= -2 (n \bar{y} - n \beta_0 - \beta_x n \bar{x})
-> > && \text{(}\sum_{i} x_i = n \bar{x}\text{)}
-> > \end{aligned}$$
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \sumin \predvari}
+> > && \text{(}\sumin \outvari = \nobs \outbar\text{)}\\
+> > &= -2 \paren{\nobs \outbar - \nobs \intcoef - \coef{\predvar} \nobs \predbar}
+> > && \text{(}\sumin \predvari = \nobs \predbar\text{)}
+> > \end{aligned}
+> > \tag{2}$$
 >
-> The ❌ version does five operations in one line: it distributes the sum over the terms, sums a constant, factors a constant out of a sum, substitutes $n \bar{y}$, and substitutes $n \bar{x}$. The ✅ version gives each of the five its own line.
+> The ❌ version does five operations in one line: it distributes the sum over the terms, sums a constant, factors a constant out of a sum, substitutes $\nobs \outbar$, and substitutes $\nobs \predbar$. The ✅ version gives each of the five its own line.
 
 Common ways to combine steps without noticing:
 
@@ -278,7 +284,7 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > &= a \E{X} + \E{b} && \text{(linearity)}\\
 > > &= a \E{X} + b && \text{(constant)}
 > > \end{aligned}
-> > \tag{1}$$
+> > \tag{3}$$
 >
 > > ✅ $$\begin{aligned}
 > > \E{aX + b}
@@ -289,7 +295,7 @@ When a step’s justification names a definition or a [result](https://morrison-
 > > &= a \E{X} + b
 > > && \href{https://en.wikipedia.org/wiki/Expected_value}{\text{expectation of a constant}}
 > > \end{aligned}
-> > \tag{2}$$
+> > \tag{4}$$
 >
 > The ❌ version states each reason in the sentence and again in the display. The ✅ version states each reason once, as a link at its step.
 
@@ -383,7 +389,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 > > &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 > > &= 81
 > > \end{aligned}
-> > \tag{3}$$
+> > \tag{5}$$
 >
 > The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
 
