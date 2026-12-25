@@ -93,7 +93,7 @@ The chapters serve the maxims as follows:
   - Obscurity: [Word choice](word-choice.qmd).
   - Ambiguity: [Grammar](grammar.qmd).
   - Brevity: [Conciseness](conciseness.qmd).
-  - Order: the sections on assumptions first in [Writing derivations](derivations.qmd),
+  - Order: the sections on assumptions first in [Writing derivations](derivations.qmd), <!-- check-title-references: allow -->
     on forward references in [Paper organization](paper-organization.qmd),
     and on giving the general definition before examples in [Defining terms clearly](defining-terms.qmd).
 
