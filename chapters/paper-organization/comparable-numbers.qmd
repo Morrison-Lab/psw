@@ -1,26 +1,40 @@
-A reader compares numbers best down a column,
-so lay out each column for that comparison:
+A reader compares numbers faster in a column than in a row
+[@gss2018tables, p. 8].
+So lay out each column of numbers for that comparison:
 
 - **Align the numbers to the right**, and align the column's heading with them.
   Text is aligned to the left. <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
-- **Give every number in a column the same number of decimal places.**
+- **Give every number in a column the same number of decimal places**
+  when the column holds one quantity.
   Add a trailing zero where a number needs one.
-  In a column aligned to the right, ones then sit under ones and tens under tens, <!-- check-term-links: allow: numbers aligned on the page, not a question aligned with an objective -->
-  and the longest positive number is the largest.
-- **Separate thousands with a comma:** write "21,198", not "21198".
+- **Use a font whose digits all have the same width**, if the format lets you choose.
+  In a column that follows these three rules,
+  ones sit under ones and tens under tens,
+  so a longer positive number is always larger than a shorter one.
+- **Separate thousands with a comma:** write "21,198", not "21198",
+  unless the journal asks for another separator.
 - **Order the rows by the numbers** that the text discusses,
   unless the rows have an order of their own, such as age groups or doses.
   An alphabetical order helps only a reader who looks up one row.
-- **Keep the same order of rows** in every table that lists the same groups.
+- **Keep one order of rows.**
+  When several tables list the same groups,
+  choose one order and keep it in all of them.
 
-@remshard2023design ask for the first three in their guidelines for tables.
-They also checked the tables in published papers on ecology and evolution:
+A table that has [one column per group](#summary-table-by-group) follows these rules in part.
+Each of its rows holds a different variable,
+so its rows keep the order in which the text discusses the variables.
+
+Guidelines for tables in ecology ask for the first three rules [@remshard2023design].
+The same paper checked the tables in published articles:
 "only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns".
-The guidance for British official statistics asks for the same three,
-and calls ordering the categories "a very effective way to aid rapid interpretation" [@gss2018tables, p. 10].
-It also warns that ranking a table by its results emphasizes the relative positions of the entries. <!-- check-term-links: allow: the outcomes a table reports, not mathematical results -->
-So order the rows another way
-when small differences between neighboring rows could be due to chance.
+The guidance for British official statistics asks for alignment to the right,
+equal decimal places, and commas between thousands [@gaf2022tables].
+
+Ranking the rows has a cost.
+It emphasizes the relative positions of the entries,
+even when random variation largely determines those positions [@gss2018tables, p. 10].
+So when the differences between neighboring rows could be due to chance,
+keep a standard order instead, such as the one that earlier papers on the topic use.
 
 ::: {#exm-comparable-numbers}
 
@@ -60,6 +74,7 @@ Estimated populations of the five Pacific states of the US, 1975, in alphabetica
 | Alaska | 365 | 1.3 |
 
 Estimated populations of the five Pacific states of the US, 1975, from largest to smallest. <!-- check-term-links: allow: the number of people in a state, not a statistical population -->
+The shares add to 100.1 because each one is rounded.
 
 :::
 
