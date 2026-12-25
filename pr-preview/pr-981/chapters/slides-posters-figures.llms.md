@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:05:39 (PST)
+Last modified: 2026-12-25 10:47:06 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -25,7 +25,38 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - **Finish on time**: If you speak last and the speakers before you ran over, shorten your talk ([Leek 2016](#ref-leek2016talks), Finishing on time).
 - **Post the slides online**: Listeners will not write down the links in your slides ([Leek 2016](#ref-leek2016talks), Where you should put your talk), so put the slides at one short address that listeners can remember, and show that address on the last slide.
 
-# 2 Presentation and poster resources
+# 2 Guidelines for posters
+
+A visitor decides from a few steps away whether to stop at a poster, and often reads it while you stand beside it. Write it for that visitor:
+
+- **Decide what you want from the visitor**: You may want a discussion, a collaborator, or someone to try your method. Choose the content and the style for that purpose ([Erren and Bourne 2007](#ref-erren2007posters), Rule 1).
+- **State the main finding in large type**: Write one plain sentence that a visitor from another field can follow, and make it the largest text on the poster after the title.
+- **Keep the methods and the limitations on the poster**: Put them in smaller type beside the main finding.
+- **Cut the text**: Do not paste in the paper. Replace a paragraph with a graph wherever the graph shows the same finding ([Erren and Bourne 2007](#ref-erren2007posters), Rule 8).
+- **Show the reading order**: Leave white space between the parts, and number the parts or join them with arrows ([Erren and Bourne 2007](#ref-erren2007posters), Rule 7).
+- **Make the text large enough**: Use no type smaller than 24 points, and put the main points at eye level ([Erren and Bourne 2007](#ref-erren2007posters), Rule 7).
+- **Make yourself reachable**: Print your email address and one short link to the paper or the poster file ([Erren and Bourne 2007](#ref-erren2007posters), Rule 10).
+
+> **NOTE:**
+>
+> **Example 1 (Stating a poster’s main finding)**  
+>
+> A poster reports how ozone rises with temperature, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)).
+>
+> > ❌ Ozone and temperature in New York, May to September 1973: a regression analysis
+> >
+> > ✅ Ozone in New York averaged 62 parts per billion on days that reached 80 degrees Fahrenheit, and 23 parts per billion on cooler days.
+>
+> The ❌ version names the topic, so a visitor must read the poster to learn what it found. The ✅ version states the finding in one plain sentence. Beside that sentence, the poster also gives the uncertainty of each average, and says that 37 of the 153 days have no ozone reading.
+
+People disagree about how much of a poster the main finding should fill. [Mike Morrison](https://www.everythinghertz.com/guests/mike-morrison)’s billboard design, often called \#betterposter, puts one plain sentence across the middle. The geoscientist [Martin Trauth](https://www.uni-potsdam.de/en/geo/institute/members/trauth-martin-h) [objects](https://www.insidehighered.com/news/2019/06/24/theres-movement-better-scientific-posters-are-they-really-better) that the sentence wastes space that the content needs. Two studies compared the design with traditional posters:
+
+- Lewis et al. ([2025](#ref-lewis2025poster)) compared 94 people at a medical conference. Each was randomly assigned to read a traditional poster or a billboard poster with the same content. On a 10-question test, the billboard group averaged 7.3 and the traditional group 6.8, a difference that was not statistically significant. On the two questions about the main message, the billboard group averaged 1.8 out of 2 and the traditional group 1.5. The authors call that second comparison exploratory.
+- Oronje et al. ([2024](#ref-oronje2024billboard)) asked for opinions at two conferences, one of which had posters of both kinds. Of the 33 visitors who answered there, 82% preferred the billboard design for understanding the main message, and 67% preferred the traditional design for understanding the details and the rigor of the study. Morrison is an author of this preprint.
+
+Neither study settles the question, so this guide keeps both parts: a large main finding, with the methods and the limitations beside it.
+
+# 3 Presentation and poster resources
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations ([Kirchoff 2021](#ref-kirchoff2021))
@@ -33,7 +64,7 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - [How to create a better research poster in less time](https://www.youtube.com/watch?v=1RwJbhkCA58) - Mike Morrison’s video introducing the \#betterposter template
 - [Towards an “#evenbetterposter”](https://mitcommlab.mit.edu/be/2023/09/27/toward-an-evenbetterposter-improving-the-betterposter-template/) - the MIT Biological Engineering Communication Lab’s improvements to that template
 
-# 3 Show the result in a figure
+# 4 Show the result in a figure
 
 A figure often shows a pattern, an outlier or a comparison faster and more reliably than a sentence or a table can describe it. So when a result can be drawn, draw it, and use the text to point the reader to what the figure shows.
 
@@ -45,13 +76,22 @@ A figure often shows a pattern, an outlier or a comparison faster and more relia
 
 > **NOTE:**
 >
-> **Example 1 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can: one is roughly linear with scatter, one follows a smooth curve, one is an exact line with a single outlier, and one has all but one of its points at the same $x$.
+> **Example 2 (Four datasets with the same summaries)** Anscombe ([1973](#ref-anscombe1973)) constructed four small datasets of $(x, y)$ pairs ([Wikipedia: Anscombe’s quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)). All four have the same mean of $x$ (9), the same mean of $y$ (7.5), the same correlation (0.82 to two decimal places) and the same least-squares line, with slope 0.5. A table of these summaries cannot tell the datasets apart. A scatterplot of each can, as [Figure 1](#fig-anscombe) shows:
+>
+> - Dataset 1 is roughly linear, with scatter.
+> - Dataset 2 follows a smooth curve.
+> - Dataset 3 is an exact line with a single outlier.
+> - Dataset 4 has the same x-coordinate in all but one of its pairs.
+>
+> [![Four scatterplots of 11 points each, on the same axes, with the same rising line. In dataset 1, the points scatter around the line. In dataset 2, they follow an arch that rises, peaks, and then falls slightly. In dataset 3, ten points lie on a slightly flatter line and one lies far above it. In dataset 4, ten points share x = 8 and one lies at x = 19, on the line.](slides-posters-figures_files/figure-html/fig-anscombe-1.png)](slides-posters-figures_files/figure-html/fig-anscombe-1.png "Figure 1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange.")
+>
+> Figure 1: Four datasets with the same means, correlation, and least-squares line look nothing alike. Each panel plots one of Anscombe’s datasets, with its fitted line in orange.
 
-# 4 Scientific figures
+# 5 Scientific figures
 
 Include a figure wherever one helps a reader see a definition, an example, or a result. Draw a graph for a relationship between quantities, a diagram for a structure or a process, and a plot of the data for a fitted model or an estimate. Add figures to new work as you write it, and add them to existing chapters that lack them. On a website or slide deck, draw a graph as an interactive [plotly](https://plotly.com/r/) figure where feasible, and as a 3D plotly figure where a third dimension shows the idea, such as a surface over two parameters. In static formats, such as PDF, Word, and PowerPoint, still render every 3D plot and other interactive figure, as a noninteractive version of it (Ezra, 2026-11-10). A note that sends readers to the HTML version does not replace the figure.
 
-When a definition or example graphs a model whose parameters are chosen rather than fitted to data, such as a density with a given mean and covariance, make the graph interactive in HTML output, slide decks included (Ezra, 2026-11-10). Give each parameter a slider, a numeric entry box, or both, and redraw the graph as the reader changes them. Start each control at the value the text uses, so the prose about that value describes the graph as it first appears, and in static formats draw the graph at those starting values. A graph of a model fitted to data stays fixed, because its parameters come from the data. In Quarto, build the graph with [Observable JS](https://quarto.org/docs/interactive/ojs/) cells, which run in both the website and the slides:
+When a definition or example graphs a model whose parameters are chosen rather than fitted to data, such as a density function with a given mean and covariance, make the graph interactive in HTML output, slide decks included (Ezra, 2026-11-10). Give each parameter a slider, a numeric entry box, or both, and redraw the graph as the reader changes them. Start each control at the value the text uses, so the prose about that value describes the graph as it first appears, and in static formats draw the graph at those starting values. A graph of a model fitted to data stays fixed, because its parameters come from the data. In Quarto, build the graph with [Observable JS](https://quarto.org/docs/interactive/ojs/) cells, which run in both the website and the slides:
 
 - Make a slider with a numeric box beside it with `Inputs.range`, and a numeric box alone with `Inputs.number`.
 - Draw a 2D graph with [Observable Plot](https://observablehq.com/plot/), and a 3D surface with [plotly.js](https://plotly.com/javascript/3d-surface-plots/).
@@ -82,7 +122,7 @@ A clear figure lets a reader check a result without help from the text. Before y
 
 - Include enough tick marks and tick labels.
 
-- Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 50, 100, 150 and 200, not 0 to 1. Report numbers such as an error in the response’s units too.
+- Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 0, 100, 200, and 300, not 0 to 1. Report numbers such as an error in the response’s units too.
 
 - Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation. A logarithmic axis is fine. Only the label format matters, so write 1, 10, 100 and 1,000, not 1e+00 through 1e+03. When the numbers are huge or tiny, rescale the units and say so in the axis title, such as “dollars (millions)”.
 
@@ -101,7 +141,7 @@ A clear figure lets a reader check a result without help from the text. Before y
 
 - Put the plot’s legend (the key to colors, shapes and line types) at the bottom of the plot, unless you have a reason to put it elsewhere. A bottom legend leaves the full plot width for the data and gives every figure the same layout.
 
-- In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/), and the interactive version with plotly as described in [Section 4](#sec-scientific-figures). [Present R results with modern packages](../chapters/teaching-code.llms.md#present-r-results-with-modern-packages) gives the reasons.
+- In R, draw the static version of a figure with [ggplot2](https://ggplot2.tidyverse.org/), and the interactive version with plotly as described in [Section 5](#sec-scientific-figures). [Present R results with modern packages](../chapters/teaching-code.llms.md#present-r-results-with-modern-packages) gives the reasons.
 
 - Draw a tree (a parse tree, decision tree, dendrogram, or any other hierarchy) as a diagram figure, not only as nested bullets. A nested list hides how the branches relate and makes a reader count indentation to find a node’s parent. Keep the list too when it adds information the diagram lacks. Draw the diagram from the tree’s data and fill leaves and internal nodes differently, with the legend at the bottom. Wrap the diagram in a `#fig-` div with a caption, and set alt text that reads out the structure with `fig-alt`. The [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) check `check-tree-lists` flags a pull request that adds a definition, example, or other labeled div that mentions a tree, holds a list nested three or more levels deep, and has no figure; a `<!-- no-tree-figure: reason -->` comment inside the div exempts it.
 
@@ -117,7 +157,100 @@ For more:
 - [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) by Claus Wilke - a free online book on choosing the kind of figure, the colors, and the layout for a set of data
 - [Tufte CSS](https://edwardtufte.github.io/tufte-css/) - style HTML articles like Edward Tufte’s books and handouts, with sidenotes, typography, and tight integration of graphics with text
 
-## 4.1 Combine panels with Quarto layout or in code
+## 5.1 Match sizes on the page to the numbers
+
+A figure can mislead even when its title, tick marks, and labels are all correct ([Rougier et al. 2014](#ref-rougier2014), rule 7), because readers compare the lengths, areas, and positions that they see. Make those match the numbers:
+
+- **Include zero on the axis of every [ratio variable](https://en.wikipedia.org/wiki/Level_of_measurement#Ratio_scale)**, which is a variable whose zero means none of the quantity, such as a weight, a count, or a rate. The rule holds for bars, lines, and dots alike, and it matters most for bars, whose length stands for the value. A logarithmic axis cannot show zero, and a variable such as the calendar year has no true zero, so the rule does not apply to them.
+- **Plot a small difference itself.** Show it with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), instead of cutting the axis to make the difference look larger.
+- **Give panels that the reader compares the same axis limits.** Software that fits each panel’s limits to its own data can make a small change in one panel look like a large change in another. The [Combine panels with Quarto layout or in code](#sec-combine-panels) section shows how to share an axis.
+- **Scale a circle’s area, not its radius, by the value** ([Rougier et al. 2014](#ref-rougier2014), rule 7). A circle with twice the radius has four times the area. In ggplot2, use `scale_size_area()`, which also gives a value of zero no area.
+- **Do not use a pie chart when the reader must compare the parts** ([Rougier et al. 2014](#ref-rougier2014), rule 7). Use bars or dots on one axis instead.
+
+> **NOTE:**
+>
+> **Example 3 (The same two means on two axes)**  
+>
+> [Figure 2](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.
+>
+> - ❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
+> - ✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.
+>
+> The second panel repairs only the axis. A paper should also plot the difference of 284 g with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), as the second rule above says.
+>
+> [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-1.png "Figure 2 (a): ❌ The axis starts at 2700 g.")
+>
+> \(a\) ❌ The axis starts at 2700 g.
+>
+> [![Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams.](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png)](slides-posters-figures_files/figure-html/fig-misleading-scales-2.png "Figure 2 (b): ✅ The axis starts at 0 g.")
+>
+> \(b\) ✅ The axis starts at 0 g.
+>
+> Figure 2: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+
+## 5.2 Match the color map to the data
+
+A figure that shows data by color needs a rule that turns each value into a color. The wrong rule can hide a pattern or suggest one that the data do not have. So choose the rule by the kind of data ([Rougier et al. 2014](#ref-rougier2014), rule 6).
+
+> **NOTE:**
+>
+> **Definition 1 (Color map)** A **color map** is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that takes a data value and returns a color.
+
+> **NOTE:**
+>
+> **Definition 2 (Sequential color map)** A **sequential color map** is a [color map](#def-color-map) whose lightness changes steadily in one direction, so a higher value is always lighter, or always darker.
+
+> **NOTE:**
+>
+> **Example 4 (One volcano in two color maps)** [Figure 3](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
+>
+> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](slides-posters-figures_files/figure-html/fig-sequential-map-1.png)](slides-posters-figures_files/figure-html/fig-sequential-map-1.png "Figure 3 (a): ❌ Rainbow map.")
+>
+> \(a\) ❌ Rainbow map.
+>
+> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](slides-posters-figures_files/figure-html/fig-sequential-map-2.png)](slides-posters-figures_files/figure-html/fig-sequential-map-2.png "Figure 3 (b): ✅ Sequential map.")
+>
+> \(b\) ✅ Sequential map.
+>
+> Figure 3: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+
+Use a [sequential color map](#def-sequential-map) for values that run from low to high.
+
+In ggplot2, `scale_fill_viridis_c()` uses a sequential color map.
+
+Avoid the classic rainbow map for such values. Its lightness rises and falls along the scale, so some equal steps in the data look large and others are hard to see. Ware et al. ([2023](#ref-ware2023rainbow)) agree that the classic rainbow maps have this fault. They argue that a well-designed rainbow map is still useful for reading a value from the key.
+
+> **NOTE:**
+>
+> **Definition 3 (Diverging color map)** A **diverging color map** is a [color map](#def-color-map) whose lightness changes steadily in one direction up to a midpoint and in the other direction after it, with a different hue on each side.
+
+> **NOTE:**
+>
+> **Example 5 (Months warmer or colder than usual)** [Figure 4](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
+>
+> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](slides-posters-figures_files/figure-html/fig-diverging-map-1.png)](slides-posters-figures_files/figure-html/fig-diverging-map-1.png "Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
+>
+> Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+
+Use a [diverging color map](#def-diverging-map) for values on both sides of a meaningful midpoint, such as gains and losses. In ggplot2, `scale_fill_gradient2(midpoint = 0)` is one. Put its neutral color at the midpoint, not halfway between the smallest and largest values.
+
+> **NOTE:**
+>
+> **Definition 4 (Qualitative color map)** A **qualitative color map** is a [color map](#def-color-map) that gives each category its own hue and suggests no order among the categories.
+
+> **NOTE:**
+>
+> **Example 6 (Chicks on four diets)** [Figure 5](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
+>
+> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png)](slides-posters-figures_files/figure-html/fig-qualitative-map-1.png "Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
+>
+> Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+
+Use a [qualitative color map](#def-qualitative-map) for categories with no order.
+
+In ggplot2, `scale_color_brewer(palette = "Dark2")` uses a qualitative color map. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.
+
+## 5.3 Combine panels with Quarto layout or in code
 
 A figure or table with several panels can be put together in two places:
 
@@ -144,7 +277,7 @@ A panel combined in code has no label of its own for a cross-reference. Tag the 
 
 Keep panels in separate subfigures when they share nothing. Two 3D surfaces from two models, each with its own rotation, are two subfigures, not one widget with two scenes.
 
-### 4.1.1 A figure with one panel has no subfigures
+### 5.3.1 A figure with one panel has no subfigures
 
 A subfigure exists to be compared with the other subfigures of its figure, so a figure has no subfigures or at least two in every view a reader can pick, and a table has no subtables or at least two (Ezra, 2026-11-20). A lone subfigure labels the only panel “(a)”, splits one caption into a caption and an empty subcaption, and gives one picture two ids to cross-reference. It is the figure’s version of a heading with no sibling (see the [Heading levels](../chapters/paper-organization.llms.md#heading-levels) section of the Paper organization chapter).
 
@@ -156,7 +289,7 @@ A lone subfigure is usually made by accident, in one of three ways:
 
 Tables follow the same rule with `#tbl-`, `tbl-` labels, and `tbl-subcap`. A gha check for lone subfigures, `check-lone-subfloats`, is proposed in [gha#2173](https://github.com/Morrison-Lab/gha/issues/2173).
 
-### 4.1.2 Subfigures with language tabsets
+### 5.3.2 Subfigures with language tabsets
 
 Put a language tabset (`group="language"`) inside each subfigure, not the subfigures inside one tabset, when each panel has R and Python versions:
 
@@ -186,20 +319,20 @@ Fitted surfaces of the two models for fuel economy over weight and model year.
 :::
 ````
 
-Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 4.1.1](#sec-no-lone-subfigure)).
+Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not `fig-` labels, since a `fig-` label would make each chunk a subfigure of its panel, one per tab ([Section 5.3.1](#sec-no-lone-subfigure)).
 
-### 4.1.3 Subtables
+### 5.3.3 Subtables
 
 The same choice holds for tables:
 
 - Put tables that a reader compares side by side, but that have different rows or columns, in subtables of a `#tbl-` div with `layout-ncol`, each with its own subcaption.
 - Put tables that share their rows in one table, with a header over each group of columns, such as a `tab_spanner()` in the R package [gt](https://gt.rstudio.com/), so the rows line up and each row label appears once.
 
-## 4.2 Combine several figures with patchwork
+## 5.4 Combine several figures with patchwork
 
 The R package [patchwork](https://patchwork.data-imaginist.com/) combines several ggplot2 figures into one figure with panel labels. The `+` operator places plots side by side, and the `/` operator stacks them. In this demo, `p1`, `p2`, and `p3` stand for three ggplot2 plots that you have already made:
 
-``` r
+``` downlit
 library(patchwork)
 
 (p1 + p2) / p3 +
@@ -214,7 +347,7 @@ The expression puts `p1` and `p2` side by side above `p3`:
 - `plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")")` labels the panels (a), (b), and (c), the style of Quarto’s subcaptions.
 - `&` applies the bottom legend position to every panel.
 
-# 5 Three-dimensional graphs
+# 6 Three-dimensional graphs
 
 A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of two variables, such as a loss function or a [residual sum of squares](../chapters/defining-terms.llms.md#def-rss) as a function of a regression’s [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) and slope, is a surface. A contour plot shows where the function takes given values and is easy to read values from. A three-dimensional surface plot shows the same function as a landscape, so valleys, ridges and minima are visible at once. A contour plot needs its surface beside it, but a surface plot can stand alone.
 
@@ -234,7 +367,7 @@ A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-func
 
 - Give the plot a cube-shaped box, with every axis the same length on screen (Ezra, 2026-11-10). When all three axes are in the same units, such as a surface in physical space, scale the axes equally in data units instead. In plotly, set the scene’s `aspectmode` to `"cube"` or to `"data"`. Do not leave it unset: plotly’s default, `"auto"`, then draws each axis in proportion to the span of its data unless one axis range is more than 4 times another, so a function whose values span a wider range than its inputs draws a tall, thin column.
 
-- An interactive plot that readers can rotate, such as one made with [plotly](https://plotly.com/r/3d-surface-plots/), helps on the web, but static formats such as PDF, Word, and PowerPoint show no interactive plot, so render a static view at a fixed angle there (see [Scientific figures](#sec-scientific-figures) and [Make figures accessible](../chapters/teaching.llms.md#make-figures-accessible)).
+- An interactive plot that readers can rotate, such as one made with [plotly](https://plotly.com/r/3d-surface-plots/), helps on the web, but static formats such as PDF, Word, and PowerPoint show no interactive plot, so render a static view at a fixed angle there (see [Scientific figures](#sec-scientific-figures) and [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible)).
 
 - In a Python tab, draw the interactive 3D plot with [plotly](https://plotly.com/python/3d-charts/) too, so the R and Python tabs of a figure look alike. Keep the `matplotlib` version for the static formats, where it is the static view at a fixed angle, and run it only in those outputs, the way the R tab runs its plotly code only in HTML output. In a `knitr` chunk, print the figure as one raw HTML block under `results: asis`, because `fig.show()` needs `ipython` and several `print` calls split the chunk’s output:
 
@@ -258,10 +391,20 @@ Back to top
 
 Anscombe, F. J. 1973. “Graphs in Statistical Analysis.” *The American Statistician* 27 (1): 17–21. <https://doi.org/10.1080/00031305.1973.10478966>.
 
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Erren, Thomas C., and Philip E. Bourne. 2007. “Ten Simple Rules for a Good Poster Presentation.” *PLoS Computational Biology* 3 (5): e102. <https://doi.org/10.1371/journal.pcbi.0030102>.
+
 Kirchoff, Bruce. 2021. “How to Tell a Compelling Story in Scientific Presentations.” *Nature* 600 (7890): S88–89. <https://doi.org/10.1038/d41586-021-03603-2>.
 
 Leek, Jeff. 2016. *The Leek Group Guide to Giving Talks*. GitHub repository. <https://github.com/jtleek/talkguide>.
 
+Lewis, Meghan N., Nolan Feola, Kayla Watson, Wade Kvatum, and Sabrina L. Silver. 2025. “BetterPoster: Knowledge Transfer by Poster Design: A Randomized Controlled Trial.” *PRiMER* 9: 52. <https://doi.org/10.22454/PRiMER.2025.182427>.
+
+Oronje, Benard, Mike Morrison, Chris Suharlim, Kimberly Folkman, Angela Glaude-Hosh, and Victoria Jeisy-Scott. 2024. *Billboard-Style Posters Preferred Overall at Two Conferences, but Should Include More Methods and Limitations*. Qeios preprint. <https://doi.org/10.32388/P7N5BO.2>.
+
 Ratcliff, William C. 2023. “The Science of Storytelling: The David Attenborough Style of Scientific Presentation.” *Trends in Molecular Medicine* 29 (9): 675–77. <https://doi.org/10.1016/j.molmed.2023.05.002>.
 
 Rougier, Nicolas P., Michael Droettboom, and Philip E. Bourne. 2014. “Ten Simple Rules for Better Figures.” *PLOS Computational Biology* 10 (9): e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>.
+
+Ware, Colin, Maureen Stone, and Danielle Albers Szafir. 2023. “Rainbow Colormaps Are Not All Bad.” *IEEE Computer Graphics and Applications* 43 (3): 88–93. <https://doi.org/10.1109/MCG.2023.3246111>.

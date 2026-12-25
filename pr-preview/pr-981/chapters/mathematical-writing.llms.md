@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-24 21:05:39 (PST)
+Last modified: 2026-12-25 10:47:06 (PST)
 
 > **NOTE:**
 >
-> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+> This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
 A mathematical paper is made of sentences, and the formulas are part of the sentences. This chapter collects rules for fitting formulas into prose. It draws on the lecture notes of a Stanford course on mathematical writing ([Knuth et al. 1987](#ref-knuth1987mathematical)). This chapter selects the rules that bear most on formulas. Several of the course’s other rules appear in other chapters, and [Table 1](#tbl-knuth-elsewhere) points to them. The notes also cover spelling, punctuation and refereeing, which this book does not.
 
@@ -472,13 +472,13 @@ When a later result treats a parallel or more general case, Halmos advises that 
 >
 > The ❌ pair varies every phrase, so the reader must compare them clause by clause to find that only the penalty differs. The ✅ pair repeats the shared words and ends by naming the one change.
 
-Rewording is for the places where the meaning differs. Do not repeat a result for the sake of repetition; [reuse one written version of each result](../chapters/teaching.llms.md#reuse-one-written-version-of-each-result) covers that case.
+Rewording is for the places where the meaning differs. Do not repeat a result for the sake of repetition; [reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result) covers that case.
 
 No check can decide that two results are parallel, so this stays a writing rule that review enforces.
 
 # 12 State a theorem in one short sentence
 
-Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one ([Halmos 1970, sec. 10](#ref-halmos1970write)). Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem ([Halmos 1970, sec. 10](#ref-halmos1970write)). A reasoning word in a statement (“so”, “because”) is a separate fault, and [Build every unit from smaller atomic units](../chapters/teaching.llms.md#build-every-unit-from-smaller-atomic-units) covers it.
+Halmos advises that “the statement of the theorem should consist of one sentence whenever possible”, and that the sentence be a short one ([Halmos 1970, sec. 10](#ref-halmos1970write)). Put the introductory comments, preliminary definitions and motivation before the statement, and the proof after it. Leave asides out of the statement itself. Halmos says that phrases such as “without loss of generality we may assume …” and “moreover it follows from Theorem 1 that …” do not belong in the statement of a theorem ([Halmos 1970, sec. 10](#ref-halmos1970write)). A reasoning word in a statement (“so”, “because”) is a separate fault, and [Build every unit from smaller atomic units](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units) covers it.
 
 > **NOTE:**
 >

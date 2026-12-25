@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:05:39 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:47:06 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -285,11 +285,12 @@
 <p><strong>AI-Assisted Authorship</strong></p>
 </div>
 <div class="callout-content">
-<p>This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.</p>
+<p>This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.</p>
 </div>
 </div>
 </div>
 <p>Clear grammar removes friction between your ideas and your reader. This chapter collects a few grammatical habits that consistently make scientific writing easier to read.</p>
+<!-- check-page-figures: allow: the page is about sentence grammar, which no figure would show -->
 </section>
 <section id="pronouns" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Pronouns</h2>
@@ -479,7 +480,7 @@
 <div id="exm-only-placement" class="theorem example">
 <p><span class="theorem-title"><strong>Example 12 (Placing “only” before what it limits)</strong></span> &nbsp;</p>
 <blockquote>
-<p>❌ The lasso only sets some <a href="https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter">coefficients</a> to zero.</p>
+<p>❌ The lasso only sets some <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">coefficients</a> to zero.</p>
 <p>✅ The lasso sets only some coefficients to zero.</p>
 </blockquote>
 <p>In the ❌ version “only” can limit the verb, and the sentence then says that setting coefficients to zero is all the lasso does, though the lasso also shrinks the coefficients that it keeps. The ✅ version puts “only” before “some coefficients”, so it says that the lasso leaves the other coefficients nonzero.</p>
@@ -594,10 +595,14 @@
 <p>The fronted version is shorter and puts the category first. It works here because “a disease complex with a multifactorial etiology” describes BRD, the subject that follows it, and the subject is named, not a pronoun. If the multifactorial etiology is what the paper is about, the plain form states it as a claim the reader can challenge, and is the better choice.</p>
 </div>
 </section>
-<section id="put-a-comma-before-the-last-item-of-a-list" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Put a comma before the last item of a list</h2>
+<section id="punctuation" class="slide level2" data-number="7">
+<h2><span class="header-section-number">7</span> Punctuation</h2>
 </section>
-<section class="slide level2 smaller scrollable" id="references">
+<section class="slide level2">
+
+<h3 data-number="7.1" id="put-a-comma-before-the-last-item-of-a-list"><span class="header-section-number">7.1</span> Put a comma before the last item of a list</h3>
+</section>
+<section class="slide level2">
 
 <p>In a list of three or more items, put a comma before the “and” or “or” that closes the list. This comma is called the <em>serial comma</em>, or the <em>Oxford comma</em>. With it, the reader sees where each item ends, and does not have to guess whether the last two items form a pair.</p>
 <p>Write “the mean, the median, and the mode”, not “the mean, the median and the mode”. <!-- check-serial-comma: allow --> The same holds when the items are long, are split across source lines, or contain math.</p>
@@ -611,6 +616,33 @@
 </div>
 <p>A list of two items takes no comma: “the mean and the median”. A phrase that opens a sentence is set off by its own comma, and it does not make a list: “In practice, the mean and the median agree.”</p>
 <p>A line that must keep a list without the serial comma, such as a quotation or the ❌ half of an example, takes the marker <code>&lt;!-- check-serial-comma: allow --&gt;</code>.</p>
+<h3 data-number="7.2" id="join-two-independent-clauses-with-more-than-a-comma"><span class="header-section-number">7.2</span> Join two independent clauses with more than a comma</h3>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
+
+<p>An <em>independent clause</em> has its own subject and verb, and can stand alone as a sentence. Do not join two of them with only a comma <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rule 5)</span>. Strunk allows only a comma between very short clauses of the same form, as in “Man proposes, God disposes.” Anywhere else, the lone comma is an error called a <em>comma splice</em>. Repair it in one of three ways:</p>
+<ul>
+<li>Write two sentences.</li>
+<li>Put a comma and a conjunction, such as “and”, “but”, or “so”, between the clauses. The conjunction tells the reader how the second clause relates to the first.</li>
+<li>Put a semicolon between two short clauses whose relation is plain without a conjunction.</li>
+</ul>
+<p>“However” and “therefore” are adverbs, not conjunctions. Put a period or a semicolon before one that starts an independent clause, and a comma after it.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-comma-splice" class="theorem example">
+<p><span class="theorem-title"><strong>Example 19 (Repairing a comma splice)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about joining two clauses, and there is nothing to plot -->
+<p>These sentences describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>, which record the weights of 50 chicks as they grew.</p>
+<blockquote>
+<p>❌ Chick 18 has only two weighings, we kept it in the analysis.</p>
+<p>✅ Chick 18 has only two weighings, but we kept it in the analysis.</p>
+</blockquote>
+<p>The word “but” says that the two weighings were a reason to leave the chick out. The ❌ version leaves the reader to work out that relation.</p>
+</div>
+<p>The opposite error splits one sentence in two <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rule 6)</span>. A <em>dependent clause</em> has a subject and a verb, but cannot stand alone as a sentence. It often starts with a word such as “although”, “because”, or “which”. Keep it in the sentence that it belongs to:</p>
+<blockquote>
+<p>❌ We kept chick 18 in the analysis. Although it has only two weighings.</p>
+<p>✅ We kept chick 18 in the analysis, although it has only two weighings.</p>
+</blockquote>
 
 
 <script>
