@@ -22,11 +22,7 @@ Eliminate redundancy and verbosity.
 When you can express an idea in fewer words without losing meaning,
 do so.
 
-# Cut what adds nothing
-
-A word, a sentence, or a disclaimer belongs in the text only when the reader would miss it.
-
-## Common ways to improve conciseness
+# Common ways to improve conciseness
 
 - Remove redundant phrases
   - "in order to" → "to"
@@ -51,6 +47,10 @@ Remember: concise writing is not about making every sentence as short as possibl
 but about removing words that do not contribute to meaning or clarity.
 Keep a clause or a technical [term](defining-terms.qmd#def-term) when removing it would lose meaning or precision,
 and never replace an honest [hedge](avoid-cliches.qmd#def-hedge) with false confidence.
+
+# Cut what adds nothing
+
+A word, a sentence, or a disclaimer belongs in the text only when the reader would miss it.
 
 {{< slidebreak >}}
 
@@ -85,44 +85,6 @@ An interesting aside that does not serve the point costs the reader more than sp
 In experiments on a science lesson,
 adding such *seductive details* reduced what students recalled of the main explanation
 and how well they applied it to new problems [@harp1998].
-
-{{< slidebreak >}}
-
-## Avoid double negatives
-
-A double negative states a claim by denying its opposite,
-as in these phrases:
-
-- "not uncommon"
-- "not unlikely"
-- "not inconsistent with"
-
-The reader has to cancel the two negatives to recover the claim,
-and the result is often vaguer than the writer intended.
-State the claim directly.
-If you mean something weaker than the direct claim,
-say what the weaker claim is.
-
-A single negative is fine.
-"We did not reject the null hypothesis" denies one thing,
-and it is the standard wording for a test result.
-
-::: {#exm-double-negative}
-
-# Stating a claim directly
-
-> ❌ The association was not inconsistent with a dose-response relationship.
->
-> ✅ The association was consistent with a dose-response relationship.
->
-> ✅ The data do not rule out a dose-response relationship, but they do not support one either.
-
-Writers usually choose "not inconsistent with" to [hedge](avoid-cliches.qmd#def-hedge) "consistent with".
-The first rewrite drops the hedge;
-the second says what the hedge was for.
-Choose the one you mean.
-
-:::
 
 {{< slidebreak >}}
 
@@ -261,6 +223,8 @@ such as a DOI or a shortened link.
 # Build sentences that read in one pass
 
 The order and the shape of a sentence decide how much the reader has to hold in mind.
+
+{{< slidebreak >}}
 
 ## Write in the active voice
 
@@ -488,9 +452,11 @@ A long aside widens the gap further.
 
 A short aside that only points to a source, such as "(Figure 2)", can stay where it is.
 
-# Keep the subject in view
+# Keep the topic in view
 
-The reader came for the subject, and each mention of the document or its writer competes with it.
+The reader came for the topic, so mention the document or its writer only where a sentence needs it.
+
+{{< slidebreak >}}
 
 ## Write about the ideas, not the document
 
@@ -649,6 +615,46 @@ keeps "me" because the request is about the writer's runner.
 # Choose the plainest form
 
 The plainest form that carries the full meaning asks the least of the reader.
+
+{{< slidebreak >}}
+
+## Avoid double negatives
+
+A double negative states a claim by denying its opposite,
+as in these phrases:
+
+- "not uncommon"
+- "not unlikely"
+- "not inconsistent with"
+
+The reader has to cancel the two negatives to recover the claim,
+and the result is often vaguer than the writer intended.
+State the claim directly.
+If you mean something weaker than the direct claim,
+say what the weaker claim is.
+
+A single negative is fine.
+"We did not reject the null hypothesis" denies one thing,
+and it is the standard wording for a test result.
+
+::: {#exm-double-negative}
+
+# Stating a claim directly
+
+> ❌ The association was not inconsistent with a dose-response relationship.
+>
+> ✅ The association was consistent with a dose-response relationship.
+>
+> ✅ The data do not rule out a dose-response relationship, but they do not support one either.
+
+Writers usually choose "not inconsistent with" to [hedge](avoid-cliches.qmd#def-hedge) "consistent with".
+The first rewrite drops the hedge;
+the second says what the hedge was for.
+Choose the one you mean.
+
+:::
+
+{{< slidebreak >}}
 
 ## Put lists in bullet points
 
