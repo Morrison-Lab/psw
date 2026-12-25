@@ -2,11 +2,13 @@
 Two sentences in one document can each read well and still contradict each other.
 A reader who notices has a reason to doubt both.
 A reader who does not notice may remember the false one.
-So compare the document's statements with each other before you share it.
+So compare the document's statements with each other
+before you share it.
 
 Contradictions reach print.
 @nuijten2016prevalence used a program to recalculate p-values from papers in eight psychology journals, published from 1985 to 2013.
-In about half of the papers where the program found tests of a [null hypothesis](@sds:def-null-hypothesis),
+In about half of the papers
+where the program found tests of a [null hypothesis](@sds:def-null-hypothesis),
 at least one [p-value](@sds:def-p-value) did not match the [test statistic](@sds:def-test-statistic) and degrees of freedom printed beside it.
 
 Make four comparisons:
@@ -15,27 +17,40 @@ Make four comparisons:
   Check that a number given in two places is the same in both,
   that parts add up to their total,
   and that each p-value fits the test statistic and degrees of freedom beside it.
-  If two numbers disagree, go back to the analysis to find the right one.
+  If two numbers disagree,
+  go back to the analysis to find the right one.
 - **General statements with numbers.**
   Find each sentence that says how a quantity behaves in general,
   and check it against every number, table, and figure that it covers, anywhere in the document.
-  If a number does not fit the sentence, check the number against its source.
-  Correct the number if it is wrong, and otherwise correct the sentence.
+  If a number does not fit the sentence,
+  check the number against its source.
+  Correct the number if it is wrong,
+  and otherwise correct the sentence.
 - **Confident statements with limitations.**
-  First list every limitation, every "may", and every claim that the document calls uncertain.
+  First list every limitation, every "may",
+  and every claim that the document calls uncertain.
   Then read each other sentence,
-  and ask whether it would still be true if the uncertain claim turned out to be false.
-  If it would not, weaken the sentence, or state the limitation in it.
+  and ask whether it would still be true
+  if the uncertain claim turned out to be false.
+  If it would not,
+  weaken the sentence,
+  or state the limitation in it.
   A search for the words of the limitation can miss the contradiction,
   because the confident sentence often uses different words.
 - **New passages with old ones.**
-  After you add a passage, reread the section that it joins
-  and every other place that discusses the same subject, such as the abstract and the limitations.
+  After you add a passage,
+  reread the section that it joins
+  and every other place that discusses the same subject,
+  such as the abstract and the limitations.
   Look for a sentence that limits or denies what the new passage says.
-  If you find one, decide from the evidence which statement is right, and correct the other.
+  If you find one,
+  decide from the evidence which statement is right,
+  and correct the other.
   A reviewer who reads only the changed lines will not see the old sentence.
 
-If two statements differ on purpose, say so where the reader meets the second one, and give the reason.
+If two statements differ on purpose,
+say so where the reader meets the second one,
+and give the reason.
 
 Two other rules ask for a similar reading.
 [Checking a summary](citations-evidence.qmd#check-summaries) compares the summary with the text that it summarizes,
@@ -60,8 +75,10 @@ A report on the data contains two sentences, a page apart:
 > At 2 mg per day, the average length was 26.1 units with each source.
 
 The first sentence covers every dose,
-and the second reports a dose where the two averages are nearly equal.
-The number is correct, so the general statement has to change:
+and the second reports a dose
+where the two averages round to the same number.
+The number is correct,
+so the general statement has to change:
 
 > ✅ At 0.5 and 1 mg per day,
 > the animals that received orange juice had longer cells, on average, than those that received ascorbic acid.
