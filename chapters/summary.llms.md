@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:28:49 (PST)
+Last modified: 2026-12-25 12:41:00 (PST)
 
 > **NOTE:**
 >
@@ -20,17 +20,17 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
 
-- [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
+- [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
 
-- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/defining-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
+- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
 
-- [Link an earlier site’s definition instead of defining a concept again](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), search the same site and earlier sites for it, by name and by meaning.
+- [Link an earlier site’s definition instead of defining a concept again](../chapters/naming-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), search the same site and earlier sites for it, by name and by meaning.
 
-- [Put a definition restated in local notation in a recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
+- [Put a definition restated in local notation in a recall div](../chapters/naming-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
@@ -58,7 +58,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write “the intercept term”](../chapters/statistical-terms.llms.md#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression, and “the intercept of” a named function for its value at 0.
 
-- [Keep an entrenched misnomer, and explain it at its definition](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), in the definition div or in a remark right after it.
+- [Keep an entrenched misnomer, and explain it at its definition](../chapters/naming-terms.llms.md#keep-an-entrenched-misnomer), in the definition div or in a remark right after it.
 
 - [Define and link every technical term at its first use](../chapters/referring-to-terms.llms.md#define-and-link-every-technical-term-at-its-first-use-in-each-div) in each div and in each prose passage.
 
@@ -247,6 +247,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
 - [Restart a notebook and run all its cells](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
+- [Protect each typed word that depends on a computed number](../chapters/writing-tools.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
+- [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/writing-tools.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](../chapters/writing-tools.llms.md#keep-one-copy-that-everyone-edits), and make accepted changes in the source, not in the output.
 - [Convert a one-page draft](../chapters/writing-tools.llms.md#test-every-conversion-early) to the format that the journal or a coauthor needs, in the first week of writing.
 - [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager), check each imported entry against its source, and let one person at a time insert citations in a shared document.

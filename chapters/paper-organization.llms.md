@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:28:49 (PST)
+Last modified: 2026-12-25 12:41:00 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -537,7 +537,7 @@ A lesson is different, because its reader learns the idea by working toward it. 
 An edit that inserts or removes a passage also changes the text around it (Ezra, 2026-12-10). Removing a passage includes moving it to another page or site, splitting a page, sending the passage to the outtakes, and deleting a duplicate. After the edit, read from the paragraph before the change to the paragraph after it, as a reader who never saw the old version, and check that each sentence still follows from the text now in front of it.
 
 - After removing a passage, read what stays behind. Rewrite or delete a transition that introduced the removed passage, such as “Next, we prove that the [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) misses the origin”, since it now introduces something else. Link each [term](../chapters/defining-terms.llms.md#def-term) or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that the remaining text uses and the removed passage defined to the place where it now lives.
-- After moving a definition or result away from its example, open the example with a sentence that states in words what the example applies, linked to its new home. Without that sentence the example illustrates nothing in the text before it. Do not copy the definition or result back to give the example something to follow: link it, as the rule to [link an earlier site’s definition](../chapters/defining-terms.llms.md#link-an-earlier-sites-definition) asks.
+- After moving a definition or result away from its example, open the example with a sentence that states in words what the example applies, linked to its new home. Without that sentence the example illustrates nothing in the text before it. Do not copy the definition or result back to give the example something to follow: link it, as the rule to [link an earlier site’s definition](../chapters/naming-terms.llms.md#link-an-earlier-sites-definition) asks.
 - After inserting a passage, read both of its edges. The sentence before the insertion should lead into it, and the sentence after the insertion should follow from the inserted text, not only from the text the insertion pushed away. Do not insert a passage between a statement and its example, or between a claim and the sentence that supports it.
 - After either kind of edit, check the references that name a position, as the [Avoid forward references](#avoid-forward-references) section describes.
 

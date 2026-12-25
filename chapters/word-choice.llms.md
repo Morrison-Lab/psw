@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:28:49 (PST)
+Last modified: 2026-12-25 12:41:00 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Just to be clear, although I prefer Anglish words, I have no particular preferen
 
 Jargon is vocabulary specific to a field. Some jargon is necessary: a precise technical [term](../chapters/defining-terms.llms.md#def-term) can replace a long explanation, and readers in the field expect it. But jargon becomes a barrier when a normal word would work just as well, or when you use a common word with a special, field-specific meaning without defining it.
 
-Prefer normal words used in their usual sense. When you do need a technical term, define it clearly at first use, then keep using the same term rather than switching between synonyms. When the field itself uses several names for the concept, list them where you define it (see the [Name the synonyms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) rule).
+Prefer normal words used in their usual sense. When you do need a technical term, define it clearly at first use, then keep using the same term rather than switching between synonyms. When the field itself uses several names for the concept, list them where you define it (see the [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms) section).
 
 > **NOTE:**
 >

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 12:28:49 (PST)
+Last modified: 2026-12-25 12:41:00 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ These rules cover which blocks go in a div or callout, and which type each one t
 
 A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.
 
-- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the [term](../chapters/defining-terms.llms.md#def-term) it names, as the “Name the synonyms” guideline in the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the [term](../chapters/defining-terms.llms.md#def-term) it names, as the [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms) section says.
 - A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
   - `.callout-warning` holds a common mistake the reader might make.
   - `.callout-tip` holds study or software advice, such as an R idiom.
@@ -50,7 +50,7 @@ Give a block a div or a callout when it is one of these:
 - **An example**: an `#exm-` div after the definition or result it illustrates.
 - **An exercise and its solution**: an `#exr-` div followed by a `#sol-` div.
 - **Commentary on one block**: a `#rem-` div after that block, or a callout when the commentary speaks to the reader rather than about the math, as the [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section explains.
-- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div, as the [recall div](../chapters/defining-terms.llms.md#restate-a-definition-in-a-recall-div) rule describes.
+- **A definition from another page, restated in the notation of the page that uses it**: a `.recall` div, as the [recall div](../chapters/naming-terms.llms.md#restate-a-definition-in-a-recall-div) rule describes.
 - **A figure or a table**: a `#fig-` or `#tbl-` div.
 - **A recurring kind of block that no type above fits**, such as a notation box or a description of a dataset’s variables: a custom div class or callout type made for it, not plain prose.
 
