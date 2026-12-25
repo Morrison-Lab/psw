@@ -297,7 +297,7 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 # Statistics and numbers
 
-## Format each estimate and number
+## Format each number
 
 - Give each estimate with its 95% [confidence interval](defining-terms.qmd#def-confidence-interval),
   in one consistent format,
