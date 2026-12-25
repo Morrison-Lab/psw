@@ -506,3 +506,6 @@ Before calling a manuscript ready:
     It states the question, the main finding, why this journal,
     that the work is not under consideration elsewhere,
     and any suggested or excluded reviewers.
+
+The [Answering reviewers](answering-reviewers.qmd) chapter covers the response
+that you write when the reviews arrive.
