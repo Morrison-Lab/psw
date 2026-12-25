@@ -467,6 +467,15 @@ Follow its link for the reasons and the exceptions.
   before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers)
   before you submit.
+- [Protect each typed word that depends on a computed number](writing-tools.qmd#words-around-numbers),
+  such as "fell" or "most".
+  For a word that the document argues from,
+  add a check that stops the build if the word is false.
+  In a routine report, let code choose the word.
+  If you replace a number by hand,
+  reread the whole sentence.
+- [Reverse the signs of a confidence interval's ends, and swap the ends](writing-tools.qmd#reverse-the-interval),
+  when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](writing-tools.qmd#keep-one-copy-that-everyone-edits),
   and make accepted changes in the source, not in the output.
 - [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)
