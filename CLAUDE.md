@@ -8,7 +8,7 @@ conventions apply to GitHub Copilot.
 `psw` ("Principles of Scientific Writing") is a [Quarto](https://quarto.org/)
 website — a style guide for writing in STEM, with a focus on writing about
 statistical data analysis. It is built from the
-[`qwt`](https://github.com/d-morrison/qwt) Quarto website template, so it shares
+[`qwt`](https://github.com/Morrison-Lab/qwt) Quarto website template, so it shares
 that template's structure (profiles, theorem-callout extensions, multi-format
 output, CI workflows).
 
