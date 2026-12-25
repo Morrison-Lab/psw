@@ -12,6 +12,7 @@ format:
 ---
 
 <!-- check-page-figures: allow: the examples compare the wording of sentences -->
+
 This chapter collects the conventions that journals expect
 of a research manuscript at submission.
 Apply them by default, without waiting for a reviewer to ask.
