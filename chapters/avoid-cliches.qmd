@@ -15,6 +15,8 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the page lists wording to avoid, and no figure shows a wording -->
+
 ::: {#def-cliche}
 
 # Cliché
@@ -47,6 +49,9 @@ Human drafts use the same patterns,
 so this chapter is for any writer,
 including anyone editing a draft that an assistant helped write.
 It catalogs the most common clichés so you can remove them.
+Use the catalog to fix a sentence, not to decide who wrote it.
+The description of linguist Taylor Jones's video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA) says
+that sentence constructions, favorite words, and groups of three are not the best signs of text that a machine wrote.
 
 # Terms used in this chapter
 
@@ -186,6 +191,26 @@ Two more families recur, and each member should give way to the literal claim:
   - "in the realm of"
   - "the key takeaway"
   - "more than just"
+
+[]{#mixed-metaphors}
+Two metaphors for the same subject can also contradict each other.
+A sentence that holds two such metaphors is said to *mix* its metaphors.
+Picture both images at once.
+If no single object could match both,
+the reader has to guess what you mean,
+so replace both metaphors with the literal claim,
+as the [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language) section describes.
+If you do not know what the literal claim is,
+work it out before you reword the sentence.
+
+> ❌ The cornerstone of our method paves the way for faster model fitting.
+>
+> ✅ Our method stores only the nonzero entries of the [matrix](@lads:def-matrix),
+> so it fits the model faster.
+
+A cornerstone is a fixed block in a building's foundation,
+so it cannot pave a road.
+The ❌ sentence also never says what makes the fitting faster.
 
 ## Rhetorical reflexes
 

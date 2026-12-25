@@ -30,6 +30,7 @@ project:
     - "!chapters/paper-organization/"
     - "!chapters/teaching/"
     - "!chapters/word-choice/"
+    - "!chapters/writing-to-think/"
     - "!chapters/writing-tools/"
     # The shared math macros are included by the pages that use them, not a page.
     - "!latex-macros/"

@@ -46,6 +46,10 @@ A good written question has four parts:
 Writing out these four parts often settles the question before you send it.
 When the question stays open, the reader has what they need to answer it.
 
+# Write while you read
+
+{{< include writing-to-think/write-while-you-read.qmd >}}
+
 # Keep writing as the work grows
 
 Apply the same habit to a whole project.

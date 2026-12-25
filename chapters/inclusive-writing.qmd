@@ -505,6 +505,21 @@ the Cornell Center for Teaching Innovation suggests
 > "Use cross-validation to choose a tuning parameter",
 > and then explains how.
 
+[]{#keep-paragraphs-short}
+Aim for at most 150 words in a paragraph,
+and split a paragraph of more than 250 words.
+The U.S. federal plain language guidelines give both limits,
+and they recommend three to eight sentences in a paragraph
+[@plainlanguage_gov, Write short paragraphs].
+Treat a long paragraph as a sign that it may hold two topics:
+
+- **Two topics:** start a new paragraph where the second topic starts.
+- **One topic:** look for a list, a table, or an aside that you can take out of the paragraph.
+
+Vary the length of your paragraphs within those limits.
+The same guidelines accept "an occasional one-sentence paragraph",
+and they warn that [paragraphs of equal length](avoid-cliches.qmd#formatting-habits) make writing choppy.
+
 [Put lists in bullet points](conciseness.qmd#put-lists-in-bullet-points)
 and the [Paper organization](paper-organization.qmd) chapter
 cover lists and headings in more detail.
