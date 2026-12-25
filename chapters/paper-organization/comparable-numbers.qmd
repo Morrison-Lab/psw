@@ -1,0 +1,69 @@
+A reader compares numbers most easily down a column,
+so lay out each column for that comparison:
+
+- **Align the numbers to the right**, and align the column's heading with them.
+  Align text to the left.
+- **Give every number in a column the same number of decimal places.**
+  Add a trailing zero where a number needs one.
+  In a column aligned to the right, ones then sit under ones and tens under tens,
+  and the longest positive number is the largest.
+- **Separate thousands with a comma**, as in "21,198".
+- **Order the rows by the numbers** that the text discusses,
+  unless the rows have an order of their own, such as age groups or doses.
+  An alphabetical order helps only a reader who looks up one row.
+- **Keep the same order of rows** in every table that lists the same groups.
+
+@remshard2023design ask for the first three in their guidelines for tables.
+They also checked the tables in published papers on ecology and evolution:
+"only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns".
+The guidance for British official statistics asks for the same three,
+and calls ordering the categories "a very effective way to aid rapid interpretation" [@gss2018tables, p. 10].
+It also warns that ranking a table by its results emphasizes the relative positions of the entries.
+So order the rows another way
+when small differences between neighboring rows could be due to chance.
+
+::: {#exm-comparable-numbers}
+
+# The populations of the Pacific states
+
+The `state.x77` data in R hold the estimated population of each US state in 1975.
+
+❌ @tbl-states-hard lists the states alphabetically,
+with its numbers aligned to the left and its shares rounded unevenly.
+
+::: {#tbl-states-hard}
+
+| State | Population (thousands) | Share of the five states (%) |
+| :--- | :--- | :--- |
+| Alaska | 365 | 1.29 |
+| California | 21198 | 75 |
+| Hawaii | 868 | 3.07 |
+| Oregon | 2284 | 8.1 |
+| Washington | 3559 | 12.6 |
+
+Estimated populations of the five Pacific states of the US, 1975, in alphabetical order.
+
+:::
+
+✅ @tbl-states-easy holds the same data, ordered by population.
+
+::: {#tbl-states-easy}
+
+| State | Population (thousands) | Share of the five states (%) |
+| :--- | ---: | ---: |
+| California | 21,198 | 75.0 |
+| Washington | 3,559 | 12.6 |
+| Oregon | 2,284 | 8.1 |
+| Hawaii | 868 | 3.1 |
+| Alaska | 365 | 1.3 |
+
+Estimated populations of the five Pacific states of the US, 1975, from largest to smallest.
+
+:::
+
+In @tbl-states-easy, the lengths of the numbers already show
+that California has far more people than the other four states.
+In @tbl-states-hard, the 8 of Hawaii's 868 sits above the 2 of Oregon's 2284,
+so the reader has to count digits to see which population is larger.
+
+:::
