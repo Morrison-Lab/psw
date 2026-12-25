@@ -1,7 +1,8 @@
 An association between an exposure and an outcome says
 that the outcome differs between exposed and unexposed people.
 A [causal effect](@rme:def-ate) says
-how the outcome would change if the same people were exposed or not.
+how the outcome would change
+if the same people were exposed or not.
 If the study asks about a causal effect,
 say so,
 even when the study did not randomize anyone:
@@ -72,10 +73,10 @@ Published advice about these words disagrees:
   In 2017, a manuscript editor at the JAMA Network [told authors](https://amastyleinsider.com/2017/09/19/use-cause-effect-language-jama-network-journals/)
   to replace all cause-and-effect wording in observational studies,
   for example with "association".
-  The reporting requirements that JAMA sent to [Gelman and coauthors in 2026](https://statmodeling.stat.columbia.edu/2026/10/12/jama-rules-of-engagement/)
-  still kept causal language for randomized trials.
+  In 2026, the reporting requirements that JAMA sent to one group of authors
+  still kept causal language for randomized trials [@gelman2026jama].
 - **Judge the design and its assumptions.**
-  A JAMA editor's note from the same year says
+  A JAMA editor's note from 2026 says
   that a difference-in-differences study can support a causal conclusion <!-- check-term-links: allow: the finding of a study, not the conclusion of a logical argument -->
   when its main assumption holds [@dahabreh2026causal].
 - **State the causal aim.**
