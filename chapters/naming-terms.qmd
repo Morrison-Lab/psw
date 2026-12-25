@@ -1,0 +1,59 @@
+---
+title: "Naming terms"
+format:
+  html: default
+  revealjs:
+    output-file: naming-terms-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: naming-terms-handout.pdf
+  docx:
+    output-file: naming-terms.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: the page is about the names of concepts, and its examples are sentences and titles, which no figure shows -->
+
+::: {.content-visible when-format="docx"}
+
+{{< include ../latex-macros/macros.qmd >}}
+
+:::
+
+One concept can have several names, but it needs only one definition.
+This chapter gives the rules for listing the names of a concept,
+and for keeping its definition in one place.
+The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for writing the definition.
+
+# Listing the names of a concept
+
+## Name the synonyms
+
+{{< include naming-terms/name-the-synonyms.qmd >}}
+
+## Cite the Wiktionary or Wikipedia entries for a defined name {#cite-defined-name-entries}
+
+{{< include naming-terms/cite-defined-name-entries.qmd >}}
+
+## Tell synonyms from hyponyms
+
+{{< include naming-terms/synonyms-and-hyponyms.qmd >}}
+
+## Tell synonyms from equivalent concepts
+
+{{< include naming-terms/synonyms-and-equivalent-concepts.qmd >}}
+
+## Keep an entrenched misnomer, and clarify it once <!-- check-and-in-titles: allow: the two halves are one rule, because the name is kept only with its explanation --> {#keep-an-entrenched-misnomer}
+
+{{< include naming-terms/entrenched-misnomers.qmd >}}
+
+# Keeping one definition for each concept
+
+## Link an earlier site's definition instead of defining a concept again {#link-an-earlier-sites-definition}
+
+{{< include naming-terms/link-an-earlier-sites-definition.qmd >}}
+
+## Put a definition restated in local notation in a recall div {#restate-a-definition-in-a-recall-div}
+
+{{< include naming-terms/recall-divs.qmd >}}

@@ -1,0 +1,18 @@
+Sometimes a page needs another page's definition in front of the reader,
+written in the page's own notation.
+Put that restatement in a `.recall` div, titled "Recall: " and the term,
+and link the original `#def-` div from inside it (Ezra, 2026-12-14).
+A recall div is not numbered and adds no `#def-` id,
+so the original stays the one definition of the term,
+and the link tells the reader where it lives.
+Without the link, a restatement reads as a second definition,
+which drifts from the original as either changes.
+The [`check-recall-links`](https://github.com/Morrison-Lab/gha/tree/main/check-recall-links) check fails a pull request
+that adds or edits a recall div with no link to a `#def-` id.
+
+::: {.recall title="Recall: hyperplane"}
+<!-- no-figure: this example shows recall-div markup; the linked lads definition has the figure -->
+In this page's notation, a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) <!-- check-self-reference: allow: a recall div restates a definition in the page's own notation, which this example shows -->
+is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\setbuild{\vx}{\dprod{\vcoef}{\vx} + \coef{0} = 0}$,
+with a nonzero [normal vector](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-normal-vector) $\vcoef$.
+:::

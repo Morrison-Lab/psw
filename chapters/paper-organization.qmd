@@ -569,7 +569,7 @@ and check that each sentence still follows from the text now in front of it.
   linked to its new home.
   Without that sentence the example illustrates nothing in the text before it.
   Do not copy the definition or result back to give the example something to follow:
-  link it, as the rule to [link an earlier site's definition](defining-terms.qmd#link-an-earlier-sites-definition) asks.
+  link it, as the rule to [link an earlier site's definition](naming-terms.qmd#link-an-earlier-sites-definition) asks.
 - After inserting a passage, read both of its edges.
   The sentence before the insertion should lead into it,
   and the sentence after the insertion should follow from the inserted text,
