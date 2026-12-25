@@ -19,11 +19,11 @@ A reader can open a document in the middle, so a sentence can use a [term](defin
 This chapter gives the rules for linking each term to its definition, and for stating each fact that a sentence relies on.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for writing the definitions.
 
-# Linking terms and titles
+# Links
 
 These rules say which words to link, where to put the link, and what to write beside it.
 
-## Define and link every technical term at its first use in each div
+## Define and link every technical term at its first use in each div <!-- check-and-in-titles: allow: a moved rule keeps its title, which CLAUDE.md names --> {#define-and-link-every-technical-term-at-its-first-use-in-each-div}
 
 {{< include referring-to-terms/link-first-use.qmd >}}
 
