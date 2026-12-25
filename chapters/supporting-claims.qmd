@@ -15,7 +15,6 @@ format:
 
 Support every claim in scientific writing with a citation to a relevant source,
 with data, or with an argument that the reader can check.
-This chapter says what counts as support and how to check that a claim has it.
 The [Citations and evidence](citations-evidence.qmd) chapter says how to choose, cite, and link the sources.
 
 # Why claims need support
@@ -184,6 +183,8 @@ So if you cannot supply a derivation or a citation for a step,
 treat that as a reason to work the step out,
 not as a reason to call it obvious.
 
+## Replace an appeal to obviousness with support {#replace-appeals-to-obviousness}
+
 Replace such phrases with one of the following:
 
 - **A direct derivation.**
@@ -240,7 +241,7 @@ and offers no help to anyone who has not seen the result before.
 
 :::
 
-## "Trivial" and "trivially"
+## "Trivial" and "trivially" <!-- check-and-in-titles: allow: the pair is one word in two forms --> {#trivial-and-trivially}
 
 "Trivial" and "trivially" usually work the same way:
 they announce that a step is too small to write down,

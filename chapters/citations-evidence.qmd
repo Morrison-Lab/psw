@@ -13,7 +13,7 @@ format:
 
 <!-- check-page-figures: allow: this page gives rules for citing and crediting sources, and no figure shows an idea of it -->
 
-This chapter gives the rules for choosing sources, citing them, and linking to them.
+Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
 
 # What makes a citation relevant

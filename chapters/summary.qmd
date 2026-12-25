@@ -211,7 +211,7 @@ Follow its link for the reasons and the exceptions.
   if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](supporting-claims.qmd#back-claims-with-examples)
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
-- [Explain every arbitrary analysis choice](supporting-claims.qmd#explain-analysis-choices),
+- [Explain each arbitrary choice in an analysis](supporting-claims.qmd#explain-analysis-choices),
   such as a bin width or a cutoff.
   State what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support),
