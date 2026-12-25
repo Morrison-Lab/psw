@@ -35,6 +35,7 @@ Assemble the main document in this order:
 1. Title page.
 2. Structured abstract, then keywords and, if the journal uses them,
    Key Points.
+   Put a [plain-language summary](#plain-language-summary) here too if the journal asks for one.
 3. Main text in IMRaD order:
    Introduction, Methods, Results, Discussion
    (with a limitations paragraph), and Conclusions.
@@ -98,6 +99,8 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 
 # Abstract
 
+## Structured abstract
+
 - Use a **structured** abstract with the journal's headings. <!-- check-term-links: allow -->
   A generic set is Background, Objective, Methods, Results,
   and Conclusions.
@@ -123,6 +126,10 @@ use the [CRediT taxonomy](https://credit.niso.org/).
   and references to tables or figures.
 - Give 3 to 6 keywords,
   preferably [MeSH](https://meshb.nlm.nih.gov/) [term](defining-terms.qmd#def-term)s.
+
+## Plain-language summary
+
+{{< include manuscript-submission/plain-language-summary.qmd >}}
 
 # Main text
 
@@ -157,6 +164,8 @@ Give enough detail that another analyst could reproduce the analysis:
 
 ## Results
 
+### Put the results in order
+
 - Open with the analytic sample and its characteristics (Table 1).
 - Report the primary outcome, then secondary outcomes,
   then sensitivity analyses,
@@ -167,6 +176,10 @@ Give enough detail that another analyst could reproduce the analysis:
 - Cite every table and figure in the text,
   in numerical order, at its first relevant mention.
 - Report the [missing data](#missing-data), and whether they change the answer.
+
+### Report a regression model for its purpose {#regression-models}
+
+{{< include manuscript-submission/regression-models.qmd >}}
 
 ## Missing data {#missing-data}
 
