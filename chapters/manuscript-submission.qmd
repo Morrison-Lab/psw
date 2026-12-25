@@ -96,6 +96,8 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 
 # Abstract
 
+## Structured abstract
+
 - Use a **structured** abstract with the journal's headings. <!-- check-term-links: allow -->
   A generic set is Background, Objective, Methods, Results,
   and Conclusions.
@@ -119,6 +121,10 @@ use the [CRediT taxonomy](https://credit.niso.org/).
   and references to tables or figures.
 - Give 3 to 6 keywords,
   preferably [MeSH](https://meshb.nlm.nih.gov/) [term](defining-terms.qmd#def-term)s.
+
+## Plain-language summary
+
+{{< include manuscript-submission/plain-language-summary.qmd >}}
 
 # Main text
 
