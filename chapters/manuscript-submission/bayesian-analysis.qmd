@@ -1,31 +1,35 @@
-A reader can judge a Bayesian analysis
-only when the paper gives the choices that a frequentist analysis does not have.
-The Bayesian Analysis Reporting Guidelines [@kruschke2021bayesian] ask for this information:
+A [Bayesian](@sds:def-bayesian-paradigm) analysis needs choices that a [frequentist](@sds:def-frequentist-paradigm) analysis does not,
+such as a [prior](@sds:def-prior),
+so report them along with the usual details.
+The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayesian] are:
 
-- **[Prior](@sds:def-prior).**
-  Give one for every [parameter](@lds:def-parameter),
+- **Model.**
+  Give the outcome, the predictors, and the [likelihood](@sds:def-likelihood),
+  and say what each [parameter](@lds:def-parameter) means.
+- **Choice of prior.**
+  Give a prior for every parameter,
   with the reason for it,
   and a [prior predictive check](@sds:def-prior-predictive-check).
 - **Computation.**
   Name the software and its version.
   For [Markov chain Monte Carlo](@sds:def-mcmc),
-  give the evidence that the chains converged,
-  and the effective sample size for each parameter.
+  give the evidence that the chains converged, meaning that they agree on where the parameter lies,
+  and the effective sample size for each parameter,
+  which is the number of independent draws that would be as precise.
 - **Posterior.**
-  For each parameter of interest,
-  give a central value and a [credible interval](@sds:def-credible-interval)
-  from the [posterior distribution](@sds:def-posterior).
-  Say whether the central value is a mean, a median, or a mode,
-  how the interval was built,
-  and what probability it holds.
-- **Model check.**
-  Give a [posterior predictive check](@sds:def-posterior-predictive-check),
-  which shows whether the [fitted model](@sds:def-fitted-model) can reproduce the data.
+  Check that the [fitted model](@sds:def-fitted-model) can reproduce the data
+  with a [posterior predictive check](@sds:def-posterior-predictive-check).
+  Then summarize the [posterior distribution](@sds:def-posterior) of each parameter of interest
+  with a central value and a [credible interval](@sds:def-credible-interval).
+  Say which central value and which kind of interval you used,
+  such as a median with an equal-tailed interval,
+  and what probability the interval holds.
 - **Decisions.**
   If you decide whether an effect is present,
   give the rule, its threshold, and the reason for the threshold.
+  If you compare models, give the Bayes factor or the posterior probability of each model.
 - **Sensitivity.**
-  Show how the estimates change under other reasonable priors.
+  Show how the estimates, and any decisions, change under other reasonable priors.
 - **Code and data.**
   Share both,
   with simulated data
