@@ -28,6 +28,8 @@ filters:
   - docx-math-macros.lua
   # Shrinks the panels of a multi-panel figure in Word output, whose right
   # edge Word would cut off; after Quarto lays the panels out in a table.
+  # Here post-render is a filter stage, not the project's post-render scripts:
+  # https://quarto.org/docs/extensions/filters.html
   - path: docx-panel-widths.lua
     at: post-render
 
