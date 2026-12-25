@@ -505,8 +505,9 @@ Before calling a manuscript ready:
 7. Every abbreviation is defined at first use
    in the abstract, the text, and each table and figure.
 8. Every estimate has a 95% CI,
+   or a [credible interval](#bayesian-analysis) in a Bayesian analysis,
    is phrased as an estimate,
-   and shares its decimal places with its CI,
+   and shares its decimal places with its interval,
    and *P* values and decimals follow
    [Statistics and numbers](#statistics-and-numbers).
 9. The main text has no pipeline or audit notes,

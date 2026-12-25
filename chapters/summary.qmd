@@ -314,7 +314,7 @@ Follow its link for the reasons and the exceptions.
   and say whether a change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space -->
 - [Describe a confidence interval by its method](manuscript-submission.qmd#interval-misreadings),
   not as the probability that it holds the true value or as a list of the only possible values.
-  Judge how precise an estimate is by the interval's width, not by whether it includes the null value.
+  Judge how much uncertainty an estimate has by the interval's width, not by whether it includes the null value.
   Compare two groups with an interval for their difference, not by whether their intervals overlap.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](manuscript-submission.qmd#bayesian-analysis) of a Bayesian analysis,
   and share the code and the data.
