@@ -61,7 +61,7 @@ Follow its link for the reasons and the exceptions.
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
-- [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](defining-terms.qmd#name-the-estimand-in-the-estimator),
+- [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](statistical-terms.qmd#name-the-estimand-in-the-estimator),
   and add no sentence there, or in a remark right after it, that explains the hat.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,

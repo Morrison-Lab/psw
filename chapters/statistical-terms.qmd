@@ -1,0 +1,64 @@
+---
+title: "Naming statistical quantities"
+format:
+  html: default
+  revealjs:
+    output-file: statistical-terms-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: statistical-terms-handout.pdf
+  docx:
+    output-file: statistical-terms.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and formulas, which no figure shows -->
+
+Words such as "error", "mean", and "intercept" each name more than one quantity.
+This chapter gives the rules for saying which one you mean.
+The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for definitions of every kind.
+
+# Estimates, errors, and means
+
+These rules cover the quantities that a study estimates or measures from a sample.
+
+## Distinguish estimands from estimators
+
+{{< include statistical-terms/estimands-and-estimators.qmd >}}
+
+## Name the target of every estimator and predictor
+
+{{< include statistical-terms/name-the-target.qmd >}}
+
+## Say which error
+
+{{< include statistical-terms/say-which-error.qmd >}}
+
+## Qualify "mean" and "average" as population or sample
+
+{{< include statistical-terms/qualify-mean.qmd >}}
+
+# Fitted models and predictions
+
+These rules cover the words and symbols for a fitted model, its parts, and its predictions.
+
+## Make the fitted model the subject, not the fitting procedure
+
+{{< include statistical-terms/fitted-model-as-subject.qmd >}}
+
+## Use "prediction rule" only for a fitted model in its role as a predictor
+
+{{< include statistical-terms/prediction-rule.qmd >}}
+
+## Write a predicted value with the predicted-value macro
+
+{{< include statistical-terms/predicted-value-macro.qmd >}}
+
+## Apply a function to its argument with the macro's f form
+
+{{< include statistical-terms/f-form.qmd >}}
+
+## Tell the intercept of a function from the intercept term of an expression
+
+{{< include statistical-terms/intercept-or-intercept-term.qmd >}}

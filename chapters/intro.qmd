@@ -112,6 +112,7 @@ and the other chapters in four groups:
 
 - Terms, notation, and evidence: <!-- check-term-links: allow -->
   - [Defining terms clearly](defining-terms.qmd)
+  - [Naming statistical quantities](statistical-terms.qmd) <!-- check-title-references: allow -->
   - [Mathematical notation](notation.qmd)
   - [Writing mathematics in sentences](mathematical-writing.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
