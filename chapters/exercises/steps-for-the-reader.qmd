@@ -1,0 +1,16 @@
+Write every step in the exposition.
+When you want readers to work out a step for themselves,
+pose it as an exercise with a solution.
+A fully explicit text helps readers with little background on every measure,
+while readers who already know the topic can learn more
+from a text that makes them fill in gaps [@mcnamara1996].
+Guidance that helps novices can also hinder more experienced learners [@kalyuga2003].
+An exercise serves both readers:
+the experienced reader gets a gap to fill,
+and the novice gets a solution to check.
+A gap left silently in the exposition serves only the experienced reader.
+
+- **Introductory course:** work each step in the text, then add exercises after it.
+- **Advanced course:** a routine step of a derivation may go to the reader,
+  posed as an `#exr-` div with its `#sol-` div.
+  Do not write "the reader can verify" in place of the exercise.
