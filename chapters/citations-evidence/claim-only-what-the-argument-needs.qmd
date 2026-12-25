@@ -88,7 +88,7 @@ Both versions reach the same true [conclusion](@mcs:def-conclusion).
 The ❌ version supports that conclusion with a false claim,
 because 40% of the patients with diabetes did answer.
 The conclusion needs only one fact:
-the patients with diabetes had the lower response rate.
+the share who answered was smaller among the patients with diabetes than among the other patients.
 The ✅ version claims only that fact.
 
 :::
