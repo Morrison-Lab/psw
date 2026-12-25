@@ -16,7 +16,7 @@ and statisticians varied about as much as everyone else [@willems2020variability
   than words such as "it could be somewhat higher or lower" did [@vanderbles2020effects].
 - If a report needs the same words many times,
   give each word one fixed range, <!-- check-term-links: allow: a span of numbers, not the range of a function -->
-  and print the range each time you use the word.
+  and print the range each time you use the word. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
   In the IPCC's scale, "likely" means 66% to 100% [@mastrandrea2010guidance],
   so write "likely (66% to 100%)".
 - Do not write that a hypothesis is "unlikely" because its [p-value](@sds:def-p-value) is small.
