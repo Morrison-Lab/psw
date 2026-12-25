@@ -164,6 +164,10 @@ when figures are added, removed, or reordered.
 
 {{< include paper-organization/summary-table-by-group.qmd >}}
 
+## Line up the numbers in a table for comparison {#comparable-numbers}
+
+{{< include paper-organization/comparable-numbers.qmd >}}
+
 ## Manuscript layout for journal submission {#sec-submission-layout}
 
 Many journals ask for figures and tables
