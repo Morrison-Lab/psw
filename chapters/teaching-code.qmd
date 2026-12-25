@@ -17,12 +17,13 @@ format:
 
 Many lecture notes, slides, and labs show code that students read, run, and change.
 This chapter gives the rules for that code and for the labs that use it.
-The [Writing for teaching](teaching.qmd) chapter gives the rules for the notes themselves.
+The [Writing for teaching](teaching.qmd) chapter gives the other rules for teaching materials.
 
 # Writing labs
 
 A lab is a set of exercises that students do with code.
-These rules cover what a lab contains and which languages and computers it supports.
+These rules cover what a lab contains, how its instructions are worded,
+and which languages and computers it supports.
 
 ## Write labs for both languages and any computer <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
 
@@ -39,7 +40,7 @@ These rules cover what a lab contains and which languages and computers it suppo
 # Writing the code
 
 These rules cover the code itself:
-how to divide it into chunks, which packages to use, and what to explain.
+how to divide it into chunks, where to keep it, which packages to use, and what to explain.
 
 ## Keep each step's code in one chunk, and put parallel chunks in a language tabset <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work -->
 
@@ -81,6 +82,8 @@ in every course and every teaching repository, in every language.
 ### Hide a chunk that checks the page
 
 {{< include teaching-code/hidden-checks.qmd >}}
+
+{{< slidebreak >}}
 
 ## Show output without warnings or messages
 

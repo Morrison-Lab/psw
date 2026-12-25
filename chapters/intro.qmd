@@ -23,13 +23,15 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Five chapters cover one kind of document:
+Six chapters cover one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
   cover research papers.
 - [Writing for teaching](teaching.qmd)
   covers lecture notes, slides, and problem sets.
+- [Writing code for teaching](teaching-code.qmd) <!-- check-title-references: allow -->
+  covers labs and the code in teaching materials.
 - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
   covers exam questions, including multiple-choice questions.
 - [Writing for code review and software](software-text.qmd)

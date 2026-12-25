@@ -958,7 +958,8 @@ and of Manner, because it is ambiguous between one case and all of them [@grice1
 - Wrap each figure, including an interactive one, in a `#fig-` div with a caption.
 - Give every plot alt text.
   For Observable Plot, set `ariaLabel`.
-- Show the code that makes each figure, and let readers fold it away.
+- Show the code that makes each figure, and let readers
+  [fold it away](teaching-code.qmd#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it).
   Code folding does nothing for a cell that does not echo its code,
   so do not set `echo: false` on a cell you want students to read.
 - Do not cross-reference an interactive figure from prose,
