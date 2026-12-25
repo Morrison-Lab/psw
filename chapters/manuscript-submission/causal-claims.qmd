@@ -31,7 +31,7 @@ Such advice assumes that the exposure causes the outcome.
 
 ::: {#exm-causal-claims}
 
-# Stating a causal aim and its assumptions
+# Stating a causal aim
 
 <!-- no-figure: the example compares the wording of two reports of one estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
