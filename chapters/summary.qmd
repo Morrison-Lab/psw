@@ -538,8 +538,10 @@ Follow its link for the reasons and the exceptions.
   and ask a colleague to review the questions.
 - [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
   Two good wrong options are enough,
-  and more help only when each one matches a mistake.
-  Allow for guesses when you set the pass mark.
+  and more help only
+  when each one matches a mistake.
+  Allow for guesses
+  when you set the pass mark.
 - [Remove wording that gives the answer away](assessment.qmd#remove-clues-to-the-answer),
   such as a correct option that is longer than the others,
   an option that does not fit the grammar of the question,
