@@ -310,6 +310,10 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Report the missing data](manuscript-submission.qmd#missing-data):
+  how many values are missing and why, which records lack them,
+  what you did about them, what you assumed,
+  and whether another method or assumption changes the answer.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
@@ -456,13 +460,13 @@ Follow its link for the reasons and the exceptions.
 - [Present a derivation](defining-terms.qmd#presenting-a-derivation-exercise-solution-theorem-proof)
   as an exercise and solution, then the theorem and its proof.
   A proof that only [cites the solution just before the theorem](mathematical-writing.qmd#cite-results-not-solutions) is enough.
-- [Give each defined term its own div](teaching.qmd#give-each-defined-term-its-own-div).
-- [Put each block in a div or leave it as unboxed prose](teaching.qmd#choose-unboxed-prose-or-a-div) by its type:
+- [Give each defined term its own div](note-units.qmd#give-each-defined-term-its-own-div).
+- [Put each block in a div or leave it as unboxed prose](note-units.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
   and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
-- [State the notation and its alternatives](teaching.qmd#state-the-notation-and-its-alternatives).
-- [Lead with the simplest correct form of a definition](teaching.qmd#lead-with-the-simplest-correct-form-of-a-definition).
-- [Reuse one written version of each result](teaching.qmd#reuse-one-written-version-of-each-result).
+- [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
+- [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
+- [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](teaching.qmd#use-real-data-and-compute-every-number).
 - [Check whether a dataset is simulated](teaching.qmd#use-real-data-and-compute-every-number) before presenting it as real,
   and give a classification example an outcome whose classes are recorded in the data,
