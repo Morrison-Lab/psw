@@ -5,7 +5,8 @@ so a report does not keep the order of a paper:
 
 - **Write down the question first, in the reader's words**:
   Say what the reader has to decide.
-  If you answered a different question from the one they asked, say so at once.
+  If you answered a different question from the one they asked,
+  say so at once.
 - **Answer it on the first page**:
   Give the main estimate with its uncertainty,
   what it means for the decision,
@@ -46,7 +47,8 @@ R's [`warpbreaks` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/h
 > - **For wool A, avoid low tension.**
 >   We estimate 20.0 more breaks per loom than at high tension (95% CI, 5.0 to 35.0).
 >   The data do not settle the choice between medium and high.
->   We estimate 0.6 more breaks at high tension, and the interval runs from 9.0 fewer to 10.1 more.
+>   We estimate 0.6 more breaks at high tension,
+>   and the interval runs from 9.0 fewer to 10.1 more.
 
 The ❌ version tells the reader what the authors did, in the order that they did it.
 The ✅ version answers the question,
