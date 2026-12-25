@@ -32,9 +32,10 @@ In the Results, give: <!-- check-term-links: allow: the name of a manuscript sec
 - **Whether it matters.**
   Repeat the analysis with another method or another assumption,
   and report both answers.
-  If they differ,
-  explain why,
-  and say which one you trust more.
+
+If the two answers differ,
+explain why in the Discussion,
+and say there which one you trust more.
 
 ::: {#exm-missing-data}
 
@@ -60,7 +61,7 @@ Two reports describe how ozone rises with temperature.
 > so the regression used 116.
 > This method assumes that, among days with the same temperature,
 > the chance of a missing reading does not depend on the ozone level.
-> We doubt that assumption:
+> The readings suggest that the chance also depends on the month:
 > 21 of the 37 missing readings are from June,
 > and the June days that have readings had less ozone than May days at the same temperature.
 > We therefore repeated the regression with the month as a second predictor.
@@ -69,8 +70,13 @@ Two reports describe how ozone rises with temperature.
 > for each additional degree Fahrenheit without the month
 > (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 2.9)
 > and 2.7 higher with it (2.1 to 3.3).
-> We trust the second estimate more,
-> because its assumption is weaker.
+>
+> *In the Discussion:* The estimate without the month is lower
+> because May was the coolest month
+> but had the most ozone for its temperature,
+> which flattened the line.
+> We trust the estimate with the month more,
+> because its assumption is more plausible.
 
 A reader of the ❌ version may assume that every day counted.
 
