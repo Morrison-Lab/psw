@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 18:48:42 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 19:04:03 (PST)</p>
 </section><section class="slide level2"><p>Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.</p>
 </section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="1"><h2>
 <span class="header-section-number">1</span> Guidelines for slide decks</h2>
@@ -556,7 +556,8 @@ Figure&nbsp;2: A sequential color map shows at a glance which ground is higher, 
 </figure>
 </div>
 </div>
-<p>Use a <a href="#/def-sequential-map">sequential color map</a> for values that run from low to high. In ggplot2, <code>scale_fill_viridis_c()</code> is one.</p>
+<p>Use a <a href="#/def-sequential-map">sequential color map</a> for values that run from low to high.</p>
+<p>In ggplot2, <code>scale_fill_viridis_c()</code> uses a sequential color map.</p>
 <p>Avoid the classic rainbow map for such values. Its lightness rises and falls along the scale, so some equal steps in the data look large and others are hard to see. <span class="citation" data-cites="ware2023rainbow">Ware et al. (<a href="#/references" role="doc-biblioref" onclick="">2023</a>)</span> agree that the classic rainbow maps have this fault. They argue that a well-designed rainbow map is still useful for reading a value from the key.</p>
 <div id="def-diverging-map" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Diverging color map)</strong></span> A <strong>diverging color map</strong> is a <a href="#/def-color-map">color map</a> whose lightness changes steadily in one direction up to a midpoint and in the other direction after it, with a different hue on each side.</p>
@@ -599,7 +600,8 @@ Figure&nbsp;4: A qualitative color map tells the four diets apart without rankin
 </div>
 </div>
 </div>
-<p>Use a <a href="#/def-qualitative-map">qualitative color map</a> for categories with no order. In ggplot2, <code>scale_color_brewer(palette = "Dark2")</code> is one. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.</p>
+<p>Use a <a href="#/def-qualitative-map">qualitative color map</a> for categories with no order.</p>
+<p>In ggplot2, <code>scale_color_brewer(palette = "Dark2")</code> uses a qualitative color map. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.</p>
 <h3 data-number="4.3" id="sec-combine-panels">
 <span class="header-section-number">4.3</span> Combine panels with Quarto layout or in code</h3>
 </section><section class="slide level2"><p>A figure or table with several panels can be put together in two places:</p>

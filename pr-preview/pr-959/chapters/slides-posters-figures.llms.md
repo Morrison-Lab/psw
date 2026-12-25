@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 18:48:42 (PST)
+Last modified: 2026-12-24 19:04:03 (PST)
 
 Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.
 
@@ -172,7 +172,9 @@ A figure that shows data by color needs a rule that turns each value into a colo
 >
 > Figure 2: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
 
-Use a [sequential color map](#def-sequential-map) for values that run from low to high. In ggplot2, `scale_fill_viridis_c()` is one.
+Use a [sequential color map](#def-sequential-map) for values that run from low to high.
+
+In ggplot2, `scale_fill_viridis_c()` uses a sequential color map.
 
 Avoid the classic rainbow map for such values. Its lightness rises and falls along the scale, so some equal steps in the data look large and others are hard to see. Ware et al. ([2023](#ref-ware2023rainbow)) agree that the classic rainbow maps have this fault. They argue that a well-designed rainbow map is still useful for reading a value from the key.
 
@@ -202,7 +204,9 @@ Use a [diverging color map](#def-diverging-map) for values on both sides of a me
 >
 > Figure 4: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
 
-Use a [qualitative color map](#def-qualitative-map) for categories with no order. In ggplot2, `scale_color_brewer(palette = "Dark2")` is one. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.
+Use a [qualitative color map](#def-qualitative-map) for categories with no order.
+
+In ggplot2, `scale_color_brewer(palette = "Dark2")` uses a qualitative color map. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.
 
 ## 4.3 Combine panels with Quarto layout or in code
 
