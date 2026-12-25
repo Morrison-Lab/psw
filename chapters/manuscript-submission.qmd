@@ -182,7 +182,7 @@ A standard Discussion runs through:
    - selection;
    - measurement;
    - generalizability; and
-   - power; and
+   - power, when the interval includes effects that would matter in practice; and
 5. implications for practice, policy, or research.
 
 ### Limitations

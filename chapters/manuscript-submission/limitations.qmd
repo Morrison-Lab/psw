@@ -32,7 +32,7 @@ such as sampling error, which the interval already shows.
 
 <!-- no-figure: the example compares two texts -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
-<!-- The numbers are from MASS::survey in R: Height for the 118 students whose Sex is Male, 106 of whom gave a height. The mean is 178.8 cm, 95% CI 177.2 to 180.4. -->
+<!-- The numbers are from MASS::survey in R: Height for the 118 students whose Sex is Male, 106 of whom gave a height. The mean is 178.8 cm, 95% CI 177.2 to 180.4. Wr.Hnd averages 18.4 cm for the 12 men with no height and 19.9 cm for the rest (one value missing). lm(Height ~ Wr.Hnd) has slope 1.9 (1.0, 2.8), and filling in the 12 heights from it gives a mean of 178.5. -->
 
 Suppose a paper estimates the mean height of male statistics students at the University of Adelaide
 from the [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS.
@@ -52,8 +52,11 @@ The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 > our mean of 178.8 cm is about 2 cm too high,
 > which is more than the distance from the mean to either end of its [confidence interval](defining-terms.qmd#def-confidence-interval).
 > Another 12 men gave no height.
-> We had no other data to compare them with the rest,
-> so we cannot say which way their absence moves the mean.
+> Their writing hands spanned 18.4 cm on average, against 19.9 cm for the men who gave a height,
+> and taller men tended to have wider hands.
+> So the 12 were probably shorter than the rest,
+> and leaving them out also makes our mean too high.
+> Estimating their heights from their hands lowers the mean by only 0.3 cm.
 >
 > *In the Conclusions:* <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
 > The mean height that the men reported was 178.8 cm,
@@ -61,7 +64,7 @@ The 106 men who gave a height averaged 178.8 cm (95% CI, 177.2 to 180.4).
 
 The ❌ version could appear in almost any paper.
 The ✅ version tells the reader which way the estimate is off and by about how much,
-says what the authors cannot tell about the missing heights,
+uses the data that the authors have on the men who gave no height,
 and changes the Conclusions to match. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
 
 :::
