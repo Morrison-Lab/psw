@@ -23,7 +23,8 @@ RULES = [
     rule("Judged", possible_check="no"),
     rule("Judged too", possible_check="no"),
 ]
-CHECKS = [{"check": name, "result": "warns"} for name in ["check-a", "check-b", "check-c"]]
+CHECKS = [{"check": name, "result": "warns", "runs_in_psw": runs}
+          for name, runs in [("check-a", "yes"), ("check-b", "yes"), ("check-c", "yes"), ("check-d", "no")]]
 CHAPTER = "[Grammar](chapters/grammar.qmd)"
 
 
@@ -45,7 +46,7 @@ class Tables(unittest.TestCase):
         self.assertEqual(rows("reader"), [f"| {CHAPTER} | [Judged](chapters/grammar.qmd#place) |",
                                           f"| {CHAPTER} | [Judged too](chapters/grammar.qmd#place) |"])
 
-    def test_unruled_lists_only_checks_that_no_rule_names(self):
+    def test_unruled_lists_only_checks_that_run_here_and_that_no_rule_names(self):
         self.assertEqual(rows("unruled"),
                          ["| [check-c](https://github.com/Morrison-Lab/gha/tree/main/check-c) | Warns |"])
 

@@ -10,6 +10,7 @@ check-bare-yes-no,diff,fails,yes
 check-base-r-tabs,diff,fails,yes
 check-bibliography-dois,whole tree,fails,no
 check-bitmap-figures,diff,fails,yes
+check-chunk-options,diff,fails,yes
 check-citation-authors,diff,warns,yes
 check-citation-locators,diff,fails,yes
 check-citation-placement,diff,fails,yes
@@ -74,6 +75,7 @@ check-nested-resource-callouts,diff,fails,yes
 check-new-line-breaks,diff,fails,yes
 check-note-sheet-rows,diff,warns,yes
 check-number-sets,diff,fails,yes
+check-ojs-blocks,diff,fails,yes
 check-one-div-per-subfile,diff,warns,yes
 check-page-figures,diff,warns,yes
 check-page-length,diff,fails,yes
@@ -112,6 +114,7 @@ check-term-links,diff,fails,yes
 check-title-references,diff,warns,yes
 check-tree-lists,diff,fails,yes
 check-typed-output,diff,warns,yes
+check-typos,diff,fails,yes
 check-undefined-notation,diff,fails,yes
 check-unexplained-choices,diff,fails,yes
 check-unexplained-contrasts,diff,fails,yes

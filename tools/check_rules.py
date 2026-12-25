@@ -256,6 +256,8 @@ def check_values(rows, known_checks):
                      for check in row["checks"].split() if check not in known_checks]
         if not row["checks"] and not row["possible_check"]:
             messages.append("with no check, possible_check must say what a script could flag, or no")
+        if row["possible_check"] != "no" and row["possible_check"].strip().lower() in {"no", "none"}:
+            messages.append("write possible_check as no, in lowercase and with no spaces")
         if row["checks"] and row["possible_check"]:
             messages.append("possible_check must be empty when a check exists")
         problems += [(RULES, row["line"], message) for message in messages]

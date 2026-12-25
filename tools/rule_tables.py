@@ -80,10 +80,11 @@ def reader(rules, _checks):
 
 
 def unruled(rules, checks):
-    """The checks that no rule names."""
+    """The checks that run on this guide and that no rule names."""
     named = {check for rule in rules for check in rule["checks"].split()}
     rows = [[f"[{check['check']}]({CHECK_FOLDER}/{check['check']})", check["result"].capitalize()]
-            for check in checks if check["check"] not in named]
+            for check in checks
+            if check["check"] not in named and check["runs_in_psw"] == "yes"]
     return table(["Check", "What it does on a violation"], [50, 50], rows)
 
 

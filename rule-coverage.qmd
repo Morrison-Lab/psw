@@ -20,8 +20,9 @@ format:
 This page is for people who maintain this guide.
 It shows which writing rules a script already checks
 and which rules depend on a reader.
-The scripts, called checks, run on every pull request that changes the guide.
-Most of them are in the [gha repository](https://github.com/Morrison-Lab/gha).
+The scripts, called checks, are in the [gha repository](https://github.com/Morrison-Lab/gha).
+Most of them run on every pull request that changes this guide,
+and a few run only in other repositories.
 
 A check can catch some violations of a rule and miss others,
 so a rule with a check still needs a careful reader.

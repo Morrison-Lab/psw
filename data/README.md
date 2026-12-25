@@ -19,8 +19,10 @@ It says where the rule is, where it came from, and what enforces it.
 An empty `maxim`, `fragment`, or `checks` value means that nobody has recorded one.
 Separate several values with a space.
 
-[`checks.csv`](checks.csv) has one row for each check that reads writing, math, or the code in a page.
-A check that no rule names is there too, so that the gap shows:
+[`checks.csv`](checks.csv) has one row for each check that `rules.csv` names.
+It also has a row for each check of a page's writing, math, or code that runs here and that no rule names, so that the gap shows.
+A check of how a pull request moves or removes text, such as `check-removed-content`, has no row.
+The columns are:
 
 - `scope` is `diff` when the check can limit itself to the lines that a pull request adds, and `whole tree` when it cannot.
 - `result` is `fails` or `warns`.
@@ -31,7 +33,8 @@ A check that no rule names is there too, so that the gap shows:
   This repository's `annotation-gate` check also fails a pull request on a warning.
 - `runs_in_psw` is `no` when only other repositories run the check.
 
-The [Rules and checks](../rule-coverage.qmd) page of the site shows both tables.
+The [Rules and checks](../rule-coverage.qmd) page of the site counts the rules in each group.
+It also lists the rules with no check, and the checks that no rule names.
 
 ## Keep it current
 
