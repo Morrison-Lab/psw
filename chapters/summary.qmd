@@ -638,6 +638,7 @@ Follow its link for the reasons and the exceptions.
   Choose its new block from what it says:
   a result with a proof for a new claim, an example for one concrete case,
   a callout for a common mistake or software advice, and a remark for the rest.
+  A restatement in words or symbols, a synonym, and the credit for the source stay in the div.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark.
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
