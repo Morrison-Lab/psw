@@ -615,7 +615,7 @@ It cannot tell whether the line still follows, so a person or a reviewer reads t
 
 <!-- no-figure: the example shows how to reread an edit; the accumulation function is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 
-A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point.
+A page of calculus notes derived a formula for an [accumulation function](@mds:def-accumulation-function) $\antideriv$ and then evaluated it at one point.
 An edit reworded the passage between the two, which gives the value at $0$.
 
 > ❌ For $\realvar \in (0, 3]$, the accumulation function is $\antiderivf{\realvar} = 2 \realvar$.

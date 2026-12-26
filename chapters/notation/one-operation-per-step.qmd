@@ -114,7 +114,9 @@ in Morrison-Lab/gha flags a step that cites a definition without naming it.
 
 ### Naming the definition that a step applies
 
-A page of calculus notes gave the value of an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) at $0$.
+<!-- no-figure: the example rewords one sentence, which has nothing to plot -->
+
+A page of calculus notes gave the value of an [accumulation function](@mds:def-accumulation-function) at $0$.
 
 > ❌ By definition, $\antiderivf{0} = 0$.
 >

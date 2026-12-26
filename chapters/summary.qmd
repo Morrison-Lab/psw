@@ -137,7 +137,8 @@ Follow its link for the reasons and the exceptions.
 - [Start a derivation from the side that simplifies](defining-terms.qmd#start-from-the-side-that-simplifies),
   instead of bringing in a term from nowhere.
 - [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step);
-  never skip it, and say which definition it applies.
+  never skip it.
+  Say which definition it applies.
 - [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it),
   and [color each result where it is used](derivations.qmd#color-where-a-result-is-used).
 - [Put one equals sign on each line](derivations.qmd#one-equals-sign-per-line):
