@@ -763,6 +763,7 @@ Follow its link for the reasons and the exceptions.
   before the course's chapters use it.
 - [End each visible chunk with a result](teaching-code.qmd#show-a-result-from-each-visible-chunk):
   a figure, a table, or console output.
+  Show loaded data with `head()`, except in a dataset callout, which prints the dataset itself.
 - Hide a chunk that checks the page's own claims with `#| include: false`,
   and show the analysis itself
   (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).

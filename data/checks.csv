@@ -73,6 +73,7 @@ check-proof-statements,diff,fails,yes
 check-prose-math-relations,diff,warns,yes
 check-prose-symbols,diff,warns,yes
 check-quarto-prose,diff,fails,yes
+check-r-head,diff,fails,yes
 check-raw-operatorname,diff,fails,yes
 check-recall-links,diff,fails,yes
 check-redundant-citations,diff,warns,yes
