@@ -595,7 +595,7 @@ and check that each sentence still follows from the text now in front of it.
   Do not insert a passage between a statement and its example,
   or between a claim and the sentence that supports it.
 - After rewording a passage, read the sentence after it too.
-  An opening such as "For example", "Therefore", or "This" points back at the passage,
+  An opening such as "For example", "Therefore", or "This" refers back to the passage,
   so it can stop making sense although no one edited it.
 - After either kind of edit, check the references that name a position,
   as the [Avoid forward references](#avoid-forward-references) section describes.
