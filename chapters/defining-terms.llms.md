@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:30:11 (PST)
+Last modified: 2026-12-25 21:44:20 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -121,11 +121,11 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 
   which is symmetric in $X$ and $Y$ at a glance, and not as ${\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). The other forms are results that follow from the definition.
 
-- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $k$ degrees of freedom by its probability density function
+- **Define a probability distribution by its density or mass function:** Define a named distribution directly, by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf) and its support. State any relationship to other distributions as a theorem proved from those definitions. For example, define the chi-square distribution with $\operatorname{df}$ degrees of freedom by its probability density function
 
-  $$f(x) := \frac{x^{k/2 - 1} e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}, \quad x \in (0, \infty),$$
+  $$f(x) := \frac{x^{\operatorname{df}/2 - 1} \text{e}^{-x/2}}{2^{\operatorname{df}/2}\,\Gamma\mathopen{}\left(\operatorname{df}/2\right)\mathclose{}}, \quad x \in (0, \infty), \tag{2}$$
 
-  and state as a theorem that, for a positive integer $k$, the sum of the squares of $k$ independent standard normal random variables has this distribution. The density function is defined for every real $k > 0$. The theorem covers only integer $k$. Defining the chi-square distribution as that sum turns a result into a definition, and leaves the reader without the density function that later calculations need.
+  and state as a theorem that, for a positive integer $\operatorname{df}$, the sum of the squares of $\operatorname{df}$ independent standard Gaussian random variables has this distribution. The density function is defined for every real $\operatorname{df}> 0$. The theorem covers only integer $\operatorname{df}$. Defining the chi-square distribution as that sum turns a result into a definition, and leaves the reader without the density function that later calculations need.
 
 - **Define a term directly, not as a modification of another term:** State what the term is, in its own words and symbols. Do not make the reader recall a different term and then apply a list of changes to it. For example, define the expected prediction error as the population mean of the squared prediction error over training sets and new observations, rather than as “the sample mean squared error of predictions, with the average over observations replaced by an expectation”. The second wording makes the reader build a term that the definition then discards. Link a related term when it helps, and relate the two in an example or a remark after the definition.
 
@@ -220,7 +220,7 @@ When a concept has special cases, write the general definition first and compact
 > For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 >
 > $$\operatorname{RSS}\mathopen{}\left(\beta_{0}, \beta_{x}\right)\mathclose{} = \sum_{i=1}^{n} \mathopen{}\left(y_{i} - \beta_{0}- \beta_{x} x_{i}\right)\mathclose{}^2.
-> \tag{2}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -298,9 +298,9 @@ Examples serve several crucial purposes:
 
 - **A characteristic without its object:** A mode, kernel, support, maximum, or median belongs to one object, and the sentence names that object. Name the object whose definition the characteristic is stated for, such as the density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), the distribution, the likelihood function, or the kernel, and use “of the distribution” only when the definition is for distributions. Where a text moves from a distribution to its density function, say so once rather than switching silently. A bare “the mode” leaves the reader to guess the object, and a wrong guess misattributes the characteristic: a mode is a mode of one function, and the modes of a kernel and of its density function coincide only by a theorem, not by definition.
 
-  **Incorrect:** “The gamma distribution has the kernel $x^{a-1} e^{-x}$, so maximizing it finds the mode.”
+  **Incorrect:** “The gamma distribution has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing it finds the mode.”
 
-  **Correct:** “The gamma density function has the kernel $x^{a-1} e^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
+  **Correct:** “The gamma density function has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
 
 - **Missing examples:** Never leave a definition without at least one example.
 

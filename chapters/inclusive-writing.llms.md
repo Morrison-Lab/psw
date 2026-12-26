@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:30:11 (PST)
+Last modified: 2026-12-25 21:44:20 (PST)
 
 > **NOTE:**
 >
@@ -65,7 +65,7 @@ The word “lean” in the first version is an idiom. The second version asks th
 | the two discriminant scores agree at $x$ | the two discriminant scores are equal at $x$ |
 | the derivative vanishes at $\hat\theta$ | the derivative equals $0$ at $\hat\theta$ |
 | setting $K = 2$ recovers the binary log-odds | setting $K = 2$ gives the binary log-odds |
-| the probability $p$ lives in $(0, 1)$ | the probability $p$ is in $(0, 1)$ |
+| the probability $\prob$ lives in $(0, 1)$ | the probability $\prob$ is in $(0, 1)$ |
 | the linear model knows nothing about the range $[0, 1]$ | the linear model does not constrain predictions to $[0, 1]$ |
 | Say which class the classifier predicts at $x = 2$. | State which class the classifier predicts at $x = 2$. |
 | the noise model says that the errors have mean zero | in the noise model, the errors have mean zero |

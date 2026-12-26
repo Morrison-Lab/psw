@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 21:30:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 21:44:20 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -598,17 +598,19 @@ f(x) - f(2)
 <p>A chain such as <span class="math inline">\(a = b = c\)</span> on one line asks the reader to find where each step starts and ends, and to check every step at once. An aligned display puts each step on its own row, so the reader can check one row at a time, and the left-hand side, written once, stays visible above the rows that rewrite it. The rows also leave room for a justification at the end of each step, as the <a href="#/one-operation-per-step">One operation per step</a> section asks.</p>
 <div id="exm-one-equals-per-line" class="theorem example">
 <p><span class="theorem-title"><strong>Example 13 (Splitting a chain into rows)</strong></span> &nbsp;</p>
+<!-- no-figure: the example lays out a derivation, which has nothing to plot -->
+<p>Consider a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of <span class="math inline">\(\noutvars\)</span> outcomes, with a <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(\moutvar\)</span> of outcomes, a matrix <span class="math inline">\(\mcoef\)</span> of coefficients, and a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix" class="cross-site-xref">design matrix</a> <span class="math inline">\(\design\)</span> of <a href="https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank" class="cross-site-xref">full column rank</a>, so that the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares solution</a> for each outcome is <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares" class="cross-site-xref">unique</a>:</p>
 <blockquote>
-<p>❌ <span id="eqn-13192d1d" class="equation-anchor-auto"><span class="math display">\[
-\hat{B} = \arg\min_B \|Y - X B\|_F^2 = \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
-\]</span></span></p>
-<p>✅ <span id="eqn-71b44819" class="equation-anchor-auto"><span class="math display">\[
+<p>❌ <span id="eq-chain-on-one-row"><span class="math display">\[
+\est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
+\tag{5}\]</span></span></p>
+<p>✅ <span id="eq-chain-on-two-rows"><span class="math display">\[
 \begin{aligned}
-\hat{B}
-&amp;= \arg\min_B \|Y - X B\|_F^2 \\
-&amp;= \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
+\est{\mcoef}
+&amp;= \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} \\
+&amp;= \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
 \end{aligned}
-\]</span></span></p>
+\tag{6}\]</span></span></p>
 </blockquote>
 <p>The ❌ version makes the reader find the second equals sign in a long line before they can compare the two expressions. The ✅ version sets the two expressions one above the other, starting at the same place.</p>
 </div>
@@ -635,7 +637,7 @@ f(x) - f(2)
 &amp;= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 &amp;= 81
 \end{aligned}
-\tag{5}\]</span></span></p>
+\tag{7}\]</span></span></p>
 </blockquote>
 <p>The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. <!-- removed-content-ok: corrects the inaccurate wording this line replaced (psw#852) --> The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.</p>
 </div>

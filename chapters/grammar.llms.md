@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:30:11 (PST)
+Last modified: 2026-12-25 21:44:20 (PST)
 
 > **NOTE:**
 >
@@ -293,11 +293,13 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 16 (Restoring a dropped verb)** From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes:
+> **Example 16 (Restoring a dropped verb)**  
 >
-> > ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
+> From a definition of the [offset](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-affine-offset) of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-affine-map) in the lads notes, with the symbol for the offset changed to $\vcoef_{0}$:
+>
+> > ❌ In the definition of an affine map, the vector $\vcoef_{0}$ is called the offset of $f$ (statistics also calls it the intercept, and machine learning the bias).
 > >
-> > ✅ In the definition of an affine map, the vector $\vb$ is called the offset of $f$. Statistics also calls it the intercept, and machine learning calls it the bias.
+> > ✅ In the definition of an affine map, the vector $\vcoef_{0}$ is called the offset of $f$. Statistics also calls it the intercept, and machine learning calls it the bias.
 >
 > From a proof about chains of inequalities, in the mcs notes:
 >

@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 21:30:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 21:44:20 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -313,9 +313,12 @@
 </ul>
 <div id="exm-double-inequality" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (Rewriting a double inequality)</strong></span> &nbsp;</p>
+<!-- no-figure: the example rewrites two conditions, which have nothing to plot -->
+<!-- check-page-figures: allow: the page is about how to write a condition, which a figure cannot show -->
 <blockquote>
-<p>❌ Suppose <span class="math inline">\(0 \le p \le 1\)</span> and <span class="math inline">\(0 &lt; \sigma &lt; \infty\)</span>.</p>
-<p>✅ Suppose <span class="math inline">\(p \in [0, 1]\)</span> and <span class="math inline">\(\sigma \in (0, \infty)\)</span>.</p>
+<!-- check-double-inequalities: allow: the counter-example of this rule -->
+<p>❌ Suppose <span class="math inline">\(0 \le \prob \le 1\)</span> and <span class="math inline">\(0 &lt; \sdpar &lt; \infty\)</span>.</p>
+<p>✅ Suppose <span class="math inline">\(\prob \in [0, 1]\)</span> and <span class="math inline">\(\sdpar \in (0, \infty)\)</span>.</p>
 </blockquote>
 <p>The rewrite makes the two constraints look alike, so the reader can compare them directly instead of checking four inequality symbols.</p>
 </div>
@@ -738,16 +741,17 @@
 </section>
 <section class="slide level2">
 
-<p>Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: <span class="math inline">\(\matr{W}_{ij}\)</span>, not <span class="math inline">\(W_{ij}\)</span>. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.</p>
+<p>Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: <span class="math inline">\(\mcoef_{\rowidx\colidx}\)</span>, not <span class="math inline">\(\Regcoef_{\rowidx\colidx}\)</span>. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.</p>
 <p>This bold form is the lab’s convention. Some textbooks write the elements of a bold matrix in plain italics, for example <span class="math inline">\(x_{ij}\)</span> for an element of <span class="math inline">\(\mX\)</span> <span class="citation" data-cites="james2021islr2">(<a href="#/references" role="doc-biblioref" onclick="">James et al. 2021, chap. 1</a>)</span>, so a reader who knows those books will see a difference here. Keep the bold form in every file you edit: notes, assignments, solutions, slides, and note sheets.</p>
-<p>In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write the element with the matrix macro: <code>\matr{W}_{ij}</code>. Write a row or a column of a matrix, or a slice of it, the same way, as in <code>\matr{U}_{1:L,\,:}</code>.</p>
+<p>In a group that uses shared macros (see <a href="#/using-shared-macros">Using shared macros</a>), write the element with the matrix’s macro, as in <code>\mcoef_{\rowidx\colidx}</code> for an element of a regression’s coefficient matrix. Write a row or a column of a matrix, or a slice of it, the same way, as in <code>\matr{U}_{1:L,\,:}</code>.</p>
 <div id="exm-matrix-elements" class="theorem example">
 <p><span class="theorem-title"><strong>Example 23 (Writing a matrix element)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two ways to print one symbol -->
 <blockquote>
-<p>❌ The hidden-layer weight <span class="math inline">\(W_{ij}\)</span> connects input <span class="math inline">\(i\)</span> to hidden unit <span class="math inline">\(j\)</span>.</p>
-<p>✅ The hidden-layer weight <span class="math inline">\(\matr{W}_{ij}\)</span> connects input <span class="math inline">\(i\)</span> to hidden unit <span class="math inline">\(j\)</span>.</p>
+<p>❌ In a regression of several outcomes, <span class="math inline">\(\Regcoef_{\rowidx\colidx}\)</span> is the coefficient of predictor <span class="math inline">\(\rowidx\)</span> for outcome <span class="math inline">\(\colidx\)</span>.</p>
+<p>✅ In a regression of several outcomes, <span class="math inline">\(\mcoef_{\rowidx\colidx}\)</span> is the coefficient of predictor <span class="math inline">\(\rowidx\)</span> for outcome <span class="math inline">\(\colidx\)</span>.</p>
 </blockquote>
-<p>The ✅ version uses the same bold letter as the weight matrix <span class="math inline">\(\matr{W}\)</span>, so the element is visibly a part of that matrix.</p>
+<p>The ✅ version uses the same bold letter as the coefficient <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(\mcoef\)</span>, so the element is visibly a part of that matrix.</p>
 </div>
 <h3 data-number="4.4" id="stating-formulas-in-their-general-form"><span class="header-section-number">4.4</span> Stating formulas in their general form</h3>
 </section>

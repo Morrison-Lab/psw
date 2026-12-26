@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:30:11 (PST)
+Last modified: 2026-12-25 21:44:20 (PST)
 
 > **NOTE:**
 >
@@ -32,9 +32,9 @@ Interval notation is easier to read for three reasons:
 >
 > **Example 1 (Rewriting a double inequality)**  
 >
-> > ❌ Suppose $0 \le p \le 1$ and $0 < \sigma < \infty$.
+> > ❌ Suppose $0 \le \prob \le 1$ and $0 < \sdpar < \infty$.
 > >
-> > ✅ Suppose $p \in [0, 1]$ and $\sigma \in (0, \infty)$.
+> > ✅ Suppose $\prob \in [0, 1]$ and $\sdpar \in (0, \infty)$.
 >
 > The rewrite makes the two constraints look alike, so the reader can compare them directly instead of checking four inequality symbols.
 
@@ -491,21 +491,21 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 ## 4.3 Writing matrix elements
 
-Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: $\matr{W}_{ij}$, not $W_{ij}$. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.
+Write an element of a matrix in bold, with the matrix’s own letter and its subscripts: $\mcoef_{\rowidx\colidx}$, not $\Regcoef_{\rowidx\colidx}$. The bold letter then marks every symbol that stands for a matrix or a part of one, so the reader never has to look up whether a letter names a matrix or a number.
 
 This bold form is the lab’s convention. Some textbooks write the elements of a bold matrix in plain italics, for example $x_{ij}$ for an element of $\mX$ ([James et al. 2021, chap. 1](#ref-james2021islr2)), so a reader who knows those books will see a difference here. Keep the bold form in every file you edit: notes, assignments, solutions, slides, and note sheets.
 
-In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the element with the matrix macro: `\matr{W}_{ij}`. Write a row or a column of a matrix, or a slice of it, the same way, as in `\matr{U}_{1:L,\,:}`.
+In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write the element with the matrix’s macro, as in `\mcoef_{\rowidx\colidx}` for an element of a regression’s coefficient matrix. Write a row or a column of a matrix, or a slice of it, the same way, as in `\matr{U}_{1:L,\,:}`.
 
 > **NOTE:**
 >
 > **Example 23 (Writing a matrix element)**  
 >
-> > ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
+> > ❌ In a regression of several outcomes, $\Regcoef_{\rowidx\colidx}$ is the coefficient of predictor $\rowidx$ for outcome $\colidx$.
 > >
-> > ✅ The hidden-layer weight $\matr{W}_{ij}$ connects input $i$ to hidden unit $j$.
+> > ✅ In a regression of several outcomes, $\mcoef_{\rowidx\colidx}$ is the coefficient of predictor $\rowidx$ for outcome $\colidx$.
 >
-> The ✅ version uses the same bold letter as the weight matrix $\matr{W}$, so the element is visibly a part of that matrix.
+> The ✅ version uses the same bold letter as the coefficient [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\mcoef$, so the element is visibly a part of that matrix.
 
 ## 4.4 Stating formulas in their general form
 

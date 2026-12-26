@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:30:11 (PST)
+Last modified: 2026-12-25 21:44:20 (PST)
 
 > **NOTE:**
 >
@@ -354,13 +354,17 @@ A chain such as $a = b = c$ on one line asks the reader to find where each step 
 >
 > **Example 13 (Splitting a chain into rows)**  
 >
-> > ❌ $$\hat{B} = \arg\min_B \|Y - X B\|_F^2 = \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2$$
+> Consider a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of $\noutvars$ outcomes, with a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients, and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$ of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank), so that the [least squares solution](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) for each outcome is [unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
+>
+> > ❌ $$\est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
+> > \tag{5}$$
 > >
 > > ✅ $$\begin{aligned}
-> > \hat{B}
-> > &= \arg\min_B \|Y - X B\|_F^2 \\
-> > &= \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
-> > \end{aligned}$$
+> > \est{\mcoef}
+> > &= \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} \\
+> > &= \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
+> > \end{aligned}
+> > \tag{6}$$
 >
 > The ❌ version makes the reader find the second equals sign in a long line before they can compare the two expressions. The ✅ version sets the two expressions one above the other, starting at the same place.
 
@@ -389,7 +393,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 > > &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
 > > &= 81
 > > \end{aligned}
-> > \tag{5}$$
+> > \tag{7}$$
 >
 > The ❌ version makes the reader find where each equation ends, then gathers the factors again in the last sentence to reach 81. The ✅ version lines up the equals signs, so each row can be checked against the row above it, and the last row is the result.
 
