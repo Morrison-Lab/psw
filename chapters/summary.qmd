@@ -600,8 +600,8 @@ Follow its link for the reasons and the exceptions.
   When two pages use each other's content,
   choose the order that leaves the fewest uses of later content.
   For each use that remains,
-  move the content to the first page,
-  or move the passage that uses the content to the second page.
+  move the content to the page that comes first,
+  or move the passage that uses the content to the page that comes second.
   When neither move works,
   keep a link that says where the content is.
   A page that only leads readers to the other pages can come first.
