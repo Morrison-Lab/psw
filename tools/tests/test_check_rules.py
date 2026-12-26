@@ -214,6 +214,21 @@ class ComparesWithTheBase(Findings):
     def test_a_new_rule_needs_a_summary_entry(self):
         self.assert_one(messages(self.NEW_RULE, base={}), "the new rule new has no entry in chapters/summary.qmd")
 
+    def test_a_hidden_link_or_another_chapters_rule_is_no_entry(self):
+        for link in ["<!-- [New](page.qmd#new-rule) -->", "<!--\n[New](page.qmd#new-rule)\n-->",
+                     "`[New](page.qmd#new-rule)`"]:
+            found = messages({**self.NEW_RULE, check_rules.SUMMARY: f"- A note. {link}\n"}, base={})
+            self.assert_one(found, "the new rule new has no entry")
+        group = {OTHER: "# New rule\n\n## Example <!-- not-a-rule: an example -->\n",
+                 check_rules.SUMMARY: "- [New](other.qmd#new-rule)\n"}
+        self.assert_one(messages({**self.NEW_RULE, **group}, base={}), "the new rule new has no entry")
+
+    def test_a_new_rule_at_the_anchor_of_a_moved_rule_needs_an_entry(self):
+        rows = (RULES.replace("page.qmd,name-it", "other.qmd,name-it")
+                + "new,Name it (always),page.qmd,name-it,2026-12-25,,,,,no\n")
+        moved = {OTHER: "# Name it (always) {#name-it}\n", check_rules.RULES: rows}
+        self.assert_one(messages(moved, base={}), "the new rule new has no entry")
+
     def test_an_old_rule_needs_no_summary_entry(self):
         self.assertEqual(messages(self.NEW_RULE, base=self.NEW_RULE), [])
 

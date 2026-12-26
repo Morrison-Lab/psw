@@ -69,6 +69,7 @@ EMPHASIS = re.compile(r"(?<!\w)_(\S(?:.*?\S)?)_(?!\w)")
 # Pandoc prints an `{#id}` that a comment follows, and drops the id.
 ID_BEFORE_COMMENT = re.compile(r"\{#[^{}]*\}\s*<!--")
 LINK = re.compile(r"\[([^\[\]]*)\]\([^()]*\)")
+CODE_SPAN = re.compile(r"`[^`\n]+`")
 SUMMARY_LINK = re.compile(r"\]\(([\w-]+\.qmd)#([^()\s]+)\)")
 # A Summary line can also link an example or a definition, which is not a rule.
 DIV_PREFIXES = ("exm-", "def-", "fig-", "tbl-", "thm-", "exr-", "sol-", "eq-", "rem-")
@@ -319,9 +320,10 @@ def check_heading_lines(pages):
 
 
 def summary_links(read):
-    """Each link to a rule in the Summary, as (line number, chapter, anchor)."""
+    """Each link to a rule that a reader of the Summary sees, as (line number, chapter, anchor)."""
+    text = COMMENT.sub(lambda comment: "\n" * comment[0].count("\n"), read(SUMMARY) or "")
     return [(number, chapter, anchor)
-            for number, line in enumerate((read(SUMMARY) or "").splitlines(), 1)
+            for number, line in enumerate(CODE_SPAN.sub("", text).splitlines(), 1)
             for chapter, anchor in SUMMARY_LINK.findall(line)]
 
 
@@ -338,12 +340,14 @@ def check_summary(rows, pages, read):
 def check_new_entries(rows, base_rows, read):
     """Rows that are new to the registry and whose rule the Summary does not link."""
     old_ids = {row["id"] for row in base_rows}
-    old_places = {(row["chapter"], row["anchor"]) for row in base_rows}
+    ids = {row["id"] for row in rows}
+    # A row at the place of a base row whose id is gone is an old rule with a changed id.
+    renamed = {(row["chapter"], row["anchor"]) for row in base_rows if row["id"] not in ids}
     linked = {(chapter, anchor) for _, chapter, anchor in summary_links(read)}
     return [(RULES, row["line"], f"the new rule {row['id']} has no entry in {SUMMARY}. "
                                  f"Add one that links {row['chapter']}#{row['anchor']}")
             for row in rows
-            if row["id"] not in old_ids and (row["chapter"], row["anchor"]) not in old_places | linked]
+            if row["id"] not in old_ids and (row["chapter"], row["anchor"]) not in renamed | linked]
 
 
 def rule_anchors(section):
