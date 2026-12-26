@@ -156,7 +156,7 @@ Follow its link for the reasons and the exceptions.
 - [Abstract each sub-expression you are not manipulating](notation.qmd#abstract-unused-subexpressions)
   to a symbol, such as $\mu$ for $\E{X}$.
 - [Name each chunk of an expression that repeats or that is one idea](notation.qmd#making-expressions-concise),
-  such as a prediction error,
+  such as a [prediction error](@pds:def-prediction-error),
   and write its macro wherever the chunk appears.
   Search the shared macros for the chunk first.
 - [Color the few terms that recur in a long expression](notation.qmd#color-coding-recurring-terms):
@@ -366,7 +366,7 @@ Follow its link for the reasons and the exceptions.
     or a paper that developed or validated the theory.
   - A [methodological claim](supporting-claims.qmd#methodological-claims) needs a methods paper or textbook,
     evidence of how the method performs,
-    or a published consensus statement.
+    or a published [consensus statement](supporting-claims.qmd#methodological-claims).
 - [State common knowledge in your field](supporting-claims.qmd#common-knowledge) without a citation,
   and cite a source when you are in doubt.
 - [Claim only what the argument needs](supporting-claims.qmd#claim-only-what-the-argument-needs).
@@ -832,7 +832,7 @@ Follow its link for the reasons and the exceptions.
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](word-choice.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
   not an odds factor.
 - [Name the model and the method that fits it separately](word-choice.qmd#name-the-model-and-the-fitting-method-separately):
-  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by Bayesian inference",
+  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
   since only the method is Bayesian.
 - [Name each quantity for the kind of quantity it is](word-choice.qmd#name-a-quantity-for-what-it-is):
   a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
