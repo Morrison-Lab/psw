@@ -173,9 +173,16 @@ Give enough detail that another analyst could reproduce the analysis:
 ### Put the results in order
 
 - Open with the analytic sample and its characteristics (Table 1).
-- Report the primary outcome, then secondary outcomes,
-  then sensitivity analyses,
+- Report the primary outcome, then the secondary outcomes,
   in the same order that the Methods introduced them.
+- Put each sensitivity analysis right after the main analysis
+  whose assumptions or methods it varies,
+  and say whether the answer changed.
+  When you analyzed several outcomes separately,
+  [finish each outcome](paper-organization.qmd#how-to-organize-by-outcome),
+  sensitivity analyses included,
+  before you start the next one.
+  The full output of these analyses goes in the [supplement](#supplement).
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest.
   Do not restate every cell.
@@ -449,7 +456,8 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Put these in the supplement:
   - extended methods;
   - full model output;
-  - sensitivity analyses;
+  - the full output of the sensitivity analyses
+    that the [Results](#put-the-results-in-order) summarize;
   - additional tables;
   - code and software versions;
   - data-processing details; and
