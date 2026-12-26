@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 18:12:13 (PST)
+Last modified: 2026-12-25 18:40:14 (PST)
 
 > **NOTE:**
 >
@@ -135,6 +135,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
 
 - [Name each predicate inside a formula](../chapters/mathematical-writing.llms.md#name-predicates-in-formulas), as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
+
+- [Write logical symbols as words in prose](../chapters/mathematical-writing.llms.md#write-logical-symbols-as-words), and [as symbols in a displayed equation](../chapters/mathematical-writing.llms.md#use-quantifier-symbols-in-displays): “for every” in a sentence, and $\all$ in a display.
+
+- [Give the values for which an equation holds](../chapters/mathematical-writing.llms.md#state-in-the-display-where-the-equation-holds) inside the display, when it holds for only some values of a variable, as in $\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]$.
 
 - [Put each quantifier before the statement it governs](../chapters/mathematical-writing.llms.md#put-quantifiers-first) when the statement has two quantifiers or a trailing one could attach to more than one clause.
 

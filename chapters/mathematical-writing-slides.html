@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 18:12:13 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 18:40:14 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -388,14 +388,27 @@
 <p>✅ The polynomial <span class="math inline">\(t^2 - 5\)</span> has two real roots.</p>
 </blockquote>
 </div>
-<h3 data-number="1.3" id="write-logical-symbols-as-words"><span class="header-section-number">1.3</span> Write logical symbols as words</h3>
+<h3 data-number="1.3" id="write-logical-symbols-as-words"><span class="header-section-number">1.3</span> Write logical symbols as words in prose, and as symbols in displays <!-- check-and-in-titles: allow: the two halves are one choice, made by where the statement sits --></h3>
 </section>
 <section class="slide level2">
 
 <p>In prose, write “implies”, “for every” and “there exists”, not <span class="math inline">\(\Rightarrow\)</span>, <span class="math inline">\(\forall\)</span> and <span class="math inline">\(\exists\)</span>. The same goes for the symbols for “therefore” and “such that”. Keep the symbols in a work on logic.</p>
+<p><span id="use-quantifier-symbols-in-displays"></span> In a displayed equation, prefer the symbols: <span class="math inline">\(\all\)</span> instead of “for every”, and <span class="math inline">\(\exists\)</span> instead of “there exists” (Ezra, 2026-12-25). A display is already written in symbols, so a phrase such as “for every” inside it makes the reader switch between two languages.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-quantifier-symbols-in-displays" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Writing a quantifier in a sentence, then in a display)</strong></span> &nbsp;</p>
+<blockquote>
+<p>❌ <span class="math inline">\(\all \vx\)</span>, the <a href="https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#def-norm" class="cross-site-xref">norm</a> of <span class="math inline">\(\vx\)</span> is nonnegative:</p>
+<p><span id="eq-quantifier-words-in-display"><span class="math display">\[\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^2. \tag{1}\]</span></span></p>
+<p>✅ For every <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space" class="cross-site-xref">vector</a> <span class="math inline">\(\vx\)</span>, the norm of <span class="math inline">\(\vx\)</span> is nonnegative:</p>
+<p><span id="eq-quantifier-symbol-in-display"><span class="math display">\[\norm{\vx} \ge 0, \quad \all \vx \in \reals^2. \tag{2}\]</span></span></p>
+</blockquote>
+<p>The ❌ version has each form in the wrong place: the symbol is in the sentence, and the words are in the display. In the ✅ version the sentence is all words, and the display is all symbols.</p>
+<!-- no-figure: the choice between a word and a symbol has nothing to plot -->
+</div>
 <p><span id="put-quantifiers-first"></span> Put each <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifier</a> before the statement it governs when the statement has a second quantifier, or when a trailing “for every” could attach to more than one clause. The order of the quantifiers decides the meaning: “for every <span class="math inline">\(\vx\)</span> there is a <span class="math inline">\(\vy\)</span>” lets <span class="math inline">\(\vy\)</span> depend on <span class="math inline">\(\vx\)</span>, while “there is a <span class="math inline">\(\vy\)</span> such that for every <span class="math inline">\(\vx\)</span>” asks for one <span class="math inline">\(\vy\)</span> that serves every <span class="math inline">\(\vx\)</span>. A single trailing quantifier after a short formula is clear, as in “<span class="math inline">\(\norm{\vx} \ge 0\)</span> for every vector <span class="math inline">\(\vx\)</span>”.</p>
 <div id="exm-quantifiers-first" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Putting the quantifiers first)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Putting the quantifiers first)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <span class="math inline">\(\vx + \vy = \vzero\)</span> for some vector <span class="math inline">\(\vy\)</span>, for every vector <span class="math inline">\(\vx\)</span>.</p>
 <p>✅ For every vector <span class="math inline">\(\vx\)</span>, there is a vector <span class="math inline">\(\vy\)</span> such that <span class="math inline">\(\vx + \vy = \vzero\)</span>.</p>
@@ -433,13 +446,13 @@
 <li>State every condition that the formula carries, such as “for every dose” or “among patients of the same age”.</li>
 </ol>
 <div id="exm-formula-to-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Reading a sum by its meaning)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Reading a sum by its meaning)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two readings of one formula, so there is no data, model, or result to plot -->
 <div class="notation">
 <p>Let <span class="math inline">\(\covmat\)</span> be a <span class="math inline">\(p \times p\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-definite-matrices.html#def-positive-definite">positive definite</a> covariance <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix">matrix</a> whose <a href="https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigendecomposition">eigendecomposition</a> has the <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-orthonormal-vectors">orthonormal</a> <a href="https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvector">eigenvector</a>s <span class="math inline">\(\vq_1, \ldots, \vq_p\)</span> and the <a href="https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvalue">eigenvalue</a>s <span class="math inline">\(\eigval_1, \ldots, \eigval_p\)</span>. Let <span class="math inline">\(\mahal(\vx, \vecf{\mean})\)</span> be the <a href="https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis">Mahalanobis distance</a> from <span class="math inline">\(\vx\)</span> to <span class="math inline">\(\vecf{\mean}\)</span> under <span class="math inline">\(\covmat\)</span>. The formula to translate gives the <a href="https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis-squared">squared Mahalanobis distance</a>:</p>
 <p><span id="eq-translate-mahalanobis"><span class="math display">\[
 \mahal(\vx, \vecf{\mean})^2 = \sumip \frac{\sqf{\tprod{\vq_i}{\devof{\vx}{\vecf{\mean}}}}}{\eigval_i}.
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 <blockquote>
 <p>❌ Delta of <span class="math inline">\(\vx\)</span> and <span class="math inline">\(\vecf{\mean}\)</span>, squared, is the sum from <span class="math inline">\(i\)</span> equals 1 to <span class="math inline">\(p\)</span> of <span class="math inline">\(\vq_i\)</span> transpose times <span class="math inline">\(\vx\)</span> minus <span class="math inline">\(\vecf{\mean}\)</span>, squared, over <span class="math inline">\(\eigval_i\)</span>.</p>
 <p>✅ The squared Mahalanobis distance from <span class="math inline">\(\vx\)</span> to <span class="math inline">\(\vecf{\mean}\)</span> is a sum over the orthonormal eigenvectors <span class="math inline">\(\vq_1, \ldots, \vq_p\)</span> of <span class="math inline">\(\covmat\)</span>. Each eigenvector contributes the squared <a href="https://morrison-lab.github.io/lads/linear-algebra-bases.html#def-coordinates">coordinate</a> of <span class="math inline">\(\devof{\vx}{\vecf{\mean}}\)</span> along it, divided by its eigenvalue.</p>
@@ -458,7 +471,7 @@
 </ol>
 <p>Word-by-word translation can reverse an equation. In a study of college students in the sciences, one of the two main sources of reversed equations was matching the order of the symbols to the order of the words <span class="citation" data-cites="clement1982algebra">(<a href="#/references" role="doc-biblioref" onclick="">Clement 1982</a>)</span>.</p>
 <div id="exm-sentence-to-formula" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Turning a sampling ratio into an equation)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Turning a sampling ratio into an equation)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two equations for one sentence, so there is no data, model, or result to plot -->
 <p>The sentence to translate describes the sample of a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-case-control-study">case-control study</a>: “There are four controls for each case.”</p>
 <div class="notation">
@@ -481,7 +494,7 @@
 <h4 id="check-the-finished-pair-symbol-by-symbol">Check the finished pair symbol by symbol</h4>
 <p>Check every <a href="../chapters/defining-terms.html#def-term">term</a> in the sentence against the formula, symbol by symbol. The words and the symbols must name the same quantity, the same data, and the same kind of average. When you change one, change the other in the same edit.</p>
 <div id="exm-prose-matches-math" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A sentence that names the wrong average)</strong></span> Suppose the formula is <span class="math inline">\(\E{\paren{\newoutvar - \predvalf{\predvar}}^2}\)</span>, a <a href="../chapters/defining-terms.html#def-population">population</a> mean at one covariate value <span class="math inline">\(\predvar\)</span>. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at <span class="math inline">\(\predvar\)</span>” instead.</p>
+<p><span class="theorem-title"><strong>Example 7 (A sentence that names the wrong average)</strong></span> Suppose the formula is <span class="math inline">\(\E{\paren{\newoutvar - \predvalf{\predvar}}^2}\)</span>, a <a href="../chapters/defining-terms.html#def-population">population</a> mean at one covariate value <span class="math inline">\(\predvar\)</span>. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at <span class="math inline">\(\predvar\)</span>” instead.</p>
 </div>
 <p>The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:</p>
 <ul>
@@ -493,12 +506,12 @@
 </ul>
 <p>A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>’s title names a relation in the same way, so the result’s math shows it. When the formula shows a stronger relation than the sentence names, such as an equality the sentence calls a proportionality, either display the relation the sentence names, or reword the sentence to name the one the formula shows.</p>
 <div id="exm-prose-names-the-relation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (A sentence that names the wrong relation)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (A sentence that names the wrong relation)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The posterior probability of class <span class="math inline">\(k\)</span> is <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional">proportional</a> to its <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior">prior</a> <span class="math inline">\(\pi_k\)</span> times its class density <span class="math inline">\(f_k(\vx)\)</span>:</p>
-<p><span id="eq-prose-relation-equality"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{2}\]</span></span></p>
+<p><span id="eq-prose-relation-equality"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{4}\]</span></span></p>
 <p>✅ The posterior probability of class <span class="math inline">\(k\)</span> is proportional to its prior <span class="math inline">\(\pi_k\)</span> times its class density <span class="math inline">\(f_k(\vx)\)</span>:</p>
-<p><span id="eq-prose-relation-proportional"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{3}\]</span></span></p>
+<p><span id="eq-prose-relation-proportional"><span class="math display">\[\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{5}\]</span></span></p>
 </blockquote>
 <p>The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on <span class="math inline">\(k\)</span>. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.</p>
 </div>
@@ -519,7 +532,7 @@
 </blockquote>
 <p>A condition in <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set-builder" class="cross-site-xref">set-builder</a> notation, as in “the set of integers that are even”, is a different case, which this rule leaves alone.</p>
 <div id="exm-no-hybrid-sentences" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Splitting a hybrid sentence)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Splitting a hybrid sentence)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The reducible risk is zero if and only if <span class="math inline">\(\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0\)</span>.</p>
 <p>✅ The reducible risk is zero if and only if the prediction function differs from the conditional mean with probability 0. <!-- check-term-links: allow --></p>
@@ -544,7 +557,7 @@
 </ul>
 <p>Keep the sentence, because it tells the reader what the relationship means, and add the displayed formula, because it tells the reader exactly what the relationship is. Prose alone leaves the reader to guess the quantities, the direction, and the conditions. Put every condition of the prose in the formula too, and introduce its symbols in the sentence. Keep the sentence and the formula separate, as the rule to <a href="#/write-each-sentence-in-words-or-in-math-not-both">write each sentence in words or in math</a> requires: the display may follow a lead-in such as “In symbols:”, and the formula is not part of the sentence in words.</p>
 <div id="exm-prose-relationship-formal" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Adding the formula to a prose relationship)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Adding the formula to a prose relationship)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ If random variables <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are independent, the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of their sum is the sum of their variances.</p>
 <p>✅ If random variables <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are independent, the variance of their sum is the sum of their variances. In symbols:</p>
@@ -555,7 +568,7 @@
 <h4 id="keep-the-formula-when-you-reword-the-passage">Keep the formula when you reword the passage</h4>
 <p>When you revise a passage, keep every formula that the old version had. If only the notation changed, change the symbols and leave the rest of the formula as it was. Take a formula out only when it is wrong or when it moves to another place, and in the second case link to its new place. Plot labels, figure captions, and code comments follow the same rule.</p>
 <div id="exm-keep-formula-when-rewording" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Changing a symbol without losing the formula)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Changing a symbol without losing the formula)</strong></span> &nbsp;</p>
 <div class="notation">
 <p>A code comment denotes the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz" class="cross-site-xref">cumulative hazard</a> by <span class="math inline">\(\Lambda\)</span>, and the rest of the document denotes it by <span class="math inline">\(H\)</span>.</p>
 <blockquote>
@@ -579,7 +592,7 @@
 <li>the quantity to report, as an <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression" class="cross-site-xref">expression</a> in the model’s <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a>s.</li>
 </ul>
 <div id="exm-math-for-assistants" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Specifying the model in a request for code)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Specifying the model in a request for code)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two requests, and there is no quantity to plot -->
 <div class="notation">
 <p>Example 2.2.2 of <span class="citation" data-cites="dobson4e">Dobson and Barnett (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span> gives the birthweight, the estimated gestational age, and the sex of infants born in one hospital. Suppose that you have stored the data with one row per infant, in columns named <code>weight</code>, <code>age</code>, and <code>male</code>.</p>
@@ -588,11 +601,11 @@
 <p>✅ Let <span class="math inline">\(\Outvar\)</span> be the birthweight in grams (column <code>weight</code>), let <span class="math inline">\(A\)</span> be the estimated gestational age in weeks (column <code>age</code>), and let <span class="math inline">\(M\)</span> be 1 for a male infant and 0 for a female infant (column <code>male</code>). Fit this <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression model</a> by <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>:</p>
 <p><span id="eq-math-for-assistants"><span class="math display">\[
 \condE{\Outvar}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a + \coef{MA} \, m a.
-\tag{4}\]</span></span></p>
+\tag{6}\]</span></span></p>
 <p>Here <span class="math inline">\(m\)</span> and <span class="math inline">\(a\)</span> are values of <span class="math inline">\(M\)</span> and <span class="math inline">\(A\)</span>, and <span class="math inline">\(\intcoef\)</span>, <span class="math inline">\(\coef{M}\)</span>, <span class="math inline">\(\coef{A}\)</span>, and <span class="math inline">\(\coef{MA}\)</span> are the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a>s to estimate. Treat the infants as independent.</p>
 <p>Report the estimated <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope" class="cross-site-xref">slope</a> in gestational age for each sex, in grams per week: <span class="math inline">\(\hcoef{A}\)</span> for female infants and <span class="math inline">\(\hcoef{A} + \hcoef{MA}\)</span> for male infants.</p>
 </blockquote>
-<p>The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product <span class="math inline">\(m a\)</span> has one slope, and the model in <a href="#/eq-math-for-assistants" class="quarto-xref">Equation&nbsp;4</a> has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.</p>
+<p>The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product <span class="math inline">\(m a\)</span> has one slope, and the model in <a href="#/eq-math-for-assistants" class="quarto-xref">Equation&nbsp;6</a> has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.</p>
 </div>
 </div>
 <p>Type the LaTeX directly into the request. GitHub <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions">renders LaTeX math</a> in issues, discussions, pull requests, wikis, and Markdown files, so a collaborator reads the formula in the same issue that an assistant works from. GitHub does not load the <a href="../chapters/notation.html#using-shared-macros">shared macros</a> of your notes. Write standard LaTeX there:</p>
@@ -606,7 +619,7 @@
 
 <p>The line before a theorem, lemma or algorithm should be a complete sentence, or end with a colon. Do not let a heading such as “Theorem” finish a sentence that began above it.</p>
 <div id="exm-introduce-theorem" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Introducing a theorem)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Introducing a theorem)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This gives the following <strong>Theorem.</strong> <span class="math inline">\(G(x)\)</span> is increasing.</p>
 <p>✅ Next we prove a result about monotonicity. <strong>Theorem.</strong> The function <span class="math inline">\(G(x)\)</span> defined in equation (3) is increasing. <!-- check-term-links: allow --></p>
@@ -634,28 +647,51 @@
 </ul>
 <p>In a proof, a sentence such as “so <span class="math inline">\(A = B\)</span>” or “this gives <span class="math inline">\(A = B\)</span>” hides the result in the middle of a line. Put the equation in a display and let the sentence introduce it. Use inline math for symbols and short expressions inside a sentence, not for the equation the reader is meant to remember.</p>
 <div id="exm-key-equation-displayed" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Displaying the normal equations)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Displaying the normal equations)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Setting the gradient to zero yields <span class="math inline">\(\stprod{\design} \vcoef = \tp{\design} \vy\)</span>.</p>
 <p>✅ Setting the gradient to zero yields the normal equations:</p>
-<p><span id="eq-normal-equations-displayed"><span class="math display">\[\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{5}\]</span></span></p>
+<p><span id="eq-normal-equations-displayed"><span class="math display">\[\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{7}\]</span></span></p>
 </blockquote>
 <p>In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.</p>
 <!-- no-figure: where an equation sits on the page has nothing to plot -->
 </div>
-<p><span id="punctuate-displayed-formulas"></span> A displayed formula is part of the sentence around it, so it ends with the punctuation that the sentence needs at that point: a comma when the sentence goes on after the display, and a period when the sentence ends with it <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. Put a colon before a display only where the sentence would take one with the formula written inline, such as after the complete clause “Setting the gradient to zero yields the normal equations” above.</p>
+<h3 data-number="3.1" id="punctuate-displayed-formulas"><span class="header-section-number">3.1</span> Punctuate a displayed formula as part of its sentence</h3>
+</section>
+<section class="slide level2">
+
+<p>A displayed formula is part of the sentence around it, so it ends with the punctuation that the sentence needs at that point: a comma when the sentence goes on after the display, and a period when the sentence ends with it <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>)</span>. Put a colon before a display only where the sentence would take one with the formula written inline, such as after the complete clause “Setting the gradient to zero yields the normal equations” above.</p>
 <div id="exm-punctuate-display" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Punctuating a display)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Punctuating a display)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The <a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a> of the outcomes is:</p>
-<p><span id="eq-punctuate-display-bad"><span class="math display">\[\smean{\outvar} = \avgin \outvari \tag{6}\]</span></span></p>
+<p><span id="eq-punctuate-display-bad"><span class="math display">\[\smean{\outvar} = \avgin \outvari \tag{8}\]</span></span></p>
 <p>where <span class="math inline">\(\nobs\)</span> is the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observations</a>.</p>
 <p>✅ The sample mean of the outcomes is</p>
-<p><span id="eq-punctuate-display-good"><span class="math display">\[\smean{\outvar} = \avgin \outvari, \tag{7}\]</span></span></p>
+<p><span id="eq-punctuate-display-good"><span class="math display">\[\smean{\outvar} = \avgin \outvari, \tag{9}\]</span></span></p>
 <p>where <span class="math inline">\(\nobs\)</span> is the number of observations.</p>
 </blockquote>
 <p>In the ❌ version the colon splits the verb “is” from what follows it, and the display has no comma before the “where” clause that finishes the sentence. Read aloud, the ✅ version is one sentence.</p>
 <!-- no-figure: punctuation has nothing to plot -->
+</div>
+<h3 data-number="3.2" id="state-in-the-display-where-the-equation-holds"><span class="header-section-number">3.2</span> State in the display where the equation holds</h3>
+</section>
+<section class="slide level2">
+
+<p>When an equation holds for only some values of a variable, put those values in the display, after the equation (Ezra, 2026-12-25, reviewing the fundamental <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem" class="cross-site-xref">theorem</a> of calculus in mds). A reader who follows a link to a numbered equation, or copies it, sees the display without the sentence before it. If the display does not name those values, the equation looks as if it always holds.</p>
+<p>Leave the values out when the equation holds for every <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers" class="cross-site-xref">real number</a>, or for every member of whatever other set the variable stands for, as <span class="math inline">\(\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}\)</span> does.</p>
+<p>The other hypotheses stay in the sentence before the display, where the rule to <a href="../chapters/theorems.html#name-every-hypothesis-in-words">name every hypothesis in words</a> puts them. A condition on a function, such as that it is <a href="https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous" class="cross-site-xref">continuous</a>, is one of these hypotheses. The values belong in the display because they say which equations the display asserts: one for each value.</p>
+<p>In a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation" class="cross-site-xref">derivation</a> of several lines, give the values once, in the sentence that introduces the derivation.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-range-in-display" class="theorem example">
+<p><span class="theorem-title"><strong>Example 16 (The derivative of an accumulation function, with the values where it holds)</strong></span> &nbsp;</p>
+<blockquote>
+<p>Let <span class="math inline">\(\genfn\)</span> be a function that is <a href="https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous-on-interval" class="cross-site-xref">continuous on the closed interval</a> <span class="math inline">\([\lowend, \highend]\)</span>, and let <span class="math inline">\(\antideriv\)</span> be its <a href="https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function" class="cross-site-xref">accumulation function</a> from <span class="math inline">\(\lowend\)</span>. Then the <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative" class="cross-site-xref">derivative</a> of <span class="math inline">\(\antideriv\)</span> is <span class="math inline">\(\genfn\)</span>:</p>
+<p>❌ <span id="eq-range-missing"><span class="math display">\[\antideriv'(\realvar) = \genfnf{\realvar}. \tag{10}\]</span></span></p>
+<p>✅ <span id="eq-range-stated"><span class="math display">\[\antideriv'(\realvar) = \genfnf{\realvar}, \quad \all \realvar \in [\lowend, \highend]. \tag{11}\]</span></span></p>
+</blockquote>
+<p>Both displays follow the same sentence. Cited alone, the ❌ display does not say that <span class="math inline">\(\realvar\)</span> must be in <span class="math inline">\([\lowend, \highend]\)</span>. The ✅ display says so itself.</p>
+<!-- no-figure: the example compares two ways to write one equation, so there is nothing to plot -->
 </div>
 </section>
 <section id="write-numbers-according-to-how-they-are-used" class="slide level2" data-number="4">

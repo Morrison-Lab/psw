@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 18:12:13 (PST)
+Last modified: 2026-12-25 18:40:14 (PST)
 
 > **NOTE:**
 >
@@ -42,15 +42,31 @@ A sentence that starts with a symbol is hard to see as a new sentence, because t
 > >
 > > ✅ The polynomial $t^2 - 5$ has two real roots.
 
-## 1.3 Write logical symbols as words
+## 1.3 Write logical symbols as words in prose, and as symbols in displays
 
 In prose, write “implies”, “for every” and “there exists”, not $\Rightarrow$, $\forall$ and $\exists$. The same goes for the symbols for “therefore” and “such that”. Keep the symbols in a work on logic.
+
+In a displayed equation, prefer the symbols: $\all$ instead of “for every”, and $\exists$ instead of “there exists” (Ezra, 2026-12-25). A display is already written in symbols, so a phrase such as “for every” inside it makes the reader switch between two languages.
+
+> **NOTE:**
+>
+> **Example 3 (Writing a quantifier in a sentence, then in a display)**  
+>
+> > ❌ $\all \vx$, the [norm](https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#def-norm) of $\vx$ is nonnegative:
+> >
+> > $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^2. \tag{1}$$
+> >
+> > ✅ For every [vector](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$, the norm of $\vx$ is nonnegative:
+> >
+> > $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^2. \tag{2}$$
+>
+> The ❌ version has each form in the wrong place: the symbol is in the sentence, and the words are in the display. In the ✅ version the sentence is all words, and the display is all symbols.
 
 Put each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) before the statement it governs when the statement has a second quantifier, or when a trailing “for every” could attach to more than one clause. The order of the quantifiers decides the meaning: “for every $\vx$ there is a $\vy$” lets $\vy$ depend on $\vx$, while “there is a $\vy$ such that for every $\vx$” asks for one $\vy$ that serves every $\vx$. A single trailing quantifier after a short formula is clear, as in “$\norm{\vx} \ge 0$ for every vector $\vx$”.
 
 > **NOTE:**
 >
-> **Example 3 (Putting the quantifiers first)**  
+> **Example 4 (Putting the quantifiers first)**  
 >
 > > ❌ $\vx + \vy = \vzero$ for some vector $\vy$, for every vector $\vx$.
 > >
@@ -87,12 +103,12 @@ To turn a formula into a sentence:
 
 > **NOTE:**
 >
-> **Example 4 (Reading a sum by its meaning)**  
+> **Example 5 (Reading a sum by its meaning)**  
 >
 > Let $\covmat$ be a $p \times p$ [positive definite](https://morrison-lab.github.io/lads/linear-algebra-definite-matrices.html#def-positive-definite) covariance [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) whose [eigendecomposition](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigendecomposition) has the [orthonormal](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-orthonormal-vectors) [eigenvector](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvector)s $\vq_1, \ldots, \vq_p$ and the [eigenvalue](https://morrison-lab.github.io/lads/linear-algebra-decompositions.html#def-eigenvalue)s $\eigval_1, \ldots, \eigval_p$. Let $\mahal(\vx, \vecf{\mean})$ be the [Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis) from $\vx$ to $\vecf{\mean}$ under $\covmat$. The formula to translate gives the [squared Mahalanobis distance](https://morrison-lab.github.io/lads/linear-algebra-mahalanobis.html#def-mahalanobis-squared):
 >
 > $$\mahal(\vx, \vecf{\mean})^2 = \sumip \frac{\sqf{\tprod{\vq_i}{\devof{\vx}{\vecf{\mean}}}}}{\eigval_i}.
-> \tag{1}$$
+> \tag{3}$$
 >
 > > ❌ Delta of $\vx$ and $\vecf{\mean}$, squared, is the sum from $i$ equals 1 to $p$ of $\vq_i$ transpose times $\vx$ minus $\vecf{\mean}$, squared, over $\eigval_i$.
 > >
@@ -114,7 +130,7 @@ Word-by-word translation can reverse an equation. In a study of college students
 
 > **NOTE:**
 >
-> **Example 5 (Turning a sampling ratio into an equation)**  
+> **Example 6 (Turning a sampling ratio into an equation)**  
 >
 > The sentence to translate describes the sample of a [case-control study](https://morrison-lab.github.io/sds/categorical-tests.html#def-case-control-study): “There are four controls for each case.”
 >
@@ -142,7 +158,7 @@ Check every [term](../chapters/defining-terms.llms.md#def-term) in the sentence 
 
 > **NOTE:**
 >
-> **Example 6 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
+> **Example 7 (A sentence that names the wrong average)** Suppose the formula is $\E{\paren{\newoutvar - \predvalf{\predvar}}^2}$, a [population](../chapters/defining-terms.llms.md#def-population) mean at one covariate value $\predvar$. The sentence “the average squared error over the training set” does not describe it. It names a sample average over many observations. Write “the expected squared prediction error at $\predvar$” instead.
 
 The relation the sentence names must be the relation the formula shows. A sentence that runs into a display introduces the symbol its relation words name:
 
@@ -156,15 +172,15 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 > **NOTE:**
 >
-> **Example 7 (A sentence that names the wrong relation)**  
+> **Example 8 (A sentence that names the wrong relation)**  
 >
 > > ❌ The posterior probability of class $k$ is [proportional](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportional) to its [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) $\pi_k$ times its class density $f_k(\vx)$:
 > >
-> > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{2}$$
+> > $$\Prf{Y = k \mid \vX = \vx} = \frac{\pi_k f_k(\vx)}{\sum_{l} \pi_l f_l(\vx)}. \tag{4}$$
 > >
 > > ✅ The posterior probability of class $k$ is proportional to its prior $\pi_k$ times its class density $f_k(\vx)$:
 > >
-> > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{3}$$
+> > $$\Prf{Y = k \mid \vX = \vx} \propto \pi_k f_k(\vx). \tag{5}$$
 >
 > The ❌ marks the pair of sentence and display, not the display alone. The ❌ display is true, and it implies the proportionality, because its denominator does not depend on $k$. It still shows an equality, so the reader has to find that step alone. Keeping the equality is also fine, if the sentence says what the equality states: “equals its prior times its class density, divided by their sum over the classes”.
 
@@ -190,7 +206,7 @@ A condition in [set-builder](https://morrison-lab.github.io/mcs/chapters/sets.ht
 
 > **NOTE:**
 >
-> **Example 8 (Splitting a hybrid sentence)**  
+> **Example 9 (Splitting a hybrid sentence)**  
 >
 > > ❌ The reducible risk is zero if and only if $\P(\predfnf{\Predvar} \ne \E{\Outvar \mid \Predvar}) = 0$.
 > >
@@ -218,7 +234,7 @@ Keep the sentence, because it tells the reader what the relationship means, and 
 
 > **NOTE:**
 >
-> **Example 9 (Adding the formula to a prose relationship)**  
+> **Example 10 (Adding the formula to a prose relationship)**  
 >
 > > ❌ If random variables $X$ and $Y$ are independent, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of their sum is the sum of their variances.
 > >
@@ -234,7 +250,7 @@ When you revise a passage, keep every formula that the old version had. If only 
 
 > **NOTE:**
 >
-> **Example 10 (Changing a symbol without losing the formula)**  
+> **Example 11 (Changing a symbol without losing the formula)**  
 >
 > A code comment denotes the [cumulative hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-cuhaz) by $\Lambda$, and the rest of the document denotes it by $H$.
 >
@@ -261,7 +277,7 @@ A request for an analysis gives:
 
 > **NOTE:**
 >
-> **Example 11 (Specifying the model in a request for code)**  
+> **Example 12 (Specifying the model in a request for code)**  
 >
 > Example 2.2.2 of Dobson and Barnett ([2018](#ref-dobson4e)) gives the birthweight, the estimated gestational age, and the sex of infants born in one hospital. Suppose that you have stored the data with one row per infant, in columns named `weight`, `age`, and `male`.
 >
@@ -270,13 +286,13 @@ A request for an analysis gives:
 > > ✅ Let $\Outvar$ be the birthweight in grams (column `weight`), let $A$ be the estimated gestational age in weeks (column `age`), and let $M$ be 1 for a male infant and 0 for a female infant (column `male`). Fit this [linear regression model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares):
 > >
 > > $$\condE{\Outvar}{M = m, A = a} = \intcoef + \coef{M} m + \coef{A} a + \coef{MA} \, m a.
-> > \tag{4}$$
+> > \tag{6}$$
 > >
 > > Here $m$ and $a$ are values of $M$ and $A$, and $\intcoef$, $\coef{M}$, $\coef{A}$, and $\coef{MA}$ are the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter)s to estimate. Treat the infants as independent.
 > >
 > > Report the estimated [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) in gestational age for each sex, in grams per week: $\hcoef{A}$ for female infants and $\hcoef{A} + \hcoef{MA}$ for male infants.
 >
-> The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product $m a$ has one slope, and the model in [Equation 4](#eq-math-for-assistants) has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.
+> The ❌ request does not say whether the slope in age may differ between the sexes. A model without the product $m a$ has one slope, and the model in [Equation 6](#eq-math-for-assistants) has two, so “the effect of age” does not say how many numbers to report. The ✅ request answers both questions.
 
 Type the LaTeX directly into the request. GitHub [renders LaTeX math](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions) in issues, discussions, pull requests, wikis, and Markdown files, so a collaborator reads the formula in the same issue that an assistant works from. GitHub does not load the [shared macros](../chapters/notation.llms.md#using-shared-macros) of your notes. Write standard LaTeX there:
 
@@ -292,7 +308,7 @@ The line before a theorem, lemma or algorithm should be a complete sentence, or 
 
 > **NOTE:**
 >
-> **Example 12 (Introducing a theorem)**  
+> **Example 13 (Introducing a theorem)**  
 >
 > > ❌ This gives the following **Theorem.** $G(x)$ is increasing.
 > >
@@ -322,35 +338,59 @@ In a proof, a sentence such as “so $A = B$” or “this gives $A = B$” hide
 
 > **NOTE:**
 >
-> **Example 13 (Displaying the normal equations)**  
+> **Example 14 (Displaying the normal equations)**  
 >
 > > ❌ Setting the gradient to zero yields $\stprod{\design} \vcoef = \tp{\design} \vy$.
 > >
 > > ✅ Setting the gradient to zero yields the normal equations:
 > >
-> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{5}$$
+> > $$\stprod{\design} \vcoef = \ccprod{\design}{\vy}. \tag{7}$$
 >
 > In the ❌ version the result sits in the middle of a line, where the reader can miss it. The ✅ version gives it a line of its own.
+
+## 3.1 Punctuate a displayed formula as part of its sentence
 
 A displayed formula is part of the sentence around it, so it ends with the punctuation that the sentence needs at that point: a comma when the sentence goes on after the display, and a period when the sentence ends with it ([Knuth et al. 1987](#ref-knuth1987mathematical)). Put a colon before a display only where the sentence would take one with the formula written inline, such as after the complete clause “Setting the gradient to zero yields the normal equations” above.
 
 > **NOTE:**
 >
-> **Example 14 (Punctuating a display)**  
+> **Example 15 (Punctuating a display)**  
 >
 > > ❌ The [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) of the outcomes is:
 > >
-> > $$\smean{\outvar} = \avgin \outvari \tag{6}$$
+> > $$\smean{\outvar} = \avgin \outvari \tag{8}$$
 > >
 > > where $\nobs$ is the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
 > >
 > > ✅ The sample mean of the outcomes is
 > >
-> > $$\smean{\outvar} = \avgin \outvari, \tag{7}$$
+> > $$\smean{\outvar} = \avgin \outvari, \tag{9}$$
 > >
 > > where $\nobs$ is the number of observations.
 >
 > In the ❌ version the colon splits the verb “is” from what follows it, and the display has no comma before the “where” clause that finishes the sentence. Read aloud, the ✅ version is one sentence.
+
+## 3.2 State in the display where the equation holds
+
+When an equation holds for only some values of a variable, put those values in the display, after the equation (Ezra, 2026-12-25, reviewing the fundamental [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) of calculus in mds). A reader who follows a link to a numbered equation, or copies it, sees the display without the sentence before it. If the display does not name those values, the equation looks as if it always holds.
+
+Leave the values out when the equation holds for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers), or for every member of whatever other set the variable stands for, as $\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}$ does.
+
+The other hypotheses stay in the sentence before the display, where the rule to [name every hypothesis in words](../chapters/theorems.llms.md#name-every-hypothesis-in-words) puts them. A condition on a function, such as that it is [continuous](https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous), is one of these hypotheses. The values belong in the display because they say which equations the display asserts: one for each value.
+
+In a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) of several lines, give the values once, in the sentence that introduces the derivation.
+
+> **NOTE:**
+>
+> **Example 16 (The derivative of an accumulation function, with the values where it holds)**  
+>
+> > Let $\genfn$ be a function that is [continuous on the closed interval](https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous-on-interval) $[\lowend, \highend]$, and let $\antideriv$ be its [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) from $\lowend$. Then the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) of $\antideriv$ is $\genfn$:
+> >
+> > ❌ $$\antideriv'(\realvar) = \genfnf{\realvar}. \tag{10}$$
+> >
+> > ✅ $$\antideriv'(\realvar) = \genfnf{\realvar}, \quad \all \realvar \in [\lowend, \highend]. \tag{11}$$
+>
+> Both displays follow the same sentence. Cited alone, the ❌ display does not say that $\realvar$ must be in $[\lowend, \highend]$. The ✅ display says so itself.
 
 # 4 Write numbers according to how they are used
 
