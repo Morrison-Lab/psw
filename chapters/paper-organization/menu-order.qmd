@@ -29,7 +29,7 @@ Neither order shows what a reader needs first.
 
 A page that only leads readers to the other pages can come first,
 although it links to later pages.
-Examples are a home page, an overview, and a checklist of the site's rules.
+Such pages include a home page, an overview, and a checklist of the site's rules.
 
 When you move a page in the menu, look for each place that still follows the old order:
 
