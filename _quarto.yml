@@ -64,6 +64,12 @@ format:
           \newunicodechar{├}{+}
           \newunicodechar{└}{+}
           \tracinglostchars=3
+      # By default, \mathbf takes its letters from the bold text font, which
+      # lacks the math Greek letters that commands such as \Omega print. A
+      # macro such as \mnnwt (a bold Omega) then stops the build (#1014). This
+      # setting takes the letters from the math font, as \symbf does.
+      - text: |
+          \unimathsetup{mathbf=sym}
       # Without this block, a code line wider than the page runs past the
       # margin, and the PDF cuts off the end of the longest ones (#963). Break
       # such a line at a space, or inside a long word such as a URL if it has
@@ -73,6 +79,16 @@ format:
           \usepackage{fvextra}
           \fvset{breaklines, breakanywhere, breaknonspaceingroup}
           \AtBeginDocument{\RecustomVerbatimEnvironment{verbatim}{Verbatim}{}}
+      # \boldsymbol switches to the bold version of the math font. Latin Modern
+      # Math has none, so math letters in \boldsymbol printed plain with no error
+      # (#1022). This block makes one by thickening the regular font, which
+      # keeps the slant of each symbol, as the website does. Keep the first
+      # line: without it, some letters vanish from ordinary math. The last line
+      # keeps \mathit bold inside \boldsymbol.
+      - text: |
+          \setmathfont{latinmodern-math.otf}
+          \setmathfont{latinmodern-math.otf}[version=bold, FakeBold=2]
+          \SetMathAlphabet{\mathit}{bold}{TU}{lmr}{bx}{it}
 
 knitr:
   opts_chunk:

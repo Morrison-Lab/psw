@@ -106,6 +106,8 @@ check-source-credits,diff,fails,no
 check-source-overlap,diff,warns,no
 check-split-solutions,diff,fails,yes
 check-static-figures,diff,warns,yes
+check-step-reasons,diff,warns,yes
+check-stranded-transitions,diff,warns,yes
 check-stub-sections,diff,fails,yes
 check-swallowed-citations,diff,fails,yes
 check-table-captions,diff,fails,yes

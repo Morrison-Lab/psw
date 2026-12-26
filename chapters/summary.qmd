@@ -170,7 +170,10 @@ Follow its link for the reasons and the exceptions.
 - [Give the definitions and the data one paragraph, and the conclusions the next](derivations.qmd#separating-the-framing-from-the-conclusions).
 - [Write a quantity's symbol on the left](derivations.qmd#writing-a-quantitys-symbol-on-the-left) when you state its value.
 - [Do one operation per step](derivations.qmd#one-operation-per-step)
-  in a derivation, and justify each step.
+  in a [derivation](@mcs:def-derivation).
+  A change of notation counts as an operation.
+  Justify each step beside it,
+  except for arithmetic on numbers and for a display of one or two steps whose introducing sentence gives the reason.
 - [Justify each step with the standard name of its rule](derivations.qmd#name-a-step-by-its-standard-rule):
   "distribute the sum over the terms", not "split the sum".
 - [Prove a fact that the reader has not seen](derivations.qmd#using-a-fact-the-reader-has-not-seen)
@@ -187,8 +190,9 @@ Follow its link for the reasons and the exceptions.
   and do not also list the reasons in prose.
 - [Start a derivation from the side that simplifies](defining-terms.qmd#start-from-the-side-that-simplifies),
   instead of bringing in a term from nowhere.
-- [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step);
-  never skip it.
+- [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step),
+  and never skip that step.
+  Say which definition it applies.
 - [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it),
   and [color each result where it is used](derivations.qmd#color-where-a-result-is-used).
 - [Put one equals sign on each line](derivations.qmd#one-equals-sign-per-line):
@@ -373,7 +377,7 @@ Follow its link for the reasons and the exceptions.
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Explain each arbitrary choice in an analysis](supporting-claims.qmd#explain-analysis-choices),
   such as a bin width or a cutoff.
-  State what you chose, what the alternatives were, and why you chose this one.
+  State in detail what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Replace a claim that a step is obvious](supporting-claims.qmd#replace-appeals-to-obviousness)
@@ -598,6 +602,8 @@ Follow its link for the reasons and the exceptions.
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,
   and open an example whose definition or result moved away with a linked statement of it.
+  Reread the sentence after a reworded passage too,
+  because an opening such as "For example" can stop following from it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
   open each paragraph from an idea that the reader already has, and move from there to the new idea.
@@ -625,6 +631,12 @@ Follow its link for the reasons and the exceptions.
   how outliers were treated,
   whether each test was one-sided or two-sided,
   and, when you can state it, the smallest effect that would matter in practice.
+- [Put each sensitivity analysis right after the main analysis that it checks](manuscript-submission.qmd#put-the-results-in-order).
+  When you analyzed several outcomes separately,
+  put each outcome's sensitivity analyses before the results for the next outcome.
+  Give the main finding of each sensitivity analysis,
+  and say whether that finding changes the paper's answer.
+  Put the full output of each sensitivity analysis in the supplement.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
@@ -986,7 +998,8 @@ Follow its link for the reasons and the exceptions.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark.
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
-  and keep every theorem out of a remark.
+  and keep every theorem out of a remark,
+  including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](note-units.qmd#finish-each-unit-completely),
   so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
