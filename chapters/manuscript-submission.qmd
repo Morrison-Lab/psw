@@ -28,7 +28,14 @@ They follow the
 and the *AMA Manual of Style*,
 which most clinical and health-services journals use.
 
-# Document order
+# Arrange the front of the manuscript <!-- not-a-rule: the heading only groups the sections under it -->
+
+Settle the order of the parts,
+then write the title page and the abstract.
+
+{{< slidebreak >}}
+
+## Document order
 
 Assemble the main document in this order:
 
@@ -62,7 +69,9 @@ with the figure legends listed after the references.
 When that is the instruction, follow it,
 and keep the end-of-document copies only for review drafts.
 
-# Title page
+{{< slidebreak >}}
+
+## Title page
 
 The title page carries:
 
@@ -98,9 +107,11 @@ with their permission.
 When the journal asks for contribution statements,
 use the [CRediT taxonomy](https://credit.niso.org/).
 
-# Abstract
+{{< slidebreak >}}
 
-## Structured abstract
+## Abstract
+
+### Structured abstract
 
 - Use a **structured** abstract with the journal's headings. <!-- check-term-links: allow -->
   A generic set is Background, Objective, Methods, Results,
@@ -128,7 +139,7 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 - Give 3 to 6 keywords,
   preferably [MeSH](https://meshb.nlm.nih.gov/) [term](defining-terms.qmd#def-term)s.
 
-## Plain-language summary
+### Plain-language summary
 
 {{< include manuscript-submission/plain-language-summary.qmd >}}
 
@@ -232,33 +243,13 @@ with no new results.
 
 {{< include manuscript-submission/causal-claims.qmd >}}
 
-# Reporting guidelines
+# Prepare the parts outside the main text <!-- not-a-rule: the heading only groups the sections under it -->
 
-Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website,
-which catalogs reporting guidelines for health research [@simera2010catalogue].
-Follow the guideline while writing,
-and submit the completed checklist if the journal asks for it.
-@tbl-reporting-guidelines lists the common guidelines.
-Check the EQUATOR Network website for the current version of a guideline before citing it.
+Tables, figures, and the supplement hold the detail that the main text cites.
 
-| Design | Guideline |
-|---|---|
-| Observational (cohort, case-control, cross-sectional) | STROBE |
-| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
-| Randomized trial | CONSORT |
-| Trial protocol | SPIRIT |
-| Systematic review or meta-analysis | PRISMA |
-| Diagnostic accuracy | STARD |
-| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
-| Quality improvement | SQUIRE |
-| Economic evaluation | CHEERS |
-| Qualitative research | SRQR or COREQ |
-| Animal research | ARRIVE |
-| Statistical reporting in general | SAMPL |
+{{< slidebreak >}}
 
-: Common reporting guidelines by study design {#tbl-reporting-guidelines}
-
-# Tables
+## Tables
 
 - Number every table in citation order (Table 1, Table 2, and so on),
   and give every table a caption.
@@ -286,7 +277,9 @@ Check the EQUATOR Network website for the current version of a guideline before 
   Split a wide table or move it to the supplement.
 - Keep the table's footnotes with the table.
 
-# Figures
+{{< slidebreak >}}
+
+## Figures
 
 - Number every figure in citation order,
   and give every figure a caption.
@@ -341,6 +334,32 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Label the panels of a multi-panel figure A, B, C,
   and refer to them in the legend.
 - Add alt text when the journal supports it.
+
+{{< slidebreak >}}
+
+## Supplement
+
+- Prepare the supplement as a separate document,
+  or as a clearly separated part after a page break.
+  Give it its own title page with the paper's title and authors,
+  and a table of contents.
+- Number its items in the journal's scheme:
+  "eTable 1", "eFigure 1", and "eMethods" in JAMA style,
+  or "Table S1" and "Figure S1" elsewhere.
+  The numbering and caption rules for the main text apply here too.
+- Cite each supplement item from the main text, in order.
+- Put these in the supplement:
+  - extended methods;
+  - full model output;
+  - the full output of the sensitivity analyses
+    that the [Results](#put-the-results-in-order) summarize;
+  - additional tables;
+  - code and software versions;
+  - data-processing details; and
+  - pipeline or audit notes,
+    such as data-quality checks, step-by-step exclusions,
+    and reconciliation with earlier reports.
+- Hold the supplement to the same standard as the main text.
 
 # Statistics and numbers
 
@@ -443,31 +462,13 @@ Check the EQUATOR Network website for the current version of a guideline before 
 
 {{< include manuscript-submission/probability-words.qmd >}}
 
-# Supplement
+# Check the wording <!-- not-a-rule: the heading only groups the sections under it -->
 
-- Prepare the supplement as a separate document,
-  or as a clearly separated part after a page break.
-  Give it its own title page with the paper's title and authors,
-  and a table of contents.
-- Number its items in the journal's scheme:
-  "eTable 1", "eFigure 1", and "eMethods" in JAMA style,
-  or "Table S1" and "Figure S1" elsewhere.
-  The numbering and caption rules for the main text apply here too.
-- Cite each supplement item from the main text, in order.
-- Put these in the supplement:
-  - extended methods;
-  - full model output;
-  - the full output of the sensitivity analyses
-    that the [Results](#put-the-results-in-order) summarize;
-  - additional tables;
-  - code and software versions;
-  - data-processing details; and
-  - pipeline or audit notes,
-    such as data-quality checks, step-by-step exclusions,
-    and reconciliation with earlier reports.
-- Hold the supplement to the same standard as the main text.
+Read the whole manuscript once for its words, from its abbreviations to its verb tenses.
 
-# Abbreviations
+{{< slidebreak >}}
+
+## Abbreviations
 
 - Define each abbreviation at its first use in the abstract,
   again at its first use in the main text,
@@ -479,32 +480,9 @@ Check the EQUATOR Network website for the current version of a guideline before 
   in most journals.
   Check the journal's list.
 
-# References
+{{< slidebreak >}}
 
-## Reference list
-
-- Use the journal's reference style.
-  AMA and Vancouver, numbered in order of first citation,
-  are the usual defaults.
-- Generate the reference list from a `.bib` file with a CSL style,
-  rather than formatting it by hand.
-- A citation inside a table or figure is numbered
-  at the point where that table or figure is first cited.
-- Cite primary sources.
-  Check that every reference exists and supports the sentence it is
-  attached to, and check for retractions.
-  See [Citations and evidence](citations-evidence.qmd).
-- Include DOIs when the style allows them.
-
-## Software {#cite-software}
-
-{{< include manuscript-submission/software-citations.qmd >}}
-
-## Datasets {#cite-datasets}
-
-{{< include manuscript-submission/data-citations.qmd >}}
-
-# Prose
+## Prose
 
 - Follow the rest of this guide:
   plain words, short sentences, and the [active voice](defining-terms.qmd#def-active-voice).
@@ -532,7 +510,67 @@ Check the EQUATOR Network website for the current version of a guideline before 
 - Use one [term](defining-terms.qmd#def-term) per concept throughout the paper.
 - Define every group, period, and outcome before you use it.
 
-# Required statements
+# References
+
+## Reference list
+
+- Use the journal's reference style.
+  AMA and Vancouver, numbered in order of first citation,
+  are the usual defaults.
+- Generate the reference list from a `.bib` file with a CSL style,
+  rather than formatting it by hand.
+- A citation inside a table or figure is numbered
+  at the point where that table or figure is first cited.
+- Cite primary sources.
+  Check that every reference exists and supports the sentence it is
+  attached to, and check for retractions.
+  See [Citations and evidence](citations-evidence.qmd).
+- Include DOIs when the style allows them.
+
+## Software {#cite-software}
+
+{{< include manuscript-submission/software-citations.qmd >}}
+
+## Datasets {#cite-datasets}
+
+{{< include manuscript-submission/data-citations.qmd >}}
+
+# Meet the journal's requirements <!-- not-a-rule: the heading only groups the sections under it -->
+
+Finish what the journal asks for besides the text,
+then check the whole submission.
+
+{{< slidebreak >}}
+
+## Reporting guidelines
+
+Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website,
+which catalogs reporting guidelines for health research [@simera2010catalogue].
+Follow the guideline while writing,
+and submit the completed checklist if the journal asks for it.
+@tbl-reporting-guidelines lists the common guidelines.
+Check the EQUATOR Network website for the current version of a guideline before citing it.
+
+| Design | Guideline |
+|---|---|
+| Observational (cohort, case-control, cross-sectional) | STROBE |
+| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
+| Randomized trial | CONSORT |
+| Trial protocol | SPIRIT |
+| Systematic review or meta-analysis | PRISMA |
+| Diagnostic accuracy | STARD |
+| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
+| Quality improvement | SQUIRE |
+| Economic evaluation | CHEERS |
+| Qualitative research | SRQR or COREQ |
+| Animal research | ARRIVE |
+| Statistical reporting in general | SAMPL |
+
+: Common reporting guidelines by study design {#tbl-reporting-guidelines}
+
+{{< slidebreak >}}
+
+## Required statements
 
 Most journals require each of these,
 either in the text or in the submission forms:
@@ -547,7 +585,9 @@ either in the text or in the submission forms:
   and
 - prior presentation or preprints.
 
-# Rendering and layout in Quarto
+{{< slidebreak >}}
+
+## Rendering and layout in Quarto
 
 - Render from source every time,
   and never edit the output file by hand.
@@ -560,7 +600,9 @@ either in the text or in the submission forms:
   if the journal asks for them.
 - Check that every cross-reference resolves.
 
-# Submission checklist
+{{< slidebreak >}}
+
+## Submission checklist
 
 A document that renders without errors is not ready to submit.
 The first item is a hard gate:
