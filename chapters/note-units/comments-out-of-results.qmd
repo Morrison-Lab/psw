@@ -1,0 +1,59 @@
+The div of a definition, a [result](@mcs:def-result), or an example holds only that item.
+A comment inside the div causes two problems.
+The reader cannot tell the comment from the item itself.
+Also, no other page can link to the comment.
+So move each comment out,
+whether it is a callout nested in the div or a plain sentence between two equations
+(Ezra, 2026-12-25).
+
+Moving a comment does not settle what kind of block it is.
+A sentence beside a [theorem](@mcs:def-theorem) can state another theorem.
+Choose the new block from what the sentence says:
+
+- **A new claim about the math**: a result div, with a proof.
+  One sign of a claim is a condition and what follows from it, as in "if ..., then ...".
+  Another is a statement with its reasons, as in "the formula holds because ...".
+- **One concrete case**: an example.
+- **A common mistake, or advice on software**: a callout.
+- **Something about the item that adds no claim about the math**, such as a limit on its scope: a remark.
+
+Put the new block after the item, after its proof if it has one, and after a definition's examples.
+A sentence that introduces the item goes before it instead,
+as the [State a theorem in one short sentence](theorems.qmd#state-a-theorem-in-one-short-sentence) section says.
+
+Some text beside the main statement is part of the item, so it stays:
+
+- the same statement in words and in symbols
+- the notation, and the synonyms of a defined [term](defining-terms.qmd#def-term)
+- the credit for the statement: a citation, or the collapsed "Source" callout
+
+::: {#exm-comments-out-of-a-theorem}
+
+# Moving two sentences out of a theorem
+
+<!-- no-figure: the example sorts sentences into blocks, so there is no data to plot -->
+
+> ❌ One theorem div holds three sentences:
+>
+> 1. "The [variance](@pds:def-variance) of the [sample mean](@sds:def-sample-mean) of [independent](@pds:def-indpt) [observation](@sds:def-observation)s with the same finite variance is that variance divided by the number of observations."
+> 2. "The theorem does not give the shape of the sample mean's [distribution](@pds:def-distribution)."
+> 3. "The formula also holds for dependent observations with the same finite variance if every two of them are [uncorrelated](@pds:def-uncorrelated)."
+>
+> ✅ The theorem div holds only the first sentence.
+> A remark after the theorem's proof holds the second sentence.
+> The third sentence becomes a theorem of its own, with its own proof.
+
+The second sentence limits what the theorem says and claims nothing new,
+so it is a remark.
+The third sentence makes a claim about dependent observations,
+which the theorem does not cover.
+In a remark, that claim would have no proof,
+and a later page could not cite it as a [result](@mcs:def-result).
+
+:::
+
+The `check-def-commentary` check fails a changed page that nests a note, warning, caution, or important callout in one of these divs,
+other than the "Source" callout.
+It also flags some sentences in a definition that open like a comment, such as "Note that".
+No check can tell that a plain sentence in a theorem is a comment,
+so the writer and the reviewer make that call.
