@@ -275,14 +275,6 @@ The citation already says who wrote the words and where.
 > > The truth is never linear!
 > > \[3\]
 
-{{< slidebreak >}}
-
-## Copy organization names from their source
-
-When a bibliography entry names an organization,
-copy the name from the organization's own page (its about page, README or footer)
-rather than expanding an acronym from memory.
-
 # Point the reader to the source <!-- not-a-rule: the heading only groups the sections under it -->
 
 A link or a citation takes the reader to the right place without a search.
@@ -1032,6 +1024,14 @@ To effectively support your claims:
 5. **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background
 6. **Stay current**: Supplement foundational older references with recent work showing the current state of knowledge
 7. **Cite diverse sources**: When possible, include work from different research groups and perspectives
+
+{{< slidebreak >}}
+
+## Copy organization names from their source
+
+When a bibliography entry names an organization,
+copy the name from the organization's own page (its about page, README or footer)
+rather than expanding an acronym from memory.
 
 {{< slidebreak >}}
 
