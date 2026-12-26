@@ -24,7 +24,8 @@ so it stays an exercise with its solution
 - A hand-worked version and a real-data version of one question practice different skills,
   so they do not count as repeats of each other.
   Keep both in the notes,
-  even when other versions with different numbers or data move to an exercise bank.
+  even when other versions with different numbers or data move to an exercise bank,
+  as the [Limit the repeats of one example or exercise](#limit-the-repeats-of-one-example-or-exercise) section describes.
 
 ::: {#exm-toy-then-real-exercise}
 
