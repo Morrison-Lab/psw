@@ -27,13 +27,13 @@ The work of finding and loading a real dataset is not a reason.
 When you use a toy example:
 
 - Say that the numbers are invented,
-  if they describe people, animals, or things.
+  if they describe people, animals, or objects.
   Write "suppose that" or "invented for this example" where the numbers first appear.
 - Do not attach invented numbers to a real study, place, or product.
   A reader may remember them as findings.
 - Choose the few values yourself.
   Values drawn from a random number generator are simulated data,
-  and the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says when to use those.
+  and the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says when to use simulated data.
 - Add an example on real data too,
   as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section requires.
   Leave it out only when no real dataset that you checked shows the pattern,

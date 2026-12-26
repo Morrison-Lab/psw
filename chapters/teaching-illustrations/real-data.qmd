@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: this partial states rules about data, and its examples are a hand calculation, a quoted slide plan, and a table -->
+
 ::: {#def-toy-example}
 
 # Toy example
