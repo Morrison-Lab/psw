@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the examples are paired text rules about how to split a unit, which no figure shows -->
+
 Make every unit of analysis as concise and minimal as possible.
 The units are mathematical expressions and divs of every kind:
 definitions, theorems, lemmas, corollaries, examples, remarks and proofs.
@@ -31,6 +33,14 @@ and an expression is written with the named pieces it is built from.
   and leave the commentary in the remark, which links to the result
   (Ezra, 2026-11-07).
   An example pointer or a worked number is not a result: put it in an `#exm-` div.
+- Look for a claim that a remark argues in words, with no equation.
+  When a remark gives reasons for a claim ("because", "so", "it follows that"),
+  the claim is a result and the reasons are its proof,
+  so move them to a result div and a proof div
+  (see @exm-argued-remark).
+  The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with "Let" and a later one that starts with "Then",
+  so it misses most claims of this kind,
+  and the writer and the reviewer have to look for them.
 - A remark makes one point.
   When a remark makes two points that a reader could need separately,
   split it into two remarks, each titled by its own idea,
@@ -80,5 +90,27 @@ and each piece fits on a slide.
 
 The ✅ version lets a page about the expected squared prediction error link to the second remark alone,
 without sending the reader through the comparison with residuals.
+
+:::
+
+::: {#exm-argued-remark}
+
+# Moving an argued claim out of a remark
+
+<!-- no-figure: the example is about which div holds a claim, so there is no data to plot -->
+
+The probability notes had a remark titled "Mean zero holds by definition".
+It claimed that requiring the noise to have mean zero does not change which distributions the data can have, and argued for the claim in several sentences. <!-- check-term-links: allow: the quoted remark's subject, not a use of the terms -->
+It displayed no equation, so the check said nothing, and four rounds of review passed it too.
+
+> ❌ One remark makes the claim and argues for it.
+>
+> ✅ A proposition writes the error of any prediction function as its gap from the conditional mean plus the noise, and a proof follows it. <!-- check-term-links: allow: the quoted result's subject, not a use of the terms -->
+> An example then works one case with numbers.
+
+A reader can check the ✅ version, and another page can cite it.
+A [result](@mcs:def-result) also has to state its conditions:
+the review of the new proposition found that "mean zero" had to say "given every value of the input".
+The probability notes now hold [that proposition](@pds:prp-prediction-error-gap).
 
 :::
