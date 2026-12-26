@@ -13,7 +13,7 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
-This chapter lists the book's main rules as a checklist.
+This chapter lists every rule of the book as a checklist.
 Use the checklist when you revise a draft:
 read the draft once for each group of rules,
 and fix each passage that breaks a rule.
@@ -61,6 +61,8 @@ Follow its link for the reasons and the exceptions.
 - [Link an earlier site's definition instead of defining a concept again](naming-terms.qmd#link-an-earlier-sites-definition):
   before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
   search the same site and earlier sites for it, by name and by meaning.
+- When no earlier page or site defines a term,
+  [write its definition in the earliest document that needs it](referring-to-terms.qmd#define-in-the-earliest-document).
 - [Put a definition restated in local notation in a recall div](naming-terms.qmd#restate-a-definition-in-a-recall-div):
   a `.recall` div titled "Recall: " and the term, which links the original `#def-` div.
 - [Among equivalent definitions, define a concept by the one its name means](defining-terms.qmd#choose-the-definition-the-name-means),
@@ -69,6 +71,30 @@ Follow its link for the reasons and the exceptions.
 - [Give every equation in a definition a left-hand side](defining-terms.qmd#definition-equations-have-a-left-hand-side):
   the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$,
   never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
+- [Display only the defining equation in a definition](defining-terms.qmd#put-only-the-defining-equation-in-a-definition),
+  and state each equality or equivalence that follows from it as a [result](@mcs:def-result) of its own.
+  Outside a definition div,
+  write "is defined as" to restate a definition, and link that definition.
+  Write "equals" or "is the same as"
+  when two separately defined concepts agree,
+  and link the result that proves it.
+- [State a defined quantity's expression, and then read it aloud in a sentence](defining-terms.qmd#give-a-defined-quantity-its-expression-and-its-prose-reading)
+  that says the same as the expression.
+  A term with no mathematical form needs only the prose.
+- [Give an activity and the quality of doing it separate definitions](defining-terms.qmd#define-an-activity-separately-from-doing-it-well):
+  define "fitting" on its own,
+  and define "a good fit" with the quantity that measures it and the threshold or ordering to apply.
+- [Put the general definition first](defining-terms.qmd#order-general-definition-then-examples),
+  then one example for each special case, from the most general to the most specific,
+  and then any remarks.
+  Never define the general concept by listing its special cases.
+- [Check each definition for the common faults](defining-terms.qmd#common-pitfalls-to-avoid):
+  a term used in its own definition, vague words, no example,
+  and a characteristic without its object, such as "the mode" with no "of the density function".
+- [Put each definition and each result in its Quarto div](defining-terms.qmd#using-theorem-environments-in-quarto),
+  and choose the type of a result by its role.
+  Test the names corollary, lemma, theorem, and proposition in that order,
+  and use the first one that fits.
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
@@ -117,12 +143,26 @@ Follow its link for the reasons and the exceptions.
   state a choice or a further assumption as a claim of its own.
 - [Prefer interval notation to a double inequality](notation.qmd#avoiding-double-inequalities):
   $x \in (a, b)$ rather than $a < x < b$.
+- [Name a complicated middle term](notation.qmd#constraining-a-complicated-middle-term) before you constrain it,
+  and compare three different quantities in separate statements,
+  unless the order of all three is the point.
+- [Write "near" as membership in a ball](notation.qmd#writing-a-neighborhood-as-a-ball-not-an-inequality):
+  $\vx$ is in the [ball](@vcods:def-ball) $\ball{\vx^*}{\tolin}$, not an inequality on the distance.
+  Keep the inequality when the distance itself is the point.
 - [Write a minimizer with arg min, and use "$\in$" unless it is unique](notation.qmd#writing-a-minimizer-with-arg-min):
   $\evcoef \in \amin_{\vcoef} \RSS(\vcoef)$, not an inequality over every $\vcoef$.
 - [Parenthesize to show precedence](notation.qmd#parenthesizing-to-show-precedence):
   $(x \in A) \lor (x \in B)$ rather than $x \in A \lor x \in B$. <!-- check-precedence-parens: allow -->
 - [Abstract each sub-expression you are not manipulating](notation.qmd#abstract-unused-subexpressions)
   to a symbol, such as $\mu$ for $\E{X}$.
+- [Name each chunk of an expression that repeats or that is one idea](notation.qmd#making-expressions-concise),
+  such as a [prediction error](@pds:def-prediction-error),
+  and write its macro wherever the chunk appears.
+  Search the shared macros for the chunk first.
+- [Color the few terms that recur in a long expression](notation.qmd#color-coding-recurring-terms):
+  at most three colors in one display, and the same color for a term across the passage.
+  Use the macros `\colorterma`, `\colortermb`, and `\colortermc` in that order, never a raw color,
+  and state the color key in words before the display.
 - [State each assumption before the step that uses it](derivations.qmd#stating-assumptions-before-using-them),
   and list the assumptions apart from the names that you introduce.
 - [Use each verb for its own job](derivations.qmd#choosing-the-verb-for-each-step-let-suppose-by-and-denote):
@@ -134,6 +174,17 @@ Follow its link for the reasons and the exceptions.
   A change of notation counts as an operation.
   Justify each step beside it,
   except for arithmetic on numbers and for a display of one or two steps whose introducing sentence gives the reason.
+- [Justify each step with the standard name of its rule](derivations.qmd#name-a-step-by-its-standard-rule):
+  "distribute the sum over the terms", not "split the sum".
+- [Prove a fact that the reader has not seen](derivations.qmd#using-a-fact-the-reader-has-not-seen)
+  before the step that uses it,
+  in a short [derivation](@mcs:def-derivation) or exercise of its own,
+  and cite that proof at the step.
+- [Have a program check each step of a displayed derivation](derivations.qmd#have-a-checker-read-every-step) in a notes repository,
+  as well as a reviewer.
+  When the program rejects a step,
+  fix the step or name the rule that it needs,
+  but never name a broader rule than the step's citation supports.
 - In a derivation, link each reason that names a definition or a result inside the math, as in
   the [Link each reason inside the math](derivations.qmd#link-each-reason-inside-the-math) section,
   and do not also list the reasons in prose.
@@ -149,6 +200,15 @@ Follow its link for the reasons and the exceptions.
   Set three or more equations listed one after another in a sentence as a display, one equation on each row,
   not as a bullet list unless each equation needs words of its own.
 - [Distinguish a function from its value](functions-variables.qmd#functions-and-their-values).
+- [Name the type of each function and procedure](functions-variables.qmd#types-of-functions-and-procedures) when you define it:
+  the set that its argument comes from,
+  the set that its values lie in,
+  and the kind of object that each input and output is.
+  Call it a "function".
+  Never call it a "rule" or a "map".
+  The term "prediction rule" is the exception. <!-- prose-allow: prediction rule -->
+- [Put a label in words before each inline symbol](functions-variables.qmd#label-every-inline-symbol):
+  "the outcome $\outvari$", not "$\outvari$" alone.
 - [Name a function's domain and codomain in words, with "from" and "to"](functions-variables.qmd#naming-domain-and-codomain),
   and in arrow notation,
   and keep "maps" for what it does to each element.
@@ -168,6 +228,35 @@ Follow its link for the reasons and the exceptions.
 - [Use the notation that matches a quantity's name](functions-variables.qmd#matching-names-and-notation),
   keep the pairing the same everywhere,
   and show in a definition's display the quantity that its name describes.
+- [Choose the notation that best represents the concept](notation.qmd#using-the-notation-that-best-represents-the-concept):
+  the most specific symbol that names the object,
+  and the same symbol for that object on every page and site,
+  unless that breaks an established convention of the field.
+- [Write the product of two vectors that gives a number as a dot product](notation.qmd#writing-dot-products):
+  $\dprod{\vx}{\vcoef}$.
+  Do not write it with inner-product brackets or as a transpose times a vector.
+  Keep the transpose in a product of [matrices](@lads:def-matrix), an outer product, or a quadratic form,
+  and keep the brackets where the text means any inner product.
+- [Keep the predictor matrix and the design matrix apart](notation.qmd#writing-the-predictor-and-design-matrices):
+  $\mX$ holds the raw inputs,
+  and $\design$ holds the inputs after any [feature map](@lds:def-feature-map), with the column of ones for the [intercept term](@mds:def-intercept-term).
+- [Write a matrix element in bold](notation.qmd#writing-matrix-elements),
+  with the matrix's own letter and its subscripts, as in $\mcoef_{\rowidx\colidx}$.
+- [Keep the mean function and the prediction function apart](notation.qmd#writing-the-mean-function-and-the-prediction-function):
+  $\truemean$ is the [population mean](@pds:def-expectation) of the outcome given the inputs,
+  and $\epredfn$ is the [fitted](@sds:def-fitted-model) prediction function.
+- [Write the log-odds as an eta](notation.qmd#writing-the-log-odds),
+  $\logodds$, wherever the quantity is the log-odds.
+- [Choose each delimiter and script by what it says](notation.qmd#choosing-delimiters-and-scripts):
+  - Parentheses hold the argument of a function,
+    square brackets hold the argument of an [expectation](@pds:def-expectation),
+    and curly braces hold the members of a set.
+  - A subscript says which one,
+    and a superscript is a power.
+  - An [observation](@sds:def-observation)'s index stays bare in its subscript,
+    and an iteration's index goes in parentheses in the superscript.
+- [State each formula on a reference sheet in its general form](notation.qmd#stating-formulas-in-their-general-form),
+  and add a specific case only as a labeled example beside it.
 - [Give each quantity](functions-variables.qmd#give-each-quantity-its-own-symbol) its own symbol:
   never write two different quantities with one glyph.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
@@ -184,8 +273,24 @@ Follow its link for the reasons and the exceptions.
 - [Write out notational shorthands](notation.qmd#writing-out-notational-shorthands),
   such as the limits of a sum.
 
-- [Put words between formulas, and start a sentence with a word](mathematical-writing.qmd#keep-formulas-inside-sentences),
-  not a symbol.
+- [Keep formulas inside sentences](mathematical-writing.qmd#keep-formulas-inside-sentences): <!-- check-title-references: allow: the entry states the rule itself -->
+  [put words between two formulas](mathematical-writing.qmd#separate-formulas-with-words),
+  and [start a sentence with a word](mathematical-writing.qmd#do-not-start-a-sentence-with-a-symbol), not a symbol.
+- [Read each sentence with its formulas replaced by a placeholder](mathematical-writing.qmd#test-the-sentence-with-the-formulas-removed),
+  and rewrite the sentence if it no longer reads smoothly.
+- [Say what each formula does and why the next one follows](mathematical-writing.qmd#tie-formulas-together-with-commentary),
+  instead of listing formulas with no words between them.
+- [Write each sentence in words or in math](mathematical-writing.qmd#write-each-sentence-in-words-or-in-math-not-both), not half in each.
+  One inline expression inside a word sentence is fine.
+- [When a sentence states a mathematical relationship, also display it as a formula](mathematical-writing.qmd#give-every-relationship-stated-in-words-a-formal-expression),
+  with every condition that the sentence gives.
+- [Display and number each key equation](mathematical-writing.qmd#display-and-number-the-formulas-that-matter):
+  the conclusion of a theorem, an equation that a proof builds toward, and an equation that a later step refers to.
+- [Write "an element" of a set](mathematical-writing.qmd#keep-subscripts-under-control) instead of numbering the elements,
+  unless you need two specified ones.
+- [Use "we" for the author and the reader together](mathematical-writing.qmd#choose-the-voice-and-the-person):
+  "we prove", not "it can be proved".
+  Write "assume that", not "assume" alone.
 - [Name each predicate inside a formula](mathematical-writing.qmd#name-predicates-in-formulas),
   <!-- check-literal-math-letters: allow -->
   as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
@@ -208,12 +313,35 @@ Follow its link for the reasons and the exceptions.
   and give the counterexample that shows why in a remark.
   Title the remark with what can happen without the hypothesis,
   not with "the condition is needed".
+- [Name each hypothesis in words, with the condition in math beside it](theorems.qmd#name-every-hypothesis-in-words):
+  "a positive number $\realvar$ ($\realvar > 0$)", not "$\realvar > 0$" alone.
+- [Keep a theorem's statement to one short sentence](theorems.qmd#state-a-theorem-in-one-short-sentence) when you can,
+  with the comments and the motivation before it and the proof after it.
+- [Title a result with a sentence that says what it states](theorems.qmd#title-a-result-with-the-sentence-it-states),
+  not with a noun phrase.
+  Put a customary name first, followed by a colon.
+- [Say the title's sentence again in the statement](theorems.qmd#state-the-titles-sentence-again-in-the-statement-in-words-and-in-symbols),
+  first in words and then as a displayed formula.
+- [Delete a symbol that nothing refers to](theorems.qmd#use-no-symbol-that-the-statement-does-not-need).
+  When a relation holds for a second object,
+  name the relation instead of citing its equation number.
+- [Word parallel results the same way](theorems.qmd#repeat-the-wording-of-parallel-results-then-point-out-the-difference),
+  and then say what differs.
+- [Write a direct proof](theorems.qmd#choose-the-proof-that-fits-the-claim) rather than a proof by contradiction,
+  where a direct proof will do.
+- [State a step that a reader could reuse as a result of its own](theorems.qmd#cite-each-reusable-step-as-its-own-result),
+  and cite it instead of deriving it inside a proof or a solution.
+- [State a case of a standard result in that result's words and symbols](theorems.qmd#frame-a-result-as-a-case-of-a-standard-result-and-cite-it),
+  and cite the standard result instead of deriving it again.
 - [Translate between a formula and a sentence by meaning](mathematical-writing.qmd#translate-by-meaning-not-symbol-by-symbol):
   name each quantity by what it measures.
   Apply the operations in the order that the meaning requires.
   Test the formula with numbers that make the sentence true.
   Translate the result back.
   Compare that translation with the original.
+- [Check a sentence against its formula, symbol by symbol](mathematical-writing.qmd#check-the-finished-pair-symbol-by-symbol):
+  the same quantity, the same data, and the same kind of average.
+  When you change one, change the other in the same edit.
 - [Keep every formula](mathematical-writing.qmd#keep-the-formula-when-you-reword-the-passage) when you reword a passage:
   change a symbol that is out of date, and leave the rest of the formula as it was.
 - [Give the formula when you ask a person or an AI assistant for code](mathematical-writing.qmd#state-an-analysis-as-a-formula-when-you-ask-for-code):
@@ -229,6 +357,18 @@ Follow its link for the reasons and the exceptions.
 
 - [Support every claim](supporting-claims.qmd#why-claims-need-support)
   with a citation, with data, or with an argument that the reader can check.
+- Match the support to the kind of claim:
+  - An [empirical claim](supporting-claims.qmd#empirical-claims) needs the data,
+    the methods that produced them,
+    or a study that collected them.
+  - A [theoretical claim](supporting-claims.qmd#theoretical-claims) needs a [derivation](@mcs:def-derivation),
+    an argument with stated [premise](@mcs:def-premise)s,
+    or a paper that developed or validated the theory.
+  - A [methodological claim](supporting-claims.qmd#methodological-claims) needs a methods paper or textbook,
+    evidence of how the method performs,
+    or a published [consensus statement](supporting-claims.qmd#methodological-claims).
+- [State common knowledge in your field](supporting-claims.qmd#common-knowledge) without a citation,
+  and cite a source when you are in doubt.
 - [Claim only what the argument needs](supporting-claims.qmd#claim-only-what-the-argument-needs).
   In a claim that supports later steps,
   delete a word such as "only" or "always"
@@ -240,6 +380,10 @@ Follow its link for the reasons and the exceptions.
   State in detail what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
+- [Replace a claim that a step is obvious](supporting-claims.qmd#replace-appeals-to-obviousness)
+  with a [derivation](@mcs:def-derivation), a citation that names the part of the source, or a cross-reference.
+- [Check a step that you want to call trivial](supporting-claims.qmd#trivial-and-trivially),
+  and write it out if it takes only a line.
 - [Check each argument for reasoning errors](supporting-claims.qmd#check-for-fallacies):
   - a [word used in two senses](supporting-claims.qmd#avoid-equivocation)
   - an ["either ... or"](supporting-claims.qmd#avoid-false-dichotomies) whose options can both hold, or both fail
@@ -247,6 +391,24 @@ Follow its link for the reasons and the exceptions.
   - a [conclusion that does not follow](supporting-claims.qmd#avoid-non-sequiturs)
 - [Cite a relevant source](citations-evidence.qmd#what-makes-a-citation-relevant)
   that is [trustworthy](citations-evidence.qmd#what-makes-a-source-trustworthy).
+- [Match the source to the claim](citations-evidence.qmd#match-the-source-to-the-claim): <!-- check-title-references: allow: the entry states the rule itself -->
+  the original study for a specific finding,
+  a review for general background,
+  and newer work where it has replaced an older finding.
+- [Say that a preprint is a preprint](citations-evidence.qmd#preprints-and-non-peer-reviewed-sources),
+  check whether a peer-reviewed version exists,
+  and read its methods with extra care.
+- [Do not rest a claim on a weak source](citations-evidence.qmd#sources-to-generally-avoid),
+  such as a news article about a study, a blog post, a journal without genuine peer review, or a retracted paper.
+  A blog post is fine as the source for what that blog says.
+- [Name the source of each attribution](citations-evidence.qmd#name-the-source):
+  the person, book, paper, or site that makes the claim, never an unnamed group.
+- [Look for the common citation errors](citations-evidence.qmd#common-citation-errors-to-avoid):
+  - a claim with no citation or evidence
+  - a source that only cites another source for the claim
+  - a citation that does not support the claim
+  - contrary evidence left out
+  - work that shaped your ideas left uncited
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
   weaken the claim, or find a source for the stronger one.
 - [Keep the unit that the source counted](citations-evidence.qmd#keep-the-sources-unit) <!-- check-title-references: allow: the entry states the rule itself -->
@@ -254,12 +416,23 @@ Follow its link for the reasons and the exceptions.
   "half of the papers" is not "half of the p-values".
 - [Open each DOI](citations-evidence.qmd#verify-each-bibliography-entry),
   and check that the title and the authors match your bibliography entry.
+- [Copy an organization's name from its own page](citations-evidence.qmd#copy-organization-names-from-their-source)
+  into a bibliography entry,
+  instead of expanding its acronym from memory.
+- [Cite as you write](citations-evidence.qmd#best-practices),
+  and check before you submit that every citation supports its claim.
+  Balance older work with recent work,
+  and cite more than one research group when you can.
 - [Check each summary](supporting-claims.qmd#check-summaries) against the text that it summarizes.
   Examples are an abstract and a list of key points. <!-- check-term-links: allow: a key point is an item in a list, not a point in a space -->
   A summary claims no more than the text that it summarizes.
   Reread the summary whenever you correct the text.
 - [Copy exact wording with caution](citations-evidence.qmd#copy-paste-with-caution),
   even from your own earlier work.
+- [Prefer a paraphrase to a quotation](citations-evidence.qmd#decide-whether-to-copy).
+  Mark another author's exact words as a quotation, with a citation.
+  Cite your earlier publications instead of repeating their text,
+  and cross-reference a passage that your document already holds.
 - [Build a paraphrase from your own sentences](citations-evidence.qmd#paraphrase-in-your-own-structure).
   Swapping synonyms into a source's sentence is still copying, even with a citation.
 - [Know where each passage came from](citations-evidence.qmd#trace-every-passage):
@@ -276,11 +449,31 @@ Follow its link for the reasons and the exceptions.
 - [Check bulk-drafted text](citations-evidence.qmd#check-bulk-drafted-text) before the rest of a draft.
   Examples are a chapter from an AI writing assistant and a set of merged notes.
   Tell your coauthors about each copied passage that you find.
-- [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage).
+- [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage), <!-- check-title-references: allow: the entry states the rule itself -->
+  [at the claim that it supports](citations-evidence.qmd#cite-once-at-claim).
+  Cite it again only for a different part of the source, with a locator.
 - [Find the pages again](citations-evidence.qmd#recheck-split-citations) after you split a cited sentence,
   and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](citations-evidence.qmd#cite-at-sentence-end),
   not on a separate `Source:` line.
+- [Put a citation right after the claim that it supports](citations-evidence.qmd#place-citation-after-claim):
+  at the end of the sentence only when it supports the whole sentence.
+- [Write `[@key]` after a claim](citations-evidence.qmd#number-bracketed-citations),
+  and `@key` only when the author is the subject of the sentence.
+- [Let an in-text citation print the author names](citations-evidence.qmd#let-citation-name-source),
+  and do not type them beside it.
+  Point to a part of the source with a locator, as in `@key [p. 18]`,
+  not with words such as "a figure in".
+- [Write an alias in bold, with its citation right after it](citations-evidence.qmd#cite-an-alias-directly),
+  and no sentence saying that the source uses the name.
+- [Cite the Wikipedia article for each definition, theorem, and named method](citations-evidence.qmd#cite-wikipedia-beside-the-primary-source)
+  beside the primary source, never in its place,
+  whenever an article exists.
+  Never list the article under Further reading.
+- [Cite the publication where a named result first appeared](citations-evidence.qmd#cite-the-original-for-named-results),
+  beside a modern textbook that teaches it.
+  When the first source is unclear,
+  say so and cite a history of the result.
 - [Link liberally](citations-evidence.qmd#link-liberally)
   to the sources and tools that you mention,
   and to the page of each person named in the text, on first mention in each page.
@@ -332,7 +525,9 @@ Follow its link for the reasons and the exceptions.
 - [Write to clarify your thinking](paper-organization.qmd#write-to-clarify-your-thinking):
   write each question or idea down as it comes.
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
-  of a research paper.
+  of a research paper,
+  with [its sections in the usual order](paper-organization.qmd#put-the-sections-in-the-usual-order):
+  Introduction, Methods, Results, and Discussion. <!-- check-term-links: allow: the names of article sections -->
 - [Choose one contribution for the paper](paper-organization.qmd#one-contribution),
   and state it in the title.
   Outline the paper with one sentence for each paragraph before you draft it.
@@ -346,6 +541,27 @@ Follow its link for the reasons and the exceptions.
   a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
   to fit the design of the study.
+- When you analyzed several outcomes separately,
+  [finish each outcome before the next one](paper-organization.qmd#how-to-organize-by-outcome):
+  its descriptive statistics, main analysis, sensitivity analyses, and any subgroup analyses.
+  [Do not group the results by type of analysis](paper-organization.qmd#what-to-avoid).
+  If the same descriptive statistics apply to all the outcomes,
+  give them once, at the start.
+- [Show a result in a figure when you can draw it](slides-posters-figures.qmd#sec-show-in-a-figure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and say in the text what to look at.
+  Use a table when readers need exact values.
+- [Make each figure clear without the text](slides-posters-figures.qmd#sec-scientific-figures): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  - Open the caption with what the figure shows,
+    and do not rely on another figure's caption.
+  - Label each axis in plain words,
+    and put its ticks in the original units.
+  - Give the figure alt text,
+    and put its key to colors, shapes, and line types at the bottom,
+    unless you have a reason to put the key elsewhere.
+  - On a website or in slides, draw a graph as an interactive figure where you can,
+    and draw a static version for the other formats.
+- [Attach a numbered caption to every figure and table](paper-organization.qmd#captions-are-captions-not-headings)
+  with your writing tool's caption feature, never as a heading.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)
   in figures and tables.
 - [Give a summary table one column per group](paper-organization.qmd#summary-table-by-group), <!-- check-title-references: allow -->
@@ -360,7 +576,7 @@ Follow its link for the reasons and the exceptions.
   unless the rows have an order of their own or their differences could be due to chance,
   and keep one order in every table that lists the same groups.
 - [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
-  write a verb phrase or a statement of the result.
+  [write a verb phrase or a statement of the result](paper-organization.qmd#write-a-descriptive-heading).
   Never write a question or a bare prepositional phrase,
   in a heading or in a div title.
 - [Keep hyperlinks out of div titles](paper-organization.qmd#no-links-in-div-titles):
@@ -424,6 +640,73 @@ Follow its link for the reasons and the exceptions.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
+- [Assemble the manuscript in the usual order](manuscript-submission.qmd#document-order):
+  title page, abstract, main text, back matter, references, tables, figures, and supplement.
+- [Say in the title what was studied](manuscript-submission.qmd#title-page):
+  the [population](@sds:def-population), the exposure, the outcome, and the design where it fits.
+  Leave out abbreviations, questions, and puns.
+  List as authors only the people who meet all four [ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) for authorship.
+- [Structure the abstract with the journal's headings](manuscript-submission.qmd#structured-abstract).
+  Give the sample size and the main estimates with their [confidence interval](defining-terms.qmd#def-confidence-interval)s, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+  and report the primary outcome first.
+- [Keep the Introduction to about three short paragraphs](manuscript-submission.qmd#introduction):
+  what is known, what is missing, and the aim.
+  Preview the results only if recent articles in the journal do.
+- [Give enough detail in the Methods for another analyst to reproduce the analysis](manuscript-submission.qmd#methods),
+  including the [estimand](@sds:def-estimand), the model's assumptions, and the software versions.
+- [Report the results in the order that the Methods introduced them](manuscript-submission.qmd#put-the-results-in-order).
+  Start with the analytic sample.
+  Cite each table and each figure in the text.
+  Save interpretation for the Discussion.
+- [Open the Discussion with the principal findings](manuscript-submission.qmd#order-of-the-discussion),
+  without repeating the numbers.
+  Then compare the findings with earlier work, interpret them, and state the limitations.
+  End with what the findings mean for practice, policy, or research.
+- [Write the Conclusions in two to four sentences](manuscript-submission.qmd#conclusions) that the data support,
+  with no new results.
+- [Follow the reporting guideline for the study's design](manuscript-submission.qmd#reporting-guidelines) while you write,
+  such as STROBE for an observational study.
+- [Make each table self-contained](manuscript-submission.qmd#tables):
+  the caption above it, units in the column headers,
+  horizontal rules only unless the journal allows others,
+  and notes that define every abbreviation.
+- [Put each figure's legend, the text that explains it, below the figure](manuscript-submission.qmd#figures),
+  and explain there the panels, symbols, error bars, and abbreviations.
+  Size the figure for the page,
+  so that all its text is about 8 points or larger. <!-- check-term-links: allow: a unit of type size, not points in a space -->
+- [Write each estimate in one consistent format](manuscript-submission.qmd#format-each-number),
+  such as "0.82 (95% CI, 0.71 to 0.95)",
+  and describe it as an estimate.
+  Report an exact [*P* value](@sds:def-p-value),
+  but write "*P* < .001" for any value below .001,
+  give no more decimal places than the data support,
+  and generate every number with code.
+- [Hold the supplement to the standard of the main text](manuscript-submission.qmd#supplement).
+  Number its items, and cite each one from the main text, in order.
+- [Define each abbreviation at its first use](manuscript-submission.qmd#abbreviations) in the abstract and again in the main text,
+  and in each table footnote and figure legend.
+  Abbreviate only a [term](defining-terms.qmd#def-term) that appears several times, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+  and check the journal's list of abbreviations that need no definition.
+- [Generate the reference list from a `.bib` file](manuscript-submission.qmd#reference-list).
+  Check that each reference exists, supports its sentence, and has not been retracted.
+- [Write what you did and found in the past tense](manuscript-submission.qmd#prose),
+  and write established knowledge and the meaning of the findings in the present tense.
+  Keep file names, variable names, and process notes out of the main text.
+- [Include the statements that the journal requires](manuscript-submission.qmd#required-statements),
+  such as funding, conflicts of interest, ethics approval, and the availability of data and code.
+- [Render the manuscript from its source every time](manuscript-submission.qmd#rendering-and-layout-in-quarto),
+  and never edit the output file by hand.
+- In a manuscript that you submit to a journal,
+  [put the main text's figures and tables after the references](paper-organization.qmd#sec-submission-layout) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and before the supplement,
+  unless the journal says otherwise.
+  Start the supplement on a new page,
+  and keep each caption on the same page as its figure or table.
+  On a website or in a preprint,
+  put each figure and table near the text that describes it.
+- [Page through the rendered manuscript](paper-organization.qmd#check-the-rendered-layout)
+  before you call it reviewed,
+  and check its captions, page breaks, and figure placement.
 - [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
   Keep to the length that the journal sets,
   say why the question matters before what you found,
@@ -454,7 +737,7 @@ Follow its link for the reasons and the exceptions.
 - [Report each estimate with its interval, and its *P* value if you computed one](manuscript-submission.qmd#significance),
   and do not sort findings into significant and nonsignificant.
 - [Give the rate or risk in each group](manuscript-submission.qmd#absolute-and-relative) beside a ratio,
-  and say whether a change is in percentage points or in percent. <!-- check-term-links: allow: percentage points are units, not points in a space -->
+  and [say whether a change is in percentage points or in percent](manuscript-submission.qmd#percentage-points). <!-- check-term-links: allow: percentage points are units, not points in a space -->
 - [Describe a confidence interval by its method](manuscript-submission.qmd#interval-misreadings),
   not as the probability that it holds the true value or as a list of the only possible values.
   Judge how much uncertainty an estimate has by the interval's width, not by whether it includes the null value.
@@ -538,11 +821,43 @@ Follow its link for the reasons and the exceptions.
   name a function with the word "function",
   as in "cost function" rather than "the cost",
   unless the sentence is about its value at a specific input.
+- [Leave out words that judge how hard a step is](word-choice.qmd#leave-out-words-that-judge-difficulty-or-add-nothing),
+  and words that you can delete without changing the meaning.
+- [Choose each preposition for the relationship that it states](word-choice.qmd#choose-each-preposition-on-purpose).
+  When you cannot name the relationship in one phrase,
+  write a verb that names it.
+- [Call the distribution Gaussian](word-choice.qmd#call-the-distribution-gaussian), not normal, <!-- check-title-references: allow: the entry states the rule itself -->
+  and keep "normal" in a quoted title, in a name such as `rnorm`,
+  and for other concepts, such as the [normal equations](@sds:def-normal-equations).
+- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](word-choice.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
+  not an odds factor.
+- [Name the model and the method that fits it separately](word-choice.qmd#name-the-model-and-the-fitting-method-separately):
+  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
+  since only the method is Bayesian.
+- [Name each quantity for the kind of quantity it is](word-choice.qmd#name-a-quantity-for-what-it-is):
+  a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
+- [Replace a pronoun with its noun](word-choice.qmd#name-the-referent-when-a-closer-noun-could-take-the-pronoun)
+  when a closer noun could take the pronoun.
+- [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),
+  not by its position on the page.
+- [Give a date or a version](word-choice.qmd#give-a-date-or-a-version-instead-of-a-time-relative-word)
+  for a state that will change,
+  instead of a word whose meaning depends on when it is read,
+  such as "now" or "new".
+- [Keep "this" and "also" out of consecutive sentences](word-choice.qmd#keep-this-and-also-out-of-consecutive-sentences). <!-- check-title-references: allow: the entry states the rule itself -->
 - [Write about people in a formal register](word-choice.qmd#write-about-people-in-a-formal-register):
   no "whatever your background",
   and no list of the reader's traits that the text after it never uses.
-- [Edit out clusters of clichéd words and sentence shapes](avoid-cliches.qmd),
+- [Edit out clusters of clichés](avoid-cliches.qmd),
+  both [overused words](avoid-cliches.qmd#overused-vocabulary)
+  and [clichéd sentence shapes](avoid-cliches.qmd#clichéd-sentence-shapes),
   which make prose seem generic or machine-drafted.
+- [Vary the punctuation, the bullets, and the length of paragraphs](avoid-cliches.qmd#formatting-habits):
+  no em-dash as the default connector,
+  no bold label on every bullet,
+  and no emoji in headings.
+- [Describe what something does instead of promoting it](avoid-cliches.qmd#tone),
+  and [hedge](avoid-cliches.qmd#def-hedge) only when the evidence is mixed, not by habit. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
 - [Picture both images when two metaphors describe the same subject](avoid-cliches.qmd#mixed-metaphors).
   If no single object could match both, write the literal claim.
 - [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
@@ -577,7 +892,12 @@ Follow its link for the reasons and the exceptions.
 # Sentences
 
 - [Keep relative pronouns](grammar.qmd#relative-pronouns)
-  such as "that" and "which".
+  such as "that" and "which",
+  [even where the grammar lets you drop them](grammar.qmd#do-not-omit-relative-pronouns).
+- [Use "that" for a clause that limits its noun, and "which" for one that adds to it](grammar.qmd#restrictive-vs.-non-restrictive-clauses-that-vs.-which).
+  Set off the "which" clause with commas.
+- [Put a relative pronoun right after the noun that it refers to](grammar.qmd#attach-a-relative-pronoun-to-the-nearest-noun),
+  or repeat the noun at the start of a new sentence.
 - [Follow "this" or "that" with the noun that it refers to](grammar.qmd#demonstrative-pronouns).
 - [Follow a quantifier such as "both" or "each" with its noun](grammar.qmd#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
@@ -593,14 +913,44 @@ Follow its link for the reasons and the exceptions.
   name the purpose or the condition that makes the action necessary.
 - [Do not join two independent clauses with only a comma](grammar.qmd#join-two-independent-clauses-with-more-than-a-comma),
   and do not write a dependent clause as a sentence of its own.
+- [Write the verb in every clause](grammar.qmd#give-every-clause-its-own-verb):
+  "R stores it as a list, and Python stores it as a dictionary",
+  not "and Python as a dictionary".
+- [Open a sentence with a phrase that renames its subject](grammar.qmd#appositive-fronting)
+  only when the phrase is short, is familiar to the reader, and describes the subject that follows it.
+  Write "X is Y"
+  when the description is the point of the sentence.
+- [Put a comma before the "and" or "or" that closes a list](grammar.qmd#put-a-comma-before-the-last-item-of-a-list) of three or more items.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
+- [Let the subject of a sentence be the person or object that acts](conciseness.qmd#make-the-actor-the-subject-not-a-clause),
+  not a whole clause:
+  "This review does not check whether ...", not "Whether ... is not settled by this review".
+- [Use the active voice](conciseness.qmd#write-in-the-active-voice)
+  unless the actor is unknown, does not matter, or would be a vague "someone".
+  The passive is also fine when the paragraph is about the receiver of the action
+  and the sentence is easier to follow with that receiver as its subject.
+- [Mention yourself only where a sentence needs an actor](conciseness.qmd#keep-the-writer-out-of-the-way),
+  such as for a request or a decision that you made.
+- [Do not interrupt a clause with an aside](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside). <!-- check-title-references: allow: the entry states the rule itself -->
+  Give the aside a sentence of its own,
+  or move it after the clause that it explains.
+  A short pointer to a source, such as "(Figure 2)", can stay where it is.
+- [Give items with the same role the same grammatical form](conciseness.qmd#express-coordinate-ideas-in-parallel-form):
+  "fast, accurate, and validated", not "fast, accurate, and has been validated".
 - [Start a sentence from what the reader already knows](conciseness.qmd#start-a-sentence-from-what-the-reader-already-knows),
   and end it with the new information.
+  [Put the claim to remember last](conciseness.qmd#put-the-emphatic-words-at-the-end), after any qualification.
 - [Connect each sentence to the one before it](conciseness.qmd#connect-each-sentence-to-the-one-before):
   a sentence that shares nothing with the text before it is a [non sequitur](supporting-claims.qmd#avoid-non-sequiturs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   so link it or move it.
 - [Make every word tell](conciseness.qmd#make-every-word-tell):
   cut words that carry no meaning, but keep detail that does.
+- [Stop when the reader has what they need](conciseness.qmd#do-not-overexplain):
+  cut a qualifier, a restatement, or a reason that the words before it imply.
+- When you print a URL in the text,
+  [do not repeat what the URL already shows](conciseness.qmd#let-a-self-describing-link-stand-alone),
+  such as the name of the page or of its host.
+  Keep a label beside a DOI or a shortened link.
 - [Limit complex sentence structures](conciseness.qmd#limit-complex-sentence-structures).
 - [Do not rule out readings that no reader would make](conciseness.qmd#do-not-rule-out-readings-no-reader-would-make):
   when you keep a contrast, say who holds the other reading and cite a source.
@@ -692,7 +1042,7 @@ Follow its link for the reasons and the exceptions.
   with "Consider a ..." or "Suppose a ...".
   Use "a" with a bare verb only for a statement that holds in every case.
 - [State the idea and link its term](teaching.qmd#talk-about-the-ideas-not-the-notes),
-  instead of writing about which notes define it.
+  instead of writing about [which page or which notes define it](conciseness.qmd#write-about-the-ideas-not-the-document).
 - [Name what a back-reference reuses](teaching.qmd#talk-about-the-ideas-not-the-notes),
   such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible).
@@ -701,6 +1051,21 @@ Follow its link for the reasons and the exceptions.
   so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
 - [Make each subfigure in a parent figure div one plot](slides-posters-figures.qmd#sec-combine-panels), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   since a chunk with a `fig-subcap` list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure -->
+- [Give a figure no subfigures or at least two](slides-posters-figures.qmd#sec-no-lone-subfigure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and give a table no subtables or at least two.
+  Count the subfigures or subtables in each tab of a language tabset.
+  When a figure or table div wraps the tabset,
+  give the chunks in its tabs labels without `fig-` or `tbl-`. <!-- no-figure: a checklist entry about chunk structure -->
+- When each panel has R and Python versions,
+  [put a language tabset inside each subfigure](slides-posters-figures.qmd#subfigures-with-language-tabsets),
+  not the subfigures inside one tabset.
+- [Put tables with the same rows into one table](slides-posters-figures.qmd#subtables),
+  with a header over each group of columns.
+  Use subtables for tables that a reader compares side by side but whose rows differ.
+- Lay out separate panels as Quarto subfigures by default.
+  When `ggplot2` panels share an axis or a legend,
+  [combine them with `patchwork`](slides-posters-figures.qmd#combine-several-figures-with-patchwork)
+  and label each panel.
 - [Plot a quantity that depends on another variable against that variable](slides-posters-figures.qmd#plot-against-the-input), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   such as a conditional mean against its input,
   or against the input that the text discusses when a model has many.
@@ -715,7 +1080,8 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
-- [Credit another course's material](citations-evidence.qmd#adapting-another-courses-material)
+- [Write your own version of another course's material](teaching.qmd#credit-other-courses-without-summarizing-them),
+  and [credit the course](citations-evidence.qmd#adapting-another-courses-material)
   in a collapsed "Source" callout, not in running prose.
 - [Say what you adapted](citations-evidence.qmd#adapting-another-courses-material):
   the content, the structure, or both, and any difference a reader would want to know.
@@ -879,8 +1245,22 @@ Follow its link for the reasons and the exceptions.
 
 - [Say what changed and why](software-text.qmd#say-what-changed-and-why)
   in a pull request or commit message.
+- [Answer each question that a review, a reply, or a status note raises](software-text.qmd#settle-each-question-you-raise).
+  When you cannot check the answer,
+  say what you did not check, why, and who will check it.
 - [Comment why, not what](software-text.qmd#comment-code-sparingly).
 - [Write release notes by their effect on the user](software-text.qmd#write-release-notes-for-the-user).
+- [Take each choice of writing style from this book](software-text.qmd#decide-writing-style-here-not-by-imitation),
+  not from a neighboring page.
+  When the book does not cover the choice,
+  open an [issue on psw](https://github.com/Morrison-Lab/psw/issues) with your recommendation.
+- [Check CRAN, its archive, and Bioconductor](software-text.qmd#check-cran-before-you-name-an-r-package)
+  before you propose a name for an R package.
+- [Split a long Quarto document into files that follow its headings](software-text.qmd#nest-document-source-files-by-heading-level).
+  A file holds the headings below its own section's heading,
+  never that heading itself.
+  Apply this rule to a page when you edit it,
+  and leave the other pages as they are.
 
 # Thinking
 
