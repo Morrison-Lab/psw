@@ -38,8 +38,8 @@ and its "where" clause says which variable each word belongs to.
 The condition in symbols is
 
 $$
-\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
-\quad \text{for all groups } a \text{ and } b,
+\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b},
+\quad \all a, b,
 $$ {#eq-demographic-parity-groups-classes}
 
 where $a$ and $b$ are groups, and $1$ is a class.

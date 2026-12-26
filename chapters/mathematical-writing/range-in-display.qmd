@@ -4,7 +4,8 @@ put those values in the display, after the equation
 A reader who follows a link to a numbered equation, or copies it, sees the display without the sentence before it.
 If the display does not name those values, the equation looks as if it always holds.
 
-Leave the values out when the equation holds wherever its symbols are defined,
+Leave the values out when the equation holds for every [real number](@mcs:def-real-numbers),
+or for every member of whatever other set the variable stands for,
 as $\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}$ does.
 
 The other hypotheses stay in the sentence before the display,
@@ -24,13 +25,12 @@ In a [derivation](@mcs:def-derivation) of several lines, give the values once, i
 > and let $\antideriv$ be its [accumulation function](@mds:def-accumulation-function) from $\lowend$.
 > Then the [derivative](@mds:def-derivative) of $\antideriv$ is $\genfn$:
 >
-> ❌ $$\antideriv'(\realvar) = \genfnf{\realvar}$$ {#eq-range-missing}
+> ❌ $$\antideriv'(\realvar) = \genfnf{\realvar}.$$ {#eq-range-missing}
 >
-> ✅ $$\antideriv'(\realvar) = \genfnf{\realvar}, \quad \all \realvar \in [\lowend, \highend]$$ {#eq-range-stated}
+> ✅ $$\antideriv'(\realvar) = \genfnf{\realvar}, \quad \all \realvar \in [\lowend, \highend].$$ {#eq-range-stated}
 
 Both displays follow the same sentence.
-Cited alone, the ❌ display does not say that $\realvar$ must be in $[\lowend, \highend]$,
-and $\antideriv$ is not defined anywhere else.
+Cited alone, the ❌ display does not say that $\realvar$ must be in $[\lowend, \highend]$.
 The ✅ display says so itself.
 
 <!-- no-figure: the example compares two ways to write one equation, so there is nothing to plot -->
