@@ -16,11 +16,18 @@ format:
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
 
-# What makes a citation relevant
+# Choose a source that supports the claim <!-- not-a-rule: the heading only groups the sections under it -->
+
+A citation helps the reader only when the source is about the claim
+and the reader can trust it.
+
+{{< slidebreak >}}
+
+## What makes a citation relevant <!-- check-heading-titles: allow: this section keeps its title and its link target, and only its level changes -->
 
 A relevant citation is one that actually supports the specific claim you are making.
 
-## Match the source to the claim {#match-the-source-to-the-claim}
+### Match the source to the claim {#match-the-source-to-the-claim}
 
 Common problems with citation relevance include:
 
@@ -47,33 +54,35 @@ To ensure relevance:
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
 
-## Keep the unit that the source counted {#keep-the-sources-unit}
+### Keep the unit that the source counted {#keep-the-sources-unit}
 
 {{< include citations-evidence/keep-the-sources-unit.qmd >}}
 
-# What makes a source trustworthy
+{{< slidebreak >}}
+
+## What makes a source trustworthy <!-- check-heading-titles: allow: this section keeps its title and its link target, and only its level changes -->
 
 Not all sources are equally reliable.
 Consider these factors when evaluating trustworthiness:
 
-## Peer review
+### Peer review
 
 Peer-reviewed publications in reputable journals have undergone expert scrutiny.
 This doesn't guarantee correctness,
 but it provides a baseline level of quality control.
 
-## Reputation of authors and institutions
+### Reputation of authors and institutions
 
 Work from recognized experts and well-regarded institutions tends to be more reliable,
 though this should not be the sole criterion.
 
-## Replication and consensus
+### Replication and consensus
 
 Findings that have been replicated by independent groups
 or that represent scientific consensus
 are more trustworthy than isolated claims.
 
-## Transparency and reproducibility
+### Transparency and reproducibility
 
 Studies that:
 
@@ -84,7 +93,7 @@ Studies that:
 
 are more trustworthy than those lacking these features.
 
-## Preprints and non-peer-reviewed sources
+### Preprints and non-peer-reviewed sources
 
 Preprints can be valuable for accessing cutting-edge research,
 but they have not undergone peer review.
@@ -94,7 +103,7 @@ When citing preprints:
 - Check whether a peer-reviewed version has since been published
 - Exercise extra scrutiny of the methods and conclusions
 
-## Sources to generally avoid
+### Sources to generally avoid
 
 Some sources typically lack the rigor needed for scientific writing:
 
@@ -104,7 +113,60 @@ Some sources typically lack the rigor needed for scientific writing:
 - Predatory or pay-to-publish journals without genuine peer review
 - Retracted papers
 
-# Copy-paste with caution
+{{< slidebreak >}}
+
+## Cite Wikipedia, beside the primary source {#cite-wikipedia-beside-the-primary-source}
+
+Wikipedia is free to every reader,
+and its articles on definitions, theorems and methods are usually reliable enough
+to orient a newcomer.
+So cite the Wikipedia article for each definition, theorem or named method whenever one exists:
+the citation gives readers a second, free presentation
+without leaving them to search for it.
+
+The Wikipedia citation adds to the traditional reference and never replaces it.
+Cite it through the bibliography like any other source,
+with a `@misc` entry in `references.bib` (author `{Wikipedia contributors}`, the article's URL, the access date)
+keyed `wikipedia_<article_title>`,
+and put the citation right after the content it covers, as `[@wikipedia_poisson_distribution]`.
+Cite the article the same way when the content is the name of a concept you define,
+at the end of the sentence that defines it,
+as the [Cite the Wiktionary or Wikipedia entries for a defined name](naming-terms.qmd#cite-defined-name-entries) rule describes.
+Keep the primary source's citation beside the claim it supports.
+Never list a Wikipedia article in a Further reading section.
+Wikipedia appears only as a citation beside the content it covers.
+A Further reading section lists primary sources, textbooks, courses and other resources instead.
+
+- Cite the article for the specific concept, not a broader article that mentions it.
+- Read the article's definition before citing it,
+  because notation and conventions vary,
+  and a reader who follows the link should find the same concept you defined.
+  If the article's convention differs from yours, say how.
+- Use a stable URL for the article, not a search result.
+- Cite an article once where its [term](defining-terms.qmd#def-term) is defined, not at every use;
+  later uses link to your own definition.
+
+::: {#exm-link-wikipedia}
+
+# Citing a definition's Wikipedia article
+
+> ❌ A *Poisson random variable* counts events in a fixed interval.
+>
+> ✅ A *Poisson random variable* counts events in a fixed interval
+> [@wikipedia_poisson_distribution].
+
+A reader who wants another presentation of the Poisson distribution now has one,
+and the definition itself still comes from your own text and its traditional reference.
+
+:::
+
+# Copy from a source with care <!-- not-a-rule: the heading only groups the sections under it -->
+
+Words, quotations, and names taken from a source need a check against that source.
+
+{{< slidebreak >}}
+
+## Copy-paste with caution
 
 Copying exact wording —
 whether from another writer or from your own earlier work,
@@ -113,7 +175,7 @@ can cause problems:
 plagiarism, if the wording is not clearly marked as a quotation,
 and a shift in voice that makes the text harder to read.
 
-## Decide whether to copy {#decide-whether-to-copy}
+### Decide whether to copy {#decide-whether-to-copy}
 
 A few guidelines:
 
@@ -135,23 +197,73 @@ When a passage you are tempted to copy already appears elsewhere,
 cross-reference it instead of repeating it:
 this keeps a single source of truth and improves concision.
 
-## Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
+### Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
 
 {{< include citations-evidence/paraphrase-in-your-own-structure.qmd >}}
 
-## Trace every passage to its origin {#trace-every-passage}
+### Trace every passage to its origin {#trace-every-passage}
 
 {{< include citations-evidence/trace-every-passage.qmd >}}
 
-## Compare a draft with its sources before sharing it {#compare-with-sources}
+### Compare a draft with its sources before sharing it {#compare-with-sources}
 
 {{< include citations-evidence/compare-with-sources.qmd >}}
 
-## Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
+### Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
 
 {{< include citations-evidence/check-bulk-drafted-text.qmd >}}
 
-# Link liberally
+{{< slidebreak >}}
+
+## Quote the original
+
+Quote and cite the source that said it,
+not a later source that quotes it.
+Check the wording and the page against the original.
+
+> ❌ Mitchell (1997), as quoted in Goodfellow et al. (2016), defines ...
+>
+> ✅ "A computer program is said to learn ..." [@mitchell1997]
+
+Never take a quotation or a citation from a secondary quotation,
+such as a blog post, a wiki, or a lecture that quotes the work,
+even with a note that it came from there,
+and never ask a reader or reviewer to check it against their own copy.
+Find the primary source instead:
+the book or paper itself,
+a library copy,
+or a preview from its publisher or Google Books,
+and read the passage there before you quote or cite it.
+If you cannot reach the primary source,
+leave the quotation out.
+
+> ❌ Knuth's finiteness requirement, quoted from a blog post and a wiki,
+> with the note "taken from secondary quotations, so check it against your copy."
+>
+> ✅ Knuth's finiteness requirement, quoted after reading section 1.1 of
+> *The Art of Computer Programming*, volume 1, in a preview of the book.
+
+Credit a quotation to whoever speaks it in the primary source,
+even when the speaker is quoting someone else.
+When attribution is in doubt, read the primary source (a transcript, the original page) first.
+Uncertainty about who said a line is not evidence about who said it.
+
+{{< slidebreak >}}
+
+## Copy organization names from their source
+
+When a bibliography entry names an organization,
+copy the name from the organization's own page (its about page, README or footer)
+rather than expanding an acronym from memory.
+
+# Link and cite beside the claim <!-- not-a-rule: the heading only groups the sections under it -->
+
+A link or a citation belongs next to the words it supports,
+in the shortest form that identifies the source.
+
+{{< slidebreak >}}
+
+## Link liberally
 
 A link lets a reader check a claim or learn more
 without searching for the source themselves.
@@ -396,52 +508,9 @@ so the Wikipedia article is the better target.
 
 :::
 
-# Cite Wikipedia, beside the primary source {#cite-wikipedia-beside-the-primary-source}
+{{< slidebreak >}}
 
-Wikipedia is free to every reader,
-and its articles on definitions, theorems and methods are usually reliable enough
-to orient a newcomer.
-So cite the Wikipedia article for each definition, theorem or named method whenever one exists:
-the citation gives readers a second, free presentation
-without leaving them to search for it.
-
-The Wikipedia citation adds to the traditional reference and never replaces it.
-Cite it through the bibliography like any other source,
-with a `@misc` entry in `references.bib` (author `{Wikipedia contributors}`, the article's URL, the access date)
-keyed `wikipedia_<article_title>`,
-and put the citation right after the content it covers, as `[@wikipedia_poisson_distribution]`.
-Cite the article the same way when the content is the name of a concept you define,
-at the end of the sentence that defines it,
-as the [Cite the Wiktionary or Wikipedia entries for a defined name](naming-terms.qmd#cite-defined-name-entries) rule describes.
-Keep the primary source's citation beside the claim it supports.
-Never list a Wikipedia article in a Further reading section.
-Wikipedia appears only as a citation beside the content it covers.
-A Further reading section lists primary sources, textbooks, courses and other resources instead.
-
-- Cite the article for the specific concept, not a broader article that mentions it.
-- Read the article's definition before citing it,
-  because notation and conventions vary,
-  and a reader who follows the link should find the same concept you defined.
-  If the article's convention differs from yours, say how.
-- Use a stable URL for the article, not a search result.
-- Cite an article once where its [term](defining-terms.qmd#def-term) is defined, not at every use;
-  later uses link to your own definition.
-
-::: {#exm-link-wikipedia}
-
-# Citing a definition's Wikipedia article
-
-> ❌ A *Poisson random variable* counts events in a fixed interval.
->
-> ✅ A *Poisson random variable* counts events in a fixed interval
-> [@wikipedia_poisson_distribution].
-
-A reader who wants another presentation of the Poisson distribution now has one,
-and the definition itself still comes from your own text and its traditional reference.
-
-:::
-
-# Link the words, not a trailing citation {#link-the-words}
+## Link the words, not a trailing citation {#link-the-words}
 
 When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page,
 hyperlink the words themselves to that page.
@@ -528,7 +597,9 @@ The second version takes the reader straight to the section it names.
 
 {{< include citations-evidence/name-outside-results.qmd >}}
 
-# Number bracketed citations {#number-bracketed-citations}
+{{< slidebreak >}}
+
+## Number bracketed citations {#number-bracketed-citations}
 
 On the lab's notes sites, a bracketed citation, `[@key]`, prints as a number, such as [1] or [1, p. 5].
 An in-text citation, `@key`, prints the author name and the number, such as "Hastie et al. [2]".
@@ -540,7 +611,9 @@ Write the description first, and end the sentence with the bracketed `[@key]`.
 The sites get this from the shared citation style and filter in
 [Morrison-Lab/macros](https://github.com/Morrison-Lab/macros/blob/main/citations/README.md).
 
-# Let the citation name the source {#let-citation-name-source}
+{{< slidebreak >}}
+
+## Let the citation name the source {#let-citation-name-source}
 
 Keep a citation short,
 and let its markup print what it can.
@@ -566,7 +639,9 @@ On the notes sites, the second version prints as "The figure follows the layout 
 
 :::
 
-# Place a citation right after the claim it supports {#place-citation-after-claim}
+{{< slidebreak >}}
+
+## Place a citation right after the claim it supports {#place-citation-after-claim}
 
 Place citations immediately after the claim or claims they support.
 A citation at the end of a sentence reads as support for the whole sentence,
@@ -588,9 +663,11 @@ so the citation follows the definition rather than interrupting it after the [te
 
 :::
 
-# Cite a source once per passage {#cite-once-per-passage}
+{{< slidebreak >}}
 
-## Cite once, at the claim {#cite-once-at-claim}
+## Cite a source once per passage {#cite-once-per-passage}
+
+### Cite once, at the claim {#cite-once-at-claim}
 
 Cite a source once in each div or passage, at the claim it supports.
 A second citation of the same source in the same div adds a number that the reader must look up again
@@ -621,7 +698,7 @@ The second one does it once, at the end of the sentence that the article support
 
 :::
 
-## Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
+### Cite at the end of the sentence, not in a "Source:" line {#cite-at-sentence-end}
 
 When a citation only credits the source of a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
 put it at the end of the sentence that it supports, as `[@key]`.
@@ -650,77 +727,13 @@ This rule covers a citation that only credits a source.
 A page that adapts another course's material still credits it in a collapsed "Source" callout,
 as the [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
 
-## Find the pages again after you split a cited sentence {#recheck-split-citations}
+### Find the pages again after you split a cited sentence {#recheck-split-citations}
 
 {{< include citations-evidence/recheck-split-citations.qmd >}}
 
-# Best practices
+{{< slidebreak >}}
 
-To effectively support your claims:
-
-1. **Cite as you write**: Add citations immediately when making claims, rather than planning to "add references later"
-2. **Use citation management tools**: Zotero and Mendeley store your sources and format your citations,
-   and BibTeX formats references for LaTeX,
-   as the [Keep references in a reference manager](writing-tools.qmd#keep-references-in-a-manager) section explains
-3. **Check your citations**: Before submitting, verify that every citation supports its associated claim
-4. **Provide context**: Help readers understand why a source is relevant (for example, "Smith et al. (2020) demonstrated that..." rather than just "(Smith et al., 2020)")
-5. **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background
-6. **Stay current**: Supplement foundational older references with recent work showing the current state of knowledge
-7. **Cite diverse sources**: When possible, include work from different research groups and perspectives
-
-# Quote the original
-
-Quote and cite the source that said it,
-not a later source that quotes it.
-Check the wording and the page against the original.
-
-> ❌ Mitchell (1997), as quoted in Goodfellow et al. (2016), defines ...
->
-> ✅ "A computer program is said to learn ..." [@mitchell1997]
-
-Never take a quotation or a citation from a secondary quotation,
-such as a blog post, a wiki, or a lecture that quotes the work,
-even with a note that it came from there,
-and never ask a reader or reviewer to check it against their own copy.
-Find the primary source instead:
-the book or paper itself,
-a library copy,
-or a preview from its publisher or Google Books,
-and read the passage there before you quote or cite it.
-If you cannot reach the primary source,
-leave the quotation out.
-
-> ❌ Knuth's finiteness requirement, quoted from a blog post and a wiki,
-> with the note "taken from secondary quotations, so check it against your copy."
->
-> ✅ Knuth's finiteness requirement, quoted after reading section 1.1 of
-> *The Art of Computer Programming*, volume 1, in a preview of the book.
-
-Credit a quotation to whoever speaks it in the primary source,
-even when the speaker is quoting someone else.
-When attribution is in doubt, read the primary source (a transcript, the original page) first.
-Uncertainty about who said a line is not evidence about who said it.
-
-# Copy organization names from their source
-
-When a bibliography entry names an organization,
-copy the name from the organization's own page (its about page, README or footer)
-rather than expanding an acronym from memory.
-
-# Verify each bibliography entry
-
-Check each detail of a bibliography entry against an official source.
-Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/),
-check the title, volume, issue and pages against the record,
-and add the DOI.
-Then open the DOI,
-and check that the title and the authors on the page match the entry.
-A DOI can open without an error and still belong to a different work.
-Check a constant in a cited theorem, such as the factors in an inequality,
-against a second free, official source,
-and say in the pull request what you checked against what.
-
-# Cite an alias directly
+## Cite an alias directly
 
 When a source uses another name for a defined [term](defining-terms.qmd#def-term),
 write the alias in bold and cite the source after it,
@@ -732,7 +745,13 @@ so do not add a sentence such as "The source uses that name".
 >
 > ✅ `also called the **alias** [@key, section]`
 
-# Cite the original for named results
+# Credit the people whose work you use <!-- not-a-rule: the heading only groups the sections under it -->
+
+Tell the reader whose [result](@mcs:def-result)s, materials, and claims the text rests on.
+
+{{< slidebreak >}}
+
+## Cite the original for named results
 
 When you present a result that carries a person's name,
 or whose first appearance is well documented,
@@ -791,7 +810,9 @@ and never fill in a title, volume, or page number from memory.
 
 ::::
 
-# Put the content first
+{{< slidebreak >}}
+
+## Put the content first
 
 Headings and sentences should name the topic, not its author:
 "A formal definition of machine learning",
@@ -814,7 +835,9 @@ The citation already says who wrote the words and where.
 > > The truth is never linear!
 > > \[3\]
 
-# Adapting another course's material
+{{< slidebreak >}}
+
+## Adapting another course's material
 
 When teaching material draws on another course,
 write your own version of the content
@@ -879,7 +902,9 @@ it follows the source's order of topics and its examples,
 with the code rewritten for R.
 ```
 
-# Material from your own work
+{{< slidebreak >}}
+
+## Material from your own work
 
 Do not formally acknowledge material you borrow from yourself or your own group.
 "Your group" means you and the other members of the labs that maintain the work, such as the Morrison Lab and UCD-SERG.
@@ -945,7 +970,9 @@ is a cross-reference, not an attribution, so it stays.
 
 When you find an existing credit to your own work, remove it and add or keep a link to it.
 
-# Name the source of every attribution {#name-the-source}
+{{< slidebreak >}}
+
+## Name the source of every attribution {#name-the-source}
 
 Name the person, book, paper, or site that makes a claim.
 Do not write phrases such as these:
@@ -984,7 +1011,45 @@ so a reader can check the wording and the claim against the book.
 
 :::
 
-# Date a claim that can change {#date-volatile-claims}
+# Keep citations and claims accurate <!-- not-a-rule: the heading only groups the sections under it -->
+
+Check each citation before you share the text,
+and mark the claims that time can make false.
+
+{{< slidebreak >}}
+
+## Best practices
+
+To effectively support your claims:
+
+1. **Cite as you write**: Add citations immediately when making claims, rather than planning to "add references later"
+2. **Use citation management tools**: Zotero and Mendeley store your sources and format your citations,
+   and BibTeX formats references for LaTeX,
+   as the [Keep references in a reference manager](writing-tools.qmd#keep-references-in-a-manager) section explains
+3. **Check your citations**: Before submitting, verify that every citation supports its associated claim
+4. **Provide context**: Help readers understand why a source is relevant (for example, "Smith et al. (2020) demonstrated that..." rather than just "(Smith et al., 2020)")
+5. **Balance primary and review sources**: Use primary sources for specific findings, reviews for general background
+6. **Stay current**: Supplement foundational older references with recent work showing the current state of knowledge
+7. **Cite diverse sources**: When possible, include work from different research groups and perspectives
+
+{{< slidebreak >}}
+
+## Verify each bibliography entry
+
+Check each detail of a bibliography entry against an official source.
+Look the work up through [Crossref search](https://search.crossref.org/) or its [REST API](https://api.crossref.org/),
+check the title, volume, issue and pages against the record,
+and add the DOI.
+Then open the DOI,
+and check that the title and the authors on the page match the entry.
+A DOI can open without an error and still belong to a different work.
+Check a constant in a cited theorem, such as the factors in an inequality,
+against a second free, official source,
+and say in the pull request what you checked against what.
+
+{{< slidebreak >}}
+
+## Date a claim that can change {#date-volatile-claims}
 
 Some claims are true only for a while.
 The world can change and make the sentence false
@@ -1030,7 +1095,9 @@ so the reader knows to look at CRAN before following the advice.
 
 :::
 
-# Common citation errors to avoid
+{{< slidebreak >}}
+
+## Common citation errors to avoid
 
 - **Citation needed**: Making claims without any supporting citation or evidence
 - **Vague attribution**: Using phrases like "studies have shown" or "some authors" without naming the studies or authors (see [Name the source of every attribution](#name-the-source))
