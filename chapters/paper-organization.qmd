@@ -416,6 +416,8 @@ The `check-heading-siblings` workflow flags a sidebar section or navbar menu wit
 when a pull request adds, changes, or deletes a line of it
 ([gha#2387](https://github.com/Morrison-Lab/gha/pull/2387)).
 
+{{< include paper-organization/menu-order.qmd >}}
+
 # Keep the text in reading order
 
 A reader takes the text in the order it is written.
