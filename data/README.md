@@ -41,6 +41,7 @@ It also lists the rules with no check, and the checks that no rule names.
 
 - **Add a rule:** add its row beside the other rows of its chapter.
   Fill in `checks`, or fill in `possible_check` when no check looks for the rule.
+  Then write its entry in [the Summary](../chapters/summary.qmd), and link the rule's section there.
 - **Move or rename a rule:** update `title`, `chapter`, and `anchor`, and keep `id`.
   When both the heading and the anchor change, update `added` and `source` too.
 - **Turn a rule into text that states no rule:** mark its line as in the next step, and delete its row.
@@ -52,6 +53,7 @@ It also lists the rules with no check, and the checks that no rule names.
 
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
 that names a check with no row in `checks.csv`,
+that adds a row with no entry in the Summary,
 or that fills in both or neither of `checks` and `possible_check`.
 It misses a rule that moves and also gets a new `id`,
 because that looks the same as deleting one rule and adding another.

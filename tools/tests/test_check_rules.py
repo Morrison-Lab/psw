@@ -195,6 +195,12 @@ class ChecksTheSummary(Findings):
 
 
 class ComparesWithTheBase(Findings):
+    NEW_RULE = {
+        PAGE: CHAPTER + "\n# New rule\n",
+        check_rules.RULES: RULES + "new,New rule,page.qmd,new-rule,2026-12-25,,,,,no\n",
+    }
+    NEW_ENTRY = "- [First](page.qmd#first-rule)\n- [New](page.qmd#new-rule)\n"
+
     def added(self, text):
         """The findings when a pull request adds text to the end of the page."""
         return messages({PAGE: CHAPTER + text}, base={})
@@ -203,9 +209,16 @@ class ComparesWithTheBase(Findings):
         self.assert_one(self.added("\n# New rule\n"), "page.qmd#new-rule is new")
 
     def test_a_new_section_with_a_row_passes(self):
-        row = "new,New rule,page.qmd,new-rule,2026-12-25,,,,,no\n"
-        found = messages({PAGE: CHAPTER + "\n# New rule\n", check_rules.RULES: RULES + row}, base={})
-        self.assertEqual(found, [])
+        self.assertEqual(messages({**self.NEW_RULE, check_rules.SUMMARY: self.NEW_ENTRY}, base={}), [])
+
+    def test_a_new_rule_needs_a_summary_entry(self):
+        self.assert_one(messages(self.NEW_RULE, base={}), "the new rule new has no entry in chapters/summary.qmd")
+
+    def test_an_old_rule_needs_no_summary_entry(self):
+        self.assertEqual(messages(self.NEW_RULE, base=self.NEW_RULE), [])
+
+    def test_the_first_registry_needs_no_summary_entries(self):
+        self.assertEqual(messages(self.NEW_RULE, base={**self.NEW_RULE, check_rules.RULES: None}), [])
 
     def test_a_new_anchor_for_a_folded_rule(self):
         self.assert_one(self.added("\nText. []{#new-rule}\n"), "page.qmd#new-rule is new")
@@ -254,7 +267,10 @@ class ComparesWithTheBase(Findings):
         self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), "the row named is gone")
 
     def test_a_base_registry_with_other_columns_still_guards_its_rows(self):
-        old = {check_rules.RULES: "id,chapter,anchor\nfirst,page.qmd,first-rule\nnamed,page.qmd,name-it\n"}
+        old = {check_rules.RULES: "id,chapter,anchor\n"
+                                  "first,page.qmd,first-rule\n"
+                                  "folded,page.qmd,folded-rule\n"
+                                  "named,page.qmd,name-it\n"}
         self.assertEqual(messages(base=old), [])
         self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base=old), "the row named is gone")
         self.assert_one(messages({check_rules.RULES: RULES.replace("named,", "renamed,")}, base=old),

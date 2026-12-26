@@ -14,9 +14,10 @@ These findings fail the check:
   or its title differs from the heading at that anchor;
 - the Summary links a rule that has no row;
 - a pull request adds a section, or a `[]{#rule-id}` anchor for a rule inside one, with no row;
+- a pull request adds a row for a rule that the Summary does not link;
 - a pull request changes a row's id, or deletes the row of a rule that is still in its chapter.
 
-The last two compare with the base branch, so older sections never block unrelated work.
+The last three compare with the base branch, so older sections never block unrelated work.
 
 A new section or anchor that states no rule takes a comment on its line,
 `<!-- not-a-rule: the reason -->`, before the heading's `{#id}`.
@@ -317,17 +318,32 @@ def check_heading_lines(pages):
             for page in pages.values() for section in page if section.id_is_lost]
 
 
+def summary_links(read):
+    """Each link to a rule in the Summary, as (line number, chapter, anchor)."""
+    return [(number, chapter, anchor)
+            for number, line in enumerate((read(SUMMARY) or "").splitlines(), 1)
+            for chapter, anchor in SUMMARY_LINK.findall(line)]
+
+
 def check_summary(rows, pages, read):
     """Rules that the Summary links and the registry lacks."""
     listed = {(row["chapter"], row["anchor"]) for row in rows}
     listed |= {(path.removeprefix("chapters/"), section.anchor)
                for path, page in pages.items() for section in page if section.only_groups}
-    problems = []
-    for number, line in enumerate((read(SUMMARY) or "").splitlines(), 1):
-        problems += [(SUMMARY, number, f"{chapter}#{anchor} has no row in {RULES}")
-                     for chapter, anchor in SUMMARY_LINK.findall(line)
-                     if (chapter, anchor) not in listed and not anchor.startswith(DIV_PREFIXES)]
-    return problems
+    return [(SUMMARY, number, f"{chapter}#{anchor} has no row in {RULES}")
+            for number, chapter, anchor in summary_links(read)
+            if (chapter, anchor) not in listed and not anchor.startswith(DIV_PREFIXES)]
+
+
+def check_new_entries(rows, base_rows, read):
+    """Rows that are new to the registry and whose rule the Summary does not link."""
+    old_ids = {row["id"] for row in base_rows}
+    old_places = {(row["chapter"], row["anchor"]) for row in base_rows}
+    linked = {(chapter, anchor) for _, chapter, anchor in summary_links(read)}
+    return [(RULES, row["line"], f"the new rule {row['id']} has no entry in {SUMMARY}. "
+                                 f"Add one that links {row['chapter']}#{row['anchor']}")
+            for row in rows
+            if row["id"] not in old_ids and (row["chapter"], row["anchor"]) not in old_places | linked]
 
 
 def rule_anchors(section):
@@ -390,6 +406,9 @@ def find_problems(read, pages, base_pages=None, base_rows=()):
     if base_pages is not None:
         problems += check_new_rules(rules, pages, base_pages)
         problems += check_lost_rows(rules, pages, base_rows)
+    # Without a registry on the base branch, every rule would look new.
+    if base_rows:
+        problems += check_new_entries(rules, base_rows, read)
     return problems
 
 
