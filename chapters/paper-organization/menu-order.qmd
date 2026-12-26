@@ -14,9 +14,14 @@ To find the order, compare the pages two at a time:
 - **Neither page uses the other page's content.**
   Choose either order.
 - **Each page uses content from the other page.**
-  No order of the two pages works,
-  so move the shared content to the earlier page,
-  as the [Make each paragraph follow from the one before](#make-each-paragraph-follow-from-the-one-before) section says.
+  No order of the two pages is enough by itself.
+  Choose the order that leaves the fewest uses of later content.
+  Then, for each use that remains,
+  move the content to the page that comes first,
+  or move the passage that uses the content to the page that comes second.
+  When neither move works,
+  keep a link that says where the content is,
+  as the [Avoid forward references](#avoid-forward-references) section describes.
 
 Do not list the pages in the order in which you wrote them, or in alphabetical order,
 when some of the pages use content from others.
@@ -26,16 +31,16 @@ A page that only leads readers to the other pages can come first,
 although it links to later pages.
 Examples are a home page, an overview, and a checklist of the site's rules.
 
-When you move a page in the menu, look for text that depended on the old order:
+When you move a page in the menu, look for each place that still follows the old order:
 
-- a link that now leads the reader to a later page,
-  which the [Avoid forward references](#avoid-forward-references) section covers
+- a link that now leads the reader to a later page
 - a [paragraph that describes the order of the pages](#keep-a-road-map-in-step-with-the-document)
-- a second menu, when the site has both a navbar and a sidebar
+- a second menu that lists the same pages, when the site has both a navbar and a sidebar
 
 In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html) reads the pages in the order of the sidebar
 and warns when a change to that order creates a forward reference.
-The [`check-nav-sync` check](https://morrison-lab.github.io/gha/reference/check-nav-sync.html) fails when the navbar and the sidebar list the pages in different orders.
+The [`check-nav-sync` check](https://morrison-lab.github.io/gha/reference/check-nav-sync.html) fails
+when the navbar and the sidebar list the pages in different orders.
 
 ::: {#exm-menu-order}
 # Moving a page after the pages that it uses
@@ -50,9 +55,15 @@ and the proof used a definition and [results](@mcs:def-result) from the page "Li
 > ✅ Notation, Algebra, Calculus, Linear Algebra, Vector Calculus, Proof Writing <!-- check-term-links: allow: page titles quoted from a menu, not uses of the terms -->
 
 In the ❌ menu,
-the reader reaches the proof three pages before the content that it uses.
+the reader reaches the proof three pages before the content that the proof uses.
 In the ✅ menu, which [mds#13](https://github.com/Morrison-Lab/mds/pull/13) introduced,
 the reader reaches that content first.
 That pull request also deleted a sentence on the page "Notation" that sent readers ahead to "Proof Writing",
 and added a link from "Proof Writing" back to "Notation".
+
+The new order left one use of later content:
+an example on the page "Notation" used the [identity matrix](@lads:def-identity-matrix),
+which the page "Linear Algebra" defined.
+A later pull request, [mds#56](https://github.com/Morrison-Lab/mds/pull/56),
+moved the sentence about the identity matrix from "Notation" to "Linear Algebra".
 :::

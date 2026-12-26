@@ -70,6 +70,7 @@ check-macro-expansions,diff,warns,yes
 check-math-definitions,whole tree,fails,no
 check-mixed-macro-forms,diff,fails,yes
 check-multipart-exercises,diff,fails,yes
+check-nav-sync,whole tree,fails,no
 check-nested-python-calls,diff,fails,yes
 check-nested-resource-callouts,diff,fails,yes
 check-new-line-breaks,diff,fails,yes

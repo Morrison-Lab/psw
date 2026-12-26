@@ -273,7 +273,7 @@ and-in-headings,Give each heading one topic,paper-organization.qmd,and-in-headin
 one-topic-per-page,Give each page one topic,paper-organization.qmd,one-topic-per-page,2026-12-22,psw#881,,shared/writing/grouping-levels.md,,"A page title that joins two nouns with ""and"""
 heading-levels,Heading levels,paper-organization.qmd,heading-levels,2026-11-01,psw#436,,shared/writing/grouping-levels.md,check-heading-levels check-heading-siblings,
 navigation-groups,Link a one-page module directly in the navigation,paper-organization.qmd,navigation-groups,2026-12-09,psw#799,,shared/writing/grouping-levels.md,check-heading-siblings,
-menu-order,List the pages of a menu in the order in which they build on each other,paper-organization.qmd,menu-order,2026-12-26,psw#1044,,shared/writing/grouping-levels.md,check-forward-crossrefs,
+menu-order,List the pages of a menu in the order in which they build on each other,paper-organization.qmd,menu-order,2026-12-26,psw#1044,,shared/writing/grouping-levels.md,check-forward-crossrefs check-nav-sync,
 avoid-forward-references,Avoid forward references,paper-organization.qmd,avoid-forward-references,2026-10-16,psw#202,Manner,shared/writing/forward-references.md,check-forward-crossrefs,
 lead-with-what-is-true,Lead with what is true,paper-organization.qmd,lead-with-what-is-true,2026-11-13,psw#631,,shared/writing/no-rug-pulls.md,,"""however"" or ""actually"" soon after a claim, for a reader to judge"
 rule-before-case,State a rule before the case that prompted it,paper-organization.qmd,rule-before-case,2026-12-25,psw#955,,,,no
