@@ -104,7 +104,7 @@ The same holds for a result from an earlier part of the same problem:
 substitute it on its own line, and cite the part.
 
 Say which definition the step applies (Ezra, 2026-12-25).
-The words "by definition" alone send the reader to search for it,
+A reason that cites a definition and names no quantity sends the reader to search for it,
 because the text before the step usually holds several definitions.
 Name the defined quantity, or link its definition, in prose as well as in a display.
 The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html)
