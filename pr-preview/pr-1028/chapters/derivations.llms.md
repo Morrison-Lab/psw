@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -192,7 +192,10 @@ The rule holds for any quantity that later steps use:
 
 ## 2.1 One operation per step
 
-Write a derivation so that each displayed line does exactly one thing to the line before it: apply one rule, substitute one result, or simplify one piece. Give each line its own justification.
+Write a derivation so that each displayed line does exactly one thing to the line before it: apply one rule, substitute one [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), simplify one piece, or change the notation. Give each line its own justification, written beside it. Two kinds of line need no justification beside them:
+
+- a line that only does arithmetic on numbers;
+- a line of a display with one or two steps, when the sentence that introduces the display gives the reason, with a link in that sentence if the reason names a definition or a result.
 
 Combining steps saves the writer a line and costs every reader a calculation. A reader who cannot see how one line follows from the last has to redo the missing work on scratch paper, or take the step on trust. Either way, an error hidden inside a combined step is harder for the reader, or a reviewer, to catch. The advice on [“Trivial” and “trivially”](../chapters/supporting-claims.llms.md#trivial-and-trivially) says to write out a step that takes only a line; this section applies that advice to the layout of a displayed derivation.
 
@@ -232,6 +235,7 @@ Common ways to combine steps without noticing:
 - substituting a definition and then applying a rule to it (see [Applying a definition is a step](#applying-a-definition-is-a-step));
 - applying the rule for the derivative of a sum and the chain rule in the same line;
 - substituting a result and then simplifying it;
+- changing the notation while applying a rule;
 - multiplying constants and factoring them out of a sum;
 - expanding a product and collecting like terms;
 - canceling $a$ in $a + (b - a)$ removes the parentheses ($a + b - a$), reorders the terms ($b + a - a$), groups the two that cancel ($b + (a - a)$), replaces $a - a$ with $0$ ($b + 0$), and drops the $+ 0$;
@@ -246,9 +250,23 @@ Justify a line with the standard name of the rule it applies, not an informal de
 
 Replacing a named quantity with its definition is one of the most important steps in a derivation. This replacement applies the general rules to the specific problem, so never skip it or merge it into the next step. Give it its own line, justified as “definition of …”. The same holds for a result from an earlier part of the same problem: substitute it on its own line, and cite the part.
 
+Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a definition and names no quantity sends the reader to search for it, because the text before the step usually holds several definitions. Name the defined quantity, or link its definition, in prose as well as in a display. The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html) in Morrison-Lab/gha flags a step that cites a definition without naming it.
+
 > **NOTE:**
 >
-> **Example 10 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
+> **Example 10 (Naming the definition that a step applies)**  
+>
+> A page of calculus notes gave the value of an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) at $0$.
+>
+> > ❌ By definition, $\antiderivf{0} = 0$.
+> >
+> > ✅ The first case in the definition of the accumulation function $\antideriv$ gives $\antiderivf{0} = 0$.
+>
+> The notes define the integral as well as the accumulation function, so the reader of the ❌ sentence has to work out which definition gives the value. The ✅ sentence names the definition, and the case of it that applies.
+
+> **NOTE:**
+>
+> **Example 11 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
 >
 > > ❌ $$\begin{aligned}
 > > \frac{\partial}{\partial \tilde{\beta}} \tilde{e}
@@ -270,11 +288,11 @@ Replacing a named quantity with its definition is one of the most important step
 
 #### Link each reason inside the math
 
-When a step’s justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), link the justification itself, inside the math, as in `\href{url}{\text{linearity of expectation}}`. Do not also list the reasons in a sentence before or after the display: the reader then meets each reason once, at the step that uses it, and one list cannot drift out of step with the other.
+When a step’s justification in the display names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), link the justification itself, inside the math, as in `\href{url}{\text{linearity of expectation}}`. Do not also list the reasons in a sentence before or after the display: the reader then meets each reason once, at the step that uses it, and one list cannot drift out of step with the other.
 
 > **NOTE:**
 >
-> **Example 11 (Linking a step’s reason in the display)**  
+> **Example 12 (Linking a step’s reason in the display)**  
 >
 > Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 >
@@ -303,7 +321,7 @@ A bare `#` in the link target works in HTML output. In PDF output, a target insi
 
 #### Have a checker read every step
 
-In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
+In a notes repository, have a machine check every step of a displayed [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), as well as a reviewer. Write the derivation as an `aligned` chain of `&=` rows. End each row with `&&` and its justification in `\text{...}`, linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). Justify every row here, even one that would need no justification elsewhere, because the check works from the rule that each row names. List the display in a `<subfile>.derivations.yml` file beside its subfile. Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html) checks that each row follows from the row before it by the rules its justification names and plain algebra alone, and that every row is true under a simulated model. When the check reports a step that does not follow, fix the step or name the rule that the step needs. Never add a rule broader than the step’s citation to make the step pass. A reviewer still confirms that each justification matches the source it cites, because the check trusts the rule that a justification names.
 
 #### Using a fact the reader has not seen
 
@@ -336,7 +354,7 @@ State the color key in words at the start of the derivation, so the derivation i
 
 > **NOTE:**
 >
-> **Example 12 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
+> **Example 13 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
 >
 > $$\frac{\partial}{\partial \tilde{\beta}} \text{MSE}(\tilde{\beta})
 > = \textcolor{blue}{\left(\frac{\partial}{\partial \tilde{\beta}} \tilde{e}\right)}
@@ -352,7 +370,7 @@ A chain such as $a = b = c$ on one line asks the reader to find where each step 
 
 > **NOTE:**
 >
-> **Example 13 (Splitting a chain into rows)**  
+> **Example 14 (Splitting a chain into rows)**  
 >
 > Consider a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of $\noutvars$ outcomes, with a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients, and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$ of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank), so that the [least squares solution](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) for each outcome is [unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
 >
@@ -378,7 +396,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 
 > **NOTE:**
 >
-> **Example 14 (Setting a run of equations as a display)**  
+> **Example 15 (Setting a run of equations as a display)**  
 >
 > > ❌ The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$, $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$. So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 > >

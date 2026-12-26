@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -108,7 +108,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Abstract each sub-expression you are not manipulating](../chapters/notation.llms.md#abstract-unused-subexpressions) to a symbol, such as $\mu$ for $\E{X}$.
 
-- [Name each chunk of an expression that repeats or that is one idea](../chapters/notation.llms.md#making-expressions-concise), such as a prediction error, and write its macro wherever the chunk appears. Search the shared macros for the chunk first.
+- [Name each chunk of an expression that repeats or that is one idea](../chapters/notation.llms.md#making-expressions-concise), such as a [prediction error](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction-error), and write its macro wherever the chunk appears. Search the shared macros for the chunk first.
 
 - [Color the few terms that recur in a long expression](../chapters/notation.llms.md#color-coding-recurring-terms): at most three colors in one display, and the same color for a term across the passage. Use the macros `\colorterma`, `\colortermb`, and `\colortermc` in that order, never a raw color, and state the color key in words before the display.
 
@@ -120,7 +120,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Write a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) when you state its value.
 
-- [Do one operation per step](../chapters/derivations.llms.md#one-operation-per-step) in a derivation, and justify each step.
+- [Do one operation per step](../chapters/derivations.llms.md#one-operation-per-step) in a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation). A change of notation counts as an operation. Justify each step beside it, except for arithmetic on numbers and for a display of one or two steps whose introducing sentence gives the reason.
 
 - [Justify each step with the standard name of its rule](../chapters/derivations.llms.md#name-a-step-by-its-standard-rule): “distribute the sum over the terms”, not “split the sum”.
 
@@ -132,7 +132,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Start a derivation from the side that simplifies](../chapters/defining-terms.llms.md#start-from-the-side-that-simplifies), instead of bringing in a term from nowhere.
 
-- [Give applying a definition its own step](../chapters/derivations.llms.md#applying-a-definition-is-a-step); never skip it.
+- [Give applying a definition its own step](../chapters/derivations.llms.md#applying-a-definition-is-a-step), and never skip that step. Say which definition it applies.
 
 - [Show why you need a result before you derive it](../chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/derivations.llms.md#color-where-a-result-is-used).
 
@@ -258,11 +258,11 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - Match the support to the kind of claim:
   - An [empirical claim](../chapters/supporting-claims.llms.md#empirical-claims) needs the data, the methods that produced them, or a study that collected them.
   - A [theoretical claim](../chapters/supporting-claims.llms.md#theoretical-claims) needs a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), an argument with stated [premise](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#def-premise)s, or a paper that developed or validated the theory.
-  - A [methodological claim](../chapters/supporting-claims.llms.md#methodological-claims) needs a methods paper or textbook, evidence of how the method performs, or a published consensus statement.
+  - A [methodological claim](../chapters/supporting-claims.llms.md#methodological-claims) needs a methods paper or textbook, evidence of how the method performs, or a published [consensus statement](../chapters/supporting-claims.llms.md#methodological-claims).
 - [State common knowledge in your field](../chapters/supporting-claims.llms.md#common-knowledge) without a citation, and cite a source when you are in doubt.
 - [Claim only what the argument needs](../chapters/supporting-claims.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](../chapters/supporting-claims.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
-- [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State what you chose, what the alternatives were, and why you chose this one.
+- [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State in detail what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Replace a claim that a step is obvious](../chapters/supporting-claims.llms.md#replace-appeals-to-obviousness) with a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), a citation that names the part of the source, or a cross-reference.
 - [Check a step that you want to call trivial](../chapters/supporting-claims.llms.md#trivial-and-trivially), and write it out if it takes only a line.
@@ -346,13 +346,14 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - [State a rule in its general form](../chapters/paper-organization.llms.md#rule-before-case), then its scope, and then the case that prompted it. A lesson starts from a problem instead.
-- Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it.
+- Keep the narrative intact when you insert or remove content (see the [Keep the narrative intact when you insert or remove content](../chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) section): reread the text around the edit, and review the unchanged text around a diff, and open an example whose definition or result moved away with a linked statement of it. Reread the sentence after a reworded passage too, because an opening such as “For example” can stop following from it.
 - Make each paragraph follow from the one before (see the [Make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) section): open each paragraph from an idea that the reader already has, and move from there to the new idea. Each paragraph answers a question that the text before it raised. Each exercise or example comes after every table, figure, term, and dataset that it needs. An exercise that leads into a definition or theorem, as the [rule to ask before defining](../chapters/exercises.llms.md#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. Write “the question” or “the examples” only after the text states the question or the examples. Across pages, put content on the earliest page, in reading order, that needs it. Before moving content, count the earlier links and plain mentions that the move would turn into forward references. State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description. Read the page top to bottom as a student meeting it for the first time.
 - [Give each paragraph one topic, and state it in the first sentence](../chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence). Start that sentence from an idea that the reader already has. To check a draft, read only the first sentence of each paragraph.
 - [Compare the document’s statements with each other](../chapters/paper-organization.llms.md#check-for-contradictions): numbers with each other, general statements with the numbers that they cover, confident statements with the stated limitations, and each new passage with the old text on the same subject.
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Put each sensitivity analysis right after the main analysis that it checks](../chapters/manuscript-submission.llms.md#put-the-results-in-order). When you analyzed several outcomes separately, put each outcome’s sensitivity analyses before the results for the next outcome. Give the main finding of each sensitivity analysis, and say whether that finding changes the paper’s answer. Put the full output of each sensitivity analysis in the supplement.
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 - [Assemble the manuscript in the usual order](../chapters/manuscript-submission.llms.md#document-order): title page, abstract, main text, back matter, references, tables, figures, and supplement.
 - [Say in the title what was studied](../chapters/manuscript-submission.llms.md#title-page): the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population), the exposure, the outcome, and the design where it fits. Leave out abbreviations, questions, and puns. List as authors only the people who meet all four [ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) for authorship.
@@ -418,7 +419,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
 - [Call the distribution Gaussian](../chapters/word-choice.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
-- [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by Bayesian inference”, since only the method is Bayesian.
+- [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
 - [Name each quantity for the kind of quantity it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
 - [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
@@ -501,7 +502,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
 - [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark.
-- [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark.
+- [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark, including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives).
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).

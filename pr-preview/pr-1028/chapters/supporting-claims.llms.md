@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -264,7 +264,7 @@ An analysis choice is arbitrary when the data do not force it and another defens
 - subsets, exclusions, and transformations;
 - grids of tuning-parameter values.
 
-Each one is a claim that this value suits the analysis, so it needs support like any other claim. Every time you make an arbitrary analysis choice, explain the decision in the prose next to it (Ezra, 2026-11-03). The explanation states:
+Each one is a claim that this value suits the analysis, so it needs support like any other claim. Every time you make an arbitrary analysis choice, explain the decision in detail in the prose next to it (Ezra, 2026-11-03). The explanation states:
 
 - what you chose;
 - what the alternatives were;

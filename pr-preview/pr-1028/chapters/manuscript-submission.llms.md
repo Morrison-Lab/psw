@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -140,7 +140,8 @@ Give enough detail that another analyst could reproduce the analysis:
 ### 4.3.1 Put the results in order
 
 - Open with the analytic sample and its characteristics (Table 1).
-- Report the primary outcome, then secondary outcomes, then sensitivity analyses, in the same order that the Methods introduced them.
+- Report the primary outcome, then the secondary outcomes, in the same order that the Methods introduced them.
+- Put each sensitivity analysis right after the main analysis whose assumptions or methods it varies. Give the main finding of the sensitivity analysis, and say whether that finding changes the paper’s answer. When you analyzed several outcomes separately, [finish each outcome](../chapters/paper-organization.llms.md#how-to-organize-by-outcome), sensitivity analyses included, before you start the next one. Put the full output of each sensitivity analysis in the [supplement](#supplement).
 - Report the numbers and save interpretation for the Discussion.
 - Give the key estimates in the text and point to the table for the rest. Do not restate every cell.
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
@@ -501,7 +502,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 - Put these in the supplement:
   - extended methods;
   - full model output;
-  - sensitivity analyses;
+  - the full output of the sensitivity analyses that the [Results](#put-the-results-in-order) summarize;
   - additional tables;
   - code and software versions;
   - data-processing details; and

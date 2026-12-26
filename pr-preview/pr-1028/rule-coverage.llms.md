@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Each rule is in one of three groups:
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 11 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
-| [Writing derivations](chapters/derivations.llms.md) | 5 | 4 | 4 |
+| [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 2 | 3 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
@@ -40,7 +40,7 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 4 | 3 | 1 |
-| [Paper organization](chapters/paper-organization.llms.md) | 10 | 9 | 9 |
+| [Paper organization](chapters/paper-organization.llms.md) | 11 | 9 | 8 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 2 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 10 | 6 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **133** | **186** | **109** |
+| **All chapters** | **135** | **186** | **107** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -284,7 +284,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a set by one of the two kinds of description, and state the other as a result](chapters/defining-terms.llms.md#implicit-or-generative-definition) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define an activity separately from doing it well](chapters/defining-terms.llms.md#define-an-activity-separately-from-doing-it-well) |
 | [Writing derivations](chapters/derivations.llms.md) | [Separating the framing from the conclusions](chapters/derivations.llms.md#separating-the-framing-from-the-conclusions) |
-| [Writing derivations](chapters/derivations.llms.md) | [Applying a definition is a step](chapters/derivations.llms.md#applying-a-definition-is-a-step) |
 | [Writing derivations](chapters/derivations.llms.md) | [Using a fact the reader has not seen](chapters/derivations.llms.md#using-a-fact-the-reader-has-not-seen) |
 | [Writing derivations](chapters/derivations.llms.md) | [Show why you need a result before you derive it](chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it) |
 | [Writing exercises](chapters/exercises.llms.md) | [Give each question’s answer its own paragraph](chapters/exercises.llms.md#give-each-questions-answer-its-own-paragraph) |
@@ -326,7 +325,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
 | [Paper organization](chapters/paper-organization.llms.md) | [State a rule before the case that prompted it](chapters/paper-organization.llms.md#rule-before-case) |
-| [Paper organization](chapters/paper-organization.llms.md) | [Keep the narrative intact when you insert or remove content](chapters/paper-organization.llms.md#keep-the-narrative-intact-when-you-insert-or-remove-content) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Begin a paragraph with its topic sentence](chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/slides-posters-figures.llms.md#plot-against-the-input) |

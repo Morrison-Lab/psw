@@ -319,7 +319,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 22:02:56 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 13:17:09 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -460,6 +460,7 @@
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: the examples are paired text rules about how to split a unit, which no figure shows -->
 <p>Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.</p>
 <p>This is the compositional approach of <a href="https://en.wikipedia.org/wiki/Modular_programming">modular programming</a>: a program is built from small, single-purpose modules that call one another, and a maintainer changes one module without reading the rest. The notes work the same way. A theorem links to the definitions it uses, a proof links to the lemmas it uses, and an expression is written with the named pieces it is built from.</p>
 <ul>
@@ -467,6 +468,7 @@
 <li>A div holds one <a href="../chapters/defining-terms.html#def-term">term</a> or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a>).</li>
 <li>A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.</li>
 <li>Never put a result in a <code>#rem-</code> div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, or <code>#prp-</code> div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an <code>#exm-</code> div.</li>
+<li>Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see <a href="#/exm-argued-remark" class="quarto-xref">Example&nbsp;7</a>). The check <code>check-results-in-remarks</code> looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.</li>
 <li>A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).</li>
 <li>A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.</li>
 <li>Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as <span class="math inline">\(\E{Z^2} = \var{Z} + \sqf{\E{Z}}\)</span> for any random variable <span class="math inline">\(Z\)</span>, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic (<a href="https://morrison-lab.github.io/mds/">mds</a>, <a href="https://morrison-lab.github.io/pds/">pds</a> or <a href="https://morrison-lab.github.io/sds/">sds</a>), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.</li>
@@ -489,6 +491,16 @@
 <p>✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.</p>
 </blockquote>
 <p>The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.</p>
+</div>
+<div id="exm-argued-remark" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Moving an argued claim out of a remark)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about which div holds a claim, so there is no data to plot -->
+<p><a href="https://morrison-lab.github.io/pds/">The probability notes</a> had a remark titled “Mean zero holds by definition”. It claimed that requiring the noise to have mean zero does not change which distributions the data can have, <!-- check-term-links: allow: the quoted remark's subject, not a use of the terms --> and argued for the claim in several sentences. It displayed no equation, so the check said nothing, and four rounds of review passed it too.</p>
+<blockquote>
+<p>❌ One remark makes the claim and argues for it.</p>
+<p>✅ A proposition writes the error of any prediction function as its gap from the conditional mean plus the noise, and a proof follows it. <!-- check-term-links: allow: the quoted result's subject, not a use of the terms --> An example then works one case with numbers.</p>
+</blockquote>
+<p>A reader can check the ✅ version, and another page can cite it. A <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> also has to state its conditions: the review of the new proposition found that “mean zero” had to say “given every value of the input”. The probability notes now hold <a href="https://morrison-lab.github.io/pds/loss-risk.html#prp-prediction-error-gap" class="cross-site-xref">that proposition</a>.</p>
 </div>
 <h3 data-number="2.2" id="give-each-defined-term-its-own-div"><span class="header-section-number">2.2</span> Give each defined term its own div</h3>
 </section>
@@ -526,7 +538,7 @@
 <p>Complete each sentence, step, <a href="../chapters/defining-terms.html#def-term">term</a>, result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:</p>
 <ul>
 <li><strong>Sentence.</strong> Write each sentence <a href="../chapters/mathematical-writing.html#write-each-sentence-in-words-or-in-math-not-both">in words or in math, not both</a>, so a hybrid becomes one complete sentence of each kind.</li>
-<li><strong>Step.</strong> Give each operation <a href="notation/one-operation-per-step.qmd">its own line and justification</a>, and do not “cancel” several operations as one step.</li>
+<li><strong>Step.</strong> Give each operation <a href="../chapters/derivations.html#one-operation-per-step">its own line and justification</a>, and do not “cancel” several operations as one step.</li>
 <li><strong>Term.</strong> <!-- check-term-links: allow --> <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a>, and keep equalities and equivalences out of the definition by stating them as results.</li>
 <li><strong>Result.</strong> <a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Restate a result</a> first derived in a solution as a theorem after the exercise, so the result stands alone.</li>
 <li><strong>Exercise.</strong> <a href="../chapters/exercises.html#pair-each-exercise-with-its-solution">Split an exercise with several parts</a>, so each exercise asks for one thing.</li>

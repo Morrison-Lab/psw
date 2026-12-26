@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 22:02:56 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 13:17:09 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -934,11 +934,22 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <li>After removing a passage, read what stays behind. Rewrite or delete a transition that introduced the removed passage, such as “Next, we prove that the <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a> misses the origin”, since it now introduces something else. Link each <a href="../chapters/defining-terms.html#def-term">term</a> or <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that the remaining text uses and the removed passage defined to the place where it now lives.</li>
 <li>After moving a definition or result away from its example, open the example with a sentence that states in words what the example applies, linked to its new home. Without that sentence the example illustrates nothing in the text before it. Do not copy the definition or result back to give the example something to follow: link it, as the rule to <a href="../chapters/naming-terms.html#link-an-earlier-sites-definition">link an earlier site’s definition</a> asks.</li>
 <li>After inserting a passage, read both of its edges. The sentence before the insertion should lead into it, and the sentence after the insertion should follow from the inserted text, not only from the text the insertion pushed away. Do not insert a passage between a statement and its example, or between a claim and the sentence that supports it.</li>
+<li>After rewording a passage, read the sentence after it too. An opening such as “For example”, “Therefore”, or “This” refers back to the passage, so it can stop making sense although no one edited it.</li>
 <li>After either kind of edit, check the references that name a position, as the <a href="#/avoid-forward-references">Avoid forward references</a> section describes.</li>
 </ul>
-<p>A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page.</p>
+<p>A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page. The <a href="https://morrison-lab.github.io/gha/reference/check-stranded-transitions.html"><code>check-stranded-transitions</code> check</a> in Morrison-Lab/gha flags an unchanged line that opens with such a transition right after a changed passage. The check cannot tell whether that line still follows, so a person or a reviewer reads the two together.</p>
+<div id="exm-stranded-for-example" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Rereading the sentence after an edit)</strong></span> &nbsp;</p>
+<!-- no-figure: the example shows how to reread an edit; the accumulation function is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
+<p>A page of calculus notes derived a formula for an <a href="https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function" class="cross-site-xref">accumulation function</a> <span class="math inline">\(\antideriv\)</span> and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at <span class="math inline">\(0\)</span>.</p>
+<blockquote>
+<p>❌ For <span class="math inline">\(\realvar \in (0, 3]\)</span>, the accumulation function is <span class="math inline">\(\antiderivf{\realvar} = 2 \realvar\)</span>. The first case in its definition gives <span class="math inline">\(\antiderivf{0} = 0\)</span>. For example, <span class="math inline">\(\antiderivf{1.5} = 3\)</span>.</p>
+<p>✅ For <span class="math inline">\(\realvar \in (0, 3]\)</span>, the accumulation function is <span class="math inline">\(\antiderivf{\realvar} = 2 \realvar\)</span>. The first case in its definition gives <span class="math inline">\(\antiderivf{0} = 0\)</span>. The formula gives the value at <span class="math inline">\(\realvar = 1.5\)</span>: <span class="math inline">\(\antiderivf{1.5} = 3\)</span>.</p>
+</blockquote>
+<p>In the ❌ version, “For example” announces an instance of the sentence before it, and the value at <span class="math inline">\(1.5\)</span> is not an instance of the value at <span class="math inline">\(0\)</span>. In the ✅ version, the last sentence names the formula it applies.</p>
+</div>
 <div id="exm-anchor-example-after-move" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to word an edit; the hyperplane is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 <p>A page of machine learning notes finds a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a> of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that a hyperplane with a nonzero <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a> misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.</p>
 <blockquote>
@@ -964,7 +975,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <p>The same order holds across the pages of a site and the chapters of a book. Put content on the earliest page, in reading order, that needs it, not on a later page whose topic it fits better. For a term, the <a href="../chapters/referring-to-terms.html#define-in-the-earliest-document">guidance on linking terms</a> already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page that it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.</p>
 <p>To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">section on keeping the narrative intact</a> describes.</p>
 <div id="exm-flow-dataset-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of paragraphs; a plot of the cohort's data would not show the writing rule -->
 <blockquote>
 <p>❌ A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule">classification rule</a> splits the set of all <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector">feature vectors</a> into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.</p>
@@ -977,7 +988,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <p>In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question that such a rule answers about one man, says what data would show how well the rule answers it, and only then brings in the study that has that data.</p>
 </div>
 <div id="exm-flow-exercise-after-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of an exercise and a table; the table itself is described in the quoted text -->
 <p>A page of machine learning notes asks students to translate a sentence into the words that statisticians use.</p>
 <blockquote>
@@ -989,7 +1000,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <p>In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.</p>
 </div>
 <div id="exm-flow-state-the-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
 <blockquote>
 <p>❌ Figure 6 asks an inference question about four inputs of the <code>Auto</code> data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.</p>
@@ -1010,7 +1021,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <p>Give each paragraph one topic, and begin it with a <em>topic sentence</em> that states the topic or the paragraph’s main claim <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rules 8, 9)</span>. Every later sentence supports, explains, or limits that first one. The rule to <a href="#/make-each-paragraph-follow-from-the-one-before">open from what the reader has</a> applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 <div id="exm-topic-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about the order of sentences, and a plot of the weights would not show it -->
 <p>These paragraphs describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>.</p>
 <blockquote>
@@ -1042,7 +1053,7 @@ Table&nbsp;4: Estimated populations of the five Pacific states of the US, 1975, 
 <p>If two statements differ on purpose, say so where the reader meets the second one, and give the reason.</p>
 <p>Two other rules ask for a similar reading. <a href="../chapters/supporting-claims.html#check-summaries">Checking a summary</a> compares the summary with the text that it summarizes, and <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">keeping the narrative intact</a> asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.</p>
 <div id="exm-check-for-contradictions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Matching a general statement to the reported means)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Matching a general statement to the reported means)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 <p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html"><code>ToothGrowth</code> data</a> give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:</p>

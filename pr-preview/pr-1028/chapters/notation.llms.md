@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -664,7 +664,7 @@ Delimiters:
 
 - Parentheses group [term](../chapters/defining-terms.llms.md#def-term)s and hold the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function): $\pf{x}$, $\Var{X}$, $\Prf{A}$, and $(a, b)$ for an open interval.
 - Square brackets hold the argument of an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation), $\E{X}$, and the closed end of an interval, $[a, b]$.
-- Curly braces hold the members of a set, $\set{x : x > 0}$, and an event inside an indicator.
+- Curly braces hold the members of a set, $\set{0, 1, 2}$, and an event inside an indicator.
 - Write no more than two levels of one kind of delimiter. Past that, name the sub-expression with a macro.
 
 The international standard for mathematical notation, ISO 80000-2:2019 ([International Organization for Standardization 2019](#ref-iso80000_2_2019)), agrees on these delimiters. It writes the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) in parentheses (clause 4), the members of a set in curly braces (Table 2), and an interval with a square bracket at a closed end and a parenthesis at an open end (Table 3). Its clauses on variables, functions, sets, and intervals say nothing about square brackets for an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) or about subscripts and superscripts, so the rules for those rest on the lab’s convention.

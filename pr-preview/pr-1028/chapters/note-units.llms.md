@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:02:56 (PST)
+Last modified: 2026-12-26 13:17:09 (PST)
 
 > **NOTE:**
 >
@@ -153,6 +153,7 @@ This is the compositional approach of [modular programming](https://en.wikipedia
 - A div holds one [term](../chapters/defining-terms.llms.md#def-term) or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
 - A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.
 - Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
+- Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 7](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
 - A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
 - A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
 - Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.
@@ -179,6 +180,18 @@ When a unit still looks long, ask what could be named and moved out.
 > > ✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.
 >
 > The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.
+
+> **NOTE:**
+>
+> **Example 7 (Moving an argued claim out of a remark)**  
+>
+> [The probability notes](https://morrison-lab.github.io/pds/) had a remark titled “Mean zero holds by definition”. It claimed that requiring the noise to have mean zero does not change which distributions the data can have, and argued for the claim in several sentences. It displayed no equation, so the check said nothing, and four rounds of review passed it too.
+>
+> > ❌ One remark makes the claim and argues for it.
+> >
+> > ✅ A proposition writes the error of any prediction function as its gap from the conditional mean plus the noise, and a proof follows it. An example then works one case with numbers.
+>
+> A reader can check the ✅ version, and another page can cite it. A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) also has to state its conditions: the review of the new proposition found that “mean zero” had to say “given every value of the input”. The probability notes now hold [that proposition](https://morrison-lab.github.io/pds/loss-risk.html#prp-prediction-error-gap).
 
 ## 2.2 Give each defined term its own div
 
@@ -212,7 +225,7 @@ When several courses or repositories have already written the same definition, t
 Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
 
 - **Sentence.** Write each sentence [in words or in math, not both](../chapters/mathematical-writing.llms.md#write-each-sentence-in-words-or-in-math-not-both), so a hybrid becomes one complete sentence of each kind.
-- **Step.** Give each operation [its own line and justification](notation/one-operation-per-step.qmd), and do not “cancel” several operations as one step.
+- **Step.** Give each operation [its own line and justification](../chapters/derivations.llms.md#one-operation-per-step), and do not “cancel” several operations as one step.
 - **Term.** [Give each defined term its own div](#give-each-defined-term-its-own-div), and keep equalities and equivalences out of the definition by stating them as results.
 - **Result.** [Restate a result](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) first derived in a solution as a theorem after the exercise, so the result stands alone.
 - **Exercise.** [Split an exercise with several parts](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), so each exercise asks for one thing.
