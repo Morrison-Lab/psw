@@ -699,8 +699,7 @@ Follow these principles when introducing new terms:
 
 # Support definitions and results with examples <!-- not-a-rule: the heading only groups the sections under it -->
 
-Examples show the reader what a [statement](@mcs:def-proposition) covers,
-and counterexamples show where it stops.
+Examples show the reader what a definition or a [result](@mcs:def-result) covers.
 
 {{< slidebreak >}}
 
@@ -904,7 +903,7 @@ when readers can see concrete instances.
 
 # Define quantities and activities exactly <!-- not-a-rule: the heading only groups the sections under it -->
 
-A quantity needs an [expression](@mcs:def-expression),
+A quantity with a mathematical form needs its [expression](@mcs:def-expression) and a prose reading of it,
 and an activity needs a definition that leaves out how well it is done.
 
 {{< slidebreak >}}
