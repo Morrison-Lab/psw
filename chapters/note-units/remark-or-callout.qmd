@@ -5,9 +5,12 @@ whether a block belongs to the mathematical development
 or speaks to the reader about something else.
 
 - A remark (`#rem-`) holds commentary on the definition, result, or example just before it,
-  such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it.
-  A synonym stays in the div of the [term](defining-terms.qmd#def-term) it names,
-  as the [Name the synonyms](naming-terms.qmd#name-the-synonyms) section says.
+  such as the history of a name, a limit on the scope of a [statement](@mcs:def-proposition), or the motivation for it.
+  Two kinds of text stay in the definition div instead:
+  - a synonym of the [term](defining-terms.qmd#def-term) that the div defines,
+    as the [Name the synonyms](naming-terms.qmd#name-the-synonyms) section says
+  - another way to write the symbol that the div defines,
+    as the [State the notation and its alternatives](#state-the-notation-and-its-alternatives) section says
 - A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
   - `.callout-warning` holds a common mistake the reader might make.
   - `.callout-tip` holds study or software advice, such as an R idiom.
@@ -29,7 +32,8 @@ because it speaks to the reader.
 > a remark says: "R's `plogis()` computes this function."
 >
 > ✅ That sentence goes in a `.callout-tip` after the definition.
-> A remark after the definition says that some texts denote the function by the Greek letter sigma.
+> A remark after the definition gives the motivation:
+> "We define this function so that we can model a [probability](@pds:def-probability) with it."
 
 The ✅ version keeps the remark about the definition itself
 and puts the advice on using R where a reader looks for advice.
