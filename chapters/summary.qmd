@@ -175,9 +175,9 @@ Follow its link for the reasons and the exceptions.
 - [Write logical symbols as words in prose](mathematical-writing.qmd#write-logical-symbols-as-words),
   and [as symbols in a displayed equation](mathematical-writing.qmd#use-quantifier-symbols-in-displays):
   "for every" in a sentence, and $\all$ in a display.
-- [State in the display where the equation holds](mathematical-writing.qmd#state-in-the-display-where-the-equation-holds)
-  when it holds for only some values of a variable,
-  as in $G'(x) = g(x), \ \all x \in [a, b]$.
+- [Give the values for which an equation holds](mathematical-writing.qmd#state-in-the-display-where-the-equation-holds)
+  inside the display, when it holds for only some values of a variable,
+  as in $\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]$.
 - [Put each quantifier before the statement it governs](mathematical-writing.qmd#put-quantifiers-first)
   when the statement has two quantifiers or a trailing one could attach to more than one clause.
 - [Punctuate a displayed formula as part of its sentence](mathematical-writing.qmd#punctuate-displayed-formulas):

@@ -71,26 +71,27 @@ Keep the symbols in a work on logic.
 
 []{#use-quantifier-symbols-in-displays}
 In a displayed equation, prefer the symbols:
-write $\all$ for "for every" and $\exists$ for "there exists"
+$\all$ instead of "for every", and $\exists$ instead of "there exists"
 (Ezra, 2026-12-25).
-A display is already read as a formula,
-so a phrase such as "for every" inside it makes the reader switch between the two languages.
+A display is already written in symbols,
+so a phrase such as "for every" inside it makes the reader switch between two languages.
 
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-quantifier-symbols-in-displays}
 
 # Writing a quantifier in a sentence, then in a display
 
-> ❌ $\all \vx$, the norm of $\vx$ is nonnegative:
+> ❌ $\all \vx$, the [norm](@lads:def-norm) of $\vx$ is nonnegative:
 >
 > $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^{\dimx}.$$ {#eq-quantifier-words-in-display}
 >
-> ✅ For every vector $\vx$, the norm of $\vx$ is nonnegative:
+> ✅ For every [vector](@lads:def-vector) $\vx$, the norm of $\vx$ is nonnegative:
 >
 > $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^{\dimx}.$$ {#eq-quantifier-symbol-in-display}
 
 The ❌ version has each form in the wrong place:
 the symbol is in the sentence, and the words are in the display.
-The ✅ version reads as a sentence, and then as a formula.
+In the ✅ version the sentence is all words, and the display is all symbols.
 
 <!-- no-figure: the choice between a word and a symbol has nothing to plot -->
 
@@ -420,7 +421,8 @@ The ✅ version gives it a line of its own.
 
 :::
 
-[]{#punctuate-displayed-formulas}
+## Punctuate a displayed formula as part of its sentence {#punctuate-displayed-formulas}
+
 A displayed formula is part of the sentence around it,
 so it ends with the punctuation that the sentence needs at that point:
 a comma when the sentence goes on after the display,
