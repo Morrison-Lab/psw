@@ -139,8 +139,9 @@ Follow its link for the reasons and the exceptions.
   and do not also list the reasons in prose.
 - [Start a derivation from the side that simplifies](defining-terms.qmd#start-from-the-side-that-simplifies),
   instead of bringing in a term from nowhere.
-- [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step);
-  never skip it.
+- [Give applying a definition its own step](derivations.qmd#applying-a-definition-is-a-step),
+  and never skip that step.
+  Say which definition it applies.
 - [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it),
   and [color each result where it is used](derivations.qmd#color-where-a-result-is-used).
 - [Put one equals sign on each line](derivations.qmd#one-equals-sign-per-line):
@@ -385,6 +386,8 @@ Follow its link for the reasons and the exceptions.
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,
   and open an example whose definition or result moved away with a linked statement of it.
+  Reread the sentence after a reworded passage too,
+  because an opening such as "For example" can stop following from it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
   open each paragraph from an idea that the reader already has, and move from there to the new idea.

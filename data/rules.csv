@@ -100,7 +100,7 @@ separating-the-framing-from-the-conclusions,Separating the framing from the conc
 writing-a-quantitys-symbol-on-the-left,Writing a quantity's symbol on the left,derivations.qmd,writing-a-quantitys-symbol-on-the-left,2026-11-05,psw#489,,,check-gradient-lhs,
 one-operation-per-step,One operation per step,derivations.qmd,one-operation-per-step,2026-10-04,psw#88,,shared/writing/math-derivation-steps.md,check-derivations,
 name-a-step-by-its-standard-rule,Name a step by its standard rule,derivations.qmd,name-a-step-by-its-standard-rule,2026-10-23,psw#336,,,,"""split the sum"", ""pull out the constant"", and similar informal reasons"
-applying-a-definition-is-a-step,Applying a definition is a step,derivations.qmd,applying-a-definition-is-a-step,2026-10-09,psw#142,,shared/writing/math-derivation-steps.md,,no
+applying-a-definition-is-a-step,Applying a definition is a step,derivations.qmd,applying-a-definition-is-a-step,2026-10-09,psw#142,,shared/writing/math-derivation-steps.md,check-step-reasons,
 link-each-reason-inside-the-math,Link each reason inside the math,derivations.qmd,link-each-reason-inside-the-math,2026-12-22,psw#886,,,,A reason in a derivation that names a theorem or a definition and has no link
 have-a-checker-read-every-step,Have a checker read every step,derivations.qmd,have-a-checker-read-every-step,2026-12-02,psw#739,,,check-derivations,
 using-a-fact-the-reader-has-not-seen,Using a fact the reader has not seen,derivations.qmd,using-a-fact-the-reader-has-not-seen,2026-10-04,psw#88,,,,no
@@ -275,7 +275,7 @@ navigation-groups,Link a one-page module directly in the navigation,paper-organi
 avoid-forward-references,Avoid forward references,paper-organization.qmd,avoid-forward-references,2026-10-16,psw#202,Manner,shared/writing/forward-references.md,check-forward-crossrefs,
 lead-with-what-is-true,Lead with what is true,paper-organization.qmd,lead-with-what-is-true,2026-11-13,psw#631,,shared/writing/no-rug-pulls.md,,"""however"" or ""actually"" soon after a claim, for a reader to judge"
 rule-before-case,State a rule before the case that prompted it,paper-organization.qmd,rule-before-case,2026-12-25,psw#955,,,,no
-keep-the-narrative-intact-when-you-insert-or-remove-content,Keep the narrative intact when you insert or remove content,paper-organization.qmd,keep-the-narrative-intact-when-you-insert-or-remove-content,2026-12-10,psw#806,,shared/workflow/notes-pre-review-pass.md shared/writing/reorganize-prose.md,,no
+keep-the-narrative-intact-when-you-insert-or-remove-content,Keep the narrative intact when you insert or remove content,paper-organization.qmd,keep-the-narrative-intact-when-you-insert-or-remove-content,2026-12-10,psw#806,,shared/workflow/notes-pre-review-pass.md shared/writing/reorganize-prose.md,check-stranded-transitions,
 make-each-paragraph-follow-from-the-one-before,Make each paragraph follow from the one before,paper-organization.qmd,make-each-paragraph-follow-from-the-one-before,2026-12-17,psw#820,,shared/writing/reorganize-prose.md,check-forward-crossrefs,
 begin-a-paragraph-with-its-topic-sentence,Begin a paragraph with its topic sentence,paper-organization.qmd,begin-a-paragraph-with-its-topic-sentence,2026-12-25,psw#946,,,,no
 check-for-contradictions,Check that the document does not contradict itself,paper-organization.qmd,check-for-contradictions,2026-12-25,psw#982,,,,Two different values for one named number
