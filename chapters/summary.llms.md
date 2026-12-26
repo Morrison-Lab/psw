@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 08:38:01 (PST)
+Last modified: 2026-12-26 08:48:06 (PST)
 
 > **NOTE:**
 >
@@ -98,7 +98,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Write a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) when you state its value.
 
-- [Do one operation per step](../chapters/derivations.llms.md#one-operation-per-step) in a derivation, and justify each step.
+- [Do one operation per step](../chapters/derivations.llms.md#one-operation-per-step) in a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation). A change of notation counts as an operation. Justify each step beside it, except for arithmetic on numbers and for a display of one or two steps whose introducing sentence gives the reason.
 
 - In a derivation, link each reason that names a definition or a result inside the math, as in the [Link each reason inside the math](../chapters/derivations.llms.md#link-each-reason-inside-the-math) section, and do not also list the reasons in prose.
 
