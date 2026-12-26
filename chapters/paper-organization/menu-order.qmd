@@ -42,12 +42,12 @@ The [`check-nav-sync` check](https://morrison-lab.github.io/gha/reference/check-
 <!-- no-figure: the example is a pair of menus, shown as quoted text -->
 The navbar of the [mathematics prerequisites site](https://morrison-lab.github.io/mds/)
 once listed the page "Proof Writing" second.
-The worked example on that page was a proof about a [matrix](@lads:def-matrix),
-and the proof used a definition and results from the page "Linear Algebra".
+The worked example on that page was a [proof](@mcs:def-proof) about a [matrix](@lads:def-matrix),
+and the proof used a definition and [results](@mcs:def-result) from the page "Linear Algebra".
 
-> ❌ Notation, Proof Writing, Algebra, Calculus, Linear Algebra, Vector Calculus
+> ❌ Notation, Proof Writing, Algebra, Calculus, Linear Algebra, Vector Calculus <!-- check-term-links: allow: page titles quoted from a menu, not uses of the terms -->
 >
-> ✅ Notation, Algebra, Calculus, Linear Algebra, Vector Calculus, Proof Writing
+> ✅ Notation, Algebra, Calculus, Linear Algebra, Vector Calculus, Proof Writing <!-- check-term-links: allow: page titles quoted from a menu, not uses of the terms -->
 
 In the ❌ menu,
 the reader reaches the proof three pages before the content that it uses.

@@ -592,8 +592,9 @@ Follow its link for the reasons and the exceptions.
 - [Link a one-page module directly in the navigation](paper-organization.qmd#navigation-groups):
   a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [List the pages of a website's menu in the order in which they build on each other](paper-organization.qmd#menu-order):
-  put each page after the pages whose content it uses,
-  not in alphabetical order or in the order in which you wrote the pages.
+  put each page after the pages whose content it uses.
+  Do not use alphabetical order
+  or the order in which you wrote the pages.
   Choose either order for two pages that do not use each other's content.
   A page that only leads readers to the other pages can come first.
   When you move a page in the menu,
