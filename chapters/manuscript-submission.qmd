@@ -30,8 +30,9 @@ which most clinical and health-services journals use.
 
 # Set up the manuscript <!-- not-a-rule: the heading only groups the sections under it -->
 
-Settle the order of the parts and the reporting guideline first,
-then write the title page and the abstract.
+Settle the order of the parts,
+choose the [guideline for your study design](#reporting-guidelines),
+and then write the title page and the abstract.
 
 {{< slidebreak >}}
 
@@ -565,7 +566,7 @@ Read the whole manuscript once for its words, from its abbreviations to its verb
 
 # Finish the submission <!-- not-a-rule: the heading only groups the sections under it -->
 
-Add the [required statements](#required-statements),
+Add the [statements that most journals ask for](#required-statements),
 set the layout,
 and check every part.
 
