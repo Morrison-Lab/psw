@@ -43,6 +43,7 @@ and which definition or theorem follows the pair.
 
 These rules cover when to pose an exercise instead of giving an example or a step,
 which exercises follow each example,
+where repeated versions of one question go,
 and how later problem sets return to earlier units.
 
 ## Keep each question an exercise, and give examples to definitions and results <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results}
@@ -60,6 +61,10 @@ and how later problem sets return to earlier units.
 ## Fade worked examples into exercises
 
 {{< include exercises/fading.qmd >}}
+
+## Limit the repeats of one example or exercise
+
+{{< include exercises/repeated-versions.qmd >}}
 
 ## Revisit earlier units in later exercises
 

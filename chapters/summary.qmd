@@ -1121,6 +1121,16 @@ Follow its link for the reasons and the exceptions.
   and then return to the whole analysis.
   To check understanding, ask for the method on a question from another subject.
 - [Fade worked examples into exercises](exercises.qmd#fade-worked-examples-into-exercises) within a unit.
+- [Limit the versions that repeat one example or exercise](exercises.qmd#limit-the-repeats-of-one-example-or-exercise).
+  Such versions teach the same idea in the same way, with other numbers or data.
+  Keep at most two such versions in the notes:
+  a worked example and an exercise, or two exercises when the first illustrates no definition or [result](@mcs:def-result).
+  A faded series may keep a third.
+  The next version may be a lab exercise, if the course has a lab on the topic.
+  Move all other versions, with their solutions, to a bank of questions for homework and exams.
+  Leave no copy of a moved version in the notes.
+  Never reuse an example or exercise from the notes in a lab,
+  and change the numbers or data before you grade a version whose solution the notes once showed.
 - [Leave a step to the reader only as an exercise](exercises.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Revisit earlier units in later exercises](exercises.qmd#revisit-earlier-units-in-later-exercises).
 
