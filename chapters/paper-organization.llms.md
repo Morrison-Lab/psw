@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 08:48:06 (PST)
+Last modified: 2026-12-26 10:09:54 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -539,13 +539,26 @@ An edit that inserts or removes a passage also changes the text around it (Ezra,
 - After removing a passage, read what stays behind. Rewrite or delete a transition that introduced the removed passage, such as “Next, we prove that the [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) misses the origin”, since it now introduces something else. Link each [term](../chapters/defining-terms.llms.md#def-term) or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that the remaining text uses and the removed passage defined to the place where it now lives.
 - After moving a definition or result away from its example, open the example with a sentence that states in words what the example applies, linked to its new home. Without that sentence the example illustrates nothing in the text before it. Do not copy the definition or result back to give the example something to follow: link it, as the rule to [link an earlier site’s definition](../chapters/naming-terms.llms.md#link-an-earlier-sites-definition) asks.
 - After inserting a passage, read both of its edges. The sentence before the insertion should lead into it, and the sentence after the insertion should follow from the inserted text, not only from the text the insertion pushed away. Do not insert a passage between a statement and its example, or between a claim and the sentence that supports it.
+- After rewording a passage, read the sentence after it too. An opening such as “For example”, “Therefore”, or “This” refers back to the passage, so it can stop making sense although no one edited it.
 - After either kind of edit, check the references that name a position, as the [Avoid forward references](#avoid-forward-references) section describes.
 
-A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page.
+A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page. The [`check-stranded-transitions` check](https://morrison-lab.github.io/gha/reference/check-stranded-transitions.html) in Morrison-Lab/gha flags an unchanged line that opens with such a transition right after a changed passage. The check cannot tell whether that line still follows, so a person or a reviewer reads the two together.
 
 > **NOTE:**
 >
-> **Example 11 (Anchoring an example whose result moved away)**  
+> **Example 11 (Rereading the sentence after an edit)**  
+>
+> A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at $0$.
+>
+> > ❌ For $\realvar \in (0, 3]$, the accumulation function is $\antiderivf{\realvar} = 2 \realvar$. The first case in its definition gives $\antiderivf{0} = 0$. For example, $\antiderivf{1.5} = 3$.
+> >
+> > ✅ For $\realvar \in (0, 3]$, the accumulation function is $\antiderivf{\realvar} = 2 \realvar$. The first case in its definition gives $\antiderivf{0} = 0$. The formula gives the value at $\realvar = 1.5$: $\antiderivf{1.5} = 3$.
+>
+> In the ❌ version, “For example” announces an instance of the sentence before it, and the value at $1.5$ is not an instance of the value at $0$. In the ✅ version, the last sentence names the formula it applies.
+
+> **NOTE:**
+>
+> **Example 12 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -574,7 +587,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 12 (Saying what question a dataset answers)**  
+> **Example 13 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -588,7 +601,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 13 (Placing an exercise after the table it needs)**  
+> **Example 14 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -600,7 +613,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 14 (Stating the question that a figure answers)**  
+> **Example 15 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >
@@ -622,7 +635,7 @@ Give each paragraph one topic, and begin it with a *topic sentence* that states 
 
 > **NOTE:**
 >
-> **Example 15 (Moving the finding to the start of a paragraph)**  
+> **Example 16 (Moving the finding to the start of a paragraph)**  
 >
 > These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 >
@@ -657,7 +670,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 
 > **NOTE:**
 >
-> **Example 16 (Matching a general statement to the reported means)**  
+> **Example 17 (Matching a general statement to the reported means)**  
 >
 > R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
 >

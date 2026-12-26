@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 08:48:06 (PST)
+Last modified: 2026-12-26 10:09:54 (PST)
 
 > **NOTE:**
 >
@@ -250,9 +250,23 @@ Justify a line with the standard name of the rule it applies, not an informal de
 
 Replacing a named quantity with its definition is one of the most important steps in a derivation. This replacement applies the general rules to the specific problem, so never skip it or merge it into the next step. Give it its own line, justified as “definition of …”. The same holds for a result from an earlier part of the same problem: substitute it on its own line, and cite the part.
 
+Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a definition and names no quantity sends the reader to search for it, because the text before the step usually holds several definitions. Name the defined quantity, or link its definition, in prose as well as in a display. The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html) in Morrison-Lab/gha flags a step that cites a definition without naming it.
+
 > **NOTE:**
 >
-> **Example 10 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
+> **Example 10 (Naming the definition that a step applies)**  
+>
+> A page of calculus notes gave the value of an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) at $0$.
+>
+> > ❌ By definition, $\antiderivf{0} = 0$.
+> >
+> > ✅ The first case in the definition of the accumulation function $\antideriv$ gives $\antiderivf{0} = 0$.
+>
+> The notes define the integral as well as the accumulation function, so the reader of the ❌ sentence has to work out which definition gives the value. The ✅ sentence names the definition, and the case of it that applies.
+
+> **NOTE:**
+>
+> **Example 11 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
 >
 > > ❌ $$\begin{aligned}
 > > \frac{\partial}{\partial \tilde{\beta}} \tilde{e}
@@ -278,7 +292,7 @@ When a step’s justification in the display names a definition or a [result](ht
 
 > **NOTE:**
 >
-> **Example 11 (Linking a step’s reason in the display)**  
+> **Example 12 (Linking a step’s reason in the display)**  
 >
 > Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 >
@@ -340,7 +354,7 @@ State the color key in words at the start of the derivation, so the derivation i
 
 > **NOTE:**
 >
-> **Example 12 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
+> **Example 13 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
 >
 > $$\frac{\partial}{\partial \tilde{\beta}} \text{MSE}(\tilde{\beta})
 > = \textcolor{blue}{\left(\frac{\partial}{\partial \tilde{\beta}} \tilde{e}\right)}
@@ -356,7 +370,7 @@ A chain such as $a = b = c$ on one line asks the reader to find where each step 
 
 > **NOTE:**
 >
-> **Example 13 (Splitting a chain into rows)**  
+> **Example 14 (Splitting a chain into rows)**  
 >
 > Consider a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of $\noutvars$ outcomes, with a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients, and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$ of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank), so that the [least squares solution](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) for each outcome is [unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
 >
@@ -382,7 +396,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 
 > **NOTE:**
 >
-> **Example 14 (Setting a run of equations as a display)**  
+> **Example 15 (Setting a run of equations as a display)**  
 >
 > > ❌ The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$, $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$. So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 > >

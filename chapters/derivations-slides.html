@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 08:48:06 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 10:09:54 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -504,8 +504,19 @@ f(x) - f(2)
 <p>Justify a line with the standard name of the rule it applies, not an informal description of what it does to the symbols. Write “distribute the sum over the terms” rather than “split the sum”, <!-- check-term-links: allow --> and “factor the constant out of the sum” rather than “pull out the constant”. A standard name tells the reader which rule to check the line against; an informal one only describes the change.</p>
 <h5 id="applying-a-definition-is-a-step">Applying a definition is a step</h5>
 <p>Replacing a named quantity with its definition is one of the most important steps in a derivation. This replacement applies the general rules to the specific problem, so never skip it or merge it into the next step. Give it its own line, justified as “definition of …”. The same holds for a result from an earlier part of the same problem: substitute it on its own line, and cite the part.</p>
+<p>Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a definition and names no quantity sends the reader to search for it, because the text before the step usually holds several definitions. Name the defined quantity, or link its definition, in prose as well as in a display. The <a href="https://morrison-lab.github.io/gha/reference/check-step-reasons.html"><code>check-step-reasons</code> check</a> in Morrison-Lab/gha flags a step that cites a definition without naming it.</p>
+<div id="exm-name-the-definition" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Naming the definition that a step applies)</strong></span> &nbsp;</p>
+<!-- no-figure: the example rewords one sentence, which has nothing to plot -->
+<p>A page of calculus notes gave the value of an <a href="https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function" class="cross-site-xref">accumulation function</a> at <span class="math inline">\(0\)</span>.</p>
+<blockquote>
+<p>❌ By definition, <span class="math inline">\(\antiderivf{0} = 0\)</span>.</p>
+<p>✅ The first case in the definition of the accumulation function <span class="math inline">\(\antideriv\)</span> gives <span class="math inline">\(\antiderivf{0} = 0\)</span>.</p>
+</blockquote>
+<p>The notes define the integral as well as the accumulation function, so the reader of the ❌ sentence has to work out which definition gives the value. The ✅ sentence names the definition, and the case of it that applies.</p>
+</div>
 <div id="exm-apply-definition-step" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Applying the definition of a vector before differentiating it)</strong></span> Suppose the prediction error vector is defined as <span class="math inline">\(\tilde{e} = \Phi \tilde{\beta} - \tilde{y}\)</span>, and a derivation needs its derivative with respect to <span class="math inline">\(\tilde{\beta}\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 11 (Applying the definition of a vector before differentiating it)</strong></span> Suppose the prediction error vector is defined as <span class="math inline">\(\tilde{e} = \Phi \tilde{\beta} - \tilde{y}\)</span>, and a derivation needs its derivative with respect to <span class="math inline">\(\tilde{\beta}\)</span>.</p>
 <blockquote>
 <p>❌ <span id="eqn-f55688e9" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
@@ -531,7 +542,7 @@ f(x) - f(2)
 <h5 id="link-each-reason-inside-the-math">Link each reason inside the math</h5>
 <p>When a step’s justification in the display names a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>, link the justification itself, inside the math, as in <code>\href{url}{\text{linearity of expectation}}</code>. Do not also list the reasons in a sentence before or after the display: the reader then meets each reason once, at the step that uses it, and one list cannot drift out of step with the other.</p>
 <div id="exm-link-reason-inside-math" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Linking a step’s reason in the display)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Linking a step’s reason in the display)</strong></span> &nbsp;</p>
 <!-- no-figure: a derivation display has no data to plot -->
 <!-- check-page-figures: allow: the page shows derivation layout, which a figure cannot illustrate -->
 <div class="notation">
@@ -587,7 +598,7 @@ f(x) - f(2)
 </ul>
 <p>State the color key in words at the start of the derivation, so the derivation is still readable without color, for example in grayscale print or for readers who do not see color differences. Use <code>\textcolor{name}{...}</code>, which renders in HTML (MathJax) and in PDF.</p>
 <div id="exm-color-plug-in" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Coloring the two factors of a chain rule)</strong></span> Writing the mean squared error as <span class="math inline">\(\frac{1}{n} \tilde{e} \cdot \tilde{e}\)</span>, with <span class="math inline">\(\tilde{e} = \Phi \tilde{\beta} - \tilde{y}\)</span>, the chain rule gives</p>
+<p><span class="theorem-title"><strong>Example 13 (Coloring the two factors of a chain rule)</strong></span> Writing the mean squared error as <span class="math inline">\(\frac{1}{n} \tilde{e} \cdot \tilde{e}\)</span>, with <span class="math inline">\(\tilde{e} = \Phi \tilde{\beta} - \tilde{y}\)</span>, the chain rule gives</p>
 <p><span id="eqn-90907232" class="equation-anchor-auto"><span class="math display">\[
 \frac{\partial}{\partial \tilde{\beta}} \text{MSE}(\tilde{\beta})
 = \textcolor{blue}{\left(\frac{\partial}{\partial \tilde{\beta}} \tilde{e}\right)}
@@ -602,7 +613,7 @@ f(x) - f(2)
 <p>Put at most one equals sign on each line of math. When a result takes two or more equalities, write them as an aligned display, with one equality per row, each row starting with <code>&amp;=</code>.</p>
 <p>A chain such as <span class="math inline">\(a = b = c\)</span> on one line asks the reader to find where each step starts and ends, and to check every step at once. An aligned display puts each step on its own row, so the reader can check one row at a time, and the left-hand side, written once, stays visible above the rows that rewrite it. The rows also leave room for a justification at the end of each step, as the <a href="#/one-operation-per-step">One operation per step</a> section asks.</p>
 <div id="exm-one-equals-per-line" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Splitting a chain into rows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Splitting a chain into rows)</strong></span> &nbsp;</p>
 <!-- no-figure: the example lays out a derivation, which has nothing to plot -->
 <p>Consider a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of <span class="math inline">\(\noutvars\)</span> outcomes, with a <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(\moutvar\)</span> of outcomes, a matrix <span class="math inline">\(\mcoef\)</span> of coefficients, and a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix" class="cross-site-xref">design matrix</a> <span class="math inline">\(\design\)</span> of <a href="https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank" class="cross-site-xref">full column rank</a>, so that the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares solution</a> for each outcome is <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares" class="cross-site-xref">unique</a>:</p>
 <blockquote>
@@ -627,7 +638,7 @@ f(x) - f(2)
 </ul>
 <p>Separate equations set side by side, such as <span class="math inline">\(x = 1, \quad y = 2\)</span>, each have one equals sign, so they are not chains. They still read more easily as separate rows, or as separate statements in the text. Two of them may stay in a sentence. Three or more listed one after another in a sentence, in math or in code spans, go in a display, one equation on each row. When each equation rewrites the result of the one before, write the run as one aligned chain, so the reader sees the steps and the result together. Use a bullet list instead only when each equation needs words of its own, such as a case label or a reason.</p>
 <div id="exm-equation-run-as-display" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Setting a run of equations as a display)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Setting a run of equations as a display)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about typesetting equations, with no data or model to plot -->
 <blockquote>
 <p>❌ The calls are <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)\)</span>, <span class="math inline">\(\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)\)</span>, <span class="math inline">\(\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)\)</span>, <span class="math inline">\(\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)\)</span>, and <span class="math inline">\(\operatorname{p}(3, 0) = 1\)</span>. <!-- check-equation-runs: allow: counterexample of this rule --> So <span class="math inline">\(\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81\)</span>.</p>
