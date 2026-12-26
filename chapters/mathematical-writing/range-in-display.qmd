@@ -5,7 +5,7 @@ A reader who follows a link to a numbered equation, or copies it, sees the displ
 If the display does not name those values, the equation looks as if it always holds.
 
 Leave the values out when the equation holds wherever its symbols are defined,
-as an identity such as $\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}$ does.
+as $\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}$ does.
 
 The other hypotheses stay in the sentence before the display,
 where the rule to [name every hypothesis in words](theorems.qmd#name-every-hypothesis-in-words) puts them.

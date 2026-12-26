@@ -85,7 +85,7 @@ so a phrase such as "for every" inside it makes the reader switch between two la
 >
 > $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^{\dimx}.$$ {#eq-quantifier-words-in-display}
 >
-> ✅ For every [vector](@lads:def-vector) $\vx$, the norm of $\vx$ is nonnegative:
+> ✅ For every [vector](@lads:def-real-coordinate-space) $\vx$, the norm of $\vx$ is nonnegative:
 >
 > $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^{\dimx}.$$ {#eq-quantifier-symbol-in-display}
 
