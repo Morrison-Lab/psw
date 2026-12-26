@@ -11,10 +11,12 @@ as $\exp{2\realvar} = \exp{\realvar} \cd \exp{\realvar}$ does.
 The other hypotheses stay in the sentence before the display,
 where the rule to [name every hypothesis in words](theorems.qmd#name-every-hypothesis-in-words) puts them.
 A condition on a function, such as that it is [continuous](@mds:def-continuous), is one of these hypotheses.
-The values belong in the display because they say which equations the display asserts:
+The values belong in the display
+because they say which equations the display asserts:
 one for each value.
 
-In a [derivation](@mcs:def-derivation) of several lines, give the values once, in the sentence that introduces the derivation.
+In a [derivation](@mcs:def-derivation) of several lines, give the values once,
+in the sentence that introduces the derivation.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-range-in-display}

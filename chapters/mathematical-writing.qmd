@@ -83,11 +83,11 @@ so a phrase such as "for every" inside it makes the reader switch between two la
 
 > ❌ $\all \vx$, the [norm](@lads:def-norm) of $\vx$ is nonnegative:
 >
-> $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^{\dimx}.$$ {#eq-quantifier-words-in-display}
+> $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^2.$$ {#eq-quantifier-words-in-display}
 >
 > ✅ For every [vector](@lads:def-real-coordinate-space) $\vx$, the norm of $\vx$ is nonnegative:
 >
-> $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^{\dimx}.$$ {#eq-quantifier-symbol-in-display}
+> $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^2.$$ {#eq-quantifier-symbol-in-display}
 
 The ❌ version has each form in the wrong place:
 the symbol is in the sentence, and the words are in the display.

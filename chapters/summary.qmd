@@ -176,7 +176,8 @@ Follow its link for the reasons and the exceptions.
   and [as symbols in a displayed equation](mathematical-writing.qmd#use-quantifier-symbols-in-displays):
   "for every" in a sentence, and $\all$ in a display.
 - [Give the values for which an equation holds](mathematical-writing.qmd#state-in-the-display-where-the-equation-holds)
-  inside the display, when it holds for only some values of a variable,
+  inside the display,
+  when it holds for only some values of a variable,
   as in $\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]$.
 - [Put each quantifier before the statement it governs](mathematical-writing.qmd#put-quantifiers-first)
   when the statement has two quantifiers or a trailing one could attach to more than one clause.
