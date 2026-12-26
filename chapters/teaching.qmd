@@ -79,11 +79,10 @@ Pose each task as an exercise, give students time to try it, and then show the s
 
 {{< include teaching/lesson-plan.qmd >}}
 
-# Explain the subject accurately <!-- not-a-rule: the heading only groups the sections under it -->
+# Explain the subject clearly <!-- not-a-rule: the heading only groups the sections under it -->
 
-State each idea exactly,
-as a fact about the subject,
-and correct the mistakes that students bring to it.
+Tell students exactly what each sentence, example, and dataset is about,
+and correct the mistakes that they bring to the subject.
 
 {{< slidebreak >}}
 
@@ -209,7 +208,7 @@ can fit the definition to it without noticing the conflict.
 
 # Prepare the course materials <!-- not-a-rule: the heading only groups the sections under it -->
 
-Choose the assignments, store the data, write the rubrics, and credit the sources.
+Choose the datasets and assignments, keep lists in data files, write the rubrics, and credit other courses.
 
 {{< slidebreak >}}
 
