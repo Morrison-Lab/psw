@@ -64,6 +64,12 @@ format:
           \newunicodechar{├}{+}
           \newunicodechar{└}{+}
           \tracinglostchars=3
+      # By default, \mathbf takes its letters from the bold text font, which
+      # lacks the math Greek letters that commands such as \Omega print. A
+      # macro such as \mnnwt (a bold Omega) then stops the build (#1014). This
+      # setting takes the letters from the math font, as \symbf does.
+      - text: |
+          \unimathsetup{mathbf=sym}
       # Without this block, a code line wider than the page runs past the
       # margin, and the PDF cuts off the end of the longest ones (#963). Break
       # such a line at a space, or inside a long word such as a URL if it has
