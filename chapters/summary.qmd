@@ -409,10 +409,11 @@ Follow its link for the reasons and the exceptions.
   how outliers were treated,
   whether each test was one-sided or two-sided,
   and, when you can state it, the smallest effect that would matter in practice.
-- [Put each sensitivity analysis right after the main analysis that it checks](manuscript-submission.qmd#put-the-results-in-order),
-  before the results for the next outcome.
-  Say whether the answer changed,
-  and put the full output in the supplement.
+- [Put each sensitivity analysis right after the main analysis that it checks](manuscript-submission.qmd#put-the-results-in-order).
+  When you analyzed several outcomes separately,
+  put it before the results for the next outcome.
+  Give its estimate and interval, and say whether the answer changed.
+  Put its full output in the supplement.
 - Follow the [journal's conventions for a manuscript](manuscript-submission.qmd),
   and check the [submission checklist](manuscript-submission.qmd#submission-checklist)
   before you submit.
