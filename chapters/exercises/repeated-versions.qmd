@@ -9,7 +9,10 @@ so the extra versions are more useful there than in the notes.
 Sort the repeated versions into these places, in order
 (Ezra, 2026-11-19; amended 2026-11-20):
 
-1. **First version:** a worked example in the notes.
+1. **First version:** a worked example in the notes, in an `#exm-` div,
+   if it illustrates a definition or [result](@mcs:def-result).
+   Otherwise, pose it as an exercise in the notes,
+   as the [Keep each question an exercise, and give examples to definitions and results](#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section requires.
 2. **Second version:** an exercise in the notes, with its solution.
    This exercise can be the practice exercise that the [Follow every example with an exercise and solution](#follow-every-example-with-an-exercise-and-solution) section asks for.
 3. **Third version:** possibly a lab exercise, if the course has a lab on the topic.
@@ -20,10 +23,6 @@ Sort the repeated versions into these places, in order
 If no lab uses the third version,
 it goes to the bank too.
 
-- Put the first version in an `#exm-` div
-  only when it illustrates a definition or [result](@mcs:def-result).
-  Otherwise, pose it as an exercise,
-  as the [Keep each question an exercise, and give examples to definitions and results](#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section requires.
 - Do not reuse an example or exercise from the notes in a lab.
   Give the lab its own numbers or data.
   A lab that [follows a textbook's lab](teaching-code.qmd#write-labs-for-both-languages-and-any-computer) keeps the book's exercises and data.
