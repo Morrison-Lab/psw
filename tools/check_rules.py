@@ -42,6 +42,8 @@ CHECKS = "data/checks.csv"
 SUMMARY = "chapters/summary.qmd"
 RULE_COLUMNS = ["id", "title", "chapter", "anchor", "added", "source", "maxim", "fragment", "checks",
                 "possible_check"]
+# The columns that say which rule a row is about.
+PLACE_COLUMNS = ["id", "chapter", "anchor"]
 CHECK_COLUMNS = ["check", "scope", "result", "runs_in_psw"]
 CHECK_VALUES = {
     "scope": {"diff", "whole tree"},
@@ -227,6 +229,20 @@ def read_table(path, columns, read):
     return rows, problems
 
 
+def read_base_rows(read):
+    """The rows of the base branch's registry, whose other columns may differ from today's."""
+    text = read(RULES)
+    # The base branch has no registry until the pull request that adds it merges.
+    if text is None:
+        return []
+    reader = csv.DictReader(text.splitlines())
+    missing = [column for column in PLACE_COLUMNS if column not in (reader.fieldnames or [])]
+    if missing:
+        sys.exit(f"error: {RULES} on the base branch has no column {', '.join(missing)}, "
+                 "so lost rows cannot be found")
+    return list(reader)
+
+
 def check_table(rows):
     """Problems in `data/checks.csv`."""
     problems, seen = [], set()
@@ -389,8 +405,7 @@ def main():
             sys.exit(f"error: git has no commit {base}; fetch it first")
         read_base = at_commit(base)
         base_pages = {path: sections(path, read_base) for path in chapter_paths(base)}
-        # The base branch has no registry until the pull request that adds it merges.
-        base_rows, _ = read_table(RULES, RULE_COLUMNS, read_base)
+        base_rows = read_base_rows(read_base)
     else:
         print("No --base given, so new and lost rules were not checked.")
     problems = find_problems(working_tree, pages, base_pages, base_rows)

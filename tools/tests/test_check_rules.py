@@ -80,7 +80,7 @@ def messages(changes=None, base=None):
     if base is not None:
         base_files = changed(base)
         base_pages = read_pages(base_files)
-        base_rows, _ = check_rules.read_table(check_rules.RULES, check_rules.RULE_COLUMNS, base_files.get)
+        base_rows = check_rules.read_base_rows(base_files.get)
     found = check_rules.find_problems(files.get, read_pages(files), base_pages, base_rows)
     return [message for _, _, message in found]
 
@@ -252,6 +252,20 @@ class ComparesWithTheBase(Findings):
 
     def test_a_deleted_row(self):
         self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), "the row named is gone")
+
+    def test_a_base_registry_with_other_columns_still_guards_its_rows(self):
+        old = {check_rules.RULES: "id,chapter,anchor\nfirst,page.qmd,first-rule\nnamed,page.qmd,name-it\n"}
+        self.assertEqual(messages(base=old), [])
+        self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base=old), "the row named is gone")
+        self.assert_one(messages({check_rules.RULES: RULES.replace("named,", "renamed,")}, base=old),
+                        "the id of this row was named")
+
+    def test_a_base_with_no_registry(self):
+        self.assertEqual(messages(base={check_rules.RULES: None}), [])
+
+    def test_a_base_registry_with_no_ids_stops_the_check(self):
+        with self.assertRaisesRegex(SystemExit, "has no column id"):
+            messages(base={check_rules.RULES: "rule,chapter,anchor\n"})
 
     def test_a_deleted_rule_may_lose_its_row(self):
         self.assertEqual(messages({PART_FILE: "", check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), [])
