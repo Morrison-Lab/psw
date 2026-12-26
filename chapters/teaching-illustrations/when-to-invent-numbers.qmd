@@ -38,9 +38,12 @@ When you invent the numbers:
   Leave the real-data version out only when no real dataset that you checked shows the pattern,
   and say so in the text.
 
-These rules cover only the numbers that you invent.
+These rules cover the numbers that you invent.
 When you adapt an example from a source,
-the [Match datasets and assignments to the reference texts](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts) section says to keep the source's data and cite the source.
+the [Match datasets and assignments to the reference texts](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts) section says which data to use:
+the source's own, unless a different dataset is better for the point.
+If the source invented its numbers,
+say so where they first appear.
 
 ::: {#exm-real-rows-before-invented-numbers}
 
