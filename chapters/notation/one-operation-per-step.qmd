@@ -103,6 +103,29 @@ Give it its own line, justified as "definition of ...".
 The same holds for a result from an earlier part of the same problem:
 substitute it on its own line, and cite the part.
 
+Say which definition the step applies (Ezra, 2026-12-25).
+The words "by definition" alone send the reader to search for it,
+because the text before the step usually holds several definitions.
+Name the defined quantity, or link its definition, in prose as well as in a display.
+The [`check-step-reasons` workflow](https://morrison-lab.github.io/gha/reference/check-step-reasons.html)
+in Morrison-Lab/gha flags a step that cites a definition without naming it.
+
+::: {#exm-name-the-definition}
+
+### Naming the definition that a step applies
+
+A page of calculus notes gave the value of an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) at $0$.
+
+> ❌ By definition, $\antiderivf{0} = 0$.
+>
+> ✅ The first case in the definition of the accumulation function $\antideriv$ gives $\antiderivf{0} = 0$.
+
+The notes define the integral as well as the accumulation function,
+so the reader of the ❌ sentence has to work out which definition gives the value.
+The ✅ sentence names the definition, and the case of it that applies.
+
+:::
+
 ::: {#exm-apply-definition-step}
 
 ### Applying the definition of a vector before differentiating it
