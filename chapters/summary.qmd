@@ -383,6 +383,8 @@ Follow its link for the reasons and the exceptions.
   (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
   reread the text around the edit, and review the unchanged text around a diff,
   and open an example whose definition or result moved away with a linked statement of it.
+  Reread the sentence after a reworded passage too,
+  because an opening such as "For example" can stop following from it.
 - Make each paragraph follow from the one before
   (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
   open each paragraph from an idea that the reader already has, and move from there to the new idea.

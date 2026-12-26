@@ -605,9 +605,9 @@ Read the paragraphs around each changed line, not only the changed lines,
 and check that the unchanged text before and after an edit still reads as one argument.
 A coherence defect that an edit causes often sits entirely in lines the diff does not show,
 such as an example whose definition the diff removed from the page.
-The [`check-stranded-transitions` workflow](https://morrison-lab.github.io/gha/reference/check-stranded-transitions.html)
+The [`check-stranded-transitions` check](https://morrison-lab.github.io/gha/reference/check-stranded-transitions.html)
 in Morrison-Lab/gha flags an unchanged line that opens with such a transition right after a changed passage.
-It cannot tell whether the line still follows, so a person or a reviewer reads the two together.
+The check cannot tell whether that line still follows, so a person or a reviewer reads the two together.
 
 ::: {#exm-stranded-for-example}
 

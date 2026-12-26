@@ -107,7 +107,7 @@ Say which definition the step applies (Ezra, 2026-12-25).
 The words "by definition" alone send the reader to search for it,
 because the text before the step usually holds several definitions.
 Name the defined quantity, or link its definition, in prose as well as in a display.
-The [`check-step-reasons` workflow](https://morrison-lab.github.io/gha/reference/check-step-reasons.html)
+The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html)
 in Morrison-Lab/gha flags a step that cites a definition without naming it.
 
 ::: {#exm-name-the-definition}
