@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:40:52 (PST)
+Last modified: 2026-12-26 15:42:53 (PST)
 
 > **NOTE:**
 >
@@ -509,6 +509,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number).
+- [Invent numbers](../chapters/teaching-illustrations.llms.md#invent-numbers-only-when-real-data-cannot-make-the-point) only when real data cannot make the point. There are three such cases: the steps have to be worked by hand and you found no real rows with values simple enough, the datasets that the course and its reference texts use do not have the pattern, or the pattern is too weak to see in them, even in another variable or in part of a dataset. The work of finding and loading a real dataset is not a reason. If you choose a variable or part of a dataset because it shows the pattern, tell the reader. Say that invented numbers are invented, unless they have no real-world meaning. Do not attach them to a real study, place, or product. Choose the few values yourself. Values drawn from a random number generator are simulated data, which have [their own rule](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number). Give a real-data version too. Leave it out only when no real dataset that you checked shows the pattern, and say so in the text.
 - [Check whether a dataset is simulated](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
 - [Show the data where the text first mentions it](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number), and show a toy dataset as a table.
 - [Pair exploratory data analysis with plots](../chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots).

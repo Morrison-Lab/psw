@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 13:40:52 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 15:42:53 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -297,11 +297,12 @@
 </section>
 <section class="slide level2">
 
-<p>These rules cover what kind of data an example uses, how the notes show the data and compute each number, and how to pair an exploratory analysis with plots.</p>
+<p>These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, and how to pair an exploratory analysis with plots.</p>
 <h3 data-number="1.1" id="use-real-data-and-compute-every-number"><span class="header-section-number">1.1</span> Use real data and compute every number <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --></h3>
 </section>
 <section class="slide level2">
 
+<!-- check-page-figures: allow: this partial states rules about data, and its examples are a hand calculation, a quoted slide plan, and a table -->
 <div id="def-toy-example" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Toy example)</strong></span> A <strong>toy example</strong> is an example whose <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> is small enough that a reader can check every number in it by hand, and that is chosen to show how a method works rather than for what its answer says about the world <span class="citation" data-cites="wiktionary_toy wiktionary_example">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026b</a>, <a href="#/references" role="doc-biblioref" onclick="">2026a</a>)</span>.</p>
 </div>
@@ -322,7 +323,7 @@
 <p><span class="theorem-title"><strong>Example 1 (A toy example)</strong></span> Finding the <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares">least-squares</a> <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> through the three points (0, 1), (1, 2), and (2, 4) is a <a href="#/def-toy-example">toy example</a>. <!-- check-term-links: allow: this line changed only to repoint a moved mds URL, and the flagged wording predates this PR --> A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set">data set</a> collected in a study, with thousands of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation">observation</a>s.</p>
 </div>
 <ul>
-<li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.</li>
+<li>Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it. The <a href="#/invent-numbers-only-when-real-data-cannot-make-the-point">Invent numbers only when real data cannot make the point</a> section, later on this page, gives the exceptions.</li>
 <li>Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, <a href="../chapters/teaching.html#match-datasets-and-assignments-to-the-reference-texts">Match datasets and assignments to the reference texts</a> says which dataset to use.</li>
 <li>Check whether a dataset is simulated before you present it as real data. Read its documentation, such as the help page of the package that ships it. Some teaching datasets look like records of real people but were generated: the <a href="https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf">ISLR2 reference manual</a> describes <code>Default</code> and <code>Carseats</code> as simulated data sets. When the documentation says a dataset is simulated, pick a real one, or say in the text that the data are simulated (lds#3744, 2026-12-04).</li>
 <li>In a classification example, use an outcome whose classes are recorded in the data, such as a yes-or-no record or a category label. Do not make the classes by cutting a continuous variable at a threshold: the class boundary is then a choice of the writer, and the example teaches a classifier to recover that choice. For example, label cars by the region of origin that the <code>Auto</code> data records for each car, not by whether their fuel economy passes a cutoff (Ezra, 2026-12-04, on the support vector machine examples in lds).</li>
@@ -387,7 +388,38 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </blockquote>
 <p>The ✅ version puts each observation’s input and outcome side by side in one row, and gives the table a label and a caption, as every table needs.</p>
 </div>
-<h3 data-number="1.2" id="pair-exploratory-data-analysis-with-plots"><span class="header-section-number">1.2</span> Pair exploratory data analysis with plots</h3>
+<h3 data-number="1.2" id="invent-numbers-only-when-real-data-cannot-make-the-point"><span class="header-section-number">1.2</span> Invent numbers only when real data cannot make the point</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/teaching-illustrations.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+<p>Real data are the default, as the <a href="#/use-real-data-and-compute-every-number">Use real data and compute every number</a> section says. Even a <a href="#/def-toy-example">toy example</a> can use a few rows of a real dataset. Invent the numbers in an example or exercise only for one of these reasons:</p>
+<ul>
+<li><strong>The steps have to be worked by hand,</strong> and you found no real rows with values that are simple enough.</li>
+<li><strong>The idea needs a pattern that the datasets you checked do not have.</strong> Check the datasets that the course and its reference texts use, rather than assuming that they lack the pattern. For example, <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression-separation.html#def-separation" class="cross-site-xref">completely separated</a> data may seem rare, but the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/iris.html"><code>iris</code> data</a> in R contain them: every setosa flower has shorter petals than every versicolor flower.</li>
+<li><strong>The pattern is too weak to see in the datasets that you checked.</strong> First look for another variable, or for part of a dataset, that shows the pattern clearly. If you find one, tell the reader that you chose it for that reason.</li>
+</ul>
+<p>The work of finding and loading a real dataset is not a reason.</p>
+<p>When you invent the numbers:</p>
+<ul>
+<li>Say that they are invented, unless they are plain values of an input and an outcome with no real-world meaning. Write “suppose that” or “invented for this example” where the numbers first appear.</li>
+<li>Do not attach invented numbers to a real study, place, or product. A reader may remember them as findings.</li>
+<li>Choose the few values yourself. Values drawn from a random number generator are simulated data, and the <a href="#/use-real-data-and-compute-every-number">Use real data and compute every number</a> section says when to use simulated data.</li>
+<li>Give the reader a real-data version too. After an example and its practice exercise, add an example on real data, as the <a href="#/show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires. After an exercise and its solution, add a second exercise that asks the same question about real data. The <a href="../chapters/exercises.html#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results">Keep each question an exercise, and give examples to definitions and results</a> section shows such a pair. Leave the real-data version out only when no real dataset that you checked shows the pattern, and say so in the text.</li>
+</ul>
+<p>These rules cover the numbers that you invent. When you adapt an example from a source, the <a href="../chapters/teaching.html#match-datasets-and-assignments-to-the-reference-texts">Match datasets and assignments to the reference texts</a> section says which data to use: the source’s own, unless a different dataset is better for the point. If the source invented its numbers, say so where they first appear.</p>
+<div id="exm-real-rows-before-invented-numbers" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Taking three real rows instead of inventing numbers)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is one sentence of arithmetic on three values -->
+<!-- check-example-placement: allow: the example illustrates the rule of this section, which is not a definition -->
+<p>A page analyzes the <code>penguins</code> data <span class="citation" data-cites="horst2020palmerpenguins">(<a href="#/references" role="doc-biblioref" onclick="">Horst et al. 2020</a>)</span>, and shows how to compute a <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean" class="cross-site-xref">sample mean</a>.</p>
+<blockquote>
+<p>❌ Suppose that three penguins weigh 3 kg, 4 kg, and 5 kg. Their sample mean is <span class="math inline">\((3 + 4 + 5) / 3 = 4\)</span> kg.</p>
+<p>✅ The sample mean of the body masses of the first three penguins in the data is <span class="math inline">\((3750 + 3800 + 3250) / 3 = 3600\)</span> g.</p>
+</blockquote>
+<p>A reader can check both means by hand, so the invented weights add nothing. The ✅ version also shows real values from the data that the rest of the page analyzes.</p>
+</div>
+<h3 data-number="1.3" id="pair-exploratory-data-analysis-with-plots"><span class="header-section-number">1.3</span> Pair exploratory data analysis with plots</h3>
 </section>
 <section class="slide level2">
 
@@ -413,7 +445,7 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 
 <p>Connecting an abstract idea to a concrete case, and pairing words with a figure, both help students learn <span class="citation" data-cites="pashler2007">(<a href="#/references" role="doc-biblioref" onclick="">Pashler et al. 2007</a>, recommendations 3 and 4)</span>.</p>
 <ul>
-<li><p>Give every definition, method and result at least one applied example that computes it on real data, so the reader sees what the idea does before or beside the algebra.</p></li>
+<li><p>Give every definition, method and result at least one applied example that computes it on real data, so the reader sees what the idea does before or beside the algebra. The <a href="#/invent-numbers-only-when-real-data-cannot-make-the-point">Invent numbers only when real data cannot make the point</a> section gives the one exception.</p></li>
 <li><p>Follow every abstract div directly with a concrete <code>#exm-</code> div. The rule covers each <code>#def-</code>, <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code> and similar div. The example of a related result does not exempt a definition: a theorem that uses a definition gets its own example, and so does the definition. An example that illustrates two divs is two examples. The two divs may be two definitions, or a definition and a result that follows from it. Split the example and put each half directly after its own div. Keep the original id on the half that matches the earlier div (Ezra, 2026-11-12, widened 2026-12-04). For example, one example of the bias and the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of a prediction, placed after the variance definition, leaves the bias definition with no example until after the next definition, so split it into an example of the bias after the bias definition and an example of the variance after the variance definition. Likewise, an example that shows what quasi-separated data look like and also what that does to <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression">logistic regression</a> is two examples: one of the data after the definition of quasi-complete separation, and one of the consequences after the result about the fit. The <a href="https://github.com/Morrison-Lab/ai-config/pull/4386">ai-config rule</a> links here.</p></li>
 <li><p>Give nearly every <code>#exm-</code> div a figure of its data, model or results (Ezra, 2026-10-23). When an example has no figure, state the reason in that div. Put the figure inside the div, or include a subfile whose name ends in <code>_fig</code> inside the div. When an example has nothing to plot, such as a single number, add <code>&lt;!-- no-figure: reason --&gt;</code> inside the div, replacing <code>reason</code> with why there is nothing to plot. The <code>check-exm-figures</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> reports, in a pull request, each example that has no figure and no <code>no-figure</code> comment (<a href="https://github.com/Morrison-Lab/gha/issues/1193">gha#1193</a>).</p></li>
 <li><p>Give every div whose title mentions visualization (<em>visualize</em>, <em>visualizing</em>, <em>visualization</em>) a corresponding figure (Ezra, 2026-10-26). For an exercise, the figure may sit in the exercise or in its solution. The rule also covers any div that asks for a picture: a title or an exercise prompt that says <em>plot</em>, <em>sketch</em>, <em>draw</em>, <em>diagram</em>, or <em>contour</em> (in any inflection, such as <em>plotting</em> or <em>sketching</em>), or that asks the reader to mark points on a surface. The <code>check-visualization-figures</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> reports, in a pull request, each such div that has no figure in it or in its solution, and a <code>&lt;!-- no-figure: reason --&gt;</code> comment inside the div suppresses that report, as it does for an example (<a href="https://github.com/Morrison-Lab/gha/pull/1262">gha#1262</a>).</p></li>
@@ -844,6 +876,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-horst2020palmerpenguins" class="csl-entry" role="listitem">
+Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. <em><span class="nocase">palmerpenguins</span>: <span>Palmer</span> <span>Archipelago</span> (<span>Antarctica</span>) Penguin Data</em>. <a href="https://doi.org/10.5281/zenodo.3960218">https://doi.org/10.5281/zenodo.3960218</a>.
+</div>
 <div id="ref-pashler2007" class="csl-entry" role="listitem">
 Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. <em>Organizing Instruction and Study to Improve Student Learning</em>. {IES} Practice Guide NCER 2007-2004. National Center for Education Research, Institute of Education Sciences, U.S. Department of Education. <a href="https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf">https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf</a>.
 </div>

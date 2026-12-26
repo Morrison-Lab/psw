@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:40:52 (PST)
+Last modified: 2026-12-26 15:42:53 (PST)
 
 > **NOTE:**
 >
@@ -14,7 +14,7 @@ Teaching materials illustrate each idea with an example, usually on real data, a
 
 # 1 Working with data
 
-These rules cover what kind of data an example uses, how the notes show the data and compute each number, and how to pair an exploratory analysis with plots.
+These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, and how to pair an exploratory analysis with plots.
 
 ## 1.1 Use real data and compute every number
 
@@ -30,7 +30,7 @@ These rules cover what kind of data an example uses, how the notes show the data
 >
 > **Example 1 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
 
-- Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it.
+- Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it. The [Invent numbers only when real data cannot make the point](#invent-numbers-only-when-real-data-cannot-make-the-point) section, later on this page, gives the exceptions.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
 - Check whether a dataset is simulated before you present it as real data. Read its documentation, such as the help page of the package that ships it. Some teaching datasets look like records of real people but were generated: the [ISLR2 reference manual](https://cran.r-project.org/web/packages/ISLR2/ISLR2.pdf) describes `Default` and `Carseats` as simulated data sets. When the documentation says a dataset is simulated, pick a real one, or say in the text that the data are simulated (lds#3744, 2026-12-04).
 - In a classification example, use an outcome whose classes are recorded in the data, such as a yes-or-no record or a category label. Do not make the classes by cutting a continuous variable at a threshold: the class boundary is then a choice of the writer, and the example teaches a classifier to recover that choice. For example, label cars by the region of origin that the `Auto` data records for each car, not by whether their fuel economy passes a cutoff (Ezra, 2026-12-04, on the support vector machine examples in lds).
@@ -68,7 +68,38 @@ These rules cover what kind of data an example uses, how the notes show the data
 >
 > The ✅ version puts each observation’s input and outcome side by side in one row, and gives the table a label and a caption, as every table needs.
 
-## 1.2 Pair exploratory data analysis with plots
+## 1.2 Invent numbers only when real data cannot make the point
+
+Real data are the default, as the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says. Even a [toy example](#def-toy-example) can use a few rows of a real dataset. Invent the numbers in an example or exercise only for one of these reasons:
+
+- **The steps have to be worked by hand,** and you found no real rows with values that are simple enough.
+- **The idea needs a pattern that the datasets you checked do not have.** Check the datasets that the course and its reference texts use, rather than assuming that they lack the pattern. For example, [completely separated](https://morrison-lab.github.io/lds/chapters/logistic-regression-separation.html#def-separation) data may seem rare, but the [`iris` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/iris.html) in R contain them: every setosa flower has shorter petals than every versicolor flower.
+- **The pattern is too weak to see in the datasets that you checked.** First look for another variable, or for part of a dataset, that shows the pattern clearly. If you find one, tell the reader that you chose it for that reason.
+
+The work of finding and loading a real dataset is not a reason.
+
+When you invent the numbers:
+
+- Say that they are invented, unless they are plain values of an input and an outcome with no real-world meaning. Write “suppose that” or “invented for this example” where the numbers first appear.
+- Do not attach invented numbers to a real study, place, or product. A reader may remember them as findings.
+- Choose the few values yourself. Values drawn from a random number generator are simulated data, and the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says when to use simulated data.
+- Give the reader a real-data version too. After an example and its practice exercise, add an example on real data, as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section requires. After an exercise and its solution, add a second exercise that asks the same question about real data. The [Keep each question an exercise, and give examples to definitions and results](../chapters/exercises.llms.md#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section shows such a pair. Leave the real-data version out only when no real dataset that you checked shows the pattern, and say so in the text.
+
+These rules cover the numbers that you invent. When you adapt an example from a source, the [Match datasets and assignments to the reference texts](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) section says which data to use: the source’s own, unless a different dataset is better for the point. If the source invented its numbers, say so where they first appear.
+
+> **NOTE:**
+>
+> **Example 4 (Taking three real rows instead of inventing numbers)**  
+>
+> A page analyzes the `penguins` data ([Horst et al. 2020](#ref-horst2020palmerpenguins)), and shows how to compute a [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean).
+>
+> > ❌ Suppose that three penguins weigh 3 kg, 4 kg, and 5 kg. Their sample mean is $(3 + 4 + 5) / 3 = 4$ kg.
+> >
+> > ✅ The sample mean of the body masses of the first three penguins in the data is $(3750 + 3800 + 3250) / 3 = 3600$ g.
+>
+> A reader can check both means by hand, so the invented weights add nothing. The ✅ version also shows real values from the data that the rest of the page analyzes.
+
+## 1.3 Pair exploratory data analysis with plots
 
 - Make each exploratory data analysis exercise or lab include graphical methods, not only numerical summaries (Ezra, 2026-11-04). Pair the summary with a plot of the same quantity:
   - **A distribution:** a histogram or boxplot.
@@ -84,7 +115,7 @@ These rules cover which ideas need an example and a figure, where each example a
 
 Connecting an abstract idea to a concrete case, and pairing words with a figure, both help students learn ([Pashler et al. 2007](#ref-pashler2007), recommendations 3 and 4).
 
-- Give every definition, method and result at least one applied example that computes it on real data, so the reader sees what the idea does before or beside the algebra.
+- Give every definition, method and result at least one applied example that computes it on real data, so the reader sees what the idea does before or beside the algebra. The [Invent numbers only when real data cannot make the point](#invent-numbers-only-when-real-data-cannot-make-the-point) section gives the one exception.
 
 - Follow every abstract div directly with a concrete `#exm-` div. The rule covers each `#def-`, `#thm-`, `#lem-`, `#cor-` and similar div. The example of a related result does not exempt a definition: a theorem that uses a definition gets its own example, and so does the definition. An example that illustrates two divs is two examples. The two divs may be two definitions, or a definition and a result that follows from it. Split the example and put each half directly after its own div. Keep the original id on the half that matches the earlier div (Ezra, 2026-11-12, widened 2026-12-04). For example, one example of the bias and the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of a prediction, placed after the variance definition, leaves the bias definition with no example until after the next definition, so split it into an example of the bias after the bias definition and an example of the variance after the variance definition. Likewise, an example that shows what quasi-separated data look like and also what that does to [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) is two examples: one of the data after the definition of quasi-complete separation, and one of the consequences after the result about the fit. The [ai-config rule](https://github.com/Morrison-Lab/ai-config/pull/4386) links here.
 
@@ -134,6 +165,8 @@ Connecting an abstract idea to a concrete case, and pairing words with a figure,
 Back to top
 
 ## References
+
+Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. *palmerpenguins: Palmer Archipelago (Antarctica) Penguin Data*. <https://doi.org/10.5281/zenodo.3960218>.
 
 Pashler, Harold, Patrice M. Bain, Brian A. Bottge, et al. 2007. *Organizing Instruction and Study to Improve Student Learning*. {IES} Practice Guide NCER 2007-2004. National Center for Education Research, Institute of Education Sciences, U.S. Department of Education. <https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf>.
 

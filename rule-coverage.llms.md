@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:40:52 (PST)
+Last modified: 2026-12-26 15:42:53 (PST)
 
 > **NOTE:**
 >
@@ -47,14 +47,14 @@ Each rule is in one of three groups:
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 4 | 6 | 0 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
-| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 1 | 0 |
+| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 2 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 2 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 7 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 10 | 6 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **136** | **186** | **107** |
+| **All chapters** | **136** | **187** | **107** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -229,6 +229,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Introduce every function in a programming primer](chapters/teaching-code.llms.md#introduce-every-function-in-a-programming-primer) | A function that the primer does not list |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Hide a chunk that checks the page](chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) | A visible chunk that holds only [`stopifnot()`](https://rdrr.io/r/base/stopifnot.html) or `assert` |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Put a full command in a code block, not in inline code](chapters/teaching-code.llms.md#put-a-full-command-in-a-code-block-not-in-inline-code) | Inline code that starts with a command name and has arguments |
+| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Invent numbers only when real data cannot make the point](chapters/teaching-illustrations.llms.md#invent-numbers-only-when-real-data-cannot-make-the-point) | “suppose” followed by typed round numbers in an example on a page that loads a dataset, for a reader to judge |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Pair exploratory data analysis with plots](chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots) | A data analysis page with no plot |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Open each page with a list of its prerequisites](chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites) | A page with no list of prerequisites at its top |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Fold a one-paragraph section into its neighbor](chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) | A section of one short paragraph |
