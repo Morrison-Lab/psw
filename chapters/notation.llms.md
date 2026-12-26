@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:11:00 (PST)
+Last modified: 2026-12-26 13:25:36 (PST)
 
 > **NOTE:**
 >
@@ -261,7 +261,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 
 The macro for a set picks its font by what the set holds:
 
-- A standard number set, such as the real numbers or the natural numbers, prints in blackboard bold: `\reals` prints $\reals$, and `\Nat` prints $\Nat$.
+- A standard number set, such as the real numbers or the non-negative integers, prints in blackboard bold: `\reals` prints $\reals$, and `\nonnegints` prints $\nonnegints$.
 - Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/chapters/functions.html#def-range) of a random variable, prints as a calligraphic capital: `\dataset` prints $\dataset$, `\modelfam` prints $\modelfam$, and `\range` prints $\range$.
 
 Neither font is reserved for sets. Blackboard bold also prints the expectation operator $\Expp$ and the probability operator $\P$, and a calligraphic capital also prints named functions such as the likelihood, $\Lik$. The shared macros’ [notation choices](https://morrison-lab.github.io/macros/notation-choices.html) explain several of these choices. When you add a macro for a new set, give its definition the font that this rule picks.

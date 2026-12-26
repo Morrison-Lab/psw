@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 13:11:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 13:25:36 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -526,9 +526,10 @@
 </blockquote>
 <p>Both versions print the same symbol. If the group changes how it writes the real numbers, only the definition of <code>\reals</code> changes.</p>
 </div>
+<!-- check-page-figures: allow: this page is about how a symbol is typed in source, which a code span shows and a figure would not -->
 <p>The macro for a set picks its font by what the set holds:</p>
 <ul>
-<li>A standard number set, such as the real numbers or the natural numbers, prints in blackboard bold: <code>\reals</code> prints <span class="math inline">\(\reals\)</span>, and <code>\Nat</code> prints <span class="math inline">\(\Nat\)</span>.</li>
+<li>A standard number set, such as the real numbers or the non-negative integers, prints in blackboard bold: <code>\reals</code> prints <span class="math inline">\(\reals\)</span>, and <code>\nonnegints</code> prints <span class="math inline">\(\nonnegints\)</span>.</li>
 <li>Any other named set, such as a data set, a model family, or the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-range">range</a> of a random variable, prints as a calligraphic capital: <code>\dataset</code> prints <span class="math inline">\(\dataset\)</span>, <code>\modelfam</code> prints <span class="math inline">\(\modelfam\)</span>, and <code>\range</code> prints <span class="math inline">\(\range\)</span>.</li>
 </ul>
 <p>Neither font is reserved for sets. Blackboard bold also prints the expectation operator <span class="math inline">\(\Expp\)</span> and the probability operator <span class="math inline">\(\P\)</span>, and a calligraphic capital also prints named functions such as the likelihood, <span class="math inline">\(\Lik\)</span>. The shared macros’ <a href="https://morrison-lab.github.io/macros/notation-choices.html">notation choices</a> explain several of these choices. When you add a macro for a new set, give its definition the font that this rule picks.</p>

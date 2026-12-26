@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:11:00 (PST)
+Last modified: 2026-12-26 13:25:36 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,9 @@ These rules cover which blocks go in a div or callout, and which type each one t
 
 A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.
 
-- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the [term](../chapters/defining-terms.llms.md#def-term) it names, as the [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms) section says.
+- A remark (`#rem-`) holds commentary on the definition, result, or example just before it, such as the history of a name, a limit on the scope of a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), or the motivation for it. Two kinds of text stay in the definition div instead:
+  - a synonym of the [term](../chapters/defining-terms.llms.md#def-term) that the div defines, as the [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms) section says
+  - another way to write the symbol that the div defines, as the [State the notation and its alternatives](#state-the-notation-and-its-alternatives) section says
 - A callout (`.callout-*`) holds guidance to the reader that is not part of the mathematical development:
   - `.callout-warning` holds a common mistake the reader might make.
   - `.callout-tip` holds study or software advice, such as an R idiom.
@@ -34,7 +36,7 @@ A limit on what a result says is a remark, because it is about the math. A mista
 >
 > > ❌ After the definition of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function), a remark says: “R’s `plogis()` computes this function.”
 > >
-> > ✅ That sentence goes in a `.callout-tip` after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.
+> > ✅ That sentence goes in a `.callout-tip` after the definition. A remark after the definition gives the motivation: “We define this function so that we can model a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) with it.”
 >
 > The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.
 
@@ -63,7 +65,7 @@ Leave a block as unboxed prose when it does one of these:
 
 To decide a borderline sentence, ask what it is about.
 
-- **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.
+- **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym and an alternative symbol are the exceptions: each stays in the definition div of the concept it stands for.
 - **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.
 - **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
 
@@ -139,6 +141,46 @@ Give each box one type. A paragraph that states a definition and then warns abou
 >
 > The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.
 
+## 1.3 Move each comment out of a definition, result, or example
+
+The div of a definition, a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), or an example holds only that item. A comment inside the div causes two problems. The reader cannot tell the comment from the item itself. Also, no other page can link to the comment. So move each comment out, whether it is a callout nested in the div or a plain sentence between two equations (Ezra, 2026-12-25).
+
+Moving a comment does not settle what kind of block it is. A sentence beside a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) can state another theorem. Choose the new block from what the sentence says:
+
+- **A new claim about the math**: a result div, with a proof. One sign of a claim is a condition and what follows from it, as in “if …, then …”. Another is a statement with its reasons, as in “the formula holds because …”.
+- **The meaning of another [term](../chapters/defining-terms.llms.md#def-term)**: a definition div of its own, before the first block that uses the term.
+- **One concrete case**: an example.
+- **A common mistake, or advice on software**: a callout.
+- **Something about the item that adds no claim about the math**, such as a limit on its scope: a remark.
+
+The [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section says more about the last two.
+
+Put any other new block after the item, and after its proof if it has one. A remark on a definition also comes after the definition’s examples, as the [Order: general definition, then examples](../chapters/defining-terms.llms.md#order-general-definition-then-examples) section says. A sentence that only leads into the item stays as unboxed prose before it.
+
+Some text beside the main statement is part of the item, so it stays:
+
+- the same statement in words and in symbols
+- the symbols that the statement uses
+- in a definition, the synonyms of the term, and a note that another section allows there, on [alternative notation](#state-the-notation-and-its-alternatives) or on [a misleading name](../chapters/naming-terms.llms.md#keep-an-entrenched-misnomer)
+- the credit for the statement: a citation, or the collapsed “Source” callout
+- in an example, the sentences that work through the case and explain it
+
+> **NOTE:**
+>
+> **Example 5 (Moving two sentences out of a theorem)**  
+>
+> > ❌ One theorem div holds three sentences:
+> >
+> > 1.  “The [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) of [independent](https://morrison-lab.github.io/pds/independence.html#def-indpt) [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s with the same finite variance is that variance divided by the number of observations.”
+> > 2.  “The theorem does not give the shape of the sample mean’s [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution).”
+> > 3.  “Therefore, the variance of the sample mean approaches zero as the number of observations grows.”
+> >
+> > ✅ The theorem div holds only the first sentence. A remark after the theorem’s proof holds the second sentence. The third sentence becomes a corollary with its own proof. The corollary drops “Therefore” and repeats the hypotheses of the theorem.
+>
+> The second sentence limits what the theorem says and claims nothing new, so it goes in a remark. The third sentence makes a claim that the theorem does not state. In a remark, that claim would have no proof, and a later page could not cite it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). The excerpt leaves out the theorem’s formula.
+
+The `check-def-commentary` check fails a pull request that nests a new note, warning, caution, or important callout in one of these divs, other than the “Source” callout. It also flags some sentences in a definition that open like a comment, such as “Note that”. Apart from a few stock phrases, such as “moreover”, no check can tell that a plain sentence in a theorem is a comment, so the writer and the reviewer make that call.
+
 # 2 Writing each unit
 
 These rules cover how much one unit holds, how the notes state their notation and its alternatives, which form of a definition comes first, when to reuse a written definition, theorem, or exercise, and what makes a unit complete.
@@ -153,7 +195,7 @@ This is the compositional approach of [modular programming](https://en.wikipedia
 - A div holds one [term](../chapters/defining-terms.llms.md#def-term) or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
 - A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.
 - Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
-- Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 7](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
+- Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 8](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
 - A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
 - A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
 - Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.
@@ -163,7 +205,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 5 (Splitting one long definition)**  
+> **Example 6 (Splitting one long definition)**  
 >
 > > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
 > >
@@ -173,7 +215,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 6 (Splitting a remark that makes two points)**  
+> **Example 7 (Splitting a remark that makes two points)**  
 >
 > > ❌ One remark says that the prediction error of a [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
 > >
@@ -183,7 +225,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 7 (Moving an argued claim out of a remark)**  
+> **Example 8 (Moving an argued claim out of a remark)**  
 >
 > [The probability notes](https://morrison-lab.github.io/pds/) had a remark titled “Mean zero holds by definition”. It claimed that requiring the noise to have mean zero does not change which distributions the data can have, and argued for the claim in several sentences. It displayed no equation, so the check said nothing, and four rounds of review passed it too.
 >
@@ -200,7 +242,7 @@ When a unit still looks long, ask what could be named and moved out.
 - Replace a bolded keyword in running prose with a `#def-` div. A bolded keyword usually marks an inline definition.
 - Define one term per `#def-` div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.
 - Never nest one theorem-type div inside another. The rule covers `#def-`, `#thm-`, `#lem-`, `#cor-`, `#prp-`, `#cnj-`, `#exm-`, `#rem-`, `#exr-`, and `#sol-`. A special case, such as a linear evaluation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), gets its own div after the general case, and the two link to each other.
-- Keep only the definition in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
+- Keep only the definition, and the other names and symbols for the concept, in a `#def-` div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate `#thm-`, `#lem-` or `#prp-` div after it, with a proof where one is known. Each abstract div then gets its own example, as the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section requires.
 
 Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../chapters/defining-terms.llms.md#def-term) that it uses to that term’s definition (Ezra, 2026-11-09), with `@def-id` or a link to the `#def-id` anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an `<!-- check-result-definition-links: allow: reason -->` comment. The `check-result-definition-links` check warns on a result div a pull request edits that links no definition.
 
@@ -208,7 +250,7 @@ Every alternative name for the same concept stays in the div of the term it name
 
 ## 2.3 State the notation and its alternatives
 
-When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit.
+When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div rather than in a separate remark or callout, so a reader who looks up either symbol finds both in one place. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit. When a convention has no definition div, name its alternatives where the notes first state it.
 
 ## 2.4 Lead with the simplest correct form of a definition
 

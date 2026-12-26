@@ -319,7 +319,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 13:11:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 13:25:36 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -351,7 +351,11 @@
 
 <p>A remark and a callout look alike, so choose between them by what the block says. A reader should be able to tell from the box alone whether a block belongs to the mathematical development or speaks to the reader about something else.</p>
 <ul>
-<li>A remark (<code>#rem-</code>) holds commentary on the definition, result, or example just before it, such as an alternative notation, the history of a name, a limit on the scope of a statement, or the motivation for it. A synonym stays in the div of the <a href="../chapters/defining-terms.html#def-term">term</a> it names, as the <a href="../chapters/naming-terms.html#name-the-synonyms">Name the synonyms</a> section says.</li>
+<li>A remark (<code>#rem-</code>) holds commentary on the definition, result, or example just before it, such as the history of a name, a limit on the scope of a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a>, or the motivation for it. Two kinds of text stay in the definition div instead:
+<ul>
+<li>a synonym of the <a href="../chapters/defining-terms.html#def-term">term</a> that the div defines, as the <a href="../chapters/naming-terms.html#name-the-synonyms">Name the synonyms</a> section says</li>
+<li>another way to write the symbol that the div defines, as the <a href="#/state-the-notation-and-its-alternatives">State the notation and its alternatives</a> section says</li>
+</ul></li>
 <li>A callout (<code>.callout-*</code>) holds guidance to the reader that is not part of the mathematical development:
 <ul>
 <li><code>.callout-warning</code> holds a common mistake the reader might make.</li>
@@ -365,7 +369,7 @@
 <!-- no-figure: a before-and-after of where one sentence goes, with no data to plot -->
 <blockquote>
 <p>❌ After the definition of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function">logistic function</a>, a remark says: “R’s <code>plogis()</code> computes this function.”</p>
-<p>✅ That sentence goes in a <code>.callout-tip</code> after the definition. A remark after the definition says that some texts denote the function by the Greek letter sigma.</p>
+<p>✅ That sentence goes in a <code>.callout-tip</code> after the definition. A remark after the definition gives the motivation: “We define this function so that we can model a <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> with it.”</p>
 </blockquote>
 <p>The ✅ version keeps the remark about the definition itself and puts the advice on using R where a reader looks for advice.</p>
 </div>
@@ -396,7 +400,7 @@
 </ul>
 <p>To decide a borderline sentence, ask what it is about.</p>
 <ul>
-<li><strong>About one block</strong>: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym is the exception: it stays in the definition div of the term it names.</li>
+<li><strong>About one block</strong>: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym and an alternative symbol are the exceptions: each stays in the definition div of the concept it stands for.</li>
 <li><strong>About the passage</strong>: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.</li>
 <li><strong>A claim the notes rely on</strong>: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a> section later in this chapter).</li>
 </ul>
@@ -449,6 +453,44 @@
 </blockquote>
 <p>The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.</p>
 </div>
+<h3 data-number="1.3" id="move-comments-out-of-results"><span class="header-section-number">1.3</span> Move each comment out of a definition, result, or example</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<p>The div of a definition, a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>, or an example holds only that item. A comment inside the div causes two problems. The reader cannot tell the comment from the item itself. Also, no other page can link to the comment. So move each comment out, whether it is a callout nested in the div or a plain sentence between two equations (Ezra, 2026-12-25).</p>
+<p>Moving a comment does not settle what kind of block it is. A sentence beside a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem" class="cross-site-xref">theorem</a> can state another theorem. Choose the new block from what the sentence says:</p>
+<ul>
+<li><strong>A new claim about the math</strong>: a result div, with a proof. One sign of a claim is a condition and what follows from it, as in “if …, then …”. Another is a statement with its reasons, as in “the formula holds because …”.</li>
+<li><strong>The meaning of another <a href="../chapters/defining-terms.html#def-term">term</a></strong>: a definition div of its own, before the first block that uses the term.</li>
+<li><strong>One concrete case</strong>: an example.</li>
+<li><strong>A common mistake, or advice on software</strong>: a callout.</li>
+<li><strong>Something about the item that adds no claim about the math</strong>, such as a limit on its scope: a remark.</li>
+</ul>
+<p>The <a href="#/choose-a-remark-or-a-callout-by-what-the-block-is-about">Choose a remark or a callout by what the block is about</a> section says more about the last two.</p>
+<p>Put any other new block after the item, and after its proof if it has one. A remark on a definition also comes after the definition’s examples, as the <a href="../chapters/defining-terms.html#order-general-definition-then-examples">Order: general definition, then examples</a> section says. A sentence that only leads into the item stays as unboxed prose before it.</p>
+<p>Some text beside the main statement is part of the item, so it stays:</p>
+<ul>
+<li>the same statement in words and in symbols</li>
+<li>the symbols that the statement uses</li>
+<li>in a definition, the synonyms of the term, and a note that another section allows there, on <a href="#/state-the-notation-and-its-alternatives">alternative notation</a> or on <a href="../chapters/naming-terms.html#keep-an-entrenched-misnomer">a misleading name</a></li>
+<li>the credit for the statement: a citation, or the collapsed “Source” callout</li>
+<li>in an example, the sentences that work through the case and explain it</li>
+</ul>
+<div id="exm-comments-out-of-a-theorem" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Moving two sentences out of a theorem)</strong></span> &nbsp;</p>
+<!-- no-figure: the example sorts sentences into blocks, so there is no data to plot -->
+<blockquote>
+<p>❌ One theorem div holds three sentences:</p>
+<ol type="1">
+<li>“The <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean" class="cross-site-xref">sample mean</a> of <a href="https://morrison-lab.github.io/pds/independence.html#def-indpt" class="cross-site-xref">independent</a> <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>s with the same finite variance is that variance divided by the number of observations.”</li>
+<li>“The theorem does not give the shape of the sample mean’s <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>.”</li>
+<li>“Therefore, the variance of the sample mean approaches zero as the number of observations grows.”</li>
+</ol>
+<p>✅ The theorem div holds only the first sentence. A remark after the theorem’s proof holds the second sentence. The third sentence becomes a corollary with its own proof. The corollary drops “Therefore” and repeats the hypotheses of the theorem.</p>
+</blockquote>
+<p>The second sentence limits what the theorem says and claims nothing new, so it goes in a remark. The third sentence makes a claim that the theorem does not state. In a remark, that claim would have no proof, and a later page could not cite it as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>. The excerpt leaves out the theorem’s formula.</p>
+</div>
+<p>The <code>check-def-commentary</code> check fails a pull request that nests a new note, warning, caution, or important callout in one of these divs, other than the “Source” callout. It also flags some sentences in a definition that open like a comment, such as “Note that”. Apart from a few stock phrases, such as “moreover”, no check can tell that a plain sentence in a theorem is a comment, so the writer and the reviewer make that call.</p>
 </section>
 <section id="writing-each-unit" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Writing each unit</h2>
@@ -468,7 +510,7 @@
 <li>A div holds one <a href="../chapters/defining-terms.html#def-term">term</a> or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see <a href="#/give-each-defined-term-its-own-div">Give each defined term its own div</a>).</li>
 <li>A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.</li>
 <li>Never put a result in a <code>#rem-</code> div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, or <code>#prp-</code> div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an <code>#exm-</code> div.</li>
-<li>Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see <a href="#/exm-argued-remark" class="quarto-xref">Example&nbsp;7</a>). The check <code>check-results-in-remarks</code> looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.</li>
+<li>Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see <a href="#/exm-argued-remark" class="quarto-xref">Example&nbsp;8</a>). The check <code>check-results-in-remarks</code> looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.</li>
 <li>A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).</li>
 <li>A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.</li>
 <li>Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as <span class="math inline">\(\E{Z^2} = \var{Z} + \sqf{\E{Z}}\)</span> for any random variable <span class="math inline">\(Z\)</span>, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic (<a href="https://morrison-lab.github.io/mds/">mds</a>, <a href="https://morrison-lab.github.io/pds/">pds</a> or <a href="https://morrison-lab.github.io/sds/">sds</a>), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.</li>
@@ -476,7 +518,7 @@
 </ul>
 <p>When a unit still looks long, ask what could be named and moved out.</p>
 <div id="exm-atomic-units" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Splitting one long definition)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Splitting one long definition)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two ways of splitting one definition, so there is no data to plot -->
 <blockquote>
 <p>❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients. <!-- check-term-links: allow: the quoted counter-example shows the wording to avoid, and the terms are not the point --></p>
@@ -485,7 +527,7 @@
 <p>The ✅ version lets a later chapter link to the penalty function alone, and each piece fits on a slide.</p>
 </div>
 <div id="exm-one-point-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Splitting a remark that makes two points)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Splitting a remark that makes two points)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ One remark says that the prediction error of a <a href="../chapters/functions-variables.html#def-fitted-value">fitted value</a> is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.</p>
 <p>✅ Two remarks: one titled “Prediction errors and residuals” makes the first point, and one titled “Expected squared prediction error” makes the second.</p>
@@ -493,7 +535,7 @@
 <p>The ✅ version lets a page about the expected squared prediction error link to the second remark alone, without sending the reader through the comparison with residuals.</p>
 </div>
 <div id="exm-argued-remark" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Moving an argued claim out of a remark)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Moving an argued claim out of a remark)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about which div holds a claim, so there is no data to plot -->
 <p><a href="https://morrison-lab.github.io/pds/">The probability notes</a> had a remark titled “Mean zero holds by definition”. It claimed that requiring the noise to have mean zero does not change which distributions the data can have, <!-- check-term-links: allow: the quoted remark's subject, not a use of the terms --> and argued for the claim in several sentences. It displayed no equation, so the check said nothing, and four rounds of review passed it too.</p>
 <blockquote>
@@ -511,7 +553,7 @@
 <li>Replace a bolded keyword in running prose with a <code>#def-</code> div. A bolded keyword usually marks an inline definition.</li>
 <li>Define one term per <code>#def-</code> div. A term defined inside another term’s div, or two terms joined in one title (“Regression and classification”), has no identifier of its own, so nothing can link to it.</li>
 <li>Never nest one theorem-type div inside another. The rule covers <code>#def-</code>, <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, <code>#prp-</code>, <code>#cnj-</code>, <code>#exm-</code>, <code>#rem-</code>, <code>#exr-</code>, and <code>#sol-</code>. A special case, such as a linear evaluation <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, <!-- check-term-links: allow --> gets its own div after the general case, and the two link to each other.</li>
-<li>Keep only the definition in a <code>#def-</code> div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate <code>#thm-</code>, <code>#lem-</code> or <code>#prp-</code> div after it, with a proof where one is known. Each abstract div then gets its own example, as the <a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires.</li>
+<li>Keep only the definition, and the other names and symbols for the concept, in a <code>#def-</code> div. Put the properties of the defined object, such as the symmetry and idempotence of a matrix, in a separate <code>#thm-</code>, <code>#lem-</code> or <code>#prp-</code> div after it, with a proof where one is known. Each abstract div then gets its own example, as the <a href="../chapters/teaching-illustrations.html#show-each-idea-applied-and-in-a-figure">Show each idea applied and in a figure</a> section requires.</li>
 </ul>
 <p>Every <code>#thm-</code>, <code>#lem-</code>, <code>#cor-</code>, and <code>#prp-</code> div links each defined <a href="../chapters/defining-terms.html#def-term">term</a> that it uses to that term’s definition (Ezra, 2026-11-09), with <code>@def-id</code> or a link to the <code>#def-id</code> anchor. A reader of the result can then reach the meaning of every term in it. A result with no defined term to link, such as an identity between numbers, says so in an <code>&lt;!-- check-result-definition-links: allow: reason --&gt;</code> comment. The <code>check-result-definition-links</code> check warns on a result div a pull request edits that links no definition.</p>
 <p>Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.</p>
@@ -519,7 +561,7 @@
 </section>
 <section class="slide level2">
 
-<p>When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div or in a callout beside it. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as <span class="math inline">\(\nonnegints\)</span> or <span class="math inline">\(\posints\)</span> to make the choice explicit.</p>
+<p>When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div rather than in a separate remark or callout, so a reader who looks up either symbol finds both in one place. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as <span class="math inline">\(\nonnegints\)</span> or <span class="math inline">\(\posints\)</span> to make the choice explicit. When a convention has no definition div, name its alternatives where the notes first state it.</p>
 <h3 data-number="2.4" id="lead-with-the-simplest-correct-form-of-a-definition"><span class="header-section-number">2.4</span> Lead with the simplest correct form of a definition</h3>
 </section>
 <section class="slide level2">
