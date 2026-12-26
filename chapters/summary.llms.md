@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 10:09:54 (PST)
+Last modified: 2026-12-26 13:11:00 (PST)
 
 > **NOTE:**
 >
@@ -233,6 +233,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put each link to a video next to the text that it supports](../chapters/paper-organization.llms.md#links-to-videos-and-other-media).
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Put each sensitivity analysis right after the main analysis that it checks](../chapters/manuscript-submission.llms.md#put-the-results-in-order). When you analyzed several outcomes separately, put each outcome’s sensitivity analyses before the results for the next outcome. Give the main finding of each sensitivity analysis, and say whether that finding changes the paper’s answer. Put the full output of each sensitivity analysis in the supplement.
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 - [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report each regression model](../chapters/manuscript-submission.llms.md#regression-models) for its purpose: to describe, to predict, or to estimate a causal effect.
