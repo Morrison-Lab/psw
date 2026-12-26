@@ -177,8 +177,8 @@ Give enough detail that another analyst could reproduce the analysis:
   in the same order that the Methods introduced them.
 - Put each sensitivity analysis right after the main analysis
   whose assumptions or methods it varies.
-  Give its estimate and interval,
-  and say whether the answer changed.
+  Give the main finding of the sensitivity analysis,
+  and say whether that finding changes the paper's answer.
   When you analyzed several outcomes separately,
   [finish each outcome](paper-organization.qmd#how-to-organize-by-outcome),
   sensitivity analyses included,
