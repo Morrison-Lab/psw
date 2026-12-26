@@ -121,11 +121,12 @@ only the definition of `\reals` changes.
 
 :::
 
+<!-- check-page-figures: allow: this page is about how a symbol is typed in source, which a code span shows and a figure would not -->
 The macro for a set picks its font by what the set holds:
 
-- A standard number set, such as the real numbers or the natural numbers,
+- A standard number set, such as the real numbers or the non-negative integers,
   prints in blackboard bold:
-  `\reals` prints $\reals$, and `\Nat` prints $\Nat$.
+  `\reals` prints $\reals$, and `\nonnegints` prints $\nonnegints$.
 - Any other named set, such as a data set, a model family, or the [range](https://morrison-lab.github.io/mcs/chapters/functions.html#def-range) of a random variable,
   prints as a calligraphic capital:
   `\dataset` prints $\dataset$, `\modelfam` prints $\modelfam$, and `\range` prints $\range$.
