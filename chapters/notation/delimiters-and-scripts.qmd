@@ -5,7 +5,7 @@ Delimiters:
 
 - Parentheses group [term](defining-terms.qmd#def-term)s and hold the argument of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function): $\pf{x}$, $\Var{X}$, $\Prf{A}$, and $(a, b)$ for an open interval.
 - Square brackets hold the argument of an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation), $\E{X}$, and the closed end of an interval, $[a, b]$.
-- Curly braces hold the members of a set, $\set{x : x > 0}$, and an event inside an indicator.
+- Curly braces hold the members of a set, $\set{0, 1, 2}$, and an event inside an indicator.
 - Write no more than two levels of one kind of delimiter.
   Past that, name the sub-expression with a macro.
 

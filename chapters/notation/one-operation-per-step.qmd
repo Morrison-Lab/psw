@@ -1,7 +1,12 @@
 Write a derivation so that each displayed line
 does exactly one thing to the line before it:
-apply one rule, substitute one result, or simplify one piece.
-Give each line its own justification.
+apply one rule, substitute one [result](@mcs:def-result), simplify one piece, or change the notation.
+Give each line its own justification, written beside it.
+Two kinds of line need no justification beside them:
+
+- a line that only does arithmetic on numbers;
+- a line of a display with one or two steps,
+  when the sentence that introduces the display gives the reason.
 
 Combining steps saves the writer a line
 and costs every reader a calculation.
@@ -66,6 +71,7 @@ Common ways to combine steps without noticing:
 - applying the rule for the derivative of a sum
   and the chain rule in the same line;
 - substituting a result and then simplifying it;
+- changing the notation while applying a rule;
 - multiplying constants and factoring them out of a sum;
 - expanding a product and collecting like terms<!-- check-term-links: allow -->;
 - canceling $a$ in $a + (b - a)$

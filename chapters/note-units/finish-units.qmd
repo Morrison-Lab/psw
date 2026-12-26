@@ -7,7 +7,7 @@ Several rules in this guide are cases of this one:
   Write each sentence [in words or in math, not both](mathematical-writing.qmd#write-each-sentence-in-words-or-in-math-not-both),
   so a hybrid becomes one complete sentence of each kind.
 - **Step.**
-  Give each operation [its own line and justification](notation/one-operation-per-step.qmd),
+  Give each operation [its own line and justification](derivations.qmd#one-operation-per-step),
   and do not "cancel" several operations as one step.
 - **Term.** <!-- check-term-links: allow -->
   [Give each defined term its own div](#give-each-defined-term-its-own-div),
