@@ -13,14 +13,14 @@ Choose the new block from what the sentence says:
 - **A new claim about the math**: a result div, with a proof.
   One sign of a claim is a condition and what follows from it, as in "if ..., then ...".
   Another is a statement with its reasons, as in "the formula holds because ...".
-- **The meaning of another term**: a definition div of its own.
+- **The meaning of another [term](defining-terms.qmd#def-term)**: a definition div of its own, before the first block that uses the term.
 - **One concrete case**: an example.
 - **A common mistake, or advice on software**: a callout.
 - **Something about the item that adds no claim about the math**, such as a limit on its scope: a remark.
 
 The [Choose a remark or a callout by what the block is about](#choose-a-remark-or-a-callout-by-what-the-block-is-about) section says more about the last two.
 
-Put the new block after the item, and after its proof if it has one.
+Put any other new block after the item, and after its proof if it has one.
 A remark on a definition also comes after the definition's examples,
 as the [Order: general definition, then examples](defining-terms.qmd#order-general-definition-then-examples) section says.
 A sentence that only leads into the item stays as unboxed prose before it.
@@ -28,7 +28,10 @@ A sentence that only leads into the item stays as unboxed prose before it.
 Some text beside the main statement is part of the item, so it stays:
 
 - the same statement in words and in symbols
-- the symbols that the statement uses, and the synonyms of a defined [term](defining-terms.qmd#def-term)
+- the symbols that the statement uses
+- in a definition, the synonyms of the term,
+  and a note that another section allows there,
+  on [alternative notation](#state-the-notation-and-its-alternatives) or on [a misleading name](naming-terms.qmd#keep-an-entrenched-misnomer)
 - the credit for the statement: a citation, or the collapsed "Source" callout
 - in an example, the sentences that work through the case and explain it
 
@@ -47,6 +50,7 @@ Some text beside the main statement is part of the item, so it stays:
 > ✅ The theorem div holds only the first sentence.
 > A remark after the theorem's proof holds the second sentence.
 > The third sentence becomes a corollary with its own proof.
+> The corollary drops "Therefore" and repeats the hypotheses of the theorem.
 
 The second sentence limits what the theorem says and claims nothing new,
 so it goes in a remark.

@@ -636,9 +636,11 @@ Follow its link for the reasons and the exceptions.
 - [Give a comment a block of its own](note-units.qmd#move-comments-out-of-results),
   outside the definition, result, or example that it comments on.
   Choose its new block from what it says:
-  a result with a proof for a new claim, an example for one concrete case,
-  a callout for a common mistake or software advice, and a remark for the rest.
-  A restatement in words or symbols, a synonym, and the credit for the source stay in the div.
+  a result with a proof for a new claim, a definition for the meaning of another term,
+  an example for one concrete case, a callout for a common mistake or software advice,
+  and a remark for a comment that adds no claim.
+  A restatement in words or symbols, a synonym, the credit for the source,
+  and the working of an example stay in the div.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark.
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
