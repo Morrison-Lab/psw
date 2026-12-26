@@ -2,44 +2,42 @@
 
 Real data are the default,
 as the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says.
-A [toy example](#def-toy-example) shows only how a method works.
-A real dataset also shows what the method finds,
-and which problems real data bring.
+Even a [toy example](#def-toy-example) can use a few rows of a real dataset.
+Invent the numbers in an example or exercise only for one of these reasons:
 
-Use a toy example only for one of these reasons:
-
-- **The reader has to work the steps by hand,**
-  and no few rows of a real dataset have values that are simple enough.
-  Look for such rows first.
-- **The idea needs a pattern that the real datasets lack.**
+- **The steps have to be worked by hand,**
+  and you found no real rows with values that are simple enough.
+- **The idea needs a pattern that you cannot find in real data.**
   For example, the dataset in @tbl-toy-dataset is [completely separated](@lds:def-separation):
   the outcome is 0 for every input below 2,
   and 1 for every input above 2.
-  Check the datasets for the pattern,
-  rather than assuming that they lack it.
-- **The pattern is too weak to see in the real datasets.**
+  Check the datasets that the course and its reference texts use,
+  rather than assuming that they lack the pattern.
+- **The pattern is too weak to see in those datasets.**
   First look for another variable, or for part of a dataset, that shows the pattern clearly.
   If you find one,
   tell the reader that you chose it for that reason.
 
 The work of finding and loading a real dataset is not a reason.
 
-When you use a toy example:
+When you invent the numbers:
 
-- Say that the numbers are invented,
-  if they describe people, animals, or objects.
+- Say that they are invented,
+  unless they are plain values of an input and an outcome with no real-world meaning.
   Write "suppose that" or "invented for this example" where the numbers first appear.
 - Do not attach invented numbers to a real study, place, or product.
   A reader may remember them as findings.
-- Choose the few values yourself.
+- Choose the few values yourself,
+  or keep the source's values when you adapt its example.
   Values drawn from a random number generator are simulated data,
   and the [Use real data and compute every number](#use-real-data-and-compute-every-number) section says when to use simulated data.
-- Add an example on real data too,
+- Give the reader a real-data version too.
+  After an example, add an example on real data,
   as the [Show each idea applied and in a figure](#show-each-idea-applied-and-in-a-figure) section requires.
-  Leave it out only when no real dataset that you checked shows the pattern,
-  and say so in the text.
-- Pose a question for the reader to work by hand as an exercise, not as an example,
+  After an exercise to work by hand, add a second exercise on real data,
   as the [Keep each question an exercise, and give examples to definitions and results](exercises.qmd#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section requires.
+  Leave the real-data version out only when no real dataset that you checked shows the pattern,
+  and say so in the text.
 
 ::: {#exm-real-rows-before-invented-numbers}
 
@@ -54,12 +52,11 @@ and shows how to compute a [sample mean](@sds:def-sample-mean).
 > ❌ Suppose that three penguins weigh 3 kg, 4 kg, and 5 kg.
 > Their sample mean is $(3 + 4 + 5) / 3 = 4$ kg.
 >
-> ✅ The first three penguins in the data weigh 3750 g, 3800 g, and 3250 g.
-> Their sample mean is $(3750 + 3800 + 3250) / 3 = 3600$ g.
+> ✅ The sample mean of the body masses of the first three penguins in the data is
+> $(3750 + 3800 + 3250) / 3 = 3600$ g.
 
 A reader can check both means by hand,
 so the invented weights add nothing.
 The ✅ version also shows real values from the data that the rest of the page analyzes.
-In the page's source, inline code writes each of its numbers.
 
 :::

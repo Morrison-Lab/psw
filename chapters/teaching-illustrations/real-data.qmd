@@ -32,8 +32,8 @@ The same method then applies to a [data set](https://morrison-lab.github.io/sds/
 
 - Where an example needs data, use a real dataset
   instead of invented round numbers.
-  The [Use a toy example only when real data cannot make the point](#use-a-toy-example-only-when-real-data-cannot-make-the-point) section, later on this page, gives the exceptions.
   Name its original source, link to where it is published, and cite it.
+  The [Invent numbers only when real data cannot make the point](#invent-numbers-only-when-real-data-cannot-make-the-point) section, later on this page, gives the exceptions.
 - Prefer real data to simulated data in data analysis examples and exercises,
   unless the example or exercise is a simulation study (Ezra, 2026-11-15).
   When adapting material from a source,

@@ -1015,16 +1015,21 @@ Follow its link for the reasons and the exceptions.
 - [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](teaching-illustrations.qmd#use-real-data-and-compute-every-number).
-- Use a [toy example](teaching-illustrations.qmd#use-a-toy-example-only-when-real-data-cannot-make-the-point) only when real data cannot make the point.
+- [Invent numbers](teaching-illustrations.qmd#invent-numbers-only-when-real-data-cannot-make-the-point) only when real data cannot make the point.
   There are three such cases:
-  the reader has to work the steps by hand and no few real rows are simple enough,
-  the real datasets that you checked lack the pattern,
+  the steps have to be worked by hand and you found no real rows with values simple enough,
+  you cannot find the pattern in the datasets that the course and its reference texts use,
   or the pattern is too weak to see in them, even in another variable or in part of a dataset.
-  Say that the numbers are invented if they describe people, animals, or objects,
-  and do not attach them to a real study, place, or product.
-  Choose the few values yourself, not with a random number generator.
-  Add an example on real data too,
-  unless no real dataset that you checked shows the pattern.
+  If you choose a variable or part of a dataset because it shows the pattern,
+  tell the reader.
+  Say that invented numbers are invented,
+  unless they have no real-world meaning.
+  Do not attach them to a real study, place, or product.
+  Choose the few values yourself or keep the source's values,
+  and do not draw them from a random number generator.
+  Give a real-data version too.
+  Leave it out only when no real dataset that you checked shows the pattern,
+  and say so in the text.
 - [Check whether a dataset is simulated](teaching-illustrations.qmd#use-real-data-and-compute-every-number) before presenting it as real,
   and give a classification example an outcome whose classes are recorded in the data,
   not classes cut from a continuous variable.

@@ -31,9 +31,9 @@ and how to pair an exploratory analysis with plots.
 
 {{< include teaching-illustrations/real-data.qmd >}}
 
-## Use a toy example only when real data cannot make the point
+## Invent numbers only when real data cannot make the point
 
-{{< include teaching-illustrations/when-to-use-a-toy-example.qmd >}}
+{{< include teaching-illustrations/when-to-invent-numbers.qmd >}}
 
 ## Pair exploratory data analysis with plots
 
