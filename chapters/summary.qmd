@@ -646,7 +646,8 @@ Follow its link for the reasons and the exceptions.
   including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](note-units.qmd#finish-each-unit-completely),
   so the reader never has to complete a sentence, a step, or an exercise for you.
-- [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
+- [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives)
+  in the definition div rather than in a separate remark or callout.
 - [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](teaching-illustrations.qmd#use-real-data-and-compute-every-number).
