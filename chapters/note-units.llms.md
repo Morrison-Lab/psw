@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 22:11:05 (PST)
+Last modified: 2026-12-26 05:26:36 (PST)
 
 > **NOTE:**
 >
@@ -212,7 +212,7 @@ When several courses or repositories have already written the same definition, t
 Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
 
 - **Sentence.** Write each sentence [in words or in math, not both](../chapters/mathematical-writing.llms.md#write-each-sentence-in-words-or-in-math-not-both), so a hybrid becomes one complete sentence of each kind.
-- **Step.** Give each operation [its own line and justification](notation/one-operation-per-step.qmd), and do not “cancel” several operations as one step.
+- **Step.** Give each operation [its own line and justification](../chapters/derivations.llms.md#one-operation-per-step), and do not “cancel” several operations as one step.
 - **Term.** [Give each defined term its own div](#give-each-defined-term-its-own-div), and keep equalities and equivalences out of the definition by stating them as results.
 - **Result.** [Restate a result](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) first derived in a solution as a theorem after the exercise, so the result stands alone.
 - **Exercise.** [Split an exercise with several parts](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), so each exercise asks for one thing.
