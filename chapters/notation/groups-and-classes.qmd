@@ -44,4 +44,7 @@ $$ {#eq-demographic-parity-groups-classes}
 
 where $a$ and $b$ are groups, and $1$ is a class.
 
+<!-- no-figure: the example is about which word names which variable, so there is nothing to plot -->
+<!-- check-literal-math-letters: ignore-file: A is the group variable of the fairness literature, and a and b are two of its values -->
+
 :::
