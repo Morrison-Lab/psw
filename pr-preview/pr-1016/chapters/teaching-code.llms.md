@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 15:53:09 (PST)
+Last modified: 2026-12-25 20:41:26 (PST)
 
 > **NOTE:**
 >
@@ -139,7 +139,7 @@ This rule applies to every executed code chunk in teaching materials, in every c
 
 A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:
 
-- **Loaded data**: show its first rows, such as `hers |> head()`, which stays short whether the object is a tibble or a data frame.
+- **Loaded data**: show its first rows, such as `hers |> head()`, which stays short whether the object is a tibble or a data frame. Inside a dataset callout (a `#dat-` div), print the dataset itself, as in `hers`, because the page’s table format (`df-print`) already shortens the printout there.
 - **A computed value**: print it.
 - **A defined [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)**: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.
 - **Set-up code**: show what it set up, such as a summary of the variables or settings that it created.

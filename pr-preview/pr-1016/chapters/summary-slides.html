@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 15:53:09 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 20:41:26 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -339,6 +339,8 @@
 <li><p><a href="../chapters/notation.html#writing-out-notational-shorthands">Write out notational shorthands</a>, such as the limits of a sum.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#keep-formulas-inside-sentences">Put words between formulas, and start a sentence with a word</a>, not a symbol.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#name-predicates-in-formulas">Name each predicate inside a formula</a>, <!-- check-literal-math-letters: allow --> as in <span class="math inline">\(\neg E(n)\)</span> with <span class="math inline">\(E(n)\)</span> defined, not as a phrase in words.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#write-logical-symbols-as-words">Write logical symbols as words in prose</a>, and <a href="../chapters/mathematical-writing.html#use-quantifier-symbols-in-displays">as symbols in a displayed equation</a>: “for every” in a sentence, and <span class="math inline">\(\all\)</span> in a display.</p></li>
+<li><p><a href="../chapters/mathematical-writing.html#state-in-the-display-where-the-equation-holds">Give the values for which an equation holds</a> inside the display, when it holds for only some values of a variable, as in <span class="math inline">\(\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]\)</span>.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#put-quantifiers-first">Put each quantifier before the statement it governs</a> when the statement has two quantifiers or a trailing one could attach to more than one clause.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#punctuate-displayed-formulas">Punctuate a displayed formula as part of its sentence</a>: a comma or a period after it, and no colon before it unless the sentence needs one.</p></li>
 <li><p><a href="../chapters/mathematical-writing.html#use-the-present-tense">Use the present tense</a> for what the text states, defines, and shows: “we show”, not “we will show”.</p></li>
@@ -639,7 +641,7 @@
 <li><a href="../chapters/teaching-code.html#include-code-from-files-instead-of-copying-it">Keep one source file for repeated code</a>, and include that file wherever the code is shown.</li>
 <li><a href="../chapters/teaching-code.html#comment-every-code-chunk-to-say-what-and-why">Comment each code chunk</a> with what the code does and why.</li>
 <li><a href="../chapters/teaching-code.html#introduce-every-function-in-a-programming-primer">Introduce each package function in a primer</a> before the course’s chapters use it.</li>
-<li><a href="../chapters/teaching-code.html#show-a-result-from-each-visible-chunk">End each visible chunk with a result</a>: a figure, a table, or console output.</li>
+<li><a href="../chapters/teaching-code.html#show-a-result-from-each-visible-chunk">End each visible chunk with a result</a>: a figure, a table, or console output. Show loaded data with <code>head()</code>, except in a dataset callout, where you print the dataset itself.</li>
 <li>Hide a chunk that checks the page’s own claims with <code>#| include: false</code>, and show the analysis itself (the <a href="../chapters/teaching-code.html#hide-a-chunk-that-checks-the-page">Hide a chunk that checks the page</a> section).</li>
 <li><a href="../chapters/teaching-code.html#show-output-without-warnings-or-messages">Fix the cause of a warning or message</a>, instead of hiding it. Hide a warning only when it is expected and understood. Hide a message only when it cannot be avoided and tells the reader nothing.</li>
 <li><a href="../chapters/teaching-code.html#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it">Set <code>code-fold</code> to <code>show</code></a> when the prose mentions the code, and to <code>true</code> when it does not.</li>

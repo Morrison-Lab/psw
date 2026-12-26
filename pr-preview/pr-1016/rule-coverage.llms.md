@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 15:53:09 (PST)
+Last modified: 2026-12-25 20:41:26 (PST)
 
 > **NOTE:**
 >
@@ -36,7 +36,7 @@ Each rule is in one of three groups:
 | [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 27 | 3 |
-| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 15 | 4 |
+| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 4 | 3 | 1 |
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 10 | 6 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **133** | **184** | **109** |
+| **All chapters** | **133** | **186** | **109** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -161,7 +161,8 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep formulas inside sentences](chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences) | A displayed formula with no sentence around it |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Separate formulas with words](chapters/mathematical-writing.llms.md#separate-formulas-with-words) | Two inline formulas with only a comma or a space between them |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Do not start a sentence with a symbol](chapters/mathematical-writing.llms.md#do-not-start-a-sentence-with-a-symbol) | A sentence that starts with a formula |
-| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Write logical symbols as words](chapters/mathematical-writing.llms.md#write-logical-symbols-as-words) | A logical symbol, such as $\Rightarrow$, in a sentence |
+| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Write logical symbols as words in prose, and as symbols in displays](chapters/mathematical-writing.llms.md#write-logical-symbols-as-words) | A logical symbol, such as $\Rightarrow$, in a sentence |
+| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Use quantifier symbols in displayed equations](chapters/mathematical-writing.llms.md#use-quantifier-symbols-in-displays) | “for every”, “for all”, or “there exists” in words inside a displayed equation |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Put each quantifier before the statement it governs](chapters/mathematical-writing.llms.md#put-quantifiers-first) | A trailing “for every” in a sentence that has a second quantifier |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Tie formulas together with commentary](chapters/mathematical-writing.llms.md#tie-formulas-together-with-commentary) | Two displayed equations with no words between them |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Name each predicate inside a formula](chapters/mathematical-writing.llms.md#name-predicates-in-formulas) | `\text{is ...}` inside a formula, outside set-builder notation |
@@ -169,6 +170,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Introduce a theorem with a sentence](chapters/mathematical-writing.llms.md#introduce-a-theorem-with-a-sentence) | A theorem right after a heading, with no sentence before it |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Lead in to each stage of a sequence with a sentence](chapters/mathematical-writing.llms.md#lead-in-each-stage-with-a-sentence) | A line such as “Step 1:” with no verb |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Punctuate a displayed formula as part of its sentence](chapters/mathematical-writing.llms.md#punctuate-displayed-formulas) | A displayed formula with no comma or period after it |
+| [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [State in the display where the equation holds](chapters/mathematical-writing.llms.md#state-in-the-display-where-the-equation-holds) | A displayed equation with no range, after a sentence that limits a variable’s values, for a reader to judge |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Write numbers according to how they are used](chapters/mathematical-writing.llms.md#write-numbers-according-to-how-they-are-used) | A numeral under ten that is used as an adjective |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep subscripts under control](chapters/mathematical-writing.llms.md#keep-subscripts-under-control) | A subscript on a subscript |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Choose the voice and the person](chapters/mathematical-writing.llms.md#choose-the-voice-and-the-person) | “I” in a mathematical argument |
@@ -384,7 +386,6 @@ These checks run on this guide, but the list of rules names none of them. Either
 | [check-nested-python-calls](https://github.com/Morrison-Lab/gha/tree/main/check-nested-python-calls) | Fails |
 | [check-new-line-breaks](https://github.com/Morrison-Lab/gha/tree/main/check-new-line-breaks) | Fails |
 | [check-ojs-blocks](https://github.com/Morrison-Lab/gha/tree/main/check-ojs-blocks) | Fails |
-| [check-r-head](https://github.com/Morrison-Lab/gha/tree/main/check-r-head) | Fails |
 | [check-swallowed-citations](https://github.com/Morrison-Lab/gha/tree/main/check-swallowed-citations) | Fails |
 | [check-tautological-equations](https://github.com/Morrison-Lab/gha/tree/main/check-tautological-equations) | Fails |
 | [check-typos](https://github.com/Morrison-Lab/gha/tree/main/check-typos) | Fails |

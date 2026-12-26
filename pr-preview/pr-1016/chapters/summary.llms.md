@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 15:53:09 (PST)
+Last modified: 2026-12-25 20:41:26 (PST)
 
 > **NOTE:**
 >
@@ -135,6 +135,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Put words between formulas, and start a sentence with a word](../chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences), not a symbol.
 
 - [Name each predicate inside a formula](../chapters/mathematical-writing.llms.md#name-predicates-in-formulas), as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
+
+- [Write logical symbols as words in prose](../chapters/mathematical-writing.llms.md#write-logical-symbols-as-words), and [as symbols in a displayed equation](../chapters/mathematical-writing.llms.md#use-quantifier-symbols-in-displays): “for every” in a sentence, and $\all$ in a display.
+
+- [Give the values for which an equation holds](../chapters/mathematical-writing.llms.md#state-in-the-display-where-the-equation-holds) inside the display, when it holds for only some values of a variable, as in $\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]$.
 
 - [Put each quantifier before the statement it governs](../chapters/mathematical-writing.llms.md#put-quantifiers-first) when the statement has two quantifiers or a trailing one could attach to more than one clause.
 
@@ -400,7 +404,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Keep one source file for repeated code](../chapters/teaching-code.llms.md#include-code-from-files-instead-of-copying-it), and include that file wherever the code is shown.
 - [Comment each code chunk](../chapters/teaching-code.llms.md#comment-every-code-chunk-to-say-what-and-why) with what the code does and why.
 - [Introduce each package function in a primer](../chapters/teaching-code.llms.md#introduce-every-function-in-a-programming-primer) before the course’s chapters use it.
-- [End each visible chunk with a result](../chapters/teaching-code.llms.md#show-a-result-from-each-visible-chunk): a figure, a table, or console output.
+- [End each visible chunk with a result](../chapters/teaching-code.llms.md#show-a-result-from-each-visible-chunk): a figure, a table, or console output. Show loaded data with `head()`, except in a dataset callout, where you print the dataset itself.
 - Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
 - [Fix the cause of a warning or message](../chapters/teaching-code.llms.md#show-output-without-warnings-or-messages), instead of hiding it. Hide a warning only when it is expected and understood. Hide a message only when it cannot be avoided and tells the reader nothing.
 - [Set `code-fold` to `show`](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it) when the prose mentions the code, and to `true` when it does not.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 15:53:09 (PST)
+Last modified: 2026-12-25 20:41:26 (PST)
 
 > **NOTE:**
 >
@@ -186,8 +186,8 @@ One attribute can supply both. In the audit of gender classifiers by Buolamwini 
 >
 > In the ❌ version, “category” names a value of $\est{\Outvar}$ the first time and a value of $A$ the second time. The ✅ version gives each its own word, and its “where” clause says which variable each word belongs to. The condition in symbols is
 >
-> $$\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b}
-> \quad \text{for all groups } a \text{ and } b,
+> $$\condPr{\est{\Outvar} = 1}{A = a} = \condPr{\est{\Outvar} = 1}{A = b},
+> \quad \all a, b,
 > \tag{1}$$
 >
 > where $a$ and $b$ are groups, and $1$ is a class.

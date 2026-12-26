@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 15:53:09 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 20:41:26 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -511,7 +511,7 @@
 <h4 id="show-a-result-from-each-visible-chunk">Show a result from each visible chunk</h4>
 <p>A code chunk that readers can see should produce a visible result: a figure, a table, or console output. A chunk that only assigns shows code with nothing to connect it to, so the reader cannot check what the code made. End such a chunk with an expression that shows its result:</p>
 <ul>
-<li><strong>Loaded data</strong>: show its first rows, such as <code>hers |&gt; head()</code>, which stays short whether the object is a tibble or a data frame.</li>
+<li><strong>Loaded data</strong>: show its first rows, such as <code>hers |&gt; head()</code>, which stays short whether the object is a tibble or a data frame. Inside a dataset callout (a <code>#dat-</code> div), print the dataset itself, as in <code>hers</code>, because the page’s table format (<code>df-print</code>) already shortens the printout there.</li>
 <li><strong>A computed value</strong>: print it.</li>
 <li><strong>A defined <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a></strong>: call it once on a small example. If the call draws random numbers, check that a later chunk sets its own seed before the next random draw, so that the extra call does not change later results.</li>
 <li><strong>Set-up code</strong>: show what it set up, such as a summary of the variables or settings that it created.</li>
