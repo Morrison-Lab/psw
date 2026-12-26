@@ -50,7 +50,7 @@ A page with math also follows these chapters:
 - [Writing theorems and proofs](https://morrison-lab.github.io/psw/chapters/theorems.html)
 - [Writing mathematics in sentences](https://morrison-lab.github.io/psw/chapters/mathematical-writing.html)
 
-The [summary chapter](https://morrison-lab.github.io/psw/chapters/summary.html) lists the main rules in one place.
+The [summary chapter](https://morrison-lab.github.io/psw/chapters/summary.html) lists every rule of the book in one place.
 
 Follow four habits as you edit:
 

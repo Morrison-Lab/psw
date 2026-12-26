@@ -155,7 +155,7 @@ and the other chapters in four groups:
   - [Writing for code review and software](software-text.qmd)
   - [Writing to clarify your thinking](writing-to-think.qmd)
 
-The [Summary](summary.qmd) lists the book's main rules
+The [Summary](summary.qmd) chapter lists every rule of the book
 as a checklist for revising a draft.
 
 # How to read the book
