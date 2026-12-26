@@ -5,6 +5,8 @@ both help students learn [@pashler2007, recommendations 3 and 4].
 - Give every definition, method and result at least one applied example
   that computes it on real data,
   so the reader sees what the idea does before or beside the algebra.
+  The one exception is an idea whose pattern no real dataset that you checked shows,
+  as the [Use a toy example only when real data cannot make the point](#use-a-toy-example-only-when-real-data-cannot-make-the-point) section says.
 - Follow every abstract div directly with a concrete `#exm-` div.
   The rule covers each `#def-`, `#thm-`, `#lem-`, `#cor-` and similar div.
   The example of a related result does not exempt a definition:

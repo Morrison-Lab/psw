@@ -24,11 +24,16 @@ The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching 
 
 These rules cover what kind of data an example uses,
 how the notes show the data and compute each number,
+when an example may use invented numbers,
 and how to pair an exploratory analysis with plots.
 
 ## Use real data and compute every number <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#use-real-data-and-compute-every-number}
 
 {{< include teaching-illustrations/real-data.qmd >}}
+
+## Use a toy example only when real data cannot make the point
+
+{{< include teaching-illustrations/when-to-use-a-toy-example.qmd >}}
 
 ## Pair exploratory data analysis with plots
 

@@ -1015,6 +1015,16 @@ Follow its link for the reasons and the exceptions.
 - [Lead with the simplest correct form of a definition](note-units.qmd#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](note-units.qmd#reuse-one-written-version-of-each-result).
 - [Use real data and compute every number](teaching-illustrations.qmd#use-real-data-and-compute-every-number).
+- [Use a toy example only when real data cannot make the point](teaching-illustrations.qmd#use-a-toy-example-only-when-real-data-cannot-make-the-point).
+  There are three such cases:
+  the reader has to work the steps by hand and no few real rows are simple enough,
+  the real datasets that you checked lack the pattern,
+  or the pattern is too weak to see in them, even in another variable or in part of a dataset.
+  Say that the numbers are invented if they describe people, animals, or things,
+  and do not attach them to a real study, place, or product.
+  Choose the few values yourself, not with a random number generator.
+  Add an example on real data too,
+  unless no real dataset that you checked shows the pattern.
 - [Check whether a dataset is simulated](teaching-illustrations.qmd#use-real-data-and-compute-every-number) before presenting it as real,
   and give a classification example an outcome whose classes are recorded in the data,
   not classes cut from a continuous variable.
