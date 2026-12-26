@@ -99,8 +99,9 @@ without sending the reader through the comparison with residuals.
 
 <!-- no-figure: the example is about which div holds a claim, so there is no data to plot -->
 
-The probability notes had a remark titled "Mean zero holds by definition".
-It claimed that requiring the noise to have mean zero does not change which distributions the data can have, and argued for the claim in several sentences. <!-- check-term-links: allow: the quoted remark's subject, not a use of the terms -->
+[The probability notes](https://morrison-lab.github.io/pds/) had a remark titled "Mean zero holds by definition".
+It claimed that requiring the noise to have mean zero does not change which distributions the data can have, <!-- check-term-links: allow: the quoted remark's subject, not a use of the terms -->
+and argued for the claim in several sentences.
 It displayed no equation, so the check said nothing, and four rounds of review passed it too.
 
 > ❌ One remark makes the claim and argues for it.

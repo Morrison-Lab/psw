@@ -636,7 +636,8 @@ Follow its link for the reasons and the exceptions.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark.
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
-  and keep every theorem out of a remark.
+  and keep every theorem out of a remark,
+  including a claim that a remark [argues for in words, with no equation](note-units.qmd#exm-argued-remark).
 - [Finish every unit that you start](note-units.qmd#finish-each-unit-completely),
   so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives).
