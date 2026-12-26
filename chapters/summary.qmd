@@ -645,6 +645,14 @@ Follow its link for the reasons and the exceptions.
   and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [Use a remark for commentary on the math](note-units.qmd#choose-a-remark-or-a-callout-by-what-the-block-is-about),
   and use a callout for guidance to the reader.
+- [Give a comment a block of its own](note-units.qmd#move-comments-out-of-results),
+  outside the definition, result, or example that it comments on.
+  Choose its new block from what it says:
+  a result with a proof for a new claim, a definition for the meaning of another term,
+  an example for one concrete case, a callout for a common mistake or software advice,
+  and a remark for a comment that adds no claim.
+  A restatement in words or symbols, a synonym, the credit for the source,
+  and the working of an example stay in the div.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark.
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),

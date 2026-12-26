@@ -33,6 +33,10 @@ These rules cover which blocks go in a div or callout, and which type each one t
 
 {{< include note-units/prose-or-div.qmd >}}
 
+## Move each comment out of a definition, result, or example {#move-comments-out-of-results}
+
+{{< include note-units/comments-out-of-results.qmd >}}
+
 # Writing each unit
 
 These rules cover how much one unit holds,
