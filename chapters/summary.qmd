@@ -233,7 +233,7 @@ Follow its link for the reasons and the exceptions.
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Explain each arbitrary choice in an analysis](supporting-claims.qmd#explain-analysis-choices),
   such as a bin width or a cutoff.
-  State what you chose, what the alternatives were, and why you chose this one.
+  State in detail what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Check each argument for reasoning errors](supporting-claims.qmd#check-for-fallacies):
