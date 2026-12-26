@@ -160,9 +160,11 @@ and the definition itself still comes from your own text and its traditional ref
 
 :::
 
-# Copy from a source with care <!-- not-a-rule: the heading only groups the sections under it -->
+# Use a source's own words carefully <!-- not-a-rule: the heading only groups the sections under it -->
 
-Words, quotations, and names taken from a source need a check against that source.
+Decide which words to take from a source,
+check them against it,
+and present them without drawing attention away from the content.
 
 {{< slidebreak >}}
 
@@ -250,16 +252,40 @@ Uncertainty about who said a line is not evidence about who said it.
 
 {{< slidebreak >}}
 
+## Put the content first
+
+Headings and sentences should name the topic, not its author:
+"A formal definition of machine learning",
+not "Mitchell's definition".
+Follow a quotation with its citation alone,
+without commentary on who said it or where it was repeated.
+Do not narrate the source's materials either,
+such as which slides or chapter the words open:
+set the quotation off as a block quote,
+end it with the citation,
+and go on with the content (Ezra, 2026-11-24).
+The citation already says who wrote the words and where.
+
+> ❌ Hastie and Tibshirani open their slides on this topic with
+> "The truth is never linear!"
+> \[3\].
+>
+> ✅
+>
+> > The truth is never linear!
+> > \[3\]
+
+{{< slidebreak >}}
+
 ## Copy organization names from their source
 
 When a bibliography entry names an organization,
 copy the name from the organization's own page (its about page, README or footer)
 rather than expanding an acronym from memory.
 
-# Link and cite beside the claim <!-- not-a-rule: the heading only groups the sections under it -->
+# Point the reader to the source <!-- not-a-rule: the heading only groups the sections under it -->
 
-A link or a citation belongs next to the words it supports,
-in the shortest form that identifies the source.
+A link or a citation takes the reader to the right place without a search.
 
 {{< slidebreak >}}
 
@@ -809,31 +835,6 @@ and never fill in a title, volume, or page number from memory.
 > A modern treatment is in @blitzstein2019introduction.
 
 ::::
-
-{{< slidebreak >}}
-
-## Put the content first
-
-Headings and sentences should name the topic, not its author:
-"A formal definition of machine learning",
-not "Mitchell's definition".
-Follow a quotation with its citation alone,
-without commentary on who said it or where it was repeated.
-Do not narrate the source's materials either,
-such as which slides or chapter the words open:
-set the quotation off as a block quote,
-end it with the citation,
-and go on with the content (Ezra, 2026-11-24).
-The citation already says who wrote the words and where.
-
-> ❌ Hastie and Tibshirani open their slides on this topic with
-> "The truth is never linear!"
-> \[3\].
->
-> ✅
->
-> > The truth is never linear!
-> > \[3\]
 
 {{< slidebreak >}}
 
