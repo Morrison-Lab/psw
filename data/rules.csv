@@ -193,7 +193,8 @@ submission-checklist,Submission checklist,manuscript-submission.qmd,submission-c
 keep-formulas-inside-sentences,Keep formulas inside sentences,mathematical-writing.qmd,keep-formulas-inside-sentences,2026-10-16,psw#204,,,
 separate-formulas-with-words,Separate formulas with words,mathematical-writing.qmd,separate-formulas-with-words,2026-10-16,psw#204,,,
 do-not-start-a-sentence-with-a-symbol,Do not start a sentence with a symbol,mathematical-writing.qmd,do-not-start-a-sentence-with-a-symbol,2026-10-16,psw#204,,,
-write-logical-symbols-as-words,Write logical symbols as words,mathematical-writing.qmd,write-logical-symbols-as-words,2026-10-16,psw#204,,,
+write-logical-symbols-as-words,"Write logical symbols as words in prose, and as symbols in displays",mathematical-writing.qmd,write-logical-symbols-as-words,2026-10-16,psw#204,,,
+use-quantifier-symbols-in-displays,Use quantifier symbols in displayed equations,mathematical-writing.qmd,use-quantifier-symbols-in-displays,2026-12-25,psw#1024,,,
 put-quantifiers-first,Put each quantifier before the statement it governs,mathematical-writing.qmd,put-quantifiers-first,2026-12-17,psw#843,,,
 test-the-sentence-with-the-formulas-removed,Test the sentence with the formulas removed,mathematical-writing.qmd,test-the-sentence-with-the-formulas-removed,2026-10-16,psw#204,,,
 tie-formulas-together-with-commentary,Tie formulas together with commentary,mathematical-writing.qmd,tie-formulas-together-with-commentary,2026-10-16,psw#204,,,
@@ -208,6 +209,7 @@ introduce-a-theorem-with-a-sentence,Introduce a theorem with a sentence,mathemat
 lead-in-each-stage-with-a-sentence,Lead in to each stage of a sequence with a sentence,mathematical-writing.qmd,lead-in-each-stage-with-a-sentence,2026-12-04,psw#772,,,
 display-and-number-the-formulas-that-matter,Display and number the formulas that matter,mathematical-writing.qmd,display-and-number-the-formulas-that-matter,2026-10-16,psw#204,,,check-key-equations-displayed check-equation-labels check-equation-runs
 punctuate-displayed-formulas,Punctuate a displayed formula as part of its sentence,mathematical-writing.qmd,punctuate-displayed-formulas,2026-12-17,psw#843,,,
+state-in-the-display-where-the-equation-holds,State in the display where the equation holds,mathematical-writing.qmd,state-in-the-display-where-the-equation-holds,2026-12-25,psw#1024,,,
 write-numbers-according-to-how-they-are-used,Write numbers according to how they are used,mathematical-writing.qmd,write-numbers-according-to-how-they-are-used,2026-10-16,psw#204,,,
 keep-subscripts-under-control,Keep subscripts under control,mathematical-writing.qmd,keep-subscripts-under-control,2026-10-16,psw#204,,,
 choose-the-voice-and-the-person,Choose the voice and the person,mathematical-writing.qmd,choose-the-voice-and-the-person,2026-10-16,psw#204,,,
