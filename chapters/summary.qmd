@@ -172,6 +172,13 @@ Follow its link for the reasons and the exceptions.
 - [Name each predicate inside a formula](mathematical-writing.qmd#name-predicates-in-formulas),
   <!-- check-literal-math-letters: allow -->
   as in $\neg E(n)$ with $E(n)$ defined, not as a phrase in words.
+- [Write logical symbols as words in prose](mathematical-writing.qmd#write-logical-symbols-as-words),
+  and [as symbols in a displayed equation](mathematical-writing.qmd#use-quantifier-symbols-in-displays):
+  "for every" in a sentence, and $\all$ in a display.
+- [Give the values for which an equation holds](mathematical-writing.qmd#state-in-the-display-where-the-equation-holds)
+  inside the display,
+  when it holds for only some values of a variable,
+  as in $\antideriv'(\realvar) = \genfnf{\realvar}, \ \all \realvar \in [\lowend, \highend]$.
 - [Put each quantifier before the statement it governs](mathematical-writing.qmd#put-quantifiers-first)
   when the statement has two quantifiers or a trailing one could attach to more than one clause.
 - [Punctuate a displayed formula as part of its sentence](mathematical-writing.qmd#punctuate-displayed-formulas):
@@ -763,6 +770,7 @@ Follow its link for the reasons and the exceptions.
   before the course's chapters use it.
 - [End each visible chunk with a result](teaching-code.qmd#show-a-result-from-each-visible-chunk):
   a figure, a table, or console output.
+  Show loaded data with `head()`, except in a dataset callout, where you print the dataset itself.
 - Hide a chunk that checks the page's own claims with `#| include: false`,
   and show the analysis itself
   (the [Hide a chunk that checks the page](teaching-code.qmd#hide-a-chunk-that-checks-the-page) section).

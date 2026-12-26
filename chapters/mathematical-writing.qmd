@@ -62,12 +62,40 @@ Start with a word, such as the name of the object.
 
 :::
 
-## Write logical symbols as words
+## Write logical symbols as words in prose, and as symbols in displays <!-- check-and-in-titles: allow: the two halves are one choice, made by where the statement sits --> {#write-logical-symbols-as-words}
 
 In prose, write "implies", "for every" and "there exists",
 not $\Rightarrow$, $\forall$ and $\exists$.
 The same goes for the symbols for "therefore" and "such that".
 Keep the symbols in a work on logic.
+
+[]{#use-quantifier-symbols-in-displays}
+In a displayed equation, prefer the symbols:
+$\all$ instead of "for every", and $\exists$ instead of "there exists"
+(Ezra, 2026-12-25).
+A display is already written in symbols,
+so a phrase such as "for every" inside it makes the reader switch between two languages.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-quantifier-symbols-in-displays}
+
+# Writing a quantifier in a sentence, then in a display
+
+> ❌ $\all \vx$, the [norm](@lads:def-norm) of $\vx$ is nonnegative:
+>
+> $$\norm{\vx} \ge 0 \quad \text{for every } \vx \in \reals^2.$$ {#eq-quantifier-words-in-display}
+>
+> ✅ For every [vector](@lads:def-real-coordinate-space) $\vx$, the norm of $\vx$ is nonnegative:
+>
+> $$\norm{\vx} \ge 0, \quad \all \vx \in \reals^2.$$ {#eq-quantifier-symbol-in-display}
+
+The ❌ version has each form in the wrong place:
+the symbol is in the sentence, and the words are in the display.
+In the ✅ version the sentence is all words, and the display is all symbols.
+
+<!-- no-figure: the choice between a word and a symbol has nothing to plot -->
+
+:::
 
 []{#put-quantifiers-first}
 Put each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) before the statement it governs
@@ -393,7 +421,8 @@ The ✅ version gives it a line of its own.
 
 :::
 
-[]{#punctuate-displayed-formulas}
+## Punctuate a displayed formula as part of its sentence {#punctuate-displayed-formulas}
+
 A displayed formula is part of the sentence around it,
 so it ends with the punctuation that the sentence needs at that point:
 a comma when the sentence goes on after the display,
@@ -424,6 +453,10 @@ Read aloud, the ✅ version is one sentence.
 <!-- no-figure: punctuation has nothing to plot -->
 
 :::
+
+## State in the display where the equation holds
+
+{{< include mathematical-writing/range-in-display.qmd >}}
 
 # Write numbers according to how they are used
 

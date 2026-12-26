@@ -6,6 +6,8 @@ End such a chunk with an expression that shows its result:
 
 - **Loaded data**: show its first rows, such as `hers |> head()`,
   which stays short whether the object is a tibble or a data frame.
+  Inside a dataset callout (a `#dat-` div), print the dataset itself, as in `hers`,
+  because the page's table format (`df-print`) already shortens the printout there.
 - **A computed value**: print it.
 - **A defined [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)**: call it once on a small example.
   If the call draws random numbers,
