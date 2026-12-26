@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 13:24:19 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 13:48:04 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -440,7 +440,7 @@
 </section>
 <section class="slide level2">
 
-<p>These rules cover when to pose an exercise instead of giving an example or a step, which exercises follow each example, and how later problem sets return to earlier units.</p>
+<p>These rules cover when to pose an exercise instead of giving an example or a step, which exercises follow each example, where repeated versions of one question go, and how later problem sets return to earlier units.</p>
 <h3 data-number="2.1" id="keep-each-question-an-exercise-and-give-examples-to-definitions-and-results"><span class="header-section-number">2.1</span> Keep each question an exercise, and give examples to definitions and results <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --></h3>
 </section>
 <section class="slide level2">
@@ -451,7 +451,7 @@
 <li>Give an <code>#exm-</code> div one concrete case: named objects, numbers, or data. A statement that holds for every input, every distribution, or every learning algorithm is a result, so put it in a <code>#prp-</code> or <code>#thm-</code> div with a proof, and follow it with an example (Ezra, 2026-12-02, on lds#3582: “is this an example or a result?”). No check catches a general statement written as an example, because it can be worded as “apply the definition to …”, with no lexical sign that it covers every case, so the reviewer asks of each new <code>#exm-</code> div which concrete case it works.</li>
 <li>Keep a small question that the reader can work by hand as an <code>#exr-</code> div with its <code>#sol-</code> div. Do not turn it into an <code>#exm-</code> div because its answer is short.</li>
 <li>Put any real-data version of the same question right after the hand-worked exercise’s solution, as a second exercise with its own solution. The hand-worked version practices the method on numbers small enough to follow, and the real-data version practices applying the method to data with code.</li>
-<li>A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.</li>
+<li>A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank, as the <a href="#/limit-the-repeats-of-one-example-or-exercise">Limit the repeats of one example or exercise</a> section describes.</li>
 </ul>
 <div id="exm-toy-then-real-exercise" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (A hand-worked exercise followed by its real-data version)</strong></span> &nbsp;</p>
@@ -558,7 +558,45 @@
 </blockquote>
 <p>The reader sees the method once in full, then supplies one step, then does every step.</p>
 </div>
-<h3 data-number="2.5" id="revisit-earlier-units-in-later-exercises"><span class="header-section-number">2.5</span> Revisit earlier units in later exercises</h3>
+<h3 data-number="2.5" id="limit-the-repeats-of-one-example-or-exercise"><span class="header-section-number">2.5</span> Limit the repeats of one example or exercise</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<p>Two versions of an example or exercise repeat each other when they teach the same idea in the same way and only their numbers or data differ. A student can finish such copies by repeating the first answer, as the <a href="../chapters/teaching.html#vary-the-practice-on-one-skill">Vary the practice on one skill</a> section says. Homework and exams need questions that students have not seen solved, so the extra versions are more useful there than in the notes.</p>
+<p>Sort the repeated versions into these places, in order (Ezra, 2026-11-19; amended 2026-11-20):</p>
+<ol type="1">
+<li><strong>First version:</strong> a worked example in the notes, in an <code>#exm-</code> div, if it illustrates a definition or <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>. Otherwise, pose it as an exercise in the notes, as the <a href="#/keep-each-question-an-exercise-and-give-examples-to-definitions-and-results">Keep each question an exercise, and give examples to definitions and results</a> section requires.</li>
+<li><strong>Second version:</strong> an exercise in the notes, with its solution. This exercise can be the practice exercise that the <a href="#/follow-every-example-with-an-exercise-and-solution">Follow every example with an exercise and solution</a> section asks for.</li>
+<li><strong>Third version:</strong> possibly a lab exercise, if the course has a lab on the topic.</li>
+<li><strong>All other versions:</strong> the exercise bank. The bank holds questions for homework and exams, and students cannot open it.</li>
+</ol>
+<p>If no lab uses the third version, it goes to the bank too.</p>
+<ul>
+<li>Do not reuse an example or exercise from the notes in a lab. Give the lab its own numbers or data. A lab that <a href="../chapters/teaching-code.html#write-labs-for-both-languages-and-any-computer">follows a textbook’s lab</a> keeps the book’s exercises and data. If a version in the notes repeats one of those exercises with the same numbers or data, change the version in the notes.</li>
+<li>When you move a version to the bank, move its solution too, and leave no copy of either in the notes. Do not keep the version as an outtake file either, because the bank keeps it.</li>
+<li>Before you grade a version whose solution the notes once showed, give it new numbers or data. Students may still have the old solution.</li>
+</ul>
+<p>Keep in the notes any versions that differ in more than their numbers or data. These versions do not repeat each other:</p>
+<ul>
+<li>a hand-worked exercise and its real-data version;</li>
+<li>an exercise that <a href="#/ask-before-defining">asks the question before a definition</a>, compared with the example or the practice exercise after that definition;</li>
+<li>exercises whose cases change what the student must do.</li>
+</ul>
+<p>A <a href="#/fade-worked-examples-into-exercises">faded series</a> is an exception to the limit of two versions in the notes. It keeps one worked example, one partly worked exercise, and one exercise with no help, because the reader does more of the work each time. In a faded series, a second exercise with the same amount of help is a repeat. If the course has a lab on the topic, the next version after the series may be a lab exercise.</p>
+<div id="exm-repeated-versions" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Sorting four versions of one question)</strong></span> &nbsp;</p>
+<!-- check-page-figures: allow: the example is about where exercises go, which no figure shows -->
+<!-- no-figure: the example sorts exercises into places, which no plot shows -->
+<!-- check-example-placement: allow: the example illustrates the rule of this section, which is not a definition -->
+<blockquote>
+<p>❌ A page of notes defines the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-median" class="cross-site-xref">sample median</a>. A worked example then finds the median height in a survey. Three exercises with solutions ask for the median weight, the median age, and the median income in the same survey.</p>
+</blockquote>
+<blockquote>
+<p>✅ The page keeps the example on height and the exercise on weight. The lab asks for the median age, in a survey that the page does not use. The exercise on income moves to the exercise bank with its solution. The moved exercise gets new data before a homework assignment or an exam uses it, because the page once showed its solution.</p>
+</blockquote>
+<p>The reader of the page still sees the method once and practices it once. The lab and the graded question each ask for a median that the page never computed.</p>
+</div>
+<h3 data-number="2.6" id="revisit-earlier-units-in-later-exercises"><span class="header-section-number">2.6</span> Revisit earlier units in later exercises</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 

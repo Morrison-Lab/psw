@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:24:19 (PST)
+Last modified: 2026-12-26 13:48:04 (PST)
 
 > **NOTE:**
 >
@@ -25,7 +25,7 @@ These rules apply to all teaching materials, in every course and every teaching 
 - When the versions of an analysis in different languages draw random numbers, draw them with [`SyncRNG`](https://github.com/GjjvdBurg/SyncRNG) from the same seed, or synchronize them by a similar method, so that every tab draws the same numbers (Ezra, 2026-11-15). `SyncRNG` runs the same generator in R and in Python. Each language’s own generator draws different numbers from the same seed, so R’s `set.seed()` and the `random_state` argument in pandas would give the tabs different samples, splits, and results.
 - Write the R code with [tidymodels](https://www.tidymodels.org/), or show tidymodels and base R side by side. Do not give base R alone. [ISLR-tidymodels-labs](https://github.com/Morrison-Lab/ISLR-tidymodels-labs) shows the style.
 - When a lab follows a textbook’s lab, use the book’s exercises, data and fitting functions, in the book’s order. For the ISL labs, fit Python models with `statsmodels`’ `sm.OLS`, as [ISLP_labs](https://github.com/intro-stat-learning/ISLP_labs) does. If an exercise departs from the book, say why in the lab.
-- Never throw away an exercise you replace. Either keep both exercises, or keep the replaced one as an outtake: leave its file in place and stop including it.
+- Never throw away an exercise you replace. Either keep both exercises, or keep the replaced one as an outtake: leave its file in place and stop including it. An exercise that moves to an exercise bank is an exception, as the [Limit the repeats of one example or exercise](../chapters/exercises.llms.md#limit-the-repeats-of-one-example-or-exercise) section says.
 - Make a lab section’s exercises apply the method in its heading (Ezra, 2026-11-12). A lab section on discriminant analysis has the reader fit a discriminant analysis model and interpret it. Loading and exploring the data come before those exercises, not instead of them. A lab section whose exercises never use its method gives the reader no practice with that method.
 - Tell students where to get the data.
 - Point students only to places they can open. Students read a course’s published site, not its repository, which is often private. So never send them to a file in the repository, to a `github.com` link into a private repository, or to “the copy in this repository”. Link a data file from the published site, from a public repository or package, or from the data’s original public source.

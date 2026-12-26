@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:24:19 (PST)
+Last modified: 2026-12-26 13:48:04 (PST)
 
 > **NOTE:**
 >
@@ -101,7 +101,7 @@ When a prompt asks several questions, answer each one in its own paragraph, or i
 
 # 2 Placing exercises in the notes
 
-These rules cover when to pose an exercise instead of giving an example or a step, which exercises follow each example, and how later problem sets return to earlier units.
+These rules cover when to pose an exercise instead of giving an example or a step, which exercises follow each example, where repeated versions of one question go, and how later problem sets return to earlier units.
 
 ## 2.1 Keep each question an exercise, and give examples to definitions and results
 
@@ -111,7 +111,7 @@ A worked example shows what a definition or a result says in one concrete case. 
 - Give an `#exm-` div one concrete case: named objects, numbers, or data. A statement that holds for every input, every distribution, or every learning algorithm is a result, so put it in a `#prp-` or `#thm-` div with a proof, and follow it with an example (Ezra, 2026-12-02, on lds#3582: “is this an example or a result?”). No check catches a general statement written as an example, because it can be worded as “apply the definition to …”, with no lexical sign that it covers every case, so the reviewer asks of each new `#exm-` div which concrete case it works.
 - Keep a small question that the reader can work by hand as an `#exr-` div with its `#sol-` div. Do not turn it into an `#exm-` div because its answer is short.
 - Put any real-data version of the same question right after the hand-worked exercise’s solution, as a second exercise with its own solution. The hand-worked version practices the method on numbers small enough to follow, and the real-data version practices applying the method to data with code.
-- A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank.
+- A hand-worked version and a real-data version of one question practice different skills, so they do not count as repeats of each other. Keep both in the notes, even when other versions with different numbers or data move to an exercise bank, as the [Limit the repeats of one example or exercise](#limit-the-repeats-of-one-example-or-exercise) section describes.
 
 > **NOTE:**
 >
@@ -226,7 +226,42 @@ Within a unit, give the reader less of each successive solution. A novice who so
 >
 > The reader sees the method once in full, then supplies one step, then does every step.
 
-## 2.5 Revisit earlier units in later exercises
+## 2.5 Limit the repeats of one example or exercise
+
+Two versions of an example or exercise repeat each other when they teach the same idea in the same way and only their numbers or data differ. A student can finish such copies by repeating the first answer, as the [Vary the practice on one skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill) section says. Homework and exams need questions that students have not seen solved, so the extra versions are more useful there than in the notes.
+
+Sort the repeated versions into these places, in order (Ezra, 2026-11-19; amended 2026-11-20):
+
+1.  **First version:** a worked example in the notes, in an `#exm-` div, if it illustrates a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). Otherwise, pose it as an exercise in the notes, as the [Keep each question an exercise, and give examples to definitions and results](#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section requires.
+2.  **Second version:** an exercise in the notes, with its solution. This exercise can be the practice exercise that the [Follow every example with an exercise and solution](#follow-every-example-with-an-exercise-and-solution) section asks for.
+3.  **Third version:** possibly a lab exercise, if the course has a lab on the topic.
+4.  **All other versions:** the exercise bank. The bank holds questions for homework and exams, and students cannot open it.
+
+If no lab uses the third version, it goes to the bank too.
+
+- Do not reuse an example or exercise from the notes in a lab. Give the lab its own numbers or data. A lab that [follows a textbook’s lab](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) keeps the book’s exercises and data. If a version in the notes repeats one of those exercises with the same numbers or data, change the version in the notes.
+- When you move a version to the bank, move its solution too, and leave no copy of either in the notes. Do not keep the version as an outtake file either, because the bank keeps it.
+- Before you grade a version whose solution the notes once showed, give it new numbers or data. Students may still have the old solution.
+
+Keep in the notes any versions that differ in more than their numbers or data. These versions do not repeat each other:
+
+- a hand-worked exercise and its real-data version;
+- an exercise that [asks the question before a definition](#ask-before-defining), compared with the example or the practice exercise after that definition;
+- exercises whose cases change what the student must do.
+
+A [faded series](#fade-worked-examples-into-exercises) is an exception to the limit of two versions in the notes. It keeps one worked example, one partly worked exercise, and one exercise with no help, because the reader does more of the work each time. In a faded series, a second exercise with the same amount of help is a repeat. If the course has a lab on the topic, the next version after the series may be a lab exercise.
+
+> **NOTE:**
+>
+> **Example 6 (Sorting four versions of one question)**  
+>
+> > ❌ A page of notes defines the [sample median](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-median). A worked example then finds the median height in a survey. Three exercises with solutions ask for the median weight, the median age, and the median income in the same survey.
+>
+> > ✅ The page keeps the example on height and the exercise on weight. The lab asks for the median age, in a survey that the page does not use. The exercise on income moves to the exercise bank with its solution. The moved exercise gets new data before a homework assignment or an exam uses it, because the page once showed its solution.
+>
+> The reader of the page still sees the method once and practices it once. The lab and the graded question each ask for a median that the page never computed.
+
+## 2.6 Revisit earlier units in later exercises
 
 Include in each problem set a few exercises that use methods from earlier units. Students remember material longer when they meet it again after a delay, and answering questions on earlier material helps more than rereading it. The practice guide from the Institute of Education Sciences rates the evidence for spacing as moderate and for quizzes that re-expose students to key content as strong ([Pashler et al. 2007](#ref-pashler2007), recommendations 1 and 5b). Of ten study techniques in one review, only practice testing and distributed practice earned the top rating of high utility ([Dunlosky et al. 2013](#ref-dunlosky2013)).
 

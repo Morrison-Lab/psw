@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:24:19 (PST)
+Last modified: 2026-12-26 13:48:04 (PST)
 
 > **NOTE:**
 >
@@ -31,7 +31,7 @@ Each rule is in one of three groups:
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
-| [Writing exercises](chapters/exercises.llms.md) | 4 | 2 | 3 |
+| [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 10 | 6 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **136** | **186** | **107** |
+| **All chapters** | **136** | **187** | **107** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -110,6 +110,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing derivations](chapters/derivations.llms.md) | [Color where a result is used](chapters/derivations.llms.md#color-where-a-result-is-used) | A colored result that loses its color in a later step |
 | [Writing exercises](chapters/exercises.llms.md) | [Leave a step to the reader only as an exercise](chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise) | “left to the reader” and similar phrases outside an exercise |
 | [Writing exercises](chapters/exercises.llms.md) | [Follow every example with an exercise and solution](chapters/exercises.llms.md#follow-every-example-with-an-exercise-and-solution) | An example with no exercise and solution right after it |
+| [Writing exercises](chapters/exercises.llms.md) | [Limit the repeats of one example or exercise](chapters/exercises.llms.md#limit-the-repeats-of-one-example-or-exercise) | Three or more examples or exercises whose wording matches once numbers, math, and code are masked, for a reader to judge |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Functions and their values](chapters/functions-variables.llms.md#functions-and-their-values) | “the function $f(x)$” and similar phrases |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Types of functions and procedures](chapters/functions-variables.llms.md#types-of-functions-and-procedures) | “a map from” and “the map”, for a reader to judge |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Name a function’s domain and codomain in words, with “from” and “to”](chapters/functions-variables.llms.md#naming-domain-and-codomain) | A function definition with no “from” and “to”, or no arrow notation |
