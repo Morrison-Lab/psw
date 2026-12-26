@@ -345,7 +345,7 @@ manipulate-data-with-dplyr-not-base-r,"Manipulate data with dplyr, not base R",t
 include-code-from-files-instead-of-copying-it,Include code from files instead of copying it,teaching-code.qmd,include-code-from-files-instead-of-copying-it,2026-10-14,psw#197,,,
 comment-every-code-chunk-to-say-what-and-why,Comment every code chunk to say what and why,teaching-code.qmd,comment-every-code-chunk-to-say-what-and-why,2026-10-10,psw#161,,,
 introduce-every-function-in-a-programming-primer,Introduce every function in a programming primer,teaching-code.qmd,introduce-every-function-in-a-programming-primer,2026-10-13,psw#178,,,
-show-a-result-from-each-visible-chunk,Show a result from each visible chunk,teaching-code.qmd,show-a-result-from-each-visible-chunk,2026-12-22,psw#868,,shared/writing/quarto-visible-chunk-results.md,check-silent-chunks
+show-a-result-from-each-visible-chunk,Show a result from each visible chunk,teaching-code.qmd,show-a-result-from-each-visible-chunk,2026-12-22,psw#868,,shared/writing/quarto-visible-chunk-results.md,check-silent-chunks check-r-head
 hide-a-chunk-that-checks-the-page,Hide a chunk that checks the page,teaching-code.qmd,hide-a-chunk-that-checks-the-page,2026-12-22,psw#868,,,
 show-output-without-warnings-or-messages,Show output without warnings or messages,teaching-code.qmd,show-output-without-warnings-or-messages,2026-11-15,psw#651,,shared/writing/no-code-messages.md,check-code-messages
 set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it,Set code-fold by what the code does and whether the prose mentions it,teaching-code.qmd,set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it,2026-10-17,psw#247,,,check-code-fold
