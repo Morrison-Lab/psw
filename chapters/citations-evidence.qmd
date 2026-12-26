@@ -959,7 +959,8 @@ Each of these phrases tells the reader that a source exists and withholds it,
 so the reader can neither check the claim nor read further.
 
 When a claim has no source in your draft, find one.
-Start with where the claim came from, such as a slide, a paper, or an earlier version of the page,
+Start with where the claim came from, such as a paper, another author's slides,
+or a source that an earlier version of the page cited,
 because that origin is often the right source to cite.
 If the origin does not support the claim,
 search the books and papers that the project already cites, then the literature,
