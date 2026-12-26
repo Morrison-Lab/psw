@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 06:48:59 (PST)
+Last modified: 2026-12-26 08:38:01 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -678,9 +678,16 @@ When you find an existing credit to your own work, remove it and add or keep a l
 
 # 20 Name the source of every attribution
 
-Name the person, book, paper, or site that makes a claim. Do not write “some authors”, “some people”, “many researchers”, “studies have shown”, “it is well known”, or “experts agree”. Each of these phrases tells the reader that a source exists and withholds it, so the reader can neither check the claim nor read further.
+Name the person, book, paper, or site that makes a claim. Do not write phrases such as these:
 
-When a claim has no source in your draft, find one. Search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or [hedge](../chapters/avoid-cliches.llms.md#def-hedge) it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.
+- “some authors”, “some people”, or “many researchers”
+- “studies have shown” or “experts agree”
+- “it is well known” or “it is commonly said”
+- “instructors often observe” or “in practice, people find”
+
+Each of these phrases tells the reader that a source exists and withholds it, so the reader can neither check the claim nor read further.
+
+When a claim has no source in your draft, find one. Start with where the claim came from, such as a paper, another author’s slides, or a source that an earlier version of the page cited, because that origin is often the right source to cite. If the origin does not support the claim, search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or [hedge](../chapters/avoid-cliches.llms.md#def-hedge) it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.
 
 If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.
 

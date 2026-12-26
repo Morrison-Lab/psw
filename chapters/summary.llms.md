@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 06:48:59 (PST)
+Last modified: 2026-12-26 08:38:01 (PST)
 
 > **NOTE:**
 >
@@ -171,7 +171,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Support every claim](../chapters/supporting-claims.llms.md#why-claims-need-support) with a citation, with data, or with an argument that the reader can check.
 - [Claim only what the argument needs](../chapters/supporting-claims.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](../chapters/supporting-claims.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
-- [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State what you chose, what the alternatives were, and why you chose this one.
+- [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State in detail what you chose, what the alternatives were, and why you chose this one.
 - [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Check each argument for reasoning errors](../chapters/supporting-claims.llms.md#check-for-fallacies):
   - a [word used in two senses](../chapters/supporting-claims.llms.md#avoid-equivocation)
