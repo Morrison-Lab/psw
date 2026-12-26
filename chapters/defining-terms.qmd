@@ -451,7 +451,7 @@ Follow these principles when introducing new terms:
   or when the definition is the one that defines [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) itself.
 
 - **Write the defining expression with the highest-level macros available:**
-  Write each quantity in the defining expression with the [semantic macro](notation/shared-macros.qmd) of the highest-level concept that names it,
+  Write each quantity in the defining expression with the [semantic macro](notation.qmd#using-shared-macros) of the highest-level concept that names it,
   such as `\entropyf{X}` for an entropy,
   not with the lower-level expression that the macro stands for.
   Among equivalent defining expressions that the name's meaning does not choose between
