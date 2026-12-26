@@ -42,8 +42,8 @@ To decide a borderline sentence, ask what it is about.
 - **About one block**: a sentence that gives one block's motivation or a caveat about it
   is commentary on that block,
   so it goes in a remark or a callout after the block.
-  A synonym is the exception:
-  it stays in the definition div of the term it names.
+  A synonym and an alternative symbol are the exceptions:
+  each stays in the definition div of the concept it stands for.
 - **About the passage**: a sentence that opens a section,
   or says how the next block depends on the last one,
   is narrative,

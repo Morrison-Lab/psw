@@ -32,8 +32,8 @@ because it speaks to the reader.
 > a remark says: "R's `plogis()` computes this function."
 >
 > ✅ That sentence goes in a `.callout-tip` after the definition.
-> A remark after the definition says why the notes need the function:
-> it turns any [real number](@mcs:def-real-numbers) into a number between 0 and 1.
+> A remark after the definition gives the motivation:
+> "We define this function so that we can model a [probability](@pds:def-probability) with it."
 
 The ✅ version keeps the remark about the definition itself
 and puts the advice on using R where a reader looks for advice.
