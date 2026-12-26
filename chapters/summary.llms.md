@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 15:52:07 (PST)
+Last modified: 2026-12-25 18:12:13 (PST)
 
 > **NOTE:**
 >
@@ -400,7 +400,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Keep one source file for repeated code](../chapters/teaching-code.llms.md#include-code-from-files-instead-of-copying-it), and include that file wherever the code is shown.
 - [Comment each code chunk](../chapters/teaching-code.llms.md#comment-every-code-chunk-to-say-what-and-why) with what the code does and why.
 - [Introduce each package function in a primer](../chapters/teaching-code.llms.md#introduce-every-function-in-a-programming-primer) before the course’s chapters use it.
-- [End each visible chunk with a result](../chapters/teaching-code.llms.md#show-a-result-from-each-visible-chunk): a figure, a table, or console output.
+- [End each visible chunk with a result](../chapters/teaching-code.llms.md#show-a-result-from-each-visible-chunk): a figure, a table, or console output. Show loaded data with `head()`, except in a dataset callout, where you print the dataset itself.
 - Hide a chunk that checks the page’s own claims with `#| include: false`, and show the analysis itself (the [Hide a chunk that checks the page](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) section).
 - [Fix the cause of a warning or message](../chapters/teaching-code.llms.md#show-output-without-warnings-or-messages), instead of hiding it. Hide a warning only when it is expected and understood. Hide a message only when it cannot be avoided and tells the reader nothing.
 - [Set `code-fold` to `show`](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it) when the prose mentions the code, and to `true` when it does not.
