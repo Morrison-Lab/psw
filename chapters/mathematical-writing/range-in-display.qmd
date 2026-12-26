@@ -1,0 +1,37 @@
+When an equation holds for only some values of a variable,
+put those values in the display, after the equation
+(Ezra, 2026-12-25, reviewing the fundamental theorem of calculus in mds).
+A reader who follows a link to a numbered equation, or copies it, sees the display without the sentence before it.
+An equation that omits its range then looks as if it always holds.
+
+Leave the range out when the equation holds wherever its symbols are defined,
+as in $\exp{a + b} = \exp{a} \cd \exp{b}$ for real numbers $a$ and $b$.
+
+The other hypotheses stay in the sentence before the display,
+where the rule to [name every hypothesis in words](theorems.qmd#name-every-hypothesis-in-words) puts them.
+A condition on a function, such as continuity, is one of these hypotheses.
+The range belongs in the display because it says which equations the display asserts:
+one for each value in the range.
+
+In a derivation of several lines, state the range once, in the sentence that introduces the derivation.
+
+::: {#exm-range-in-display}
+
+### The derivative of an integral, with its range
+
+> Let $g$ be a function that is [continuous on](https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous-on-interval) the closed interval $[a, b]$,
+> and let $G$ be its [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) from $a$.
+> Then the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) of $G$ is $g$:
+>
+> ❌ $$G'(x) = g(x)$$ {#eq-range-missing}
+>
+> ✅ $$G'(x) = g(x), \quad \all x \in [a, b]$$ {#eq-range-stated}
+
+Both displays follow the same sentence.
+Cited alone, the ❌ display does not say that $x$ must be in $[a, b]$,
+and $G$ is not defined outside that interval.
+The ✅ display carries its range with it.
+
+<!-- no-figure: the example compares two ways to write one equation, so there is nothing to plot -->
+
+:::
