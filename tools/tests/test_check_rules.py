@@ -47,10 +47,10 @@ Text with an anchor. []{#folded-rule}
 """
 PART = "## Name it (*always*) {#name-it}\n"
 CHECKS = "check,scope,result,runs_in_psw\ncheck-a,diff,fails,yes\n"
-HEADER = "id,title,chapter,anchor,added,source,maxim,fragment,checks\n"
-FIRST = "first,First rule,page.qmd,first-rule,2026-12-25,psw#1,Quality,,check-a\n"
-FOLDED = "folded,A folded rule,page.qmd,folded-rule,2026-12-25,,,,\n"
-NAMED = "named,Name it (always),page.qmd,name-it,2026-12-25,,Quantity Manner,,\n"
+HEADER = "id,title,chapter,anchor,added,source,maxim,fragment,checks,possible_check\n"
+FIRST = "first,First rule,page.qmd,first-rule,2026-12-25,psw#1,Quality,,check-a,\n"
+FOLDED = "folded,A folded rule,page.qmd,folded-rule,2026-12-25,,,,,no\n"
+NAMED = "named,Name it (always),page.qmd,name-it,2026-12-25,,Quantity Manner,,,A bare verb\n"
 RULES = HEADER + FIRST + FOLDED + NAMED
 GUIDE = {
     PAGE: CHAPTER,
@@ -80,7 +80,7 @@ def messages(changes=None, base=None):
     if base is not None:
         base_files = changed(base)
         base_pages = read_pages(base_files)
-        base_rows, _ = check_rules.read_table(check_rules.RULES, check_rules.RULE_COLUMNS, base_files.get)
+        base_rows = check_rules.read_base_rows(base_files.get)
     found = check_rules.find_problems(files.get, read_pages(files), base_pages, base_rows)
     return [message for _, _, message in found]
 
@@ -127,7 +127,7 @@ class ChecksRows(Findings):
         self.assert_rules("id,title\n" + FIRST, "the header must be")
 
     def test_wrong_field_count(self):
-        self.assert_rules(RULES + "x,y\n", "must have 9 fields")
+        self.assert_rules(RULES + "x,y\n", "must have 10 fields")
 
     def test_repeated_id(self):
         self.assert_rules(HEADER + FIRST + FOLDED + NAMED.replace("named", "first"), "used twice")
@@ -146,6 +146,22 @@ class ChecksRows(Findings):
 
     def test_unknown_check(self):
         self.assert_rules(HEADER + FIRST.replace("check-a", "check-b"), "check-b is not in")
+
+    def test_a_rule_with_no_check_and_no_note_fails(self):
+        self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", ",\n"), "possible_check must say")
+
+    def test_another_spelling_of_no_fails(self):
+        for idea in ["No", "No.", "n/a", "TBD"]:
+            with self.subTest(idea=idea):
+                self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", f",{idea}\n"), "must be exactly no")
+
+    def test_a_space_around_a_note_fails(self):
+        for idea in [" ", "no ", " A listed word"]:
+            with self.subTest(idea=idea):
+                self.assert_rules(HEADER + FIRST + FOLDED.replace(",no\n", f",{idea}\n"), "with a space")
+
+    def test_a_rule_with_a_check_and_a_note_fails(self):
+        self.assert_rules(HEADER + FIRST.replace("check-a,", "check-a,no"), "possible_check must be empty")
 
     def test_bad_check_value(self):
         self.assert_one(messages({check_rules.CHECKS: CHECKS.replace("fails", "blocks")}), "result must be one of")
@@ -187,7 +203,7 @@ class ComparesWithTheBase(Findings):
         self.assert_one(self.added("\n# New rule\n"), "page.qmd#new-rule is new")
 
     def test_a_new_section_with_a_row_passes(self):
-        row = "new,New rule,page.qmd,new-rule,2026-12-25,,,,\n"
+        row = "new,New rule,page.qmd,new-rule,2026-12-25,,,,,no\n"
         found = messages({PAGE: CHAPTER + "\n# New rule\n", check_rules.RULES: RULES + row}, base={})
         self.assertEqual(found, [])
 
@@ -236,6 +252,20 @@ class ComparesWithTheBase(Findings):
 
     def test_a_deleted_row(self):
         self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), "the row named is gone")
+
+    def test_a_base_registry_with_other_columns_still_guards_its_rows(self):
+        old = {check_rules.RULES: "id,chapter,anchor\nfirst,page.qmd,first-rule\nnamed,page.qmd,name-it\n"}
+        self.assertEqual(messages(base=old), [])
+        self.assert_one(messages({check_rules.RULES: HEADER + FIRST + FOLDED}, base=old), "the row named is gone")
+        self.assert_one(messages({check_rules.RULES: RULES.replace("named,", "renamed,")}, base=old),
+                        "the id of this row was named")
+
+    def test_a_base_with_no_registry(self):
+        self.assertEqual(messages(base={check_rules.RULES: None}), [])
+
+    def test_a_base_registry_with_no_ids_stops_the_check(self):
+        with self.assertRaisesRegex(SystemExit, "has no column id"):
+            messages(base={check_rules.RULES: "rule,chapter,anchor\n"})
 
     def test_a_deleted_rule_may_lose_its_row(self):
         self.assertEqual(messages({PART_FILE: "", check_rules.RULES: HEADER + FIRST + FOLDED}, base={}), [])

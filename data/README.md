@@ -14,11 +14,16 @@ It says where the rule is, where it came from, and what enforces it.
 | `maxim` | The maxim or maxims, from the Introduction, that the rule serves |
 | `fragment` | The files in [ai-config](https://github.com/Morrison-Lab/ai-config) that tell agents about the rule |
 | `checks` | The checks in [gha](https://github.com/Morrison-Lab/gha) that catch a violation, or part of one |
+| `possible_check` | For a rule with no check: what a script could flag, or `no` when only a reader can judge the rule |
 
 An empty `maxim`, `fragment`, or `checks` value means that nobody has recorded one.
 Separate several values with a space.
 
-[`checks.csv`](checks.csv) has one row for each check that `rules.csv` names:
+[`checks.csv`](checks.csv) has one row for each check that `rules.csv` names.
+It also lists checks from gha that run here on a page's writing, math, or code and that no rule names, so that the gap shows.
+People keep that part of the list by hand, so a new check in gha can be missing from it.
+A check of how a pull request moves or removes text, such as `check-removed-content`, has no row.
+The columns are:
 
 - `scope` is `diff` when the check can limit itself to the lines that a pull request adds, and `whole tree` when it cannot.
 - `result` is `fails` or `warns`.
@@ -29,9 +34,13 @@ Separate several values with a space.
   This repository's `annotation-gate` check also fails a pull request on a warning.
 - `runs_in_psw` is `no` when only other repositories run the check.
 
+The [Rules and checks](../rule-coverage.qmd) page of the site counts the rules in each group.
+It also lists the rules with no check, and the checks that no rule names.
+
 ## Keep it current
 
 - **Add a rule:** add its row beside the other rows of its chapter.
+  Fill in `checks`, or fill in `possible_check` when no check looks for the rule.
 - **Move or rename a rule:** update `title`, `chapter`, and `anchor`, and keep `id`.
   When both the heading and the anchor change, update `added` and `source` too.
 - **Turn a rule into text that states no rule:** mark its line as in the next step, and delete its row.
@@ -39,14 +48,17 @@ Separate several values with a space.
   Pandoc drops an id that a comment follows.
   A heading that only groups other headings needs neither a row nor a comment.
 - **Add an anchor that marks no rule:** put the same comment on the anchor's line.
-- **Add a check for a rule:** name it in `checks`, and give it a row in `checks.csv`.
+- **Add a check for a rule:** name it in `checks`, empty `possible_check`, and give the check a row in `checks.csv`.
 
 [`tools/check_rules.py`](../tools/check_rules.py) fails a pull request that breaks one of these steps for a rule's place, title, or id,
-or that names a check with no row in `checks.csv`.
+that names a check with no row in `checks.csv`,
+or that fills in both or neither of `checks` and `possible_check`.
 It misses a rule that moves and also gets a new `id`,
 because that looks the same as deleting one rule and adding another.
 Reviewers check that each moved rule keeps its `id`.
-Reviewers check that the `source`, `maxim`, `fragment`, and `checks` values are true.
+Reviewers check that the `source`, `maxim`, `fragment`, `checks`, and `possible_check` values are true.
+They read each `possible_check` value beside its rule:
+the script must flag what the rule forbids, and no check in gha may do it already.
 Run it before the first push:
 
 ```bash

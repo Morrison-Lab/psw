@@ -134,6 +134,8 @@ website:
           - chapters/writing-to-think.qmd
       - text: "References"
         href: references.qmd
+      - text: "Rules and checks"
+        href: rule-coverage.qmd
 
 callouty-theorem:
   thm:

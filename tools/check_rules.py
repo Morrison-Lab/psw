@@ -9,6 +9,7 @@ These findings fail the check:
 
 - a row is malformed: a missing value, a repeated id or place,
   a maxim that is not one of Grice's four, or a check that `data/checks.csv` does not list;
+- a rule has no check and `possible_check` is empty, or it has both;
 - a row points at a chapter or an anchor that does not exist,
   or its title differs from the heading at that anchor;
 - the Summary links a rule that has no row;
@@ -39,7 +40,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RULES = "data/rules.csv"
 CHECKS = "data/checks.csv"
 SUMMARY = "chapters/summary.qmd"
-RULE_COLUMNS = ["id", "title", "chapter", "anchor", "added", "source", "maxim", "fragment", "checks"]
+RULE_COLUMNS = ["id", "title", "chapter", "anchor", "added", "source", "maxim", "fragment", "checks",
+                "possible_check"]
+# The columns that say which rule a row is about.
+PLACE_COLUMNS = ["id", "chapter", "anchor"]
 CHECK_COLUMNS = ["check", "scope", "result", "runs_in_psw"]
 CHECK_VALUES = {
     "scope": {"diff", "whole tree"},
@@ -47,6 +51,7 @@ CHECK_VALUES = {
     "runs_in_psw": {"yes", "no"},
 }
 REQUIRED = ["id", "title", "chapter", "anchor", "added"]
+NOT_IDEAS = {"no", "none", "n/a", "na", "tbd", "todo", "yes", "?", "-"}
 MAXIMS = {"Quantity", "Quality", "Relation", "Manner"}
 # These pages explain or index the rules; they state none of their own.
 NOT_CHAPTERS = {"chapters/intro.qmd", SUMMARY}
@@ -224,6 +229,20 @@ def read_table(path, columns, read):
     return rows, problems
 
 
+def read_base_rows(read):
+    """The rows of the base branch's registry, whose other columns may differ from today's."""
+    text = read(RULES)
+    # The base branch has no registry until the pull request that adds it merges.
+    if text is None:
+        return []
+    reader = csv.DictReader(text.splitlines())
+    missing = [column for column in PLACE_COLUMNS if column not in (reader.fieldnames or [])]
+    if missing:
+        sys.exit(f"error: {RULES} on the base branch has no column {', '.join(missing)}, "
+                 "so lost rows cannot be found")
+    return list(reader)
+
+
 def check_table(rows):
     """Problems in `data/checks.csv`."""
     problems, seen = [], set()
@@ -234,6 +253,15 @@ def check_table(rows):
         problems += [(CHECKS, row["line"], f"{column} must be one of: {', '.join(sorted(allowed))}")
                      for column, allowed in CHECK_VALUES.items() if row[column] not in allowed]
     return problems
+
+
+def check_idea(idea):
+    """What is wrong with the wording of a possible_check value."""
+    if idea != idea.strip():
+        return ["possible_check starts or ends with a space"]
+    if idea != "no" and idea.lower().rstrip(".") in NOT_IDEAS:
+        return ["possible_check must be exactly no, or say what a script could flag"]
+    return []
 
 
 def check_values(rows, known_checks):
@@ -252,6 +280,11 @@ def check_values(rows, known_checks):
                      for maxim in row["maxim"].split() if maxim not in MAXIMS]
         messages += [f"{check} is not in {CHECKS}"
                      for check in row["checks"].split() if check not in known_checks]
+        if not row["checks"] and not row["possible_check"]:
+            messages.append("with no check, possible_check must say what a script could flag, or no")
+        messages += check_idea(row["possible_check"])
+        if row["checks"] and row["possible_check"]:
+            messages.append("possible_check must be empty when a check exists")
         problems += [(RULES, row["line"], message) for message in messages]
         ids.add(row["id"])
         places.add(place)
@@ -372,8 +405,7 @@ def main():
             sys.exit(f"error: git has no commit {base}; fetch it first")
         read_base = at_commit(base)
         base_pages = {path: sections(path, read_base) for path in chapter_paths(base)}
-        # The base branch has no registry until the pull request that adds it merges.
-        base_rows, _ = read_table(RULES, RULE_COLUMNS, read_base)
+        base_rows = read_base_rows(read_base)
     else:
         print("No --base given, so new and lost rules were not checked.")
     problems = find_problems(working_tree, pages, base_pages, base_rows)

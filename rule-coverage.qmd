@@ -1,0 +1,94 @@
+---
+title: "Rules and checks"
+engine: knitr
+execute:
+  echo: false
+  # The tables come from data files, and a frozen page would not follow them.
+  freeze: false
+format:
+  html: default
+  revealjs:
+    output-file: rule-coverage-slides.html
+  pdf:
+    output-file: rule-coverage-handout.pdf
+  docx:
+    output-file: rule-coverage.docx
+---
+
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Claude, an AI model made by Anthropic, drafted this page.
+It also drafted the lists behind the tables.
+The author reviews each change to the page before it is published.
+:::
+
+This page is for people who maintain this guide.
+It shows which writing rules a script already checks
+and which rules depend on a reader.
+The scripts, called checks, are in the [gha repository](https://github.com/Morrison-Lab/gha).
+Most of them run on every pull request that changes this guide,
+and a few run only in other repositories.
+
+A check can catch some violations of a rule and miss others,
+so a rule with a check still needs a careful reader.
+
+# Count the rules in each group
+
+Each rule is in one of three groups:
+
+- **Has a check**: a script looks for violations of the rule, or for some of them.
+- **Could have a check**: no script does yet, but one could find some violations.
+- **Needs a reader**: a script could not tell whether a passage follows the rule.
+
+```{bash}
+#| label: tbl-rule-coverage
+#| tbl-cap: "Number of rules in each chapter, by whether a script checks them."
+#| output: asis
+
+python3 tools/rule_tables.py counts
+```
+
+# Write a check for these rules
+
+No check looks for violations of these rules yet.
+The last column says what a script could flag.
+Each entry is a first idea that nobody has tried,
+and some of these scripts would flag good sentences too.
+
+```{bash}
+#| label: tbl-possible-checks
+#| tbl-cap: "Rules with no check, and what a script could flag."
+#| output: asis
+
+python3 tools/rule_tables.py ideas
+```
+
+# Read for these rules
+
+Only a reader can judge whether a passage follows these rules.
+
+```{bash}
+#| label: tbl-reader-rules
+#| tbl-cap: "Rules that need a reader."
+#| output: asis
+
+python3 tools/rule_tables.py reader
+```
+
+# Write a rule for these checks
+
+These checks run on this guide,
+but the list of rules names none of them.
+Either a chapter should state the rule that the check enforces,
+or the list should name the check beside a rule that a chapter already states.
+
+```{bash}
+#| label: tbl-checks-without-rules
+#| tbl-cap: "Checks that no rule in the list names."
+#| output: asis
+
+python3 tools/rule_tables.py unruled
+```
+
+{{< include appendix-document-metadata.qmd >}}

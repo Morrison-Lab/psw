@@ -15,6 +15,7 @@ output, CI workflows).
 ## Repository layout
 
 - `index.qmd`, `references.qmd` — top-level pages (home + bibliography)
+- `rule-coverage.qmd`: a page built from `data/rules.csv` and `data/checks.csv`, which lists the rules that have no check
 - `chapters/` — the content pages (one `.qmd` per chapter); include partials
   live under `chapters/<name>/`
 - `appendix-document-metadata.qmd` — DOCX-only git-commit footer (an include)
