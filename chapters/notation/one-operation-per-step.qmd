@@ -6,7 +6,8 @@ Two kinds of line need no justification beside them:
 
 - a line that only does arithmetic on numbers;
 - a line of a display with one or two steps,
-  when the sentence that introduces the display gives the reason.
+  when the sentence that introduces the display gives the reason,
+  with a link in that sentence if the reason names a definition or a result.
 
 Combining steps saves the writer a line
 and costs every reader a calculation.
@@ -147,7 +148,7 @@ The ✅ version shows the definition on its own line.
 
 #### Link each reason inside the math
 
-When a step's justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result),
+When a step's justification in the display names a definition or a [result](@mcs:def-result),
 link the justification itself, inside the math,
 as in `\href{url}{\text{linearity of expectation}}`.
 Do not also list the reasons in a sentence before or after the display:
@@ -233,6 +234,8 @@ as well as a reviewer.
 Write the derivation as an `aligned` chain of `&=` rows.
 End each row with `&&` and its justification in `\text{...}`,
 linked with `\href` where the justification names a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+Justify every row here, even one that would need no justification elsewhere,
+because the check works from the rule that each row names.
 List the display in a `<subfile>.derivations.yml` file beside its subfile.
 Then [`check-derivations`](https://morrison-lab.github.io/gha/reference/check-derivations.html)
 checks that each row follows from the row before it

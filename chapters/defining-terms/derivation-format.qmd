@@ -37,7 +37,7 @@ Follow these principles:
   not inside the theorem that follows them.
 - **One operation per line.**
   Inside each solution,
-  write every displayed line with a single operation and its justification
+  write every displayed line with a single operation and the justification it needs
   (see [One operation per step](derivations.qmd#one-operation-per-step)).
 - **One result per theorem.**
   Give each theorem, corollary or lemma block a single result,
