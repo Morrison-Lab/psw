@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 13:25:36 (PST)
+Last modified: 2026-12-26 13:40:52 (PST)
 
 > **NOTE:**
 >
@@ -98,7 +98,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Writing for code review and software](../chapters/software-text.llms.md)
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
 
-The [Summary](../chapters/summary.llms.md) lists the book’s main rules as a checklist for revising a draft.
+The [Summary](../chapters/summary.llms.md) chapter lists every rule of the book as a checklist for revising a draft.
 
 # 5 How to read the book
 
