@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 07:53:31 (PST)
+Last modified: 2026-12-26 08:12:16 (PST)
 
 > **NOTE:**
 >
@@ -104,7 +104,7 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 
 - [Start a derivation from the side that simplifies](../chapters/defining-terms.llms.md#start-from-the-side-that-simplifies), instead of bringing in a term from nowhere.
 
-- [Give applying a definition its own step](../chapters/derivations.llms.md#applying-a-definition-is-a-step); never skip it. Say which definition it applies.
+- [Give applying a definition its own step](../chapters/derivations.llms.md#applying-a-definition-is-a-step), and never skip that step. Say which definition it applies.
 
 - [Show why you need a result before you derive it](../chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it), and [color each result where it is used](../chapters/derivations.llms.md#color-where-a-result-is-used).
 

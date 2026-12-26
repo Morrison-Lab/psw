@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 07:53:31 (PST)
+Last modified: 2026-12-26 08:12:16 (PST)
 
 > **NOTE:**
 >
@@ -246,7 +246,7 @@ Justify a line with the standard name of the rule it applies, not an informal de
 
 Replacing a named quantity with its definition is one of the most important steps in a derivation. This replacement applies the general rules to the specific problem, so never skip it or merge it into the next step. Give it its own line, justified as “definition of …”. The same holds for a result from an earlier part of the same problem: substitute it on its own line, and cite the part.
 
-Say which definition the step applies (Ezra, 2026-12-25). The words “by definition” alone send the reader to search for it, because the text before the step usually holds several definitions. Name the defined quantity, or link its definition, in prose as well as in a display. The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html) in Morrison-Lab/gha flags a step that cites a definition without naming it.
+Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a definition and names no quantity sends the reader to search for it, because the text before the step usually holds several definitions. Name the defined quantity, or link its definition, in prose as well as in a display. The [`check-step-reasons` check](https://morrison-lab.github.io/gha/reference/check-step-reasons.html) in Morrison-Lab/gha flags a step that cites a definition without naming it.
 
 > **NOTE:**
 >
