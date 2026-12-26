@@ -1,0 +1,77 @@
+Two versions of an example or exercise repeat each other
+when they teach the same idea in the same way
+and only their numbers or data differ.
+A student can finish such copies by repeating the first answer,
+as the [Vary the practice on one skill](teaching.qmd#vary-the-practice-on-one-skill) section says.
+Homework and exams need questions that students have not seen solved,
+so the extra versions are more useful there than in the notes.
+
+Sort the repeated versions into these places, in order
+(Ezra, 2026-11-19; amended 2026-11-20):
+
+1. **First version:** a worked example in the notes.
+2. **Second version:** an exercise in the notes, with its solution.
+   This exercise can be the practice exercise that the [Follow every example with an exercise and solution](#follow-every-example-with-an-exercise-and-solution) section asks for.
+3. **Third version:** possibly a lab exercise, if the course has a lab on the topic.
+4. **All other versions:** the exercise bank.
+   The bank holds questions for homework and exams,
+   and students cannot open it.
+
+If no lab uses the third version,
+it goes to the bank too.
+
+- Put the first version in an `#exm-` div
+  only when it illustrates a definition or [result](@mcs:def-result).
+  Otherwise, pose it as an exercise,
+  as the [Keep each question an exercise, and give examples to definitions and results](#keep-each-question-an-exercise-and-give-examples-to-definitions-and-results) section requires.
+- Do not reuse an example or exercise from the notes in a lab.
+  Give the lab its own numbers or data.
+  A lab that [follows a textbook's lab](teaching-code.qmd#write-labs-for-both-languages-and-any-computer) keeps the book's exercises and data.
+  If a version in the notes repeats one of those exercises with the same numbers or data,
+  change the version in the notes.
+- When you move a version to the bank,
+  move its solution too,
+  and leave no copy of either in the notes.
+  Do not keep the version as an outtake file either,
+  because the bank keeps it.
+- Before you grade a version whose solution the notes once showed,
+  give it new numbers or data.
+  Students may still have the old solution.
+
+Keep in the notes any versions that differ in more than their numbers or data.
+These versions do not repeat each other:
+
+- a hand-worked exercise and its real-data version;
+- an exercise that [asks the question before a definition](#ask-before-defining),
+  compared with the example or the practice exercise after that definition;
+- exercises whose cases change what the student must do.
+
+A [faded series](#fade-worked-examples-into-exercises) is an exception to the limit of two versions in the notes.
+It keeps one worked example, one partly worked exercise, and one exercise with no help,
+because the reader does more of the work each time.
+In a faded series, a second exercise with the same amount of help is a repeat.
+If the course has a lab on the topic,
+the next version after the series may be a lab exercise.
+
+::: {#exm-repeated-versions}
+
+# Sorting four versions of one question
+
+<!-- check-page-figures: allow: the example is about where exercises go, which no figure shows -->
+<!-- no-figure: the example sorts exercises into places, which no plot shows -->
+<!-- check-example-placement: allow: the example illustrates the rule of this section, which is not a definition -->
+
+> ❌ A page of notes defines the [sample median](@sds:def-sample-median).
+> A worked example then finds the median height in a survey.
+> Three exercises with solutions ask for the median weight, the median age, and the median income in the same survey.
+
+> ✅ The page keeps the example on height and the exercise on weight.
+> The lab asks for the median age, in a survey that the page does not use.
+> The exercise on income moves to the exercise bank with its solution.
+> The moved exercise gets new data before a homework assignment or an exam uses it,
+> because the page once showed its solution.
+
+The reader of the page still sees the method once and practices it once.
+The lab and the graded question each ask for a median that the page never computed.
+
+:::
