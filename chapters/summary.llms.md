@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-25 21:18:02 (PST)
+Last modified: 2026-12-25 21:30:11 (PST)
 
 > **NOTE:**
 >
@@ -21,6 +21,10 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
 
 - [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
+
+- [Give a hyponym its own `#def-` div](../chapters/naming-terms.llms.md#tell-synonyms-from-hyponyms): a hyponym names a special case, as “[linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression)” does for “[regression model](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-regression-model)”, so never put it in the title of the general term’s div or introduce it with “also called”.
+
+- [Treat two names as two concepts](../chapters/naming-terms.llms.md#tell-synonyms-from-equivalent-concepts) when each name has its own natural definition, even if the concepts are equivalent. Give each concept its own definition and an example, and state in a theorem that the two agree, instead of listing both names in one title.
 
 - [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
@@ -109,6 +113,8 @@ This chapter lists the book’s main rules as a checklist. Use the checklist whe
 - [Distinguish a function from its value](../chapters/functions-variables.llms.md#functions-and-their-values).
 
 - [Name a function’s domain and codomain in words, with “from” and “to”](../chapters/functions-variables.llms.md#naming-domain-and-codomain), and in arrow notation, and keep “maps” for what it does to each element.
+
+- [Write a quantity’s argument as the object that the quantity is computed from](../chapters/functions-variables.llms.md#writing-a-quantitys-argument-as-what-it-depends-on): the expected squared error of the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$ is $\ESE{\predvalf{\predvar}}$, not $\ESE{\predvar}$.
 
 - [Distinguish a random variable from its value](../chapters/functions-variables.llms.md#random-variables-and-their-values): $Y_i$ before the data, $y_i$ after, and call each a “variable” or a “value” in the words too.
 
