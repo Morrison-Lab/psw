@@ -4,7 +4,7 @@ In teaching material,
 present a derivation as one or more exercises,
 each followed by its solution,
 then the theorem that records the result,
-with a short proof that cites the exercises.
+with a short proof that cites the results it rests on.
 The reader encounters the question before the answer,
 can try each step before reading it,
 and can find the result itself without searching through the working.
@@ -37,7 +37,7 @@ Follow these principles:
   not inside the theorem that follows them.
 - **One operation per line.**
   Inside each solution,
-  write every displayed line with a single operation and its justification
+  write every displayed line with a single operation and the justification it needs
   (see [One operation per step](derivations.qmd#one-operation-per-step)).
 - **One result per theorem.**
   Give each theorem, corollary or lemma block a single result,

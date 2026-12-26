@@ -130,7 +130,10 @@ Follow its link for the reasons and the exceptions.
 - [Give the definitions and the data one paragraph, and the conclusions the next](derivations.qmd#separating-the-framing-from-the-conclusions).
 - [Write a quantity's symbol on the left](derivations.qmd#writing-a-quantitys-symbol-on-the-left) when you state its value.
 - [Do one operation per step](derivations.qmd#one-operation-per-step)
-  in a derivation, and justify each step.
+  in a [derivation](@mcs:def-derivation).
+  A change of notation counts as an operation.
+  Justify each step beside it,
+  except for arithmetic on numbers and for a display of one or two steps whose introducing sentence gives the reason.
 - In a derivation, link each reason that names a definition or a result inside the math, as in
   the [Link each reason inside the math](derivations.qmd#link-each-reason-inside-the-math) section,
   and do not also list the reasons in prose.
