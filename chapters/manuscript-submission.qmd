@@ -28,9 +28,9 @@ They follow the
 and the *AMA Manual of Style*,
 which most clinical and health-services journals use.
 
-# Arrange the front of the manuscript <!-- not-a-rule: the heading only groups the sections under it -->
+# Set up the manuscript <!-- not-a-rule: the heading only groups the sections under it -->
 
-Settle the order of the parts,
+Settle the order of the parts and the reporting guideline first,
 then write the title page and the abstract.
 
 {{< slidebreak >}}
@@ -68,6 +68,34 @@ Some journals want figures uploaded as separate files,
 with the figure legends listed after the references.
 When that is the instruction, follow it,
 and keep the end-of-document copies only for review drafts.
+
+{{< slidebreak >}}
+
+## Reporting guidelines
+
+Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website,
+which catalogs reporting guidelines for health research [@simera2010catalogue].
+Follow the guideline while writing,
+and submit the completed checklist if the journal asks for it.
+@tbl-reporting-guidelines lists the common guidelines.
+Check the EQUATOR Network website for the current version of a guideline before citing it.
+
+| Design | Guideline |
+|---|---|
+| Observational (cohort, case-control, cross-sectional) | STROBE |
+| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
+| Randomized trial | CONSORT |
+| Trial protocol | SPIRIT |
+| Systematic review or meta-analysis | PRISMA |
+| Diagnostic accuracy | STARD |
+| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
+| Quality improvement | SQUIRE |
+| Economic evaluation | CHEERS |
+| Qualitative research | SRQR or COREQ |
+| Animal research | ARRIVE |
+| Statistical reporting in general | SAMPL |
+
+: Common reporting guidelines by study design {#tbl-reporting-guidelines}
 
 {{< slidebreak >}}
 
@@ -535,38 +563,11 @@ Read the whole manuscript once for its words, from its abbreviations to its verb
 
 {{< include manuscript-submission/data-citations.qmd >}}
 
-# Meet the journal's requirements <!-- not-a-rule: the heading only groups the sections under it -->
+# Finish the submission <!-- not-a-rule: the heading only groups the sections under it -->
 
-Finish what the journal asks for besides the text,
-then check the whole submission.
-
-{{< slidebreak >}}
-
-## Reporting guidelines
-
-Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website,
-which catalogs reporting guidelines for health research [@simera2010catalogue].
-Follow the guideline while writing,
-and submit the completed checklist if the journal asks for it.
-@tbl-reporting-guidelines lists the common guidelines.
-Check the EQUATOR Network website for the current version of a guideline before citing it.
-
-| Design | Guideline |
-|---|---|
-| Observational (cohort, case-control, cross-sectional) | STROBE |
-| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
-| Randomized trial | CONSORT |
-| Trial protocol | SPIRIT |
-| Systematic review or meta-analysis | PRISMA |
-| Diagnostic accuracy | STARD |
-| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
-| Quality improvement | SQUIRE |
-| Economic evaluation | CHEERS |
-| Qualitative research | SRQR or COREQ |
-| Animal research | ARRIVE |
-| Statistical reporting in general | SAMPL |
-
-: Common reporting guidelines by study design {#tbl-reporting-guidelines}
+Add the [required statements](#required-statements),
+set the layout,
+and check every part.
 
 {{< slidebreak >}}
 
