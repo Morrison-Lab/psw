@@ -1,6 +1,6 @@
 Write an element of a matrix in bold,
 with the matrix's own letter and its subscripts:
-$\matr{W}_{ij}$, not $W_{ij}$.
+$\mcoef_{\rowidx\colidx}$, not $\Regcoef_{\rowidx\colidx}$.
 The bold letter then marks every symbol that stands for a matrix or a part of one,
 so the reader never has to look up whether a letter names a matrix or a number.
 
@@ -12,7 +12,8 @@ Keep the bold form in every file you edit:
 notes, assignments, solutions, slides, and note sheets.
 
 In a group that uses shared macros (see [Using shared macros](#using-shared-macros)),
-write the element with the matrix macro: `\matr{W}_{ij}`.
+write the element with the matrix's macro,
+as in `\mcoef_{\rowidx\colidx}` for an element of a regression's coefficient matrix.
 Write a row or a column of a matrix, or a slice of it, the same way,
 as in `\matr{U}_{1:L,\,:}`.
 
@@ -20,11 +21,13 @@ as in `\matr{U}_{1:L,\,:}`.
 
 ### Writing a matrix element
 
-> ❌ The hidden-layer weight $W_{ij}$ connects input $i$ to hidden unit $j$.
->
-> ✅ The hidden-layer weight $\matr{W}_{ij}$ connects input $i$ to hidden unit $j$.
+<!-- no-figure: the example compares two ways to print one symbol -->
 
-The ✅ version uses the same bold letter as the weight matrix $\matr{W}$,
+> ❌ In a regression of several outcomes, $\Regcoef_{\rowidx\colidx}$ is the coefficient of predictor $\rowidx$ for outcome $\colidx$.
+>
+> ✅ In a regression of several outcomes, $\mcoef_{\rowidx\colidx}$ is the coefficient of predictor $\rowidx$ for outcome $\colidx$.
+
+The ✅ version uses the same bold letter as the coefficient [matrix](@lads:def-matrix) $\mcoef$,
 so the element is visibly a part of that matrix.
 
 :::

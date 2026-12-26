@@ -16,12 +16,16 @@ Writing the verb out costs a word or two.
 
 ## Restoring a dropped verb
 
-From a definition of the offset of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-map), in the lads notes: <!-- check-term-links: allow: "offset" names the term of the quoted lads definition, and this wording predates the repointing -->
+<!-- no-figure: the example rewrites sentences, which have nothing to plot -->
+From a definition of the [offset](@lads:def-affine-offset) of an [affine map](@lads:def-affine-map) in the lads notes,
+with the symbol for the offset changed to $\vcoef_{0}$:
 
-> ❌ In the definition of an affine map, the vector $\vec{b}$ is called the offset of $f$
+> <!-- check-literal-math-letters: allow: f is the affine map, a generic function -->
+> ❌ In the definition of an affine map, the vector $\vcoef_{0}$ is called the offset of $f$
 > (statistics also calls it the intercept, and machine learning the bias). <!-- check-term-links: allow: quoted ❌ example, where "bias" names an intercept, not the estimator bias -->
 >
-> ✅ In the definition of an affine map, the vector $\vb$ is called the offset of $f$.
+> <!-- check-literal-math-letters: allow: f is the affine map, a generic function -->
+> ✅ In the definition of an affine map, the vector $\vcoef_{0}$ is called the offset of $f$.
 > Statistics also calls it the intercept, and machine learning calls it the bias. <!-- check-term-links: allow: quoted ✅ example, where "bias" names an intercept, not the estimator bias -->
 
 From a proof about chains of inequalities, in the mcs notes:

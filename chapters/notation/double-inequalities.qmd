@@ -27,9 +27,13 @@ Interval notation is easier to read for three reasons:
 
 ### Rewriting a double inequality
 
-> ❌ Suppose $0 \le p \le 1$ and $0 < \sigma < \infty$.
+<!-- no-figure: the example rewrites two conditions, which have nothing to plot -->
+<!-- check-page-figures: allow: the page is about how to write a condition, which a figure cannot show -->
+
+> <!-- check-double-inequalities: allow: the counter-example of this rule -->
+> ❌ Suppose $0 \le \prob \le 1$ and $0 < \sdpar < \infty$.
 >
-> ✅ Suppose $p \in [0, 1]$ and $\sigma \in (0, \infty)$.
+> ✅ Suppose $\prob \in [0, 1]$ and $\sdpar \in (0, \infty)$.
 
 The rewrite makes the two constraints look alike,
 so the reader can compare them directly

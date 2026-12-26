@@ -18,19 +18,26 @@ as the [One operation per step](#one-operation-per-step) section asks.
 
 ### Splitting a chain into rows
 
+<!-- no-figure: the example lays out a derivation, which has nothing to plot -->
+Consider a [linear regression](@sds:def-linear-regression) of $\noutvars$ outcomes,
+with a [matrix](@lads:def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients,
+and a [design matrix](@sds:def-design-matrix) $\design$ of [full column rank](@lads:def-full-column-rank),
+so that the [least squares solution](@lads:def-least-squares) for each outcome
+is [unique](@lads:thm-qr-least-squares):
+
 > ❌
 > $$
-> \hat{B} = \arg\min_B \|Y - X B\|_F^2 = \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
-> $$
+> \est{\mcoef} = \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} = \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
+> $$ {#eq-chain-on-one-row}
 >
 > ✅
 > $$
 > \begin{aligned}
-> \hat{B}
-> &= \arg\min_B \|Y - X B\|_F^2 \\
-> &= \arg\min_B \sum_{k=1}^C \|Y_{*,k} - X B_{*,k}\|^2
+> \est{\mcoef}
+> &= \amin_{\mcoef} \normFsq{\moutvar - \design \mcoef} \\
+> &= \amin_{\mcoef} \sumto{\colidx}{\noutvars} \normsq{\moutvar_{*,\colidx} - \design \mcoef_{*,\colidx}}
 > \end{aligned}
-> $$
+> $$ {#eq-chain-on-two-rows}
 
 The ❌ version makes the reader find the second equals sign
 in a long line before they can compare the two expressions.
