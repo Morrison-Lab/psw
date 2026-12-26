@@ -598,9 +598,12 @@ Follow its link for the reasons and the exceptions.
   do not use alphabetical order or the order in which you wrote the pages.
   Choose either order for two pages that do not use each other's content.
   When two pages use each other's content,
-  choose the order that leaves the fewest uses of later content,
-  and then move the content or the passage that uses it,
-  or keep a link that says where the content is.
+  choose the order that leaves the fewest uses of later content.
+  For each use that remains,
+  move the content to the first page,
+  or move the passage that uses the content to the second page.
+  When neither move works,
+  keep a link that says where the content is.
   A page that only leads readers to the other pages can come first.
   When you move a page in the menu,
   look for a link that now leads to a later page,

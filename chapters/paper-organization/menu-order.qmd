@@ -61,8 +61,8 @@ the reader reaches that content first.
 That pull request also deleted a sentence on the page "Notation" that sent readers ahead to "Proof Writing",
 and added a link from "Proof Writing" back to "Notation".
 
-The new order left one use of later content:
-an example on the page "Notation" used the [identity matrix](@lads:def-identity-matrix),
+The new order did not remove every use of later content.
+For instance, an example on the page "Notation" used the [identity matrix](@lads:def-identity-matrix),
 which the page "Linear Algebra" defined.
 A later pull request, [mds#56](https://github.com/Morrison-Lab/mds/pull/56),
 moved the sentence about the identity matrix from "Notation" to "Linear Algebra".
