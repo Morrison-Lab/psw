@@ -51,7 +51,7 @@ is read after the steps it gates are done
 (see @exm-prerequisite-before-list).
 The same holds when you relay someone else's steps:
 their order follows how they learned the facts,
-so reorder it for the reader who will use them.
+so reorder the steps for the reader who will use them.
 
 A few mechanics to keep in mind when writing a bullet list:
 
@@ -121,8 +121,6 @@ and the loop condition moves into the introducing sentence.
 <!-- no-figure: the example shows how to order a list, and a plot would not show the order -->
 
 <!-- check-example-placement: allow: the example illustrates the rule stated in the prose above it, like the other examples on this page -->
-
-
 
 > ❌ To reproduce the analysis:
 >
