@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 15:42:53 (PST)
+Last modified: 2026-12-26 15:53:42 (PST)
 
 > **NOTE:**
 >
@@ -343,6 +343,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give each page one topic](../chapters/paper-organization.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](../chapters/paper-organization.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
+- [List the pages of a website’s menu in the order in which they build on each other](../chapters/paper-organization.llms.md#menu-order): put each page after the pages whose content it uses, and order the groups of pages in the same way. When some pages use content from others, do not use alphabetical order or the order in which you wrote the pages. Choose either order for two pages that do not use each other’s content. When two pages use each other’s content, choose the order that leaves the fewest uses of later content. For each use that remains, move the content to the page that comes first, or move the passage that uses the content to the page that comes second. When neither move works, keep a link that says where the content is. A page that only leads readers to the other pages can come first. When you move a page in the menu, look for a link that now leads to a later page, a paragraph that describes the old order, and a second menu that still has the old order.
 - [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references): move the content ahead of the sentence that uses it.
 - [Lead with what is true](../chapters/paper-organization.llms.md#lead-with-what-is-true): do not state a claim and then retract it.
 - [State a rule in its general form](../chapters/paper-organization.llms.md#rule-before-case), then its scope, and then the case that prompted it. A lesson starts from a problem instead.
@@ -555,6 +556,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give several exercises on each skill](../chapters/teaching.llms.md#vary-the-practice-on-one-skill), each with a case that changes what the student must do. Where code can check an answer, supply the check.
 - [Practice a hard step on its own](../chapters/teaching.llms.md#practice-the-hard-step), and then return to the whole analysis. To check understanding, ask for the method on a question from another subject.
 - [Fade worked examples into exercises](../chapters/exercises.llms.md#fade-worked-examples-into-exercises) within a unit.
+- [Limit the versions that repeat one example or exercise](../chapters/exercises.llms.md#limit-the-repeats-of-one-example-or-exercise). Such versions teach the same idea in the same way, with other numbers or data. Keep at most two such versions in the notes: a worked example and an exercise, or two exercises when the first illustrates no definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). A faded series may keep a third. The next version may be a lab exercise, if the course has a lab on the topic. Move all other versions, with their solutions, to a bank of questions for homework and exams. Leave no copy of a moved version in the notes. Never reuse an example or exercise from the notes in a lab, and change the numbers or data before you grade a version whose solution the notes once showed.
 - [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Revisit earlier units in later exercises](../chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises).
 

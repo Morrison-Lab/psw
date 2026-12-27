@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 15:42:53 (PST)
+Last modified: 2026-12-26 15:53:42 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -440,6 +440,40 @@ The [`check-heading-levels` workflow](https://morrison-lab.github.io/gha/referen
 
 The same test applies one level up, to a website’s navigation. A sidebar section, or a navbar menu, is a grouping level: like a heading with subsections, it groups the entries under it, so it needs at least two entries. A section that holds one page adds a click and separates nothing, so link that page directly in the sidebar, at the section’s level, and keep the section’s label as the link text (Ezra, 2026-12-10). For example, the Introduction module of the [functional programming notes](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) holds one page, so its sidebar entry is a link to that page, labeled with the module’s number and name, not a collapsible section of that name with the page under it ([ifp#11](https://github.com/Morrison-Lab/ifp/pull/11)). The `check-heading-siblings` workflow flags a sidebar section or navbar menu with one entry when a pull request adds, changes, or deletes a line of it ([gha#2387](https://github.com/Morrison-Lab/gha/pull/2387)).
 
+List the pages of a website’s menu in the order in which they build on each other: put each page after the pages whose content it uses (Ezra, 2026-09-28). Order the groups of pages in the same way. A reader who starts at the top of the menu then has what each page needs.
+
+To find the order, compare the pages two at a time:
+
+- **One page uses a definition, a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), or an example from the other page.** List the page that holds that content first. The links from one page to another show many of these uses.
+- **Neither page uses the other page’s content.** Choose either order.
+- **Each page uses content from the other page.** No order of the two pages is enough by itself. Choose the order that leaves the fewest uses of later content. Then, for each use that remains, move the content to the page that comes first, or move the passage that uses the content to the page that comes second. When neither move works, keep a link that says where the content is, as the [Avoid forward references](#avoid-forward-references) section describes.
+
+Do not list the pages in the order in which you wrote them, or in alphabetical order, when some of the pages use content from others. Neither order shows what a reader needs first.
+
+A page that only leads readers to the other pages can come first, although it links to later pages. Such pages include a home page, an overview, and a checklist of the site’s rules.
+
+When you move a page in the menu, look for each place that still follows the old order:
+
+- a link that now leads the reader to a later page
+- a [paragraph that describes the order of the pages](#keep-a-road-map-in-step-with-the-document)
+- a second menu that lists the same pages, when the site has both a navbar and a sidebar
+
+In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html) reads the pages in the order of the sidebar and warns when a change to that order creates a forward reference. The [`check-nav-sync` check](https://morrison-lab.github.io/gha/reference/check-nav-sync.html) fails when the navbar and the sidebar list the pages in different orders.
+
+> **NOTE:**
+>
+> **Example 8 (Moving a page after the pages that it uses)**  
+>
+> The navbar of the [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once listed the page “Proof Writing” second. The worked example on that page was a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) about a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix), and the proof used a definition and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) from the page “Linear Algebra”.
+>
+> > ❌ Notation, Proof Writing, Algebra, Calculus, Linear Algebra, Vector Calculus
+> >
+> > ✅ Notation, Algebra, Calculus, Linear Algebra, Vector Calculus, Proof Writing
+>
+> In the ❌ menu, the reader reaches the proof three pages before the content that the proof uses. In the ✅ menu, which [mds#13](https://github.com/Morrison-Lab/mds/pull/13) introduced, the reader reaches that content first. That pull request also deleted a sentence on the page “Notation” that sent readers ahead to “Proof Writing”, and added a link from “Proof Writing” back to “Notation”.
+>
+> The new order did not remove every use of later content. For instance, an example on the page “Notation” used the [identity matrix](https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-identity-matrix), which the page “Linear Algebra” defined. A later pull request, [mds#56](https://github.com/Morrison-Lab/mds/pull/56), moved the sentence about the identity matrix from “Notation” to “Linear Algebra”.
+
 # 7 Keep the text in reading order
 
 A reader takes the text in the order it is written. The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
@@ -461,7 +495,7 @@ When there is no good way to reorder the material, because every order would bre
 
 > **NOTE:**
 >
-> **Example 8 (Removing a forward reference)**  
+> **Example 9 (Removing a forward reference)**  
 >
 > > ❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.
 > >
@@ -494,7 +528,7 @@ Fix the passage by reordering it, not by softening the retraction. State first, 
 
 > **NOTE:**
 >
-> **Example 9 (Stating what a script does first)**  
+> **Example 10 (Stating what a script does first)**  
 >
 > > ❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.
 > >
@@ -520,7 +554,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 > **NOTE:**
 >
-> **Example 10 (Widening a rule about gradients)**  
+> **Example 11 (Widening a rule about gradients)**  
 >
 > The [Writing a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 >
@@ -546,7 +580,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 11 (Rereading the sentence after an edit)**  
+> **Example 12 (Rereading the sentence after an edit)**  
 >
 > A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at $0$.
 >
@@ -558,7 +592,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 12 (Anchoring an example whose result moved away)**  
+> **Example 13 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -587,7 +621,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 13 (Saying what question a dataset answers)**  
+> **Example 14 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -601,7 +635,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 14 (Placing an exercise after the table it needs)**  
+> **Example 15 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -613,7 +647,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 15 (Stating the question that a figure answers)**  
+> **Example 16 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >
@@ -635,7 +669,7 @@ Give each paragraph one topic, and begin it with a *topic sentence* that states 
 
 > **NOTE:**
 >
-> **Example 16 (Moving the finding to the start of a paragraph)**  
+> **Example 17 (Moving the finding to the start of a paragraph)**  
 >
 > These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 >
@@ -670,7 +704,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 
 > **NOTE:**
 >
-> **Example 17 (Matching a general statement to the reported means)**  
+> **Example 18 (Matching a general statement to the reported means)**  
 >
 > R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
 >
