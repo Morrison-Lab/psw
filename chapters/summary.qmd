@@ -560,6 +560,21 @@ Follow its link for the reasons and the exceptions.
     unless you have a reason to put the key elsewhere.
   - On a website or in slides, draw a graph as an interactive figure where you can,
     and draw a static version for the other formats.
+- [Describe what the reader sees](slides-posters-figures.qmd#sec-describe-what-is-visible) in a caption's first sentence, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  not only a property of the model or the method:
+  - In a graph, describe the points, lines, bars, or panels. <!-- check-term-links: allow: marks on a graph, not points in a space -->
+    In a diagram, describe the boxes and arrows.
+    In a table, describe the rows and columns.
+  - To test the sentence, point at the place that shows the sentence's main claim.
+    Rewrite a main claim that has no such place,
+    or move it to a later sentence or to the text.
+  - Describe the same feature of every panel,
+    in the same grammatical form and in the order of the panels.
+    If the panels have subcaptions,
+    put the descriptions in the subcaptions,
+    and open the main caption with the comparison that the panels show together.
+    If one caption covers all the panels,
+    name each panel by its tag.
 - [Attach a numbered caption to every figure and table](paper-organization.qmd#captions-are-captions-not-headings)
   with your writing tool's caption feature, never as a heading.
 - [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)

@@ -1,0 +1,147 @@
+<!-- check-sources-record: allow: a section of an existing chapter, not a new page -->
+
+The first sentence of a caption [says what the figure or table shows](#sec-scientific-figures).
+Word that sentence by what the reader can see:
+
+- in a graph, the points, lines, bars, and panels; <!-- check-term-links: allow: marks on a graph, not points in a space -->
+- in a diagram, the boxes and arrows;
+- in a table, the rows and columns.
+
+A sentence that states only a property of a [model](@lds:def-statistical-model) or a method
+leaves the reader to work out which mark shows that property.
+
+To test the sentence,
+point at the place in the figure or table that shows the sentence's main claim.
+Rewrite a main claim that has no such place,
+or move it to a later sentence of the caption or to the text.
+The later sentences can give what the figure or table cannot show,
+such as the source of the data, the sample size, or the method.
+
+When a figure has several panels,
+describe them in parallel:
+
+- Describe the same feature of every panel,
+  so the reader sees what differs.
+- Give the descriptions [the same grammatical form](conciseness.qmd#express-coordinate-ideas-in-parallel-form),
+  in the order of the panels.
+- When each panel has a subcaption,
+  describe the panel in its subcaption,
+  and open the main caption with the comparison that the panels show together.
+- When one caption covers all the panels,
+  [name each panel by its tag](#sec-combine-panels), as in "panel (a)".
+
+::: {#exm-describe-what-is-visible}
+
+# Three captions for one figure
+
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+
+@fig-describe-what-is-visible draws two [fitted model](@sds:def-fitted-model)s through the same ozone measurements,
+from R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical].
+Each caption is true:
+
+- ❌ "The model in panel (a) is [affine](@mds:def-affine-function) in temperature,
+  and the model in panel (b) has a squared [term](@mds:def-term)."
+  The sentence says how the models are written,
+  and the reader has to find what the squared term changes in the picture.
+- ❌ "Panel (a) shows a straight line,
+  and in panel (b) the points on cool days scatter around the curve." <!-- check-term-links: allow: marks on a graph, not points in a space -->
+  The sentence describes the line in one panel and the points in the other, <!-- check-term-links: allow: marks on a graph, not points in a space -->
+  so the reader cannot compare the panels.
+- ✅ "On days at 65 degrees Fahrenheit or below,
+  every point lies above the straight line in panel (a),
+  and the points scatter around the curve in panel (b)." <!-- check-term-links: allow: marks on a graph, not points in a space -->
+  The reader can find those points in both panels, <!-- check-term-links: allow: marks on a graph, not points in a space -->
+  and sees where the straight line fits badly.
+
+```{r}
+#| label: fig-describe-what-is-visible
+#| fig-cap: >-
+#|   On days at 65 degrees Fahrenheit or below, every point lies above the
+#|   straight line in panel (a), and the points scatter around the curve in
+#|   panel (b). Each point is one of the 116 days from May to September 1973
+#|   with an ozone measurement in New York. Both models were fitted by
+#|   [least squares](@lads:def-least-squares), and the model in panel (b) has a
+#|   squared term.
+#| fig-alt: >-
+#|   Two scatterplots of the same points, with ozone rising as temperature
+#|   rises. In panel (a), a straight line runs below all the points at the cool
+#|   end and falls below zero there. In panel (b), a curve is almost flat at the
+#|   cool end, with points on both sides of it, and then rises steeply.
+#| fig-width: 6.5
+#| fig-height: 4.5
+#| echo: false
+
+# lm() leaves out the days without an ozone measurement
+line_fit <- lm(Ozone ~ Temp, data = airquality)
+curve_fit <- lm(Ozone ~ Temp + I(Temp^2), data = airquality)
+measured <- model.frame(line_fit)
+n_days <- nrow(measured)
+
+# stop the build if a claim in the caption is false
+cool <- measured$Temp <= 65
+n_cool <- sum(cool)
+line_residuals <- resid(line_fit)
+curve_residuals <- resid(curve_fit)
+n_above_line <- sum(cool & line_residuals > 0)
+n_above_curve <- sum(cool & curve_residuals > 0)
+stopifnot(
+  n_days == 116,
+  n_above_line == n_cool,
+  n_above_curve > 0,
+  n_above_curve < n_cool
+)
+
+# one copy of the points for each panel, with column names that label the axes
+panel_names <- c("(a) Straight line", "(b) Curve")
+point_temperatures <- rep(measured$Temp, times = 2)
+point_ozone <- rep(measured$Ozone, times = 2)
+point_panels <- rep(panel_names, each = n_days)
+points <- tibble::tibble(
+  `Highest temperature of the day (degrees Fahrenheit)` = point_temperatures,
+  `Ozone\n(parts per\nbillion)` = point_ozone,
+  panel = point_panels
+)
+
+# the two models' predictions over the observed temperatures
+temperature_range <- range(measured$Temp)
+grid_temperatures <- seq(
+  from = temperature_range[[1]],
+  to = temperature_range[[2]],
+  by = 0.5
+)
+grid <- tibble::tibble(Temp = grid_temperatures)
+line_values <- predict(line_fit, newdata = grid)
+curve_values <- predict(curve_fit, newdata = grid)
+n_grid <- nrow(grid)
+line_temperatures <- rep(grid$Temp, times = 2)
+line_ozone <- c(line_values, curve_values)
+line_panels <- rep(panel_names, each = n_grid)
+predictions <- tibble::tibble(
+  `Highest temperature of the day (degrees Fahrenheit)` = line_temperatures,
+  `Ozone\n(parts per\nbillion)` = line_ozone,
+  panel = line_panels
+)
+
+# a horizontal axis title is easier to read than a rotated one
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+
+points |>
+  ggplot2::ggplot() +
+  ggplot2::aes(
+    x = `Highest temperature of the day (degrees Fahrenheit)`,
+    y = `Ozone\n(parts per\nbillion)`
+  ) +
+  # let overlapping points show through each other
+  ggplot2::geom_point(alpha = 0.4, size = 1) +
+  ggplot2::geom_line(
+    data = predictions, color = "darkorange", linewidth = 0.6
+  ) +
+  # ozone has a true zero, and temperature in degrees Fahrenheit does not
+  ggplot2::expand_limits(y = 0) +
+  ggplot2::facet_wrap(ggplot2::vars(panel)) +
+  ggplot2::theme_bw(base_size = 12) +
+  ggplot2::theme(axis.title.y = horizontal_title)
+```
+
+:::
