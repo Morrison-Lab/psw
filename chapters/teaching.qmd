@@ -208,7 +208,7 @@ can fit the definition to it without noticing the conflict.
 
 # Prepare the course materials <!-- not-a-rule: the heading only groups the sections under it -->
 
-Place each topic, choose the datasets and assignments, keep lists in data files, write the rubrics, and credit other courses.
+Place each topic, choose the datasets, set the assignments, keep lists in data files, write the rubrics, and credit other courses.
 
 {{< slidebreak >}}
 

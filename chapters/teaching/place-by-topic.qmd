@@ -7,15 +7,15 @@ and never by the course that happens to use it.
 - **Put each topic on the earliest page whose readers need it.**
   Define a concept once, there,
   and link to that definition from the later pages.
-  Material that two later pages both need belongs on the earlier page they share,
+  Material that two later pages both need belongs on the first page of the sequence that both of them build on,
   not copied into each of them.
 - **Never rely on a later page for something a page needs.**
   A link to a later page, or to a page on a parallel branch of the sequence,
   is fine as further reading on an advanced topic.
   It never defines or explains what the page itself needs.
-- **Link back after moving content to an earlier page.**
-  When material moves from a later page to an earlier one,
-  the later page then links to the earlier page for it.
+- **Link back after moving content up the sequence.**
+  When material moves from a later page to one that comes before it,
+  the later page then links to the new location.
 - **Place a topic by two questions.**
   Does the material hang together as one subject?
   Which readers need it first?
@@ -26,7 +26,8 @@ and never by the course that happens to use it.
 >
 > ✅ `This is one coherent topic, and the discrete mathematics notes are the earliest site whose readers need it.`
 
-> ❌ An introductory statistics page sends readers to a regression site for the definition of a residual.
+> ❌ An introductory statistics page sends readers to a regression site for the definition of a [residual](@lds:def-residual).
 >
 > ✅ The introductory page defines the residual itself,
-> and points to the regression site's multilevel-model chapter as further reading.
+> and points to the regression site's multilevel-model chapter as further reading. <!-- check-term-links: allow: "points to" is the verb, not the geometric term -->
+
