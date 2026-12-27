@@ -58,7 +58,7 @@ that sentence constructions, favorite words, and groups of three are not the bes
 # Terms used in this chapter
 
 The rest of this chapter uses the [term](defining-terms.qmd#def-term)s defined in this section.
-Earlier chapters define two more terms that it uses:
+Earlier chapters define two more terms that this chapter uses:
 
 - [copula](defining-terms.qmd#def-copula)
 - [hedge](citations-evidence.qmd#def-hedge)
