@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 06:58:43 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 07:22:46 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -348,6 +348,7 @@
 <li><strong>Writer:</strong> after adding content to a page, look at each of its slides in the rendered deck. Where one runs past the bottom of the screen, make a change of the kind above if one suits the content. Otherwise leave the slide long and say why in the pull request’s description.</li>
 <li><strong>Reviewer:</strong> flag a slide that scrolls in the rendered deck of a page the pull request changed only when you can name a change of the kind above that keeps its content whole. Accept a long slide whose pull request’s description says why it stays long. As of 2026-12-16, gha’s <code>check-slide-overflow</code> check, proposed in <a href="https://github.com/Morrison-Lab/gha/pull/2478">gha#2478</a>, is to measure each slide of the rendered decks in a headless browser and report the ones taller than the screen.</li>
 </ul></li>
+<li>Keep a deck’s text at the default size of its theme, or larger (Ezra, 2026-10-02). <span id="keep-slide-text-at-its-default-size"></span> Small text is hard to read from the back of the room, and it leaves most of a short slide empty. Do not shrink the text to make a dense slide fit. Make one of the changes in the bullet above on fitting one screen, or leave the slide long. In Quarto, the <a href="https://quarto.org/docs/reference/formats/presentations/revealjs.html#slide-content"><code>smaller</code> option</a> shrinks the body text of every slide in a deck to 70% of its usual size, even on slides that had room to spare (measured with Quarto 1.11.10 on 2026-12-27). Do not set <code>smaller: true</code> for a deck, and do not give one slide the <code>.smaller</code> class, which shrinks that slide’s text by the same amount. Do not lower the base font size in a custom theme either. Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is. The text inside a figure follows the figure’s size, which the bullet above on fitting one screen covers. Before and after you change a deck’s text size, look at every slide of the rendered deck, in a light palette and a dark one. Look for short slides that are mostly empty, and for long solutions, figures, and code that run past the bottom of the screen. Count the slides that scroll, and compare the two counts.</li>
 <li>Keep body text off section and title slides. Reveal.js centers those slides vertically and does not scroll them, so long text is clipped at the top and bottom of the screen (observed in lecture slides rendered with Quarto). Put a slide break after the heading and move the text onto content slides.</li>
 </ul>
 </section>
