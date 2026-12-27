@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 20:12:23 (PST)
+Last modified: 2026-12-26 20:25:39 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -58,7 +58,7 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 
 - **Open a definition with the bold [term](#def-term) as its subject:** Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The **[variance](#def-variance-expression-and-prose)** of a random variable $X$ is the [population](#def-population) mean of the squared deviation of $X$ from its population mean,” followed by the equation ${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$. Do not open with the expression and name the term afterward, as in “${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$ is the variance of $X$.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.
 
-- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 14](#exm-activity-quality-estimation)).
+- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 16](#exm-activity-quality-estimation)).
 
 - **Name a function’s inputs as arguments, and make the analyst’s choice the subject:** Do not say that a function’s inputs “vary”. The word suggests that they are random variables (Ezra, 2026-11-19, on lds#3003). Do not call the data “fixed” or “held fixed” either, because that is idiom and not a term. Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead. When the analyst picks the object being defined, such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), open the definition with that choice, and say “optimizes” in place of “minimizes or maximizes.” For example, write “An objective function is a function of a model’s parameters that we choose, and that training then optimizes. Its only arguments are the parameters, although its defining expression can use the data.” Do not write “the quantity training optimizes as the parameters vary while the data are fixed.” That sentence hides the analyst’s choice, makes the parameters sound random, and leaves the reader to guess what “fixed” means.
 
@@ -173,7 +173,25 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
   >
   > ✅ **Definition (linear map).** A function $f$ is a *linear map* if it is both additive and homogeneous.
 
-# 2 Examples of term definitions
+# 2 Support definitions and results with examples
+
+Examples show the reader what a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) covers.
+
+## 2.1 Why examples matter
+
+Examples serve several crucial purposes:
+
+- **Concrete understanding:** Examples transform abstract concepts into tangible instances that readers can visualize and understand.
+
+- **Verification:** Readers can work through examples themselves to verify they understand the definition or theorem.
+
+- **Application:** Examples show how to apply definitions and theorems to solve real problems.
+
+- **Memory:** Concrete examples are easier to remember than abstract definitions alone.
+
+- **Boundaries:** Counterexamples show where a definition stops applying, which is where readers most often misapply it.
+
+## 2.2 Examples of term definitions
 
 Here are examples of well-defined [term](#def-term)s:
 
@@ -203,7 +221,7 @@ Here are examples of well-defined [term](#def-term)s:
 >
 > **Example 9 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 4](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
-# 3 Order: general definition, then examples
+## 2.3 Order: general definition, then examples
 
 When a concept has special cases, write the general definition first and compactly, then one example block per special case, ordered from the most general to the most specific. Put any commentary in a remark block after them. When the special cases have their own definitions, define the general concept first from prerequisite [term](#def-term)s defined before it, and then define the special cases after it. Do not define the general concept by listing the special-case definitions that follow it, or move the general definition after its special cases: define the prerequisite terms first (for example, define lower and upper bounds first, then define an interval as a subset of the real numbers between two bounds, possibly including one or both bounds, and then define closed, open and half-open intervals). For example, a statistics text that defines the [residual sum of squares](#def-rss) would give these blocks, in this order:
 
@@ -234,83 +252,11 @@ When a concept has special cases, write the general definition first and compact
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
-# 4 Give a defined quantity its expression and its prose reading
-
-When a [term](#def-term) names a quantity with a mathematical form, the definition states the expression and then reads it aloud in a prose sentence that says the same thing. The expression makes the definition exact. The prose reading lets the reader check that they understood it. The two must match (see [Make the prose say what the formula says](../chapters/mathematical-writing.llms.md#make-the-prose-say-what-the-formula-says)). A term with no mathematical form, such as [active voice](#def-active-voice), keeps its prose definition alone.
-
-> **NOTE:**
->
-> **Definition 6 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
-
-> **NOTE:**
->
-> **Example 13 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 6](#def-variance-expression-and-prose) gives both.
-
-# 5 Define an activity separately from doing it well
-
-A [term](#def-term) that names an activity, such as fitting, estimating or generalizing, does not also name how well the activity is done. Give the activity one definition, and give the quality its own definition and its own term, such as “a good fit” or “a consistent estimator”. Three reasons:
-
-- **The activity can be done badly.** A definition that builds the quality in, such as “an algorithm generalizes when it does well on new data”, makes “generalizes poorly” a contradiction.
-- **The quality needs a criterion.** “Does well” and “good” are comparisons without a standard. State the quantity that measures the quality and the threshold or ordering applied to it.
-- **Sources use the name both ways.** Name the sense that a document uses, so that a reader who knows the other sense is not misled.
-
-> **NOTE:**
->
-> **Example 14 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
-
-> **NOTE:**
->
-> **Example 15 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
-
-> **NOTE:**
->
-> **Example 16 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
-
-# 6 Why examples matter
-
-Examples serve several crucial purposes:
-
-- **Concrete understanding:** Examples transform abstract concepts into tangible instances that readers can visualize and understand.
-
-- **Verification:** Readers can work through examples themselves to verify they understand the definition or theorem.
-
-- **Application:** Examples show how to apply definitions and theorems to solve real problems.
-
-- **Memory:** Concrete examples are easier to remember than abstract definitions alone.
-
-- **Boundaries:** Counterexamples show where a definition stops applying, which is where readers most often misapply it.
-
-# 7 Common pitfalls to avoid
-
-- **Circular definitions:** Do not define a [term](#def-term) using the term itself.
-
-  **Incorrect:** “Conciseness is the quality of being concise.”
-
-  **Correct:** “Conciseness is the quality of expressing ideas using only the words necessary to communicate meaning clearly.”
-
-  Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same [population](#def-population) as the training observations and independent of them.”
-
-- **Vague definitions:** Avoid definitions that rely on imprecise language.
-
-  **Incorrect:** “A variable is something that can change.”
-
-  **Correct:** “A variable is a symbol representing a value that can take on different values.”
-
-- **A characteristic without its object:** A mode, kernel, support, maximum, or median belongs to one object, and the sentence names that object. Name the object whose definition the characteristic is stated for, such as the density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), the distribution, the likelihood function, or the kernel, and use “of the distribution” only when the definition is for distributions. Where a text moves from a distribution to its density function, say so once rather than switching silently. A bare “the mode” leaves the reader to guess the object, and a wrong guess misattributes the characteristic: a mode is a mode of one function, and the modes of a kernel and of its density function coincide only by a theorem, not by definition.
-
-  **Incorrect:** “The gamma distribution has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing it finds the mode.”
-
-  **Correct:** “The gamma density function has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
-
-- **Missing examples:** Never leave a definition without at least one example.
-
-- **Examples without context:** Ensure examples clearly illustrate the specific aspect of the definition they are meant to demonstrate.
-
-# 8 Mathematical statements require examples
+## 2.4 Mathematical statements require examples
 
 Mathematical theorems, lemmas, corollaries, and [postulate](#def-postulate)s should always include examples that demonstrate their application. Abstract mathematical statements become more accessible when readers can see concrete instances.
 
-## 8.1 Using theorem environments in Quarto
+### 2.4.1 Using theorem environments in Quarto
 
 When writing mathematical or technical content in Quarto, use theorem environments to demarcate and highlight the structure of your content. These environments provide consistent formatting, automatic numbering, and cross-reference capabilities.
 
@@ -355,7 +301,7 @@ $$a^2 + b^2 = c^2.$$
 
 This produces automatically numbered output like “Theorem 2.1 (Pythagorean theorem)” and can be referenced elsewhere in your document using `@thm-pythagorean`.
 
-## 8.2 Example: Pythagorean theorem
+### 2.4.2 Example: Pythagorean theorem
 
 > **NOTE:**
 >
@@ -365,7 +311,7 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 17 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
+> **Example 13 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
@@ -375,15 +321,77 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Definition 7 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
+> **Definition 6 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
 
 > **NOTE:**
 >
-> **Example 18 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+> **Example 14 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
 >
 > If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
-# 9 Presenting a derivation: exercise, solution, theorem, proof
+# 3 Define quantities and activities exactly
+
+A quantity with a mathematical form needs its [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) and a prose reading of it, and an activity needs a definition that leaves out how well it is done.
+
+## 3.1 Give a defined quantity its expression and its prose reading
+
+When a [term](#def-term) names a quantity with a mathematical form, the definition states the expression and then reads it aloud in a prose sentence that says the same thing. The expression makes the definition exact. The prose reading lets the reader check that they understood it. The two must match (see [Make the prose say what the formula says](../chapters/mathematical-writing.llms.md#make-the-prose-say-what-the-formula-says)). A term with no mathematical form, such as [active voice](#def-active-voice), keeps its prose definition alone.
+
+> **NOTE:**
+>
+> **Definition 7 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
+
+> **NOTE:**
+>
+> **Example 15 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 7](#def-variance-expression-and-prose) gives both.
+
+## 3.2 Define an activity separately from doing it well
+
+A [term](#def-term) that names an activity, such as fitting, estimating or generalizing, does not also name how well the activity is done. Give the activity one definition, and give the quality its own definition and its own term, such as “a good fit” or “a consistent estimator”. Three reasons:
+
+- **The activity can be done badly.** A definition that builds the quality in, such as “an algorithm generalizes when it does well on new data”, makes “generalizes poorly” a contradiction.
+- **The quality needs a criterion.** “Does well” and “good” are comparisons without a standard. State the quantity that measures the quality and the threshold or ordering applied to it.
+- **Sources use the name both ways.** Name the sense that a document uses, so that a reader who knows the other sense is not misled.
+
+> **NOTE:**
+>
+> **Example 16 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+
+> **NOTE:**
+>
+> **Example 17 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+
+> **NOTE:**
+>
+> **Example 18 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+
+# 4 Common pitfalls to avoid
+
+- **Circular definitions:** Do not define a [term](#def-term) using the term itself.
+
+  **Incorrect:** “Conciseness is the quality of being concise.”
+
+  **Correct:** “Conciseness is the quality of expressing ideas using only the words necessary to communicate meaning clearly.”
+
+  Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same [population](#def-population) as the training observations and independent of them.”
+
+- **Vague definitions:** Avoid definitions that rely on imprecise language.
+
+  **Incorrect:** “A variable is something that can change.”
+
+  **Correct:** “A variable is a symbol representing a value that can take on different values.”
+
+- **A characteristic without its object:** A mode, kernel, support, maximum, or median belongs to one object, and the sentence names that object. Name the object whose definition the characteristic is stated for, such as the density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), the distribution, the likelihood function, or the kernel, and use “of the distribution” only when the definition is for distributions. Where a text moves from a distribution to its density function, say so once rather than switching silently. A bare “the mode” leaves the reader to guess the object, and a wrong guess misattributes the characteristic: a mode is a mode of one function, and the modes of a kernel and of its density function coincide only by a theorem, not by definition.
+
+  **Incorrect:** “The gamma distribution has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing it finds the mode.”
+
+  **Correct:** “The gamma density function has the kernel $x^{\alpha-1} \text{e}^{-x}$, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.
+
+- **Missing examples:** Never leave a definition without at least one example.
+
+- **Examples without context:** Ensure examples clearly illustrate the specific aspect of the definition they are meant to demonstrate.
+
+# 5 Presenting a derivation: exercise, solution, theorem, proof
 
 In teaching material, present a derivation as one or more exercises, each followed by its solution, then the theorem that records the result, with a short proof that cites the results it rests on. The reader encounters the question before the answer, can try each step before reading it, and can find the result itself without searching through the working.
 

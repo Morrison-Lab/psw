@@ -4,13 +4,17 @@ Code
 
 Published
 
-Last modified: 2026-12-26 20:12:23 (PST)
+Last modified: 2026-12-26 20:25:39 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
 The target journal’s *Instructions for Authors* override everything here: word limits, abstract headings, reference style, where figures go, and file formats. Read them first. When no journal has been chosen yet, use the defaults below. They follow the [ICMJE Recommendations](https://www.icmje.org/recommendations/) and the *AMA Manual of Style*, which most clinical and health-services journals use.
 
-# 1 Document order
+# 1 Set up the manuscript
+
+Settle the order of the parts, choose the [guideline for your study design](#reporting-guidelines), and then write the title page and the abstract.
+
+## 1.1 Document order
 
 Assemble the main document in this order:
 
@@ -31,7 +35,28 @@ Assemble the main document in this order:
 
 Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.
 
-# 2 Title page
+## 1.2 Reporting guidelines
+
+Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website, which catalogs reporting guidelines for health research ([Simera et al. 2010](#ref-simera2010catalogue)). Follow the guideline while writing, and submit the completed checklist if the journal asks for it. [Table 1](#tbl-reporting-guidelines) lists the common guidelines. Check the EQUATOR Network website for the current version of a guideline before citing it.
+
+| Design | Guideline |
+|----|----|
+| Observational (cohort, case-control, cross-sectional) | STROBE |
+| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
+| Randomized trial | CONSORT |
+| Trial protocol | SPIRIT |
+| Systematic review or meta-analysis | PRISMA |
+| Diagnostic accuracy | STARD |
+| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
+| Quality improvement | SQUIRE |
+| Economic evaluation | CHEERS |
+| Qualitative research | SRQR or COREQ |
+| Animal research | ARRIVE |
+| Statistical reporting in general | SAMPL |
+
+Table 1: Common reporting guidelines by study design
+
+## 1.3 Title page
 
 The title page carries:
 
@@ -52,9 +77,9 @@ Authorship follows the four [ICMJE criteria](https://www.icmje.org/recommendatio
 
 Contributors who do not meet all four go in the acknowledgments, with their permission. When the journal asks for contribution statements, use the [CRediT taxonomy](https://credit.niso.org/).
 
-# 3 Abstract
+## 1.4 Abstract
 
-## 3.1 Structured abstract
+### 1.4.1 Structured abstract
 
 - Use a **structured** abstract with the journal’s headings. A generic set is Background, Objective, Methods, Results, and Conclusions. Clinical journals often split Methods into Design, Setting, and Participants; Exposures; and Main Outcomes and Measures.
 - Most limits fall between 250 and 350 words.
@@ -65,7 +90,7 @@ Contributors who do not meet all four go in the acknowledgments, with their perm
 - Leave out citations, undefined abbreviations, and references to tables or figures.
 - Give 3 to 6 keywords, preferably [MeSH](https://meshb.nlm.nih.gov/) [term](../chapters/defining-terms.llms.md#def-term)s.
 
-## 3.2 Plain-language summary
+### 1.4.2 Plain-language summary
 
 Some journals and funders ask for a second summary beside the abstract:
 
@@ -108,13 +133,13 @@ In two studies, most summaries scored as hard to read:
 
 A readability score counts features such as word length and sentence length. It cannot tell whether a reader understood the summary, so use it to find long sentences, not in place of a reader.
 
-# 4 Main text
+# 2 Main text
 
-## 4.1 Introduction
+## 2.1 Introduction
 
 Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results. The abstract has already given them. Advice differs on this point: Mensh and Kording ([2017](#ref-mensh2017ten), rule 6) advise ending the introduction with a compact summary of the findings. If recent articles in your journal do the same, follow the journal.
 
-## 4.2 Methods
+## 2.2 Methods
 
 Give enough detail that another analyst could reproduce the analysis:
 
@@ -135,9 +160,9 @@ Give enough detail that another analyst could reproduce the analysis:
 - ethics approval or exemption, and consent or its waiver; and
 - the reporting guideline that the paper follows.
 
-## 4.3 Results
+## 2.3 Results
 
-### 4.3.1 Put the results in order
+### 2.3.1 Put the results in order
 
 - Open with the analytic sample and its characteristics (Table 1).
 - Report the primary outcome, then the secondary outcomes, in the same order that the Methods introduced them.
@@ -147,7 +172,7 @@ Give enough detail that another analyst could reproduce the analysis:
 - Cite every table and figure in the text, in numerical order, at its first relevant mention.
 - Report the [missing data](#missing-data), and whether they change the answer.
 
-### 4.3.2 Report a regression model for its purpose
+### 2.3.2 Report a regression model for its purpose
 
 Say what the model is for, because the purpose decides which numbers belong in the paper ([Carlin and Moreno-Betancur 2025](#ref-carlin2025uses)):
 
@@ -189,9 +214,9 @@ If a second variable matters to your question, choose the adjustment variables f
 >
 > The ❌ version states both estimates as facts, with causal verbs and no interval. It also gives the coefficient of the mother’s weight as a second finding, although the study chose that variable for the comparison by smoking. Without the adjustment, the estimated difference is 284 g, not 402 g, which is one more reason to name the variables that you adjusted for.
 
-## 4.4 Discussion
+## 2.4 Discussion
 
-### 4.4.1 Order of the Discussion
+### 2.4.1 Order of the Discussion
 
 A standard Discussion runs through:
 
@@ -206,7 +231,7 @@ A standard Discussion runs through:
     - power, when the interval includes effects that would matter in practice; and
 5.  implications for practice, policy, or research.
 
-### 4.4.2 Limitations
+### 2.4.2 Limitations
 
 A limitation is useful to a reader when it says how the finding could be wrong. A list of possible problems does not tell the reader how. For each limitation, give:
 
@@ -233,11 +258,11 @@ Put the most serious limitation first. If it could change the main finding, put 
 >
 > The ❌ version could appear in almost any paper. The ✅ version tells the reader which way the estimate is off and by about how much, uses the data that the authors have on the men who gave no height, and changes the Conclusions to match.
 
-## 4.5 Conclusions
+## 2.5 Conclusions
 
 Write two to four sentences that the data support, with no new results.
 
-## 4.6 Report the missing data
+## 2.6 Report the missing data
 
 By default, R’s `lm()` drops each record that lacks a value the model needs, so an analysis can lose records without the author noticing. A review found 103 papers in the *Lancet* and the *New England Journal of Medicine* from 2008 to 2013 that filled in missing values by [multiple imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)#Multiple_imputation). Of those papers, 34 gave no information on how much was missing ([Hayati Rezvan et al. 2015](#ref-rezvan2015rise)).
 
@@ -269,7 +294,7 @@ If the two answers differ, explain why in the Discussion, and say there which on
 >
 > A reader of the ❌ version may assume that every day counted.
 
-## 4.7 State a causal aim as causal
+## 2.7 State a causal aim as causal
 
 An association between an exposure and an outcome says that the outcome differs between exposed and unexposed people. A [causal effect](https://morrison-lab.github.io/rme/chapters/causal-inference.html#def-ate) says how the outcome would change if the same people were exposed or not. If the study asks about a causal effect, say so, even when the study did not randomize anyone:
 
@@ -307,28 +332,11 @@ The cautious words do not remove the causal message. Haber et al. ([2022](#ref-h
 
 This guide sides with stating the aim, because a reader can question an assumption only after the paper states it. The journal’s instructions still come first, and they can change, so read the current ones. If the journal reserves “effect” for trials, ask the question in other words, such as “Do pupils learn less language in a multi-grade class than they would in a single-grade class?”, and still state the assumptions.
 
-# 5 Reporting guidelines
+# 3 Prepare the parts outside the main text
 
-Find the guideline for the study design on the [EQUATOR Network](https://equator-network.org/) website, which catalogs reporting guidelines for health research ([Simera et al. 2010](#ref-simera2010catalogue)). Follow the guideline while writing, and submit the completed checklist if the journal asks for it. [Table 1](#tbl-reporting-guidelines) lists the common guidelines. Check the EQUATOR Network website for the current version of a guideline before citing it.
+Tables, figures, and the supplement hold the detail that the main text cites.
 
-| Design | Guideline |
-|----|----|
-| Observational (cohort, case-control, cross-sectional) | STROBE |
-| Observational, using routinely collected or EHR data | RECORD (extends STROBE) |
-| Randomized trial | CONSORT |
-| Trial protocol | SPIRIT |
-| Systematic review or meta-analysis | PRISMA |
-| Diagnostic accuracy | STARD |
-| Prediction model, including machine learning | TRIPOD (TRIPOD+AI) |
-| Quality improvement | SQUIRE |
-| Economic evaluation | CHEERS |
-| Qualitative research | SRQR or COREQ |
-| Animal research | ARRIVE |
-| Statistical reporting in general | SAMPL |
-
-Table 1: Common reporting guidelines by study design
-
-# 6 Tables
+## 3.1 Tables
 
 - Number every table in citation order (Table 1, Table 2, and so on), and give every table a caption.
 - Put the caption above the table. It says what, who, where, and when, in one phrase.
@@ -341,7 +349,7 @@ Table 1: Common reporting guidelines by study design
 - Make the table fit the page width. Split a wide table or move it to the supplement.
 - Keep the table’s footnotes with the table.
 
-# 7 Figures
+## 3.2 Figures
 
 - Number every figure in citation order, and give every figure a caption.
 - Put the legend below the figure: a title phrase, then sentences that explain panels, symbols, error bars (“Error bars indicate 95% CIs”), and abbreviations.
@@ -353,9 +361,24 @@ Table 1: Common reporting guidelines by study design
 - Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.
 - Add alt text when the journal supports it.
 
-# 8 Statistics and numbers
+## 3.3 Supplement
 
-## 8.1 Format each number
+- Prepare the supplement as a separate document, or as a clearly separated part after a page break. Give it its own title page with the paper’s title and authors, and a table of contents.
+- Number its items in the journal’s scheme: “eTable 1”, “eFigure 1”, and “eMethods” in JAMA style, or “Table S1” and “Figure S1” elsewhere. The numbering and caption rules for the main text apply here too.
+- Cite each supplement item from the main text, in order.
+- Put these in the supplement:
+  - extended methods;
+  - full model output;
+  - the full output of the sensitivity analyses that the [Results](#put-the-results-in-order) summarize;
+  - additional tables;
+  - code and software versions;
+  - data-processing details; and
+  - pipeline or audit notes, such as data-quality checks, step-by-step exclusions, and reconciliation with earlier reports.
+- Hold the supplement to the same standard as the main text.
+
+# 4 Statistics and numbers
+
+## 4.1 Format each number
 
 - Give each estimate with its 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.
 
@@ -394,7 +417,7 @@ Table 1: Common reporting guidelines by study design
 
 - Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
 
-## 8.2 Do not sort results by significance
+## 4.2 Do not sort results by significance
 
 Report the estimate, its interval, and its [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value) if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A *P* value of .04 and a *P* value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A *P* value above .05 does not show that the effect is zero.
 
@@ -417,7 +440,7 @@ Statisticians on both sides of a long debate report *P* values, but disagree abo
 
 Both ask for the uncertainty of each estimate, which this guide requires. This guide follows the editors in not sorting findings by a threshold, and leaves the word itself to you and your journal. If you do use “significant”, choose the threshold before you see the data, and report it. If you chose it afterward, say so.
 
-## 8.3 Give absolute effects beside relative ones
+## 4.3 Give absolute effects beside relative ones
 
 For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both ([Hopewell et al. 2025](#ref-hopewell2025consort), item 26). A ratio hides how common the outcome is: a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.
 
@@ -437,7 +460,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 When a percentage changes, say whether the change is in percentage points or in percent. A rise from 4% to 6% is a rise of 2 percentage points, and it is also a rise of 50%.
 
-## 8.4 Describe a confidence interval without misreading it
+## 4.4 Describe a confidence interval without misreading it
 
 Do not write a sentence that claims more than a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) shows. Greenland et al. ([2016](#ref-greenland2016statistical)) number the common misreadings. Four of them, with their numbers, are:
 
@@ -458,7 +481,7 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 >
 > The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.
 
-## 8.5 Report a Bayesian analysis in full
+## 4.5 Report a Bayesian analysis in full
 
 A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analysis needs choices that a [frequentist](https://morrison-lab.github.io/sds/bayesian-inference.html#def-frequentist-paradigm) analysis does not, such as a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), so report them along with the usual details. The main items in the Bayesian Analysis Reporting Guidelines ([Kruschke 2021](#ref-kruschke2021bayesian)) are:
 
@@ -472,7 +495,7 @@ A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-baye
 
 Call the interval a credible interval, not a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). A credible interval gives a probability for the parameter, given the model and the prior, and a confidence interval describes how a method performs over repeated samples.
 
-## 8.6 Give the number beside a word such as “likely”
+## 4.6 Give the number beside a word such as “likely”
 
 Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else ([Willems et al. 2020](#ref-willems2020variability)).
 
@@ -494,31 +517,36 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 >
 > In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.
 
-# 9 Supplement
+# 5 Check the wording
 
-- Prepare the supplement as a separate document, or as a clearly separated part after a page break. Give it its own title page with the paper’s title and authors, and a table of contents.
-- Number its items in the journal’s scheme: “eTable 1”, “eFigure 1”, and “eMethods” in JAMA style, or “Table S1” and “Figure S1” elsewhere. The numbering and caption rules for the main text apply here too.
-- Cite each supplement item from the main text, in order.
-- Put these in the supplement:
-  - extended methods;
-  - full model output;
-  - the full output of the sensitivity analyses that the [Results](#put-the-results-in-order) summarize;
-  - additional tables;
-  - code and software versions;
-  - data-processing details; and
-  - pipeline or audit notes, such as data-quality checks, step-by-step exclusions, and reconciliation with earlier reports.
-- Hold the supplement to the same standard as the main text.
+Read the whole manuscript once for its words, from its abbreviations to its verb tenses.
 
-# 10 Abbreviations
+## 5.1 Abbreviations
 
 - Define each abbreviation at its first use in the abstract, again at its first use in the main text, and use it consistently after that.
 - Define abbreviations again in each table footnote and figure legend.
 - Abbreviate only [term](../chapters/defining-terms.llms.md#def-term)s that appear several times, and never in the title.
 - Standard terms such as CI, SD, and IQR need no definition in most journals. Check the journal’s list.
 
-# 11 References
+## 5.2 Prose
 
-## 11.1 Reference list
+- Follow the rest of this guide: plain words, short sentences, and the [active voice](../chapters/defining-terms.llms.md#def-active-voice).
+- Use the past tense for what was done and found (Methods and Results) and the present tense for established knowledge and for what the findings mean.
+- Match causal language to the design. Write “was associated with” for associations, and use causal verbs only when the design and its stated assumptions justify them (see the [State a causal aim as causal](#causal-claims) section).
+- Avoid stock phrases and [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), such as “novel”, “groundbreaking”, “delve”, “crucial”, and “not just X but Y” constructions. See [Avoiding clichés](../chapters/avoid-cliches.llms.md).
+- Keep pipeline, audit, and process notes out of the main text. These belong in the supplement or nowhere:
+  - scripts and file names;
+  - variable names;
+  - merge requests and code versions;
+  - reviewer conversations;
+  - references to earlier drafts; and
+  - to-do notes.
+- Use one [term](../chapters/defining-terms.llms.md#def-term) per concept throughout the paper.
+- Define every group, period, and outcome before you use it.
+
+# 6 References
+
+## 6.1 Reference list
 
 - Use the journal’s reference style. AMA and Vancouver, numbered in order of first citation, are the usual defaults.
 - Generate the reference list from a `.bib` file with a CSL style, rather than formatting it by hand.
@@ -526,7 +554,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 - Cite primary sources. Check that every reference exists and supports the sentence it is attached to, and check for retractions. See [Citations and evidence](../chapters/citations-evidence.llms.md).
 - Include DOIs when the style allows them.
 
-## 11.2 Software
+## 6.2 Software
 
 Another version of the same software can give a different answer. For example, R 3.6.0 [changed how `sample()` draws at random](https://developer.r-project.org/blosxom.cgi/R-3-6-branch/NEWS/2019/04/19), so the same code and seed can pick different records in an older version. Yet many papers leave the version out. A study took one mention of software from each of 210 papers on coronaviruses, and 46% of the mentions gave a version ([Du et al. 2022](#ref-du2022software)).
 
@@ -553,7 +581,7 @@ The authors of a package may ask you to cite a paper or a book about it. That re
 >
 > A reader of the ❌ version cannot tell which of R’s many packages fitted the model. The ✅ version cites both references that the authors of nlme ask for: the package and a book about it.
 
-## 11.3 Datasets
+## 6.3 Datasets
 
 When a claim rests on a dataset, cite the dataset beside the claim ([Data Citation Synthesis Group 2014](#ref-force112014data)). Give:
 
@@ -580,23 +608,11 @@ A copy of a dataset often comes with a package or a website. Name the copy that 
 >
 > The [help page of `penguins`](https://allisonhorst.github.io/palmerpenguins/reference/penguins.html) names the paper that first published the data.
 
-# 12 Prose
+# 7 Finish the submission
 
-- Follow the rest of this guide: plain words, short sentences, and the [active voice](../chapters/defining-terms.llms.md#def-active-voice).
-- Use the past tense for what was done and found (Methods and Results) and the present tense for established knowledge and for what the findings mean.
-- Match causal language to the design. Write “was associated with” for associations, and use causal verbs only when the design and its stated assumptions justify them (see the [State a causal aim as causal](#causal-claims) section).
-- Avoid stock phrases and [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), such as “novel”, “groundbreaking”, “delve”, “crucial”, and “not just X but Y” constructions. See [Avoiding clichés](../chapters/avoid-cliches.llms.md).
-- Keep pipeline, audit, and process notes out of the main text. These belong in the supplement or nowhere:
-  - scripts and file names;
-  - variable names;
-  - merge requests and code versions;
-  - reviewer conversations;
-  - references to earlier drafts; and
-  - to-do notes.
-- Use one [term](../chapters/defining-terms.llms.md#def-term) per concept throughout the paper.
-- Define every group, period, and outcome before you use it.
+Add the [statements that most journals ask for](#required-statements), set the layout, and check every part.
 
-# 13 Required statements
+## 7.1 Required statements
 
 Most journals require each of these, either in the text or in the submission forms:
 
@@ -608,7 +624,7 @@ Most journals require each of these, either in the text or in the submission for
 - use of AI tools in writing or analysis, if the journal’s policy asks; and
 - prior presentation or preprints.
 
-# 14 Rendering and layout in Quarto
+## 7.2 Rendering and layout in Quarto
 
 - Render from source every time, and never edit the output file by hand.
 - Place page breaks and captions as described in [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization.
@@ -616,7 +632,7 @@ Most journals require each of these, either in the text or in the submission for
 - Use double spacing, line numbers, and page numbers if the journal asks for them.
 - Check that every cross-reference resolves.
 
-# 15 Submission checklist
+## 7.3 Submission checklist
 
 A document that renders without errors is not ready to submit. The first item is a hard gate: no one should call a manuscript ready, or merge a change to it, until someone has looked at every page of the current render. Before calling a manuscript ready:
 

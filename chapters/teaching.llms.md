@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 20:12:23 (PST)
+Last modified: 2026-12-26 20:25:39 (PST)
 
 > **NOTE:**
 >
@@ -224,28 +224,11 @@ When students do the project in groups, give each group one Git repository: a sh
 >
 > Content adapted from rules 2, 3, 4, 6, 7, and 9 of Timbers and Çetinkaya-Rundel ([2026](#ref-timbers2026ten)). The advice to add to a project as the course goes on is adapted from rule 10 of the paper’s [preprint](https://arxiv.org/abs/2602.02874), which numbers the rules differently. The order of topics and the examples are new.
 
-# 3 Match datasets and assignments to the reference texts
+# 3 Explain the subject clearly
 
-Students can ask an AI assistant for a complete solution to any homework problem, so a problem is no more secure for never having been published (Ezra, 2026-11-04). Choose assignments for their fit with the course, not for novelty.
+Tell students exactly what each sentence, example, and dataset is about, and correct the mistakes that they bring to the subject.
 
-- Use as an in-class example the dataset that the reference texts and the other instructors of the course use for that topic. Depart from it only for a stated reason.
-- Assign as homework the kinds of exercise that the reference texts and the other instructors generally assign for that topic, and use the same datasets they do.
-- When adapting an exercise, figure, or example from a source, analyze the dataset that the source uses, or follow the source’s own simulation recipe, and cite the source. Use a different dataset only when it is better for the point being taught, and say why in the pull request (Ezra, 2026-11-15).
-- Keep assessment that must be secure, such as an exam, in a setting the instructor controls, because a take-home problem cannot be.
-
-Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.
-
-# 4 Store structured data in structured formats
-
-This rule applies to all teaching materials, in every course and every teaching repository.
-
-- Keep a list or table of like items, such as courses, readings, channels or glossary [term](../chapters/defining-terms.llms.md#def-term)s, in a CSV, YAML or JSON file with one record per item. The page reads the file and builds the table or list with a short function, instead of holding a hand-written Markdown table.
-- A data file can be counted, filtered, sorted and reused by another page, and a new row is a one-line change that a reviewer recognizes as a data change.
-- List the file under the page’s `resources:` when the site publishes it.
-- Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
-- A short list that no other page reads can stay as prose.
-
-# 5 Introduce a specific case as a specific case
+## 3.1 Introduce a specific case as a specific case
 
 A sentence with an indefinite subject and a bare verb states a general fact: “A [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) classifier has a decision boundary” holds for every such classifier. Used for one particular case, the same form claims something false, and the reader must guess that you meant only one.
 
@@ -259,7 +242,7 @@ This applies Grice’s maxims of Quality, because the sentence is not true as wr
 >
 > ✅ Consider a binary logistic regression classifier in two dimensions with parameter vector $[-2, 1, 0.5]'$.
 
-# 6 Talk about the ideas, not the notes
+## 3.2 Talk about the ideas, not the notes
 
 When a [term](../chapters/defining-terms.llms.md#def-term) is defined on another page or in another site, state the idea in the sentence and link the term. Do not write about where the definition lives.
 
@@ -284,7 +267,7 @@ Describe each dataset once, in its own dataset callout with a linkable id (`#dat
 - the outcome and the predictors, described in words;
 - where to get a copy of the data.
 
-# 7 Refute common misconceptions
+## 3.3 Refute common misconceptions
 
 When a topic has a well-known misconception, state the misconception, say that it is wrong, and explain the correct idea. A text written this way is a *refutation text*. Across two decades of science-education studies, students who read refutation texts were more likely to give up a misconception than students who read an ordinary explanation of the correct idea ([Tippett 2010](#ref-tippett2010)). An explanation that never mentions the misconception lets the reader keep both ideas.
 
@@ -303,7 +286,32 @@ When a topic has a well-known misconception, state the misconception, say that i
 >
 > The ❌ version is correct, but a student who already holds the misreading can fit the definition to it without noticing the conflict.
 
-# 8 Write grading rubrics as checklists
+# 4 Prepare the course materials
+
+Choose the datasets and assignments, keep lists in data files, write the rubrics, and credit other courses.
+
+## 4.1 Match datasets and assignments to the reference texts
+
+Students can ask an AI assistant for a complete solution to any homework problem, so a problem is no more secure for never having been published (Ezra, 2026-11-04). Choose assignments for their fit with the course, not for novelty.
+
+- Use as an in-class example the dataset that the reference texts and the other instructors of the course use for that topic. Depart from it only for a stated reason.
+- Assign as homework the kinds of exercise that the reference texts and the other instructors generally assign for that topic, and use the same datasets they do.
+- When adapting an exercise, figure, or example from a source, analyze the dataset that the source uses, or follow the source’s own simulation recipe, and cite the source. Use a different dataset only when it is better for the point being taught, and say why in the pull request (Ezra, 2026-11-15).
+- Keep assessment that must be secure, such as an exam, in a setting the instructor controls, because a take-home problem cannot be.
+
+Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.
+
+## 4.2 Store structured data in structured formats
+
+This rule applies to all teaching materials, in every course and every teaching repository.
+
+- Keep a list or table of like items, such as courses, readings, channels or glossary [term](../chapters/defining-terms.llms.md#def-term)s, in a CSV, YAML or JSON file with one record per item. The page reads the file and builds the table or list with a short function, instead of holding a hand-written Markdown table.
+- A data file can be counted, filtered, sorted and reused by another page, and a new row is a one-line change that a reviewer recognizes as a data change.
+- List the file under the page’s `resources:` when the site publishes it.
+- Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
+- A short list that no other page reads can stay as prose.
+
+## 4.3 Write grading rubrics as checklists
 
 Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
 
@@ -334,14 +342,14 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 >
 > The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
 
-# 9 Credit other courses without summarizing them
+## 4.4 Credit other courses without summarizing them
 
 - Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.
 - Title a section by its topic, not by its author or course. [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.
 
-# 10 Rules that apply to all writing
+# 5 Rules that apply to all writing
 
 These rules from the other chapters apply to teaching materials as to any other writing:
 

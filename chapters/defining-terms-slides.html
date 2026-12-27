@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 20:12:23 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 20:25:39 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -382,7 +382,7 @@
 <p>not the two sums that RSS and TSS stand for.</p></li>
 <li><p><strong>Follow every definition with an example that has a figure:</strong> Each definition is followed by an example, and the first example after it includes a figure of its specific case unless nothing can be drawn (Ezra, 2026-12-01). A figure has to plot something specific, so a figure inside a definition either narrows the definition to one case or is a schematic that shows only the general idea. The definition stays general, and the figure goes in the example, where the specifics are. For example, the <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve">precision-recall curve</a> of a score is followed by an example that plots the curve for one score on real data, not only a table of the curve’s points. For a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> of one or two inputs, the example graphs one specific function that fits the definition, in 2D for one input, or in 3D for two inputs by the rules in the <a href="../chapters/slides-posters-figures.html#sec-3d-graphs">Three-dimensional graphs</a> section. A definition may still carry a schematic that shows the general idea, such as a tangent line touching a generic curve, but a schematic is optional and does not replace the example’s figure. When nothing can be drawn, put <code>&lt;!-- no-figure: reason --&gt;</code> in the definition, and in the definition of a function also <code>&lt;!-- no-graph: reason --&gt;</code>. This rule replaces two narrower ones: a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10), and a figured example after each definition of a geometric term (Ezra, 2026-11-22). In gha, <code>check-geometric-figures</code> flags a definition whose next example has no figure, and <code>check-function-graphs</code> flags a function definition whose next example has no graph; <code>check-geometric-figures</code> reads only <code>no-figure</code> and <code>check-function-graphs</code> only <code>no-graph</code>, so a function definition with nothing to draw needs both.</p></li>
 <li><p><strong>Open a definition with the bold <a href="#/def-term">term</a> as its subject:</strong> Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The <strong><a href="#/def-variance-expression-and-prose">variance</a></strong> of a random variable <span class="math inline">\(X\)</span> is the <a href="#/def-population">population</a> mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean,” followed by the equation <span class="math inline">\({\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>. Do not open with the expression and name the term afterward, as in “<span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span> is the variance of <span class="math inline">\(X\)</span>.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.</p></li>
-<li><p><strong>Define a term by what it is, not by what it does:</strong> <span id="define-by-what-it-is"></span> After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on <a href="https://github.com/Morrison-Lab/mcs/issues/458">mcs#458</a>). For example, define a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “<em>Estimation</em> is the computation of a value for a parameter from a sample” (<a href="#/exm-activity-quality-estimation" class="quarto-xref">Example&nbsp;14</a>).</p></li>
+<li><p><strong>Define a term by what it is, not by what it does:</strong> <span id="define-by-what-it-is"></span> After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on <a href="https://github.com/Morrison-Lab/mcs/issues/458">mcs#458</a>). For example, define a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “<em>Estimation</em> is the computation of a value for a parameter from a sample” (<a href="#/exm-activity-quality-estimation" class="quarto-xref">Example&nbsp;16</a>).</p></li>
 <li><p><strong>Name a function’s inputs as arguments, and make the analyst’s choice the subject:</strong> <span id="definition-arguments-and-choices"></span> Do not say that a function’s inputs “vary”. The word suggests that they are random variables (Ezra, 2026-11-19, on lds#3003). Do not call the data “fixed” or “held fixed” either, because that is idiom and not a term. Say what the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> takes as arguments instead. When the analyst picks the object being defined, such as an objective function, a loss function, or a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior">prior</a>, <!-- removed-content-ok: the clipped names objective and loss became objective function and loss function --> open the definition with that choice, and say “optimizes” in place of “minimizes or maximizes.” For example, write “An objective function is a function of a model’s parameters that we choose, and that training then optimizes. Its only arguments are the parameters, although its defining expression can use the data.” Do not write “the quantity training optimizes as the parameters vary while the data are fixed.” That sentence hides the analyst’s choice, makes the parameters sound random, and leaves the reader to guess what “fixed” means.</p></li>
 <li><p><strong>Define a statistical model by its distribution, and derive its other forms:</strong> Define a regression model by the distribution of the outcome conditional on the covariates, centered on a named mean <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>. For example, define simple linear regression as <span class="math inline">\(Y_i \mid X_i = x_i \sim \text{N}(\mu_i, \sigma^2)\)</span>, independently, with <span class="math inline">\(\mu_i := \mu(x_i)\)</span> and <span class="math inline">\(\mu(x) := \beta_0 + \beta_x x\)</span>. Then define the deviation <span class="math inline">\(\varepsilon_i := Y_i - \mu(x_i)\)</span>, and state <span class="math inline">\(Y_i = \mu_i + \varepsilon_i\)</span> with <span class="math inline">\(\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2)\)</span> as a result proved from those definitions. Writing the model as “<span class="math inline">\(Y_i = \beta_0 + \beta_x x_i + \varepsilon_i\)</span> with Gaussian errors” makes the definition rest on a quantity that has not been defined yet, and hides that the model is a statement about the outcome’s distribution.</p></li>
 <li><p><strong>Define a new symbol by its most direct, literal meaning, and derive its other forms:</strong> Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations <span class="math inline">\(\delta_i := y_i - \mu\)</span> from the <a href="#/def-population">population</a> mean <span class="math inline">\(\mu\)</span>, define the <a href="#/def-sample-mean">sample mean</a> of the deviations as</p>
@@ -461,8 +461,31 @@
 </blockquote></li>
 </ul>
 </section>
-<section id="examples-of-term-definitions" class="slide level2" data-number="2">
-<h2><span class="header-section-number">2</span> Examples of term definitions</h2>
+<section id="support-definitions-and-results-with-examples" class="slide level2" data-number="2">
+<h2><span class="header-section-number">2</span> Support definitions and results with examples <!-- not-a-rule: the heading only groups the sections under it --></h2>
+</section>
+<section class="slide level2">
+
+<p>Examples show the reader what a definition or a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> covers.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="2.1" id="why-examples-matter"><span class="header-section-number">2.1</span> Why examples matter <!-- check-heading-titles: allow: this section keeps its title and its link target, and only its level changes --></h3>
+</section>
+<section class="slide level2">
+
+<p>Examples serve several crucial purposes:</p>
+<ul>
+<li><p><strong>Concrete understanding:</strong> Examples transform abstract concepts into tangible instances that readers can visualize and understand.</p></li>
+<li><p><strong>Verification:</strong> Readers can work through examples themselves to verify they understand the definition or theorem.</p></li>
+<li><p><strong>Application:</strong> Examples show how to apply definitions and theorems to solve real problems.</p></li>
+<li><p><strong>Memory:</strong> Concrete examples are easier to remember than abstract definitions alone.</p></li>
+<li><p><strong>Boundaries:</strong> Counterexamples show where a definition stops applying, which is where readers most often misapply it.</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 data-number="2.2" id="examples-of-term-definitions"><span class="header-section-number">2.2</span> Examples of term definitions</h3>
 </section>
 <section class="slide level2">
 
@@ -487,8 +510,9 @@
 <p><span class="theorem-title"><strong>Example 9 (A sentence that is not in active voice)</strong></span> “The experiment was conducted by the researcher” is not in active voice (<a href="#/def-active-voice" class="quarto-xref">Definition&nbsp;4</a>). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.</p>
 </div>
 </section>
-<section id="order-general-definition-then-examples" class="slide level2" data-number="3">
-<h2><span class="header-section-number">3</span> Order: general definition, then examples</h2>
+<section class="slide level2">
+
+<h3 data-number="2.3" id="order-general-definition-then-examples"><span class="header-section-number">2.3</span> Order: general definition, then examples</h3>
 </section>
 <section class="slide level2">
 
@@ -515,84 +539,14 @@
 </div>
 <p>The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.</p>
 </section>
-<section id="give-a-defined-quantity-its-expression-and-its-prose-reading" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Give a defined quantity its expression and its prose reading</h2>
-</section>
 <section class="slide level2">
 
-<p>When a <a href="#/def-term">term</a> names a quantity with a mathematical form, the definition states the expression and then reads it aloud in a prose sentence that says the same thing. The expression makes the definition exact. The prose reading lets the reader check that they understood it. The two must match (see <a href="../chapters/mathematical-writing.html#make-the-prose-say-what-the-formula-says">Make the prose say what the formula says</a>). A term with no mathematical form, such as <a href="#/def-active-voice">active voice</a>, keeps its prose definition alone.</p>
-<div id="def-variance-expression-and-prose" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Variance, with its expression and its prose reading)</strong></span> The <strong>variance</strong> of a random variable <span class="math inline">\(X\)</span> is <span id="eqn-6cb1d669" class="equation-anchor-auto"><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.\]</span></span> In words, it is the population mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean.</p>
-</div>
-<div id="exm-not-expression-and-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (A definition that gives only one of the two)</strong></span> “The variance is how spread out <span class="math inline">\(X\)</span> is” gives no expression, so a reader cannot compute it. “The variance is <span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>” gives no reading, so a reader cannot check their understanding. <a href="#/def-variance-expression-and-prose" class="quarto-xref">Definition&nbsp;6</a> gives both.</p>
-</div>
-</section>
-<section id="define-an-activity-separately-from-doing-it-well" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Define an activity separately from doing it well</h2>
-</section>
-<section class="slide level2">
-
-<p>A <a href="#/def-term">term</a> that names an activity, such as fitting, estimating or generalizing, does not also name how well the activity is done. Give the activity one definition, and give the quality its own definition and its own term, such as “a good fit” or “a consistent estimator”. Three reasons:</p>
-<ul>
-<li><strong>The activity can be done badly.</strong> A definition that builds the quality in, such as “an algorithm generalizes when it does well on new data”, makes “generalizes poorly” a contradiction.</li>
-<li><strong>The quality needs a criterion.</strong> “Does well” and “good” are comparisons without a standard. State the quantity that measures the quality and the threshold or ordering applied to it.</li>
-<li><strong>Sources use the name both ways.</strong> Name the sense that a document uses, so that a reader who knows the other sense is not misled.</li>
-</ul>
-<div id="exm-activity-quality-estimation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Estimation and a consistent estimator)</strong></span> <em>Estimation</em> is the computation of a value for a parameter from a sample. An estimator is <em>consistent</em> when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.</p>
-</div>
-<div id="exm-activity-quality-generalization" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Generalization and generalizing well)</strong></span> <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization"><em>Generalization</em></a> is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model <em>generalizes well</em> when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.</p>
-</div>
-<div id="exm-activity-quality-fit" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Fitting and a good fit)</strong></span> <em>Fitting</em> is choosing the parameter values of a model from data, for example by minimizing the <a href="#/def-rss">residual sum of squares</a>. A <em>good fit</em> is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.</p>
-</div>
-</section>
-<section id="why-examples-matter" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> Why examples matter</h2>
-</section>
-<section class="slide level2">
-
-<p>Examples serve several crucial purposes:</p>
-<ul>
-<li><p><strong>Concrete understanding:</strong> Examples transform abstract concepts into tangible instances that readers can visualize and understand.</p></li>
-<li><p><strong>Verification:</strong> Readers can work through examples themselves to verify they understand the definition or theorem.</p></li>
-<li><p><strong>Application:</strong> Examples show how to apply definitions and theorems to solve real problems.</p></li>
-<li><p><strong>Memory:</strong> Concrete examples are easier to remember than abstract definitions alone.</p></li>
-<li><p><strong>Boundaries:</strong> Counterexamples show where a definition stops applying, which is where readers most often misapply it.</p></li>
-</ul>
-</section>
-<section id="common-pitfalls-to-avoid" class="slide level2" data-number="7">
-<h2><span class="header-section-number">7</span> Common pitfalls to avoid</h2>
-</section>
-<section class="slide level2">
-
-<ul>
-<li><p><strong>Circular definitions:</strong> Do not define a <a href="#/def-term">term</a> using the term itself.</p>
-<p><strong>Incorrect:</strong> “Conciseness is the quality of being concise.”</p>
-<p><strong>Correct:</strong> “Conciseness is the quality of expressing ideas using only the words necessary to communicate meaning clearly.”</p>
-<p>Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same <a href="#/def-population">population</a> as the training observations and independent of them.”</p></li>
-<li><p><strong>Vague definitions:</strong> Avoid definitions that rely on imprecise language.</p>
-<p><strong>Incorrect:</strong> “A variable is something that can change.”</p>
-<p><strong>Correct:</strong> “A variable is a symbol representing a value that can take on different values.”</p></li>
-<li><p><strong>A characteristic without its object:</strong> A mode, kernel, support, maximum, or median belongs to one object, and the sentence names that object. Name the object whose definition the characteristic is stated for, such as the density <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, the distribution, the likelihood function, or the kernel, and use “of the distribution” only when the definition is for distributions. Where a text moves from a distribution to its density function, say so once rather than switching silently. A bare “the mode” leaves the reader to guess the object, and a wrong guess misattributes the characteristic: a mode is a mode of one function, and the modes of a kernel and of its density function coincide only by a theorem, not by definition.</p>
-<p><strong>Incorrect:</strong> <!-- check-literal-math-letters: allow: x is the generic argument of a density function --> “The gamma distribution has the kernel <span class="math inline">\(x^{\alpha-1} \text{e}^{-x}\)</span>, so maximizing it finds the mode.”</p>
-<p><strong>Correct:</strong> <!-- check-literal-math-letters: allow: x is the generic argument of a density function --> “The gamma density function has the kernel <span class="math inline">\(x^{\alpha-1} \text{e}^{-x}\)</span>, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.</p></li>
-<li><p><strong>Missing examples:</strong> Never leave a definition without at least one example.</p></li>
-<li><p><strong>Examples without context:</strong> Ensure examples clearly illustrate the specific aspect of the definition they are meant to demonstrate.</p></li>
-</ul>
-</section>
-<section id="mathematical-statements-require-examples" class="slide level2" data-number="8">
-<h2><span class="header-section-number">8</span> Mathematical statements require examples</h2>
+<h3 data-number="2.4" id="mathematical-statements-require-examples"><span class="header-section-number">2.4</span> Mathematical statements require examples</h3>
 </section>
 <section class="slide level2">
 
 <p>Mathematical theorems, lemmas, corollaries, and <a href="#/def-postulate">postulate</a>s should always include examples that demonstrate their application. Abstract mathematical statements become more accessible when readers can see concrete instances.</p>
-<h3 data-number="8.1" id="using-theorem-environments-in-quarto"><span class="header-section-number">8.1</span> Using theorem environments in Quarto</h3>
-</section>
-<section class="slide level2">
-
+<h4 id="using-theorem-environments-in-quarto">Using theorem environments in Quarto</h4>
 <p>When writing mathematical or technical content in Quarto, use theorem environments to demarcate and highlight the structure of your content. These environments provide consistent formatting, automatic numbering, and cross-reference capabilities.</p>
 <p>Quarto provides built-in theorem environments including:</p>
 <ul>
@@ -628,16 +582,13 @@
 <span id="cb1-9"><a aria-label="9"></a></span>
 <span id="cb1-10"><a aria-label="10"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This produces automatically numbered output like “Theorem 2.1 (Pythagorean theorem)” and can be referenced elsewhere in your document using <code>@thm-pythagorean</code>.</p>
-<h3 data-number="8.2" id="example-pythagorean-theorem"><span class="header-section-number">8.2</span> Example: Pythagorean theorem</h3>
-</section>
-<section class="slide level2">
-
+<h4 id="example-pythagorean-theorem">Example: Pythagorean theorem</h4>
 <div id="thm-pythagoras" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (Pythagorean theorem)</strong></span> In a right triangle, the square of the hypotenuse equals the sum of squares of the other two sides:</p>
 <p><span id="eqn-07d8e467" class="equation-anchor-auto"><span class="math display">\[a^2 + b^2 = c^2.\]</span></span></p>
 </div>
 <div id="exm-pythagoras" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Pythagorean theorem example)</strong></span> For a triangle with sides 3, 4, and 5:</p>
+<p><span class="theorem-title"><strong>Example 13 (Pythagorean theorem example)</strong></span> For a triangle with sides 3, 4, and 5:</p>
 <p><span id="eqn-b2f897d0" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
   3^2 + 4^2 &amp;= 9 + 16 \\
@@ -647,15 +598,78 @@
 \]</span></span></p>
 </div>
 <div id="def-postulate" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Postulate (axiom))</strong></span> A <strong>postulate</strong> (or <strong>axiom</strong>) is a statement accepted as true without proof, serving as a starting point for further reasoning.</p>
+<p><span class="theorem-title"><strong>Definition 6 (Postulate (axiom))</strong></span> A <strong>postulate</strong> (or <strong>axiom</strong>) is a statement accepted as true without proof, serving as a starting point for further reasoning.</p>
 </div>
 <div id="exm-parallel-postulate" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Euclid’s parallel postulate)</strong></span> Through a point not on a line, exactly one line can be drawn parallel to the given line.</p>
+<p><span class="theorem-title"><strong>Example 14 (Euclid’s parallel postulate)</strong></span> Through a point not on a line, exactly one line can be drawn parallel to the given line.</p>
 <p>If we have line <span class="math inline">\(L\)</span> and point <span class="math inline">\(P\)</span> not on <span class="math inline">\(L\)</span>, only one line through <span class="math inline">\(P\)</span> will never intersect <span class="math inline">\(L\)</span>.</p>
 </div>
 </section>
-<section id="presenting-a-derivation-exercise-solution-theorem-proof" class="slide level2" data-number="9">
-<h2><span class="header-section-number">9</span> Presenting a derivation: exercise, solution, theorem, proof</h2>
+<section id="define-quantities-and-activities-exactly" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Define quantities and activities exactly <!-- not-a-rule: the heading only groups the sections under it --></h2>
+</section>
+<section class="slide level2">
+
+<p>A quantity with a mathematical form needs its <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression" class="cross-site-xref">expression</a> and a prose reading of it, and an activity needs a definition that leaves out how well it is done.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="3.1" id="give-a-defined-quantity-its-expression-and-its-prose-reading"><span class="header-section-number">3.1</span> Give a defined quantity its expression and its prose reading</h3>
+</section>
+<section class="slide level2">
+
+<p>When a <a href="#/def-term">term</a> names a quantity with a mathematical form, the definition states the expression and then reads it aloud in a prose sentence that says the same thing. The expression makes the definition exact. The prose reading lets the reader check that they understood it. The two must match (see <a href="../chapters/mathematical-writing.html#make-the-prose-say-what-the-formula-says">Make the prose say what the formula says</a>). A term with no mathematical form, such as <a href="#/def-active-voice">active voice</a>, keeps its prose definition alone.</p>
+<div id="def-variance-expression-and-prose" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 7 (Variance, with its expression and its prose reading)</strong></span> The <strong>variance</strong> of a random variable <span class="math inline">\(X\)</span> is <span id="eqn-6cb1d669" class="equation-anchor-auto"><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.\]</span></span> In words, it is the population mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean.</p>
+</div>
+<div id="exm-not-expression-and-prose" class="theorem example">
+<p><span class="theorem-title"><strong>Example 15 (A definition that gives only one of the two)</strong></span> “The variance is how spread out <span class="math inline">\(X\)</span> is” gives no expression, so a reader cannot compute it. “The variance is <span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>” gives no reading, so a reader cannot check their understanding. <a href="#/def-variance-expression-and-prose" class="quarto-xref">Definition&nbsp;7</a> gives both.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<h3 data-number="3.2" id="define-an-activity-separately-from-doing-it-well"><span class="header-section-number">3.2</span> Define an activity separately from doing it well</h3>
+</section>
+<section class="slide level2">
+
+<p>A <a href="#/def-term">term</a> that names an activity, such as fitting, estimating or generalizing, does not also name how well the activity is done. Give the activity one definition, and give the quality its own definition and its own term, such as “a good fit” or “a consistent estimator”. Three reasons:</p>
+<ul>
+<li><strong>The activity can be done badly.</strong> A definition that builds the quality in, such as “an algorithm generalizes when it does well on new data”, makes “generalizes poorly” a contradiction.</li>
+<li><strong>The quality needs a criterion.</strong> “Does well” and “good” are comparisons without a standard. State the quantity that measures the quality and the threshold or ordering applied to it.</li>
+<li><strong>Sources use the name both ways.</strong> Name the sense that a document uses, so that a reader who knows the other sense is not misled.</li>
+</ul>
+<div id="exm-activity-quality-estimation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 16 (Estimation and a consistent estimator)</strong></span> <em>Estimation</em> is the computation of a value for a parameter from a sample. An estimator is <em>consistent</em> when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.</p>
+</div>
+<div id="exm-activity-quality-generalization" class="theorem example">
+<p><span class="theorem-title"><strong>Example 17 (Generalization and generalizing well)</strong></span> <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization"><em>Generalization</em></a> is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model <em>generalizes well</em> when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.</p>
+</div>
+<div id="exm-activity-quality-fit" class="theorem example">
+<p><span class="theorem-title"><strong>Example 18 (Fitting and a good fit)</strong></span> <em>Fitting</em> is choosing the parameter values of a model from data, for example by minimizing the <a href="#/def-rss">residual sum of squares</a>. A <em>good fit</em> is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.</p>
+</div>
+</section>
+<section id="common-pitfalls-to-avoid" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Common pitfalls to avoid</h2>
+</section>
+<section class="slide level2">
+
+<ul>
+<li><p><strong>Circular definitions:</strong> Do not define a <a href="#/def-term">term</a> using the term itself.</p>
+<p><strong>Incorrect:</strong> “Conciseness is the quality of being concise.”</p>
+<p><strong>Correct:</strong> “Conciseness is the quality of expressing ideas using only the words necessary to communicate meaning clearly.”</p>
+<p>Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same <a href="#/def-population">population</a> as the training observations and independent of them.”</p></li>
+<li><p><strong>Vague definitions:</strong> Avoid definitions that rely on imprecise language.</p>
+<p><strong>Incorrect:</strong> “A variable is something that can change.”</p>
+<p><strong>Correct:</strong> “A variable is a symbol representing a value that can take on different values.”</p></li>
+<li><p><strong>A characteristic without its object:</strong> A mode, kernel, support, maximum, or median belongs to one object, and the sentence names that object. Name the object whose definition the characteristic is stated for, such as the density <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>, the distribution, the likelihood function, or the kernel, and use “of the distribution” only when the definition is for distributions. Where a text moves from a distribution to its density function, say so once rather than switching silently. A bare “the mode” leaves the reader to guess the object, and a wrong guess misattributes the characteristic: a mode is a mode of one function, and the modes of a kernel and of its density function coincide only by a theorem, not by definition.</p>
+<p><strong>Incorrect:</strong> <!-- check-literal-math-letters: allow: x is the generic argument of a density function --> “The gamma distribution has the kernel <span class="math inline">\(x^{\alpha-1} \text{e}^{-x}\)</span>, so maximizing it finds the mode.”</p>
+<p><strong>Correct:</strong> <!-- check-literal-math-letters: allow: x is the generic argument of a density function --> “The gamma density function has the kernel <span class="math inline">\(x^{\alpha-1} \text{e}^{-x}\)</span>, so maximizing the kernel finds the mode of the density function.” A kernel is defined for a density function, not for a distribution.</p></li>
+<li><p><strong>Missing examples:</strong> Never leave a definition without at least one example.</p></li>
+<li><p><strong>Examples without context:</strong> Ensure examples clearly illustrate the specific aspect of the definition they are meant to demonstrate.</p></li>
+</ul>
+</section>
+<section id="presenting-a-derivation-exercise-solution-theorem-proof" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Presenting a derivation: exercise, solution, theorem, proof</h2>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
