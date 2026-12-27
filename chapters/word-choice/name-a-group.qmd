@@ -1,4 +1,5 @@
-When a group has a name, use the name instead of a phrase such as "sentences that are not".
+When a group has a name,
+use the name instead of a phrase such as "sentences that are not".
 The phrase says only what the group lacks,
 and the reader must look back for the word it leaves out.
 
@@ -6,7 +7,8 @@ Try these wordings in order:
 
 1. An established name, such as "odd integers" for the integers that are not even.
 2. The other group's name with a prefix, such as "nondeclarative sentences".
-3. The full phrase, such as "collections that are not partitions", when no name is familiar to your readers.
+3. The full phrase, such as "collections that are not partitions",
+   when no name is familiar to your readers.
    Do not stop at "that are not".
 
 Check that the name covers exactly the group you mean.
