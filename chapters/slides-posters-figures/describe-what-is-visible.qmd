@@ -36,7 +36,7 @@ describe them in parallel:
 
 <!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
 
-@fig-describe-what-is-visible draws two [fitted models](@sds:def-fitted-model) through the same ozone measurements,
+@fig-describe-what-is-visible draws two [fitted model](@sds:def-fitted-model)s through the same ozone measurements,
 from R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical].
 Each caption is true:
 
@@ -61,7 +61,8 @@ Each caption is true:
 #|   straight line in panel (a), and the points scatter around the curve in
 #|   panel (b). Each point is one of the 116 days from May to September 1973
 #|   with an ozone measurement in New York. Both models were fitted by
-#|   [least squares](@lads:def-least-squares), and the model in panel (b) has a squared term.
+#|   [least squares](@lads:def-least-squares), and the model in panel (b) has a
+#|   squared term.
 #| fig-alt: >-
 #|   Two scatterplots of the same points, with ozone rising as temperature
 #|   rises. In panel (a), a straight line runs below all the points at the cool
@@ -71,30 +72,35 @@ Each caption is true:
 #| fig-height: 4.5
 #| echo: false
 
-# keep the days that have an ozone measurement
-has_ozone <- !is.na(airquality$Ozone)
-measured <- airquality[has_ozone, ]
-line_fit <- lm(Ozone ~ Temp, data = measured)
-curve_fit <- lm(Ozone ~ Temp + I(Temp^2), data = measured)
+# lm() leaves out the days without an ozone measurement
+line_fit <- lm(Ozone ~ Temp, data = airquality)
+curve_fit <- lm(Ozone ~ Temp + I(Temp^2), data = airquality)
+measured <- model.frame(line_fit)
+n_days <- nrow(measured)
 
 # stop the build if a claim in the caption is false
 cool <- measured$Temp <= 65
-above_line <- resid(line_fit)[cool] > 0
-above_curve <- resid(curve_fit)[cool] > 0
+n_cool <- sum(cool)
+line_residuals <- resid(line_fit)
+curve_residuals <- resid(curve_fit)
+n_above_line <- sum(cool & line_residuals > 0)
+n_above_curve <- sum(cool & curve_residuals > 0)
 stopifnot(
-  nrow(measured) == 116,
-  all(above_line),
-  any(above_curve),
-  !all(above_curve)
+  n_days == 116,
+  n_above_line == n_cool,
+  n_above_curve > 0,
+  n_above_curve < n_cool
 )
 
-# one copy of the points for each panel
+# one copy of the points for each panel, with column names that label the axes
 panel_names <- c("(a) Straight line", "(b) Curve")
-n_days <- nrow(measured)
+point_temperatures <- rep(measured$Temp, times = 2)
+point_ozone <- rep(measured$Ozone, times = 2)
+point_panels <- rep(panel_names, each = n_days)
 points <- tibble::tibble(
-  temperature = rep(measured$Temp, times = 2),
-  ozone = rep(measured$Ozone, times = 2),
-  panel = rep(panel_names, each = n_days)
+  `Highest temperature of the day (degrees Fahrenheit)` = point_temperatures,
+  `Ozone\n(parts per\nbillion)` = point_ozone,
+  panel = point_panels
 )
 
 # the two models' predictions over the observed temperatures
@@ -108,10 +114,13 @@ grid <- tibble::tibble(Temp = grid_temperatures)
 line_values <- predict(line_fit, newdata = grid)
 curve_values <- predict(curve_fit, newdata = grid)
 n_grid <- nrow(grid)
+line_temperatures <- rep(grid$Temp, times = 2)
+line_ozone <- c(line_values, curve_values)
+line_panels <- rep(panel_names, each = n_grid)
 predictions <- tibble::tibble(
-  temperature = rep(grid$Temp, times = 2),
-  ozone = c(line_values, curve_values),
-  panel = rep(panel_names, each = n_grid)
+  `Highest temperature of the day (degrees Fahrenheit)` = line_temperatures,
+  `Ozone\n(parts per\nbillion)` = line_ozone,
+  panel = line_panels
 )
 
 # a horizontal axis title is easier to read than a rotated one
@@ -119,17 +128,18 @@ horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
 
 points |>
   ggplot2::ggplot() +
-  ggplot2::aes(x = temperature, y = ozone) +
+  ggplot2::aes(
+    x = `Highest temperature of the day (degrees Fahrenheit)`,
+    y = `Ozone\n(parts per\nbillion)`
+  ) +
   # let overlapping points show through each other
   ggplot2::geom_point(alpha = 0.4, size = 1) +
-  ggplot2::geom_line(data = predictions, color = "darkorange", linewidth = 0.6) +
+  ggplot2::geom_line(
+    data = predictions, color = "darkorange", linewidth = 0.6
+  ) +
   # ozone has a true zero, and temperature in degrees Fahrenheit does not
   ggplot2::expand_limits(y = 0) +
   ggplot2::facet_wrap(ggplot2::vars(panel)) +
-  ggplot2::labs(
-    x = "Highest temperature of the day (degrees Fahrenheit)",
-    y = "Ozone\n(parts per\nbillion)"
-  ) +
   ggplot2::theme_bw(base_size = 12) +
   ggplot2::theme(axis.title.y = horizontal_title)
 ```
