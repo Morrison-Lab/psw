@@ -1189,12 +1189,14 @@ Follow its link for the reasons and the exceptions.
   and otherwise leave it long, with a reason.
 - [Keep a deck's text at the default size of its theme, or larger](teaching-layout.qmd#keep-slide-text-at-its-default-size).
   Do not set Quarto's `smaller: true` for a deck,
-  and do not give one slide the `.smaller` class,
+  do not give one slide the `.smaller` class,
+  and do not lower the base font size in a custom theme,
   even to make a dense slide fit.
   Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is.
   Before and after you change a deck's text size,
   look at every slide of the rendered deck,
-  in a light palette and a dark one.
+  in a light palette and a dark one,
+  and count the slides that scroll.
 - [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
   and one short label.
 - [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),
