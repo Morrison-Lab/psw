@@ -1,0 +1,26 @@
+When a group has a name, use the name instead of a phrase such as "sentences that are not".
+The phrase says only what the group lacks,
+and the reader must look back for the word it leaves out.
+
+Try these wordings in order:
+
+1. An established name, such as "odd integers" for the integers that are not even.
+2. The other group's name with a prefix, such as "nondeclarative sentences".
+3. The full phrase, such as "collections that are not partitions", when no name is familiar to your readers.
+   Do not stop at "that are not".
+
+Check that the name covers exactly the group you mean.
+A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that is not increasing need not be decreasing,
+so "decreasing functions" cannot replace "functions that are not increasing".
+
+::: {#exm-name-a-group}
+<!-- no-figure: two wordings of a title; nothing to plot -->
+<!-- check-example-placement: allow: the example illustrates the section's writing rule, which is prose and has no div -->
+
+# Naming the second group in a title
+
+> ❌ Declarative sentences, and sentences that are not
+>
+> ✅ Declarative and nondeclarative sentences
+
+:::

@@ -594,6 +594,12 @@ so this rule is enforced by review.
 
 {{< slidebreak >}}
 
+## Name a group instead of saying what it is not {#name-a-group}
+
+{{< include word-choice/name-a-group.qmd >}}
+
+{{< slidebreak >}}
+
 ## Write the full phrase
 
 Do not leave out words the phrase needs to be complete.

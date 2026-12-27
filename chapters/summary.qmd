@@ -854,6 +854,8 @@ Follow its link for the reasons and the exceptions.
   since only the method is Bayesian.
 - [Name each quantity for the kind of quantity it is](word-choice.qmd#name-a-quantity-for-what-it-is):
   a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
+- [Name a group](word-choice.qmd#name-a-group) instead of saying what it is not:
+  "nondeclarative sentences", not "sentences that are not".
 - [Replace a pronoun with its noun](word-choice.qmd#name-the-referent-when-a-closer-noun-could-take-the-pronoun)
   when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),
