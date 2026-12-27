@@ -697,7 +697,39 @@ Follow these principles when introducing new terms:
   > ✅ **Definition (linear map).**
   > A function $f$ is a *linear map* if it is both additive and homogeneous.
 
-# Examples of term definitions
+# Support definitions and results with examples <!-- not-a-rule: the heading only groups the sections under it -->
+
+Examples show the reader what a definition or a [result](@mcs:def-result) covers.
+
+{{< slidebreak >}}
+
+## Why examples matter <!-- check-heading-titles: allow: this section keeps its title and its link target, and only its level changes -->
+
+Examples serve several crucial purposes:
+
+- **Concrete understanding:**
+  Examples transform abstract concepts into tangible instances
+  that readers can visualize and understand.
+  
+- **Verification:**
+  Readers can work through examples themselves
+  to verify they understand the definition or theorem.
+  
+- **Application:**
+  Examples show how to apply definitions and theorems
+  to solve real problems.
+  
+- **Memory:**
+  Concrete examples are easier to remember
+  than abstract definitions alone.
+
+- **Boundaries:**
+  Counterexamples show where a definition stops applying,
+  which is where readers most often misapply it.
+
+{{< slidebreak >}}
+
+## Examples of term definitions
 
 Here are examples of well-defined [term](#def-term)s:
 
@@ -766,7 +798,9 @@ so the sentence is in passive voice.
 
 :::
 
-# Order: general definition, then examples
+{{< slidebreak >}}
+
+## Order: general definition, then examples
 
 When a concept has special cases,
 write the general definition first and compactly,
@@ -847,7 +881,34 @@ and the numerical case is a special case of the line, so it follows the line.
 The counterexample comes after the examples,
 once the reader knows what the definition covers.
 
-# Give a defined quantity its expression and its prose reading
+{{< slidebreak >}}
+
+## Mathematical statements require examples
+
+Mathematical theorems,
+lemmas,
+corollaries,
+and [postulate](#def-postulate)s should always include examples
+that demonstrate their application.
+Abstract mathematical statements become more accessible
+when readers can see concrete instances.
+
+### Using theorem environments in Quarto
+
+{{< include defining-terms/using-theorem-environments.qmd >}}
+
+### Example: Pythagorean theorem
+
+{{< include defining-terms/pythagorean-theorem-example.qmd >}}
+
+# Define quantities and activities exactly <!-- not-a-rule: the heading only groups the sections under it -->
+
+A quantity with a mathematical form needs its [expression](@mcs:def-expression) and a prose reading of it,
+and an activity needs a definition that leaves out how well it is done.
+
+{{< slidebreak >}}
+
+## Give a defined quantity its expression and its prose reading
 
 When a [term](#def-term) names a quantity with a mathematical form,
 the definition states the expression
@@ -878,7 +939,9 @@ In words, it is the population mean of the squared deviation of $X$ from its pop
 
 :::
 
-# Define an activity separately from doing it well
+{{< slidebreak >}}
+
+## Define an activity separately from doing it well
 
 A [term](#def-term) that names an activity, such as fitting, estimating or generalizing,
 does not also name how well the activity is done.
@@ -926,30 +989,6 @@ A *good fit* is a fitted model whose residual sum of squares is at most a stated
 A line can be fitted to any data, including data that it fits badly.
 
 :::
-
-# Why examples matter
-
-Examples serve several crucial purposes:
-
-- **Concrete understanding:**
-  Examples transform abstract concepts into tangible instances
-  that readers can visualize and understand.
-  
-- **Verification:**
-  Readers can work through examples themselves
-  to verify they understand the definition or theorem.
-  
-- **Application:**
-  Examples show how to apply definitions and theorems
-  to solve real problems.
-  
-- **Memory:**
-  Concrete examples are easier to remember
-  than abstract definitions alone.
-
-- **Boundaries:**
-  Counterexamples show where a definition stops applying,
-  which is where readers most often misapply it.
 
 # Common pitfalls to avoid
 
@@ -1013,24 +1052,6 @@ Examples serve several crucial purposes:
 - **Examples without context:**
   Ensure examples clearly illustrate the specific aspect
   of the definition they are meant to demonstrate.
-
-# Mathematical statements require examples
-
-Mathematical theorems,
-lemmas,
-corollaries,
-and [postulate](#def-postulate)s should always include examples
-that demonstrate their application.
-Abstract mathematical statements become more accessible
-when readers can see concrete instances.
-
-## Using theorem environments in Quarto
-
-{{< include defining-terms/using-theorem-environments.qmd >}}
-
-## Example: Pythagorean theorem
-
-{{< include defining-terms/pythagorean-theorem-example.qmd >}}
 
 # Presenting a derivation: exercise, solution, theorem, proof
 
