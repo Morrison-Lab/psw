@@ -79,44 +79,14 @@ Pose each task as an exercise, give students time to try it, and then show the s
 
 {{< include teaching/lesson-plan.qmd >}}
 
-# Match datasets and assignments to the reference texts
+# Explain the subject clearly <!-- not-a-rule: the heading only groups the sections under it -->
 
-Students can ask an AI assistant for a complete solution to any homework problem,
-so a problem is no more secure for never having been published (Ezra, 2026-11-04).
-Choose assignments for their fit with the course, not for novelty.
+Tell students exactly what each sentence, example, and dataset is about,
+and correct the mistakes that they bring to the subject.
 
-- Use as an in-class example the dataset that the reference texts and the other instructors of the course use for that topic.
-  Depart from it only for a stated reason.
-- Assign as homework the kinds of exercise that the reference texts and the other instructors generally assign for that topic,
-  and use the same datasets they do.
-- When adapting an exercise, figure, or example from a source,
-  analyze the dataset that the source uses,
-  or follow the source's own simulation recipe,
-  and cite the source.
-  Use a different dataset only when it is better for the point being taught,
-  and say why in the pull request (Ezra, 2026-11-15).
-- Keep assessment that must be secure, such as an exam, in a setting the instructor controls,
-  because a take-home problem cannot be.
+{{< slidebreak >}}
 
-Check the reference text itself before naming its datasets.
-Open the chapter and list the dataset each section uses, rather than recalling them.
-
-# Store structured data in structured formats
-
-This rule applies to all teaching materials, in every course and every teaching repository.
-
-- Keep a list or table of like items, such as courses, readings, channels or glossary [term](defining-terms.qmd#def-term)s,
-  in a CSV, YAML or JSON file with one record per item.
-  The page reads the file and builds the table or list with a short function, <!-- check-term-links: allow -->
-  instead of holding a hand-written Markdown table.
-- A data file can be counted, filtered, sorted and reused by another page,
-  and a new row is a one-line change that a reviewer recognizes as a data change.
-- List the file under the page's `resources:` when the site publishes it.
-- Convert an existing hand-written table in its own pull request,
-  and render the page before and after to confirm that the output text is identical.
-- A short list that no other page reads can stay as prose.
-
-# Introduce a specific case as a specific case
+## Introduce a specific case as a specific case
 
 A sentence with an indefinite subject and a bare verb states a general fact:
 "A [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) classifier has a decision boundary" holds for every such classifier.
@@ -135,7 +105,9 @@ and of Manner, because it is ambiguous between one case and all of them [@grice1
 >
 > ✅ Consider a binary logistic regression classifier in two dimensions with parameter vector $[-2, 1, 0.5]'$.
 
-# Talk about the ideas, not the notes
+{{< slidebreak >}}
+
+## Talk about the ideas, not the notes
 
 When a [term](defining-terms.qmd#def-term) is defined on another page or in another site,
 state the idea in the sentence and link the term.
@@ -195,7 +167,9 @@ The callout gives:
 - the outcome and the predictors, described in words;
 - where to get a copy of the data.
 
-# Refute common misconceptions
+{{< slidebreak >}}
+
+## Refute common misconceptions
 
 When a topic has a well-known misconception,
 state the misconception, say that it is wrong, and explain the correct idea.
@@ -232,7 +206,54 @@ can fit the definition to it without noticing the conflict.
 
 :::
 
-# Write grading rubrics as checklists
+# Prepare the course materials <!-- not-a-rule: the heading only groups the sections under it -->
+
+Choose the datasets and assignments, keep lists in data files, write the rubrics, and credit other courses.
+
+{{< slidebreak >}}
+
+## Match datasets and assignments to the reference texts
+
+Students can ask an AI assistant for a complete solution to any homework problem,
+so a problem is no more secure for never having been published (Ezra, 2026-11-04).
+Choose assignments for their fit with the course, not for novelty.
+
+- Use as an in-class example the dataset that the reference texts and the other instructors of the course use for that topic.
+  Depart from it only for a stated reason.
+- Assign as homework the kinds of exercise that the reference texts and the other instructors generally assign for that topic,
+  and use the same datasets they do.
+- When adapting an exercise, figure, or example from a source,
+  analyze the dataset that the source uses,
+  or follow the source's own simulation recipe,
+  and cite the source.
+  Use a different dataset only when it is better for the point being taught,
+  and say why in the pull request (Ezra, 2026-11-15).
+- Keep assessment that must be secure, such as an exam, in a setting the instructor controls,
+  because a take-home problem cannot be.
+
+Check the reference text itself before naming its datasets.
+Open the chapter and list the dataset each section uses, rather than recalling them.
+
+{{< slidebreak >}}
+
+## Store structured data in structured formats
+
+This rule applies to all teaching materials, in every course and every teaching repository.
+
+- Keep a list or table of like items, such as courses, readings, channels or glossary [term](defining-terms.qmd#def-term)s,
+  in a CSV, YAML or JSON file with one record per item.
+  The page reads the file and builds the table or list with a short function, <!-- check-term-links: allow -->
+  instead of holding a hand-written Markdown table.
+- A data file can be counted, filtered, sorted and reused by another page,
+  and a new row is a one-line change that a reviewer recognizes as a data change.
+- List the file under the page's `resources:` when the site publishes it.
+- Convert an existing hand-written table in its own pull request,
+  and render the page before and after to confirm that the output text is identical.
+- A short list that no other page reads can stay as prose.
+
+{{< slidebreak >}}
+
+## Write grading rubrics as checklists
 
 Structure the rubric for most STEM questions as a checklist
 (Ezra, 2026-10-26).
@@ -287,7 +308,9 @@ and lets a script check that the points sum to the total.
 
 :::
 
-# Credit other courses without summarizing them
+{{< slidebreak >}}
+
+## Credit other courses without summarizing them
 
 
 - Write your own version of another course's material,
