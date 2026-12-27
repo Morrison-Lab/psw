@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 23:44:06 (PST)
+Last modified: 2026-12-27 00:01:34 (PST)
 
 > **NOTE:**
 >
@@ -192,19 +192,29 @@ Make every unit of analysis as concise and minimal as possible. The units are ma
 This is the compositional approach of [modular programming](https://en.wikipedia.org/wiki/Modular_programming): a program is built from small, single-purpose modules that call one another, and a maintainer changes one module without reading the rest. The notes work the same way. A theorem links to the definitions it uses, a proof links to the lemmas it uses, and an expression is written with the named pieces it is built from.
 
 - A display holds one idea. Name each meaningful sub-expression, give it a macro, and build the display from the names (see [Making expressions concise](../chapters/notation.llms.md#making-expressions-concise)).
+
 - A div holds one [term](../chapters/defining-terms.llms.md#def-term) or one result. Move a second term, a side property or a long argument into its own div, and link to it from the place that needs it (see [Give each defined term its own div](#give-each-defined-term-its-own-div)).
+
 - A theorem-type div states the result and its hypotheses, and no reasoning. Words that justify the claim (“so”, “because”, “hence”, “therefore”, “since”) belong in the proof.
+
 - Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
+
 - Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 9](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
+
 - A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
+
 - So does every other titled div. A title that joins two topics with a comma and “and” is the sign of two points, so give each point its own div, title, and identifier (see [Example 8](#exm-two-topic-title)). Keep one div in three cases:
+
   - The pair is the point, as in a contrast (“Even and odd integers”).
   - The “and” is part of a term (“If and only if”).
   - The “and” is inside a result’s statement or an exercise’s inputs (“The greatest common divisor of 252 and 198”).
 
   A definition div is never one of these cases, because it [holds one term](#give-each-defined-term-its-own-div). The [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings) section has the matching rule for section headings.
+
 - A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
+
 - Extract a lemma wherever feasible. When a proof, solution or example states a general fact that does not depend on its setting, such as $\E{Z^2} = \var{Z} + \sqf{\E{Z}}$ for any random variable $Z$, give the fact its own lemma div before its first use, and link to it from each place that uses it. Put the lemma on the prerequisite site that owns the topic ([mds](https://morrison-lab.github.io/mds/), [pds](https://morrison-lab.github.io/pds/) or [sds](https://morrison-lab.github.io/sds/)), not in the course page that needs it. Extract a lemma from a passage when you edit that passage anyway, and do not sweep existing content.
+
 - A link replaces a repeated explanation. If a piece is already written, link to it instead of writing it a second time.
 
 When a unit still looks long, ask what could be named and moved out.
