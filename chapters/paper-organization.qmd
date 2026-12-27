@@ -719,15 +719,14 @@ Move it to an outtakes file,
 which stays with the source files but is not part of the document.
 Delete the heading of the list when nothing is left under it.
 
-Link public sites freely.
-Anyone can open them,
-so a link costs the reader nothing.
+Link public sites freely,
+because anyone can open them.
 Link a public course site
 even when it posts the solutions to its own exercises
 (Ezra, 2026-10-02).
-Students can already find those solutions,
+Students can usually find those solutions without the link,
 on their own or through an AI assistant,
-so leaving out the link does not hide the solutions.
+so leaving out the link rarely hides the solutions.
 To keep a graded question secure,
 [ask it in a setting that you control](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts).
 Do not link private repositories, such as ones that hold graded homework or exams.
