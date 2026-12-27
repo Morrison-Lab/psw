@@ -3,7 +3,7 @@
 # (psw#660). Write "the [Practical considerations](#practical-considerations)
 # section", not "see [Practical considerations](#practical-considerations)".
 # Fix the wording, or put `<!-- check-title-references: allow -->` on the line.
-# Warn-only here until the check has run over this repository's pull requests.
+# It fails the pull request, so the miss shows on this check itself (gha#2155).
 # No push trigger: a push run has no base to diff against and would report
 # success having checked nothing. A manual run scans the whole tree.
 name: Check title references
@@ -18,6 +18,6 @@ jobs:
       contents: read
     uses: Morrison-Lab/gha/.github/workflows/check-title-references.yml@v3
     with:
-      fail: false
+      fail: true
       whole-tree: ${{ github.event_name == 'workflow_dispatch' }}
       paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**'
