@@ -26,7 +26,7 @@ When the exam allows a scientific calculator:
   On a typical scientific calculator,
   the `log` key gives the logarithm to base 10
   and the `ln` key gives the [natural logarithm](@mds:def-natural-log) [@wikipedia_common_logarithm].
-  The lab's notes write the natural logarithm as $\logt$,
+  The lab's notes denote the natural logarithm by $\logt$,
   so a student who reads that notation may press the `log` key.
 
 ::: {#exm-exam-calculator}
