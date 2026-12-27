@@ -1266,14 +1266,16 @@ Follow its link for the reasons and the exceptions.
   before you give it,
   then compare your answers with the key,
   and ask a colleague to review the questions.
-- [State on the cover which calculator the exam allows](assessment.qmd#state-which-calculator-the-exam-allows).
+- [State on the cover which calculator the exam allows](assessment.qmd#state-which-calculator-the-exam-allows),
+  and tell students before the day of the exam.
   A question may need any key that a scientific calculator has,
-  unless the course's own instructions allow only a simpler one, or none.
+  unless the course's own instructions allow only a simpler calculator, or none.
   Print no value that gives away a scored step.
   Supply each value that needs a table or software,
   or the table or output itself
   when finding the value is part of the task.
   Say which [logarithm](@mds:def-logarithm) you mean.
+  Test the exam with a calculator that the cover allows.
 - [Tie each wrong option to a mistake](assessment.qmd#give-each-wrong-option-a-specific-error) that students make.
   Two good wrong options are enough,
   and more help only
