@@ -1184,10 +1184,16 @@ Follow its link for the reasons and the exceptions.
   into the section that it qualifies or follows.
 - Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
   and aim to fit each slide on one screen, even in a deck that can scroll.
-  Do not force it: split a slide, shrink a figure, or trim prose only where that improves the slide,
+  Do not force it: split a slide, shrink a figure, or trim prose
+  only where that improves the slide,
   and otherwise leave it long, with a reason.
 - [Keep a deck's text at the default size of its theme, or larger](teaching-layout.qmd#keep-slide-text-at-its-default-size).
-  Never shrink the text of a deck or of one slide to make a dense slide fit.
+  Do not set Quarto's `smaller: true` for a deck,
+  and do not give one slide the `.smaller` class,
+  even to make a dense slide fit.
+  Text that the theme itself sets smaller, such as a figure caption, can stay as it is.
+  After you change a deck's text size,
+  look at every slide of the rendered deck again.
 - [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
   and one short label.
 - [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),

@@ -54,10 +54,10 @@
   Small text is hard to read from the back of the room,
   and it leaves most of a short slide empty.
   Do not shrink the text to make a dense slide fit.
-  Split that slide at a natural seam, or leave it long,
-  as the bullet above on fitting one screen describes.
+  Make one of the changes in the bullet above on fitting one screen,
+  or leave the slide long.
   In Quarto,
-  the [`smaller` option](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
+  the [`smaller` option](https://quarto.org/docs/reference/formats/presentations/revealjs.html#slide-content)
   shrinks the body text of every slide in a deck to 70% of the default size,
   even on slides that had room to spare
   (measured with Quarto 1.11.10 on 2026-12-27).
@@ -65,9 +65,13 @@
   and do not give one slide the `.smaller` class,
   which shrinks that slide's text by the same amount.
   Text that the theme itself sets smaller, such as a figure caption, can stay as it is.
-  After you change a deck's text size, look at the rendered deck again:
-  check a short slide for empty space,
-  and check the longest slides for text that runs past the bottom of the screen.
+  The text inside a figure follows the figure's size,
+  which the bullet above covers.
+  After you change a deck's text size,
+  look at every slide of the rendered deck again,
+  in a light palette and a dark one.
+  Look for short slides that are mostly empty,
+  and for long solutions, figures, and code that run past the bottom of the screen.
 - Keep body text off section and title slides.
   Reveal.js centers those slides vertically and does not scroll them,
   so long text is clipped at the top and bottom of the screen
