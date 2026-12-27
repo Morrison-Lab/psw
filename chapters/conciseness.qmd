@@ -46,7 +46,7 @@ do so.
 Remember: concise writing is not about making every sentence as short as possible,
 but about removing words that do not contribute to meaning or clarity.
 Keep a clause or a technical [term](defining-terms.qmd#def-term) when removing it would lose meaning or precision,
-and never replace an honest [hedge](avoid-cliches.qmd#def-hedge) with false confidence.
+and never replace an honest [hedge](citations-evidence.qmd#def-hedge) with false confidence.
 
 # Cut what adds nothing
 
@@ -650,7 +650,7 @@ and it is the standard wording for a test result.
 >
 > ✅ The data do not rule out a dose-response relationship, but they do not support one either.
 
-Writers usually choose "not inconsistent with" to [hedge](avoid-cliches.qmd#def-hedge) "consistent with".
+Writers usually choose "not inconsistent with" to [hedge](citations-evidence.qmd#def-hedge) "consistent with".
 The first rewrite drops the hedge;
 the second says what the hedge was for.
 Choose the one you mean.

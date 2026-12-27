@@ -903,7 +903,7 @@ Follow its link for the reasons and the exceptions.
   no bold label on every bullet,
   and no emoji in headings.
 - [Describe what something does instead of promoting it](avoid-cliches.qmd#tone),
-  and [hedge](avoid-cliches.qmd#def-hedge) only when the evidence is mixed, not by habit. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+  and [hedge](citations-evidence.qmd#def-hedge) only when the evidence is mixed, not by habit. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
 - [Picture both images when two metaphors describe the same subject](avoid-cliches.qmd#mixed-metaphors).
   If no single object could match both, write the literal claim.
 - [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
@@ -1111,7 +1111,7 @@ Follow its link for the reasons and the exceptions.
 - [Name what a back-reference reuses](teaching.qmd#talk-about-the-ideas-not-the-notes),
   such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible).
-- [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs),
+- [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and in the 3D plot draw the plane at the level,
   so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
 - [Make each subfigure in a parent figure div one plot](slides-posters-figures.qmd#sec-combine-panels), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->

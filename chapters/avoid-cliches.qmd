@@ -57,7 +57,11 @@ that sentence constructions, favorite words, and groups of three are not the bes
 
 # Terms used in this chapter
 
-The rest of this chapter uses these [term](defining-terms.qmd#def-term)s.
+The rest of this chapter uses the [term](defining-terms.qmd#def-term)s defined in this section.
+Earlier chapters define two more terms that this chapter uses:
+
+- [copula](defining-terms.qmd#def-copula)
+- [hedge](citations-evidence.qmd#def-hedge)
 
 ::: {#def-register}
 
@@ -76,26 +80,6 @@ such as conversational, technical, or promotional.
 An **antithesis** is a construction that sets two contrasting ideas
 side by side in parallel form,
 such as "not X, but Y" or "X, not Y".
-
-:::
-
-::: {#def-hedge}
-
-# Hedge
-
-A **hedge** is a word or phrase that softens a claim
-or marks uncertainty about it,
-such as "may", "suggests", or "possibly".
-
-:::
-
-::: {#def-copula}
-
-# Copula
-
-A **copula** is a verb, usually a form of "to be",
-that links a subject to a description of it,
-as "is" does in "the estimate is biased".
 
 :::
 
@@ -242,7 +226,8 @@ Other reflexes to watch for:
 - **Signpost filler.** Phrases like "it is worth noting that" and "importantly"
   announce a point instead of making it. Cut them and state the point directly.
 - **Hedging stacks.** "May potentially suggest" and "could possibly indicate"
-  pile up qualifiers. Keep one honest [hedge](#def-hedge); drop the rest.
+  pile up qualifiers.
+  Keep one honest [hedge](citations-evidence.qmd#def-hedge), and drop the rest.
 - **Hedges with no reason.**
   A softener on a recommendation you hold, such as "you might want to consider",
   weakens a claim that you have no reason to doubt
@@ -427,7 +412,8 @@ Watch for these shapes:
   ", highlighting the importance of ...", ", ensuring that ...",
   ", making it ideal for ...".
   End the sentence at its claim.
-- **The inflated [copula](#def-copula).** "Serves as", "stands as" and "acts as"
+- **The inflated [copula](defining-terms.qmd#def-copula).**
+  "Serves as", "stands as", and "acts as"
   where "is" says the same.
 - **The range frame.** "From X to Y" listing two extremes
   instead of naming the scope.
@@ -485,7 +471,9 @@ The last group of clichés is about [register](#def-register).
   the reader judge.
 - **Reflexive both-sides framing.** Tacking "however, it is important to
   consider the other side" onto every claim signals caution without adding
-  content. Use a [hedge](#def-hedge) when the evidence is genuinely mixed,
+  content.
+  Use a [hedge](citations-evidence.qmd#def-hedge)
+  when the evidence is genuinely mixed,
   not by habit.
 - **Vague universals.** "Studies show" and "experts agree", with no specific
   source or number, are clichés precisely because they dodge the evidence. Name
