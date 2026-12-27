@@ -1272,7 +1272,9 @@ Follow its link for the reasons and the exceptions.
   write questions that students can answer without a scientific calculator.
   If the exam allows a scientific calculator,
   a question may need any key that a scientific calculator has.
-  In that case, print no value that gives away a scored step.
+  Do not choose an easier number, or print a root or a function value,
+  only to spare students the calculator.
+  On such an exam, print no value that gives away a scored step.
   Supply each value that needs a table or software,
   or the table or output itself
   when finding the value is part of the task.

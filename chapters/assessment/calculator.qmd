@@ -29,9 +29,6 @@ When the exam allows a scientific calculator:
   The lab's notes write the natural logarithm as $\logt$,
   so a student who reads that notation may press the `log` key.
 
-When you [work the exam as a student](#work-the-exam-as-a-student),
-use only a calculator that the cover allows.
-
 ::: {#exm-exam-calculator}
 
 # A printed value that answers the question
@@ -60,3 +57,6 @@ A student who presses the `log` key gets 0.671 instead of 1.544,
 so the last sentence of the ✅ version matters.
 
 :::
+
+When you [work the exam as a student](#work-the-exam-as-a-student),
+use only a calculator that the cover allows.
