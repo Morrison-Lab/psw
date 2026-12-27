@@ -21,28 +21,3 @@ Split it into three parts, each with its own points. <!-- check-term-links: allo
   such as one number with its units, one sentence, or a sketch.
 - **Write the solution and its rubric with the question.**
   The [Write grading rubrics as checklists](teaching.qmd#write-grading-rubrics-as-checklists) section gives the form.
-
-## Match the space to the answer
-
-Give each question room for a complete answer.
-
-- Start each question on its own page by default (Ezra, 2026-12-01).
-- Use less room only for a short answer.
-  Leave at least 2 inches, and at least 1.5 times the length of the answer in the key,
-  because handwriting takes more room than type.
-- Check the room in the rendered student PDF, not in the source.
-  LaTeX drops the space from an ordinary `\vspace` at a page break,
-  so a length in the source does not show what was printed.
-
-## Work the exam as a student
-
-Work the whole exam from the student copy, without the key,
-before you give it.
-Working it can reveal missing information, ambiguous wording, and wrong numbers
-while you can still fix them.
-Compare your answers with the key
-when you finish.
-
-Then ask a colleague to review the questions,
-because the author can miss a flaw that another reader sees.
-@jennings2013assessment [pp. 48-50] give this advice for multiple-choice questions.

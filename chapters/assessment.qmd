@@ -42,11 +42,27 @@ The [Writing exercises](exercises.qmd) chapter covers the exercises that student
 
 {{< include assessment/one-ask.qmd >}}
 
-# Give each wrong option a specific error
+# Prepare the exam paper
+
+## Match the space to the answer
+
+{{< include assessment/space.qmd >}}
+
+## Work the exam as a student
+
+{{< include assessment/work-as-student.qmd >}}
+
+## State which calculator the exam allows
+
+{{< include assessment/calculator.qmd >}}
+
+# Write multiple-choice questions
+
+## Give each wrong option a specific error
 
 {{< include assessment/distractors.qmd >}}
 
-# Remove clues to the answer
+## Remove clues to the answer
 
 {{< include assessment/clues.qmd >}}
 

@@ -1,0 +1,12 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+Work the whole exam from the student copy, without the key,
+before you give it.
+Working it can reveal missing information, ambiguous wording, and wrong numbers
+while you can still fix them.
+Compare your answers with the key
+when you finish.
+
+Then ask a colleague to review the questions,
+because the author can miss a flaw that another reader sees.
+@jennings2013assessment [pp. 48-50] give this advice for multiple-choice questions.
