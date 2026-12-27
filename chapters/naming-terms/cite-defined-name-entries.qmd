@@ -18,9 +18,10 @@ look up the whole phrase (Ezra, 2026-12-27).
 Use the Wiktionary entry when there is one,
 and otherwise the article in [Wikipedia](https://en.wikipedia.org/).
 When neither site has an entry for the whole phrase,
-cite none, and do not cite entries for the words in it.
-Readers know plain words such as "gap",
-and a sentence that explains them delays the definition.
+cite none.
+Do not cite entries for the words in it,
+since each one sends the reader to look up a word
+instead of reading what the phrase means here.
 
 - **A phrase with a Wiktionary entry of its own:**
   a definition of an equivalence relation reads
@@ -34,7 +35,7 @@ and a sentence that explains them delays the definition.
   and Wikipedia has an article,
   so the whole phrase cites the article.
 - **A phrase with no entry of its own:**
-  a definition of a training-size gap reads
+  a definition of a training-size gap, a name made up for this example, reads
   `The **training-size gap** is ...`, with no entry citation.
   Wiktionary has entries for "training" and "gap",
   but neither site has one for the phrase (as of 2026-12-27).

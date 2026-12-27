@@ -36,7 +36,7 @@ These rules cover which names a definition gives, and what it says about them.
 
 {{< include naming-terms/name-the-synonyms.qmd >}}
 
-## Cite the Wiktionary or Wikipedia entries for a defined name {#cite-defined-name-entries}
+## Cite the Wiktionary or Wikipedia entry for a defined name {#cite-defined-name-entries}
 
 {{< include naming-terms/cite-defined-name-entries.qmd >}}
 
