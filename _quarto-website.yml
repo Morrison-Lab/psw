@@ -109,8 +109,8 @@ website:
           - chapters/citations-evidence.qmd
       - section: "Words and sentences"
         contents:
-          - chapters/word-choice.qmd
           - chapters/avoid-cliches.qmd
+          - chapters/word-choice.qmd
           - chapters/inclusive-writing.qmd
           - chapters/grammar.qmd
           - chapters/conciseness.qmd

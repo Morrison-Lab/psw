@@ -134,7 +134,7 @@ Follow these principles when introducing new terms:
   For example, define the ordinary least squares estimate
   of a [parameter](@lds:def-parameter) vector $\vparam$
   as "a value of $\vparam$ that minimizes <!-- removed-content-ok: "the value" became "a value" because arg min is a set, not one value -->
-  the [residual sum of squares](#def-rss)"
+  the [residual sum of squares](@sds:def-rss)"
   *and* as
 
   $$\evparam \in \amin_{\vparam} \RSS(\vparam),$$ {#eq-ols-estimate-example}
@@ -165,7 +165,7 @@ Follow these principles when introducing new terms:
   For a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of one or two inputs,
   the example graphs one specific function that fits the definition,
   in 2D for one input,
-  or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section.
+  or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section. <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rules belong -->
   A definition may still carry a schematic that shows the general idea,
   such as a tangent line touching a generic curve,
   but a schematic is optional and does not replace the example's figure.
@@ -176,14 +176,14 @@ Follow these principles when introducing new terms:
   a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10),
   and a figured example after each definition of a geometric term (Ezra, 2026-11-22).
   In gha, `check-geometric-figures` flags a definition whose next example has no figure,
-  and `check-function-graphs` flags a function definition whose next example has no graph;
+  and `check-function-graphs` flags a function definition whose next example has no graph.
   `check-geometric-figures` reads only `no-figure` and `check-function-graphs` only `no-graph`,
   so a function definition with nothing to draw needs both.
 
 - **Open a definition with the bold [term](#def-term) as its subject:**
   Start the sentence with the term, then state what it is,
   and put the defining expression after that sentence.
-  For example, write "The **[variance](#def-variance-expression-and-prose)** of a random variable $X$
+  For example, write "The **[variance](@pds:def-variance)** of a random variable $X$
   is the [population](#def-population) mean
   of the squared deviation of $X$ from its population mean,"
   followed by the equation $\Var{X} = \E{\paren{X - \E{X}}^2}$.
@@ -255,7 +255,7 @@ Follow these principles when introducing new terms:
   then prove any equivalent form as a result.
   For example, with deviations $\delta_i := y_i - \mu$
   from the [population](#def-population) mean $\mu$,
-  define the [sample mean](#def-sample-mean) of the deviations as
+  define the [sample mean](@sds:def-sample-mean) of the deviations as
 
   $$\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,$$
 
@@ -353,8 +353,34 @@ Follow these principles when introducing new terms:
 
 - **Say in prose whether "is" defines or asserts:**
   In mathematics, $\eqdef$ marks a definition
-  and $=$ marks a result,
-  but the [copula](avoid-cliches.qmd#def-copula) "is" can mean either.
+  and $=$ marks a result. <!-- hybrid-ok: the sentence names two symbols, and states no condition -->
+  Prose often has only the verb "is" for both.
+  Grammar has a name for such a verb:
+
+  ::: {#def-copula}
+
+  ## Copula
+
+  A **copula** is a verb, usually a form of "to be",
+  that links a subject to a description of it [@wiktionary_copula].
+  <!-- def-prose-ok: a grammatical term, with no mathematical form -->
+
+  :::
+
+  ::: {#exm-copula}
+
+  ## "Is" as a copula
+
+  <!-- no-figure: the example is about the grammar of two sentences, so there is nothing to plot -->
+
+  In "the estimate is biased", "is" is a [copula](#def-copula):
+  it links "the estimate" to its description, "biased".
+  In "the estimate is shrinking", "is" is not a copula:
+  it helps to form the tense of the verb "shrink".
+
+  :::
+
+  So the [copula](#def-copula) "is" can mark a definition or a result. <!-- removed-content-ok: the sentence is split, so that the definition of a copula comes before the word -->
   Inside a definition div,
   the bold [term](#def-term) with "is" defines it, as $\eqdef$ does.
   Outside one,
@@ -496,7 +522,7 @@ Follow these principles when introducing new terms:
   For example, define the expected prediction error
   as the population mean of the squared prediction error
   over training sets and new observations,
-  rather than as "the sample mean squared error of predictions,
+  rather than as "the sample mean squared error of predictions, <!-- check-forward-crossrefs: allow: the words are part of "sample mean squared error", not a use of "sample mean" -->
   with the average over observations replaced by an expectation".
   The second wording makes the reader build a term
   that the definition then discards.
@@ -526,7 +552,7 @@ Follow these principles when introducing new terms:
   State the concept at the level of generality
   the rest of the document relies on,
   not just for the first case the reader encounters.
-  For example, define the residual sum of squares
+  For example, define the [residual sum of squares](@sds:def-rss)
   as the sum of squared residuals of any fitted model,
   not as a formula for a straight line.
   A definition tied to one special case
@@ -888,7 +914,7 @@ once the reader knows what the definition covers.
 Mathematical theorems,
 lemmas,
 corollaries,
-and [postulate](#def-postulate)s should always include examples
+and [postulate](@mcs:def-axiom)s (also called [axiom](@mcs:def-axiom)s) should always include examples <!-- removed-content-ok: only the link target changed, and the other name was added -->
 that demonstrate their application.
 Abstract mathematical statements become more accessible
 when readers can see concrete instances.

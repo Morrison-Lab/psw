@@ -133,8 +133,8 @@ and the other chapters in four groups:
   - [Supporting claims](supporting-claims.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
 - Words and sentences:
-  - [Word choice](word-choice.qmd)
   - [Avoiding clichés](avoid-cliches.qmd)
+  - [Word choice](word-choice.qmd)
   - [Writing for every reader](inclusive-writing.qmd)
   - [Grammar](grammar.qmd)
   - [Conciseness](conciseness.qmd)

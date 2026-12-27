@@ -978,6 +978,33 @@ Do not write phrases such as these:
 Each of these phrases tells the reader that a source exists and withholds it,
 so the reader can neither check the claim nor read further.
 
+A writer who has no source may also be tempted to soften the claim.
+A word that softens a claim has a name:
+
+::: {#def-hedge}
+
+# Hedge
+
+A **hedge** is a word or phrase that softens a claim
+or marks uncertainty about it [@wiktionary_hedge].
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+
+:::
+
+::: {#exm-hedge}
+
+# "May" as a hedge
+
+<!-- no-figure: the example compares the meanings of a word in two sentences, so there is nothing to plot -->
+
+In "the drug may reduce pain", "may" is a [hedge](#def-hedge):
+it marks uncertainty about whether the drug works.
+"Suggests" and "possibly" often do the same job.
+In "participants may leave the study at any time", "may" is not a hedge:
+it gives permission.
+
+:::
+
 When a claim has no source in your draft, find one.
 Start with where the claim came from, such as a paper, another author's slides,
 or a source that an earlier version of the page cited,
@@ -985,7 +1012,7 @@ because that origin is often the right source to cite.
 If the origin does not support the claim,
 search the books and papers that the project already cites, then the literature,
 and cite what you find with a locator.
-Do not delete the claim or [hedge](avoid-cliches.qmd#def-hedge) it to avoid the search:
+Do not delete the claim or [hedge](#def-hedge) it to avoid the search:
 the claim was worth writing, so it is worth the work of sourcing it.
 
 If, after searching, no source states the claim,
