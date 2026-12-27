@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 04:52:27 (PST)
+Last modified: 2026-12-27 05:07:47 (PST)
 
 > **NOTE:**
 >
@@ -90,7 +90,9 @@ The [Pair each exercise with its solution](../chapters/exercises.llms.md#pair-ea
 - **Say what form the answer takes**, such as one number with its units, one sentence, or a sketch.
 - **Write the solution and its rubric with the question.** The [Write grading rubrics as checklists](../chapters/teaching.llms.md#write-grading-rubrics-as-checklists) section gives the form.
 
-## 4.1 Match the space to the answer
+# 5 Prepare the exam paper
+
+## 5.1 Match the space to the answer
 
 Give each question room for a complete answer.
 
@@ -98,13 +100,13 @@ Give each question room for a complete answer.
 - Use less room only for a short answer. Leave at least 2 inches, and at least 1.5 times the length of the answer in the key, because handwriting takes more room than type.
 - Check the room in the rendered student PDF, not in the source. LaTeX drops the space from an ordinary `\vspace` at a page break, so a length in the source does not show what was printed.
 
-## 4.2 Work the exam as a student
+## 5.2 Work the exam as a student
 
 Work the whole exam from the student copy, without the key, before you give it. Working it can reveal missing information, ambiguous wording, and wrong numbers while you can still fix them. Compare your answers with the key when you finish.
 
 Then ask a colleague to review the questions, because the author can miss a flaw that another reader sees. Jennings et al. ([2013, 48–50](#ref-jennings2013assessment)) give this advice for multiple-choice questions.
 
-## 4.3 State which calculator the exam allows
+## 5.3 State which calculator the exam allows
 
 Say on the cover which calculator the exam allows, or that it allows none. Tell students before the day of the exam too, so they know what to bring.
 
@@ -131,7 +133,9 @@ When the exam allows a scientific calculator:
 
 When you [work the exam as a student](#work-the-exam-as-a-student), use only a calculator that the cover allows.
 
-# 5 Give each wrong option a specific error
+# 6 Write multiple-choice questions
+
+## 6.1 Give each wrong option a specific error
 
 > **NOTE:**
 >
@@ -166,7 +170,7 @@ Jennings et al. ([2013, 49](#ref-jennings2013assessment)) advise at least five o
 
 This guide’s own advice follows from those numbers. Add an option when you can name the mistake behind it, and allow for guesses when you set the pass mark.
 
-# 6 Remove clues to the answer
+## 6.2 Remove clues to the answer
 
 A multiple-choice question should be hard only for a student who has not learned the objective. A clue in the wording lets a student find the answer without that knowledge. In the study of veterinary exams, questions with an implausible [distractor](#def-distractor) were easier and separated strong students from weak ones less well ([Rush et al. 2016](#ref-rush2016impact), Results).
 
