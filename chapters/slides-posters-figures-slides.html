@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 13:45:44 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 13:58:30 (PST)</p>
 </section><section class="slide level2"><p>Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.</p>
 </section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="1"><h2>
 <span class="header-section-number">1</span> Guidelines for slide decks</h2>
@@ -515,8 +515,48 @@ Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares
 <li>
 <a href="https://edwardtufte.github.io/tufte-css/">Tufte CSS</a> - style HTML articles like Edward Tufte’s books and handouts, with sidenotes, typography, and tight integration of graphics with text</li>
 </ul>
-<h3 data-number="5.1" id="sec-misleading-scales">
-<span class="header-section-number">5.1</span> Match sizes on the page to the numbers</h3>
+<h3 data-number="5.1" id="sec-describe-what-is-visible">
+<span class="header-section-number">5.1</span> Describe what the reader sees in a caption</h3>
+</section><section class="slide level2"><!-- check-sources-record: allow: a section of an existing chapter, not a new page --><p>The first sentence of a caption <a href="#/sec-scientific-figures">says what the figure or table shows</a>. Word that sentence by what the reader can see:</p>
+<ul>
+<li>in a graph, the points, lines, bars, and panels; <!-- check-term-links: allow: marks on a graph, not points in a space -->
+</li>
+<li>in a diagram, the boxes and arrows;</li>
+<li>in a table, the rows and columns.</li>
+</ul>
+<p>A sentence that states only a property of a <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-statistical-model" class="cross-site-xref">model</a> or a method leaves the reader to work out which mark shows that property.</p>
+<p>To test the sentence, point at the place in the figure or table that shows the sentence’s main claim. Rewrite a main claim that has no such place, or move it to a later sentence of the caption or to the text. The later sentences can give what the figure or table cannot show, such as the source of the data, the sample size, or the method.</p>
+<p>When a figure has several panels, describe them in parallel:</p>
+<ul>
+<li>Describe the same feature of every panel, so the reader sees what differs.</li>
+<li>Give the descriptions <a href="../chapters/conciseness.html#express-coordinate-ideas-in-parallel-form">the same grammatical form</a>, in the order of the panels.</li>
+<li>When each panel has a subcaption, describe the panel in its subcaption, and open the main caption with the comparison that the panels show together.</li>
+<li>When one caption covers all the panels, <a href="#/sec-combine-panels">name each panel by its tag</a>, as in “panel (a)”.</li>
+</ul>
+<div id="exm-describe-what-is-visible" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Three captions for one figure)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+<p><a href="#/fig-describe-what-is-visible" class="quarto-xref">Figure&nbsp;2</a> draws two <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a>s through the same ozone measurements, from R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. Each caption is true:</p>
+<ul>
+<li>❌ “The model in panel (a) is <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-affine-function" class="cross-site-xref">affine</a> in temperature, and the model in panel (b) has a squared <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-term" class="cross-site-xref">term</a>.” The sentence says how the models are written, and the reader has to find what the squared term changes in the picture.</li>
+<li>❌ “Panel (a) shows a straight line, and in panel (b) the points on cool days scatter around the curve.” <!-- check-term-links: allow: marks on a graph, not points in a space --> The sentence describes the line in one panel and the points in the other, <!-- check-term-links: allow: marks on a graph, not points in a space --> so the reader cannot compare the panels.</li>
+<li>✅ “On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b).” <!-- check-term-links: allow: marks on a graph, not points in a space --> The reader can find those points in both panels, <!-- check-term-links: allow: marks on a graph, not points in a space --> and sees where the straight line fits badly.</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-describe-what-is-visible" class="quarto-float quarto-figure quarto-figure-center" alt="Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-describe-what-is-visible-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>, and the model in panel (b) has a squared term.
+</figcaption><div aria-describedby="fig-describe-what-is-visible-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="slides-posters-figures_files/figure-html/fig-describe-what-is-visible-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term."><img data-src="slides-posters-figures_files/figure-html/fig-describe-what-is-visible-1.png" alt="Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply." width="624"></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<h3 data-number="5.2" id="sec-misleading-scales">
+<span class="header-section-number">5.2</span> Match sizes on the page to the numbers</h3>
 </section><section class="slide level2"><p>A figure can mislead even when its title, tick marks, and labels are all correct <span class="citation" data-cites="rougier2014">(<a href="#/references" role="doc-biblioref" onclick="">Rougier et al. 2014</a>, rule 7)</span>, because readers compare the lengths, areas, and positions that they see. Make those match the numbers:</p>
 <ul>
 <li>
@@ -531,9 +571,9 @@ Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares
 <strong>Do not use a pie chart when the reader must compare the parts</strong> <span class="citation" data-cites="rougier2014">(<a href="#/references" role="doc-biblioref" onclick="">Rougier et al. 2014</a>, rule 7)</span>. Use bars or dots on one axis instead.</li>
 </ul>
 <div id="exm-misleading-scales" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (The same two means on two axes)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (The same two means on two axes)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the first rule of the list above it, which is not a definition or a result -->
-<p><a href="#/fig-misleading-scales" class="quarto-xref">Figure&nbsp;2</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.</p>
+<p><a href="#/fig-misleading-scales" class="quarto-xref">Figure&nbsp;3</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.</p>
 <ul>
 <li>❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.</li>
 <li>✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.</li>
@@ -541,7 +581,7 @@ Figure&nbsp;1: Four datasets with the same means, correlation, and least-squares
 <p>The second panel repairs only the axis. A paper should also plot the difference of 284 g with its <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, as the second rule above says.</p>
 <div id="fig-misleading-scales" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-misleading-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+Figure&nbsp;3: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
 </figcaption><div aria-describedby="fig-misleading-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="quarto-layout-row">
 <div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-misleading-scales" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -549,7 +589,7 @@ Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-misleading-scales-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) ❌ The axis starts at 2700 g.
 </figcaption><div aria-describedby="fig-misleading-scales-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;2&nbsp;(a): ❌ The axis starts at 2700 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked." width="336"></a>
+<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;3&nbsp;(a): ❌ The axis starts at 2700 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-1.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked." width="336"></a>
 </div>
 </figure>
 </div>
@@ -559,7 +599,7 @@ Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-misleading-scales-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) ✅ The axis starts at 0 g.
 </figcaption><div aria-describedby="fig-misleading-scales-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;2&nbsp;(b): ✅ The axis starts at 0 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams." width="336"></a>
+<a href="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" class="lightbox" data-gallery="fig-misleading-scales" title="Figure&nbsp;3&nbsp;(b): ✅ The axis starts at 0 g."><img data-src="slides-posters-figures_files/figure-html/fig-misleading-scales-2.png" data-ref-parent="fig-misleading-scales" alt="Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams." width="336"></a>
 </div>
 </figure>
 </div>
@@ -569,8 +609,8 @@ Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like 
 </figure>
 </div>
 </div>
-<h3 data-number="5.2" id="sec-color-maps">
-<span class="header-section-number">5.2</span> Match the color map to the data</h3>
+<h3 data-number="5.3" id="sec-color-maps">
+<span class="header-section-number">5.3</span> Match the color map to the data</h3>
 </section><section class="slide level2"><p>A figure that shows data by color needs a rule that turns each value into a color. The wrong rule can hide a pattern or suggest one that the data do not have. So choose the rule by the kind of data <span class="citation" data-cites="rougier2014">(<a href="#/references" role="doc-biblioref" onclick="">Rougier et al. 2014</a>, rule 6)</span>.</p>
 <div id="def-color-map" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Color map)</strong></span> A <strong>color map</strong> is a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that takes a data value and returns a color.</p>
@@ -584,10 +624,10 @@ Figure&nbsp;2: A cut axis makes a 10% difference in mean birth weight look like 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-sequential-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (One volcano in two color maps)</strong></span> <a href="#/fig-sequential-map" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html"><code>volcano</code> data</a> in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.</p>
+<p><span class="theorem-title"><strong>Example 5 (One volcano in two color maps)</strong></span> <a href="#/fig-sequential-map" class="quarto-xref">Figure&nbsp;4</a> draws the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html"><code>volcano</code> data</a> in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.</p>
 <div id="fig-sequential-map" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-sequential-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+Figure&nbsp;4: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
 </figcaption><div aria-describedby="fig-sequential-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="quarto-layout-row">
 <div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-sequential-map" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -595,7 +635,7 @@ Figure&nbsp;3: A sequential color map shows at a glance which ground is higher, 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-sequential-map-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) ❌ Rainbow map.
 </figcaption><div aria-describedby="fig-sequential-map-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;3&nbsp;(a): ❌ Rainbow map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green." width="384"></a>
+<a href="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;4&nbsp;(a): ❌ Rainbow map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-1.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green." width="384"></a>
 </div>
 </figure>
 </div>
@@ -605,7 +645,7 @@ Figure&nbsp;3: A sequential color map shows at a glance which ground is higher, 
 <figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-sequential-map-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) ✅ Sequential map.
 </figcaption><div aria-describedby="fig-sequential-map-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;3&nbsp;(b): ✅ Sequential map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it." width="384"></a>
+<a href="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" class="lightbox" data-gallery="fig-sequential-map" title="Figure&nbsp;4&nbsp;(b): ✅ Sequential map."><img data-src="slides-posters-figures_files/figure-html/fig-sequential-map-2.png" data-ref-parent="fig-sequential-map" alt="Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it." width="384"></a>
 </div>
 </figure>
 </div>
@@ -624,14 +664,14 @@ Figure&nbsp;3: A sequential color map shows at a glance which ground is higher, 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-diverging-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Months warmer or colder than usual)</strong></span> <a href="#/fig-diverging-map" class="quarto-xref">Figure&nbsp;4</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html"><code>nottem</code> data</a> in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.</p>
+<p><span class="theorem-title"><strong>Example 6 (Months warmer or colder than usual)</strong></span> <a href="#/fig-diverging-map" class="quarto-xref">Figure&nbsp;5</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html"><code>nottem</code> data</a> in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-diverging-map" class="quarto-float quarto-figure quarto-figure-center" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-diverging-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+Figure&nbsp;5: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
 </figcaption><div aria-describedby="fig-diverging-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."><img data-src="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell." width="672"></a>
+<a href="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;5: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month."><img data-src="slides-posters-figures_files/figure-html/fig-diverging-map-1.png" alt="Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell." width="672"></a>
 </div>
 </figure>
 </div>
@@ -645,14 +685,14 @@ Figure&nbsp;4: A diverging color map separates the months that were warmer than 
 <!-- def-prose-ok: the kinds of color map are told apart by how they look, not by a formula -->
 </div>
 <div id="exm-qualitative-map" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Chicks on four diets)</strong></span> <a href="#/fig-qualitative-map" class="quarto-xref">Figure&nbsp;5</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.</p>
+<p><span class="theorem-title"><strong>Example 7 (Chicks on four diets)</strong></span> <a href="#/fig-qualitative-map" class="quarto-xref">Figure&nbsp;6</a> uses the <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-qualitative-map" class="quarto-float quarto-figure quarto-figure-center" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-qualitative-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+Figure&nbsp;6: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
 </figcaption><div aria-describedby="fig-qualitative-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."><img data-src="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest." width="576"></a>
+<a href="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;6: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day."><img data-src="slides-posters-figures_files/figure-html/fig-qualitative-map-1.png" alt="Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest." width="576"></a>
 </div>
 </figure>
 </div>
@@ -661,8 +701,8 @@ Figure&nbsp;5: A qualitative color map tells the four diets apart without rankin
 </div>
 <p>Use a <a href="#/def-qualitative-map">qualitative color map</a> for categories with no order.</p>
 <p>In ggplot2, <code>scale_color_brewer(palette = "Dark2")</code> uses a qualitative color map. Always add a second cue, such as a shape, a line type, or a direct label, because some pairs of colors are hard to tell apart.</p>
-<h3 data-number="5.3" id="sec-combine-panels">
-<span class="header-section-number">5.3</span> Combine panels with Quarto layout or in code</h3>
+<h3 data-number="5.4" id="sec-combine-panels">
+<span class="header-section-number">5.4</span> Combine panels with Quarto layout or in code</h3>
 </section><section class="slide level2"><p>A figure or table with several panels can be put together in two places:</p>
 <ul>
 <li>
@@ -728,15 +768,15 @@ Figure&nbsp;5: A qualitative color map tells the four diets apart without rankin
 <span id="cb1-21"><a aria-label="21"></a></span>
 <span id="cb1-22"><a aria-label="22"></a>Fitted surfaces of the two models for fuel economy over weight and model year.</span>
 <span id="cb1-23"><a aria-label="23"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Each <code>r</code> or <code>python</code> block stands for an executed chunk, whose fence is <code>{r}</code> or <code>{python}</code> in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not <code>fig-</code> labels, since a <code>fig-</code> label would make each chunk a subfigure of its panel, one per tab (<a href="#/sec-no-lone-subfigure" class="quarto-xref">Section&nbsp;5.3.1</a>).</p>
+<p>Each <code>r</code> or <code>python</code> block stands for an executed chunk, whose fence is <code>{r}</code> or <code>{python}</code> in a real page. Quarto then labels the panels (a) and (b) whichever tab the reader picks. With the subfigures inside the tabset, the Python tab’s panels become (c) and (d), and the R panels’ cross-references point at a tab the reader may not be on. The chunks in the tabs take plain labels, not <code>fig-</code> labels, since a <code>fig-</code> label would make each chunk a subfigure of its panel, one per tab (<a href="#/sec-no-lone-subfigure" class="quarto-xref">Section&nbsp;5.4.1</a>).</p>
 <h4 id="subtables">Subtables</h4>
 <p>The same choice holds for tables:</p>
 <ul>
 <li>Put tables that a reader compares side by side, but that have different rows or columns, in subtables of a <code>#tbl-</code> div with <code>layout-ncol</code>, each with its own subcaption.</li>
 <li>Put tables that share their rows in one table, with a header over each group of columns, such as a <code>tab_spanner()</code> in the R package <a href="https://gt.rstudio.com/">gt</a>, so the rows line up and each row label appears once.</li>
 </ul>
-<h3 data-number="5.4" id="combine-several-figures-with-patchwork">
-<span class="header-section-number">5.4</span> Combine several figures with patchwork</h3>
+<h3 data-number="5.5" id="combine-several-figures-with-patchwork">
+<span class="header-section-number">5.5</span> Combine several figures with patchwork</h3>
 </section><section class="slide level2"><p>The R package <a href="https://patchwork.data-imaginist.com/">patchwork</a> combines several ggplot2 figures into one figure with panel labels. The <code>+</code> operator places plots side by side, and the <code>/</code> operator stacks them. In this demo, <code>p1</code>, <code>p2</code>, and <code>p3</code> stand for three ggplot2 plots that you have already made:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a aria-label="1"></a><span class="fu">library</span>(patchwork)</span>
 <span id="cb2-2"><a aria-label="2"></a></span>

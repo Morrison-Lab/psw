@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 13:45:44 (PST)
+Last modified: 2026-12-27 13:58:30 (PST)
 
 > **NOTE:**
 >
@@ -333,6 +333,10 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - Label each axis in plain words, and put its ticks in the original units.
   - Give the figure alt text, and put its key to colors, shapes, and line types at the bottom, unless you have a reason to put the key elsewhere.
   - On a website or in slides, draw a graph as an interactive figure where you can, and draw a static version for the other formats.
+- [Describe what the reader sees](../chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) in a caption’s first sentence, not only a property of the model or the method:
+  - In a graph, describe the points, lines, bars, or panels. In a diagram, describe the boxes and arrows. In a table, describe the rows and columns.
+  - To test the sentence, point at the place that shows the sentence’s main claim. Rewrite a main claim that has no such place, or move it to a later sentence or to the text.
+  - Describe the same feature of every panel, in the same grammatical form and in the order of the panels. If the panels have subcaptions, put the descriptions in the subcaptions, and open the main caption with the comparison that the panels show together. If one caption covers all the panels, name each panel by its tag.
 - [Attach a numbered caption to every figure and table](../chapters/paper-organization.llms.md#captions-are-captions-not-headings) with your writing tool’s caption feature, never as a heading.
 - [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
 - [Give a summary table one column per group](../chapters/paper-organization.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
@@ -605,6 +609,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write the solution and its rubric](../chapters/assessment.llms.md#ask-for-one-task-per-question) with the question.
 - [Leave room for a complete answer](../chapters/assessment.llms.md#match-the-space-to-the-answer), and check it in the rendered student PDF. Start each question on its own page by default.
 - [Work the exam from the student copy](../chapters/assessment.llms.md#work-the-exam-as-a-student) before you give it, then compare your answers with the key, and ask a colleague to review the questions.
+- [State on the cover which calculator the exam allows](../chapters/assessment.llms.md#state-which-calculator-the-exam-allows), or that it allows none, and tell students before the day of the exam. If the course’s own instructions allow only a simpler calculator, or none, write questions that students can answer without a scientific calculator. If the exam allows a scientific calculator, a question may need any key that a scientific calculator has. Do not choose an easier number, or print a root or a function value, only to spare students the calculator. On such an exam, print no value that gives away a scored step. Supply each value that needs a table or software, or the table or output itself when finding the value is part of the task. Say which [logarithm](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-logarithm) you mean. Test the exam with a calculator that the cover allows.
 - [Tie each wrong option to a mistake](../chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) that students make. Two good wrong options are enough, and more help only when each one matches a mistake. Allow for guesses when you set the pass mark.
 - [Remove wording that gives the answer away](../chapters/assessment.llms.md#remove-clues-to-the-answer), such as a correct option that is longer than the others, an option that does not fit the grammar of the question, “all of the above”, “always”, or “never”. Check that no question helps to answer another, and vary the position of the correct option.
 - [Ask each multiple-choice question in full](../chapters/assessment.llms.md#remove-clues-to-the-answer), without a negative such as “not true” and without information that no option needs.

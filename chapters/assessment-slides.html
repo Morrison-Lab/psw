@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 13:45:44 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 13:58:30 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -405,25 +405,63 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>Say what form the answer takes</strong>, such as one number with its units, one sentence, or a sketch.</li>
 <li><strong>Write the solution and its rubric with the question.</strong> The <a href="../chapters/teaching.html#write-grading-rubrics-as-checklists">Write grading rubrics as checklists</a> section gives the form.</li>
 </ul>
-<h3 data-number="4.1" id="match-the-space-to-the-answer"><span class="header-section-number">4.1</span> Match the space to the answer</h3>
+</section>
+<section id="prepare-the-exam-paper" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Prepare the exam paper</h2>
 </section>
 <section class="slide level2">
 
+<h3 data-number="5.1" id="match-the-space-to-the-answer"><span class="header-section-number">5.1</span> Match the space to the answer</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 <p>Give each question room for a complete answer.</p>
 <ul>
 <li>Start each question on its own page by default (Ezra, 2026-12-01).</li>
 <li>Use less room only for a short answer. Leave at least 2 inches, and at least 1.5 times the length of the answer in the key, because handwriting takes more room than type.</li>
 <li>Check the room in the rendered student PDF, not in the source. LaTeX drops the space from an ordinary <code>\vspace</code> at a page break, so a length in the source does not show what was printed.</li>
 </ul>
-<h3 data-number="4.2" id="work-the-exam-as-a-student"><span class="header-section-number">4.2</span> Work the exam as a student</h3>
+<h3 data-number="5.2" id="work-the-exam-as-a-student"><span class="header-section-number">5.2</span> Work the exam as a student</h3>
 </section>
 <section class="slide level2">
 
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 <p>Work the whole exam from the student copy, without the key, before you give it. Working it can reveal missing information, ambiguous wording, and wrong numbers while you can still fix them. Compare your answers with the key when you finish.</p>
 <p>Then ask a colleague to review the questions, because the author can miss a flaw that another reader sees. <span class="citation" data-cites="jennings2013assessment">Jennings et al. (<a href="#/references" role="doc-biblioref" onclick="">2013, 48–50</a>)</span> give this advice for multiple-choice questions.</p>
+<h3 data-number="5.3" id="state-which-calculator-the-exam-allows"><span class="header-section-number">5.3</span> State which calculator the exam allows</h3>
 </section>
-<section id="give-each-wrong-option-a-specific-error" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Give each wrong option a specific error</h2>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+<p>Say on the cover which calculator the exam allows, or that it allows none. Tell students before the day of the exam too, so they know what to bring.</p>
+<p>An exam may expect students to bring a scientific calculator (Ezra, 2026-12-24). A scientific calculator has keys for <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-square-root" class="cross-site-xref">square root</a>s, <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power" class="cross-site-xref">power</a>s, the <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-exponential-function" class="cross-site-xref">exponential function</a>, <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-logarithm" class="cross-site-xref">logarithm</a>s, and trigonometric <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a>s. The course’s own instructions decide whether the exam may allow one. If those instructions allow only a simpler calculator or none at all, write questions that students can answer without a scientific calculator.</p>
+<p>When the exam allows a scientific calculator:</p>
+<ul>
+<li><strong>Let a question need any key that a scientific calculator has.</strong> Do not choose an easier number, or print the value of a square root, an exponential, a logarithm, or a trigonometric function, only to spare students the calculator.</li>
+<li><strong>Cut a printed value that gives away a scored step.</strong> A student can copy the value without knowing how to reach it.</li>
+<li><strong>Supply each value that needs a table or software</strong>, such as a <a href="https://morrison-lab.github.io/pds/cumulative-distributions.html#def-quantile-function" class="cross-site-xref">quantile</a> of a <a href="https://morrison-lab.github.io/sds/inference.html#def-t-dist" class="cross-site-xref">t-distribution</a>. If finding that value is part of the task, supply the table or the software output instead.</li>
+<li><strong>Say which logarithm you mean.</strong> On a typical scientific calculator, the <code>log</code> key gives the logarithm to base 10 and the <code>ln</code> key gives the <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-natural-log" class="cross-site-xref">natural logarithm</a> <span class="citation" data-cites="wikipedia_common_logarithm">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>. The lab’s notes denote the natural logarithm by <span class="math inline">\(\logt\)</span>, so a student who reads that notation may press the <code>log</code> key.</li>
+</ul>
+<div id="exm-exam-calculator" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (A printed value that answers the question)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+<!-- no-figure: the example compares the wording of two exam questions -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html"><code>UCBAdmissions</code> data</a> <span class="citation" data-cites="bickel1975sex">(<a href="#/references" role="doc-biblioref" onclick="">Bickel et al. 1975</a>)</span> count the applicants to the six largest graduate departments at Berkeley in 1973.</p>
+<blockquote>
+<p>❌ Department A admitted 89 of the 108 women who applied. One of these women is chosen at random. Compute the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds" class="cross-site-xref">log-odds</a> that she was admitted. Use <span class="math inline">\(\logf{89/19} \approx 1.544\)</span>.</p>
+<p>✅ Department A admitted 89 of the 108 women who applied. One of these women is chosen at random. Compute the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds" class="cross-site-xref">log-odds</a> that she was admitted, to three decimal places. Use the <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-natural-log" class="cross-site-xref">natural logarithm</a>, which is the <code>ln</code> key on your calculator.</p>
+</blockquote>
+<p>The value printed in the ❌ version is the answer, and the <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression" class="cross-site-xref">expression</a> beside it shows how to reach the answer. The ✅ version leaves both to the student, who has to find the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds" class="cross-site-xref">odds</a>, <span class="math inline">\(89/19\)</span>, and take the natural logarithm of the odds. A student who presses the <code>log</code> key gets 0.671 instead of 1.544, so the last sentence of the ✅ version matters.</p>
+</div>
+<p>When you <a href="#/work-the-exam-as-a-student">work the exam as a student</a>, use only a calculator that the cover allows.</p>
+</section>
+<section id="write-multiple-choice-questions" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Write multiple-choice questions</h2>
+</section>
+<section class="slide level2">
+
+<h3 data-number="6.1" id="give-each-wrong-option-a-specific-error"><span class="header-section-number">6.1</span> Give each wrong option a specific error</h3>
 </section>
 <section class="slide level2">
 
@@ -434,7 +472,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <p>A <strong>distractor</strong> is an incorrect option in a multiple-choice question <span class="citation" data-cites="wiktionary_distractor">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>)</span>.</p>
 </div>
 <div id="exm-distractor" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Distractors that each show one mistake)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Distractors that each show one mistake)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a multiple-choice question about five numbers -->
 <blockquote>
 <p>✅ What is the median of 9, 3, 8, 1, and 4?</p>
@@ -457,9 +495,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <p>Two good distractors are enough, and questions on one exam can have different numbers of options. A literature review found that questions with three options were of similar quality to questions with four or five, and took less time to write and to answer <span class="citation" data-cites="vyas2008multiple">(<a href="#/references" role="doc-biblioref" onclick="">Vyas and Supe 2008</a>)</span>. A later study of exams written by veterinary faculty found no gain from a fourth distractor: questions with four were neither harder than questions with three nor better at separating strong students from weak ones <span class="citation" data-cites="rush2016impact">(<a href="#/references" role="doc-biblioref" onclick="">Rush et al. 2016</a>)</span>. Do not add a distractor that no student would choose, only to reach four or five options.</p>
 <p><span class="citation" data-cites="jennings2013assessment">Jennings et al. (<a href="#/references" role="doc-biblioref" onclick="">2013, 49</a>)</span> advise at least five options, because a guess is then less often right, but only if you can write four good distractors for the question. On a single question, a guess is right one time in three with three options, and one time in five with five. Guesses alone seldom pass a whole exam: if passing takes 12 right answers out of 20, a student who guesses every answer has about a 1% chance with three options each. Guesses help more when a student knows some of the answers. A student who knows 8 of the 20 answers and guesses the other 12 has about a 61% chance of passing with three options each, and about a 21% chance with five.</p>
 <p>This guide’s own advice follows from those numbers. Add an option when you can name the mistake behind it, and allow for guesses when you set the pass mark.</p>
-</section>
-<section id="remove-clues-to-the-answer" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> Remove clues to the answer</h2>
+<h3 data-number="6.2" id="remove-clues-to-the-answer"><span class="header-section-number">6.2</span> Remove clues to the answer</h3>
 </section>
 <section class="slide level2">
 
@@ -479,7 +515,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>The correct option is often in the same position.</strong> Vary its position from question to question.</li>
 </ul>
 <div id="exm-option-clues" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Options that give the answer away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Options that give the answer away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a multiple-choice question about five numbers -->
 <blockquote>
 <p>❌ What is the median of 9, 3, 8, 1, and 4?</p>
@@ -489,7 +525,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li>4, because it is the middle value once the list is sorted from smallest to largest</li>
 </ul>
 </blockquote>
-<p>The two <a href="#/def-distractor">distractor</a>s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in <a href="#/exm-distractor" class="quarto-xref">Example&nbsp;3</a> remove both clues.</p>
+<p>The two <a href="#/def-distractor">distractor</a>s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in <a href="#/exm-distractor" class="quarto-xref">Example&nbsp;4</a> remove both clues.</p>
 </div>
 <p>The same guidelines warn that other flaws can make a question harder without testing the objective:</p>
 <ul>
@@ -905,6 +941,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bickel1975sex" class="csl-entry" role="listitem">
+Bickel, P. J., E. A. Hammel, and J. W. O’Connell. 1975. <span>“Sex Bias in Graduate Admissions: Data from <span>Berkeley</span>.”</span> <em>Science</em> 187 (4175): 398–404. <a href="https://doi.org/10.1126/science.187.4175.398">https://doi.org/10.1126/science.187.4175.398</a>.
+</div>
 <div id="ref-biggs1996enhancing" class="csl-entry" role="listitem">
 Biggs, John. 1996. <span>“Enhancing Teaching Through Constructive Alignment.”</span> <em>Higher Education</em> 32 (3): 347–64. <a href="https://doi.org/10.1007/BF00138871">https://doi.org/10.1007/BF00138871</a>.
 </div>
@@ -919,6 +958,9 @@ Rush, Bonnie R., David C. Rankin, and Brad J. White. 2016. <span>“The Impact o
 </div>
 <div id="ref-vyas2008multiple" class="csl-entry" role="listitem">
 Vyas, Rashmi, and Avinash Supe. 2008. <span>“Multiple Choice Questions: A Literature Review on the Optimal Number of Options.”</span> <em>The National Medical Journal of India</em> 21 (3): 130–33. <a href="https://pubmed.ncbi.nlm.nih.gov/19004145/">https://pubmed.ncbi.nlm.nih.gov/19004145/</a>.
+</div>
+<div id="ref-wikipedia_common_logarithm" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026. <em>Common Logarithm — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Common_logarithm">https://en.wikipedia.org/wiki/Common_logarithm</a>.
 </div>
 <div id="ref-wiktionary_distractor" class="csl-entry" role="listitem">
 Wiktionary contributors. 2026a. <em>Distractor — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/distractor">https://en.wiktionary.org/wiki/distractor</a>.

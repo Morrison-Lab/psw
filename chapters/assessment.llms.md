@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 13:45:44 (PST)
+Last modified: 2026-12-27 13:58:30 (PST)
 
 > **NOTE:**
 >
@@ -90,7 +90,9 @@ The [Pair each exercise with its solution](../chapters/exercises.llms.md#pair-ea
 - **Say what form the answer takes**, such as one number with its units, one sentence, or a sketch.
 - **Write the solution and its rubric with the question.** The [Write grading rubrics as checklists](../chapters/teaching.llms.md#write-grading-rubrics-as-checklists) section gives the form.
 
-## 4.1 Match the space to the answer
+# 5 Prepare the exam paper
+
+## 5.1 Match the space to the answer
 
 Give each question room for a complete answer.
 
@@ -98,13 +100,42 @@ Give each question room for a complete answer.
 - Use less room only for a short answer. Leave at least 2 inches, and at least 1.5 times the length of the answer in the key, because handwriting takes more room than type.
 - Check the room in the rendered student PDF, not in the source. LaTeX drops the space from an ordinary `\vspace` at a page break, so a length in the source does not show what was printed.
 
-## 4.2 Work the exam as a student
+## 5.2 Work the exam as a student
 
 Work the whole exam from the student copy, without the key, before you give it. Working it can reveal missing information, ambiguous wording, and wrong numbers while you can still fix them. Compare your answers with the key when you finish.
 
 Then ask a colleague to review the questions, because the author can miss a flaw that another reader sees. Jennings et al. ([2013, 48–50](#ref-jennings2013assessment)) give this advice for multiple-choice questions.
 
-# 5 Give each wrong option a specific error
+## 5.3 State which calculator the exam allows
+
+Say on the cover which calculator the exam allows, or that it allows none. Tell students before the day of the exam too, so they know what to bring.
+
+An exam may expect students to bring a scientific calculator (Ezra, 2026-12-24). A scientific calculator has keys for [square root](https://morrison-lab.github.io/mds/algebra-basics.html#def-square-root)s, [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power)s, the [exponential function](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-exponential-function), [logarithm](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-logarithm)s, and trigonometric [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)s. The course’s own instructions decide whether the exam may allow one. If those instructions allow only a simpler calculator or none at all, write questions that students can answer without a scientific calculator.
+
+When the exam allows a scientific calculator:
+
+- **Let a question need any key that a scientific calculator has.** Do not choose an easier number, or print the value of a square root, an exponential, a logarithm, or a trigonometric function, only to spare students the calculator.
+- **Cut a printed value that gives away a scored step.** A student can copy the value without knowing how to reach it.
+- **Supply each value that needs a table or software**, such as a [quantile](https://morrison-lab.github.io/pds/cumulative-distributions.html#def-quantile-function) of a [t-distribution](https://morrison-lab.github.io/sds/inference.html#def-t-dist). If finding that value is part of the task, supply the table or the software output instead.
+- **Say which logarithm you mean.** On a typical scientific calculator, the `log` key gives the logarithm to base 10 and the `ln` key gives the [natural logarithm](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-natural-log) ([Wikipedia contributors 2026](#ref-wikipedia_common_logarithm)). The lab’s notes denote the natural logarithm by $\logt$, so a student who reads that notation may press the `log` key.
+
+> **NOTE:**
+>
+> **Example 3 (A printed value that answers the question)**  
+>
+> R’s [`UCBAdmissions` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html) ([Bickel et al. 1975](#ref-bickel1975sex)) count the applicants to the six largest graduate departments at Berkeley in 1973.
+>
+> > ❌ Department A admitted 89 of the 108 women who applied. One of these women is chosen at random. Compute the [log-odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) that she was admitted. Use $\logf{89/19} \approx 1.544$.
+> >
+> > ✅ Department A admitted 89 of the 108 women who applied. One of these women is chosen at random. Compute the [log-odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) that she was admitted, to three decimal places. Use the [natural logarithm](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-natural-log), which is the `ln` key on your calculator.
+>
+> The value printed in the ❌ version is the answer, and the [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) beside it shows how to reach the answer. The ✅ version leaves both to the student, who has to find the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds), $89/19$, and take the natural logarithm of the odds. A student who presses the `log` key gets 0.671 instead of 1.544, so the last sentence of the ✅ version matters.
+
+When you [work the exam as a student](#work-the-exam-as-a-student), use only a calculator that the cover allows.
+
+# 6 Write multiple-choice questions
+
+## 6.1 Give each wrong option a specific error
 
 > **NOTE:**
 >
@@ -114,7 +145,7 @@ Then ask a colleague to review the questions, because the author can miss a flaw
 
 > **NOTE:**
 >
-> **Example 3 (Distractors that each show one mistake)**  
+> **Example 4 (Distractors that each show one mistake)**  
 >
 > > ✅ What is the median of 9, 3, 8, 1, and 4?
 > >
@@ -139,7 +170,7 @@ Jennings et al. ([2013, 49](#ref-jennings2013assessment)) advise at least five o
 
 This guide’s own advice follows from those numbers. Add an option when you can name the mistake behind it, and allow for guesses when you set the pass mark.
 
-# 6 Remove clues to the answer
+## 6.2 Remove clues to the answer
 
 A multiple-choice question should be hard only for a student who has not learned the objective. A clue in the wording lets a student find the answer without that knowledge. In the study of veterinary exams, questions with an implausible [distractor](#def-distractor) were easier and separated strong students from weak ones less well ([Rush et al. 2016](#ref-rush2016impact), Results).
 
@@ -158,7 +189,7 @@ Two more clues show only when you read the exam as a whole ([Jennings et al. 201
 
 > **NOTE:**
 >
-> **Example 4 (Options that give the answer away)**  
+> **Example 5 (Options that give the answer away)**  
 >
 > > ❌ What is the median of 9, 3, 8, 1, and 4?
 > >
@@ -166,7 +197,7 @@ Two more clues show only when you read the exam as a whole ([Jennings et al. 201
 > > - 1,000
 > > - 4, because it is the middle value once the list is sorted from smallest to largest
 >
-> The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in [Example 3](#exm-distractor) remove both clues.
+> The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in [Example 4](#exm-distractor) remove both clues.
 
 The same guidelines warn that other flaws can make a question harder without testing the objective:
 
@@ -187,6 +218,8 @@ Back to top
 
 ## References
 
+Bickel, P. J., E. A. Hammel, and J. W. O’Connell. 1975. “Sex Bias in Graduate Admissions: Data from Berkeley.” *Science* 187 (4175): 398–404. <https://doi.org/10.1126/science.187.4175.398>.
+
 Biggs, John. 1996. “Enhancing Teaching Through Constructive Alignment.” *Higher Education* 32 (3): 347–64. <https://doi.org/10.1007/BF00138871>.
 
 Ezekiel, Mordecai. 1930. *Methods of Correlation Analysis*. Wiley.
@@ -196,6 +229,8 @@ Jennings, David, Tim McMahon, and Paul Surgenor. 2013. *Assessment in Practice*.
 Rush, Bonnie R., David C. Rankin, and Brad J. White. 2016. “The Impact of Item-Writing Flaws and Item Complexity on Examination Item Difficulty and Discrimination Value.” *BMC Medical Education* 16 (1): 250. <https://doi.org/10.1186/s12909-016-0773-3>.
 
 Vyas, Rashmi, and Avinash Supe. 2008. “Multiple Choice Questions: A Literature Review on the Optimal Number of Options.” *The National Medical Journal of India* 21 (3): 130–33. <https://pubmed.ncbi.nlm.nih.gov/19004145/>.
+
+Wikipedia contributors. 2026. *Common Logarithm — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Common_logarithm>.
 
 Wiktionary contributors. 2026a. *Distractor — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/distractor>.
 

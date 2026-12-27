@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 13:45:44 (PST)
+Last modified: 2026-12-27 13:58:30 (PST)
 
 > **NOTE:**
 >
@@ -25,7 +25,7 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
-| [Designing assessments](chapters/assessment.llms.md) | 2 | 4 | 3 |
+| [Designing assessments](chapters/assessment.llms.md) | 2 | 5 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 11 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
@@ -42,7 +42,7 @@ Each rule is in one of three groups:
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
 | [Paper organization](chapters/paper-organization.llms.md) | 12 | 9 | 8 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 2 |
+| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 4 | 6 | 0 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **137** | **190** | **107** |
+| **All chapters** | **137** | **191** | **108** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -68,6 +68,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
 | [Designing assessments](chapters/assessment.llms.md) | [State each learning objective as a task](chapters/assessment.llms.md#state-each-learning-objective-as-a-task) | An objective that starts with “understand”, “know”, or “learn” |
 | [Designing assessments](chapters/assessment.llms.md) | [Match each question to an objective](chapters/assessment.llms.md#match-each-question-to-an-objective) | A question that names no objective |
+| [Designing assessments](chapters/assessment.llms.md) | [State which calculator the exam allows](chapters/assessment.llms.md#state-which-calculator-the-exam-allows) | An exam whose cover does not mention a calculator |
 | [Designing assessments](chapters/assessment.llms.md) | [Give each wrong option a specific error](chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) | A wrong option whose explanation names no mistake |
 | [Designing assessments](chapters/assessment.llms.md) | [Remove clues to the answer](chapters/assessment.llms.md#remove-clues-to-the-answer) | “all of the above”, “always”, or “never” in an option, or a correct option that is much longer than the others |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | [Match quantifiers such as “some” to the facts](chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts) | “some” or “many” beside a count that the text gives |
@@ -332,6 +333,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [Begin a paragraph with its topic sentence](chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/slides-posters-figures.llms.md#plot-against-the-input) |
+| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Describe what the reader sees in a caption](chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Combine several figures with patchwork](chapters/slides-posters-figures.llms.md#combine-several-figures-with-patchwork) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |
