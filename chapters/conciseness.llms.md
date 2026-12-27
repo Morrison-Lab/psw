@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 13:58:30 (PST)
+Last modified: 2026-12-27 15:25:11 (PST)
 
 > **NOTE:**
 >
@@ -389,7 +389,7 @@ A list of three or more phrases, written inline and separated by commas, makes t
 
 A run of parallel sentences is a list too, even with only two items. The common case is a set of resources, such as videos or readings, where each sentence names one resource and links to it. Put each sentence in its own bullet, so the reader sees how many resources there are and where each one starts.
 
-A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 15](#exm-colon-series)).
+A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 16](#exm-colon-series)).
 
 A case analysis is a parallel run too. Write one bullet per case, and begin each with a bold label that names the case.
 
@@ -397,9 +397,11 @@ Say whether a list is exhaustive or exemplary. Ezra Morrison stated the rule on 
 
 > always specify whether a list is exhaustive (with a lead-in like “X consists of the following categories:”) versus exemplary (lead in with “for example:”, “including:”, end with “etc”, or similar).
 
-Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 16](#exm-exhaustive-exemplary)).
+Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 17](#exm-exhaustive-exemplary)).
 
 Bullet lists matter most on slides, where a reader scans a list rather than reading it as a sentence. The rule is one case of a broader preference for more structure: when content has a shape, show that shape in the markup.
+
+Put a step that must come first above the list, not below it. A reader works down a list in the order it is written, so a prerequisite placed after the last item is read after the steps it gates are done (see [Example 14](#exm-prerequisite-before-list)). The same holds when you relay someone else’s steps: their order follows how they learned the facts, so reorder the steps for the reader who will use them.
 
 A few mechanics to keep in mind when writing a bullet list:
 
@@ -449,7 +451,27 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 14 (Turning a paragraph of cases into bullet points)**  
+> **Example 14 (Putting a prerequisite above the steps it gates)**  
+>
+> > ❌ To reproduce the analysis:
+> >
+> > 1.  read the data with `read_csv()`;
+> > 2.  fit the model with `lm()`;
+> > 3.  print the model summary.
+> >
+> > Before step 1, run `renv::restore()` to install the package versions the analysis used.
+> >
+> > ✅ Run `renv::restore()` to install the package versions the analysis used. Then reproduce the analysis:
+> >
+> > 1.  read the data with `read_csv()`;
+> > 2.  fit the model with `lm()`;
+> > 3.  print the model summary.
+>
+> In the ❌ version, a reader who follows the list in order reaches the instruction to install the packages after reading all three steps. In the ✅ version, the prerequisite comes first, and the list holds only the steps that follow from it.
+
+> **NOTE:**
+>
+> **Example 15 (Turning a paragraph of cases into bullet points)**  
 >
 > > ❌ At $z = 0$ the slope is $\dexpitf{0} = 1/4$. At $z = 2$ it is $\dexpitf{2} \approx 0.105$. At $z = -2$ it is $\dexpitf{-2} \approx 0.105$.
 > >
@@ -463,7 +485,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 15 (Turning a colon series with math into bullet points)**  
+> **Example 16 (Turning a colon series with math into bullet points)**  
 >
 > > ❌ Derive the other two formulations: minimizing the negative log-likelihood $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$, and empirical risk minimization $\argmin_{\vcoef}\empriskf{\vcoef}$ with $\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}$.
 > >
@@ -476,7 +498,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 16 (Marking a list as exhaustive or exemplary)**  
+> **Example 17 (Marking a list as exhaustive or exemplary)**  
 >
 > > ❌ The metrics computed from a confusion matrix are:
 > >
@@ -511,7 +533,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 
 > **NOTE:**
 >
-> **Example 17 (Rewriting a sentence written to sound formal)**  
+> **Example 18 (Rewriting a sentence written to sound formal)**  
 >
 > > ❌ It is imperative to acknowledge that, notwithstanding the methodological constraints that were encountered in the course of the study, the findings that were obtained are indicative of a substantial association between the exposure and the outcome.
 > >

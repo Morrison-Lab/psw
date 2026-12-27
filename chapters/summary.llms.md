@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 13:58:30 (PST)
+Last modified: 2026-12-27 15:25:11 (PST)
 
 > **NOTE:**
 >
@@ -489,7 +489,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.
 - [Write about the subject rather than the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text), and give quoted or listed material without first describing it.
 - [Say something in every block](../chapters/conciseness.llms.md#say-something-in-every-block): a remark, callout, or section that only points elsewhere, such as “(see Figure 1)”, has no content. State what the target shows, or delete the block and link the target from the phrase that names it.
-- [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
+- [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points): put a step that must come first above the list, not below it.
 - [Write to communicate, not to impress](../chapters/conciseness.llms.md#write-to-communicate-not-to-impress): use the plainest form that still carries the full meaning.
 
 # 7 Teaching materials
