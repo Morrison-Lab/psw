@@ -44,6 +44,15 @@ where a reader scans a list rather than reading it as a sentence.
 The rule is one case of a broader preference for more structure:
 when content has a shape, show that shape in the markup.
 
+Write a step that must come first above the list, not below it.
+A reader works down a list in the order it is written,
+so a prerequisite placed after the last item
+is read after the steps it gates are done
+(see @exm-prerequisite-before-list).
+The same holds when you relay someone else's steps:
+their order follows how they learned the facts,
+so reorder it for the reader who will use them.
+
 A few mechanics to keep in mind when writing a bullet list:
 
 - Keep the items grammatically parallel,
@@ -102,6 +111,34 @@ so the reader can pick one without parsing the paragraph.
 
 The numbers show the order of the steps,
 and the loop condition moves into the introducing sentence.
+
+:::
+
+::: {#exm-prerequisite-before-list}
+
+## Putting a prerequisite above the steps it gates
+
+> ❌ To reproduce the analysis:
+>
+> 1. read the data with `read_csv()`;
+> 2. fit the model with `lm()`;
+> 3. plot the residuals.
+>
+> Before step 1, run `renv::restore()` to install the package versions the analysis used.
+>
+> ✅ Run `renv::restore()` to install the package versions the analysis used.
+> Then reproduce the analysis:
+>
+> 1. read the data with `read_csv()`;
+> 2. fit the model with `lm()`;
+> 3. plot the residuals.
+
+In the ❌ version,
+a reader who follows the list in order
+reaches the instruction to install the packages after reading all three steps.
+In the ✅ version,
+the prerequisite comes first,
+and the list holds only the steps that follow from it.
 
 :::
 
