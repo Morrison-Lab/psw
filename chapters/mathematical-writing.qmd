@@ -516,7 +516,7 @@ Avoid strings of nouns used as adjectives | [Rewrite noun strings and hidden ver
 Avoid unnecessary jargon | [Minimize unnecessary jargon](word-choice.qmd#minimize-unnecessary-jargon)
 Keep "this" and "also" out of consecutive sentences | [Keep "this" and "also" out of consecutive sentences](word-choice.qmd#keep-this-and-also-out-of-consecutive-sentences)
 Write sentences that can be read from left to right without ambiguity | [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences)
-Use "that" instead of "which" in a [restrictive clause](grammar.qmd#def-restrictive-clause) | The [Relative pronouns](grammar.qmd#relative-pronouns) section <!-- check-forward-crossrefs: allow: the table lists rules that other chapters cover, and this row names the chapter that defines the term -->
+Use "that" instead of "which" in a [restrictive clause](grammar.qmd#def-restrictive-clause) | The [Relative pronouns](grammar.qmd#relative-pronouns) section <!-- check-forward-crossrefs: allow: the table lists rules that other chapters cover, and this row names the section that defines the term -->
 Do not praise your own work | [Tone](avoid-cliches.qmd#tone)
 
 Rules from the course that other chapters of this book cover

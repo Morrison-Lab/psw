@@ -979,14 +979,16 @@ Each of these phrases tells the reader that a source exists and withholds it,
 so the reader can neither check the claim nor read further.
 
 A writer who has no source may also be tempted to soften the claim.
-A word that softens a claim has a name:
+A word or phrase that softens a claim has a name:
 
 ::: {#def-hedge}
 
 # Hedge
 
 A **hedge** is a word or phrase that softens a claim
-or marks uncertainty about it [@wiktionary_hedge].
+or marks uncertainty about it
+[@wiktionary_hedge; @wikipedia_hedge_linguistics].
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
 <!-- def-prose-ok: a term about wording, with no mathematical form -->
 
 :::
@@ -995,12 +997,21 @@ or marks uncertainty about it [@wiktionary_hedge].
 
 # "May" as a hedge
 
-<!-- no-figure: the example compares the meanings of a word in two sentences, so there is nothing to plot -->
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
 
 In "the drug may reduce pain", "may" is a [hedge](#def-hedge):
 it marks uncertainty about whether the drug works.
 "Suggests" and "possibly" often do the same job.
-In "participants may leave the study at any time", "may" is not a hedge:
+
+:::
+
+::: {#exm-not-hedge}
+
+# "May" as permission
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In "participants may leave the study at any time", "may" is not a [hedge](#def-hedge):
 it gives permission.
 
 :::
