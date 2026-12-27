@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
@@ -44,7 +44,7 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 
 - **Be concise:** Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the principle *Follow every definition with an example that has a figure*), and the HTML comments that exempt it from checks, listed in that principle. The reader never sees these comments.
 
-- **State technical definitions and results in both prose and a display equation:** Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “a value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](#def-rss)” *and* as
+- **State technical definitions and results in both prose and a display equation:** Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “a value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss)” *and* as
 
   $$\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}}\in \arg \min_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}} \operatorname{RSS}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}), \tag{1}$$
 
@@ -54,17 +54,17 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 
   not the two sums that RSS and TSS stand for.
 
-- **Follow every definition with an example that has a figure:** Each definition is followed by an example, and the first example after it includes a figure of its specific case unless nothing can be drawn (Ezra, 2026-12-01). A figure has to plot something specific, so a figure inside a definition either narrows the definition to one case or is a schematic that shows only the general idea. The definition stays general, and the figure goes in the example, where the specifics are. For example, the [precision-recall curve](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve) of a score is followed by an example that plots the curve for one score on real data, not only a table of the curve’s points. For a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of one or two inputs, the example graphs one specific function that fits the definition, in 2D for one input, or in 3D for two inputs by the rules in the [Three-dimensional graphs](../chapters/slides-posters-figures.llms.md#sec-3d-graphs) section. A definition may still carry a schematic that shows the general idea, such as a tangent line touching a generic curve, but a schematic is optional and does not replace the example’s figure. When nothing can be drawn, put `<!-- no-figure: reason -->` in the definition, and in the definition of a function also `<!-- no-graph: reason -->`. This rule replaces two narrower ones: a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10), and a figured example after each definition of a geometric term (Ezra, 2026-11-22). In gha, `check-geometric-figures` flags a definition whose next example has no figure, and `check-function-graphs` flags a function definition whose next example has no graph; `check-geometric-figures` reads only `no-figure` and `check-function-graphs` only `no-graph`, so a function definition with nothing to draw needs both.
+- **Follow every definition with an example that has a figure:** Each definition is followed by an example, and the first example after it includes a figure of its specific case unless nothing can be drawn (Ezra, 2026-12-01). A figure has to plot something specific, so a figure inside a definition either narrows the definition to one case or is a schematic that shows only the general idea. The definition stays general, and the figure goes in the example, where the specifics are. For example, the [precision-recall curve](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision-recall-curve) of a score is followed by an example that plots the curve for one score on real data, not only a table of the curve’s points. For a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of one or two inputs, the example graphs one specific function that fits the definition, in 2D for one input, or in 3D for two inputs by the rules in the [Three-dimensional graphs](../chapters/slides-posters-figures.llms.md#sec-3d-graphs) section. A definition may still carry a schematic that shows the general idea, such as a tangent line touching a generic curve, but a schematic is optional and does not replace the example’s figure. When nothing can be drawn, put `<!-- no-figure: reason -->` in the definition, and in the definition of a function also `<!-- no-graph: reason -->`. This rule replaces two narrower ones: a graph inside each definition of a function of one or two inputs (Ezra, 2026-11-10), and a figured example after each definition of a geometric term (Ezra, 2026-11-22). In gha, `check-geometric-figures` flags a definition whose next example has no figure, and `check-function-graphs` flags a function definition whose next example has no graph. `check-geometric-figures` reads only `no-figure` and `check-function-graphs` only `no-graph`, so a function definition with nothing to draw needs both.
 
-- **Open a definition with the bold [term](#def-term) as its subject:** Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The **[variance](#def-variance-expression-and-prose)** of a random variable $X$ is the [population](#def-population) mean of the squared deviation of $X$ from its population mean,” followed by the equation ${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$. Do not open with the expression and name the term afterward, as in “${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$ is the variance of $X$.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.
+- **Open a definition with the bold [term](#def-term) as its subject:** Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The **[variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance)** of a random variable $X$ is the [population](#def-population) mean of the squared deviation of $X$ from its population mean,” followed by the equation ${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$. Do not open with the expression and name the term afterward, as in “${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$ is the variance of $X$.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.
 
-- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 16](#exm-activity-quality-estimation)).
+- **Define a term by what it is, not by what it does:** After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 18](#exm-activity-quality-estimation)).
 
 - **Name a function’s inputs as arguments, and make the analyst’s choice the subject:** Do not say that a function’s inputs “vary”. The word suggests that they are random variables (Ezra, 2026-11-19, on lds#3003). Do not call the data “fixed” or “held fixed” either, because that is idiom and not a term. Say what the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) takes as arguments instead. When the analyst picks the object being defined, such as an objective function, a loss function, or a [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior), open the definition with that choice, and say “optimizes” in place of “minimizes or maximizes.” For example, write “An objective function is a function of a model’s parameters that we choose, and that training then optimizes. Its only arguments are the parameters, although its defining expression can use the data.” Do not write “the quantity training optimizes as the parameters vary while the data are fixed.” That sentence hides the analyst’s choice, makes the parameters sound random, and leaves the reader to guess what “fixed” means.
 
 - **Define a statistical model by its distribution, and derive its other forms:** Define a regression model by the distribution of the outcome conditional on the covariates, centered on a named mean [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). For example, define simple linear regression as $Y_i \mid X_i = x_i \sim \text{N}(\mu_i, \sigma^2)$, independently, with $\mu_i := \mu(x_i)$ and $\mu(x) := \beta_0 + \beta_x x$. Then define the deviation $\varepsilon_i := Y_i - \mu(x_i)$, and state $Y_i = \mu_i + \varepsilon_i$ with $\varepsilon_i \mid X_i = x_i \sim \text{N}(0, \sigma^2)$ as a result proved from those definitions. Writing the model as “$Y_i = \beta_0 + \beta_x x_i + \varepsilon_i$ with Gaussian errors” makes the definition rest on a quantity that has not been defined yet, and hides that the model is a statement about the outcome’s distribution.
 
-- **Define a new symbol by its most direct, literal meaning, and derive its other forms:** Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations $\delta_i := y_i - \mu$ from the [population](#def-population) mean $\mu$, define the [sample mean](#def-sample-mean) of the deviations as
+- **Define a new symbol by its most direct, literal meaning, and derive its other forms:** Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations $\delta_i := y_i - \mu$ from the [population](#def-population) mean $\mu$, define the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) of the deviations as
 
   $$\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,$$
 
@@ -83,7 +83,22 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 
 - **Give every equation in a definition a left-hand side:** Each display in a definition div puts the symbol of the defined [term](#def-term) on its left. For example, define the per-observation [cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) with the display $\ell_{i} = {\mathbb{H}\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{p}}\vphantom{p}}_{i}, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{q}}\vphantom{q}}_{i}\right)\mathclose{}}$, not with the bare expression ${\mathbb{H}\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{p}}\vphantom{p}}_{i}, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{q}}\vphantom{q}}_{i}\right)\mathclose{}}$. A display that holds only an expression gives the term no symbol, so later pages cannot use it, and the reader cannot tell what the expression defines. gha’s [`check-definition-equations`](https://morrison-lab.github.io/gha/reference/check-definition-equations.html) fails a definition display with no relation symbol.
 
-- **Say in prose whether “is” defines or asserts:** In mathematics, $\stackrel{\text{def}}{=}$ marks a definition and $=$ marks a result, but the [copula](../chapters/avoid-cliches.llms.md#def-copula) “is” can mean either. Inside a definition div, the bold [term](#def-term) with “is” defines it, as $\stackrel{\text{def}}{=}$ does. Outside one, write “is defined as” when a sentence restates a definition, and link that definition. When two concepts that each have their own definition turn out to agree, write “equals” or “is the same as”, and link the result that proves it. A bare “is” between two defined concepts leaves the reader to guess whether the sentence is a definition or a claim that needs a proof.
+- **Say in prose whether “is” defines or asserts:** In mathematics, $\stackrel{\text{def}}{=}$ marks a definition and $=$ marks a result. Prose often puts the verb “is” in place of both symbols. Grammar has a name for this use of “is”:
+
+  > **NOTE:**
+  > **Definition 3 (Copula)** A **copula** is a word, in English usually a form of the verb “to be”, that links the subject of a sentence to a description of it ([Wiktionary contributors 2026](#ref-wiktionary_copula); [Wikipedia contributors 2026a](#ref-wikipedia_copula_linguistics)).
+
+  > **NOTE:**
+  > **Example 5 (“Is” as a copula)**  
+  >
+  > In “the estimate is biased”, “is” is a [copula](#def-copula): it links “the estimate” to its description, “biased”.
+
+  > **NOTE:**
+  > **Example 6 (“Is” as a helping verb)**  
+  >
+  > In “the estimate is shrinking”, “is” is not a [copula](#def-copula): it helps another verb, “shrink”, to form “is shrinking”.
+
+  A sentence whose verb is the [copula](#def-copula) “is” can state a definition or a result. Inside a definition div, the bold [term](#def-term) with “is” defines it, as $\stackrel{\text{def}}{=}$ does. Outside one, write “is defined as” when a sentence restates a definition, and link that definition. When two concepts that each have their own definition turn out to agree, write “equals” or “is the same as”, and link the result that proves it. A bare “is” between two defined concepts leaves the reader to guess whether the sentence is a definition or a claim that needs a proof.
 
   > ❌ [Cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) is [log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-log-loss).
   >
@@ -157,7 +172,7 @@ The [Naming terms](../chapters/naming-terms.llms.md) chapter gives the rules for
 - **Give each term its own definition block:** In a Quarto document, put every definition in its own `#def-` div (see [Using theorem environments in Quarto](#using-theorem-environments-in-quarto)), one term per div, with commentary after the div rather than inside it, in a remark block (`#rem-`) when it is about the concept. Never nest one theorem-type block (any of the prefixes listed in [Using theorem environments in Quarto](#using-theorem-environments-in-quarto), such as `#def-`, `#exm-`, `#exr-`, `#sol-`, or `#rem-`) inside another. Give each its own div, in order. A bolded term in running prose is usually an inline definition that belongs in a div, including a term defined in passing. Give closely related terms separate divs too: only full synonyms share one (see the [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms) section of the next chapter). For example, the left and right distributive laws are two properties, each with its own identifier, example and exercise, so define them in two divs. A reader who needs one of them can then link to exactly that one.
 
   > **NOTE:**
-  > **Example 5 (Splitting two related definitions)**  
+  > **Example 7 (Splitting two related definitions)**  
   >
   > > ❌ **Definition (distributive laws).** Multiplication *distributes over addition on the left* if $a(b + c) = ab + ac$ and *on the right* if $(a + b)c = ac + bc$.
   > >
@@ -197,29 +212,29 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Definition 3 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
+> **Definition 4 (Confidence interval)** A **confidence interval** with confidence level $1 - \alpha$ for a parameter $\theta$ is an interval $[L, U]$ computed from a sample that contains $\theta$ with probability $1 - \alpha$ over repeated samples:
 >
 > $$\Pr(\theta \in [L, U]) = 1 - \alpha.$$
 
 > **NOTE:**
 >
-> **Example 6 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
+> **Example 8 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
 
 > **NOTE:**
 >
-> **Example 7 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 3](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
+> **Example 9 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
 
 > **NOTE:**
 >
-> **Definition 4 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
+> **Definition 5 (Active voice)** **Active voice** is a sentence structure where the subject performs the action expressed by the verb.
 
 > **NOTE:**
 >
-> **Example 8 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 4](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
+> **Example 10 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 5](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
 
 > **NOTE:**
 >
-> **Example 9 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 4](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
+> **Example 11 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 5](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
 ## 2.3 Order: general definition, then examples
 
@@ -227,13 +242,13 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Definition 5 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
+> **Definition 6 (Residual sum of squares)** The **residual sum of squares** of a model fitted to data is the sum of its squared residuals:
 >
 > $$\text{RSS} = \sum_{i=1}^n r_i^2.$$
 
 > **NOTE:**
 >
-> **Example 10 (Residual sum of squares of a straight line)**  
+> **Example 12 (Residual sum of squares of a straight line)**  
 >
 > For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 >
@@ -242,17 +257,29 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Example 11 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 10](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
+> **Example 13 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 12](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
 
 > **NOTE:**
 >
-> **Example 12 (A sum of squares that is not a residual sum of squares)**  
+> **Example 14 (A sum of squares that is not a residual sum of squares)**  
 >
-> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 5](#def-rss)) of the line in [Example 11](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
+> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 6](#def-rss)) of the line in [Example 13](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
 ## 2.4 Mathematical statements require examples
+
+Mathematics accepts some [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition)s without proof:
+
+> **NOTE:**
+>
+> **Definition 7 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
+
+> **NOTE:**
+>
+> **Example 15 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+>
+> If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
 Mathematical theorems, lemmas, corollaries, and [postulate](#def-postulate)s should always include examples that demonstrate their application. Abstract mathematical statements become more accessible when readers can see concrete instances.
 
@@ -273,7 +300,7 @@ Quarto provides built-in theorem environments including:
 - `#sol-` for solutions, named after their exercise (`#exr-foo` and `#sol-foo`)
 - `#rem-` for remarks
 
-Choose the type of a result by the role the result plays, following the standard usage of the four names ([Wikipedia contributors 2026](#ref-wikipedia_theorem)):
+Choose the type of a result by the role the result plays, following the standard usage of the four names ([Wikipedia contributors 2026b](#ref-wikipedia_theorem)):
 
 - `#thm-`, a theorem: a central result of the page, one that the reader should remember and that later results build on.
 - `#prp-`, a proposition: a result worth stating for its own sake, but smaller or more elementary than a theorem.
@@ -311,23 +338,13 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 13 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
+> **Example 16 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
 >   &= 25 \\
 >   &= 5^2.
 > \end{aligned}$$
-
-> **NOTE:**
->
-> **Definition 6 (Postulate (axiom))** A **postulate** (or **axiom**) is a statement accepted as true without proof, serving as a starting point for further reasoning.
-
-> **NOTE:**
->
-> **Example 14 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
->
-> If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
 # 3 Define quantities and activities exactly
 
@@ -339,11 +356,11 @@ When a [term](#def-term) names a quantity with a mathematical form, the definiti
 
 > **NOTE:**
 >
-> **Definition 7 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
+> **Definition 8 (Variance, with its expression and its prose reading)** The **variance** of a random variable $X$ is $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.$$ In words, it is the population mean of the squared deviation of $X$ from its population mean.
 
 > **NOTE:**
 >
-> **Example 15 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 7](#def-variance-expression-and-prose) gives both.
+> **Example 17 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
 
 ## 3.2 Define an activity separately from doing it well
 
@@ -355,15 +372,15 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
 > **NOTE:**
 >
-> **Example 16 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+> **Example 18 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
 
 > **NOTE:**
 >
-> **Example 17 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+> **Example 19 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
 
 > **NOTE:**
 >
-> **Example 18 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+> **Example 20 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
 
 # 4 Common pitfalls to avoid
 
@@ -407,7 +424,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Definition 8 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
+> **Definition 9 (Sample mean)** The **sample mean** of numbers $x_1, \ldots, x_n$ is their average:
 >
 > $${\bar{x}}:= \frac{1}{n} \sum_{i=1}^n x_i.$$
 
@@ -443,7 +460,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 19 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
+> **Example 21 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
 >
 > > ❌ $$\begin{aligned}
 > > Y_i
@@ -475,7 +492,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 20 (Splitting a theorem that states two results)**  
+> **Example 22 (Splitting a theorem that states two results)**  
 >
 > > ❌ **Theorem.** Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: $$Y_i = \mu_i + \varepsilon_i,
 > > \qquad
@@ -493,4 +510,8 @@ Back to top
 
 Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000. “Learning from Examples: Instructional Principles from the Worked Examples Research.” *Review of Educational Research* 70 (2): 181–214. <https://doi.org/10.3102/00346543070002181>.
 
-Wikipedia contributors. 2026. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+Wikipedia contributors. 2026a. *Copula (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Copula_(linguistics)>.
+
+Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+
+Wiktionary contributors. 2026. *Copula — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/copula>.

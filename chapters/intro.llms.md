@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -76,8 +76,8 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
 - Words and sentences:
-  - [Word choice](../chapters/word-choice.llms.md)
   - [Avoiding clichés](../chapters/avoid-cliches.llms.md)
+  - [Word choice](../chapters/word-choice.llms.md)
   - [Writing for every reader](../chapters/inclusive-writing.llms.md)
   - [Grammar](../chapters/grammar.llms.md)
   - [Conciseness](../chapters/conciseness.llms.md)

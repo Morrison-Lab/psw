@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -104,7 +104,7 @@ Some sources typically lack the rigor needed for scientific writing:
 
 Wikipedia is free to every reader, and its articles on definitions, theorems and methods are usually reliable enough to orient a newcomer. So cite the Wikipedia article for each definition, theorem or named method whenever one exists: the citation gives readers a second, free presentation without leaving them to search for it.
 
-The Wikipedia citation adds to the traditional reference and never replaces it. Cite it through the bibliography like any other source, with a `@misc` entry in `references.bib` (author `{Wikipedia contributors}`, the article’s URL, the access date) keyed `wikipedia_<article_title>`, and put the citation right after the content it covers, as `[@wikipedia_poisson_distribution]`. Cite the article the same way when the content is the name of a concept you define, at the end of the sentence that defines it, as the [Cite the Wiktionary or Wikipedia entries for a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) rule describes. Keep the primary source’s citation beside the claim it supports. Never list a Wikipedia article in a Further reading section. Wikipedia appears only as a citation beside the content it covers. A Further reading section lists primary sources, textbooks, courses and other resources instead.
+The Wikipedia citation adds to the traditional reference and never replaces it. Cite it through the bibliography like any other source, with a `@misc` entry in `references.bib` (author `{Wikipedia contributors}`, the article’s URL, the access date) keyed `wikipedia_<article_title>`, and put the citation right after the content it covers, as `[@wikipedia_poisson_distribution]`. Cite the article the same way when the content is the name of a concept you define, at the end of the sentence that defines it, as the [Cite the Wiktionary or Wikipedia entry for a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) section describes. Keep the primary source’s citation beside the claim it supports. Never list a Wikipedia article in a Further reading section. Wikipedia appears only as a citation beside the content it covers. A Further reading section lists primary sources, textbooks, courses and other resources instead.
 
 - Cite the article for the specific concept, not a broader article that mentions it.
 - Read the article’s definition before citing it, because notation and conventions vary, and a reader who follows the link should find the same concept you defined. If the article’s convention differs from yours, say how.
@@ -117,7 +117,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
 >
 > A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.
 
@@ -403,7 +403,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 ## 3.2 Link the words, not a trailing citation
 
-When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page, hyperlink the words themselves to that page. The name of a concept that a definition defines is the exception: cite its sources normally, at the end of the defining sentence, as the [Cite the Wiktionary or Wikipedia entries for a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) rule describes (Ezra, 2026-12-16). Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as \[3\] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as `(see the Wikipedia article)` has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in `` Use the [`Smarket` data](#dat-smarket). ``, not `` Use the `Smarket` data (@dat-smarket). ``, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.
+When a source backs the name of a theorem, method, or dataset that a sentence uses, and the source has a stable web page, hyperlink the words themselves to that page. The name of a concept that a definition defines is the exception: cite its sources normally, at the end of the defining sentence, as the [Cite the Wiktionary or Wikipedia entry for a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) section describes (Ezra, 2026-12-16). Do not write the words and then add a numbered citation or a parenthetical link after them. A trailing number such as \[3\] makes the reader leave the sentence to find out what it points to, and it separates the link from the words it supports. A parenthetical such as `(see the Wikipedia article)` has the same fault. A dataset reference follows the same rule (Ezra, 2026-11-04): link the dataset’s name to the dataset’s description, as in `` Use the [`Smarket` data](#dat-smarket). ``, not `` Use the `Smarket` data (@dat-smarket). ``, whose cross-reference renders as a parenthetical “(Dataset 1)” after the name.
 
 Link the longest phrase that names the thing, in the sentence that uses it. Choose a direct hyperlink over a pointer sentence wherever a phrase can carry the link (Ezra, 2026-11-10). A pointer sentence, such as “See the Wikipedia article for more.” or “See `@sec-x` for details.”, makes the reader leave the claim to find the link, and it names the target without saying what the target shows. Link the maximal phrase in the sentence that makes the claim, and drop the pointer. Keep a pointer sentence only where no phrase in the passage can carry the link, such as a pointer to a result as a whole. Keep the numbered `[@key]` citation for a claim that no phrase names, for a source without a stable page, such as a book, and for a locator such as `p. 5`. Where a link replaces the citation, the link is the credit, so the page needs no bibliography entry. A manuscript for a journal does need one, as the [Datasets](../chapters/manuscript-submission.llms.md#cite-datasets) section explains.
 
@@ -490,9 +490,9 @@ Place citations immediately after the claim or claims they support. A citation a
 >
 > **Example 19 (Placing a citation after a definition)**  
 >
-> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
+> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
 >
 > The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the [term](../chapters/defining-terms.llms.md#def-term).
 
@@ -506,9 +506,9 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 >
 > **Example 20 (Citing one source once in a definition)**  
 >
-> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026a](#ref-wikipedia_poisson_distribution)).
+> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026b](#ref-wikipedia_poisson_distribution)).
 >
-> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026a](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
 >
 > Both versions credit the same article. The second one does it once, at the end of the sentence that the article supports.
 
@@ -520,9 +520,9 @@ When a citation only credits the source of a definition or a [result](https://mo
 >
 > **Example 21 (Crediting the source of a definition)**  
 >
-> > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026b](#ref-wikipedia_theorem)).
+> > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026c](#ref-wikipedia_theorem)).
 > >
-> > ✅ A *theorem* is a statement that has been proved ([Wikipedia contributors 2026b](#ref-wikipedia_theorem)).
+> > ✅ A *theorem* is a statement that has been proved ([Wikipedia contributors 2026c](#ref-wikipedia_theorem)).
 >
 > Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.
 
@@ -683,13 +683,33 @@ Name the person, book, paper, or site that makes a claim. Do not write phrases s
 
 Each of these phrases tells the reader that a source exists and withholds it, so the reader can neither check the claim nor read further.
 
-When a claim has no source in your draft, find one. Start with where the claim came from, such as a paper, another author’s slides, or a source that an earlier version of the page cited, because that origin is often the right source to cite. If the origin does not support the claim, search the books and papers that the project already cites, then the literature, and cite what you find with a locator. Do not delete the claim or [hedge](../chapters/avoid-cliches.llms.md#def-hedge) it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.
+When a claim has no source in your draft, find one. Start with where the claim came from, such as a paper, another author’s slides, or a source that an earlier version of the page cited, because that origin is often the right source to cite. If the origin does not support the claim, search the books and papers that the project already cites, then the literature, and cite what you find with a locator.
+
+The search takes work, so it is tempting to use a word that weakens the claim instead:
+
+> **NOTE:**
+>
+> **Definition 1 (Hedge)** A **hedge** is a word or phrase that softens a claim or marks uncertainty about it ([Wiktionary contributors 2026](#ref-wiktionary_hedge); [Wikipedia contributors 2026a](#ref-wikipedia_hedge_linguistics)).
+
+> **NOTE:**
+>
+> **Example 24 (“May” as a hedge)**  
+>
+> In “the drug may reduce pain”, “may” is a [hedge](#def-hedge): it marks uncertainty about whether the drug works. “Suggests” and “possibly” often do the same job.
+
+> **NOTE:**
+>
+> **Example 25 (“May” as permission)**  
+>
+> In “participants may leave the study at any time”, “may” is not a [hedge](#def-hedge): it gives permission.
+
+Do not delete the claim or [hedge](#def-hedge) it to avoid the search: the claim was worth writing, so it is worth the work of sourcing it.
 
 If, after searching, no source states the claim, write it in your own voice (“I expect”, “the example below shows”) instead of attributing it to others.
 
 > **NOTE:**
 >
-> **Example 24 (Naming the author who uses a word)**  
+> **Example 26 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -738,7 +758,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 25 (Dating a claim about a package)**  
+> **Example 27 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -825,8 +845,12 @@ Tchébychef, P. L. 1867. “Des Valeurs Moyennes.” *Journal de Mathématiques 
 
 Vapnik, Vladimir N. 1998. *Statistical Learning Theory*. Wiley. <https://www.wiley.com/en-us/Statistical+Learning+Theory-p-9780471030034>.
 
-Wikipedia contributors. 2026a. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+Wikipedia contributors. 2026a. *Hedge (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hedge_(linguistics)>.
 
-Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+Wikipedia contributors. 2026b. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+
+Wikipedia contributors. 2026c. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+
+Wiktionary contributors. 2026. *Hedge — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/hedge>.
 
 Zwick, Melissa, Melanie L. Springer, Julia K. Guerrero, Daniella DiVentura, and Karen P. York. 2019. “An Activity to Promote Recognition of Unintentional Plagiarism in Scientific Writing in Undergraduate Biology Courses.” *Journal of Microbiology & Biology Education* 20 (2): 70. <https://doi.org/10.1128/jmbe.v20i2.1751>.

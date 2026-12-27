@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -569,7 +569,7 @@ The same letters label the fitted coefficients and the coefficient of an [intera
 
 ## 4.7 Writing the log-odds
 
-Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures)).
+Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another letter. In a group that uses shared macros (see [Using shared macros](#using-shared-macros)), write it `\logodds`. Use it wherever the quantity is the log-odds, including the argument of the logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), so that the same quantity has one symbol in every chapter and figure. Label a figure axis that shows it “Log-odds, $\logodds$” (see the [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures) section).
 
 > **NOTE:**
 >

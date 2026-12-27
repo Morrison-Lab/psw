@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -26,7 +26,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Treat two names as two concepts](../chapters/naming-terms.llms.md#tell-synonyms-from-equivalent-concepts) when each name has its own natural definition, even if the concepts are equivalent. Give each concept its own definition and an example, and state in a theorem that the two agree, instead of listing both names in one title.
 
-- [Cite the Wiktionary or Wikipedia entry for each longest run of words in a defined name](../chapters/naming-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
+- [Cite the Wiktionary or Wikipedia entry for a defined name, when the whole name has one](../chapters/naming-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
 
@@ -434,7 +434,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
 - [Edit out clusters of clichés](../chapters/avoid-cliches.llms.md), both [overused words](../chapters/avoid-cliches.llms.md#overused-vocabulary) and [clichéd sentence shapes](../chapters/avoid-cliches.llms.md#clichéd-sentence-shapes), which make prose seem generic or machine-drafted.
 - [Vary the punctuation, the bullets, and the length of paragraphs](../chapters/avoid-cliches.llms.md#formatting-habits): no em-dash as the default connector, no bold label on every bullet, and no emoji in headings.
-- [Describe what something does instead of promoting it](../chapters/avoid-cliches.llms.md#tone), and [hedge](../chapters/avoid-cliches.llms.md#def-hedge) only when the evidence is mixed, not by habit.
+- [Describe what something does instead of promoting it](../chapters/avoid-cliches.llms.md#tone), and [hedge](../chapters/citations-evidence.llms.md#def-hedge) only when the evidence is mixed, not by habit.
 - [Picture both images when two metaphors describe the same subject](../chapters/avoid-cliches.llms.md#mixed-metaphors). If no single object could match both, write the literal claim.
 - [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
 - [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
@@ -508,7 +508,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
 - [Give a comment a block of its own](../chapters/note-units.llms.md#move-comments-out-of-results), outside the definition, result, or example that it comments on. Choose its new block from what it says: a result with a proof for a new claim, a definition for the meaning of another term, an example for one concrete case, a callout for a common mistake or software advice, and a remark for a comment that adds no claim. A restatement in words or symbols, a synonym, the credit for the source, and the working of an example stay in the div.
-- [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark.
+- [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark or other titled div. Split a div whose title joins two topics with a comma and “and”.
 - [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark, including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives) in the definition div rather than in a separate remark or callout.

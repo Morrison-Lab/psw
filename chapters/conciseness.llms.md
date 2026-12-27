@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -29,7 +29,7 @@ Concise writing conveys ideas efficiently, using only the words necessary to com
   - “is able to” → “can”
   - “the standardization of each feature” → “standardizing each feature” (see the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section)
 
-Remember: concise writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/avoid-cliches.llms.md#def-hedge) with false confidence.
+Remember: concise writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/citations-evidence.llms.md#def-hedge) with false confidence.
 
 # 2 Cut what adds nothing
 
@@ -381,7 +381,7 @@ A single negative is fine. “We did not reject the null hypothesis” denies on
 > >
 > > ✅ The data do not rule out a dose-response relationship, but they do not support one either.
 >
-> Writers usually choose “not inconsistent with” to [hedge](../chapters/avoid-cliches.llms.md#def-hedge) “consistent with”. The first rewrite drops the hedge; the second says what the hedge was for. Choose the one you mean.
+> Writers usually choose “not inconsistent with” to [hedge](../chapters/citations-evidence.llms.md#def-hedge) “consistent with”. The first rewrite drops the hedge; the second says what the hedge was for. Choose the one you mean.
 
 ## 5.2 Put lists in bullet points
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -422,7 +422,7 @@ Write “assume that $G$ is finite”, not “assume $G$ is finite”. The word 
 | Avoid unnecessary jargon | [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon) |
 | Keep “this” and “also” out of consecutive sentences | [Keep “this” and “also” out of consecutive sentences](../chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) |
 | Write sentences that can be read from left to right without ambiguity | [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences) |
-| Use “that” instead of “which” in a [restrictive clause](../chapters/grammar.llms.md#def-restrictive-clause) | [Relative pronouns](../chapters/grammar.llms.md#relative-pronouns) |
+| Use “that” instead of “which” in a [restrictive clause](../chapters/grammar.llms.md#def-restrictive-clause) | The [Relative pronouns](../chapters/grammar.llms.md#relative-pronouns) section |
 | Do not praise your own work | [Tone](../chapters/avoid-cliches.llms.md#tone) |
 
 Table 1: Rules from the course that other chapters of this book cover

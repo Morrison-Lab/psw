@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -20,22 +20,15 @@ These rules cover which names a definition gives, and what it says about them.
 
 When a field uses several words for one concept, such as *learning*, *training*, and *fitting* a model, every word that names the concept is an alternative name, and each is treated exactly as the primary name: put all of them in the div title as a comma-separated list, with the primary name first, as in “Postulate, axiom”, and bold each where it first appears in the definition. Do not use parentheses or a phrase such as “also called” in the title. This covers the names other sources use, such as a textbook’s, which belong in the title and in bold too, as in “Risk, expected loss, population risk, true risk, generalization error, expected prediction error”. Say which one the document uses. Name near-synonyms in the definition block or in a callout beside it, and state how they differ. A reader who encounters the other words in another source can then connect them to the concept already learned (see the [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon) section).
 
-## 1.2 Cite the Wiktionary or Wikipedia entries for a defined name
+## 1.2 Cite the Wiktionary or Wikipedia entry for a defined name
 
-In a `#def-` div, cite the entry for the [term](../chapters/defining-terms.llms.md#def-term) being defined in [Wiktionary](https://en.wiktionary.org/), where an entry exists (Ezra, 2026-11-06). Cite it as an ordinary bibliography citation, `[@key]`, at the end of the sentence that defines the term, as the [Place a citation right after the claim it supports](../chapters/citations-evidence.llms.md#place-citation-after-claim) section asks. Do not hyperlink the bolded name to the entry (Ezra, 2026-12-16). For example, a definition of a [population](../chapters/defining-terms.llms.md#def-population) reads `The **population** of a study is ... [@wiktionary_population].` Give each entry a `@misc` item in `references.bib`, keyed `wiktionary_<entry>` with author `{Wiktionary contributors}`, in the form the [Cite Wikipedia, beside the primary source](../chapters/citations-evidence.llms.md#cite-wikipedia-beside-the-primary-source) section gives for a Wikipedia article. Cite only entries for the defined name itself, not for the words around it, such as “of a study”, and check that each entry exists before citing it. When the defined name is a phrase, cite the entries for its longest parts that have one (Ezra, 2026-12-09):
-
-1.  Start at the first word of the name.
-2.  Find the longest run of words from there that has an entry in Wiktionary or an article in [Wikipedia](https://en.wikipedia.org/).
-3.  Cite that run’s entry, preferring the Wiktionary entry when both sites have one.
-4.  Repeat from the word after the run, until no words of the name are left.
-
-So a phrase that has an entry of its own gets one citation, of that entry. A run is one word when no longer run has an entry. Cite entries for whole words only. Never cite an entry for a prefix or a root by itself, such as *non-* in *nonparametric*. Skip function words such as “of” and “the”. Put all of a name’s entry citations in one bracket, in the order of the words they cover.
+In a `#def-` div, cite the entry for the [term](../chapters/defining-terms.llms.md#def-term) being defined in [Wiktionary](https://en.wiktionary.org/), where an entry exists (Ezra, 2026-11-06). Cite it as an ordinary bibliography citation, `[@key]`, at the end of the sentence that defines the term, as the [Place a citation right after the claim it supports](../chapters/citations-evidence.llms.md#place-citation-after-claim) section asks. Do not hyperlink the bolded name to the entry (Ezra, 2026-12-16). For example, a definition of a [population](../chapters/defining-terms.llms.md#def-population) reads `The **population** of a study is ... [@wiktionary_population].` Give each entry a `@misc` item in `references.bib`, keyed `wiktionary_<entry>` with author `{Wiktionary contributors}`, in the form the [Cite Wikipedia, beside the primary source](../chapters/citations-evidence.llms.md#cite-wikipedia-beside-the-primary-source) section gives for a Wikipedia article. Cite only entries for the defined name itself, not for the words around it, such as “of a study”, and check that each entry exists before citing it. When the defined name is a phrase, look up the whole phrase (Ezra, 2026-12-27). Use the Wiktionary entry when there is one, and otherwise the article in [Wikipedia](https://en.wikipedia.org/). When neither site has an entry for the whole phrase, cite none. Do not cite entries for the words in it, since each one sends the reader to look up a word instead of reading what the phrase means here.
 
 - **A phrase with a Wiktionary entry of its own:** a definition of an equivalence relation reads `An **equivalence relation** on a set is a relation that is reflexive, symmetric, and transitive [@wiktionary_equivalence_relation].` The whole phrase has an entry, so it gets one citation.
-- **A phrase whose longest part with an entry is shorter than the phrase:** a definition of a breadth-first search tree reads `A **breadth-first search tree** of a graph is ... [@wiktionary_breadth-first_search; @wiktionary_tree].` Wiktionary has no entry for the whole phrase, but it has one for “breadth-first search”, so that run gets one citation, and “tree” gets its own.
 - **A phrase with only a Wikipedia article:** a definition of a direct proof reads `A **direct proof** of a statement is ... [@wikipedia_direct_proof].` Wiktionary has no entry for “direct proof” (as of 2026-12-09), and Wikipedia has an article, so the whole phrase cites the article.
+- **A phrase with no entry of its own:** a definition of a training-size gap, a name made up for this example, reads `The **training-size gap** is ...`, with no entry citation. Wiktionary has entries for “training” and “gap”, but neither site has one for the phrase (as of 2026-12-27).
 
-An alternative name in the div title gets its own citation in the sentence where it first appears in bold. The reader can then look up the ordinary meaning of the word beside the technical one.
+An alternative name in the div title that has an entry gets its own citation in the sentence where it first appears in bold. The reader can then look up the ordinary meaning of the word beside the technical one.
 
 ## 1.3 Tell synonyms from hyponyms
 

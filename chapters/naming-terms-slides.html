@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 15:25:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 15:38:10 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -284,24 +284,17 @@
 <section class="slide level2">
 
 <p>When a field uses several words for one concept, such as <em>learning</em>, <em>training</em>, and <em>fitting</em> a model, every word that names the concept is an alternative name, and each is treated exactly as the primary name: put all of them in the div title as a comma-separated list, with the primary name first, as in “Postulate, axiom”, <!-- check-term-links: allow --> and bold each where it first appears in the definition. Do not use parentheses or a phrase such as “also called” in the title. This covers the names other sources use, such as a textbook’s, which belong in the title and in bold too, as in “Risk, expected loss, population risk, true risk, generalization error, expected prediction error”. Say which one the document uses. Name near-synonyms in the definition block or in a callout beside it, and state how they differ. A reader who encounters the other words in another source can then connect them to the concept already learned (see the <a href="../chapters/word-choice.html#minimize-unnecessary-jargon">Minimize unnecessary jargon</a> section).</p>
-<h3 data-number="1.2" id="cite-defined-name-entries"><span class="header-section-number">1.2</span> Cite the Wiktionary or Wikipedia entries for a defined name</h3>
+<h3 data-number="1.2" id="cite-defined-name-entries"><span class="header-section-number">1.2</span> Cite the Wiktionary or Wikipedia entry for a defined name</h3>
 </section>
-<section class="slide level2 scrollable">
+<section class="slide level2">
 
-<p>In a <code>#def-</code> div, cite the entry for the <a href="../chapters/defining-terms.html#def-term">term</a> being defined in <a href="https://en.wiktionary.org/">Wiktionary</a>, where an entry exists (Ezra, 2026-11-06). Cite it as an ordinary bibliography citation, <code>[@key]</code>, at the end of the sentence that defines the term, as the <a href="../chapters/citations-evidence.html#place-citation-after-claim">Place a citation right after the claim it supports</a> section asks. Do not hyperlink the bolded name to the entry (Ezra, 2026-12-16). For example, a definition of a <a href="../chapters/defining-terms.html#def-population">population</a> reads <code>The **population** of a study is ... [@wiktionary_population].</code> Give each entry a <code>@misc</code> item in <code>references.bib</code>, keyed <code>wiktionary_&lt;entry&gt;</code> with author <code>{Wiktionary contributors}</code>, in the form the <a href="../chapters/citations-evidence.html#cite-wikipedia-beside-the-primary-source">Cite Wikipedia, beside the primary source</a> section gives for a Wikipedia article. Cite only entries for the defined name itself, not for the words around it, such as “of a study”, and check that each entry exists before citing it. When the defined name is a phrase, cite the entries for its longest parts that have one (Ezra, 2026-12-09):</p>
-<ol type="1">
-<li>Start at the first word of the name.</li>
-<li>Find the longest run of words from there that has an entry in Wiktionary or an article in <a href="https://en.wikipedia.org/">Wikipedia</a>.</li>
-<li>Cite that run’s entry, preferring the Wiktionary entry when both sites have one.</li>
-<li>Repeat from the word after the run, until no words of the name are left.</li>
-</ol>
-<p>So a phrase that has an entry of its own gets one citation, of that entry. A run is one word when no longer run has an entry. Cite entries for whole words only. Never cite an entry for a prefix or a root by itself, such as <em>non-</em> in <em>nonparametric</em>. Skip function words such as “of” and “the”. Put all of a name’s entry citations in one bracket, in the order of the words they cover.</p>
+<p>In a <code>#def-</code> div, cite the entry for the <a href="../chapters/defining-terms.html#def-term">term</a> being defined in <a href="https://en.wiktionary.org/">Wiktionary</a>, where an entry exists (Ezra, 2026-11-06). Cite it as an ordinary bibliography citation, <code>[@key]</code>, at the end of the sentence that defines the term, as the <a href="../chapters/citations-evidence.html#place-citation-after-claim">Place a citation right after the claim it supports</a> section asks. Do not hyperlink the bolded name to the entry (Ezra, 2026-12-16). For example, a definition of a <a href="../chapters/defining-terms.html#def-population">population</a> reads <code>The **population** of a study is ... [@wiktionary_population].</code> Give each entry a <code>@misc</code> item in <code>references.bib</code>, keyed <code>wiktionary_&lt;entry&gt;</code> with author <code>{Wiktionary contributors}</code>, in the form the <a href="../chapters/citations-evidence.html#cite-wikipedia-beside-the-primary-source">Cite Wikipedia, beside the primary source</a> section gives for a Wikipedia article. Cite only entries for the defined name itself, not for the words around it, such as “of a study”, and check that each entry exists before citing it. When the defined name is a phrase, look up the whole phrase (Ezra, 2026-12-27). Use the Wiktionary entry when there is one, and otherwise the article in <a href="https://en.wikipedia.org/">Wikipedia</a>. When neither site has an entry for the whole phrase, cite none. Do not cite entries for the words in it, since each one sends the reader to look up a word instead of reading what the phrase means here.</p>
 <ul>
 <li><strong>A phrase with a Wiktionary entry of its own:</strong> a definition of an equivalence relation reads <code>An **equivalence relation** on a set is a relation that is reflexive, symmetric, and transitive [@wiktionary_equivalence_relation].</code> The whole phrase has an entry, so it gets one citation.</li>
-<li><strong>A phrase whose longest part with an entry is shorter than the phrase:</strong> a definition of a breadth-first search tree reads <code>A **breadth-first search tree** of a graph is ... [@wiktionary_breadth-first_search; @wiktionary_tree].</code> Wiktionary has no entry for the whole phrase, but it has one for “breadth-first search”, so that run gets one citation, and “tree” gets its own.</li>
 <li><strong>A phrase with only a Wikipedia article:</strong> a definition of a direct proof reads <code>A **direct proof** of a statement is ... [@wikipedia_direct_proof].</code> Wiktionary has no entry for “direct proof” (as of 2026-12-09), and Wikipedia has an article, so the whole phrase cites the article.</li>
+<li><strong>A phrase with no entry of its own:</strong> a definition of a training-size gap, a name made up for this example, reads <code>The **training-size gap** is ...</code>, with no entry citation. Wiktionary has entries for “training” and “gap”, but neither site has one for the phrase (as of 2026-12-27).</li>
 </ul>
-<p>An alternative name in the div title gets its own citation in the sentence where it first appears in bold. The reader can then look up the ordinary meaning of the word beside the technical one.</p>
+<p>An alternative name in the div title that has an entry gets its own citation in the sentence where it first appears in bold. The reader can then look up the ordinary meaning of the word beside the technical one.</p>
 <h3 data-number="1.3" id="tell-synonyms-from-hyponyms"><span class="header-section-number">1.3</span> Tell synonyms from hyponyms</h3>
 </section>
 <section class="slide level2">

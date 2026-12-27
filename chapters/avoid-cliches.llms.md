@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:25:11 (PST)
+Last modified: 2026-12-27 15:38:10 (PST)
 
 > **NOTE:**
 >
@@ -26,7 +26,10 @@ Human drafts use the same patterns, so this chapter is for any writer, including
 
 # 1 Terms used in this chapter
 
-The rest of this chapter uses these [term](../chapters/defining-terms.llms.md#def-term)s.
+The rest of this chapter uses the [term](../chapters/defining-terms.llms.md#def-term)s defined in this section. Earlier chapters define two more terms that this chapter uses:
+
+- [copula](../chapters/defining-terms.llms.md#def-copula)
+- [hedge](../chapters/citations-evidence.llms.md#def-hedge)
 
 > **NOTE:**
 >
@@ -38,19 +41,11 @@ The rest of this chapter uses these [term](../chapters/defining-terms.llms.md#de
 
 > **NOTE:**
 >
-> **Definition 5 (Hedge)** A **hedge** is a word or phrase that softens a claim or marks uncertainty about it, such as “may”, “suggests”, or “possibly”.
+> **Definition 5 (Participial clause)** A **participial clause** is a clause built on a verb form ending in “-ing” or “-ed” that has no subject of its own, such as “ensuring that the data are clean” at the end of a sentence.
 
 > **NOTE:**
 >
-> **Definition 6 (Copula)** A **copula** is a verb, usually a form of “to be”, that links a subject to a description of it, as “is” does in “the estimate is biased”.
-
-> **NOTE:**
->
-> **Definition 7 (Participial clause)** A **participial clause** is a clause built on a verb form ending in “-ing” or “-ed” that has no subject of its own, such as “ensuring that the data are clean” at the end of a sentence.
-
-> **NOTE:**
->
-> **Definition 8 (Aphorism)** An **aphorism** is a short, quotable sentence that states a general truth or verdict.
+> **Definition 6 (Aphorism)** An **aphorism** is a short, quotable sentence that states a general truth or verdict.
 
 # 2 Patterns to remove
 
@@ -141,7 +136,7 @@ Other reflexes to watch for:
 
 - **Mechanical lists of three.** Three parallel items appear whether or not three is the right count. Use the number of items the point actually needs.
 - **Signpost filler.** Phrases like “it is worth noting that” and “importantly” announce a point instead of making it. Cut them and state the point directly.
-- **Hedging stacks.** “May potentially suggest” and “could possibly indicate” pile up qualifiers. Keep one honest [hedge](#def-hedge); drop the rest.
+- **Hedging stacks.** “May potentially suggest” and “could possibly indicate” pile up qualifiers. Keep one honest [hedge](../chapters/citations-evidence.llms.md#def-hedge), and drop the rest.
 - **Hedges with no reason.** A softener on a recommendation you hold, such as “you might want to consider”, weakens a claim that you have no reason to doubt (Ezra, 2026-11-10). A conditional on the reader’s wishes, such as “if you still want it”, softens a statement in the same way, so this rule counts it as a hedge too: it makes the reader decide something that nothing called into doubt. Before you hedge, name the uncertainty or risk that the hedge reports. If you can name one, keep the hedge and say what it is; if you cannot, delete it. For example, deleting the conditional from “The draft is ready, if you still want it” leaves “The draft is ready”.
 - **Understatement.** A [quantifier](../chapters/grammar.llms.md#quantifiers-used-as-pronouns) such as “some”, “a few”, or “occasionally” is a claim about an amount, so it must match the facts. Writers reach for the smaller word out of modesty, most often about their own role, but understating a role misleads as much as overstating it. For example, a syllabus whose instructor drafted most of the course with AI tools should not say “I have used AI tools to help prepare some of the course materials”; it should say “I used AI tools extensively to write and check the course materials.”
 - **Hollow summaries.** A closing paragraph that opens with “in conclusion” and only restates what you just said adds nothing. End on a real point.
@@ -220,7 +215,7 @@ Watch for these shapes:
 - **The reframe.** “X isn’t about Y; it’s about Z”, “The question isn’t X, it’s Y”, and “not because X, but because Y”. Say what X is about.
 - **Fragment emphasis.** “Simple. Fast. Reliable.” Write a sentence with a subject and a verb.
 - **The editorializing tail.** A trailing [participial clause](#def-participial-clause) that comments on the sentence: “, highlighting the importance of …”, “, ensuring that …”, “, making it ideal for …”. End the sentence at its claim.
-- **The inflated [copula](#def-copula).** “Serves as”, “stands as” and “acts as” where “is” says the same.
+- **The inflated [copula](../chapters/defining-terms.llms.md#def-copula).** “Serves as”, “stands as”, and “acts as” where “is” says the same.
 - **The range frame.** “From X to Y” listing two extremes instead of naming the scope.
 - **The audience frame.** “Whether you’re a student or a researcher, …”. Drop it.
 - **The restatement.** “In other words, …” repeating the previous sentence. Keep the clearer of the two.
@@ -250,7 +245,7 @@ Some clichés are typographic rather than verbal.
 The last group of clichés is about [register](#def-register).
 
 - **Promotional language.** Words like “powerful”, “game-changing”, and “cutting-edge” sell rather than inform. Describe what the thing does and let the reader judge.
-- **Reflexive both-sides framing.** Tacking “however, it is important to consider the other side” onto every claim signals caution without adding content. Use a [hedge](#def-hedge) when the evidence is genuinely mixed, not by habit.
+- **Reflexive both-sides framing.** Tacking “however, it is important to consider the other side” onto every claim signals caution without adding content. Use a [hedge](../chapters/citations-evidence.llms.md#def-hedge) when the evidence is genuinely mixed, not by habit.
 - **Vague universals.** “Studies show” and “experts agree”, with no specific source or number, are clichés precisely because they dodge the evidence. Name the study and give the number, as the [Citations and evidence](../chapters/citations-evidence.llms.md) chapter recommends.
 
 # 3 How to use this list
