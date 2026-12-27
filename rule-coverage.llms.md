@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 21:07:03 (PST)
+Last modified: 2026-12-26 21:21:39 (PST)
 
 > **NOTE:**
 >
@@ -51,10 +51,10 @@ Each rule is in one of three groups:
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 2 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 7 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
-| [Word choice](chapters/word-choice.llms.md) | 10 | 6 | 3 |
+| [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **137** | **188** | **107** |
+| **All chapters** | **137** | **189** | **107** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -247,6 +247,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Word choice](chapters/word-choice.llms.md) | [Write about people in a formal register](chapters/word-choice.llms.md#write-about-people-in-a-formal-register) | A listed phrase, such as “whatever your background” |
 | [Word choice](chapters/word-choice.llms.md) | [Call the exponentiated coefficient an odds multiplier](chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier) | “odds ratio” beside an exponentiated coefficient |
 | [Word choice](chapters/word-choice.llms.md) | [Name the model and the fitting method separately](chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately) | “OLS model” and similar phrases |
+| [Word choice](chapters/word-choice.llms.md) | [Name a group instead of saying what it is not](chapters/word-choice.llms.md#name-a-group) | “that are not” or “that is not” at the end of a title or clause |
 | [Word choice](chapters/word-choice.llms.md) | [Name the referent when a closer noun could take the pronoun](chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) | “it” or “this” after two nouns, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Check the words around a computed number](chapters/writing-tools.llms.md#words-around-numbers) | “fell”, “most”, and similar words beside a computed number |

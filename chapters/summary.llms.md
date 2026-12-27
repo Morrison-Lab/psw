@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-26 21:07:03 (PST)
+Last modified: 2026-12-26 21:21:39 (PST)
 
 > **NOTE:**
 >
@@ -422,6 +422,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
 - [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
 - [Name each quantity for the kind of quantity it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
+- [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
 - [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
 - [Give a date or a version](../chapters/word-choice.llms.md#give-a-date-or-a-version-instead-of-a-time-relative-word) for a state that will change, instead of a word whose meaning depends on when it is read, such as “now” or “new”.
