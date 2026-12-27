@@ -10,8 +10,8 @@ Try these wordings in order:
    Do not stop at "that are not".
 
 Check that the name covers exactly the group you mean.
-A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that is not increasing need not be decreasing,
-so "decreasing functions" cannot replace "functions that are not increasing".
+A [function](@mcs:def-function) that is not increasing need not be decreasing,
+so "decreasing functions" cannot replace "functions that are not increasing". <!-- check-term-links: allow: the sentence before links the term, and these are quoted phrases -->
 
 ::: {#exm-name-a-group}
 <!-- no-figure: two wordings of a title; nothing to plot -->
