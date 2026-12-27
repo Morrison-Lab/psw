@@ -1024,7 +1024,8 @@ Follow its link for the reasons and the exceptions.
   A restatement in words or symbols, a synonym, the credit for the source,
   and the working of an example stay in the div.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
-  one idea per display, one definition per div, and one point per remark.
+  one idea per display, one definition per div, and one point per remark or other titled div.
+  Split a div whose title joins two topics with a comma and "and".
 - [Keep reasoning out of a theorem's statement](note-units.qmd#build-every-unit-from-smaller-atomic-units),
   and keep every theorem out of a remark,
   including a claim that a remark argues for in words, with no equation.
