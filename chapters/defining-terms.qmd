@@ -922,7 +922,7 @@ once the reader knows what the definition covers.
 
 ## Mathematical statements require examples
 
-Some mathematical statements are starting points that nobody proves:
+Mathematics accepts some [statement](@mcs:def-proposition)s without proof:
 
 ::: {#def-postulate}
 
