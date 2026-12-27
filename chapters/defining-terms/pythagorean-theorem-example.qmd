@@ -24,24 +24,3 @@ $$
 $$
 
 :::
-
-::: {#def-postulate}
-
-## Postulate (axiom)
-
-A **postulate** (or **axiom**) is a statement accepted as true without proof,
-serving as a starting point for further reasoning.
-
-:::
-
-::: {#exm-parallel-postulate}
-
-## Euclid's parallel postulate
-
-Through a point not on a line,
-exactly one line can be drawn parallel to the given line.
-
-If we have line $L$ and point $P$ not on $L$,
-only one line through $P$ will never intersect $L$.
-
-:::

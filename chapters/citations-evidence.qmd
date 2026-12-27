@@ -978,8 +978,18 @@ Do not write phrases such as these:
 Each of these phrases tells the reader that a source exists and withholds it,
 so the reader can neither check the claim nor read further.
 
-A writer who has no source may also be tempted to soften the claim.
-A word or phrase that softens a claim has a name:
+{{< slidebreak >}}
+
+When a claim has no source in your draft, find one.
+Start with where the claim came from, such as a paper, another author's slides,
+or a source that an earlier version of the page cited,
+because that origin is often the right source to cite.
+If the origin does not support the claim,
+search the books and papers that the project already cites, then the literature,
+and cite what you find with a locator.
+
+The search takes work,
+so it is tempting to use a word that weakens the claim instead:
 
 ::: {#def-hedge}
 
@@ -1016,13 +1026,6 @@ it gives permission.
 
 :::
 
-When a claim has no source in your draft, find one.
-Start with where the claim came from, such as a paper, another author's slides,
-or a source that an earlier version of the page cited,
-because that origin is often the right source to cite.
-If the origin does not support the claim,
-search the books and papers that the project already cites, then the literature,
-and cite what you find with a locator.
 Do not delete the claim or [hedge](#def-hedge) it to avoid the search:
 the claim was worth writing, so it is worth the work of sourcing it.
 
