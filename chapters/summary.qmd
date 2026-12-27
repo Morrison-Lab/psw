@@ -643,7 +643,10 @@ Follow its link for the reasons and the exceptions.
   and each new passage with the old text on the same subject.
 - [Put each link to a video or other media right after the text that it supports](paper-organization.qmd#links-to-videos-and-other-media),
   not in a list at the end of the document.
-  When that text is a question with its answer, put the link after the answer.
+  When the media support several sections,
+  put the link after the first of them.
+  When the text is a question with its answer,
+  put the link after the answer.
   Only a link that covers the topic of the whole document goes in Further reading.
   Move a link that fits neither place to an outtakes file.
   Link public sites, even a course site that posts the solutions to its own exercises.
