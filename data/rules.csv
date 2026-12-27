@@ -389,6 +389,7 @@ describe-each-dataset-once,Describe each dataset once,teaching.qmd,describe-each
 refute-common-misconceptions,Refute common misconceptions,teaching.qmd,refute-common-misconceptions,2026-11-11,psw#582,,,,no
 write-grading-rubrics-as-checklists,Write grading rubrics as checklists,teaching.qmd,write-grading-rubrics-as-checklists,2026-10-27,psw#380,,,check-rubric-checklists,
 turn-a-rubric-into-a-peer-review-checklist,Turn a rubric into a peer-review checklist,teaching.qmd,turn-a-rubric-into-a-peer-review-checklist,2026-12-23,psw#915,,,,Points in a peer-review checklist
+put-each-topic-where-its-readers-first-need-it,Put each topic where its readers first need it,teaching.qmd,put-each-topic-where-its-readers-first-need-it,2026-12-27,psw#PRNUM,,shared/writing/course-sequence.md,,A definition repeated on a later page instead of linked
 credit-other-courses-without-summarizing-them,Credit other courses without summarizing them,teaching.qmd,credit-other-courses-without-summarizing-them,2026-10-05,psw#70,,,,no
 state-a-theorem-in-one-short-sentence,State a theorem in one short sentence,theorems.qmd,state-a-theorem-in-one-short-sentence,2026-10-29,psw#434,,,check-proof-statements,
 make-the-statement-stand-alone,Make a theorem's statement stand alone,theorems.qmd,make-the-statement-stand-alone,2026-12-25,psw#992,,,,A symbol in a theorem that the theorem does not introduce

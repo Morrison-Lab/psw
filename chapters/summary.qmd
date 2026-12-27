@@ -1145,6 +1145,9 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
+- [Put each topic where its readers first need it](teaching.qmd#put-each-topic-where-its-readers-first-need-it):
+  define it once on the earliest page that needs it, link to it from later pages,
+  and choose the page by the topic, not by the course that uses it.
 - [Write your own version of another course's material](teaching.qmd#credit-other-courses-without-summarizing-them),
   and [credit the course](citations-evidence.qmd#adapting-another-courses-material)
   in a collapsed "Source" callout, not in running prose.
