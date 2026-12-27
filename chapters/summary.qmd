@@ -1191,9 +1191,10 @@ Follow its link for the reasons and the exceptions.
   Do not set Quarto's `smaller: true` for a deck,
   and do not give one slide the `.smaller` class,
   even to make a dense slide fit.
-  Text that the theme itself sets smaller, such as a figure caption, can stay as it is.
-  After you change a deck's text size,
-  look at every slide of the rendered deck again.
+  Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is.
+  Before and after you change a deck's text size,
+  look at every slide of the rendered deck,
+  in a light palette and a dark one.
 - [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
   and one short label.
 - [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),
