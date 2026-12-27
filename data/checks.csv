@@ -114,7 +114,7 @@ check-swallowed-citations,diff,fails,yes
 check-table-captions,diff,fails,yes
 check-tautological-equations,diff,fails,yes
 check-term-links,diff,fails,yes
-check-title-references,diff,warns,yes
+check-title-references,diff,fails,yes
 check-tree-lists,diff,fails,yes
 check-typed-output,diff,warns,yes
 check-typos,diff,fails,yes
