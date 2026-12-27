@@ -8,6 +8,7 @@ match-each-question-to-an-objective,Match each question to an objective,assessme
 ask-for-one-task-per-question,Ask for one task per question,assessment.qmd,ask-for-one-task-per-question,2026-12-23,psw#900,,,check-single-ask-parts,
 match-the-space-to-the-answer,Match the space to the answer,assessment.qmd,match-the-space-to-the-answer,2026-12-23,psw#900,,shared/writing/exam-answer-space.md,check-answer-space,
 work-the-exam-as-a-student,Work the exam as a student,assessment.qmd,work-the-exam-as-a-student,2026-12-23,psw#900,,,,no
+state-which-calculator-the-exam-allows,State which calculator the exam allows,assessment.qmd,state-which-calculator-the-exam-allows,2026-12-27,psw#1060,,shared/writing/exam-calculator.md,,An exam whose cover does not mention a calculator
 give-each-wrong-option-a-specific-error,Give each wrong option a specific error,assessment.qmd,give-each-wrong-option-a-specific-error,2026-12-23,psw#900,,,,A wrong option whose explanation names no mistake
 remove-clues-to-the-answer,Remove clues to the answer,assessment.qmd,remove-clues-to-the-answer,2026-12-23,psw#900,,,,"""all of the above"", ""always"", or ""never"" in an option, or a correct option that is much longer than the others"
 learn-from-the-wrong-answers,Learn from the wrong answers,assessment.qmd,learn-from-the-wrong-answers,2026-12-23,psw#900,,,,no

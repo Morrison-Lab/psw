@@ -42,6 +42,10 @@ The [Writing exercises](exercises.qmd) chapter covers the exercises that student
 
 {{< include assessment/one-ask.qmd >}}
 
+## State which calculator the exam allows
+
+{{< include assessment/calculator.qmd >}}
+
 # Give each wrong option a specific error
 
 {{< include assessment/distractors.qmd >}}
