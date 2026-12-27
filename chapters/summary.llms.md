@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 07:25:20 (PST)
+Last modified: 2026-12-27 11:37:07 (PST)
 
 > **NOTE:**
 >
@@ -567,7 +567,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
 - [Aim for about five sibling headings](../chapters/teaching-layout.llms.md#keep-sibling-headings-to-about-five) under one parent heading, and split or group the headings when there are more than seven.
 - [Fold a section of one short paragraph](../chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) into the section that it qualifies or follows.
-- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split, shrink, or trim a slide only where that improves it, and otherwise leave it long, with a reason.
+- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split a slide, shrink a figure, or trim prose only where that improves the slide, and otherwise leave it long, with a reason.
+- [Keep a deck’s text at the default size of its theme, or larger](../chapters/teaching-layout.llms.md#keep-slide-text-at-its-default-size). Do not set Quarto’s `smaller: true` for a deck, do not give one slide the `.smaller` class, and do not lower the base font size in a custom theme, even to make a dense slide fit. Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is. Before and after you change a deck’s text size, look at every slide of the rendered deck, in a light palette and a dark one, and count the slides that scroll.
 - [Give each row of a note sheet one formula](../chapters/teaching-layout.llms.md#give-each-concept-in-a-note-sheet-its-own-row) and one short label.
 - [Put the most complex section of a note sheet first](../chapters/teaching-layout.llms.md#order-a-note-sheet-from-complex-sections-to-atomic-rows), and put the most atomic row of each table first.
 

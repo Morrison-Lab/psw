@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 07:25:20 (PST)
+Last modified: 2026-12-27 11:37:07 (PST)
 
 > **NOTE:**
 >
@@ -48,13 +48,13 @@ Each rule is in one of three groups:
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 2 | 0 |
-| [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 2 | 1 |
+| [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 7 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **137** | **189** | **107** |
+| **All chapters** | **137** | **190** | **107** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -234,6 +234,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Pair exploratory data analysis with plots](chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots) | A data analysis page with no plot |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Open each page with a list of its prerequisites](chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites) | A page with no list of prerequisites at its top |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Fold a one-paragraph section into its neighbor](chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) | A section of one short paragraph |
+| [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Keep a deck’s text at its default size or larger](chapters/teaching-layout.llms.md#keep-slide-text-at-its-default-size) | A deck that sets `smaller: true` or a slide with the `.smaller` class |
 | [Writing for teaching](chapters/teaching.llms.md) | [Build the lecture from exercises and solutions](chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions) | A lecture page with no exercise |
 | [Writing for teaching](chapters/teaching.llms.md) | [Order each page from its problem to its answer](chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) | A page or section that opens with no exercise |
 | [Writing for teaching](chapters/teaching.llms.md) | [Match datasets and assignments to the reference texts](chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) | A dataset that is not on the list of the reference texts’ datasets |
