@@ -1,0 +1,11 @@
+<!-- check-sources-record: allow: an include partial of chapters/assessment.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
+
+Give each question room for a complete answer.
+
+- Start each question on its own page by default (Ezra, 2026-12-01).
+- Use less room only for a short answer.
+  Leave at least 2 inches, and at least 1.5 times the length of the answer in the key,
+  because handwriting takes more room than type.
+- Check the room in the rendered student PDF, not in the source.
+  LaTeX drops the space from an ordinary `\vspace` at a page break,
+  so a length in the source does not show what was printed.
