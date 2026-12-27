@@ -1,0 +1,38 @@
+# Keep the shared math macros and the pinned GitHub Actions up to date.
+#
+# Each week Dependabot opens a pull request when a newer version exists.
+# It merges nothing by itself.
+version: 2
+updates:
+  # The `latex-macros` submodule (Morrison-Lab/macros).
+  # Dependabot moves the pinned commit along the macros repository's `main` branch.
+  # A pull request that needs a macro sooner still moves the pin itself.
+  - package-ecosystem: "gitsubmodule"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(submodule)"
+    # Skip commits less than a week old, so a macro change that breaks
+    # a page can be found and fixed before it reaches psw.
+    cooldown:
+      default-days: 7
+
+  # The actions that `.github/workflows/` uses.
+  # Morrison-Lab/gha workflows follow a major tag (`@v3`),
+  # so Dependabot proposes a change to them only when a new major tag exists.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # One pull request for all actions: r-lib's `setup-r` and `setup-pandoc`
+    # share a commit, and separate pull requests would split them.
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "chore(actions)"
+    # Wait a week here too, in case a new release is broken or compromised.
+    cooldown:
+      default-days: 7
