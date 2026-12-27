@@ -641,7 +641,13 @@ Follow its link for the reasons and the exceptions.
   general statements with the numbers that they cover,
   confident statements with the stated limitations,
   and each new passage with the old text on the same subject.
-- [Put each link to a video next to the text that it supports](paper-organization.qmd#links-to-videos-and-other-media).
+- [Put each link to a video or other media right after the text that it supports](paper-organization.qmd#links-to-videos-and-other-media),
+  not in a list at the end of the document.
+  When that text is a question with its answer, put the link after the answer.
+  Only a link that covers the topic of the whole document goes in Further reading.
+  Move a link that fits neither place to an outtakes file.
+  Link public sites, even a course site that posts the solutions to its own exercises.
+  Do not link private repositories.
 - When you summarize data with a mean,
   [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
   and write "mean (SD)", not "mean ± SD".

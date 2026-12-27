@@ -691,6 +691,8 @@ put the note after the answer, not between them.
 A reader who has just finished a section is ready to use material about it.
 The same reader at the end of the document must guess which link goes with which section,
 and may never reach the list.
+A Further reading section can still end the document,
+because its items cover the topic of the whole document.
 
 For each link:
 
@@ -699,7 +701,26 @@ For each link:
 - Link the exact start time when the material covers more than the topic.
 - Cite the source.
 
+If a document already ends with a list of such links,
+find a place for each link:
+
+- If the link supports one or more sections, move it to the first of them, and write its note there.
+- If the link covers the topic of the whole document, move it to Further reading,
+  and [order that list by difficulty](citations-evidence.qmd#order-reference-lists-by-difficulty).
+- If the link fits neither place, do not delete it.
+  Move it to an outtakes file,
+  which stays with the source files but is not part of the document.
+
+Then remove the old list and its heading.
+
 Link public sites freely.
 Anyone can open them,
 so a link costs the reader nothing.
+Link a public course site even when it posts the solutions to its own exercises
+(Ezra, 2026-10-02).
+Students can already find those solutions,
+on their own or through an AI assistant,
+so leaving out the link does not hide the solutions.
+To keep a graded question secure,
+[ask it in a setting that you control](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts).
 Do not link private repositories, such as ones that hold graded homework or exams.
