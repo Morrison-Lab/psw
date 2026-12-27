@@ -6,14 +6,15 @@ so they know what to bring.
 
 An exam may expect students to bring a scientific calculator (Ezra, 2026-12-24).
 A scientific calculator has keys for [square root](@mds:def-square-root)s, [power](@mds:def-power)s, the [exponential function](@mds:def-exponential-function), [logarithm](@mds:def-logarithm)s, and trigonometric [function](@mcs:def-function)s.
-The course's own instructions come first.
-If they allow only a simpler calculator or none at all,
+The course's own instructions decide whether the exam may allow one.
+If those instructions allow only a simpler calculator or none at all,
 write questions that students can answer without a scientific calculator.
 
 When the exam allows a scientific calculator:
 
 - **Let a question need any key that a scientific calculator has.**
-  Do not choose an easier number, or print the value of a square root or a logarithm,
+  Do not choose an easier number,
+  or print the value of a square root, an exponential, a logarithm, or a trigonometric function,
   only to spare students the calculator.
 - **Cut a printed value that gives away a scored step.**
   A student can copy the value without knowing how to reach it.
@@ -26,7 +27,7 @@ When the exam allows a scientific calculator:
   the `log` key gives the logarithm to base 10
   and the `ln` key gives the [natural logarithm](@mds:def-natural-log) [@wikipedia_common_logarithm].
   The lab's notes write the natural logarithm as $\logt$,
-  which a student can mistake for the `log` key.
+  so a student who reads that notation may press the `log` key.
 
 When you [work the exam as a student](#work-the-exam-as-a-student),
 use only a calculator that the cover allows.
@@ -56,6 +57,6 @@ The ✅ version leaves both to the student,
 who has to find the [odds](@pds:def-odds), $89/19$,
 and take the natural logarithm of the odds.
 A student who presses the `log` key gets 0.671 instead of 1.544,
-so the last sentence of the question matters.
+so the last sentence of the ✅ version matters.
 
 :::
