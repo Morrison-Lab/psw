@@ -46,6 +46,20 @@ and an expression is written with the named pieces it is built from.
   split it into two remarks, each titled by its own idea,
   and link from one to the other when one builds on the other
   (Ezra, 2026-11-12).
+- So does every other titled div.
+  A title that joins two topics with a comma and "and" is the sign of two points,
+  so give each point its own div, title, and identifier
+  (see @exm-two-topic-title).
+  Keep one div in three cases:
+
+  - The pair is the point, as in a contrast ("Even and odd integers").
+  - The "and" is part of a term ("If and only if").
+  - The "and" is inside a result's statement or an exercise's inputs
+    ("The greatest common divisor of 252 and 198").
+
+  A definition div is never one of these cases,
+  because it [holds one term](#give-each-defined-term-its-own-div).
+  The [Give each heading one topic](paper-organization.qmd#and-in-headings) section has the matching rule for section headings.
 - A proof states the lemmas it needs and links to them,
   instead of deriving them in the middle of the argument.
 - Extract a lemma wherever feasible.
@@ -90,6 +104,27 @@ and each piece fits on a slide.
 
 The ✅ version lets a page about the expected squared prediction error link to the second remark alone,
 without sending the reader through the comparison with residuals.
+
+:::
+
+::: {#exm-two-topic-title}
+
+# Splitting a remark whose title joins two topics
+
+<!-- no-figure: the example compares the titles of divs, so there is no data to plot -->
+
+[The notes on math for computer science](https://morrison-lab.github.io/mcs/) had two topics in one remark about the symbol $\equiv$.
+
+> ❌ One remark is titled "Two meanings of $\equiv$, and the mod operator".
+> Its first half tells [congruence](@mcs:def-congruence) from logical equivalence,
+> which share the symbol.
+> Its second half tells congruence from the mod operator of a programming language.
+>
+> ✅ Two remarks are titled "Two meanings of $\equiv$" and "Congruence is not the mod operator".
+
+The second ✅ title states its point,
+which the ❌ title only named as a topic.
+A page about programming can link to the second remark alone.
 
 :::
 
