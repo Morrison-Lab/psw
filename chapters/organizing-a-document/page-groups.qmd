@@ -26,8 +26,10 @@ and one whose name began with "Other".
 The example leaves out the groups whose chapters stayed the same.
 
 > ❌ "Terms, notation, and evidence", with 11 chapters; <!-- check-term-links: allow: names of menu groups, not uses of the term -->
-> "Papers and presentations", with four chapters about papers and talks, and one about choosing writing tools;
-> "Other kinds of writing", with seven chapters about teaching, one about software, and one about writing to clarify your thinking.
+> "Papers and presentations", with four chapters about papers and talks,
+> and one about choosing writing tools;
+> "Other kinds of writing", with seven chapters about teaching, one about software,
+> and one about writing to clarify your thinking.
 >
 > ✅ "Terms", "Mathematics", "Claims and evidence", "Papers and presentations", "The writing process", and "Teaching materials", <!-- check-term-links: allow: names of menu groups, not uses of the term -->
 > with a direct link to the chapter about software.

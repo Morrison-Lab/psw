@@ -40,7 +40,7 @@ The [Paper organization](paper-organization.qmd) chapter gives the rules for the
 
 {{< include organizing-a-document/and-in-headings.qmd >}}
 
-# Pages and menu groups <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
+# Pages and menu groups <!-- check-and-in-titles: allow: a menu group is a group of pages, so the two are one topic --> <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
 
 A reader looks for a topic by its page's title and by the page's place in a menu.
 

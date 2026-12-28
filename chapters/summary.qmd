@@ -703,7 +703,7 @@ Follow its link for the reasons and the exceptions.
   Keep an "and" that joins one unit, such as "Words and sentences".
 - [Give each page one topic](organizing-a-document.qmd#one-topic-per-page): <!-- check-title-references: allow -->
   split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
-- [Put each topic on the page where a reader who needs it would look first](organizing-a-document.qmd#group-by-topic).
+- [Put each topic on the page where a reader who needs it would look first](organizing-a-document.qmd#group-by-topic). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   To check, list every section under its page,
   and name the page where a reader would look for each one.
   Move content that applies to more than its page's title names to a page whose title names its full scope.
@@ -715,7 +715,7 @@ Follow its link for the reasons and the exceptions.
   Reading order comes first:
   content that several pages use stays on the earliest page that needs it.
   After a move, check that the old links still lead to the content and that the move added no forward reference.
-- [Name each group of pages in a menu for the one topic that its pages share](organizing-a-document.qmd#page-groups):
+- [Name each group of pages in a menu for the one topic that its pages share](organizing-a-document.qmd#page-groups): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   move a page that the name does not cover to the group that covers it,
   or, when no group covers it, to a new group with the other pages on its topic, or to a direct link when it has none,
   split a group whose name joins topics from different subjects,
