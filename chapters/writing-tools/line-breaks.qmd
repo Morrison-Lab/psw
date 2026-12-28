@@ -50,7 +50,8 @@ Three habits keep the breaks in place:
 - **Do not refill a paragraph.**
   A command that rewraps text at a fixed width,
   such as an editor's "reflow paragraph",
-  joins your breaks and moves every line.
+  joins your breaks.
+  It also changes every line of the paragraph.
   Turn off automatic wrapping for source files,
   or let the editor wrap lines on screen only.
 - **Do not break after an abbreviation.**
