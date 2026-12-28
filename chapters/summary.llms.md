@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:41:41 (PST)
+Last modified: 2026-12-28 09:55:48 (PST)
 
 > **NOTE:**
 >
@@ -422,6 +422,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Keep hyperlinks out of div titles](../chapters/organizing-a-document.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/organizing-a-document.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Words and sentences”.
 - [Give each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
+- [Put each topic on the page where a reader who needs it would look first](../chapters/organizing-a-document.llms.md#group-by-topic). To check, list every section under its page, and name the page where a reader would look for each one. Move content that applies to more than its page’s title names to a page whose title names its full scope. When two pages with different topics each hold a part of one topic, put both parts on the page whose title names it, or on a new page when neither title does, and link to that page from each page that lost a part. When a section’s topic is outside the subject that its page’s title names, move the section to the page on its topic, or give it a page of its own. Reading order comes first: content that several pages use stays on the earliest page that needs it. After a move, check that the old links still lead to the content and that the move added no forward reference.
+- [Name each group of pages in a menu for the one topic that its pages share](../chapters/organizing-a-document.llms.md#page-groups): move a page that the name does not cover to the group that covers it, or, when no group covers it, to a new group with the other pages on its topic, or to a direct link when it has none, split a group whose name joins topics from different subjects, and replace a name such as “Other”.
 - [Keep heading levels in order](../chapters/organizing-a-document.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](../chapters/organizing-a-document.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [Keep a road map in step with the document](../chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
