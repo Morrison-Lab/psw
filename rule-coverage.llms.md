@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:53:32 (PST)
+Last modified: 2026-12-27 17:21:09 (PST)
 
 > **NOTE:**
 >
@@ -49,12 +49,12 @@ Each rule is in one of three groups:
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 2 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 3 | 1 |
-| [Writing for teaching](chapters/teaching.llms.md) | 2 | 7 | 10 |
+| [Writing for teaching](chapters/teaching.llms.md) | 3 | 7 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **137** | **191** | **108** |
+| **All chapters** | **138** | **191** | **108** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 

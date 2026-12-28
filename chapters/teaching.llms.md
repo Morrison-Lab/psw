@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:53:32 (PST)
+Last modified: 2026-12-27 17:21:09 (PST)
 
 > **NOTE:**
 >
@@ -288,9 +288,26 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 # 4 Prepare the course materials
 
-Choose the datasets and assignments, keep lists in data files, write the rubrics, and credit other courses.
+Place each topic, choose the datasets, set the assignments, keep lists in data files, write the rubrics, and credit other courses.
 
-## 4.1 Match datasets and assignments to the reference texts
+## 4.1 Put each topic where its readers first need it
+
+Course notes that build on each other form a prerequisite sequence. Place each topic by its position in that sequence.
+
+- **Put each topic on the earliest page whose readers need it.** Define a concept once, there, and link to that definition from the later pages. Material that two later pages both need belongs on the first page of the sequence that both of them build on, not copied into each of them.
+- **Never rely on a later page for something a page needs.** A link to a later page, or to a page on a parallel branch of the sequence, is fine as further reading on an advanced topic. It never defines or explains what the page itself needs.
+- **Link back after moving content up the sequence.** When material moves from a later page to one that comes before it, the later page then links to the new location.
+- **Place a topic by two questions.** Does the material hang together as one subject? Which readers need it first? The course that uses the material follows from those two answers, and is no reason for either (Ezra, 2026-11-05). The same two questions decide where to split a site that has grown too large.
+
+> ❌ `The rest is course content for CSCI 201, so it stays here.`
+>
+> ✅ `This is one coherent topic, and the discrete mathematics notes are the earliest site whose readers need it.`
+
+> ❌ An introductory statistics page sends readers to a regression site for the definition of a [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual).
+>
+> ✅ The introductory page defines the residual itself, and points to the regression site’s multilevel-model chapter as further reading.
+
+## 4.2 Match datasets and assignments to the reference texts
 
 Students can ask an AI assistant for a complete solution to any homework problem, so a problem is no more secure for never having been published (Ezra, 2026-11-04). Choose assignments for their fit with the course, not for novelty.
 
@@ -301,7 +318,7 @@ Students can ask an AI assistant for a complete solution to any homework problem
 
 Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.
 
-## 4.2 Store structured data in structured formats
+## 4.3 Store structured data in structured formats
 
 This rule applies to all teaching materials, in every course and every teaching repository.
 
@@ -311,7 +328,7 @@ This rule applies to all teaching materials, in every course and every teaching 
 - Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
 - A short list that no other page reads can stay as prose.
 
-## 4.3 Write grading rubrics as checklists
+## 4.4 Write grading rubrics as checklists
 
 Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
 
@@ -342,7 +359,7 @@ Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). 
 >
 > The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
 
-## 4.4 Credit other courses without summarizing them
+## 4.5 Credit other courses without summarizing them
 
 - Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.

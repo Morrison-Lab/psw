@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 15:53:32 (PST)
+Last modified: 2026-12-27 17:21:09 (PST)
 
 > **NOTE:**
 >
@@ -540,6 +540,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Match the lengths, areas, and positions in a figure to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
 - [Pick the kind of color map by the kind of data](../chapters/slides-posters-figures.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
 - [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
+- [Place each topic on the earliest page whose readers need it](../chapters/teaching.llms.md#put-each-topic-where-its-readers-first-need-it): define it once on the earliest page that needs it, link to it from later pages, and choose the page by the topic, not by the course that uses it.
 - [Write your own version of another course’s material](../chapters/teaching.llms.md#credit-other-courses-without-summarizing-them), and [credit the course](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
