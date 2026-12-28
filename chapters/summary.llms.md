@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:36:59 (PST)
+Last modified: 2026-12-28 13:55:55 (PST)
 
 > **NOTE:**
 >
@@ -672,6 +672,15 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say what changed and why](../chapters/software-text.llms.md#say-what-changed-and-why) in a pull request or commit message.
 - [Answer each question that a review, a reply, or a status note raises](../chapters/software-text.llms.md#settle-each-question-you-raise). When you cannot check the answer, say what you did not check, why, and who will check it.
 - [Comment why, not what](../chapters/software-text.llms.md#comment-code-sparingly).
+- [Answer a newcomer’s questions in the README](../chapters/software-text.llms.md#readme), in this order:
+  - what kind of project it is and what it does, in one sentence, with a link to its website or paper if it has one
+  - what problem it solves, and how it differs from the alternatives
+  - whether it is being developed, finished, or no longer maintained
+  - how to start: the installation commands and a short example with output for software, the first file to open or run for a dataset or an analysis, or a link to the published version of a book or a website
+  - where to find the full documentation, get help, and report a problem
+  - who maintains it, its license, and how to cite it and contribute
+
+  Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and define each variable with its units and missing-value codes.
 - [Write release notes by their effect on the user](../chapters/software-text.llms.md#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](../chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation), not from a neighboring page. When the book does not cover the choice, open an [issue on psw](https://github.com/Morrison-Lab/psw/issues) with your recommendation.
 - [Check CRAN, its archive, and Bioconductor](../chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) before you propose a name for an R package.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:36:59 (PST)
+Last modified: 2026-12-28 13:55:55 (PST)
 
 Software projects depend on short documents:
 
@@ -73,7 +73,47 @@ Before you propose a name for an R package, check that nobody already uses it. S
 
 A name that CRAN has used is usually unavailable for a new package and confuses users, so pick a different name.
 
-# 6 Write release notes for the user
+# 6 Write for the people who use the project
+
+A README and release notes are for people who did not write the project. Many of them never read its code.
+
+## 6.1 Answer a newcomer’s questions in the README
+
+A README is the first file that a visitor to a repository reads. Hosting sites such as [GitHub](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) show it on the repository’s main page. Write it for someone who has never heard of the project, and answer that reader’s questions in this order:
+
+1.  **What is it?** Say in one sentence what kind of project it is, such as an R package, a dataset, or the analysis behind a paper, and what it does. Link the website or the paper, if there is one.
+2.  **Why would I use it?** Name the problem that it solves, and how it differs from the other ways to solve that problem.
+3.  **Is it ready to use?** Say whether the project is being developed, finished, or no longer maintained.
+4.  **How do I start?** For software, give the commands that install it, and then the shortest example that shows some output. For a dataset or an analysis, say which file to open or run first. For a book or a website, link the published version.
+5.  **Where do I get help?** Link the full documentation, and say where to ask a question or report a problem.
+6.  **Who maintains it, and what may I do with it?** Name the maintainers and the license. Say how to cite the project and how to contribute to it.
+
+GitHub’s page says that READMEs typically answer five of these questions, all but the third. Many READMEs leave some of the six answers out. One study read a random sample of 393 English READMEs of software projects on GitHub, leaving out files smaller than 2 KB. In that sample, 97.0% said what the project was and 88.5% said how to use it, but only 25.7% said why someone would use it and 21.4% gave its status ([Prana et al. 2019](#ref-prana2019readme), Table 3).
+
+Three habits keep a README useful:
+
+- **Keep it short.** Move anything that a newcomer does not need, such as a full reference or a design history, to its own document, and link that document.
+- **Run the commands before you publish them.** Copy them from the README into a fresh clone of the repository, on a computer or in a container that has never run the project. On your own computer, a package that you installed long ago hides a missing installation step.
+- **Update it with the project.** Change the README in the same pull request as the change that makes it wrong, such as a renamed function, a new installation step, or a new maintainer.
+
+Two kinds of repository need more:
+
+- **The analysis behind a paper.** Say where the data are and how a reader gets access to them. Give the order in which to run the scripts, the script that makes each table and figure, and the versions of the software.
+- **A dataset.** Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Define each variable, with its units and its codes for missing values. Cornell University’s [guide to READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) has a template.
+
+> **NOTE:**
+>
+> **Example 1 (Opening this guide’s README)**  
+>
+> > ❌ This repository holds the Quarto source of psw. Run `quarto render` to build it.
+> >
+> > ✅ A style guide for writing in science, technology, engineering, and mathematics (STEM), with a focus on writing about statistical data analysis.
+> >
+> > Read it at <https://morrison-lab.github.io/psw/>.
+>
+> The ❌ version does not say what psw is, and its command helps only someone who wants to change the guide. The ✅ version is how [this guide’s README](https://github.com/Morrison-Lab/psw/blob/main/README.md) opens. It says what the project is, and then sends the reader to the website, because most people come to read the guide, not to build it. The commands that build the site come later in the file.
+
+## 6.2 Write release notes for the user
 
 - Describe each change by its effect on the user, not by the file that changed.
 - Put breaking changes first, because the user must act on them.
@@ -90,3 +130,7 @@ Split a long Quarto document into files that follow its headings:
 Readers and reviewers then find the outline in one place, and an author edits each file as a unit. Apply the structure to a page when you edit it, and leave pages you are not editing as they are.
 
 Back to top
+
+## References
+
+Prana, Gede Artha Azriadi, Christoph Treude, Ferdian Thung, Thushari Atapattu, and David Lo. 2019. “Categorizing the Content of GitHub README Files.” *Empirical Software Engineering* 24 (3): 1296–327. <https://doi.org/10.1007/s10664-018-9660-3>.
