@@ -6,7 +6,8 @@ Enter the number as inline code instead,
 in a tool that runs the code
 while it builds the document.
 The number then changes with the data.
-The [Statistics and numbers](manuscript-submission.qmd#statistics-and-numbers) section asks for numbers from code in every manuscript.
+The [Format each number](reporting-statistics.qmd#format-each-number) section asks for code to write every number that comes from an analysis,
+and the [Check the words around a computed number](reporting-statistics.qmd#words-around-numbers) section covers the typed words beside such a number.
 
 Quarto runs code in R, Python, Julia, and Observable JavaScript,
 and one source file can produce HTML, PDF, and Word output.

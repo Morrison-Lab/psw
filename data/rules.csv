@@ -194,15 +194,6 @@ causal-claims,State a causal aim as causal,manuscript-submission.qmd,causal-clai
 reporting-guidelines,Reporting guidelines,manuscript-submission.qmd,reporting-guidelines,2026-10-02,psw#74,,,,A manuscript that names no reporting guideline
 tables,Tables,manuscript-submission.qmd,tables,2026-10-02,psw#74,,,check-table-captions,
 figures,Figures,manuscript-submission.qmd,figures,2026-10-02,psw#74,,,check-bitmap-figures,
-format-each-number,Format each number,manuscript-submission.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"
-sd-not-se,"Describe how much the data vary with the SD, not the standard error",manuscript-submission.qmd,sd-not-se,2026-12-25,psw#950,,,,"""±"", or a standard error beside a mean of the data"
-planned-or-exploratory,Say which analyses were planned and which are exploratory,manuscript-submission.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A manuscript that never says ""planned"" or ""exploratory"""
-significance,Do not sort results by significance,manuscript-submission.qmd,significance,2026-12-25,psw#953,,,,"""nonsignificant"", ""trend toward"", and similar phrases"
-absolute-and-relative,Give absolute effects beside relative ones,manuscript-submission.qmd,absolute-and-relative,2026-12-25,psw#953,,,,A ratio with no rates or risks beside it
-percentage-points,Say whether a change is in percentage points or in percent,manuscript-submission.qmd,percentage-points,2026-12-25,psw#953,,,,"A change between two percentages that is given with ""%"" and no ""percentage points"""
-interval-misreadings,Describe a confidence interval without misreading it,manuscript-submission.qmd,interval-misreadings,2026-12-25,psw#956,,,,"""95% probability"" beside a confidence interval"
-bayesian-analysis,Report a Bayesian analysis in full,manuscript-submission.qmd,bayesian-analysis,2026-12-25,psw#956,,,,"""confidence interval"" in a Bayesian analysis, or an analysis with no stated priors"
-probability-words,"Give the number beside a word such as ""likely""",manuscript-submission.qmd,probability-words,2026-12-25,psw#977,,,,"""likely"" and similar words with no number beside them"
 supplement,Supplement,manuscript-submission.qmd,supplement,2026-10-02,psw#74,,,,A supplement item that the main text never mentions
 abbreviations,Abbreviations,manuscript-submission.qmd,abbreviations,2026-10-02,psw#74,,,,"An abbreviation in the title, one that is used once, or one that is never spelled out"
 reference-list,Reference list,manuscript-submission.qmd,reference-list,2026-12-25,psw#975,,,check-bibliography-dois,
@@ -309,6 +300,17 @@ turn-a-presupposition-into-an-explicit-entailment,Turn a presupposition into an 
 do-not-presuppose-what-the-reader-has-not-encountered,Do not presuppose what the reader has not encountered,referring-to-terms.qmd,do-not-presuppose-what-the-reader-has-not-encountered,2026-12-17,psw#820,,,check-definite-antecedents,
 the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to be unique",referring-to-terms.qmd,the-claims-uniqueness,2026-12-17,psw#843,,,,"""the"" before ""minimizer"" and similar words, for a reader to judge"
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
+format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"
+sd-not-se,"Describe how much the data vary with the SD, not the standard error",reporting-statistics.qmd,sd-not-se,2026-12-25,psw#950,,,,"""±"", or a standard error beside a mean of the data"
+planned-or-exploratory,Say which analyses were planned and which are exploratory,reporting-statistics.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A manuscript that never says ""planned"" or ""exploratory"""
+probability-words,"Give the number beside a word such as ""likely""",reporting-statistics.qmd,probability-words,2026-12-25,psw#977,,,,"""likely"" and similar words with no number beside them"
+words-around-numbers,Check the words around a computed number,reporting-statistics.qmd,words-around-numbers,2026-12-25,psw#1007,,,,"""fell"", ""most"", and similar words beside a computed number"
+reverse-the-interval,"Reverse the signs of a confidence interval's ends, and swap the ends",reporting-statistics.qmd,reverse-the-interval,2026-12-25,psw#1007,,,,An interval whose first end is larger than its second
+significance,Do not sort results by significance,reporting-statistics.qmd,significance,2026-12-25,psw#953,,,,"""nonsignificant"", ""trend toward"", and similar phrases"
+absolute-and-relative,Give absolute effects beside relative ones,reporting-statistics.qmd,absolute-and-relative,2026-12-25,psw#953,,,,A ratio with no rates or risks beside it
+percentage-points,Say whether a change is in percentage points or in percent,reporting-statistics.qmd,percentage-points,2026-12-25,psw#953,,,,"A change between two percentages that is given with ""%"" and no ""percentage points"""
+interval-misreadings,Describe a confidence interval without misreading it,reporting-statistics.qmd,interval-misreadings,2026-12-25,psw#956,,,,"""95% probability"" beside a confidence interval"
+bayesian-analysis,Report a Bayesian analysis in full,reporting-statistics.qmd,bayesian-analysis,2026-12-25,psw#956,,,,"""confidence interval"" in a Bayesian analysis, or an analysis with no stated priors"
 sec-slide-deck-guidelines,Guidelines for slide decks,slides-posters-figures.qmd,sec-slide-deck-guidelines,2026-10-12,psw#167,,,,"A slide that holds too many words, or a deck with no slide numbers"
 sec-poster-guidelines,Guidelines for posters,slides-posters-figures.qmd,sec-poster-guidelines,2026-12-25,psw#954,,,,A poster with too many words or with small text
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
@@ -431,8 +433,6 @@ analysis-plan,Write the analysis plan before you see the outcomes,writing-to-thi
 revise-in-passes,Revise in several passes,writing-to-think.qmd,revise-in-passes,2026-12-25,psw#960,,,,no
 start-from-what-the-document-needs,Start from what the document needs,writing-tools.qmd,start-from-what-the-document-needs,2026-12-23,psw#901,,,,no
 let-code-write-the-numbers,Let code write the numbers,writing-tools.qmd,let-code-write-the-numbers,2026-12-23,psw#901,,,check-hardcoded-values,
-words-around-numbers,Check the words around a computed number,writing-tools.qmd,words-around-numbers,2026-12-25,psw#1007,,,,"""fell"", ""most"", and similar words beside a computed number"
-reverse-the-interval,"Reverse the signs of a confidence interval's ends, and swap the ends",writing-tools.qmd,reverse-the-interval,2026-12-25,psw#1007,,,,An interval whose first end is larger than its second
 keep-one-copy-that-everyone-edits,Keep one copy that everyone edits,writing-tools.qmd,keep-one-copy-that-everyone-edits,2026-12-23,psw#901,,,,no
 share-one-copy,Share one copy of the draft,writing-tools.qmd,share-one-copy,2026-12-27,psw#901,,,,no
 start-each-sentence-on-its-own-line,Start each sentence on its own source line,writing-tools.qmd,start-each-sentence-on-its-own-line,2026-12-27,,,shared/writing/semantic-line-breaks.md,check-new-line-breaks,

@@ -1,4 +1,4 @@
-<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+<!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
 
 A number that code writes changes with the data.
 The words that you type around the number do not change.

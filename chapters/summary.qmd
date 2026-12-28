@@ -887,15 +887,50 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
-## Manuscript for a journal
+## Reporting statistics
 
+- [Write each estimate in one consistent format](reporting-statistics.qmd#format-each-number),
+  such as "0.82 (95% CI, 0.71 to 0.95)",
+  and describe it as an estimate.
+  Report an exact [*P* value](@sds:def-p-value),
+  but write "*P* < .001" for any value below .001,
+  give no more decimal places than the data support,
+  and generate every number with code.
 - When you summarize data with a mean,
-  [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
+  [describe how much the data vary with the SD, not the standard error](reporting-statistics.qmd#sd-not-se),
   and write "mean (SD)", not "mean ± SD".
-- [Say which analyses were planned and which are exploratory](manuscript-submission.qmd#planned-or-exploratory),
+- [Say which analyses were planned and which are exploratory](reporting-statistics.qmd#planned-or-exploratory),
   how outliers were treated,
   whether each test was one-sided or two-sided,
   and, when you can state it, the smallest effect that would matter in practice.
+- [Give the number](reporting-statistics.qmd#probability-words) beside a word such as "likely",
+  and say what the number counts.
+  If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+- [Protect each typed word that depends on a computed number](reporting-statistics.qmd#words-around-numbers),
+  such as "fell" or "most".
+  For a word that the document argues from,
+  add a check that stops the build if the word is false.
+  In a routine report, let code choose the word.
+  If you replace a number by hand,
+  reread the whole sentence.
+- [Reverse the signs of a confidence interval's ends, and swap the ends](reporting-statistics.qmd#reverse-the-interval),
+  when you report a negative estimate as a reduction.
+- [Report each estimate with its interval, and its *P* value if you computed one](reporting-statistics.qmd#significance),
+  and do not sort findings into significant and nonsignificant.
+- [Give the rate or risk in each group](reporting-statistics.qmd#absolute-and-relative) beside a ratio,
+  and [say whether a change is in percentage points or in percent](reporting-statistics.qmd#percentage-points). <!-- check-term-links: allow: percentage points are units, not points in a space -->
+- [Describe a confidence interval by its method](reporting-statistics.qmd#interval-misreadings),
+  not as the probability that it holds the true value or as a list of the only possible values.
+  Judge how much uncertainty an estimate has by the interval's width, not by whether it includes the null value.
+  Compare two groups with an interval for their difference, not by whether their intervals overlap.
+- [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](reporting-statistics.qmd#bayesian-analysis) of a Bayesian analysis,
+  and share the code and the data.
+  Call its interval a credible interval.
+
+{{< slidebreak >}}
+
+## Manuscript for a journal
+
 - [Put each sensitivity analysis right after the main analysis that it checks](manuscript-submission.qmd#put-the-results-in-order).
   When you analyzed several outcomes separately,
   put each outcome's sensitivity analyses before the results for the next outcome.
@@ -939,13 +974,6 @@ Follow its link for the reasons and the exceptions.
   and explain there the panels, symbols, error bars, and abbreviations.
   Size the figure for the page,
   so that all its text is about 8 points or larger. <!-- check-term-links: allow: a unit of type size, not points in a space -->
-- [Write each estimate in one consistent format](manuscript-submission.qmd#format-each-number),
-  such as "0.82 (95% CI, 0.71 to 0.95)",
-  and describe it as an estimate.
-  Report an exact [*P* value](@sds:def-p-value),
-  but write "*P* < .001" for any value below .001,
-  give no more decimal places than the data support,
-  and generate every number with code.
 - [Hold the supplement to the standard of the main text](manuscript-submission.qmd#supplement).
   Number its items, and cite each one from the main text, in order.
 - [Define each abbreviation at its first use](manuscript-submission.qmd#abbreviations) in the abstract and again in the main text,
@@ -997,20 +1025,6 @@ Follow its link for the reasons and the exceptions.
   and in the abstract too if it could change the main finding.
   Leave out a limitation that every study shares.
   Then change the Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument -->
-- [Report each estimate with its interval, and its *P* value if you computed one](manuscript-submission.qmd#significance),
-  and do not sort findings into significant and nonsignificant.
-- [Give the rate or risk in each group](manuscript-submission.qmd#absolute-and-relative) beside a ratio,
-  and [say whether a change is in percentage points or in percent](manuscript-submission.qmd#percentage-points). <!-- check-term-links: allow: percentage points are units, not points in a space -->
-- [Describe a confidence interval by its method](manuscript-submission.qmd#interval-misreadings),
-  not as the probability that it holds the true value or as a list of the only possible values.
-  Judge how much uncertainty an estimate has by the interval's width, not by whether it includes the null value.
-  Compare two groups with an interval for their difference, not by whether their intervals overlap.
-- [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](manuscript-submission.qmd#bayesian-analysis) of a Bayesian analysis,
-  and share the code and the data.
-  Call its interval a credible interval.
-- [Give the number](manuscript-submission.qmd#probability-words) beside a word such as "likely",
-  and say what the number counts.
-  If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
 - [Call a causal aim causal](manuscript-submission.qmd#causal-claims),
   with the assumptions that it needs,
   and report the association in the Results as an estimate.
@@ -1081,15 +1095,6 @@ Follow its link for the reasons and the exceptions.
   before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](writing-tools.qmd#let-code-write-the-numbers)
   before you submit.
-- [Protect each typed word that depends on a computed number](writing-tools.qmd#words-around-numbers),
-  such as "fell" or "most".
-  For a word that the document argues from,
-  add a check that stops the build if the word is false.
-  In a routine report, let code choose the word.
-  If you replace a number by hand,
-  reread the whole sentence.
-- [Reverse the signs of a confidence interval's ends, and swap the ends](writing-tools.qmd#reverse-the-interval),
-  when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](writing-tools.qmd#share-one-copy),
   and make accepted changes in the source, not in the output.
 - Give each sentence of a plain-text source [its own line](writing-tools.qmd#start-each-sentence-on-its-own-line),

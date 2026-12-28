@@ -1,0 +1,60 @@
+---
+title: "Reporting statistics"
+format:
+  html: default
+  revealjs:
+    output-file: reporting-statistics-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: reporting-statistics-handout.pdf
+  docx:
+    output-file: reporting-statistics.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: the examples compare the wording of sentences -->
+
+This chapter gives the rules for reporting a statistical analysis in any document,
+such as a paper, a report, or a talk.
+They cover two subjects:
+
+- how to write a number, how to describe the analysis behind it, and how to word the text around it;
+- how to report [*P* value](@sds:def-p-value)s, ratios, [confidence interval](defining-terms.qmd#def-confidence-interval)s, and [Bayesian](@sds:def-bayesian-paradigm) analyses.
+
+The number formats follow the *AMA Manual of Style*,
+which most clinical and health-services journals use.
+When you write for a journal, its instructions override the rules in this chapter.
+The [Preparing a manuscript for submission](manuscript-submission.qmd) chapter adds rules for [regression model](@rme:def-regression-model)s, missing data, and causal aims.
+
+# Statistics in the text {#statistics-and-numbers}
+
+## Format each number
+
+{{< include reporting-statistics/format-each-number.qmd >}}
+
+## Give the number beside a word such as "likely" {#probability-words}
+
+{{< include reporting-statistics/probability-words.qmd >}}
+
+## Check the words around a computed number {#words-around-numbers}
+
+{{< include reporting-statistics/words-around-numbers.qmd >}}
+
+# Results of an analysis
+
+## Do not sort results by significance {#significance}
+
+{{< include reporting-statistics/significance.qmd >}}
+
+## Give absolute effects beside relative ones {#absolute-and-relative}
+
+{{< include reporting-statistics/absolute-and-relative.qmd >}}
+
+## Describe a confidence interval without misreading it {#interval-misreadings}
+
+{{< include reporting-statistics/interval-misreadings.qmd >}}
+
+## Report a Bayesian analysis in full {#bayesian-analysis}
+
+{{< include reporting-statistics/bayesian-analysis.qmd >}}
