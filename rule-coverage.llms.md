@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 18:44:32 (PST)
+Last modified: 2026-12-27 19:08:54 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
-| [Paper organization](chapters/paper-organization.llms.md) | 12 | 9 | 8 |
+| [Paper organization](chapters/paper-organization.llms.md) | 12 | 9 | 7 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 3 | 4 |
-| **All chapters** | **139** | **191** | **109** |
+| **All chapters** | **139** | **191** | **108** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -323,7 +323,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Mathematical notation](chapters/notation.llms.md) | [Using the notation that best represents the concept](chapters/notation.llms.md#using-the-notation-that-best-represents-the-concept) |
 | [Mathematical notation](chapters/notation.llms.md) | [Stating formulas in their general form](chapters/notation.llms.md#stating-formulas-in-their-general-form) |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Lead with the simplest correct form of a definition](chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition) |
-| [Paper organization](chapters/paper-organization.llms.md) | [Write to clarify your thinking](chapters/paper-organization.llms.md#write-to-clarify-your-thinking) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Build the paper around one contribution](chapters/paper-organization.llms.md#one-contribution) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Answer first in a data analysis report](chapters/paper-organization.llms.md#analysis-reports) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Organizing the Results section](chapters/paper-organization.llms.md#organizing-the-results-section) |

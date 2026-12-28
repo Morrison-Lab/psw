@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 18:44:32 (PST)
+Last modified: 2026-12-27 19:08:54 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 
@@ -16,7 +16,7 @@ When a question or idea comes up, write it down right away, before you search fo
 - It forces you to state the problem precisely.
 - It often leads you to the answer.
 
-Leslie Lamport, a computer scientist who won the Turing Award, argues that thinking without writing is only the feeling of thinking ([Lamport 2019](#ref-lamport2019think)). If you cannot write an idea down clearly, you probably do not understand it yet.
+Leslie Lamport, a computer scientist who won the Turing Award, argues that a person who thinks without writing only thinks that they are thinking ([Lamport 2019](#ref-lamport2019think)). If you cannot write an idea down clearly, you probably do not understand it yet.
 
 # 2 Send a written question
 

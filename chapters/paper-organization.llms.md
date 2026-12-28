@@ -4,23 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-27 18:44:32 (PST)
+Last modified: 2026-12-27 19:08:54 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
-# 1 Write to clarify your thinking
+# 1 Standard paper structure
 
-Write down a question or an idea as soon as you have it, before you search for an answer. Writing it down helps you in these ways:
-
-- You see what you need to know.
-- You state the problem more precisely.
-- You often answer the question yourself while writing it.
-
-The computer scientist Leslie Lamport argues that a person who thinks without writing only thinks that they are thinking ([Lamport 2019](#ref-lamport2019think)).
-
-# 2 Standard paper structure
-
-## 2.1 Put the sections in the usual order
+## 1.1 Put the sections in the usual order
 
 Most scientific papers follow the IMRaD structure:
 
@@ -33,7 +23,7 @@ Some papers combine Results and Discussion into a single section.
 
 A paragraph that describes the order of a document, such as the road map at the end of an introduction or a course overview that lists its modules, must match the order the document has. Check it each time sections move, because moving a section does not move the sentence that lists it (Ezra, 2026-12-04, on the overview of the lds landing page in lds#3729). Where the order lives in a file, such as a website’s sidebar, generate the description from that file or cut it to what does not change, as psc’s rule to [avoid hard-coding data](https://morrison-lab.github.io/psc/chapters/coding-style.html#sec-avoid-hardcoding-external-data) says of every prose list.
 
-## 2.2 Build the paper around one contribution
+## 1.2 Build the paper around one contribution
 
 Choose the one contribution that a reader should remember, and state it in the title ([Mensh and Kording 2017](#ref-mensh2017ten), rule 1). Each further contribution takes space and attention from the first, so readers are less likely to be convinced by any of them. To test a draft, ask a reader to give its contribution in one sentence.
 
@@ -63,7 +53,7 @@ Before you draft, write an outline with one sentence for each paragraph that you
 >
 > The ❌ outline lists topics, so it does not show what the paper contributes. The ✅ outline states findings, and each one after the first supports the title. Sentence 1 describes the sample. Sentence 2 shows that the mean cell length varied with the dose, which is why sentences 3 and 4 compare the two sources one dose at a time.
 
-## 2.3 Answer first in a data analysis report
+## 1.3 Answer first in a data analysis report
 
 A data analysis report answers a question for someone who will act on the answer, such as a collaborator, a client, or an agency. That reader may stop after the first page, so a report does not keep the order of a paper:
 
@@ -93,11 +83,11 @@ Published advice disagrees about two choices:
 - **Methods or results first**: Ehrenberg ([1982](#ref-ehrenberg1982writing)) puts the main results before the methods. A [handout for a statistical consulting course](https://ubc-stat.github.io/stat-550/schedule/handouts/report-formatting.html) puts the methods first, after a summary. Both put the main answer near the start, before the methods, so begin there and choose the later order to suit the reader.
 - **Analyses that you tried and dropped**: The same handout says not to mention discarded ideas. The American Statistical Association’s statement on [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value)s asks authors to disclose every analysis that they ran and how they chose which ones to report ([Wasserstein and Lazar 2016](#ref-wasserstein2016asa), Principle 4). This guide follows the statement: list the dropped analyses in the appendix, and say in the main text how many there were and where the list is. The reader needs that count to judge the *P* values that remain.
 
-# 3 Organizing the Results section
+# 2 Organizing the Results section
 
 The Results section presents your findings clearly and logically. How you organize this section depends on your research design and the complexity of your analyses.
 
-## 3.1 Single outcome studies
+## 2.1 Single outcome studies
 
 When analyzing a single primary outcome, organize results by:
 
@@ -105,11 +95,11 @@ When analyzing a single primary outcome, organize results by:
 - Main analysis results
 - Sensitivity analyses or subgroup analyses
 
-## 3.2 Multiple outcomes analyzed separately
+## 2.2 Multiple outcomes analyzed separately
 
 When analyzing multiple outcomes separately, **group your results section by outcome** rather than by analysis type. This organization improves clarity and readability by keeping all information about each outcome together.
 
-### 3.2.1 Why group by outcome
+### 2.2.1 Why group by outcome
 
 Grouping by outcome helps readers:
 
@@ -118,7 +108,7 @@ Grouping by outcome helps readers:
 - Understand the complete picture for each outcome before moving to the next
 - Navigate directly to outcomes of interest
 
-### 3.2.2 How to organize by outcome
+### 2.2.2 How to organize by outcome
 
 For each outcome, present:
 
@@ -146,7 +136,7 @@ For each outcome, present:
         ├── Sensitivity analyses
         └── Subgroup analyses
 
-### 3.2.3 What to avoid
+### 2.2.3 What to avoid
 
 **Don’t group by analysis type** when outcomes are analyzed separately:
 
@@ -166,17 +156,17 @@ For each outcome, present:
 
 This forces readers to jump back and forth between sections to understand the complete story for any single outcome.
 
-### 3.2.4 Exception: Shared descriptive statistics
+### 2.2.4 Exception: Shared descriptive statistics
 
 If your descriptive statistics apply to all outcomes (for example, baseline characteristics in a clinical trial), present them once at the beginning before discussing individual outcomes.
 
-# 4 Figures and tables
+# 3 Figures and tables
 
-In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout ([Section 4.5](#sec-submission-layout)). Either way, number figures and tables sequentially and reference them in the text before they appear.
+In a reading copy (a website, a preprint, or a draft circulated to coauthors), place figures and tables near the relevant text that describes them. A journal submission often needs a different layout ([Section 3.5](#sec-submission-layout)). Either way, number figures and tables sequentially and reference them in the text before they appear.
 
 Each figure and table should have a clear, informative caption that allows readers to understand it without reading the main text.
 
-## 4.1 Label variables in plain words
+## 3.1 Label variables in plain words
 
 A figure or table is read by people, not by the code that made it. Replace every variable name from the data with a label a reader understands:
 
@@ -198,7 +188,7 @@ Use the same label for a variable in every figure, table and paragraph, so a rea
 >
 > In R with `ggplot2`, set the axis and legend titles with `labs()`, and recode the category levels before plotting, for example with `forcats::fct_recode()`.
 
-## 4.2 Captions are captions, not headings
+## 3.2 Captions are captions, not headings
 
 Give every figure and table a numbered caption, including those in the supplementary material. A table without a caption is incomplete, even when its contents are correct.
 
@@ -210,7 +200,7 @@ Attach each caption to its figure or table with your writing tool’s caption fe
 
 A heading posing as a caption usually appears in the table of contents, takes on heading styling, and is not attached to its figure. Its number is typed by hand, so it falls out of step with the real numbering when figures are added, removed, or reordered.
 
-## 4.3 Give a summary table one column per group
+## 3.3 Give a summary table one column per group
 
 When the text compares groups, such as treatment arms or species, give the table that summarizes the data one column for each group, and one more column for all the groups together. A table with only the overall column hides the differences that the text goes on to discuss. The overall column describes the whole sample, so a reader can compare it with other samples.
 
@@ -238,7 +228,7 @@ Table 2: Mean bill length and depth of the penguins with bill measurements, by 
 
 The species columns show that Gentoo penguins have shallower bills than the other two species. The overall mean of 17.2 mm hides that difference.
 
-## 4.4 Line up the numbers in a table for comparison
+## 3.4 Line up the numbers in a table for comparison
 
 Numbers are simpler to compare in a column than in a row ([Government Statistical Service 2018, 8](#ref-gss2018tables)). So lay out each column of numbers for that comparison:
 
@@ -287,7 +277,7 @@ Ranking the rows emphasizes the relative positions of the entries, even when ran
 >
 > In [Table 4](#tbl-states-lined-up), the lengths of the numbers already show that California has far more people than the other four states. In [Table 3](#tbl-states-uneven), the 8 of Hawaii’s 868 sits above the 2 of Oregon’s 2284, so the reader has to count digits to see which population is larger.
 
-## 4.5 Manuscript layout for journal submission
+## 3.5 Manuscript layout for journal submission
 
 Many journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:
 
@@ -297,7 +287,7 @@ Many journals ask for figures and tables to follow the main text of a submitted 
 
 In Quarto, the `{{< pagebreak >}}` shortcode inserts a page break in PDF and Word output, and a `::: {#refs}` div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.
 
-## 4.6 Check the rendered layout
+## 3.6 Check the rendered layout
 
 Captions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:
 
@@ -305,9 +295,9 @@ Captions, page breaks, and figure placement are properties of the rendered docum
 - Does each caption sit on the same page as its figure or table?
 - For a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?
 
-# 5 Subsection headings
+# 4 Subsection headings
 
-## 5.1 Write a descriptive heading
+## 4.1 Write a descriptive heading
 
 Use descriptive subsection headings to guide readers through your results. Headings should clearly indicate the content of each section.
 
@@ -347,7 +337,7 @@ Do not put a hyperlink in the title of a div, such as a definition, a [result](h
 >
 > ✅ `#### The chain rule for vectors`
 
-## 5.2 Give each heading one topic
+## 4.2 Give each heading one topic
 
 An “and” in a heading often means the section covers two topics. Ask whether the pair is one unit. If it is not, split the section in two, or name the concept that covers both. If it is, keep the “and”.
 
@@ -370,7 +360,7 @@ How the “and” joins its parts says how likely the pair is one unit.
 
 A pull request can add headings and div titles with an “and” in them to a Quarto file. The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction) lists these titles, strong cases first. The list is on the summary page of the pull request’s “Content checks” run. An “and” in a title never fails the pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to leave it out of the list.
 
-## 5.3 Give each page one topic
+## 4.3 Give each page one topic
 
 A page covers one topic, so a reader who wants that topic knows which page to open. Three signs show that a page holds two:
 
@@ -396,7 +386,7 @@ Keep a page whose title joins two nouns when one is a special case of the other.
 
 When you split a page, keep each moved section’s `{#sec-...}` id, and check that no link or cross-reference still points at the old page.
 
-# 6 Heading levels
+# 5 Heading levels
 
 A page’s title is not a numbered level, so the sections of the page start at level 1. A page whose sections start at level 2 numbers them 0.1, 0.2 and so on under `number-sections: true`. Each heading is at most one level deeper than the heading before it. Four mistakes break this outline:
 
@@ -474,11 +464,11 @@ In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha
 >
 > The new order did not remove every use of later content. For instance, an example on the page “Notation” used the [identity matrix](https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-identity-matrix), which the page “Linear Algebra” defined. A later pull request, [mds#56](https://github.com/Morrison-Lab/mds/pull/56), moved the sentence about the identity matrix from “Notation” to “Linear Algebra”.
 
-# 7 Keep the text in reading order
+# 6 Keep the text in reading order
 
 A reader takes the text in the order it is written. The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
 
-## 7.1 Avoid forward references
+## 6.1 Avoid forward references
 
 A forward reference points the reader to content they have not reached yet. Common forms are:
 
@@ -514,7 +504,7 @@ A word such as “below” in an ordinary comparison, as in “values below the 
 
 When you insert or move a section, check the references that name a position, such as “the two sections above”, “the previous section”, or “the next exercises”. Name the target instead, as in “the sections on mortality and morbidity”, so that a later insertion does not make the position wrong. When the target has a cross-reference label, link it instead of describing its position: write “Exercises `@exr-a` through `@exr-b` establish the properties”, not “The next exercises establish the properties”.
 
-## 7.2 Lead with what is true
+## 6.2 Lead with what is true
 
 Do not state a claim and then retract or replace it a sentence or two later. Each sentence in such a passage can be true and cited; the defect is in the order. The reader builds a picture from the first sentence and has to discard it on reading the second. Common forms are:
 
@@ -540,7 +530,7 @@ Stating a wrong idea first is right when the reader already holds it and the pas
 
 The same rule applies to a review comment or reply that you revise. Where the platform allows replies, reply to the earlier comment with what is now true, instead of rewriting it. Where you can only edit the comment, replace its text with what is now true, and do not describe what it used to say.
 
-## 7.3 State a rule before the case that prompted it
+## 6.3 State a rule before the case that prompted it
 
 State a rule in its general form first, then list the cases that it covers, and then show the case that prompted it as an example. This order holds for any text that tells its reader what to do:
 
@@ -566,7 +556,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 A lesson is different, because its reader learns the idea by working toward it. There, start from a problem, as the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section says.
 
-## 7.4 Keep the narrative intact when you insert or remove content
+## 6.4 Keep the narrative intact when you insert or remove content
 
 An edit that inserts or removes a passage also changes the text around it (Ezra, 2026-12-10). Removing a passage includes moving it to another page or site, splitting a page, sending the passage to the outtakes, and deleting a duplicate. After the edit, read from the paragraph before the change to the paragraph after it, as a reader who never saw the old version, and check that each sentence still follows from the text now in front of it.
 
@@ -602,11 +592,11 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 >
 > In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.
 
-## 7.5 Order paragraphs for the reader
+## 6.5 Order paragraphs for the reader
 
 The start of each paragraph should show the reader what the paragraph is about and why it comes next.
 
-### 7.5.1 Make each paragraph follow from the one before
+### 6.5.1 Make each paragraph follow from the one before
 
 A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.
 
@@ -663,7 +653,7 @@ A program can do part of the read-through. The [`check-forward-crossrefs`](https
 
 On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
-### 7.5.2 Begin a paragraph with its topic sentence
+### 6.5.2 Begin a paragraph with its topic sentence
 
 Give each paragraph one topic, and begin it with a *topic sentence* that states the topic or the paragraph’s main claim ([Strunk 1920](#ref-strunk1920elements), rules 8, 9). Every later sentence supports, explains, or limits that first one. The rule to [open from what the reader has](#make-each-paragraph-follow-from-the-one-before) applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.
 
@@ -685,7 +675,7 @@ To check a draft, read only the first sentence of each paragraph, in order. Toge
 - **The paragraph holds two topics:** split it.
 - **The paragraph supports no claim of the section:** move it or delete it.
 
-## 7.6 Check that the document does not contradict itself
+## 6.6 Check that the document does not contradict itself
 
 Two sentences in one document can each read well and still contradict each other. A reader who notices has a reason to doubt both. A reader who does not notice may remember the false one. So compare the document’s statements with each other before you share it.
 
@@ -718,7 +708,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 > >
 > > At 2 mg per day, the average length was 26.1 units with each source.
 
-## 7.7 Links to videos and other media
+## 6.7 Links to videos and other media
 
 Place each link to a video, podcast, demo, or other external material by what the material covers:
 
@@ -750,8 +740,6 @@ Ehrenberg, A. S. C. 1982. “Writing Technical Papers or Reports.” *The Americ
 Government Analysis Function. 2022. *Data Visualisation: Tables*. Office for National Statistics. <https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-tables/>.
 
 Government Statistical Service. 2018. *Effective Tables and Graphs in Official Statistics: Guidance for Producers*. Guidance Second edition, version 2.1. Office for National Statistics. <https://www.readkong.com/page/effective-tables-and-graphs-in-official-statistics-4977351>.
-
-Lamport, Leslie. 2019. *Think and Write with Leslie Lamport*. Podcast interview, Mentors.fm. <https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/>.
 
 Mensh, Brett, and Konrad Kording. 2017. “Ten Simple Rules for Structuring Papers.” *PLOS Computational Biology* 13 (9): e1005619. <https://doi.org/10.1371/journal.pcbi.1005619>.
 

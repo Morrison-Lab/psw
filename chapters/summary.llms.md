@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 18:44:32 (PST)
+Last modified: 2026-12-27 19:08:54 (PST)
 
 > **NOTE:**
 >
@@ -320,7 +320,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 # 3 Papers
 
-- [Write to clarify your thinking](../chapters/paper-organization.llms.md#write-to-clarify-your-thinking): write each question or idea down as it comes.
 - [Follow the standard structure](../chapters/paper-organization.llms.md#standard-paper-structure) of a research paper, with [its sections in the usual order](../chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order): Introduction, Methods, Results, and Discussion.
 - [Choose one contribution for the paper](../chapters/paper-organization.llms.md#one-contribution), and state it in the title. Outline the paper with one sentence for each paragraph before you draft it.
 - [Answer the question on the first page](../chapters/paper-organization.llms.md#analysis-reports) of a data analysis report, with the uncertainty and with what the data cannot settle. Give each question its own section, and put code, diagnostic plots, and full tables in an appendix. List there each analysis that you tried and dropped, and say in the main text how many there were.
@@ -630,7 +629,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 # 9 Thinking
 
-- [Write the question down first](../chapters/writing-to-think.llms.md#write-the-question-down-first).
+- [Write the question down first](../chapters/writing-to-think.llms.md#write-the-question-down-first): write each question or idea down as it comes, before you search for an answer or ask anyone.
 - [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
 - [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
 - [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
