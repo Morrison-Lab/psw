@@ -752,10 +752,12 @@ Follow its link for the reasons and the exceptions.
   split a group whose name joins topics from different subjects,
   and replace a name such as "Other".
 - [Put a word on the button that opens a site's list of pages](organizing-a-document.qmd#name-the-menu-button): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  use a word that names the list, such as "Chapters", because a phone often hides the list behind an icon.
+  use a word that names the list, such as "Chapters",
+  because a phone often hides the list behind an icon.
 - [Let a site's search cover only its web pages](organizing-a-document.qmd#search-one-format): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  leave out each page's slide deck, handout, and other copies,
-  and link them from the page.
+  leave out the slide deck, handout, and other copies of each web page,
+  and link them from that page.
+  Keep a slide deck that has no web page in the search.
 - [Keep heading levels in order](organizing-a-document.qmd#heading-levels):
   skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](organizing-a-document.qmd#navigation-groups):

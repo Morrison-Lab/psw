@@ -12,8 +12,10 @@ A slide deck that has no web page stays in the search.
 To check, search the site for the exact title of a section that also appears in another format.
 The search must list the section once, with a link to the web page.
 
-In a Quarto website, slide decks made with the `revealjs` format are in the search unless you leave them out.
-In the front matter of each page that also makes slides, add the setting to the slides' format:
+In a Quarto website, slide decks made with the `revealjs` format are in the search
+unless you leave them out.
+In the front matter of each page that also makes slides,
+add the setting to the slides' format:
 
 ```yaml
 format:
@@ -23,4 +25,5 @@ format:
     search: false
 ```
 
-Quarto's search never covers PDF or Word files.
+Quarto 1.11 adds only HTML output to the search,
+so PDF and Word files need no setting.

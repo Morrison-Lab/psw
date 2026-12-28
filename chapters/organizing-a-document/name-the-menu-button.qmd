@@ -2,18 +2,22 @@
 On a phone or in a narrow window, many websites hide the list of pages behind a button.
 Put a word on that button that names what it opens, such as "Chapters".
 An icon alone, such as ☰, does not say which list it opens,
-so a reader who does not try it may conclude that the site has no list.
+so a reader who does not try it
+may conclude that the site has no list.
 
 When the page has a second button, such as one for a short menu at the top,
 the word also tells the reader which of the two opens the list of pages.
 The second button can keep its icon.
 
-To check, open the site on a phone, or make the browser window narrow.
-If a button now hides the list of pages, the button must show a word that names the list.
+To check, open the site on a phone,
+or make the browser window narrow.
+If a button now hides the list of pages,
+the button must show a word that names the list.
 
 In a Quarto website whose sidebar holds the list of pages,
 set the option `toggle-sidebar`, under `language` in `_quarto.yml`, to the word that you chose.
-Screen readers then read that word aloud, but the page does not show it.
+Screen readers then read that word aloud,
+but the page does not show it.
 To show it on the button, add these rules to the site's style sheet:
 
 ```css
