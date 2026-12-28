@@ -82,6 +82,13 @@ Choose the second symbol where you define the second quantity,
 and change the shared macro that prints it,
 so every page that uses the macro changes at once.
 
+Give one quantity one symbol, too.
+Label an [estimation error](@sds:def-estimation-error) with the hatted symbol of its [estimand](@sds:def-estimand).
+The error of an estimated mean is $\erf{\emean}$.
+When the estimate also has another name,
+such as a [fitted value](functions-variables.qmd#def-fitted-value),
+state once that the two are equal.
+
 ::: {#exm-distinct-symbols}
 
 ### Writing the noise and an error with different glyphs
