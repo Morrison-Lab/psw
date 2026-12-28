@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 19:47:14 (PST)
+Last modified: 2026-12-27 20:15:46 (PST)
 
 > **NOTE:**
 >
@@ -318,7 +318,91 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
 
-# 3 Papers
+# 3 Words and sentences
+
+## 3.1 Words
+
+- [Edit out clusters of clichés](../chapters/avoid-cliches.llms.md), both [overused words](../chapters/avoid-cliches.llms.md#overused-vocabulary) and [clichéd sentence shapes](../chapters/avoid-cliches.llms.md#clichéd-sentence-shapes), which make prose seem generic or machine-drafted.
+- [Vary the punctuation, the bullets, and the length of paragraphs](../chapters/avoid-cliches.llms.md#formatting-habits): no em-dash as the default connector, no bold label on every bullet, and no emoji in headings.
+- [Describe what something does instead of promoting it](../chapters/avoid-cliches.llms.md#tone), and [hedge](../chapters/citations-evidence.llms.md#def-hedge) only when the evidence is mixed, not by habit.
+- [Picture both images when two metaphors describe the same subject](../chapters/avoid-cliches.llms.md#mixed-metaphors). If no single object could match both, write the literal claim.
+- [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
+- [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
+- [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
+- [Prefer plain words to Latin-derived ones](../chapters/word-choice.llms.md#prefer-old-english-words) where a plain word says the same thing.
+- [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language).
+- [Check a sentence again after you make it more precise](../chapters/word-choice.llms.md#recheck-precise-sentences). Each detail that the edit added is a new claim.
+- [Follow an abstract statement with an example](../chapters/word-choice.llms.md#follow-an-abstract-statement-with-an-example).
+- [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
+- [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
+- [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
+- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
+- [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
+- [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
+- [Call the distribution Gaussian](../chapters/word-choice.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
+- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
+- [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
+- [Name each quantity for the kind of quantity it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
+- [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
+- [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
+- [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
+- [Give a date or a version](../chapters/word-choice.llms.md#give-a-date-or-a-version-instead-of-a-time-relative-word) for a state that will change, instead of a word whose meaning depends on when it is read, such as “now” or “new”.
+- [Keep “this” and “also” out of consecutive sentences](../chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences).
+- [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
+
+## 3.2 Writing for every reader
+
+- [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language). In place of “rule of thumb”, write “guideline”, “convention”, or “approximation”, or say what the method does.
+- [Use common words, and define technical ones](../chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones).
+- [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
+- [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
+- [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
+- [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.
+- [Put one idea in each sentence](../chapters/inclusive-writing.llms.md#put-one-idea-in-each-sentence).
+- [State every step and every point](../chapters/inclusive-writing.llms.md#state-every-step-and-every-point).
+- [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean).
+- [Use examples that every reader knows](../chapters/inclusive-writing.llms.md#use-examples-that-every-reader-knows).
+- [Keep a predictable structure](../chapters/inclusive-writing.llms.md#keep-a-predictable-structure).
+- [Aim for at most 150 words in a paragraph](../chapters/inclusive-writing.llms.md#keep-paragraphs-short), and split a paragraph of more than 250 words.
+- [Present ideas in more than one form](../chapters/inclusive-writing.llms.md#present-ideas-in-more-than-one-form).
+- [Test your writing with a reader](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader).
+
+## 3.3 Sentences
+
+- [Keep relative pronouns](../chapters/grammar.llms.md#relative-pronouns) such as “that” and “which”, [even where the grammar lets you drop them](../chapters/grammar.llms.md#do-not-omit-relative-pronouns).
+- [Use “that” for a clause that limits its noun, and “which” for one that adds to it](../chapters/grammar.llms.md#restrictive-vs.-non-restrictive-clauses-that-vs.-which). Set off the “which” clause with commas.
+- [Put a relative pronoun right after the noun that it refers to](../chapters/grammar.llms.md#attach-a-relative-pronoun-to-the-nearest-noun), or repeat the noun at the start of a new sentence.
+- [Follow “this” or “that” with the noun that it refers to](../chapters/grammar.llms.md#demonstrative-pronouns).
+- [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
+- [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
+- [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
+- [Put “only” right before what it limits](../chapters/grammar.llms.md#put-only-next-to-what-it-limits): “sets only some coefficients to zero”, not “only sets some coefficients to zero”.
+- [Make the subject of a sentence the one that does the action of its opening “-ing” phrase](../chapters/grammar.llms.md#attach-an-opening-phrase-to-the-subject), so the phrase does not dangle.
+- [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
+- [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
+- [Do not join two independent clauses with only a comma](../chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma), and do not write a dependent clause as a sentence of its own.
+- [Write the verb in every clause](../chapters/grammar.llms.md#give-every-clause-its-own-verb): “R stores it as a list, and Python stores it as a dictionary”, not “and Python as a dictionary”.
+- [Open a sentence with a phrase that renames its subject](../chapters/grammar.llms.md#appositive-fronting) only when the phrase is short, is familiar to the reader, and describes the subject that follows it. Write “X is Y” when the description is the point of the sentence.
+- [Put a comma before the “and” or “or” that closes a list](../chapters/grammar.llms.md#put-a-comma-before-the-last-item-of-a-list) of three or more items.
+- [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
+- [Let the subject of a sentence be the person or object that acts](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause), not a whole clause: “This review does not check whether …”, not “Whether … is not settled by this review”.
+- [Use the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) unless the actor is unknown, does not matter, or would be a vague “someone”. The passive is also fine when the paragraph is about the receiver of the action and the sentence is easier to follow with that receiver as its subject.
+- [Mention yourself only where a sentence needs an actor](../chapters/conciseness.llms.md#keep-the-writer-out-of-the-way), such as for a request or a decision that you made.
+- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
+- [Give items with the same role the same grammatical form](../chapters/conciseness.llms.md#express-coordinate-ideas-in-parallel-form): “fast, accurate, and validated”, not “fast, accurate, and has been validated”.
+- [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information. [Put the claim to remember last](../chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end), after any qualification.
+- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/supporting-claims.llms.md#avoid-non-sequiturs), so link it or move it.
+- [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
+- [Stop when the reader has what they need](../chapters/conciseness.llms.md#do-not-overexplain): cut a qualifier, a restatement, or a reason that the words before it imply.
+- When you print a URL in the text, [do not repeat what the URL already shows](../chapters/conciseness.llms.md#let-a-self-describing-link-stand-alone), such as the name of the page or of its host. Keep a label beside a DOI or a shortened link.
+- [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
+- [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.
+- [Write about the subject rather than the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text), and give quoted or listed material without first describing it.
+- [Say something in every block](../chapters/conciseness.llms.md#say-something-in-every-block): a remark, callout, or section that only points elsewhere, such as “(see Figure 1)”, has no content. State what the target shows, or delete the block and link the target from the phrase that names it.
+- [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points): put a step that must come first above the list, not below it.
+- [Write to communicate, not to impress](../chapters/conciseness.llms.md#write-to-communicate-not-to-impress): use the plainest form that still carries the full meaning.
+
+# 4 Papers and presentations
 
 - [Follow the standard structure](../chapters/paper-organization.llms.md#standard-paper-structure) of a research paper, with [its sections in the usual order](../chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order): Introduction, Methods, Results, and Discussion.
 - [Choose one contribution for the paper](../chapters/paper-organization.llms.md#one-contribution), and state it in the title. Outline the paper with one sentence for each paragraph before you draft it.
@@ -392,14 +476,23 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/manuscript-submission.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
 - [Give the number](../chapters/manuscript-submission.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
-- [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
-- [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
-- [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
 - [Revise a sentence that a reviewer misread](../chapters/answering-reviewers.llms.md#decide-what-to-change), even when you believe that it was clear.
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
+- [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
+- [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
+- [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
+
+# 5 The writing process
+
+- [Write the question down first](../chapters/writing-to-think.llms.md#write-the-question-down-first): write each question or idea down as it comes, before you search for an answer or ask anyone.
+- [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
+- [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
+- [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
+- [Finish the analysis plan](../chapters/writing-to-think.llms.md#analysis-plan), which is part of that draft, before you see the outcomes. Make it specific enough that a colleague would run the same analysis. Report each departure from it, with the reason.
+- [Give each revision pass one main job](../chapters/writing-to-think.llms.md#revise-in-passes): the argument first, then the paragraphs, and then the sentences. Ask someone who has not seen the draft to read it.
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
 - [Restart a notebook and run all its cells](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
@@ -410,91 +503,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Convert a one-page draft](../chapters/writing-tools.llms.md#test-every-conversion-early) to the format that the journal or a coauthor needs, in the first week of writing.
 - [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager), check each imported entry against its source, and let one person at a time insert citations in a shared document.
 
-# 4 Words
+# 6 Teaching materials
 
-- [Prefer plain words to Latin-derived ones](../chapters/word-choice.llms.md#prefer-old-english-words) where a plain word says the same thing.
-- [Avoid vague and metaphorical language](../chapters/word-choice.llms.md#avoid-vague-and-metaphorical-language).
-- [Check a sentence again after you make it more precise](../chapters/word-choice.llms.md#recheck-precise-sentences). Each detail that the edit added is a new claim.
-- [Follow an abstract statement with an example](../chapters/word-choice.llms.md#follow-an-abstract-statement-with-an-example).
-- [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
-- [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
-- [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
-- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
-- [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
-- [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
-- [Call the distribution Gaussian](../chapters/word-choice.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
-- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
-- [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
-- [Name each quantity for the kind of quantity it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
-- [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
-- [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
-- [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
-- [Give a date or a version](../chapters/word-choice.llms.md#give-a-date-or-a-version-instead-of-a-time-relative-word) for a state that will change, instead of a word whose meaning depends on when it is read, such as “now” or “new”.
-- [Keep “this” and “also” out of consecutive sentences](../chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences).
-- [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.
-- [Edit out clusters of clichés](../chapters/avoid-cliches.llms.md), both [overused words](../chapters/avoid-cliches.llms.md#overused-vocabulary) and [clichéd sentence shapes](../chapters/avoid-cliches.llms.md#clichéd-sentence-shapes), which make prose seem generic or machine-drafted.
-- [Vary the punctuation, the bullets, and the length of paragraphs](../chapters/avoid-cliches.llms.md#formatting-habits): no em-dash as the default connector, no bold label on every bullet, and no emoji in headings.
-- [Describe what something does instead of promoting it](../chapters/avoid-cliches.llms.md#tone), and [hedge](../chapters/citations-evidence.llms.md#def-hedge) only when the evidence is mixed, not by habit.
-- [Picture both images when two metaphors describe the same subject](../chapters/avoid-cliches.llms.md#mixed-metaphors). If no single object could match both, write the literal claim.
-- [Match quantifiers such as “some” to the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts): understating your own role misleads as much as overstating it.
-- [Say what something is before what it is not](../chapters/avoid-cliches.llms.md#say-what-it-is-before-what-it-is-not).
-- [Replace a denial with the claim that it points toward](../chapters/avoid-cliches.llms.md#state-the-claim-instead-of-denying-its-opposite).
-
-# 5 Writing for every reader
-
-- [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language). In place of “rule of thumb”, write “guideline”, “convention”, or “approximation”, or say what the method does.
-- [Use common words, and define technical ones](../chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones).
-- [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
-- [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
-- [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
-- [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.
-- [Put one idea in each sentence](../chapters/inclusive-writing.llms.md#put-one-idea-in-each-sentence).
-- [State every step and every point](../chapters/inclusive-writing.llms.md#state-every-step-and-every-point).
-- [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean).
-- [Use examples that every reader knows](../chapters/inclusive-writing.llms.md#use-examples-that-every-reader-knows).
-- [Keep a predictable structure](../chapters/inclusive-writing.llms.md#keep-a-predictable-structure).
-- [Aim for at most 150 words in a paragraph](../chapters/inclusive-writing.llms.md#keep-paragraphs-short), and split a paragraph of more than 250 words.
-- [Present ideas in more than one form](../chapters/inclusive-writing.llms.md#present-ideas-in-more-than-one-form).
-- [Test your writing with a reader](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader).
-
-# 6 Sentences
-
-- [Keep relative pronouns](../chapters/grammar.llms.md#relative-pronouns) such as “that” and “which”, [even where the grammar lets you drop them](../chapters/grammar.llms.md#do-not-omit-relative-pronouns).
-- [Use “that” for a clause that limits its noun, and “which” for one that adds to it](../chapters/grammar.llms.md#restrictive-vs.-non-restrictive-clauses-that-vs.-which). Set off the “which” clause with commas.
-- [Put a relative pronoun right after the noun that it refers to](../chapters/grammar.llms.md#attach-a-relative-pronoun-to-the-nearest-noun), or repeat the noun at the start of a new sentence.
-- [Follow “this” or “that” with the noun that it refers to](../chapters/grammar.llms.md#demonstrative-pronouns).
-- [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
-- [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
-- [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
-- [Put “only” right before what it limits](../chapters/grammar.llms.md#put-only-next-to-what-it-limits): “sets only some coefficients to zero”, not “only sets some coefficients to zero”.
-- [Make the subject of a sentence the one that does the action of its opening “-ing” phrase](../chapters/grammar.llms.md#attach-an-opening-phrase-to-the-subject), so the phrase does not dangle.
-- [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
-- [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
-- [Do not join two independent clauses with only a comma](../chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma), and do not write a dependent clause as a sentence of its own.
-- [Write the verb in every clause](../chapters/grammar.llms.md#give-every-clause-its-own-verb): “R stores it as a list, and Python stores it as a dictionary”, not “and Python as a dictionary”.
-- [Open a sentence with a phrase that renames its subject](../chapters/grammar.llms.md#appositive-fronting) only when the phrase is short, is familiar to the reader, and describes the subject that follows it. Write “X is Y” when the description is the point of the sentence.
-- [Put a comma before the “and” or “or” that closes a list](../chapters/grammar.llms.md#put-a-comma-before-the-last-item-of-a-list) of three or more items.
-- [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
-- [Let the subject of a sentence be the person or object that acts](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause), not a whole clause: “This review does not check whether …”, not “Whether … is not settled by this review”.
-- [Use the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) unless the actor is unknown, does not matter, or would be a vague “someone”. The passive is also fine when the paragraph is about the receiver of the action and the sentence is easier to follow with that receiver as its subject.
-- [Mention yourself only where a sentence needs an actor](../chapters/conciseness.llms.md#keep-the-writer-out-of-the-way), such as for a request or a decision that you made.
-- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
-- [Give items with the same role the same grammatical form](../chapters/conciseness.llms.md#express-coordinate-ideas-in-parallel-form): “fast, accurate, and validated”, not “fast, accurate, and has been validated”.
-- [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information. [Put the claim to remember last](../chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end), after any qualification.
-- [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/supporting-claims.llms.md#avoid-non-sequiturs), so link it or move it.
-- [Make every word tell](../chapters/conciseness.llms.md#make-every-word-tell): cut words that carry no meaning, but keep detail that does.
-- [Stop when the reader has what they need](../chapters/conciseness.llms.md#do-not-overexplain): cut a qualifier, a restatement, or a reason that the words before it imply.
-- When you print a URL in the text, [do not repeat what the URL already shows](../chapters/conciseness.llms.md#let-a-self-describing-link-stand-alone), such as the name of the page or of its host. Keep a label beside a DOI or a shortened link.
-- [Limit complex sentence structures](../chapters/conciseness.llms.md#limit-complex-sentence-structures).
-- [Do not rule out readings that no reader would make](../chapters/conciseness.llms.md#do-not-rule-out-readings-no-reader-would-make): when you keep a contrast, say who holds the other reading and cite a source.
-- [Write about the subject rather than the text](../chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text), and give quoted or listed material without first describing it.
-- [Say something in every block](../chapters/conciseness.llms.md#say-something-in-every-block): a remark, callout, or section that only points elsewhere, such as “(see Figure 1)”, has no content. State what the target shows, or delete the block and link the target from the phrase that names it.
-- [Put a list of three or more phrases in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points): put a step that must come first above the list, not below it.
-- [Write to communicate, not to impress](../chapters/conciseness.llms.md#write-to-communicate-not-to-impress): use the plainest form that still carries the full meaning.
-
-# 7 Teaching materials
-
-## 7.1 Notes for students
+## 6.1 Notes for students
 
 - [Build the lecture from exercises and solutions](../chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions).
 - Order each page from its problem to its answer (see the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section): open the page with a real motivating problem as an exercise, before the first section heading. Open each section with the question that it answers, and end it with what its [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) leaves open. Carry one running example through the page. Go from the concrete case to the general idea and back. Close the page by answering the motivating problem, not with a recap.
@@ -545,7 +556,18 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
 - [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
 
-## 7.2 Exercises for students
+## 6.2 Page layout
+
+- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
+- [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
+- [Aim for about five sibling headings](../chapters/teaching-layout.llms.md#keep-sibling-headings-to-about-five) under one parent heading, and split or group the headings when there are more than seven.
+- [Fold a section of one short paragraph](../chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) into the section that it qualifies or follows.
+- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split a slide, shrink a figure, or trim prose only where that improves the slide, and otherwise leave it long, with a reason.
+- [Keep a deck’s text at the default size of its theme, or larger](../chapters/teaching-layout.llms.md#keep-slide-text-at-its-default-size). Do not set Quarto’s `smaller: true` for a deck, do not give one slide the `.smaller` class, and do not lower the base font size in a custom theme, even to make a dense slide fit. Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is. Before and after you change a deck’s text size, look at every slide of the rendered deck, in a light palette and a dark one, and count the slides that scroll.
+- [Give each row of a note sheet one formula](../chapters/teaching-layout.llms.md#give-each-concept-in-a-note-sheet-its-own-row) and one short label.
+- [Put the most complex section of a note sheet first](../chapters/teaching-layout.llms.md#order-a-note-sheet-from-complex-sections-to-atomic-rows), and put the most atomic row of each table first.
+
+## 6.3 Exercises for students
 
 - [Ask the question before giving the definition](../chapters/exercises.llms.md#exm-exercise-before-definition).
 - [Pose every calculation, proof, or data analysis as an exercise](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), and put the steps or the code in the solution.
@@ -566,18 +588,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Leave a step to the reader only as an exercise](../chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Revisit earlier units in later exercises](../chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises).
 
-## 7.3 Page layout
-
-- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
-- [Aim for about five sibling headings](../chapters/teaching-layout.llms.md#keep-sibling-headings-to-about-five) under one parent heading, and split or group the headings when there are more than seven.
-- [Fold a section of one short paragraph](../chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) into the section that it qualifies or follows.
-- Follow the [Structure slides for the reader](../chapters/teaching-layout.llms.md#structure-slides-for-the-reader) section, and aim to fit each slide on one screen, even in a deck that can scroll. Do not force it: split a slide, shrink a figure, or trim prose only where that improves the slide, and otherwise leave it long, with a reason.
-- [Keep a deck’s text at the default size of its theme, or larger](../chapters/teaching-layout.llms.md#keep-slide-text-at-its-default-size). Do not set Quarto’s `smaller: true` for a deck, do not give one slide the `.smaller` class, and do not lower the base font size in a custom theme, even to make a dense slide fit. Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is. Before and after you change a deck’s text size, look at every slide of the rendered deck, in a light palette and a dark one, and count the slides that scroll.
-- [Give each row of a note sheet one formula](../chapters/teaching-layout.llms.md#give-each-concept-in-a-note-sheet-its-own-row) and one short label.
-- [Put the most complex section of a note sheet first](../chapters/teaching-layout.llms.md#order-a-note-sheet-from-complex-sections-to-atomic-rows), and put the most atomic row of each table first.
-
-## 7.4 Code for students
+## 6.4 Code for students
 
 - [Write labs in both R and Python](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer) that run on any computer.
 - [Tell students where to get the data](../chapters/teaching-code.llms.md#write-labs-for-both-languages-and-any-computer), and send them only to places that they can open.
@@ -596,7 +607,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Set `code-fold` to `show`](../chapters/teaching-code.llms.md#set-code-fold-by-what-the-code-does-and-whether-the-prose-mentions-it) when the prose mentions the code, and to `true` when it does not.
 - [Give a full command its own code block](../chapters/teaching-code.llms.md#put-a-full-command-in-a-code-block-not-in-inline-code), so the reader can copy it with one click.
 
-## 7.5 Assessments
+## 6.5 Assessments
 
 - [Name a task that you can see and grade](../chapters/assessment.llms.md#state-each-learning-objective-as-a-task) in every objective. Say what counts as an acceptable answer, and what the student may use.
 - [Draft the exam or project first](../chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson), then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.
@@ -617,7 +628,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Count how often students chose each option](../chapters/assessment.llms.md#learn-from-the-wrong-answers), then explain common mistakes in class and in the notes. Replace a wrong option that almost no one chose, or drop it. Check the key, and then the wording, of a question that strong students missed as often as the others did.
 - [Compare the alignment plan with the course](../chapters/assessment.llms.md#learn-from-the-wrong-answers) when most students missed every question on one objective.
 
-# 8 Software text
+# 7 Software text
 
 - [Say what changed and why](../chapters/software-text.llms.md#say-what-changed-and-why) in a pull request or commit message.
 - [Answer each question that a review, a reply, or a status note raises](../chapters/software-text.llms.md#settle-each-question-you-raise). When you cannot check the answer, say what you did not check, why, and who will check it.
@@ -626,14 +637,5 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Take each choice of writing style from this book](../chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation), not from a neighboring page. When the book does not cover the choice, open an [issue on psw](https://github.com/Morrison-Lab/psw/issues) with your recommendation.
 - [Check CRAN, its archive, and Bioconductor](../chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) before you propose a name for an R package.
 - [Split a long Quarto document into files that follow its headings](../chapters/software-text.llms.md#nest-document-source-files-by-heading-level). A file holds the headings below its own section’s heading, never that heading itself. Apply this rule to a page when you edit it, and leave the other pages as they are.
-
-# 9 Thinking
-
-- [Write the question down first](../chapters/writing-to-think.llms.md#write-the-question-down-first): write each question or idea down as it comes, before you search for an answer or ask anyone.
-- [Send a written question that gives the reader the context to answer it](../chapters/writing-to-think.llms.md#send-a-written-question).
-- [Write notes while you read a source](../chapters/writing-to-think.llms.md#write-while-you-read): decide what role each passage plays before you mark it, then close the source and write what it says from memory. When you copy a passage into your notes, put quotation marks around it, and record the citation and the page number.
-- [Draft the plan before you run the analysis](../chapters/writing-to-think.llms.md#keep-writing-as-the-work-grows).
-- [Finish the analysis plan](../chapters/writing-to-think.llms.md#analysis-plan), which is part of that draft, before you see the outcomes. Make it specific enough that a colleague would run the same analysis. Report each departure from it, with the reason.
-- [Give each revision pass one main job](../chapters/writing-to-think.llms.md#revise-in-passes): the argument first, then the paragraphs, and then the sentences. Ask someone who has not seen the draft to read it.
 
 Back to top
