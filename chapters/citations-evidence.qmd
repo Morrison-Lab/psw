@@ -115,6 +115,12 @@ Some sources typically lack the rigor needed for scientific writing:
 
 {{< slidebreak >}}
 
+## Show each side when sources disagree {#weigh-conflicting-sources}
+
+{{< include citations-evidence/weigh-conflicting-sources.qmd >}}
+
+{{< slidebreak >}}
+
 ## Cite Wikipedia, beside the primary source {#cite-wikipedia-beside-the-primary-source}
 
 Wikipedia is free to every reader,
@@ -1148,6 +1154,7 @@ so the reader knows to look at CRAN before following the advice.
 - **Redundant citation**: Citing the same source more than once in one div or passage (see [Cite a source once per passage](#cite-once-per-passage))
 - **Citation padding**: Adding citations that don't actually support your claims just to appear well-referenced
 - **Selective citation**: Only citing work that supports your position while ignoring contradictory evidence
+  (see the [Show each side when sources disagree](#weigh-conflicting-sources) section)
 - **Ghost authorship**: Failing to cite work that directly influenced your ideas
 
 # Examples

@@ -40,6 +40,7 @@ link-named-sites,"Link the name of a set of notes, a book, or a website",citatio
 list-related-courses-at-your-institution,List related courses at your institution,citations-evidence.qmd,list-related-courses-at-your-institution,2026-12-04,psw#775,Quality,,,no
 order-reference-lists-by-difficulty,Order each list of resources from introductory to advanced,citations-evidence.qmd,order-reference-lists-by-difficulty,2026-12-19,psw#861,Quality,shared/workflow/track-useful-resources.md,,no
 link-out-of-scope-phrases,Link a phrase that no notes site covers,citations-evidence.qmd,link-out-of-scope-phrases,2026-12-09,psw#792,Quality,shared/writing/hyperlink-liberally.md,,"A code name, such as `glm()`, with no link"
+weigh-conflicting-sources,Show each side when sources disagree,citations-evidence.qmd,weigh-conflicting-sources,2026-12-28,psw#1079,Quality,,,no
 cite-wikipedia-beside-the-primary-source,"Cite Wikipedia, beside the primary source",citations-evidence.qmd,cite-wikipedia-beside-the-primary-source,2026-10-16,psw#245,Quality,,check-wikipedia-further-reading,
 link-the-words,"Link the words, not a trailing citation",citations-evidence.qmd,link-the-words,2026-11-03,psw#477,Quality,,,A trailing citation after a name that could hold the link
 link-the-part,Link the part of the page you drew on,citations-evidence.qmd,link-the-part,2026-12-15,psw#831,Quality,,,A link to the top of a long page that has headings

@@ -411,6 +411,26 @@ Follow its link for the reasons and the exceptions.
 - [Do not rest a claim on a weak source](citations-evidence.qmd#sources-to-generally-avoid),
   such as a news article about a study, a blog post, a journal without genuine peer review, or a retracted paper.
   A blog post is fine as the source for what that blog says.
+- [Tell the reader when sources that you trust disagree](citations-evidence.qmd#weigh-conflicting-sources)
+  about your claim or your advice:
+  - Look for the other side yourself,
+    because the citations in other papers may leave it out.
+  - Check that the sources answer the same question for the same readers.
+    If they do not, say which case each one covers.
+  - Give each position its best reason, from a source that holds it.
+  - Weigh the reasons, not the number of sources.
+    Independent studies add evidence, <!-- check-term-links: allow: studies by separate groups, not independent random variables -->
+    but guides that repeat one another do not.
+  - Question the source that you agree with as hard as the other.
+  - Say which position you follow and why,
+    or say that the question is open and tell the reader how to choose.
+  - Give each position the space that its evidence earns.
+    When the evidence clearly favors one,
+    say that first,
+    and give the other a sentence.
+  - Leave out a disagreement only when it affects neither your claim nor your advice,
+    or when the evidence clearly favors one position
+    and your readers are unlikely to have met the other.
 - [Name the source of each attribution](citations-evidence.qmd#name-the-source):
   the person, book, paper, or site that makes the claim, never an unnamed group.
 - [Look for the common citation errors](citations-evidence.qmd#common-citation-errors-to-avoid):

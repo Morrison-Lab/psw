@@ -1,0 +1,98 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+Sometimes sources that you trust disagree
+about a claim that you make or a practice that you recommend.
+Tell the reader about the disagreement,
+and say which side you take and why.
+If you cite only your own side,
+a reader who knows the other one cannot tell
+whether you rejected it or never saw it.
+
+Do not rely on the citations in other papers to show you every side.
+A review that combined earlier studies of citations found
+that articles whose authors concluded that the evidence supported their hypothesis
+were cited 2.7 times as often as other articles
+(95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 3.7) [@duyx2017citations].
+The evidence for this preference was strongest in the biomedical sciences and weakest in the natural sciences.
+
+When you write about a question that others have argued over:
+
+- **Look for the other side.**
+  Read some of the papers that cite your source.
+  Search for its topic together with a word such as "criticism" or "debate".
+- **Check that the sources disagree.**
+  Two sources may answer different questions,
+  or advise different readers.
+  If so, say which case each one covers.
+- **Give each position its best reason.**
+  Take the reason from a source that holds the position,
+  not from a critic's summary of it.
+- **Weigh the reasons, not the number of sources.**
+  Ask what each position rests on:
+  data, an argument, experience, or habit.
+  Independent studies that reach the same finding add evidence, <!-- check-term-links: allow: studies by separate groups, not independent random variables -->
+  as the [Replication and consensus](#replication-and-consensus) section says.
+  Ten guides that repeat one older guide do not.
+  Question the source that you agree with as hard as the one that you do not.
+- **Say what you conclude.**
+  Name the position that you follow,
+  and the reason that decided it.
+  If the reasons do not settle the question,
+  say so,
+  and tell the reader how to choose.
+
+Give each position the space that its evidence earns.
+Equal space suggests that the evidence is evenly split.
+@boykoff2004balance studied how four large newspapers in the United States covered global warming from 1988 to 2002.
+The authors concluded that balanced reporting had biased the coverage,
+because the scientific evidence was not balanced.
+When the evidence clearly favors one position,
+say that first,
+and give the other position a sentence.
+
+Leave out a disagreement in only two cases:
+
+- It does not affect your claim or your advice.
+- The evidence clearly favors one position,
+  and your readers are unlikely to have met the other.
+
+For examples in this guide, see the sections on
+[the order of a data analysis report](paper-organization.qmd#analysis-reports),
+[causal words](manuscript-submission.qmd#causal-claims),
+and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guidelines). <!-- check-forward-crossrefs: allow: a list of places in the book that apply the rule -->
+
+::: {#exm-weigh-conflicting-sources}
+
+# Reporting a disagreement about multiple comparisons
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares passages, shown as quoted text -->
+
+Suppose a trial compares a new reading program with the usual lessons
+on four test scores.
+Before the trial,
+the school district decides to adopt the program
+if any one of the four scores improves.
+The authors must choose whether to [adjust the four p-values](@sds:def-adjusted-p-value).
+
+> ❌ We adjusted the [p-values](@sds:def-p-value),
+> because multiple comparisons require an adjustment [@bender2001adjusting].
+>
+> ✅ Published advice about adjusting p-values disagrees.
+> @rothman1990no advises against it as a general policy,
+> because an adjustment misses more of the associations that are real.
+> @bender2001adjusting require it in a study like ours,
+> which tests claims stated in advance and combines several tests in one decision,
+> because it protects against a wrong conclusion. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
+> We adjusted the p-values.
+> A chance difference in any one of the four scores
+> would change how the district teaches reading.
+> We also report the unadjusted p-values,
+> so that readers can see how much the adjustment changed each one.
+
+The ❌ version cites only the side that the authors took,
+and turns advice about one kind of study into a rule for every study.
+The ✅ version gives the reason for each position,
+says which kind of study the second one covers,
+and names the fact about this trial that decided the choice.
+
+:::
