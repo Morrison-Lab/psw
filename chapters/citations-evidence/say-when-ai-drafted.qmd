@@ -16,7 +16,8 @@ State three facts:
 
 The notice is a claim about your own work, so its wording must
 [match the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts).
-Do not write that a tool "helped" when it wrote most of the text.
+Do not write that a tool "helped"
+when it wrote most of the text.
 Update the notice when the facts change,
 such as when a second tool drafts a new section.
 
@@ -44,7 +45,8 @@ The ✅ notice says which tool drafted each part and who reviews it.
 :::
 
 Never list an AI tool as an author.
-An author must [answer for the work](manuscript-submission.qmd#title-page), and a tool cannot.
+An author must [answer for the work](manuscript-submission.qmd#title-page),
+and a tool cannot.
 
 Where the notice goes depends on the document:
 
@@ -62,5 +64,6 @@ Journals differ on whether authors must disclose that use,
 and @hosseini2025voluntary argue that each author should decide.
 Follow the policy that applies to your document.
 When none does,
-name a tool that reworded your sentences in the same notice, so that readers can judge for themselves,
+name a tool that reworded your sentences in the same notice,
+so that readers can judge for themselves,
 and leave out a tool that only corrected spelling, grammar, and punctuation.
