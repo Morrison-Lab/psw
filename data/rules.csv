@@ -434,5 +434,7 @@ let-code-write-the-numbers,Let code write the numbers,writing-tools.qmd,let-code
 words-around-numbers,Check the words around a computed number,writing-tools.qmd,words-around-numbers,2026-12-25,psw#1007,,,,"""fell"", ""most"", and similar words beside a computed number"
 reverse-the-interval,"Reverse the signs of a confidence interval's ends, and swap the ends",writing-tools.qmd,reverse-the-interval,2026-12-25,psw#1007,,,,An interval whose first end is larger than its second
 keep-one-copy-that-everyone-edits,Keep one copy that everyone edits,writing-tools.qmd,keep-one-copy-that-everyone-edits,2026-12-23,psw#901,,,,no
+share-one-copy,Share one copy of the draft,writing-tools.qmd,share-one-copy,2026-12-27,psw#901,,,,no
+start-each-sentence-on-its-own-line,Start each sentence on its own source line,writing-tools.qmd,start-each-sentence-on-its-own-line,2026-12-27,,,shared/writing/semantic-line-breaks.md,check-new-line-breaks,
 test-every-conversion-early,Test every conversion early,writing-tools.qmd,test-every-conversion-early,2026-12-23,psw#901,,,,no
 keep-references-in-a-manager,Keep references in a reference manager,writing-tools.qmd,keep-references-in-a-manager,2026-12-23,psw#901,,,,A bibliography entry with a missing field

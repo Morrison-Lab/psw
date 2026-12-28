@@ -40,7 +40,13 @@ The facts about each program are as of December 2026.
 
 # Keep one copy that everyone edits
 
+## Share one copy of the draft {#share-one-copy}
+
 {{< include writing-tools/one-copy.qmd >}}
+
+## Start each sentence on its own source line {#start-each-sentence-on-its-own-line}
+
+{{< include writing-tools/line-breaks.qmd >}}
 
 # Test every conversion early
 
