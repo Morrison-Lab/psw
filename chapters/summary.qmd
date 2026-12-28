@@ -524,6 +524,22 @@ Follow its link for the reasons and the exceptions.
 
 ## Words
 
+- [Edit out clusters of clichés](avoid-cliches.qmd),
+  both [overused words](avoid-cliches.qmd#overused-vocabulary)
+  and [clichéd sentence shapes](avoid-cliches.qmd#clichéd-sentence-shapes),
+  which make prose seem generic or machine-drafted.
+- [Vary the punctuation, the bullets, and the length of paragraphs](avoid-cliches.qmd#formatting-habits):
+  no em-dash as the default connector,
+  no bold label on every bullet,
+  and no emoji in headings.
+- [Describe what something does instead of promoting it](avoid-cliches.qmd#tone),
+  and [hedge](citations-evidence.qmd#def-hedge) only when the evidence is mixed, not by habit. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+- [Picture both images when two metaphors describe the same subject](avoid-cliches.qmd#mixed-metaphors).
+  If no single object could match both, write the literal claim.
+- [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
+  understating your own role misleads as much as overstating it.
+- [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
+- [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 - [Prefer plain words to Latin-derived ones](word-choice.qmd#prefer-old-english-words)
   where a plain word says the same thing.
 - [Avoid vague and metaphorical language](word-choice.qmd#avoid-vague-and-metaphorical-language).
@@ -567,22 +583,6 @@ Follow its link for the reasons and the exceptions.
 - [Write about people in a formal register](word-choice.qmd#write-about-people-in-a-formal-register):
   no "whatever your background",
   and no list of the reader's traits that the text after it never uses.
-- [Edit out clusters of clichés](avoid-cliches.qmd),
-  both [overused words](avoid-cliches.qmd#overused-vocabulary)
-  and [clichéd sentence shapes](avoid-cliches.qmd#clichéd-sentence-shapes),
-  which make prose seem generic or machine-drafted.
-- [Vary the punctuation, the bullets, and the length of paragraphs](avoid-cliches.qmd#formatting-habits):
-  no em-dash as the default connector,
-  no bold label on every bullet,
-  and no emoji in headings.
-- [Describe what something does instead of promoting it](avoid-cliches.qmd#tone),
-  and [hedge](citations-evidence.qmd#def-hedge) only when the evidence is mixed, not by habit. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
-- [Picture both images when two metaphors describe the same subject](avoid-cliches.qmd#mixed-metaphors).
-  If no single object could match both, write the literal claim.
-- [Match quantifiers such as "some" to the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts):
-  understating your own role misleads as much as overstating it.
-- [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
-- [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 
 ## Writing for every reader
 
@@ -683,7 +683,7 @@ Follow its link for the reasons and the exceptions.
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.
 
-# Papers
+# Papers and presentations {#papers}
 
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
   of a research paper,
@@ -1180,6 +1180,37 @@ Follow its link for the reasons and the exceptions.
 - [Do not formally acknowledge material borrowed from your own work](citations-evidence.qmd#material-from-your-own-work),
   and remove any existing credit to your own work, but keep what that work itself credits.
 
+## Page layout
+
+- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
+  and put separate topics on separate pages.
+  Redirect moved ids instead of leaving stub sections that only say where content went.
+- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
+  each linked to the div that states it.
+- [Aim for about five sibling headings](teaching-layout.qmd#keep-sibling-headings-to-about-five) under one parent heading,
+  and split or group the headings when there are more than seven.
+- [Fold a section of one short paragraph](teaching-layout.qmd#fold-a-one-paragraph-section-into-its-neighbor)
+  into the section that it qualifies or follows.
+- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
+  and aim to fit each slide on one screen, even in a deck that can scroll.
+  Do not force it: split a slide, shrink a figure, or trim prose
+  only where that improves the slide,
+  and otherwise leave it long, with a reason.
+- [Keep a deck's text at the default size of its theme, or larger](teaching-layout.qmd#keep-slide-text-at-its-default-size).
+  Do not set Quarto's `smaller: true` for a deck,
+  do not give one slide the `.smaller` class,
+  and do not lower the base font size in a custom theme,
+  even to make a dense slide fit.
+  Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is.
+  Before and after you change a deck's text size,
+  look at every slide of the rendered deck,
+  in a light palette and a dark one,
+  and count the slides that scroll.
+- [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
+  and one short label.
+- [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),
+  and put the most atomic row of each table first.
+
 ## Exercises for students
 
 - [Ask the question before giving the definition](exercises.qmd#exm-exercise-before-definition). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
@@ -1225,37 +1256,6 @@ Follow its link for the reasons and the exceptions.
   and change the numbers or data before you grade a version whose solution the notes once showed.
 - [Leave a step to the reader only as an exercise](exercises.qmd#leave-a-step-to-the-reader-only-as-an-exercise).
 - [Revisit earlier units in later exercises](exercises.qmd#revisit-earlier-units-in-later-exercises).
-
-## Page layout
-
-- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
-  and put separate topics on separate pages.
-  Redirect moved ids instead of leaving stub sections that only say where content went.
-- [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
-  each linked to the div that states it.
-- [Aim for about five sibling headings](teaching-layout.qmd#keep-sibling-headings-to-about-five) under one parent heading,
-  and split or group the headings when there are more than seven.
-- [Fold a section of one short paragraph](teaching-layout.qmd#fold-a-one-paragraph-section-into-its-neighbor)
-  into the section that it qualifies or follows.
-- Follow the [Structure slides for the reader](teaching-layout.qmd#structure-slides-for-the-reader) section,
-  and aim to fit each slide on one screen, even in a deck that can scroll.
-  Do not force it: split a slide, shrink a figure, or trim prose
-  only where that improves the slide,
-  and otherwise leave it long, with a reason.
-- [Keep a deck's text at the default size of its theme, or larger](teaching-layout.qmd#keep-slide-text-at-its-default-size).
-  Do not set Quarto's `smaller: true` for a deck,
-  do not give one slide the `.smaller` class,
-  and do not lower the base font size in a custom theme,
-  even to make a dense slide fit.
-  Text that the theme itself sets smaller, such as a figure caption or a callout, can stay as it is.
-  Before and after you change a deck's text size,
-  look at every slide of the rendered deck,
-  in a light palette and a dark one,
-  and count the slides that scroll.
-- [Give each row of a note sheet one formula](teaching-layout.qmd#give-each-concept-in-a-note-sheet-its-own-row)
-  and one short label.
-- [Put the most complex section of a note sheet first](teaching-layout.qmd#order-a-note-sheet-from-complex-sections-to-atomic-rows),
-  and put the most atomic row of each table first.
 
 ## Code for students
 
