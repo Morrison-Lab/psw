@@ -1,0 +1,42 @@
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+A menu's groups help a reader
+only when the name of each group tells the reader which pages are in it.
+Make three checks on each group:
+
+- **The name covers every page in the group.**
+  Move a page that the name does not cover to the group that does cover it.
+  When no group covers it, make a new group for it and the other pages on its topic.
+  When it is the only page on its topic, link it directly in the menu.
+- **The group holds one topic.**
+  Split a group whose name joins topics that belong to different subjects.
+  Keep a name whose nouns name parts of one subject.
+  "Claims and evidence" names two parts of one argument,
+  and "Papers and presentations" names two ways to report one study.
+- **The name says what the pages are about.**
+  A name such as "Other" says only that the pages are not in another group.
+
+The [rule on one-page modules](#navigation-groups), later in this chapter, gives the reason for the direct link.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
+::: {#exm-page-groups}
+# Naming menu groups for their topics
+<!-- no-figure: the example is a pair of menus, shown as quoted text -->
+The [groups in this guide's menu](intro.qmd#how-the-book-is-organized) once included one with 11 chapters on three topics,
+and one whose name began with "Other".
+The example leaves out the groups whose chapters stayed the same.
+
+> ❌ "Terms, notation, and evidence", with 11 chapters; <!-- check-term-links: allow: names of menu groups, not uses of the term -->
+> "Papers and presentations", with four chapters about papers and talks,
+> and one about choosing writing tools;
+> "Other kinds of writing", with seven chapters about teaching, one about software,
+> and one about writing to clarify your thinking.
+>
+> ✅ "Terms", "Mathematics", "Claims and evidence", "Papers and presentations", "The writing process", and "Teaching materials", <!-- check-term-links: allow: names of menu groups, not uses of the term -->
+> with a direct link to the chapter about software.
+
+In the ❌ menu,
+a reader who wants the chapters on teaching finds no name that mentions teaching.
+In the ✅ menu, which [psw#1071](https://github.com/Morrison-Lab/psw/pull/1071) introduced,
+the chapters on teaching have a group of their own,
+and "The writing process" holds the chapter on tools and the one on writing to clarify your thinking.
+:::

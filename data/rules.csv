@@ -274,6 +274,8 @@ write-a-descriptive-heading,Write a descriptive heading,organizing-a-document.qm
 no-links-in-div-titles,Keep hyperlinks out of div titles,organizing-a-document.qmd,no-links-in-div-titles,2026-12-23,psw#916,,shared/writing/hyperlink-liberally.md,check-heading-titles,
 and-in-headings,Give each heading one topic,organizing-a-document.qmd,and-in-headings,2026-12-10,psw#802,,,check-heading-titles,
 one-topic-per-page,Give each page one topic,organizing-a-document.qmd,one-topic-per-page,2026-12-22,psw#881,,shared/writing/grouping-levels.md,,"A page title that joins two nouns with ""and"""
+group-by-topic,Put each topic where a reader looks for it,organizing-a-document.qmd,group-by-topic,2026-12-28,psw#1081,,shared/writing/reorganize-prose.md,,no
+page-groups,Name each menu group for the topic its pages share,organizing-a-document.qmd,page-groups,2026-12-28,psw#1081,,shared/writing/grouping-levels.md,,A menu group name that joins nouns (for review)
 heading-levels,Heading levels,organizing-a-document.qmd,heading-levels,2026-11-01,psw#436,,shared/writing/grouping-levels.md,check-heading-levels check-heading-siblings,
 navigation-groups,Link a one-page module directly in the navigation,organizing-a-document.qmd,navigation-groups,2026-12-09,psw#799,,shared/writing/grouping-levels.md,check-heading-siblings,
 keep-a-road-map-in-step-with-the-document,Keep a road map in step with the document,organizing-a-document.qmd,keep-a-road-map-in-step-with-the-document,2026-12-04,psw#774,,,,A road map whose links are not in the order of the sections

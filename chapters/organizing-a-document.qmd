@@ -17,11 +17,12 @@ format:
 
 This chapter gives the rules for organizing any document,
 such as a paper, a report, a set of lecture notes, or a website.
-They cover four subjects:
+They cover five subjects:
 
-- what a heading or a div's title says, and how many topics one section or one page holds;
+- what a heading or a div's title says, and how many topics one section holds;
+- how to divide content among pages, and how to group the pages;
 - how the levels of headings fit together;
-- how to group and order the pages in a website's menu,
+- how to order the pages in a website's menu,
   and how to keep the paragraph that lists a document's sections up to date;
 - how to order the text so that each part follows from what comes before it,
   how to check that it does not contradict itself,
@@ -39,9 +40,21 @@ The [Paper organization](paper-organization.qmd) chapter gives the rules for the
 
 {{< include organizing-a-document/and-in-headings.qmd >}}
 
+# Pages and menu groups <!-- check-and-in-titles: allow: a menu group is a group of pages, so the two are one topic --> <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
+
+A reader looks for a topic by its page's title and by the page's place in a menu.
+
 ## Give each page one topic {#one-topic-per-page}
 
 {{< include organizing-a-document/one-topic-per-page.qmd >}}
+
+## Put each topic where a reader looks for it {#group-by-topic}
+
+{{< include organizing-a-document/group-by-topic.qmd >}}
+
+## Name each menu group for the topic its pages share {#page-groups}
+
+{{< include organizing-a-document/page-groups.qmd >}}
 
 # Heading levels
 
