@@ -1474,6 +1474,27 @@ Follow its link for the reasons and the exceptions.
   When you cannot check the answer,
   say what you did not check, why, and who will check it.
 - [Comment why, not what](software-text.qmd#comment-code-sparingly).
+- [Answer a newcomer's questions in the README](software-text.qmd#readme), in this order: <!-- check-title-references: allow: the entry states the rule itself -->
+  - what kind of project it is and what it does, in one sentence,
+    with a link to its website or paper if it has one
+  - what problem it solves, and how it differs from the alternatives
+  - whether it is being developed, finished, or no longer maintained
+  - how to start: the installation commands and a short example with output for software,
+    the first file to open or run for a dataset or an analysis,
+    or a link to the published version of a book or a website
+  - where to find the full documentation, get help, and report a problem
+  - who maintains it, its license, and how to cite it and contribute
+
+  Keep it short,
+  and link longer documents.
+  Before you publish its commands,
+  run them in a fresh clone on a computer or in a container that has never run the project.
+  Update it in the same pull request as the change that makes it wrong.
+  For the analysis behind a paper, also say how to get the data,
+  the order of the scripts, which script makes each table and figure, and the software versions.
+  For a dataset, also say who collected it, when, where, and how,
+  how the files were made from the raw data, and what each file holds,
+  and define each variable with its units and missing-value codes.
 - [Write release notes by their effect on the user](software-text.qmd#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](software-text.qmd#decide-writing-style-here-not-by-imitation),
   not from a neighboring page.

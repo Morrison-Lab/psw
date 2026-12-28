@@ -324,6 +324,7 @@ settle-each-question-you-raise,Settle each question you raise,software-text.qmd,
 decide-writing-style-here-not-by-imitation,"Decide writing style here, not by imitation",software-text.qmd,decide-writing-style-here-not-by-imitation,2026-11-10,psw#562,,shared/workflow/ad-hoc-choices-are-not-conventions.md,,no
 comment-code-sparingly,Comment code sparingly,software-text.qmd,comment-code-sparingly,2026-10-15,psw#210,,,,A comment that repeats the words of the line under it
 check-cran-before-you-name-an-r-package,Check CRAN before you name an R package,software-text.qmd,check-cran-before-you-name-an-r-package,2026-10-16,psw#231,,,,A new package whose name is already on CRAN
+readme,Answer a newcomer's questions in the README,software-text.qmd,readme,2026-12-28,psw#1085,,,,A README that names no license or a software README with no install command
 write-release-notes-for-the-user,Write release notes for the user,software-text.qmd,write-release-notes-for-the-user,2026-10-15,psw#210,,,,A release note that names an internal function or file
 nest-document-source-files-by-heading-level,Nest document source files by heading level,software-text.qmd,nest-document-source-files-by-heading-level,2026-11-03,psw#474,,,,An include file whose folder does not match its heading
 distinguish-estimands-from-estimators,Distinguish estimands from estimators,statistical-terms.qmd,distinguish-estimands-from-estimators,2026-12-25,psw#973,,,,An estimator that is defined before its estimand
