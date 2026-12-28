@@ -36,6 +36,7 @@ project:
     - "!chapters/naming-terms/"
     - "!chapters/referring-to-terms/"
     - "!chapters/slides-posters-figures/"
+    - "!chapters/software-text/"
     - "!chapters/statistical-terms/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
