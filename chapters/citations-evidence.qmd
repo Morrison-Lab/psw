@@ -165,6 +165,7 @@ and the definition itself still comes from your own text and its traditional ref
 Decide which words to take from a source,
 check them against it,
 and present them without drawing attention away from the content.
+When an AI tool drafted some of your text, say so.
 
 {{< slidebreak >}}
 
@@ -214,6 +215,12 @@ this keeps a single source of truth and improves concision.
 ### Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
 
 {{< include citations-evidence/check-bulk-drafted-text.qmd >}}
+
+{{< slidebreak >}}
+
+## Say when an AI tool drafted the text {#say-when-ai-drafted}
+
+{{< include citations-evidence/say-when-ai-drafted.qmd >}}
 
 {{< slidebreak >}}
 
