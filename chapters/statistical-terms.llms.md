@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Words such as “error”, “mean”, and “[intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept)” each name more than one quantity. This chapter gives the rules for saying which one you mean. The [Defining terms clearly](../chapters/defining-terms.llms.md) chapter gives the rules for definitions of every kind.
+Words such as “error”, “mean”, and “[intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept)” each name more than one quantity. This chapter gives the rules for saying which one you mean, and for naming quantities, [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution)s, models, and the methods that fit them. The [Defining terms clearly](../chapters/defining-terms.llms.md) chapter gives the rules for definitions of every kind.
 
 # 1 Quantities that a study estimates
 
@@ -65,27 +65,70 @@ For example, write “the prediction error on the validation set”, or “the e
 
 A bare “mean” or “average” does not say whether it is a quantity of the population or a value computed from one sample. Write “population mean” for the expected value of a distribution, and “[sample mean](../chapters/defining-terms.llms.md#def-sample-mean)” for the average of the observed values. Write “population average” and “sample average” in the same way. Prefer “mean” with the qualifier to “average”. Keep the qualifier in each full term: “population mean squared error”, “sample root mean squared error”, “population mean absolute error” ([do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term)). A term that already says which, such as “mean function” or “running mean”, needs no extra word, and neither does expected value notation such as $\E{\Outvar}$. For example, write “the sample mean of the training outcomes estimates the population mean of the outcome”, not “the mean estimates the mean”. Drop the qualifier only when it is completely clear from context, such as inside a definition that has already said which one it concerns. When in doubt, keep it.
 
+## 1.5 Name a quantity for what it is
+
+A name should say what kind of thing the quantity is. Each kind of quantity has its own name:
+
+- **A variance** measures spread.
+- **A risk** is an expected loss.
+- **An error** is a realized difference between a prediction and an outcome.
+
+Calling a variance an error, or calling a quantity “irreducible” without saying given what, misleads the reader.
+
+For example, the variance of the outcome given the inputs is the *residual variance*. It is a component of the expected squared prediction error, not an error, and it is irreducible only given the inputs the model uses: a further input that predicts the outcome reduces it.
+
+> ❌ The irreducible error is the part no model can remove.
+>
+> ✅ The residual variance is the part no model using the same inputs can remove.
+
+Mention the common name once, as an alias in the definition, and use the accurate [term](../chapters/defining-terms.llms.md#def-term) everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.
+
 # 2 Fitted models
 
-These rules cover the words, symbols, and LaTeX macros for a [fitted model](https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model), its parts, and its [predictions](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value).
+These rules cover the words, symbols, and LaTeX macros for a [fitted model](https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model), its parts, its [predictions](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value), and the method that produces it.
 
-## 2.1 Make the fitted model the subject, not the fitting procedure
+## 2.1 Name the model and the fitting method separately
+
+A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:
+
+- the distribution of the outcome;
+- the link function;
+- the mean structure;
+- any random effects or hierarchy.
+
+The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as *Bayesian* or *frequentist* describes the method, never the model (Ezra, 2026-09-28).
+
+> ❌ We fit a Bayesian logistic regression model.
+>
+> ✅ We fit a logistic regression model by Bayesian inference.
+
+The [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) belongs to Bayesian inference, not to the model. So does a [hyperprior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-hyperprior) on the top-level parameters of a [hierarchical model](https://morrison-lab.github.io/sds/bayesian-inference.html#def-hierarchical-model). Write “a hierarchical model fitted by Bayesian inference”, not “a Bayesian hierarchical model”.
+
+A phrase is fine when it names only a method, such as *Bayesian inference* or *the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle) of* $\coef{j}$. So is a phrase that names something done across models, such as *Bayesian model comparison*.
+
+Rewording around the paradigm word does not fix a sentence that still credits the method with a property of the model:
+
+> ❌ A [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) model whose parameters are estimated by Bayesian inference is probabilistic.
+>
+> ✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.
+
+## 2.2 Make the fitted model the subject, not the fitting procedure
 
 A [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value), an error, a [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias), and a [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) are all properties of fitted models, so a sentence about them has a fitted model as its subject, and a choice among candidates is a choice among fitted models. Write “the fitted model predicts”, “the prediction of the fitted model at $\predvar$”, and “choose among fitted models”, and never “the procedure predicts” or “choose among procedures”. Name the fitting procedure only when the sentence is about how a fitted model is built: the inputs that the procedure needs, the computing time it takes, or an expectation over the training sets to which it is applied. In math, denote the fitted model by $\fitmodf{\trainset}$, the model that the procedure produces from the training set, and reserve $\fitproc$ for the procedure itself. Where the training set is not salient, denote the fitted model by $\fitted$ instead, the symbol that the [Write a predicted value with the predicted-value macro](#write-a-predicted-value-with-the-predicted-value-macro) section builds on. For example, write “the bias of the prediction $\predval$”, not “the bias of $\fitproc$”.
 
-## 2.2 Use “prediction rule” only for a fitted model in its role as a predictor
+## 2.3 Use “prediction rule” only for a fitted model in its role as a predictor
 
 Not every fitted model is used to predict outcomes, so “prediction rule” is a narrower [term](../chapters/defining-terms.llms.md#def-term), not another name for “fitted model”. Define it in its own `#def-prediction-rule` div as a fitted model that is used to predict outcomes at a new covariate value, and link it to that definition at its first use. Write “the fitted model” for a sentence about the model itself, such as its form, its [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter), or its fit to the [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set). Write “the prediction rule” only where the sentence needs the role of predicting a new outcome to tell it from other uses of the fitted model. The verb does not change the term: keep writing “the fitted model predicts”, as the [Make the fitted model the subject, not the fitting procedure](#make-the-fitted-model-the-subject-not-the-fitting-procedure) section requires. For example, write “the fitted model has slope 2” and “a clinic uses the prediction rule for new patients”, and not “the prediction rule has slope 2”. If the notes once defined “prediction rule” as a span inside the fitted model’s definition, keep that anchor on the new div, so that links to it still land there.
 
-## 2.3 Write a predicted value with the predicted-value macro
+## 2.4 Write a predicted value with the predicted-value macro
 
 A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro `\predval` takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro `\predvalf{\predvar}` takes a covariate value $\predvar$ and prints the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\predvalf{\predvar}$, a value of the outcome’s type. The macro `\candpredvalf{\icand}{\predvar}` takes a candidate index $\icand$ and a covariate value $\predvar$, and prints the prediction of candidate $\icand$’s fitted model at $\predvar$. Write `\predvalf` or `\candpredvalf` whenever the equation or the sentence names the covariate value elsewhere, as [Show the argument on both sides](../chapters/functions-variables.llms.md#exm-argument-both-sides) requires, and write its [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) over training sets as `\Epredvalf{\predvar}`, not `\Epredval`. For example, write $\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}$, not $\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}$. Write `\predval` only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction $\predval$” in a sentence about predictions in general. Never write $\fitproc\paren{\predvar; \trainset}$ or $\candproc{\icand}\paren{\predvar; \trainset}$.
 
-## 2.4 Apply a function to its argument with the macro’s f form
+## 2.5 Apply a function to its argument with the macro’s f form
 
 Where a macro names a function, such as a fitting procedure, the macro with an `f` ending applies it to its argument, so write the application with that macro and not with a hand-typed `\paren`. For example, the fitted model that $\fitproc$ gives on the training set $\trainset$ is $\fitprocf{\trainset}$, and never $\fitproc\paren{\trainset}$. The same holds for an operator and every delimiter macro (`\paren`, `\sb`, `\cb`, `\set`, `\abs`, `\norm`, and `\angb`), and for an alias of the operator: write $\E{\outvar}$, and never $\Ep\sb{\outvar}$. Before adding an f form, check that no macro already prints the notation: `\candfitted{\icand}` already prints the fitted model of candidate $\icand$, and a second macro for the same notation is not an f form. When no macro prints the notation, create the f form in the macros repository first, in the same session, then bump the pin and use it, as for any new macro. A missing f form is never a reason to type the operator and the delimiter separately.
 
-## 2.5 Tell the intercept of a function from the intercept term of an expression
+## 2.6 Tell the intercept of a function from the intercept term of an expression
 
 The [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept) of a function and the [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) of an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) are different objects (Ezra, 2026-11-22). The intercept of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemeanfn$ is one of its values: the number $\truemeanfnf{0}$, where the graph of $\truemeanfn$ crosses the vertical axis. The intercept term of an expression is one of its terms: the constant term, such as $\intcoef$ in $\intcoef + \coef{\predvar} \predvar$. The two are equal only when every other term is zero at zero input. With age centered at 40, as in $\truemeanfnf{\predvar} \eqdef \intcoef + \coef{\predvar} \paren{\predvar - 40}$, the intercept term $\intcoef$ is the mean outcome at age 40, and the intercept of $\truemeanfn$ is $\truemeanfnf{0} = \intcoef - 40 \coef{\predvar}$, the mean outcome at age 0. So never write a bare “intercept”: write “the intercept term”, or “the intercept term $\intcoef$”, for the term or its parameter, including the constant parameter of a neural network unit. Write “the intercept of $\truemeanfn$”, “$\truemeanfnf{0}$”, or “the y-intercept” for the value.
 
@@ -94,5 +137,40 @@ The [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-
 > ✅ Center age at 40, so that the intercept term $\intcoef$ is the mean outcome at age 40.
 
 The ❌ sentence is true of the intercept term and false of the intercept of $\truemeanfn$, so a reader who takes the second meaning reads a false claim. The [`check-avoided-words`](https://github.com/Morrison-Lab/gha/tree/main/check-avoided-words) check warns on a bare “intercept” in a line that a pull request adds ([gha#2181](https://github.com/Morrison-Lab/gha/pull/2181)).
+
+# 3 Words with other meanings
+
+The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.
+
+## 3.1 Call the distribution Gaussian
+
+The word *normal* names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means *typical*. When the subject is the distribution, *Gaussian* has no such competing meaning in the same context, so use it.
+
+> ❌ The errors need not be normal.
+>
+> ✅ The errors need not be Gaussian.
+
+Use the same word in every phrase built on the distribution:
+
+- Write *Gaussian distribution*, not *normal distribution*.
+- Write *standard Gaussian*, not *standard normal*.
+- Write *multivariate Gaussian*, not *multivariate normal*.
+- Write *the errors are Gaussian*, not *the errors are normally distributed*.
+
+Keep *normal* where it names a different concept, as in the *normal equations*. Keep *normal* in a quoted title or a cited name, such as `rnorm` in R, where you report what the source calls it.
+
+## 3.2 Call the exponentiated coefficient an odds multiplier
+
+In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model, a change $\diff \vpredvar$ in the predictors multiplies the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) by $\e{\dprod{\vcoef}{\diff \vpredvar}}$, and a one-unit increase in predictor $j$ multiplies them by $\e{\coef{j}}$. Call that number the *odds multiplier* of the change, not the *odds factor* (Ezra, 2026-11-12). *Multiplier* says what the number does to the odds, while *factor* already has other meanings in these notes:
+
+- a [categorical variable](https://morrison-lab.github.io/sds/data.html#def-categorical-var) in R;
+- a latent variable in factor analysis;
+- a number that divides another.
+
+> ❌ The odds factor of a one-unit increase in age is $\e{\coef{\text{age}}}$.
+>
+> ✅ The odds multiplier of a one-unit increase in age is $\e{\coef{\text{age}}}$.
+
+The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
 
 Back to top

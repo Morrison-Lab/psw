@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too. The [Writing for teaching](../chapters/teaching.llms.md) chapter covers the notes that prepare students for the exam. The [Writing exercises](../chapters/exercises.llms.md) chapter covers the exercises that students practice on.
+An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too, as does the section on [rubrics](#write-grading-rubrics-as-checklists). The [Writing for teaching](../chapters/teaching.llms.md) chapter covers the notes that prepare students for the exam. The [Writing exercises](../chapters/exercises.llms.md) chapter covers the exercises that students practice on.
 
 # 1 State each learning objective as a task
 
@@ -81,14 +81,47 @@ Read the table in both directions.
 - **From objective to question**: an objective with no question on any assessment is never tested, so add a question or drop the objective.
 - **From question to objective**: a question with no objective tests something the course did not promise, so add the objective and its practice, or cut the question.
 
-# 4 Ask for one task per question
+# 4 Write each question with its rubric
+
+## 4.1 Ask for one task per question
 
 The [Pair each exercise with its solution](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution) section splits a multipart exercise into separate exercises. An exam question may keep its parts, but give each part one task. A part that asks a student to “fit the model, interpret it, and check its assumptions” earns one score for three skills, so the score does not show which skill the student lacks. Split it into three parts, each with its own points.
 
 - **State the points beside each part**, so students can divide their time.
 - **Avoid chains of dependent parts.** When part (b) needs the number from part (a), supply a different number to use in part (b), such as “Suppose instead that the [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) is 2.5”. Then one early mistake does not cost the student both parts, and part (b) does not give away the answer to part (a).
 - **Say what form the answer takes**, such as one number with its units, one sentence, or a sketch.
-- **Write the solution and its rubric with the question.** The [Write grading rubrics as checklists](../chapters/teaching.llms.md#write-grading-rubrics-as-checklists) section gives the form.
+- **Write the solution and its rubric with the question.** The [Write grading rubrics as checklists](#write-grading-rubrics-as-checklists) section gives the form.
+
+## 4.2 Write grading rubrics as checklists
+
+Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
+
+- Write one checklist item per observable criterion, and put its points first.
+- Make the points of the items sum to the question’s points, and state that total in the line that introduces the checklist.
+- Write each item so that it is either met or not met. Name the answer or the evidence that meets the criterion, as in “cites the gap between training and CV MSE”.
+- List an acceptable alternative answer as a sub-bullet without points under the item it also satisfies, so the items still sum to the question’s points. Do not put the alternative in a separate paragraph.
+- Keep the rubric in the solution, after the answer, so a course that withholds solutions from students withholds the rubric too.
+- Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.
+- Turn the rubric of a report or project into a checklist for peer review ([Timbers and Çetinkaya-Rundel 2026](#ref-timbers2026ten), rule 8). Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.
+
+> **NOTE:**
+>
+> **Example 3 (A rubric as a checklist)**  
+>
+> > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
+>
+> > ✅
+> >
+> > ``` markdown
+> > Grading (6 points):
+> >
+> > - [ ] 2 points: gives $\vresid = \tp{[-1, -1, 1]}$.
+> > - [ ] 1 point: computes $\dprod{\vx}{\vresid} = 0$.
+> > - [ ] 3 points: says $\vresid$ is orthogonal to $\vx$
+> >   and links this orthogonality to the normal equation.
+> > ```
+>
+> The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
 
 # 5 Prepare the exam paper
 
@@ -121,7 +154,7 @@ When the exam allows a scientific calculator:
 
 > **NOTE:**
 >
-> **Example 3 (A printed value that answers the question)**  
+> **Example 4 (A printed value that answers the question)**  
 >
 > R’s [`UCBAdmissions` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html) ([Bickel et al. 1975](#ref-bickel1975sex)) count the applicants to the six largest graduate departments at Berkeley in 1973.
 >
@@ -145,7 +178,7 @@ When you [work the exam as a student](#work-the-exam-as-a-student), use only a c
 
 > **NOTE:**
 >
-> **Example 4 (Distractors that each show one mistake)**  
+> **Example 5 (Distractors that each show one mistake)**  
 >
 > > ✅ What is the median of 9, 3, 8, 1, and 4?
 > >
@@ -189,7 +222,7 @@ Two more clues show only when you read the exam as a whole ([Jennings et al. 201
 
 > **NOTE:**
 >
-> **Example 5 (Options that give the answer away)**  
+> **Example 6 (Options that give the answer away)**  
 >
 > > ❌ What is the median of 9, 3, 8, 1, and 4?
 > >
@@ -197,7 +230,7 @@ Two more clues show only when you read the exam as a whole ([Jennings et al. 201
 > > - 1,000
 > > - 4, because it is the middle value once the list is sorted from smallest to largest
 >
-> The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in [Example 4](#exm-distractor) remove both clues.
+> The two [distractor](#def-distractor)s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in [Example 5](#exm-distractor) remove both clues.
 
 The same guidelines warn that other flaws can make a question harder without testing the objective:
 
@@ -227,6 +260,8 @@ Ezekiel, Mordecai. 1930. *Methods of Correlation Analysis*. Wiley.
 Jennings, David, Tim McMahon, and Paul Surgenor. 2013. *Assessment in Practice*. UCD Teaching; Learning, University College Dublin. <https://hub.teachingandlearning.ie/resource/assessment-in-practice/>.
 
 Rush, Bonnie R., David C. Rankin, and Brad J. White. 2016. “The Impact of Item-Writing Flaws and Item Complexity on Examination Item Difficulty and Discrimination Value.” *BMC Medical Education* 16 (1): 250. <https://doi.org/10.1186/s12909-016-0773-3>.
+
+Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. “Ten Simple Rules for Teaching Data Science.” *PLOS Computational Biology* 22 (6): e1014338. <https://doi.org/10.1371/journal.pcbi.1014338>.
 
 Vyas, Rashmi, and Avinash Supe. 2008. “Multiple Choice Questions: A Literature Review on the Optimal Number of Options.” *The National Medical Journal of India* 21 (3): 130–33. <https://pubmed.ncbi.nlm.nih.gov/19004145/>.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
@@ -46,7 +46,7 @@ Some names the literature has fixed are technically wrong, such as “linear reg
 >
 > ✅ An *orthogonal matrix* has orthonormal columns. The name is a misnomer: “orthonormal matrix” would describe the columns, but “orthogonal” describes the map, which preserves lengths and angles.
 
-No pattern check can tell a misleading name from an accurate one, so a reviewer enforces this rule (see the [Name a quantity for what it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is) section).
+No pattern check can tell a misleading name from an accurate one, so a reviewer enforces this rule (see the [Name a quantity for what it is](../chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) section).
 
 # 2 One definition for each concept
 

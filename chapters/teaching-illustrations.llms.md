@@ -4,17 +4,17 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Teaching materials illustrate each idea with an example, usually on real data, and with a figure. This chapter gives the rules for the data, and for the examples and figures that show each idea. These rules apply to lecture notes, slides, labs, and problem sets. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives other rules for teaching materials.
+Teaching materials illustrate each idea with an example, usually on real data, and with a figure. This chapter gives the rules for the data, for the lists and tables that a page builds from a data file, and for the examples and figures that show each idea. These rules apply to lecture notes, slides, labs, and problem sets. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives other rules for teaching materials.
 
 # 1 Working with data
 
-These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, and how to pair an exploratory analysis with plots.
+These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, how to pair an exploratory analysis with plots, and how to store a list or a table.
 
 ## 1.1 Use real data and compute every number
 
@@ -106,6 +106,16 @@ These rules cover the numbers that you invent. When you adapt an example from a 
   - **A trend or a relationship:** a scatterplot or time plot.
 - Do not limit an exploratory analysis to counts and correlations. A plot shows the shape, the outliers, and the trend that one number hides.
 - Give each plot the figure treatment in [Make figures accessible](#make-figures-accessible).
+
+## 1.4 Store structured data in structured formats
+
+This rule applies to all teaching materials, in every course and every teaching repository.
+
+- Keep a list or table of like items, such as courses, readings, channels or glossary [term](../chapters/defining-terms.llms.md#def-term)s, in a CSV, YAML or JSON file with one record per item. The page reads the file and builds the table or list with a short function, instead of holding a hand-written Markdown table.
+- A data file can be counted, filtered, sorted and reused by another page, and a new row is a one-line change that a reviewer recognizes as a data change.
+- List the file under the page’s `resources:` when the site publishes it.
+- Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
+- A short list that no other page reads can stay as prose.
 
 # 2 Showing each idea
 

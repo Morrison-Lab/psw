@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 07:27:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 07:38:31 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -559,7 +559,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </section>
 <section class="slide level2">
 
-<p>A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time.</p>
+<p>A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time. The <a href="../chapters/statistical-terms.html">Naming statistical quantities</a> chapter gives the rules for the names of quantities, <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>s, models, and the methods that fit them.</p>
 </section>
 <section class="slide level2">
 
@@ -584,91 +584,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </section>
 <section class="slide level2">
 
-<h3 data-number="3.2" id="call-the-distribution-gaussian"><span class="header-section-number">3.2</span> Call the distribution Gaussian</h3>
-</section>
-<section class="slide level2">
-
-<p>The word <em>normal</em> names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means <em>typical</em>. When the subject is the distribution, <em>Gaussian</em> has no such competing meaning in the same context, so use it.</p>
-<blockquote>
-<p>❌ The errors need not be normal.</p>
-<p>✅ The errors need not be Gaussian.</p>
-</blockquote>
-<p>Use the same word in every phrase built on the distribution:</p>
-<ul>
-<li>Write <em>Gaussian distribution</em>, not <em>normal distribution</em>.</li>
-<li>Write <em>standard Gaussian</em>, not <em>standard normal</em>.</li>
-<li>Write <em>multivariate Gaussian</em>, not <em>multivariate normal</em>.</li>
-<li>Write <em>the errors are Gaussian</em>, not <em>the errors are normally distributed</em>.</li>
-</ul>
-<p>Keep <em>normal</em> where it names a different concept, as in the <em>normal equations</em>. Keep <em>normal</em> in a quoted title or a cited name, such as <code>rnorm</code> in R, where you report what the source calls it.</p>
-</section>
-<section class="slide level2">
-
-<h3 data-number="3.3" id="call-the-exponentiated-coefficient-an-odds-multiplier"><span class="header-section-number">3.3</span> Call the exponentiated coefficient an odds multiplier</h3>
-</section>
-<section class="slide level2">
-
-<p>In a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model, a change <span class="math inline">\(\diff \vpredvar\)</span> in the predictors multiplies the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds">odds</a> by <span class="math inline">\(\e{\dprod{\vcoef}{\diff \vpredvar}}\)</span>, and a one-unit increase in predictor <span class="math inline">\(j\)</span> multiplies them by <span class="math inline">\(\e{\coef{j}}\)</span>. Call that number the <em>odds multiplier</em> of the change, not the <em>odds factor</em> (Ezra, 2026-11-12). <em>Multiplier</em> says what the number does to the odds, while <em>factor</em> already has other meanings in these notes:</p>
-<ul>
-<li>a <a href="https://morrison-lab.github.io/sds/data.html#def-categorical-var">categorical variable</a> in R;</li>
-<li>a latent variable in factor analysis;</li>
-<li>a number that divides another.</li>
-</ul>
-<blockquote>
-<p>❌ The odds factor of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
-<p>✅ The odds multiplier of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
-</blockquote>
-<p>The symbol stays <span class="math inline">\(\oddsfactor\)</span>, written with the shared <code>\oddsfactor</code> macro: the rule is about the word in the prose, not the macro’s name.</p>
-</section>
-<section class="slide level2">
-
-<h3 data-number="3.4" id="name-the-model-and-the-fitting-method-separately"><span class="header-section-number">3.4</span> Name the model and the fitting method separately</h3>
-</section>
-<section class="slide level2">
-
-<p>A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:</p>
-<ul>
-<li>the distribution of the outcome;</li>
-<li>the link function;</li>
-<li>the mean structure;</li>
-<li>any random effects or hierarchy.</li>
-</ul>
-<p>The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as <em>Bayesian</em> or <em>frequentist</em> describes the method, never the model (Ezra, 2026-09-28).</p>
-<blockquote>
-<p>❌ We fit a Bayesian logistic regression model.</p>
-<p>✅ We fit a logistic regression model by Bayesian inference.</p>
-</blockquote>
-<p>The <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior">prior</a> belongs to Bayesian inference, not to the model. So does a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-hyperprior">hyperprior</a> on the top-level parameters of a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-hierarchical-model">hierarchical model</a>. Write “a hierarchical model fitted by Bayesian inference”, not “a Bayesian hierarchical model”.</p>
-<p>A phrase is fine when it names only a method, such as <em>Bayesian inference</em> or <em>the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle">maximum likelihood estimate</a> of <span class="math inline">\(\coef{j}\)</span></em>. So is a phrase that names something done across models, such as <em>Bayesian model comparison</em>.</p>
-<p>Rewording around the paradigm word does not fix a sentence that still credits the method with a property of the model:</p>
-<blockquote>
-<p>❌ A <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression">linear regression</a> model <!-- check-term-links: allow: quoted counter-example, and the link targets the sds definition of linear regression --> whose parameters are estimated by Bayesian inference is probabilistic.</p>
-<p>✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.</p>
-</blockquote>
-</section>
-<section class="slide level2">
-
-<h3 data-number="3.5" id="name-a-quantity-for-what-it-is"><span class="header-section-number">3.5</span> Name a quantity for what it is</h3>
-</section>
-<section class="slide level2">
-
-<p>A name should say what kind of thing the quantity is. Each kind of quantity has its own name:</p>
-<ul>
-<li><strong>A variance</strong> measures spread. <!-- check-term-links: allow --></li>
-<li><strong>A risk</strong> is an expected loss. <!-- check-term-links: allow --></li>
-<li><strong>An error</strong> is a realized difference between a prediction and an outcome. <!-- check-term-links: allow --></li>
-</ul>
-<p>Calling a variance an error, or calling a quantity “irreducible” without saying given what, misleads the reader. <!-- check-term-links: allow --></p>
-<p>For example, the variance of the outcome given the inputs is the <em>residual variance</em>. <!-- check-term-links: allow --> It is a component of the expected squared prediction error, not an error, and it is irreducible only given the inputs the model uses: a further input that predicts the outcome reduces it.</p>
-<blockquote>
-<p>❌ The irreducible error is the part no model can remove.</p>
-<p>✅ The residual variance is the part no model using the same inputs can remove. <!-- check-term-links: allow --></p>
-</blockquote>
-<p>Mention the common name once, as an alias in the definition, and use the accurate <a href="../chapters/defining-terms.html#def-term">term</a> everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.</p>
-</section>
-<section class="slide level2">
-
-<h3 data-number="3.6" id="name-a-group"><span class="header-section-number">3.6</span> Name a group instead of saying what it is not</h3>
+<h3 data-number="3.2" id="name-a-group"><span class="header-section-number">3.2</span> Name a group instead of saying what it is not</h3>
 </section>
 <section class="slide level2 scrollable">
 

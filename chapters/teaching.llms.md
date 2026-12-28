@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Four consequences follow for how you write.
 - **Test the reader’s understanding.** Teaching materials include exercises and solutions. A paper does not.
 - **Use the same notation throughout, and state its alternatives.** A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.
 
-The rest of this chapter gives the rules for teaching materials. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Laying out teaching materials](../chapters/teaching-layout.llms.md) chapter gives the rules for pages, headings, slides, and note sheets. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
+The rest of this chapter gives the rules for teaching materials. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Laying out teaching materials](../chapters/teaching-layout.llms.md) chapter gives the rules for pages, headings, slides, and note sheets. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The [Designing assessments](../chapters/assessment.llms.md) chapter gives the rules for exam questions and grading rubrics. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
 
 # 2 Build the lecture from exercises and solutions
 
@@ -288,7 +288,7 @@ When a topic has a well-known misconception, state the misconception, say that i
 
 # 4 Prepare the course materials
 
-Place each topic, choose the datasets, set the assignments, keep lists in data files, write the rubrics, and credit other courses.
+Place each topic, choose the datasets, set the assignments, and credit other courses.
 
 ## 4.1 Put each topic where its readers first need it
 
@@ -318,48 +318,7 @@ Students can ask an AI assistant for a complete solution to any homework problem
 
 Check the reference text itself before naming its datasets. Open the chapter and list the dataset each section uses, rather than recalling them.
 
-## 4.3 Store structured data in structured formats
-
-This rule applies to all teaching materials, in every course and every teaching repository.
-
-- Keep a list or table of like items, such as courses, readings, channels or glossary [term](../chapters/defining-terms.llms.md#def-term)s, in a CSV, YAML or JSON file with one record per item. The page reads the file and builds the table or list with a short function, instead of holding a hand-written Markdown table.
-- A data file can be counted, filtered, sorted and reused by another page, and a new row is a one-line change that a reviewer recognizes as a data change.
-- List the file under the page’s `resources:` when the site publishes it.
-- Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.
-- A short list that no other page reads can stay as prose.
-
-## 4.4 Write grading rubrics as checklists
-
-Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.
-
-- Write one checklist item per observable criterion, and put its points first.
-- Make the points of the items sum to the question’s points, and state that total in the line that introduces the checklist.
-- Write each item so that it is either met or not met. Name the answer or the evidence that meets the criterion, as in “cites the gap between training and CV MSE”.
-- List an acceptable alternative answer as a sub-bullet without points under the item it also satisfies, so the items still sum to the question’s points. Do not put the alternative in a separate paragraph.
-- Keep the rubric in the solution, after the answer, so a course that withholds solutions from students withholds the rubric too.
-- Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.
-- Turn the rubric of a report or project into a checklist for peer review ([Timbers and Çetinkaya-Rundel 2026](#ref-timbers2026ten), rule 8). Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.
-
-> **NOTE:**
->
-> **Example 8 (A rubric as a checklist)**  
->
-> > ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$, three for “orthogonal” with its link to the normal equation.
->
-> > ✅
-> >
-> > ``` markdown
-> > Grading (6 points):
-> >
-> > - [ ] 2 points: gives $\vresid = \tp{[-1, -1, 1]}$.
-> > - [ ] 1 point: computes $\dprod{\vx}{\vresid} = 0$.
-> > - [ ] 3 points: says $\vresid$ is orthogonal to $\vx$
-> >   and links this orthogonality to the normal equation.
-> > ```
->
-> The checklist shows the grader each item to mark and lets a script check that the points sum to the total.
-
-## 4.5 Credit other courses without summarizing them
+## 4.3 Credit other courses without summarizing them
 
 - Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.

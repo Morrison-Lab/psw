@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 07:27:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 07:38:31 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -271,7 +271,7 @@
 </div>
 </div>
 <!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and formulas, which no figure shows -->
-<p>Words such as “error”, “mean”, and “<a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept" class="cross-site-xref">intercept</a>” each name more than one quantity. This chapter gives the rules for saying which one you mean. The <a href="../chapters/defining-terms.html">Defining terms clearly</a> chapter gives the rules for definitions of every kind.</p>
+<p>Words such as “error”, “mean”, and “<a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept" class="cross-site-xref">intercept</a>” each name more than one quantity. This chapter gives the rules for saying which one you mean, and for naming quantities, <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>s, models, and the methods that fit them. The <a href="../chapters/defining-terms.html">Defining terms clearly</a> chapter gives the rules for definitions of every kind.</p>
 </section>
 <section id="quantities-that-a-study-estimates" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Quantities that a study estimates</h2>
@@ -358,35 +358,77 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <section class="slide level2">
 
 <p>A bare “mean” or “average” does not say whether it is a quantity of the population or a value computed from one sample. Write “population mean” for the expected value of a distribution, and “<a href="../chapters/defining-terms.html#def-sample-mean">sample mean</a>” for the average of the observed values. Write “population average” and “sample average” in the same way. Prefer “mean” with the qualifier to “average”. Keep the qualifier in each full term: <!-- check-term-links: allow --> “population mean squared error”, “sample root mean squared error”, “population mean absolute error” (<a href="../chapters/inclusive-writing.html#do-not-clip-a-term">do not clip a term</a>). A term that already says which, such as “mean function” or “running mean”, needs no extra word, and neither does expected value notation such as <span class="math inline">\(\E{\Outvar}\)</span>. For example, write “the sample mean of the training outcomes estimates the population mean of the outcome”, not “the mean estimates the mean”. Drop the qualifier only when it is completely clear from context, such as inside a definition that has already said which one it concerns. When in doubt, keep it.</p>
+<h3 data-number="1.5" id="name-a-quantity-for-what-it-is"><span class="header-section-number">1.5</span> Name a quantity for what it is</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>A name should say what kind of thing the quantity is. Each kind of quantity has its own name:</p>
+<ul>
+<li><strong>A variance</strong> measures spread. <!-- check-term-links: allow --></li>
+<li><strong>A risk</strong> is an expected loss. <!-- check-term-links: allow --></li>
+<li><strong>An error</strong> is a realized difference between a prediction and an outcome. <!-- check-term-links: allow --></li>
+</ul>
+<p>Calling a variance an error, or calling a quantity “irreducible” without saying given what, misleads the reader. <!-- check-term-links: allow --></p>
+<p>For example, the variance of the outcome given the inputs is the <em>residual variance</em>. <!-- check-term-links: allow --> It is a component of the expected squared prediction error, not an error, and it is irreducible only given the inputs the model uses: a further input that predicts the outcome reduces it.</p>
+<blockquote>
+<p>❌ The irreducible error is the part no model can remove.</p>
+<p>✅ The residual variance is the part no model using the same inputs can remove. <!-- check-term-links: allow --></p>
+</blockquote>
+<p>Mention the common name once, as an alias in the definition, and use the accurate <a href="../chapters/defining-terms.html#def-term">term</a> everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.</p>
 </section>
 <section id="fitted-models" class="slide level2" data-number="2">
 <h2><span class="header-section-number">2</span> Fitted models</h2>
 </section>
 <section class="slide level2">
 
-<p>These rules cover the words, symbols, and LaTeX macros for a <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model" class="cross-site-xref">fitted model</a>, its parts, and its <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">predictions</a>.</p>
-<h3 data-number="2.1" id="make-the-fitted-model-the-subject-not-the-fitting-procedure"><span class="header-section-number">2.1</span> Make the fitted model the subject, not the fitting procedure</h3>
+<p>These rules cover the words, symbols, and LaTeX macros for a <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model" class="cross-site-xref">fitted model</a>, its parts, its <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">predictions</a>, and the method that produces it.</p>
+<h3 data-number="2.1" id="name-the-model-and-the-fitting-method-separately"><span class="header-section-number">2.1</span> Name the model and the fitting method separately</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:</p>
+<ul>
+<li>the distribution of the outcome;</li>
+<li>the link function;</li>
+<li>the mean structure;</li>
+<li>any random effects or hierarchy.</li>
+</ul>
+<p>The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as <em>Bayesian</em> or <em>frequentist</em> describes the method, never the model (Ezra, 2026-09-28).</p>
+<blockquote>
+<p>❌ We fit a Bayesian logistic regression model.</p>
+<p>✅ We fit a logistic regression model by Bayesian inference.</p>
+</blockquote>
+<p>The <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior">prior</a> belongs to Bayesian inference, not to the model. So does a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-hyperprior">hyperprior</a> on the top-level parameters of a <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-hierarchical-model">hierarchical model</a>. Write “a hierarchical model fitted by Bayesian inference”, not “a Bayesian hierarchical model”.</p>
+<p>A phrase is fine when it names only a method, such as <em>Bayesian inference</em> or <em>the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle">maximum likelihood estimate</a> of <span class="math inline">\(\coef{j}\)</span></em>. So is a phrase that names something done across models, such as <em>Bayesian model comparison</em>.</p>
+<p>Rewording around the paradigm word does not fix a sentence that still credits the method with a property of the model:</p>
+<blockquote>
+<p>❌ A <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression">linear regression</a> model <!-- check-term-links: allow: quoted counter-example, and the link targets the sds definition of linear regression --> whose parameters are estimated by Bayesian inference is probabilistic.</p>
+<p>✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.</p>
+</blockquote>
+<h3 data-number="2.2" id="make-the-fitted-model-the-subject-not-the-fitting-procedure"><span class="header-section-number">2.2</span> Make the fitted model the subject, not the fitting procedure</h3>
 </section>
 <section class="slide level2">
 
 <p>A <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a>, an error, a <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias" class="cross-site-xref">bias</a>, and a <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> are all properties of fitted models, so a sentence about them has a fitted model as its subject, and a choice among candidates is a choice among fitted models. Write “the fitted model predicts”, “the prediction of the fitted model at <span class="math inline">\(\predvar\)</span>”, and “choose among fitted models”, and never “the procedure predicts” or “choose among procedures”. Name the fitting procedure only when the sentence is about how a fitted model is built: the inputs that the procedure needs, the computing time it takes, or an expectation over the training sets to which it is applied. In math, denote the fitted model by <span class="math inline">\(\fitmodf{\trainset}\)</span>, the model that the procedure produces from the training set, and reserve <span class="math inline">\(\fitproc\)</span> for the procedure itself. Where the training set is not salient, denote the fitted model by <span class="math inline">\(\fitted\)</span> instead, the symbol that the <a href="#/write-a-predicted-value-with-the-predicted-value-macro">Write a predicted value with the predicted-value macro</a> section builds on. For example, write “the bias of the prediction <span class="math inline">\(\predval\)</span>”, not “the bias of <span class="math inline">\(\fitproc\)</span>”.</p>
 <!-- prose-allow: prediction rule -->
-<h3 data-number="2.2" id="use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor"><span class="header-section-number">2.2</span> Use “prediction rule” only for a fitted model in its role as a predictor</h3>
+<h3 data-number="2.3" id="use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor"><span class="header-section-number">2.3</span> Use “prediction rule” only for a fitted model in its role as a predictor</h3>
 </section>
 <section class="slide level2">
 
 <p>Not every fitted model is used to predict outcomes, so “prediction rule” is a narrower <a href="../chapters/defining-terms.html#def-term">term</a>, not another name for “fitted model”. <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term, which this section tells writers to define --> Define it in its own <code>#def-prediction-rule</code> div as a fitted model that is used to predict outcomes at a new covariate value, and link it to that definition at its first use. Write “the fitted model” for a sentence about the model itself, such as its form, its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">coefficients</a>, or its fit to the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set" class="cross-site-xref">training set</a>. Write “the prediction rule” only where the sentence needs the role of predicting a new outcome <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term --> to tell it from other uses of the fitted model. The verb does not change the term: keep writing “the fitted model predicts”, as the <a href="#/make-the-fitted-model-the-subject-not-the-fitting-procedure">Make the fitted model the subject, not the fitting procedure</a> section requires. For example, write “the fitted model has slope 2” and “a clinic uses the prediction rule for new patients”, <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term --> and not “the prediction rule has slope 2”. <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term --> If the notes once defined “prediction rule” as a span inside the fitted model’s definition, <!-- prose-allow: prediction rule --> <!-- check-term-links: allow: "prediction rule" is one term --> keep that anchor on the new div, so that links to it still land there.</p>
-<h3 data-number="2.3" id="write-a-predicted-value-with-the-predicted-value-macro"><span class="header-section-number">2.3</span> Write a predicted value with the predicted-value macro</h3>
+<h3 data-number="2.4" id="write-a-predicted-value-with-the-predicted-value-macro"><span class="header-section-number">2.4</span> Write a predicted value with the predicted-value macro</h3>
 </section>
 <section class="slide level2">
 
 <p>A predicted value is the fitted model applied to a covariate value, so write it with a predicted-value macro and not as the procedure applied to a covariate value and a training set. The macro <code>\predval</code> takes no argument and prints the predicted value of the outcome at the covariate value that the sentence is about. The macro <code>\predvalf{\predvar}</code> takes a covariate value <span class="math inline">\(\predvar\)</span> and prints the <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a> <span class="math inline">\(\predvalf{\predvar}\)</span>, a value of the outcome’s type. The macro <code>\candpredvalf{\icand}{\predvar}</code> takes a candidate index <span class="math inline">\(\icand\)</span> and a covariate value <span class="math inline">\(\predvar\)</span>, and prints the prediction of candidate <span class="math inline">\(\icand\)</span>’s fitted model at <span class="math inline">\(\predvar\)</span>. Write <code>\predvalf</code> or <code>\candpredvalf</code> whenever the equation or the sentence names the covariate value elsewhere, as <a href="../chapters/functions-variables.html#exm-argument-both-sides">Show the argument on both sides</a> requires, <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link leads to the rule --> and write its <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation" class="cross-site-xref">population mean</a> over training sets as <code>\Epredvalf{\predvar}</code>, not <code>\Epredval</code>. For example, write <span class="math inline">\(\bias{\predvalf{\predvar}} = \avgfitf{\predvar} - \truemeanf{\predvar}\)</span>, not <span class="math inline">\(\bias{\predval} = \avgfitf{\predvar} - \truemeanf{\predvar}\)</span>. Write <code>\predval</code> only where nothing in the equation or the sentence names the covariate value, such as “the bias of the prediction <span class="math inline">\(\predval\)</span>” in a sentence about predictions in general. Never write <span class="math inline">\(\fitproc\paren{\predvar; \trainset}\)</span> or <span class="math inline">\(\candproc{\icand}\paren{\predvar; \trainset}\)</span>. <!-- check-fform-paren: allow --></p>
-<h3 data-number="2.4" id="apply-a-function-to-its-argument-with-the-macros-f-form"><span class="header-section-number">2.4</span> Apply a function to its argument with the macro’s f form</h3>
+<h3 data-number="2.5" id="apply-a-function-to-its-argument-with-the-macros-f-form"><span class="header-section-number">2.5</span> Apply a function to its argument with the macro’s f form</h3>
 </section>
 <section class="slide level2">
 
 <p>Where a macro names a function, such as a fitting procedure, the macro with an <code>f</code> ending applies it to its argument, so write the application with that macro and not with a hand-typed <code>\paren</code>. For example, the fitted model that <span class="math inline">\(\fitproc\)</span> gives on the training set <span class="math inline">\(\trainset\)</span> is <span class="math inline">\(\fitprocf{\trainset}\)</span>, and never <span class="math inline">\(\fitproc\paren{\trainset}\)</span>. <!-- check-fform-paren: allow: the form this rule forbids --> The same holds for an operator and every delimiter macro (<code>\paren</code>, <code>\sb</code>, <code>\cb</code>, <code>\set</code>, <code>\abs</code>, <code>\norm</code>, and <code>\angb</code>), and for an alias of the operator: write <span class="math inline">\(\E{\outvar}\)</span>, and never <span class="math inline">\(\Ep\sb{\outvar}\)</span>. Before adding an f form, check that no macro already prints the notation: <code>\candfitted{\icand}</code> already prints the fitted model of candidate <span class="math inline">\(\icand\)</span>, and a second macro for the same notation is not an f form. When no macro prints the notation, create the f form in the macros repository first, in the same session, then bump the pin and use it, as for any new macro. A missing f form is never a reason to type the operator and the delimiter separately.</p>
-<h3 data-number="2.5" id="tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression"><span class="header-section-number">2.5</span> Tell the intercept of a function from the intercept term of an expression</h3>
+<h3 data-number="2.6" id="tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression"><span class="header-section-number">2.6</span> Tell the intercept of a function from the intercept term of an expression</h3>
 </section>
 <section class="slide level2">
 
@@ -396,6 +438,47 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <p>✅ Center age at 40, so that the intercept term <span class="math inline">\(\intcoef\)</span> is the mean outcome at age 40.</p>
 </blockquote>
 <p>The ❌ sentence is true of the intercept term and false of the intercept of <span class="math inline">\(\truemeanfn\)</span>, so a reader who takes the second meaning reads a false claim. The <a href="https://github.com/Morrison-Lab/gha/tree/main/check-avoided-words"><code>check-avoided-words</code></a> check warns on a bare “intercept” in a line that a pull request adds (<a href="https://github.com/Morrison-Lab/gha/pull/2181">gha#2181</a>).</p>
+</section>
+<section id="words-with-other-meanings" class="slide level2" data-number="3">
+<h2><span class="header-section-number">3</span> Words with other meanings <!-- not-a-rule: the heading only groups the sections under it --></h2>
+</section>
+<section class="slide level2">
+
+<p>The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.</p>
+<h3 data-number="3.1" id="call-the-distribution-gaussian"><span class="header-section-number">3.1</span> Call the distribution Gaussian</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>The word <em>normal</em> names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means <em>typical</em>. When the subject is the distribution, <em>Gaussian</em> has no such competing meaning in the same context, so use it.</p>
+<blockquote>
+<p>❌ The errors need not be normal.</p>
+<p>✅ The errors need not be Gaussian.</p>
+</blockquote>
+<p>Use the same word in every phrase built on the distribution:</p>
+<ul>
+<li>Write <em>Gaussian distribution</em>, not <em>normal distribution</em>.</li>
+<li>Write <em>standard Gaussian</em>, not <em>standard normal</em>.</li>
+<li>Write <em>multivariate Gaussian</em>, not <em>multivariate normal</em>.</li>
+<li>Write <em>the errors are Gaussian</em>, not <em>the errors are normally distributed</em>.</li>
+</ul>
+<p>Keep <em>normal</em> where it names a different concept, as in the <em>normal equations</em>. Keep <em>normal</em> in a quoted title or a cited name, such as <code>rnorm</code> in R, where you report what the source calls it.</p>
+<h3 data-number="3.2" id="call-the-exponentiated-coefficient-an-odds-multiplier"><span class="header-section-number">3.2</span> Call the exponentiated coefficient an odds multiplier</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>In a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model, a change <span class="math inline">\(\diff \vpredvar\)</span> in the predictors multiplies the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds">odds</a> by <span class="math inline">\(\e{\dprod{\vcoef}{\diff \vpredvar}}\)</span>, and a one-unit increase in predictor <span class="math inline">\(j\)</span> multiplies them by <span class="math inline">\(\e{\coef{j}}\)</span>. Call that number the <em>odds multiplier</em> of the change, not the <em>odds factor</em> (Ezra, 2026-11-12). <em>Multiplier</em> says what the number does to the odds, while <em>factor</em> already has other meanings in these notes:</p>
+<ul>
+<li>a <a href="https://morrison-lab.github.io/sds/data.html#def-categorical-var">categorical variable</a> in R;</li>
+<li>a latent variable in factor analysis;</li>
+<li>a number that divides another.</li>
+</ul>
+<blockquote>
+<p>❌ The odds factor of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
+<p>✅ The odds multiplier of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
+</blockquote>
+<p>The symbol stays <span class="math inline">\(\oddsfactor\)</span>, written with the shared <code>\oddsfactor</code> macro: the rule is about the word in the prose, not the macro’s name.</p>
 
 
 <script>

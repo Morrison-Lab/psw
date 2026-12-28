@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 07:27:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 07:38:31 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -290,14 +290,14 @@
 </div>
 </div>
 <!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, a small table, and a hand calculation on three points that the text lists -->
-<p>Teaching materials illustrate each idea with an example, usually on real data, and with a figure. This chapter gives the rules for the data, and for the examples and figures that show each idea. These rules apply to lecture notes, slides, labs, and problem sets. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter gives other rules for teaching materials.</p>
+<p>Teaching materials illustrate each idea with an example, usually on real data, and with a figure. This chapter gives the rules for the data, for the lists and tables that a page builds from a data file, and for the examples and figures that show each idea. These rules apply to lecture notes, slides, labs, and problem sets. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter gives other rules for teaching materials.</p>
 </section>
 <section id="working-with-data" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Working with data</h2>
 </section>
 <section class="slide level2">
 
-<p>These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, and how to pair an exploratory analysis with plots.</p>
+<p>These rules cover what kind of data an example uses, how the notes show the data and compute each number, when an example may use invented numbers, how to pair an exploratory analysis with plots, and how to store a list or a table.</p>
 <h3 data-number="1.1" id="use-real-data-and-compute-every-number"><span class="header-section-number">1.1</span> Use real data and compute every number <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --></h3>
 </section>
 <section class="slide level2">
@@ -431,6 +431,19 @@ Table&nbsp;1: A toy dataset with one input, one row per observation.
 </ul></li>
 <li>Do not limit an exploratory analysis to counts and correlations. A plot shows the shape, the outliers, and the trend that one number hides.</li>
 <li>Give each plot the figure treatment in <a href="#/make-figures-accessible">Make figures accessible</a>.</li>
+</ul>
+<h3 data-number="1.4" id="store-structured-data-in-structured-formats"><span class="header-section-number">1.4</span> Store structured data in structured formats</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>This rule applies to all teaching materials, in every course and every teaching repository.</p>
+<ul>
+<li>Keep a list or table of like items, such as courses, readings, channels or glossary <a href="../chapters/defining-terms.html#def-term">term</a>s, in a CSV, YAML or JSON file with one record per item. The page reads the file and builds the table or list with a short function, <!-- check-term-links: allow --> instead of holding a hand-written Markdown table.</li>
+<li>A data file can be counted, filtered, sorted and reused by another page, and a new row is a one-line change that a reviewer recognizes as a data change.</li>
+<li>List the file under the page’s <code>resources:</code> when the site publishes it.</li>
+<li>Convert an existing hand-written table in its own pull request, and render the page before and after to confirm that the output text is identical.</li>
+<li>A short list that no other page reads can stay as prose.</li>
 </ul>
 </section>
 <section id="showing-each-idea" class="slide level2" data-number="2">

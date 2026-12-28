@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
@@ -25,7 +25,7 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
-| [Designing assessments](chapters/assessment.llms.md) | 2 | 5 | 3 |
+| [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 11 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
@@ -45,14 +45,14 @@ Each rule is in one of three groups:
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 4 | 6 | 0 |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
-| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 2 | 0 |
+| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 3 | 1 |
-| [Writing for teaching](chapters/teaching.llms.md) | 3 | 7 | 10 |
+| [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
-| [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
+| [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 3 | 4 |
 | **All chapters** | **139** | **191** | **108** |
@@ -69,6 +69,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
 | [Designing assessments](chapters/assessment.llms.md) | [State each learning objective as a task](chapters/assessment.llms.md#state-each-learning-objective-as-a-task) | An objective that starts with “understand”, “know”, or “learn” |
 | [Designing assessments](chapters/assessment.llms.md) | [Match each question to an objective](chapters/assessment.llms.md#match-each-question-to-an-objective) | A question that names no objective |
+| [Designing assessments](chapters/assessment.llms.md) | [Turn a rubric into a peer-review checklist](chapters/assessment.llms.md#turn-a-rubric-into-a-peer-review-checklist) | Points in a peer-review checklist |
 | [Designing assessments](chapters/assessment.llms.md) | [State which calculator the exam allows](chapters/assessment.llms.md#state-which-calculator-the-exam-allows) | An exam whose cover does not mention a calculator |
 | [Designing assessments](chapters/assessment.llms.md) | [Give each wrong option a specific error](chapters/assessment.llms.md#give-each-wrong-option-a-specific-error) | A wrong option whose explanation names no mistake |
 | [Designing assessments](chapters/assessment.llms.md) | [Remove clues to the answer](chapters/assessment.llms.md#remove-clues-to-the-answer) | “all of the above”, “always”, or “never” in an option, or a correct option that is much longer than the others |
@@ -218,7 +219,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name the target of every estimator and predictor](chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor) | “estimator” or “predictor” with no “of” after it |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which error](chapters/statistical-terms.llms.md#say-which-error) | “error” with no word before it that says which one |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Qualify “mean” and “average” as population or sample](chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) | “mean” or “average” with no “population” or “sample” beside it |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name the model and the fitting method separately](chapters/statistical-terms.llms.md#name-the-model-and-the-fitting-method-separately) | “OLS model” and similar phrases |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Make the fitted model the subject, not the fitting procedure](chapters/statistical-terms.llms.md#make-the-fitted-model-the-subject-not-the-fitting-procedure) | “the procedure predicts” and “choose among procedures” |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Call the exponentiated coefficient an odds multiplier](chapters/statistical-terms.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier) | “odds ratio” beside an exponentiated coefficient |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Claim only what the argument needs](chapters/supporting-claims.llms.md#claim-only-what-the-argument-needs) | “only”, “always”, or “never”, for a reader to judge |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Empirical claims](chapters/supporting-claims.llms.md#empirical-claims) | A sentence with a number and no citation |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Do not force a choice between two options](chapters/supporting-claims.llms.md#avoid-false-dichotomies) | “either … or”, for a reader to judge |
@@ -234,22 +237,19 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Put a full command in a code block, not in inline code](chapters/teaching-code.llms.md#put-a-full-command-in-a-code-block-not-in-inline-code) | Inline code that starts with a command name and has arguments |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Invent numbers only when real data cannot make the point](chapters/teaching-illustrations.llms.md#invent-numbers-only-when-real-data-cannot-make-the-point) | “suppose” followed by typed round numbers in an example on a page that loads a dataset, for a reader to judge |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Pair exploratory data analysis with plots](chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots) | A data analysis page with no plot |
+| [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Store structured data in structured formats](chapters/teaching-illustrations.llms.md#store-structured-data-in-structured-formats) | A long table that is typed by hand |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Open each page with a list of its prerequisites](chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites) | A page with no list of prerequisites at its top |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Fold a one-paragraph section into its neighbor](chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) | A section of one short paragraph |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | [Keep a deck’s text at its default size or larger](chapters/teaching-layout.llms.md#keep-slide-text-at-its-default-size) | A deck that sets `smaller: true` or a slide with the `.smaller` class |
 | [Writing for teaching](chapters/teaching.llms.md) | [Build the lecture from exercises and solutions](chapters/teaching.llms.md#build-the-lecture-from-exercises-and-solutions) | A lecture page with no exercise |
 | [Writing for teaching](chapters/teaching.llms.md) | [Order each page from its problem to its answer](chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) | A page or section that opens with no exercise |
 | [Writing for teaching](chapters/teaching.llms.md) | [Match datasets and assignments to the reference texts](chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) | A dataset that is not on the list of the reference texts’ datasets |
-| [Writing for teaching](chapters/teaching.llms.md) | [Store structured data in structured formats](chapters/teaching.llms.md#store-structured-data-in-structured-formats) | A long table that is typed by hand |
 | [Writing for teaching](chapters/teaching.llms.md) | [Introduce a specific case as a specific case](chapters/teaching.llms.md#introduce-a-specific-case-as-a-specific-case) | A case that opens with “a” and a bare verb, for a reader to judge |
 | [Writing for teaching](chapters/teaching.llms.md) | [Describe each dataset once](chapters/teaching.llms.md#describe-each-dataset-once) | Two dataset callouts with the same title |
-| [Writing for teaching](chapters/teaching.llms.md) | [Turn a rubric into a peer-review checklist](chapters/teaching.llms.md#turn-a-rubric-into-a-peer-review-checklist) | Points in a peer-review checklist |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Make a theorem’s statement stand alone](chapters/theorems.llms.md#make-the-statement-stand-alone) | A symbol in a theorem that the theorem does not introduce |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Use no symbol that the statement does not need](chapters/theorems.llms.md#use-no-symbol-that-the-statement-does-not-need) | A symbol that appears only once in a theorem, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Minimize unnecessary jargon](chapters/word-choice.llms.md#minimize-unnecessary-jargon) | A listed jargon word |
 | [Word choice](chapters/word-choice.llms.md) | [Write about people in a formal register](chapters/word-choice.llms.md#write-about-people-in-a-formal-register) | A listed phrase, such as “whatever your background” |
-| [Word choice](chapters/word-choice.llms.md) | [Call the exponentiated coefficient an odds multiplier](chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier) | “odds ratio” beside an exponentiated coefficient |
-| [Word choice](chapters/word-choice.llms.md) | [Name the model and the fitting method separately](chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately) | “OLS model” and similar phrases |
 | [Word choice](chapters/word-choice.llms.md) | [Name a group instead of saying what it is not](chapters/word-choice.llms.md#name-a-group) | “that are not” or “that is not” at the end of a title or clause |
 | [Word choice](chapters/word-choice.llms.md) | [Name the referent when a closer noun could take the pronoun](chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) | “it” or “this” after two nouns, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |
@@ -336,6 +336,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Describe what the reader sees in a caption](chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Combine several figures with patchwork](chapters/slides-posters-figures.llms.md#combine-several-figures-with-patchwork) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Theoretical claims](chapters/supporting-claims.llms.md#theoretical-claims) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Methodological claims](chapters/supporting-claims.llms.md#methodological-claims) |
@@ -362,7 +363,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Frame a result as a case of a standard result, and cite it](chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it) |
 | [Word choice](chapters/word-choice.llms.md) | [Check a sentence again after you make it more precise](chapters/word-choice.llms.md#recheck-precise-sentences) |
 | [Word choice](chapters/word-choice.llms.md) | [Choose each preposition on purpose](chapters/word-choice.llms.md#choose-each-preposition-on-purpose) |
-| [Word choice](chapters/word-choice.llms.md) | [Name a quantity for what it is](chapters/word-choice.llms.md#name-a-quantity-for-what-it-is) |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | [Write the question down first](chapters/writing-to-think.llms.md#write-the-question-down-first) |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | [Send a written question](chapters/writing-to-think.llms.md#send-a-written-question) |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | [Write while you read](chapters/writing-to-think.llms.md#write-while-you-read) |

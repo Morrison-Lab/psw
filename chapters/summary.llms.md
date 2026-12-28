@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
@@ -66,6 +66,10 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Qualify “mean” and “average”](../chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) as population or sample.
 
+- [Name each quantity for the kind of quantity it is](../chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
+
+- [Name the model and the method that fits it separately](../chapters/statistical-terms.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
+
 - [Make the fitted model the subject](../chapters/statistical-terms.llms.md#make-the-fitted-model-the-subject-not-the-fitting-procedure), not the fitting procedure.
 
 - [Write “prediction rule”](../chapters/statistical-terms.llms.md#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor.
@@ -75,6 +79,10 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Apply a function to its argument](../chapters/statistical-terms.llms.md#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro’s `f` form.
 
 - [Write “the intercept term”](../chapters/statistical-terms.llms.md#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression, and “the intercept of” a named function for its value at 0.
+
+- [Call the distribution Gaussian](../chapters/statistical-terms.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
+
+- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/statistical-terms.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/naming-terms.llms.md#keep-an-entrenched-misnomer), in the definition div or in a remark right after it.
 
@@ -339,10 +347,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
 - [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
 - [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
-- [Call the distribution Gaussian](../chapters/word-choice.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
-- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/word-choice.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
-- [Name the model and the method that fits it separately](../chapters/word-choice.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
-- [Name each quantity for the kind of quantity it is](../chapters/word-choice.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
 - [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
 - [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
@@ -533,9 +537,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Check whether a dataset is simulated](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number) before presenting it as real, and give a classification example an outcome whose classes are recorded in the data, not classes cut from a continuous variable.
 - [Show the data where the text first mentions it](../chapters/teaching-illustrations.llms.md#use-real-data-and-compute-every-number), and show a toy dataset as a table.
 - [Pair exploratory data analysis with plots](../chapters/teaching-illustrations.llms.md#pair-exploratory-data-analysis-with-plots).
+- [Keep a list of like items in a data file](../chapters/teaching-illustrations.llms.md#store-structured-data-in-structured-formats), and build the page’s table from that file. A short list that no other page reads can stay as prose.
 - [Use the datasets of the reference texts](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts), and say why when you use a different one.
 - [Describe each dataset once](../chapters/teaching.llms.md#describe-each-dataset-once), in a dataset callout that other passages link.
-- [Keep a list of like items in a data file](../chapters/teaching.llms.md#store-structured-data-in-structured-formats), and build the page’s table from that file. A short list that no other page reads can stay as prose.
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) section), with one example per div: an example that illustrates two divs is split, each half after its own div.
 - [Give nearly every example a figure](../chapters/teaching-illustrations.llms.md#show-each-idea-applied-and-in-a-figure) inside its div. Place each figure directly after the sentence that first refers to it, and say in the prose what the reader should see in it.
 - [Draw each structure](../chapters/teaching-illustrations.llms.md#draw-each-structure) that a definition or example names when it has a standard picture, such as a Venn diagram, an arrow diagram, a graph, a call tree, or a growth plot.
@@ -615,13 +619,13 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Name a task that you can see and grade](../chapters/assessment.llms.md#state-each-learning-objective-as-a-task) in every objective. Say what counts as an acceptable answer, and what the student may use.
 - [Draft the exam or project first](../chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson), then plan practice that builds toward its questions, and add only the notes that the practice needs. Give a short check of understanding every 10 to 15 minutes of class.
 - [Fix the parts of a project that the rubric grades](../chapters/teaching.llms.md#limit-a-project-so-that-one-rubric-fits), and let students choose the question.
-- [Write a rubric as a checklist](../chapters/teaching.llms.md#write-grading-rubrics-as-checklists), with one item, and its points, for each criterion that a grader can observe.
-- [Turn a rubric into a peer-review checklist](../chapters/teaching.llms.md#turn-a-rubric-into-a-peer-review-checklist) by removing the points and any item that gives away an answer.
 - [Hold an assessment that must be secure](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) in a setting that the instructor controls, because a take-home problem cannot be secure.
 - [Pair every question with an objective](../chapters/assessment.llms.md#match-each-question-to-an-objective) and with practice that the course gave. Add a question for an objective that no assessment tests, or drop the objective. Cut a question that has no objective, or add the objective and its practice.
 - [Give each question part one task](../chapters/assessment.llms.md#ask-for-one-task-per-question) and its own points, and say what form the answer takes.
 - [Supply a new number](../chapters/assessment.llms.md#ask-for-one-task-per-question) when one part needs the answer to an earlier part.
 - [Write the solution and its rubric](../chapters/assessment.llms.md#ask-for-one-task-per-question) with the question.
+- [Write a rubric as a checklist](../chapters/assessment.llms.md#write-grading-rubrics-as-checklists), with one item, and its points, for each criterion that a grader can observe.
+- [Turn a rubric into a peer-review checklist](../chapters/assessment.llms.md#turn-a-rubric-into-a-peer-review-checklist) by removing the points and any item that gives away an answer.
 - [Leave room for a complete answer](../chapters/assessment.llms.md#match-the-space-to-the-answer), and check it in the rendered student PDF. Start each question on its own page by default.
 - [Work the exam from the student copy](../chapters/assessment.llms.md#work-the-exam-as-a-student) before you give it, then compare your answers with the key, and ask a colleague to review the questions.
 - [State on the cover which calculator the exam allows](../chapters/assessment.llms.md#state-which-calculator-the-exam-allows), or that it allows none, and tell students before the day of the exam. If the course’s own instructions allow only a simpler calculator, or none, write questions that students can answer without a scientific calculator. If the exam allows a scientific calculator, a question may need any key that a scientific calculator has. Do not choose an easier number, or print a root or a function value, only to spare students the calculator. On such an exam, print no value that gives away a scored step. Supply each value that needs a table or software, or the table or output itself when finding the value is part of the task. Say which [logarithm](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-logarithm) you mean. Test the exam with a calculator that the cover allows.

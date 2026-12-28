@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:27:24 (PST)
+Last modified: 2026-12-28 07:38:31 (PST)
 
 > **NOTE:**
 >
@@ -228,7 +228,7 @@ Keep a plain preposition when it states the relationship exactly, such as *in* f
 
 # 3 Names of concepts
 
-A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time.
+A name should tell the reader which concept, model, or quantity you mean, and should mean the same each time. The [Naming statistical quantities](../chapters/statistical-terms.llms.md) chapter gives the rules for the names of quantities, [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution)s, models, and the methods that fit them.
 
 ## 3.1 Give a technical word one meaning
 
@@ -252,81 +252,7 @@ Likewise, call the inverse of a covariance matrix the [*concentration matrix*](h
 
 The pds definition of the concentration matrix then lists *precision matrix* as a labeled alias, because many sources use that name.
 
-## 3.2 Call the distribution Gaussian
-
-The word *normal* names several unrelated concepts in mathematics and statistics. It names the normal equations of least squares, a normal vector perpendicular to a surface, and a normal subgroup. In everyday use, it also means *typical*. When the subject is the distribution, *Gaussian* has no such competing meaning in the same context, so use it.
-
-> ❌ The errors need not be normal.
->
-> ✅ The errors need not be Gaussian.
-
-Use the same word in every phrase built on the distribution:
-
-- Write *Gaussian distribution*, not *normal distribution*.
-- Write *standard Gaussian*, not *standard normal*.
-- Write *multivariate Gaussian*, not *multivariate normal*.
-- Write *the errors are Gaussian*, not *the errors are normally distributed*.
-
-Keep *normal* where it names a different concept, as in the *normal equations*. Keep *normal* in a quoted title or a cited name, such as `rnorm` in R, where you report what the source calls it.
-
-## 3.3 Call the exponentiated coefficient an odds multiplier
-
-In a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model, a change $\diff \vpredvar$ in the predictors multiplies the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) by $\e{\dprod{\vcoef}{\diff \vpredvar}}$, and a one-unit increase in predictor $j$ multiplies them by $\e{\coef{j}}$. Call that number the *odds multiplier* of the change, not the *odds factor* (Ezra, 2026-11-12). *Multiplier* says what the number does to the odds, while *factor* already has other meanings in these notes:
-
-- a [categorical variable](https://morrison-lab.github.io/sds/data.html#def-categorical-var) in R;
-- a latent variable in factor analysis;
-- a number that divides another.
-
-> ❌ The odds factor of a one-unit increase in age is $\e{\coef{\text{age}}}$.
->
-> ✅ The odds multiplier of a one-unit increase in age is $\e{\coef{\text{age}}}$.
-
-The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
-
-## 3.4 Name the model and the fitting method separately
-
-A model and the method that fits it are two separate choices. The model is the structure assumed for how the outcome depends on the parameters:
-
-- the distribution of the outcome;
-- the link function;
-- the mean structure;
-- any random effects or hierarchy.
-
-The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as *Bayesian* or *frequentist* describes the method, never the model (Ezra, 2026-09-28).
-
-> ❌ We fit a Bayesian logistic regression model.
->
-> ✅ We fit a logistic regression model by Bayesian inference.
-
-The [prior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-prior) belongs to Bayesian inference, not to the model. So does a [hyperprior](https://morrison-lab.github.io/sds/bayesian-inference.html#def-hyperprior) on the top-level parameters of a [hierarchical model](https://morrison-lab.github.io/sds/bayesian-inference.html#def-hierarchical-model). Write “a hierarchical model fitted by Bayesian inference”, not “a Bayesian hierarchical model”.
-
-A phrase is fine when it names only a method, such as *Bayesian inference* or *the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle) of* $\coef{j}$. So is a phrase that names something done across models, such as *Bayesian model comparison*.
-
-Rewording around the paradigm word does not fix a sentence that still credits the method with a property of the model:
-
-> ❌ A [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) model whose parameters are estimated by Bayesian inference is probabilistic.
->
-> ✅ A linear regression model with Gaussian errors is probabilistic, because it gives the outcome a distribution for each value of the predictors.
-
-## 3.5 Name a quantity for what it is
-
-A name should say what kind of thing the quantity is. Each kind of quantity has its own name:
-
-- **A variance** measures spread.
-- **A risk** is an expected loss.
-- **An error** is a realized difference between a prediction and an outcome.
-
-Calling a variance an error, or calling a quantity “irreducible” without saying given what, misleads the reader.
-
-For example, the variance of the outcome given the inputs is the *residual variance*. It is a component of the expected squared prediction error, not an error, and it is irreducible only given the inputs the model uses: a further input that predicts the outcome reduces it.
-
-> ❌ The irreducible error is the part no model can remove.
->
-> ✅ The residual variance is the part no model using the same inputs can remove.
-
-Mention the common name once, as an alias in the definition, and use the accurate [term](../chapters/defining-terms.llms.md#def-term) everywhere else. No mechanical check can tell a misleading name from an accurate one, so this rule is enforced by review.
-
-## 3.6 Name a group instead of saying what it is not
+## 3.2 Name a group instead of saying what it is not
 
 When a group has a name, use the name instead of a phrase such as “sentences that are not”. The phrase says only what the group lacks, and the reader must look back for the word it leaves out.
 

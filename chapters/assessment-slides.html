@@ -33,6 +33,72 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -272,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 07:27:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 07:38:31 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -291,7 +357,7 @@
 </div>
 <!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
 <!-- check-page-figures: allow: the examples compare the wording of exam questions, which no figure shows -->
-<p>An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter covers the notes that prepare students for the exam. The <a href="../chapters/exercises.html">Writing exercises</a> chapter covers the exercises that students practice on.</p>
+<p>An exam question is technical writing for a reader under time pressure. A student has to understand it on the first reading, and the answer has to show whether the student learned what the course set out to teach. So settle what each question should show before you word it. Most rules in this chapter are about exam questions, and the first three sections apply to projects too, as does the section on <a href="#/write-grading-rubrics-as-checklists">rubrics</a>. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter covers the notes that prepare students for the exam. The <a href="../chapters/exercises.html">Writing exercises</a> chapter covers the exercises that students practice on.</p>
 </section>
 <section id="state-each-learning-objective-as-a-task" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> State each learning objective as a task</h2>
@@ -392,8 +458,12 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>From question to objective</strong>: a question with no objective tests something the course did not promise, so add the objective and its practice, or cut the question.</li>
 </ul>
 </section>
-<section id="ask-for-one-task-per-question" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Ask for one task per question</h2>
+<section id="write-each-question-with-its-rubric" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Write each question with its rubric</h2>
+</section>
+<section class="slide level2">
+
+<h3 data-number="4.1" id="ask-for-one-task-per-question"><span class="header-section-number">4.1</span> Ask for one task per question</h3>
 </section>
 <section class="slide level2">
 
@@ -403,8 +473,39 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>State the points beside each part</strong>, <!-- check-term-links: allow: points here are exam credit, not geometric points --> so students can divide their time.</li>
 <li><strong>Avoid chains of dependent parts.</strong> When part (b) needs the number from part (a), supply a different number to use in part (b), such as “Suppose instead that the <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope">slope</a> is 2.5”. Then one early mistake does not cost the student both parts, and part (b) does not give away the answer to part (a).</li>
 <li><strong>Say what form the answer takes</strong>, such as one number with its units, one sentence, or a sketch.</li>
-<li><strong>Write the solution and its rubric with the question.</strong> The <a href="../chapters/teaching.html#write-grading-rubrics-as-checklists">Write grading rubrics as checklists</a> section gives the form.</li>
+<li><strong>Write the solution and its rubric with the question.</strong> The <a href="#/write-grading-rubrics-as-checklists">Write grading rubrics as checklists</a> section gives the form.</li>
 </ul>
+<h3 data-number="4.2" id="write-grading-rubrics-as-checklists"><span class="header-section-number">4.2</span> Write grading rubrics as checklists</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
+<p>Structure the rubric for most STEM questions as a checklist (Ezra, 2026-10-26). A grader then marks each item as earned or not, and the points are the sum of the earned items. A rubric written as a paragraph makes the grader reconstruct the items, and two graders reconstruct different items.</p>
+<ul>
+<li>Write one checklist item per observable criterion, and put its points first.</li>
+<li>Make the points of the items sum to the question’s points, and state that total in the line that introduces the checklist.</li>
+<li>Write each item so that it is either met or not met. Name the answer or the evidence that meets the criterion, as in “cites the gap between training and CV MSE”.</li>
+<li>List an acceptable alternative answer as a sub-bullet without points under the item it also satisfies, so the items still sum to the question’s points. Do not put the alternative in a separate paragraph.</li>
+<li>Keep the rubric in the solution, after the answer, so a course that withholds solutions from students withholds the rubric too.</li>
+<li>Use another structure when a question has no separable criteria, such as a single holistic judgment of a proof’s rigor.</li>
+<li><span id="turn-a-rubric-into-a-peer-review-checklist"></span>Turn the rubric of a report or project into a checklist for peer review <span class="citation" data-cites="timbers2026ten">(<a href="#/references" role="doc-biblioref" onclick="">Timbers and Çetinkaya-Rundel 2026</a>, rule 8)</span>. Remove the points, and remove any item that gives away an answer. Ask each reviewer to check the items that the draft meets and to write a comment on each item left unchecked. The checklist tells a new reviewer what to look for.</li>
+</ul>
+<div id="exm-rubric-checklist" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (A rubric as a checklist)</strong></span> &nbsp;</p>
+<blockquote>
+<p>❌ Grading (6 points): two for <span class="math inline">\(\vec r\)</span>, one for <span class="math inline">\(\dprod{\vx}{\vec r} = 0\)</span>, three for “orthogonal” with its link to the normal equation.</p>
+</blockquote>
+<blockquote>
+<p>✅</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a aria-label="1"></a>Grading (6 points):</span>
+<span id="cb1-2"><a aria-label="2"></a></span>
+<span id="cb1-3"><a aria-label="3"></a><span class="ss">- </span><span class="va">[ ]</span> 2 points: gives $\vresid = \tp{<span class="co">[</span><span class="ot">-1, -1, 1</span><span class="co">]</span>}$.</span>
+<span id="cb1-4"><a aria-label="4"></a><span class="ss">- </span><span class="va">[ ]</span> 1 point: computes $\dprod{\vx}{\vresid} = 0$.</span>
+<span id="cb1-5"><a aria-label="5"></a><span class="ss">- </span><span class="va">[ ]</span> 3 points: says $\vresid$ is orthogonal to $\vx$</span>
+<span id="cb1-6"><a aria-label="6"></a>  and links this orthogonality to the normal equation.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</blockquote>
+<p>The checklist shows the grader each item to mark and lets a script check that the points sum to the total.</p>
+</div>
 </section>
 <section id="prepare-the-exam-paper" class="slide level2" data-number="5">
 <h2><span class="header-section-number">5</span> Prepare the exam paper</h2>
@@ -444,7 +545,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>Say which logarithm you mean.</strong> On a typical scientific calculator, the <code>log</code> key gives the logarithm to base 10 and the <code>ln</code> key gives the <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#def-natural-log" class="cross-site-xref">natural logarithm</a> <span class="citation" data-cites="wikipedia_common_logarithm">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span>. The lab’s notes denote the natural logarithm by <span class="math inline">\(\logt\)</span>, so a student who reads that notation may press the <code>log</code> key.</li>
 </ul>
 <div id="exm-exam-calculator" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (A printed value that answers the question)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (A printed value that answers the question)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
 <!-- no-figure: the example compares the wording of two exam questions -->
 <p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html"><code>UCBAdmissions</code> data</a> <span class="citation" data-cites="bickel1975sex">(<a href="#/references" role="doc-biblioref" onclick="">Bickel et al. 1975</a>)</span> count the applicants to the six largest graduate departments at Berkeley in 1973.</p>
@@ -472,7 +573,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <p>A <strong>distractor</strong> is an incorrect option in a multiple-choice question <span class="citation" data-cites="wiktionary_distractor">(<a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>)</span>.</p>
 </div>
 <div id="exm-distractor" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Distractors that each show one mistake)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Distractors that each show one mistake)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a multiple-choice question about five numbers -->
 <blockquote>
 <p>✅ What is the median of 9, 3, 8, 1, and 4?</p>
@@ -515,7 +616,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li><strong>The correct option is often in the same position.</strong> Vary its position from question to question.</li>
 </ul>
 <div id="exm-option-clues" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Options that give the answer away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Options that give the answer away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a multiple-choice question about five numbers -->
 <blockquote>
 <p>❌ What is the median of 9, 3, 8, 1, and 4?</p>
@@ -525,7 +626,7 @@ Table&nbsp;1: Alignment plan for a unit on simple linear regression. Each row fo
 <li>4, because it is the middle value once the list is sorted from smallest to largest</li>
 </ul>
 </blockquote>
-<p>The two <a href="#/def-distractor">distractor</a>s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in <a href="#/exm-distractor" class="quarto-xref">Example&nbsp;4</a> remove both clues.</p>
+<p>The two <a href="#/def-distractor">distractor</a>s lie outside the span of the data, from 1 to 9, so no student would compute them. The correct option is also the only one with an explanation. A student who has never heard of a median can still choose it. The options in <a href="#/exm-distractor" class="quarto-xref">Example&nbsp;5</a> remove both clues.</p>
 </div>
 <p>The same guidelines warn that other flaws can make a question harder without testing the objective:</p>
 <ul>
@@ -955,6 +1056,9 @@ Jennings, David, Tim McMahon, and Paul Surgenor. 2013. <em>Assessment in Practic
 </div>
 <div id="ref-rush2016impact" class="csl-entry" role="listitem">
 Rush, Bonnie R., David C. Rankin, and Brad J. White. 2016. <span>“The Impact of Item-Writing Flaws and Item Complexity on Examination Item Difficulty and Discrimination Value.”</span> <em>BMC Medical Education</em> 16 (1): 250. <a href="https://doi.org/10.1186/s12909-016-0773-3">https://doi.org/10.1186/s12909-016-0773-3</a>.
+</div>
+<div id="ref-timbers2026ten" class="csl-entry" role="listitem">
+Timbers, Tiffany A., and Mine Çetinkaya-Rundel. 2026. <span>“Ten Simple Rules for Teaching Data Science.”</span> <em>PLOS Computational Biology</em> 22 (6): e1014338. <a href="https://doi.org/10.1371/journal.pcbi.1014338">https://doi.org/10.1371/journal.pcbi.1014338</a>.
 </div>
 <div id="ref-vyas2008multiple" class="csl-entry" role="listitem">
 Vyas, Rashmi, and Avinash Supe. 2008. <span>“Multiple Choice Questions: A Literature Review on the Optimal Number of Options.”</span> <em>The National Medical Journal of India</em> 21 (3): 130–33. <a href="https://pubmed.ncbi.nlm.nih.gov/19004145/">https://pubmed.ncbi.nlm.nih.gov/19004145/</a>.
