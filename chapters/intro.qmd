@@ -23,13 +23,15 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Eleven chapters cover one kind of document:
+Twelve chapters cover one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
   cover research papers.
 - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   covers the response that goes with a revised paper.
+- [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  covers research talks and posters.
 - [Writing for teaching](teaching.qmd)
   covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](note-units.qmd) <!-- check-title-references: allow -->
@@ -144,9 +146,10 @@ followed by one chapter that is in no group:
   - [Organizing a document](organizing-a-document.qmd) <!-- check-title-references: allow -->
 - Papers and presentations:
   - [Paper organization](paper-organization.qmd)
+  - [Figures and tables](figures-and-tables.qmd) <!-- check-title-references: allow -->
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
-  - [Slides, posters, and figures](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
 - The writing process:
   - [Writing to clarify your thinking](writing-to-think.qmd)
   - [Choosing writing tools](writing-tools.qmd) <!-- check-title-references: allow -->

@@ -27,7 +27,7 @@ They cover four subjects:
   how to check that it does not contradict itself,
   and where to put links to videos and other media.
 
-The [Paper organization](paper-organization.qmd) chapter gives the rules for the sections, figures, and tables of a paper.
+The [Paper organization](paper-organization.qmd) chapter gives the rules for the sections of a paper.
 
 # Subsection headings
 

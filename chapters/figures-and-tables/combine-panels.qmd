@@ -1,0 +1,58 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+A figure or table with several panels can be put together in two places:
+
+- **Quarto layout**: each panel is a subfigure or subtable.
+  A subfigure is a `#fig-` div nested in the parent figure's div,
+  and a subtable is a `#tbl-` div nested in the parent table's div.
+  The parent div arranges the panels with `layout-ncol`, `layout-nrow`, or `layout`.
+- **Code**: one plot or table object holds every panel,
+  made with [patchwork](https://patchwork.data-imaginist.com/), ggplot2 facets,
+  plotly's `subplot()`, matplotlib's `subplots()`,
+  or one table with grouped columns.
+
+Use Quarto layout by default.
+Quarto gives each panel its own label, subcaption, and alt text,
+and those keep working in every output format:
+
+- A cross-reference names the panel, as in "Figure 3b",
+  so the text can point a reader at one panel without "left" or "right".
+- Each panel's subcaption says what that panel shows,
+  so the panels need no hand-made titles that repeat it.
+- Each panel's `fig-alt` describes that panel alone,
+  so a screen reader user hears the panels one at a time.
+- Each panel keeps its own interactive widget in HTML and its own static version in PDF and Word,
+  so a static fallback can be drawn panel by panel.
+
+In PDF output, a subfigure inside a parent figure div must be a single plot.
+A chunk that draws several plots with a `fig-subcap` list is a figure of its own,
+and LaTeX stops with `Package caption Error: figure inside subfigure`
+when that figure sits inside a parent div.
+When one subfigure needs several panels,
+draw them as one image in code
+(`withr::with_par(list(mfrow = c(1, 2)), ...)` in base R, or patchwork),
+or drop the parent div and make the whole figure one chunk with a `fig-subcap` list.
+
+Whether or not a subfigure forces it, combine the panels in code when they share something that Quarto layout cannot give them:
+
+- **A shared axis**: the panels must line up on one scale, such as one y-axis across panels,
+  so a reader can compare heights across them.
+  Separate subfigures each get their own axis limits and plot margins, so their axes line up only by chance.
+- **A shared legend**: several panels use the same colors or line types,
+  and one legend for all of them, collected with patchwork's `guides = "collect"`, saves repeating it.
+- **One plot of subsets**: the panels are the same plot drawn for each level of a variable.
+  Use a facet, whose strip labels name each level.
+- **Linked interaction**: the panels should respond together,
+  such as a shared zoom or hover across plotly panels with `subplot(shareX = TRUE)`.
+
+A panel combined in code has no label of its own for a cross-reference.
+Tag the panels in the code, in the same style as Quarto's subcaptions,
+with `plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")")` in patchwork,
+and refer to them in the text as "panel (b) of `@fig-x`".
+Write one alt text for the whole figure that describes each panel in turn,
+and give the panels in the caption by their tags.
+A combined interactive figure, such as one plotly widget with two 3D scenes,
+needs a static version that shows every panel too.
+
+Keep panels in separate subfigures when they share nothing.
+Two 3D surfaces from two models, each with its own rotation,
+are two subfigures, not one widget with two scenes.

@@ -774,6 +774,8 @@ Follow its link for the reasons and the exceptions.
 
 # Papers and presentations {#papers}
 
+## Structure of a paper
+
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
   of a research paper,
   with [its sections in the usual order](paper-organization.qmd#put-the-sections-in-the-usual-order):
@@ -795,10 +797,20 @@ Follow its link for the reasons and the exceptions.
   [Do not group the results by type of analysis](paper-organization.qmd#what-to-avoid).
   If the same descriptive statistics apply to all the outcomes,
   give them once, at the start.
-- [Show a result in a figure when you can draw it](slides-posters-figures.qmd#sec-show-in-a-figure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+
+{{< slidebreak >}}
+
+## Figures and tables {#summary-figures-and-tables}
+
+- [Show a result in a figure when you can draw it](figures-and-tables.qmd#sec-show-in-a-figure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and say in the text what to look at.
   Use a table when readers need exact values.
-- [Make each figure clear without the text](slides-posters-figures.qmd#sec-scientific-figures): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+- [Place each figure and table near the text that describes it](figures-and-tables.qmd#figures-and-tables)
+  in a reading copy, such as a website, a preprint, or a draft for coauthors.
+  Number figures and tables in order,
+  refer to each one before it appears,
+  and give each one a caption that lets a reader understand it without the main text.
+- [Make each figure clear without the text](figures-and-tables.qmd#sec-scientific-figures): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   - Open the caption with what the figure shows,
     and do not rely on another figure's caption.
   - Label each axis in plain words,
@@ -808,7 +820,25 @@ Follow its link for the reasons and the exceptions.
     unless you have a reason to put the key elsewhere.
   - On a website or in slides, draw a graph as an interactive figure where you can,
     and draw a static version for the other formats.
-- [Describe what the reader sees](slides-posters-figures.qmd#sec-describe-what-is-visible) in a caption's first sentence, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+- [Plot a quantity that depends on another variable against that variable](figures-and-tables.qmd#plot-against-the-input), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  such as a conditional mean against its input,
+  or against the input that the text discusses when a model has many.
+- [Key every style a figure uses](figures-and-tables.qmd#key-every-encoding),
+  diagrams included:
+  say on the figure or in its caption what each line type, color, and weight means.
+- [Match the lengths, areas, and positions in a figure to the numbers](figures-and-tables.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  include zero on the axis of every ratio variable, plot a small difference itself,
+  give compared panels the same limits,
+  scale a circle's area, not its radius, by the value,
+  and use bars or dots, not a pie chart, to compare parts.
+- [Pick the kind of color map by the kind of data](figures-and-tables.qmd#sec-color-maps): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  sequential for low to high, diverging around a midpoint, and qualitative for unordered categories.
+  Avoid the classic rainbow map for values that run from low to high.
+- [Label variables in plain words](figures-and-tables.qmd#label-variables-in-plain-words)
+  in figures and tables.
+- [Attach a numbered caption to every figure and table](figures-and-tables.qmd#captions-are-captions-not-headings)
+  with your writing tool's caption feature, never as a heading.
+- [Describe what the reader sees](figures-and-tables.qmd#sec-describe-what-is-visible) in a caption's first sentence, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   not only a property of the model or the method:
   - In a graph, describe the points, lines, bars, or panels. <!-- check-term-links: allow: marks on a graph, not points in a space -->
     In a diagram, describe the boxes and arrows.
@@ -823,21 +853,42 @@ Follow its link for the reasons and the exceptions.
     and open the main caption with the comparison that the panels show together.
     If one caption covers all the panels,
     name each panel by its tag.
-- [Attach a numbered caption to every figure and table](paper-organization.qmd#captions-are-captions-not-headings)
-  with your writing tool's caption feature, never as a heading.
-- [Label variables in plain words](paper-organization.qmd#label-variables-in-plain-words)
-  in figures and tables.
-- [Give a summary table one column per group](paper-organization.qmd#summary-table-by-group), <!-- check-title-references: allow -->
+- [Make each subfigure in a parent figure div one plot](figures-and-tables.qmd#sec-combine-panels), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  since a chunk with a `fig-subcap` list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure -->
+- [Give a figure no subfigures or at least two](figures-and-tables.qmd#sec-no-lone-subfigure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and give a table no subtables or at least two.
+  Count the subfigures or subtables in each tab of a language tabset.
+  When a figure or table div wraps the tabset,
+  give the chunks in its tabs labels without `fig-` or `tbl-`. <!-- no-figure: a checklist entry about chunk structure -->
+- When each panel has R and Python versions,
+  [put a language tabset inside each subfigure](figures-and-tables.qmd#subfigures-with-language-tabsets),
+  not the subfigures inside one tabset.
+- [Put tables with the same rows into one table](figures-and-tables.qmd#subtables),
+  with a header over each group of columns.
+  Use subtables for tables that a reader compares side by side but whose rows differ.
+- Lay out separate panels as Quarto subfigures by default.
+  When `ggplot2` panels share an axis or a legend,
+  [combine them with `patchwork`](figures-and-tables.qmd#combine-several-figures-with-patchwork)
+  and label each panel.
+- [Pair a contour or level-set plot with a 3D plot of its function](figures-and-tables.qmd#sec-3d-graphs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and in the 3D plot draw the plane at the level,
+  so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
+- [Give a summary table one column per group](figures-and-tables.qmd#summary-table-by-group), <!-- check-title-references: allow -->
   and one for all the groups together,
   when the text compares the groups.
   Show the number of [observation](@sds:def-observation)s in each column's heading,
   and give the table its own label and caption.
-- [Line up the numbers in a table for comparison](paper-organization.qmd#comparable-numbers): <!-- check-title-references: allow -->
+- [Line up the numbers in a table for comparison](figures-and-tables.qmd#comparable-numbers): <!-- check-title-references: allow -->
   align them to the right, with the same number of decimal places down a column,
   and separate thousands with a comma.
   Order the rows by the numbers,
   unless the rows have an order of their own or their differences could be due to chance,
   and keep one order in every table that lists the same groups.
+
+{{< slidebreak >}}
+
+## Manuscript for a journal
+
 - When you summarize data with a mean,
   [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
   and write "mean (SD)", not "mean ± SD".
@@ -911,14 +962,12 @@ Follow its link for the reasons and the exceptions.
 - [Render the manuscript from its source every time](manuscript-submission.qmd#rendering-and-layout-in-quarto),
   and never edit the output file by hand.
 - In a manuscript that you submit to a journal,
-  [put the main text's figures and tables after the references](paper-organization.qmd#sec-submission-layout) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  [put the main text's figures and tables after the references](manuscript-submission.qmd#sec-submission-layout) <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and before the supplement,
   unless the journal says otherwise.
   Start the supplement on a new page,
   and keep each caption on the same page as its figure or table.
-  On a website or in a preprint,
-  put each figure and table near the text that describes it.
-- [Page through the rendered manuscript](paper-organization.qmd#check-the-rendered-layout)
+- [Page through the rendered manuscript](manuscript-submission.qmd#check-the-rendered-layout)
   before you call it reviewed,
   and check its captions, page breaks, and figure placement.
 - [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
@@ -967,6 +1016,11 @@ Follow its link for the reasons and the exceptions.
   and report the association in the Results as an estimate.
   If the study did not randomize,
   use a causal verb there only in a sentence that names the assumptions.
+
+{{< slidebreak >}}
+
+## Response to reviewers
+
 - [Start a response to reviewers with an overview](answering-reviewers.qmd#lay-out-the-response).
   Copy every comment in full, with your answer directly under it,
   and give comments, answers, and quoted text different styles.
@@ -982,6 +1036,11 @@ Follow its link for the reasons and the exceptions.
 - [Stay polite to every reviewer](answering-reviewers.qmd#decide-what-to-change),
   and write to the editor separately about a reviewer who seems unfair.
   If a review makes you angry, write the response twice, and send only the later version.
+
+{{< slidebreak >}}
+
+## Talks and posters
+
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
@@ -1144,40 +1203,6 @@ Follow its link for the reasons and the exceptions.
 - [Name what a back-reference reuses](teaching.qmd#talk-about-the-ideas-not-the-notes),
   such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](teaching-illustrations.qmd#make-figures-accessible).
-- [Pair a contour or level-set plot with a 3D plot of its function](slides-posters-figures.qmd#sec-3d-graphs), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  and in the 3D plot draw the plane at the level,
-  so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example -->
-- [Make each subfigure in a parent figure div one plot](slides-posters-figures.qmd#sec-combine-panels), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  since a chunk with a `fig-subcap` list inside a parent div fails the PDF build. <!-- no-figure: a checklist entry, and the combine-panels section is a rule about chunk structure -->
-- [Give a figure no subfigures or at least two](slides-posters-figures.qmd#sec-no-lone-subfigure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  and give a table no subtables or at least two.
-  Count the subfigures or subtables in each tab of a language tabset.
-  When a figure or table div wraps the tabset,
-  give the chunks in its tabs labels without `fig-` or `tbl-`. <!-- no-figure: a checklist entry about chunk structure -->
-- When each panel has R and Python versions,
-  [put a language tabset inside each subfigure](slides-posters-figures.qmd#subfigures-with-language-tabsets),
-  not the subfigures inside one tabset.
-- [Put tables with the same rows into one table](slides-posters-figures.qmd#subtables),
-  with a header over each group of columns.
-  Use subtables for tables that a reader compares side by side but whose rows differ.
-- Lay out separate panels as Quarto subfigures by default.
-  When `ggplot2` panels share an axis or a legend,
-  [combine them with `patchwork`](slides-posters-figures.qmd#combine-several-figures-with-patchwork)
-  and label each panel.
-- [Plot a quantity that depends on another variable against that variable](slides-posters-figures.qmd#plot-against-the-input), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  such as a conditional mean against its input,
-  or against the input that the text discusses when a model has many.
-- [Match the lengths, areas, and positions in a figure to the numbers](slides-posters-figures.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  include zero on the axis of every ratio variable, plot a small difference itself,
-  give compared panels the same limits,
-  scale a circle's area, not its radius, by the value,
-  and use bars or dots, not a pie chart, to compare parts.
-- [Pick the kind of color map by the kind of data](slides-posters-figures.qmd#sec-color-maps): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  sequential for low to high, diverging around a midpoint, and qualitative for unordered categories.
-  Avoid the classic rainbow map for values that run from low to high.
-- [Key every style a figure uses](slides-posters-figures.qmd#key-every-encoding),
-  diagrams included:
-  say on the figure or in its caption what each line type, color, and weight means.
 - [Place each topic on the earliest page whose readers need it](teaching.qmd#put-each-topic-where-its-readers-first-need-it):
   define it once on the earliest page that needs it, link to it from later pages,
   and choose the page by the topic, not by the course that uses it.

@@ -70,7 +70,7 @@ The same method then applies to a [data set](https://morrison-lab.github.io/sds/
   A reader scans a table's rows and columns at a glance,
   while a sentence makes the reader pair each input with its outcome in their head.
   A toy dataset's table still needs a `#tbl-` label and a caption,
-  as [Captions are captions, not headings](paper-organization.qmd#captions-are-captions-not-headings) requires of every table,
+  as [Captions are captions, not headings](figures-and-tables.qmd#captions-are-captions-not-headings) requires of every table,
   and the prose refers to it by its label.
   A table inside an exercise or a list item is not exempt either.
 - Never type or paste output.

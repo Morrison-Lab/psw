@@ -1,0 +1,102 @@
+---
+title: "Figures and tables"
+format:
+  html: default
+  revealjs:
+    output-file: figures-and-tables-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: figures-and-tables-handout.pdf
+  docx:
+    output-file: figures-and-tables.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+This chapter gives the rules for the figures and tables of any document,
+such as a paper, a report, a talk, or a set of lecture notes.
+They cover five subjects:
+
+- when to draw a figure, and where to place it;
+- how to draw a figure that a reader can check without the text;
+- how to write labels and captions;
+- how to combine panels, and when to draw a graph in three dimensions;
+- how to arrange the columns and the numbers of a table.
+
+The [Illustrating teaching materials](teaching-illustrations.qmd) chapter adds rules for lecture notes,
+and the [Preparing a manuscript for submission](manuscript-submission.qmd) chapter adds rules for a manuscript that you submit to a journal.
+
+# Show the result in a figure {#sec-show-in-a-figure}
+
+{{< include figures-and-tables/show-in-a-figure.qmd >}}
+
+# Place each figure and table near its text {#figures-and-tables}
+
+{{< include figures-and-tables/near-the-text.qmd >}}
+
+# Scientific figures {#sec-scientific-figures}
+
+{{< include figures-and-tables/scientific-figures.qmd >}}
+
+## Match sizes on the page to the numbers {#sec-misleading-scales}
+
+{{< include figures-and-tables/misleading-scales.qmd >}}
+
+## Match the color map to the data {#sec-color-maps}
+
+{{< include figures-and-tables/color-maps.qmd >}}
+
+# Writing labels and captions <!-- check-and-in-titles: allow: labels and captions are the words of a figure or table --> {#labels-and-captions}
+
+## Label variables in plain words
+
+{{< include figures-and-tables/label-variables.qmd >}}
+
+## Captions are captions, not headings
+
+{{< include figures-and-tables/captions.qmd >}}
+
+## Describe what the reader sees in a caption {#sec-describe-what-is-visible}
+
+{{< include figures-and-tables/describe-what-is-visible.qmd >}}
+
+# Combine panels with Quarto layout or in code {#sec-combine-panels}
+
+{{< include figures-and-tables/combine-panels.qmd >}}
+
+## A figure with one panel has no subfigures {#sec-no-lone-subfigure}
+
+{{< include figures-and-tables/no-lone-subfigure.qmd >}}
+
+## Subfigures with language tabsets
+
+{{< include figures-and-tables/language-tabsets.qmd >}}
+
+## Subtables
+
+{{< include figures-and-tables/subtables.qmd >}}
+
+## Combine several figures with patchwork
+
+{{< include figures-and-tables/patchwork.qmd >}}
+
+# Three-dimensional graphs {#sec-3d-graphs}
+
+{{< include figures-and-tables/three-dimensional.qmd >}}
+
+# Arranging a table
+
+## Give a summary table one column per group {#summary-table-by-group}
+
+{{< include figures-and-tables/summary-table-by-group.qmd >}}
+
+## Line up the numbers in a table for comparison {#comparable-numbers}
+
+{{< include figures-and-tables/comparable-numbers.qmd >}}
+
+::: {.callout-note collapse="true" title="Source"}
+Several of the resource links in the section on scientific figures began in the
+[Benjamin-Chung Lab Manual](https://jadebc.github.io/lab-manual/)
+by Jade Benjamin-Chung.
+The section on three-dimensional graphs is original to this guide.
+:::

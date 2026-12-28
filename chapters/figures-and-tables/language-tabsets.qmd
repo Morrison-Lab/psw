@@ -1,0 +1,39 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+Put a language tabset (`group="language"`) inside each subfigure,
+not the subfigures inside one tabset,
+when each panel has R and Python versions:
+
+````markdown
+::: {#fig-surfaces layout-ncol=2}
+
+::: {#fig-surfaces-additive}
+::: {.panel-tabset group="language"}
+## R
+```r
+# draw the additive model's surface
+```
+## Python
+```python
+# draw the additive model's surface
+```
+:::
+The additive model.
+:::
+
+::: {#fig-surfaces-interaction}
+<!-- the same tabset for the interaction model -->
+The model with an interaction term.
+:::
+
+Fitted surfaces of the two models for fuel economy over weight and model year.
+:::
+````
+
+Each `r` or `python` block stands for an executed chunk, whose fence is `{r}` or `{python}` in a real page.
+Quarto then labels the panels (a) and (b) whichever tab the reader picks.
+With the subfigures inside the tabset,
+the Python tab's panels become (c) and (d),
+and the R panels' cross-references point at a tab the reader may not be on.
+The chunks in the tabs take plain labels, not `fig-` labels,
+since a `fig-` label would make each chunk a subfigure of its panel,
+one per tab (@sec-no-lone-subfigure).

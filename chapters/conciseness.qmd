@@ -549,7 +549,7 @@ The test does not apply to a block whose purpose is to point:
 - a hint that sends students to the sections an exercise uses.
 
 A caption has a stricter rule,
-in the [Scientific figures](slides-posters-figures.qmd#sec-scientific-figures) section: <!-- check-forward-crossrefs: allow: the linked section holds the caption rule, and nothing here depends on it -->
+in the [Scientific figures](figures-and-tables.qmd#sec-scientific-figures) section: <!-- check-forward-crossrefs: allow: the linked section holds the caption rule, and nothing here depends on it -->
 its first sentence says what the figure or table shows.
 
 ::: {#exm-pointer-only-block}

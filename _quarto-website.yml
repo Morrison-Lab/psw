@@ -25,6 +25,7 @@ project:
     - "!chapters/citations-evidence/"
     - "!chapters/conciseness/"
     - "!chapters/defining-terms/"
+    - "!chapters/figures-and-tables/"
     - "!chapters/grammar/"
     - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
@@ -123,6 +124,7 @@ website:
       - section: "Papers and presentations"
         contents:
           - chapters/paper-organization.qmd
+          - chapters/figures-and-tables.qmd
           - chapters/manuscript-submission.qmd
           - chapters/answering-reviewers.qmd
           - chapters/slides-posters-figures.qmd
