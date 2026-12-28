@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 
 A page of course notes answers one problem.
-The [rule to make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page.
+The [rule to make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page.
 The rules in this section order the page as a whole,
 from the problem it opens with to the answer it closes with.
 In between, each section answers a question that the problem or the section before it raised.
@@ -17,7 +17,7 @@ In between, each section answers a question that the problem or the section befo
   The solution answers informally, names the idea that the answer needs,
   and links that idea's definition.
   That link goes to a later part of the page,
-  which the [rule to avoid forward references](paper-organization.qmd#avoid-forward-references) allows for an exercise that asks before defining.
+  which the [rule to avoid forward references](organizing-a-document.qmd#avoid-forward-references) allows for an exercise that asks before defining.
 - **Place the problem before the first section heading,**
   after the page's "Source" callout,
   with a slide break before it.

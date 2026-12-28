@@ -104,7 +104,7 @@ The chapters serve the maxims as follows:
   - Ambiguity: [Grammar](grammar.qmd).
   - Brevity: [Conciseness](conciseness.qmd).
   - Order: the sections on assumptions first in [Writing derivations](derivations.qmd), <!-- check-title-references: allow -->
-    on forward references in [Paper organization](paper-organization.qmd),
+    on forward references in [Organizing a document](organizing-a-document.qmd),
     and on giving the general definition before examples in [Defining terms clearly](defining-terms.qmd).
 
 The maxims describe what a reader expects.
@@ -141,6 +141,7 @@ followed by one chapter that is in no group:
   - [Writing for every reader](inclusive-writing.qmd)
   - [Grammar](grammar.qmd)
   - [Conciseness](conciseness.qmd)
+  - [Organizing a document](organizing-a-document.qmd) <!-- check-title-references: allow -->
 - Papers and presentations:
   - [Paper organization](paper-organization.qmd)
   - [Preparing a manuscript for submission](manuscript-submission.qmd)

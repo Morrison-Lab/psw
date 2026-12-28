@@ -59,7 +59,7 @@ and an expression is written with the named pieces it is built from.
 
   A definition div is never one of these cases,
   because it [holds one term](#give-each-defined-term-its-own-div).
-  The [Give each heading one topic](paper-organization.qmd#and-in-headings) section has the matching rule for section headings.
+  The [Give each heading one topic](organizing-a-document.qmd#and-in-headings) section has the matching rule for section headings.
 - A proof states the lemmas it needs and links to them,
   instead of deriving them in the middle of the argument.
 - Extract a lemma wherever feasible.

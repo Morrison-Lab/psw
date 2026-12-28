@@ -434,7 +434,7 @@ A lone subfigure labels the only panel "(a)",
 splits one caption into a caption and an empty subcaption,
 and gives one picture two ids to cross-reference.
 It is the figure's version of a heading with no sibling
-(see the [Heading levels](paper-organization.qmd#heading-levels) section of the Paper organization chapter).
+(see the [Heading levels](organizing-a-document.qmd#heading-levels) section of the Organizing a document chapter).
 
 A lone subfigure is usually made by accident, in one of three ways:
 

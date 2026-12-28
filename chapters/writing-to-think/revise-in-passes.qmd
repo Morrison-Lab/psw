@@ -12,7 +12,7 @@ because a sentence that you polish early may be cut later:
 1. **Argument.**
    Check that the sections lead to your main point
    in an order that a new reader can follow
-   (see the [Paper organization](paper-organization.qmd) chapter).
+   (see the [Organizing a document](organizing-a-document.qmd) chapter).
    Move, add, or cut whole sections.
 2. **Paragraphs.**
    Check that each paragraph makes one point,
