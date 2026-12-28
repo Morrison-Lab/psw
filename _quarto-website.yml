@@ -94,17 +94,21 @@ website:
         contents:
           - chapters/intro.qmd
           - chapters/summary.qmd
-      - section: "Terms, notation, and evidence"
+      - section: "Terms"
         contents:
           - chapters/defining-terms.qmd
           - chapters/naming-terms.qmd
           - chapters/referring-to-terms.qmd
           - chapters/statistical-terms.qmd
+      - section: "Mathematics"
+        contents:
           - chapters/functions-variables.qmd
           - chapters/notation.qmd
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
           - chapters/theorems.qmd
+      - section: "Claims and evidence"
+        contents:
           - chapters/supporting-claims.qmd
           - chapters/citations-evidence.qmd
       - section: "Words and sentences"
@@ -120,8 +124,11 @@ website:
           - chapters/manuscript-submission.qmd
           - chapters/answering-reviewers.qmd
           - chapters/slides-posters-figures.qmd
+      - section: "The writing process"
+        contents:
+          - chapters/writing-to-think.qmd
           - chapters/writing-tools.qmd
-      - section: "Other kinds of writing"
+      - section: "Teaching materials"
         contents:
           - chapters/teaching.qmd
           - chapters/note-units.qmd
@@ -130,8 +137,7 @@ website:
           - chapters/exercises.qmd
           - chapters/teaching-code.qmd
           - chapters/assessment.qmd
-          - chapters/software-text.qmd
-          - chapters/writing-to-think.qmd
+      - chapters/software-text.qmd
       - text: "References"
         href: references.qmd
       - text: "Rules and checks"
