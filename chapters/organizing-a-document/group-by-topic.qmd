@@ -1,0 +1,77 @@
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+Put each topic on the page where a reader who needs it would look first.
+A reader who wants to know how to label an axis opens the page on figures.
+That reader would not open a page on slides,
+although many slides hold a figure.
+This rule is about how to group content,
+and the [rule on the order of a website's menu](#menu-order), later in this chapter, is about how to order it.
+
+Three signs show that content is on the wrong page:
+
+- **The content applies to more documents, methods, or readers than the page's title names.**
+  A rule for any document does not belong on a page about papers,
+  because a reader who is writing lecture notes has no reason to open that page.
+  Move the rule to a page whose title names its full scope.
+- **Two pages whose titles name different topics each hold a part of one topic.**
+  A reader who finds one part cannot tell that the other part exists.
+  Put both parts on the page whose title names the topic,
+  or on a new page when neither title names it,
+  and link to that page from each page that lost a part.
+  Pages that come from [splitting a long page](teaching-layout.qmd#split-a-page-before-it-grows-too-long), a rule in a later chapter, are not a case of this sign, <!-- check-forward-crossrefs: allow: a pointer to the rule on page length, which belongs with the layout rules -->
+  as long as each one has a topic of its own.
+- **The section's topic is outside the subject that the page's title names.**
+  Advice on choosing writing software in a chapter titled "Grammar" is an example.
+  Move the section to the page on its topic.
+  When no page has that topic,
+  [give it a page of its own](#one-topic-per-page).
+
+To find these signs, write an outline of the whole document or site,
+with each section listed under its page.
+For each section, name the page where a reader would look for it,
+and compare that page with the one that holds the section.
+Reading one page at a time does not show that another page holds a part of the same topic.
+
+Reading order comes first
+when it conflicts with grouping.
+Content that several pages use stays on the earliest page that needs it,
+even when a later page fits its topic better,
+as the [rule on the flow of a text](#make-each-paragraph-follow-from-the-one-before), later in this chapter, says.
+Group the content by topic wherever the reading order leaves you a choice.
+For course notes that build on each other,
+the [rule on where readers first need a topic](teaching.qmd#put-each-topic-where-its-readers-first-need-it) in a later chapter says how to choose the page or the site. <!-- check-forward-crossrefs: allow: a pointer to the rule for a sequence of courses, which belongs with the teaching rules -->
+
+After a move, make two checks:
+
+- **Every old link still leads to the content.**
+  Keep each moved section's id, and update the links in your own pages.
+  Links from other sites still name the old page,
+  so redirect each moved id to its new page.
+  A redirect of the whole old page does not do this
+  when that page still exists.
+  This site uses a [script](https://github.com/Morrison-Lab/psw/blob/main/anchor-landing.html) that looks up an id missing from a page
+  and opens the page that now holds it.
+- **The move added no [forward reference](#avoid-forward-references).**
+  The [rule on the flow of a text](#make-each-paragraph-follow-from-the-one-before) says what to count before a move.
+  Both rules are later in this chapter.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
+::: {#exm-group-by-topic}
+# Moving the rules for any document out of the chapter on papers
+<!-- no-figure: the example is a pair of outlines, shown as quoted text -->
+The [Paper organization](paper-organization.qmd) chapter once had three sections that apply to lecture notes, reports, and websites too.
+They were about 8,200 of its 11,700 words.
+
+> ❌ One chapter, "Paper organization",
+> with the sections of a paper,
+> then "Subsection headings", "Heading levels", and "Keep the text in reading order".
+>
+> ✅ Two chapters:
+> "Paper organization", with the sections of a paper,
+> and "Organizing a document", with the three sections that apply to any document.
+
+In the ❌ outline,
+a reader who is writing lecture notes sees only a chapter about papers,
+and has no reason to look inside it for rules on headings.
+In the ✅ outline, which [psw#1075](https://github.com/Morrison-Lab/psw/pull/1075) introduced,
+the second chapter's title names every kind of document that those rules cover.
+:::
