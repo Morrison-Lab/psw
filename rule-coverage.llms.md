@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 12:59:21 (PST)
+Last modified: 2026-12-28 13:36:59 (PST)
 
 > **NOTE:**
 >
@@ -41,7 +41,7 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
-| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 5 | 3 |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
@@ -57,7 +57,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **193** | **111** |
+| **All chapters** | **139** | **195** | **111** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -195,6 +195,8 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Dividing notes into units](chapters/note-units.llms.md) | [Finish each unit completely](chapters/note-units.llms.md#finish-each-unit-completely) | “TODO”, an empty block, or a sentence that ends in “…” |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Give each page one topic](chapters/organizing-a-document.llms.md#one-topic-per-page) | A page title that joins two nouns with “and” |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Name each menu group for the topic its pages share](chapters/organizing-a-document.llms.md#page-groups) | A menu group name that joins nouns (for review) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Name the button that opens the list of pages](chapters/organizing-a-document.llms.md#name-the-menu-button) | A Quarto site with a sidebar whose style sheet never shows the button’s label |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep only the web page in a site’s search](chapters/organizing-a-document.llms.md#search-one-format) | A Quarto site that publishes revealjs slides without `search: false` |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep a road map in step with the document](chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document) | A road map whose links are not in the order of the sections |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Lead with what is true](chapters/organizing-a-document.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 12:59:21 (PST)
+Last modified: 2026-12-28 13:36:59 (PST)
 
 > **NOTE:**
 >
@@ -13,7 +13,7 @@ Last modified: 2026-12-28 12:59:21 (PST)
 This chapter gives the rules for organizing any document, such as a paper, a report, a set of lecture notes, or a website. They cover five subjects:
 
 - what a heading or a div’s title says, and how many topics one section holds;
-- how to divide content among pages, and how to group the pages;
+- how to help a reader find a page: how to divide content among pages and group them, how to name the button that opens the list of pages, and what a site’s search covers;
 - how the levels of headings fit together;
 - how to order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;
 - how to order the text so that each part follows from what comes before it, how to check that it does not contradict itself, and where to put links to videos and other media.
@@ -85,9 +85,9 @@ How the “and” joins its parts says how likely the pair is one unit.
 
 A pull request can add headings and div titles with an “and” in them to a Quarto file. The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction) lists these titles, strong cases first. The list is on the summary page of the pull request’s “Content checks” run. An “and” in a title never fails the pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to leave it out of the list.
 
-# 2 Pages and menu groups
+# 2 Helping readers find a page
 
-A reader looks for a topic by its page’s title and by the page’s place in a menu.
+A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search.
 
 ## 2.1 Give each page one topic
 
@@ -168,6 +168,58 @@ The [rule on one-page modules](#navigation-groups), later in this chapter, gives
 >
 > In the ❌ menu, a reader who wants the chapters on teaching finds no name that mentions teaching. In the ✅ menu, which [psw#1071](https://github.com/Morrison-Lab/psw/pull/1071) introduced, the chapters on teaching have a group of their own, and “The writing process” holds the chapter on tools and the one on writing to clarify your thinking.
 
+## 2.4 Name the button that opens the list of pages
+
+On a phone or in a narrow window, many websites hide the list of pages behind a button. Put a word on that button that names what it opens, such as “Chapters”. An icon alone, such as three stacked lines, does not say which list it opens, so a reader who does not try it may conclude that the site has no list.
+
+When the page has a second button, such as one for a short menu at the top, the word also tells the reader which of the two opens the list of pages. The second button can keep its icon.
+
+To check, open the site on a phone, or make the browser window narrow. If a button now hides the list of pages, the button must show a word that names the list.
+
+In a Quarto website whose sidebar holds the list of pages, set the option `toggle-sidebar`, under `language` in `_quarto.yml`, to the word that you chose. Screen readers then read that word aloud, but the page does not show it. To show it on the button, add these rules to the site’s style sheet:
+
+``` css
+.quarto-secondary-nav .quarto-btn-toggle {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.quarto-secondary-nav .quarto-btn-toggle::after {
+  content: attr(aria-label);
+  margin-left: 0.4em;
+}
+```
+
+> **NOTE:**
+>
+> **Example 4 (Naming the button that opens this guide’s chapter list)**  
+>
+> On a phone, this guide once hid its chapter list behind a small icon. A second icon, in the menu bar at the top, opened a list of only three pages.
+>
+> > ❌ An icon with no words
+> >
+> > ✅ The icon, and “Chapters” beside it
+>
+> A reader who saw the ❌ version reported that the menu and the sidebar were missing ([psw#1008](https://github.com/Morrison-Lab/psw/issues/1008)). The chapter list was there, behind an icon that did not say what it opened. [psw#1009](https://github.com/Morrison-Lab/psw/pull/1009) introduced the ✅ version.
+
+## 2.5 Keep only the web page in a site’s search
+
+A website can publish one page in several formats: a web page, a slide deck, and a PDF handout. Leave the other formats out of the site’s own search, so that each result of that search opens the web page. Otherwise a search for one topic lists the same section once for each format, and a reader who picks the slide deck lands where the site’s menu and its list of pages are missing. Link the other formats from the web page instead, so that a reader who wants one can still find it. A slide deck that has no web page stays in the search.
+
+To check, search the site for the exact title of a section that also appears in another format. The search must list the section once, with a link to the web page.
+
+In a Quarto website, slide decks made with the `revealjs` format are in the search unless you leave them out. In the front matter of each page that also makes slides, add the setting to the slides’ format:
+
+``` yaml
+format:
+  html: default
+  revealjs:
+    output-file: my-page-slides.html
+    search: false
+```
+
+Quarto 1.11 adds only HTML output to the search, so PDF and Word files need no setting.
+
 # 3 Heading levels
 
 A page’s title is not a numbered level, so the sections of the page start at level 1. A page whose sections start at level 2 numbers them 0.1, 0.2 and so on under `number-sections: true`. Each heading is at most one level deeper than the heading before it. Four mistakes break this outline:
@@ -181,7 +233,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 4 (Dropping a heading that wraps the whole page)**  
+> **Example 5 (Dropping a heading that wraps the whole page)**  
 >
 > The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until [mds#11](https://github.com/Morrison-Lab/mds/pull/11) removed that heading.
 >
@@ -193,7 +245,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 5 (Adding siblings beside a lone subsection)**  
+> **Example 6 (Adding siblings beside a lone subsection)**  
 >
 > The [bias-variance page](https://morrison-lab.github.io/lds/chapters/bias-variance.html) of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) and [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) of a prediction, and the decomposition itself sat untitled above it.
 >
@@ -236,7 +288,7 @@ In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha
 
 > **NOTE:**
 >
-> **Example 6 (Moving a page after the pages that it uses)**  
+> **Example 7 (Moving a page after the pages that it uses)**  
 >
 > The navbar of the [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once listed the page “Proof Writing” second. The worked example on that page was a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) about a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix), and the proof used a definition and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) from the page “Linear Algebra”.
 >
@@ -269,7 +321,7 @@ When there is no good way to reorder the material, because every order would bre
 
 > **NOTE:**
 >
-> **Example 7 (Removing a forward reference)**  
+> **Example 8 (Removing a forward reference)**  
 >
 > > ❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.
 > >
@@ -302,7 +354,7 @@ Fix the passage by reordering it, not by softening the retraction. State first, 
 
 > **NOTE:**
 >
-> **Example 8 (Stating what a script does first)**  
+> **Example 9 (Stating what a script does first)**  
 >
 > > ❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.
 > >
@@ -328,7 +380,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 > **NOTE:**
 >
-> **Example 9 (Widening a rule about gradients)**  
+> **Example 10 (Widening a rule about gradients)**  
 >
 > The [Writing a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 >
@@ -354,7 +406,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 10 (Rereading the sentence after an edit)**  
+> **Example 11 (Rereading the sentence after an edit)**  
 >
 > A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at $0$.
 >
@@ -366,7 +418,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 11 (Anchoring an example whose result moved away)**  
+> **Example 12 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -395,7 +447,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 12 (Saying what question a dataset answers)**  
+> **Example 13 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -409,7 +461,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 13 (Placing an exercise after the table it needs)**  
+> **Example 14 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -421,7 +473,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 14 (Stating the question that a figure answers)**  
+> **Example 15 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >
@@ -443,7 +495,7 @@ Give each paragraph one topic, and begin it with a *topic sentence* that states 
 
 > **NOTE:**
 >
-> **Example 15 (Moving the finding to the start of a paragraph)**  
+> **Example 16 (Moving the finding to the start of a paragraph)**  
 >
 > These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 >
@@ -478,7 +530,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 
 > **NOTE:**
 >
-> **Example 16 (Matching a general statement to the reported means)**  
+> **Example 17 (Matching a general statement to the reported means)**  
 >
 > R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
 >
