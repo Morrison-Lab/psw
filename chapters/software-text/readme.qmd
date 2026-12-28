@@ -8,7 +8,8 @@ and answer that reader's questions in this order:
    Say in one sentence what kind of project it is,
    such as an R package, a dataset, or the analysis behind a paper,
    and what it does.
-   Link the website or the paper if there is one.
+   Link the website or the paper,
+   if there is one.
 2. **Why would I use it?**
    Name the problem that it solves,
    and how it differs from the other ways to solve that problem.
@@ -30,7 +31,8 @@ GitHub's page says that READMEs typically answer five of these questions, all bu
 Many READMEs leave some of the six answers out.
 One study read a random sample of 393 English READMEs of software projects on GitHub,
 leaving out files smaller than 2 KB.
-In that sample, 97.0% said what the project was and 88.5% said how to use it,
+In that sample, 97.0% said what the project was
+and 88.5% said how to use it,
 but only 25.7% said why someone would use it
 and 21.4% gave its status [@prana2019readme, Table 3].
 

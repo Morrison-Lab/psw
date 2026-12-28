@@ -1446,7 +1446,8 @@ Follow its link for the reasons and the exceptions.
   - where to find the full documentation, get help, and report a problem
   - who maintains it, its license, and how to cite it and contribute
 
-  Keep it short, and link longer documents.
+  Keep it short,
+  and link longer documents.
   Before you publish its commands,
   run them in a fresh clone on a computer or in a container that has never run the project.
   Update it in the same pull request as the change that makes it wrong.
