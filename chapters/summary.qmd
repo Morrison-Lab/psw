@@ -842,8 +842,9 @@ Follow its link for the reasons and the exceptions.
   when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](writing-tools.qmd#share-one-copy),
   and make accepted changes in the source, not in the output.
-- [Start each sentence on its own source line](writing-tools.qmd#start-each-sentence-on-its-own-line),
-  and break a long sentence at a clause, so that a comparison shows only the changed sentence.
+- Give each sentence of a plain-text source [its own line](writing-tools.qmd#start-each-sentence-on-its-own-line),
+  and break a long sentence at a clause,
+  so that a comparison shows only the changed sentence.
 - [Convert a one-page draft](writing-tools.qmd#test-every-conversion-early)
   to the format that the journal or a coauthor needs,
   in the first week of writing.
