@@ -7,6 +7,31 @@ Read it at <https://morrison-lab.github.io/psw/>.
 Each chapter is also available as a slide deck, a PDF handout, and a Word document;
 the links are on each chapter's page.
 
+## Why use this guide
+
+Some writing makes the reader stop and guess what the author meant.
+Most rules in this guide name one cause of that problem,
+and give the fix.
+
+The guide is written for students and mentees who are learning to write about their research,
+and for AI writing assistants.
+Many of its rules are checks that you can apply to a single sentence,
+so a person and an AI assistant can apply them the same way.
+
+Most of the guide's examples come from statistics and data analysis,
+but most of its rules apply to any writing that explains technical ideas.
+Some chapters cover one kind of work:
+
+- research papers, talks, and posters
+- mathematical notation, derivations, and proofs
+- teaching materials, such as lecture notes and exams
+
+The guide's introduction [lists other style guides](https://morrison-lab.github.io/psw/chapters/intro.html#sec-further-reading).
+
+## Status
+
+The guide is a work in progress.
+
 ## Building the site
 
 The site is a [Quarto](https://quarto.org/) website,
@@ -54,6 +79,20 @@ Two that the checks enforce:
 - Start every sentence on its own source line.
 - Add a new word in `index.qmd` or another root page to `inst/WORDLIST` for the spell check.
   Add a word to `_typos.toml` only when the typo check misreads it.
+
+## Maintainer
+
+[Douglas Ezra Morrison](https://github.com/d-morrison) maintains the guide.
+
+## Citation
+
+Cite the guide as follows.
+Its pages change,
+so replace `<date>` with the date on which you read them.
+
+> Douglas Ezra Morrison, *Principles of Scientific Writing*,
+> <https://morrison-lab.github.io/psw/>,
+> accessed `<date>`.
 
 ## License
 
