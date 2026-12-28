@@ -459,13 +459,15 @@ Follow its link for the reasons and the exceptions.
 - [Check bulk-drafted text](citations-evidence.qmd#check-bulk-drafted-text) before the rest of a draft.
   Examples are a chapter from an AI writing assistant and a set of merged notes.
   Tell your coauthors about each copied passage that you find.
-- [State the use of an AI tool](citations-evidence.qmd#say-when-ai-drafted) that drafted text, code, or a figure.
-  Name the tool and its maker, the parts that it drafted, and the check that a person made,
+- [State the use of an AI tool](citations-evidence.qmd#say-when-ai-drafted) that drafted text, code, or a figure. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Name the tool (and its maker, when the name does not show it),
+  the parts that it drafted, and the check that a person made,
   and never list a tool as an author.
   In a manuscript, follow the journal's policy,
   and put the notice in the acknowledgments when the journal has none.
   In a report or a talk, put it in the acknowledgments too.
-  In a book, a website, or a set of notes, put it at the start of each page that holds anything a tool drafted or reworded.
+  In a book, a website, or a set of notes, put it at the start of each chapter or page
+  that holds anything a tool drafted or reworded.
   When no policy applies, also name a tool that reworded your sentences,
   and leave out one that only corrected spelling, grammar, and punctuation.
 - [Cite a source once per passage](citations-evidence.qmd#cite-once-per-passage), <!-- check-title-references: allow: the entry states the rule itself -->
