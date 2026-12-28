@@ -41,6 +41,10 @@ jobs:
       # the default flip in gha#1158, so the input stays set explicitly.
       checkout-submodules: true
       check-latex-macros: true
+      # Also take the verdict as JSON checked against a schema, so the merge
+      # check does not have to read it from the review's wording. psw is the
+      # first repository outside gha to try it (gha#2494).
+      structured-verdict: true
       prompt-addendum: |
         This is a Quarto book (prose, not an R package). Focus the review on
         the changed .qmd chapters: clear scientific writing prose, correct
