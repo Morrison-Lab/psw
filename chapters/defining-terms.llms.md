@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 11:52:34 (PST)
+Last modified: 2026-12-28 12:59:21 (PST)
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
