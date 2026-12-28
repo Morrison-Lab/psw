@@ -43,7 +43,7 @@ When you write about a question that others have argued over:
 Give each position the space that its evidence earns.
 Equal space suggests that the evidence is evenly split.
 @boykoff2004balance studied how four large newspapers in the United States covered global warming from 1988 to 2002.
-They concluded that balanced reporting had biased the coverage,
+The authors concluded that balanced reporting had biased the coverage,
 because the scientific evidence was not balanced.
 When the evidence clearly favors one position,
 say that first,
