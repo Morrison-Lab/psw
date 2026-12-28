@@ -350,6 +350,9 @@ Follow these principles when introducing new terms:
   so later pages cannot use it,
   and the reader cannot tell what the expression defines.
   gha's [`check-definition-equations`](https://morrison-lab.github.io/gha/reference/check-definition-equations.html) fails a definition display with no relation symbol.
+  The same holds in a table:
+  a formula in a "Definition" column puts the symbol of its term on the left,
+  unless another column shows that symbol.
 
 - **Say in prose whether "is" defines or asserts:**
   In mathematics, $\eqdef$ marks a definition
