@@ -7,11 +7,13 @@ If you cite only your own side,
 a reader who knows the other one cannot tell
 whether you rejected it or never saw it.
 
-Citations already lean toward one side.
+Do not rely on the citations in other papers to show you every side.
 In a meta-analysis of citation studies,
 articles whose authors concluded that the evidence supported their hypothesis
 were cited 2.7 times as often as other articles
 (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 3.7) [@duyx2017citations].
+
+When you write about a question that others have argued over:
 
 - **Look for the other side.**
   Read some of the papers that cite your source.
@@ -49,7 +51,7 @@ This guide weighs conflicting advice about
 [the order of a data analysis report](paper-organization.qmd#analysis-reports),
 [causal words](manuscript-submission.qmd#causal-claims),
 the [word "significant"](manuscript-submission.qmd#significance),
-and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guidelines).
+and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guidelines). <!-- check-forward-crossrefs: allow: a list of places in the book that apply the rule -->
 
 ::: {#exm-weigh-conflicting-sources}
 
@@ -65,7 +67,7 @@ Suppose a report tests the association of fertility with each indicator,
 to choose which ones to study next.
 Its authors must decide whether to [adjust the five p-values](@sds:def-adjusted-p-value).
 
-> ❌ We did not adjust the p-values,
+> ❌ We did not adjust the [p-values](@sds:def-p-value),
 > because no adjustments are needed for multiple comparisons [@rothman1990no].
 >
 > ✅ Published advice about adjusting p-values disagrees.
@@ -76,8 +78,8 @@ Its authors must decide whether to [adjust the five p-values](@sds:def-adjusted-
 > when several tests lead to one final decision.
 > Our study is not confirmatory.
 > It only chooses which indicators to study next,
-> and a missed association would cost us more than a false lead,
-> which the next study can correct.
+> and the next study can correct a chance finding,
+> but not an association that we drop here.
 > So we did not adjust,
 > and we report all five p-values for readers who would.
 
@@ -85,7 +87,6 @@ The ❌ version presents one side of a debate as a settled fact.
 The ✅ version gives the reason for each position,
 says which kind of study the second one covers,
 and names the reason that decided the choice.
-A reader who weighs false leads more heavily can disagree with that reason,
-and has the numbers to adjust.
+A reader who disagrees with that reason has the numbers to adjust.
 
 :::
