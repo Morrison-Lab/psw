@@ -18,6 +18,7 @@ in the UCD-SERG lab manual.
 
 # Write the question down first
 
+[]{#write-to-clarify-your-thinking}<!-- not-a-rule: the old address of this section, when Paper organization held a copy of it -->
 When a question or idea comes up, write it down right away,
 before you search for an answer or ask anyone.
 Writing it down does three things:
@@ -27,7 +28,7 @@ Writing it down does three things:
 - It often leads you to the answer.
 
 Leslie Lamport, a computer scientist who won the Turing Award,
-argues that thinking without writing is only the feeling of thinking [@lamport2019think].
+argues that a person who thinks without writing only thinks that they are thinking [@lamport2019think].
 If you cannot write an idea down clearly,
 you probably do not understand it yet.
 
