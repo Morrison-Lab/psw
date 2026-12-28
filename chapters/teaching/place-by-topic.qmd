@@ -1,8 +1,7 @@
 <!-- check-sources-record: allow: an include partial of chapters/teaching.qmd, not a page; the pathspec chapters/*.qmd also matches files in chapter subdirectories -->
 
 Course notes that build on each other form a prerequisite sequence.
-Place each topic by its position in that sequence,
-and never by the course that happens to use it.
+Place each topic by its position in that sequence.
 
 - **Put each topic on the earliest page whose readers need it.**
   Define a concept once, there,
