@@ -562,7 +562,7 @@ The same guidelines accept "an occasional one-sentence paragraph",
 and they warn that [paragraphs of equal length](avoid-cliches.qmd#formatting-habits) make writing choppy.
 
 [Put lists in bullet points](conciseness.qmd#put-lists-in-bullet-points)
-and the [Paper organization](paper-organization.qmd) chapter
+and the [Organizing a document](organizing-a-document.qmd) chapter
 cover lists and headings in more detail.
 
 {{< slidebreak >}}

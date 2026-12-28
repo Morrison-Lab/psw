@@ -1,0 +1,96 @@
+---
+title: "Organizing a document"
+format:
+  html: default
+  revealjs:
+    output-file: organizing-a-document-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: organizing-a-document-handout.pdf
+  docx:
+    output-file: organizing-a-document.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: the examples are pairs of headings, outlines, and passages, with no data or model to plot -->
+
+This chapter gives the rules for organizing any document,
+such as a paper, a report, a set of lecture notes, or a website.
+They cover four subjects:
+
+- what a heading or a div's title says, and how many topics one section or one page holds;
+- how the levels of headings fit together;
+- how to group and order the pages in a website's menu,
+  and how to keep the paragraph that lists a document's sections up to date;
+- how to order the text so that each part follows from what comes before it,
+  how to check that it does not contradict itself,
+  and where to put links to videos and other media.
+
+The [Paper organization](paper-organization.qmd) chapter gives the rules for the sections, figures, and tables of a paper.
+
+# Subsection headings
+
+## Write a descriptive heading
+
+{{< include organizing-a-document/descriptive-heading.qmd >}}
+
+## Give each heading one topic {#and-in-headings}
+
+{{< include organizing-a-document/and-in-headings.qmd >}}
+
+## Give each page one topic {#one-topic-per-page}
+
+{{< include organizing-a-document/one-topic-per-page.qmd >}}
+
+# Heading levels
+
+{{< include organizing-a-document/heading-levels.qmd >}}
+
+{{< include organizing-a-document/road-map.qmd >}}
+
+{{< include organizing-a-document/menu-order.qmd >}}
+
+# Keep the text in reading order <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#keep-the-text-in-reading-order}
+
+A reader takes the text in the order it is written.
+The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
+
+## Avoid forward references
+
+{{< include organizing-a-document/forward-references.qmd >}}
+
+## Lead with what is true
+
+{{< include organizing-a-document/what-is-true.qmd >}}
+
+## State a rule before the case that prompted it {#rule-before-case}
+
+{{< include organizing-a-document/rule-before-case.qmd >}}
+
+## Keep the narrative intact when you insert or remove content
+
+{{< include organizing-a-document/narrative-intact.qmd >}}
+
+## Order paragraphs for the reader <!-- not-a-rule: a group of two rules, with a sentence that introduces them --> {#order-paragraphs-for-the-reader}
+
+The start of each paragraph should show the reader what the paragraph is about
+and why it comes next.
+
+### Make each paragraph follow from the one before
+
+{{< include organizing-a-document/narrative-flow.qmd >}}
+
+### Begin a paragraph with its topic sentence
+
+{{< include organizing-a-document/topic-sentence.qmd >}}
+
+{{< slidebreak >}}
+
+## Check that the document does not contradict itself {#check-for-contradictions}
+
+{{< include organizing-a-document/check-for-contradictions.qmd >}}
+
+## Links to videos and other media
+
+{{< include organizing-a-document/media-links.qmd >}}

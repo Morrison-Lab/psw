@@ -687,6 +687,91 @@ Follow its link for the reasons and the exceptions.
 - [Write to communicate, not to impress](conciseness.qmd#write-to-communicate-not-to-impress):
   use the plainest form that still carries the full meaning.
 
+{{< slidebreak >}}
+
+## Organizing a document
+
+- [Use descriptive subsection headings](organizing-a-document.qmd#subsection-headings):
+  [write a verb phrase or a statement of the result](organizing-a-document.qmd#write-a-descriptive-heading).
+  Never write a question or a bare prepositional phrase,
+  in a heading or in a div title.
+- [Keep hyperlinks out of div titles](organizing-a-document.qmd#no-links-in-div-titles):
+  link the title's words where the body uses them.
+- [Give each heading one topic](organizing-a-document.qmd#and-in-headings): <!-- check-title-references: allow -->
+  an "and" in a heading or div title that joins unlike parts means two topics,
+  so split the section or name the concept that covers both.
+  Keep an "and" that joins one unit, such as "Words and sentences".
+- [Give each page one topic](organizing-a-document.qmd#one-topic-per-page): <!-- check-title-references: allow -->
+  split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
+- [Keep heading levels in order](organizing-a-document.qmd#heading-levels):
+  skip no level, and give each level at least two headings.
+- [Link a one-page module directly in the navigation](organizing-a-document.qmd#navigation-groups):
+  a sidebar section or navbar menu with one entry becomes a direct link to that page.
+- [Keep a road map in step with the document](organizing-a-document.qmd#keep-a-road-map-in-step-with-the-document):
+  a paragraph that lists the order of sections must match it.
+- [List the pages of a website's menu in the order in which they build on each other](organizing-a-document.qmd#menu-order):
+  put each page after the pages whose content it uses,
+  and order the groups of pages in the same way.
+  When some pages use content from others,
+  do not use alphabetical order or the order in which you wrote the pages.
+  Choose either order for two pages that do not use each other's content.
+  When two pages use each other's content,
+  choose the order that leaves the fewest uses of later content.
+  For each use that remains,
+  move the content to the page that comes first,
+  or move the passage that uses the content to the page that comes second.
+  When neither move works,
+  keep a link that says where the content is.
+  A page that only leads readers to the other pages can come first.
+  When you move a page in the menu,
+  look for a link that now leads to a later page,
+  a paragraph that describes the old order,
+  and a second menu that still has the old order.
+- [Avoid forward references](organizing-a-document.qmd#avoid-forward-references):
+  move the content ahead of the sentence that uses it.
+- [Lead with what is true](organizing-a-document.qmd#lead-with-what-is-true):
+  do not state a claim and then retract it.
+- [State a rule in its general form](organizing-a-document.qmd#rule-before-case),
+  then its scope, and then the case that prompted it.
+  A lesson starts from a problem instead.
+- Keep the narrative intact when you insert or remove content
+  (see the [Keep the narrative intact when you insert or remove content](organizing-a-document.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
+  reread the text around the edit, and review the unchanged text around a diff,
+  and open an example whose definition or result moved away with a linked statement of it.
+  Reread the sentence after a reworded passage too,
+  because an opening such as "For example" can stop following from it.
+- Make each paragraph follow from the one before
+  (see the [Make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) section):
+  open each paragraph from an idea that the reader already has, and move from there to the new idea.
+  Each paragraph answers a question that the text before it raised.
+  Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it -->
+  An exercise that leads into a definition or theorem, as the [rule to ask before defining](exercises.qmd#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above -->
+  Write "the question" or "the examples" only after the text states the question or the examples.
+  Across pages, put content on the earliest page, in reading order, that needs it.
+  Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
+  State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
+  Read the page top to bottom as a student meeting it for the first time.
+- [Give each paragraph one topic, and state it in the first sentence](organizing-a-document.qmd#begin-a-paragraph-with-its-topic-sentence).
+  Start that sentence from an idea that the reader already has.
+  To check a draft, read only the first sentence of each paragraph.
+- [Compare the document's statements with each other](organizing-a-document.qmd#check-for-contradictions):
+  numbers with each other,
+  general statements with the numbers that they cover,
+  confident statements with the stated limitations,
+  and each new passage with the old text on the same subject.
+- [Put each link to a video or other media right after the text that it supports](organizing-a-document.qmd#links-to-videos-and-other-media),
+  not in a list at the end of the document.
+  When the media support several sections, but not the topic of the whole document,
+  put the link after the first of them.
+  When the media cover the topic of the whole document,
+  put the link in Further reading.
+  When the text is a question with its answer,
+  put the link after the answer.
+  When you break up an old list of links,
+  move a link that has no place in the document to an outtakes file instead of deleting it.
+  Link public sites, even a course site that posts the solutions to its own exercises.
+  Do not link private repositories.
+
 # Papers and presentations {#papers}
 
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
@@ -702,8 +787,6 @@ Follow its link for the reasons and the exceptions.
   and put code, diagnostic plots, and full tables in an appendix.
   List there each analysis that you tried and dropped,
   and say in the main text how many there were.
-- [Keep a road map in step with the document](paper-organization.qmd#keep-a-road-map-in-step-with-the-document):
-  a paragraph that lists the order of sections must match it.
 - [Organize the Results section](paper-organization.qmd#organizing-the-results-section)
   to fit the design of the study.
 - When you analyzed several outcomes separately,
@@ -755,84 +838,6 @@ Follow its link for the reasons and the exceptions.
   Order the rows by the numbers,
   unless the rows have an order of their own or their differences could be due to chance,
   and keep one order in every table that lists the same groups.
-- [Use descriptive subsection headings](paper-organization.qmd#subsection-headings):
-  [write a verb phrase or a statement of the result](paper-organization.qmd#write-a-descriptive-heading).
-  Never write a question or a bare prepositional phrase,
-  in a heading or in a div title.
-- [Keep hyperlinks out of div titles](paper-organization.qmd#no-links-in-div-titles):
-  link the title's words where the body uses them.
-- [Give each heading one topic](paper-organization.qmd#and-in-headings): <!-- check-title-references: allow -->
-  an "and" in a heading or div title that joins unlike parts means two topics,
-  so split the section or name the concept that covers both.
-  Keep an "and" that joins one unit, such as "Words and sentences".
-- [Give each page one topic](paper-organization.qmd#one-topic-per-page): <!-- check-title-references: allow -->
-  split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
-- [Keep heading levels in order](paper-organization.qmd#heading-levels):
-  skip no level, and give each level at least two headings.
-- [Link a one-page module directly in the navigation](paper-organization.qmd#navigation-groups):
-  a sidebar section or navbar menu with one entry becomes a direct link to that page.
-- [List the pages of a website's menu in the order in which they build on each other](paper-organization.qmd#menu-order):
-  put each page after the pages whose content it uses,
-  and order the groups of pages in the same way.
-  When some pages use content from others,
-  do not use alphabetical order or the order in which you wrote the pages.
-  Choose either order for two pages that do not use each other's content.
-  When two pages use each other's content,
-  choose the order that leaves the fewest uses of later content.
-  For each use that remains,
-  move the content to the page that comes first,
-  or move the passage that uses the content to the page that comes second.
-  When neither move works,
-  keep a link that says where the content is.
-  A page that only leads readers to the other pages can come first.
-  When you move a page in the menu,
-  look for a link that now leads to a later page,
-  a paragraph that describes the old order,
-  and a second menu that still has the old order.
-- [Avoid forward references](paper-organization.qmd#avoid-forward-references):
-  move the content ahead of the sentence that uses it.
-- [Lead with what is true](paper-organization.qmd#lead-with-what-is-true):
-  do not state a claim and then retract it.
-- [State a rule in its general form](paper-organization.qmd#rule-before-case),
-  then its scope, and then the case that prompted it.
-  A lesson starts from a problem instead.
-- Keep the narrative intact when you insert or remove content
-  (see the [Keep the narrative intact when you insert or remove content](paper-organization.qmd#keep-the-narrative-intact-when-you-insert-or-remove-content) section):
-  reread the text around the edit, and review the unchanged text around a diff,
-  and open an example whose definition or result moved away with a linked statement of it.
-  Reread the sentence after a reworded passage too,
-  because an opening such as "For example" can stop following from it.
-- Make each paragraph follow from the one before
-  (see the [Make each paragraph follow from the one before](paper-organization.qmd#make-each-paragraph-follow-from-the-one-before) section):
-  open each paragraph from an idea that the reader already has, and move from there to the new idea.
-  Each paragraph answers a question that the text before it raised.
-  Each exercise or example comes after every table, figure, term, and dataset that it needs. <!-- check-term-links: allow: the definition is on a later page, so a link here would be a forward reference, and the linked section links it -->
-  An exercise that leads into a definition or theorem, as the [rule to ask before defining](exercises.qmd#ask-before-defining) requires, uses the idea without the term or theorem that the following div states. <!-- check-term-links: allow: same forward-reference reason as the line above -->
-  Write "the question" or "the examples" only after the text states the question or the examples.
-  Across pages, put content on the earliest page, in reading order, that needs it.
-  Before moving content, count the earlier links and plain mentions that the move would turn into forward references.
-  State that count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.
-  Read the page top to bottom as a student meeting it for the first time.
-- [Give each paragraph one topic, and state it in the first sentence](paper-organization.qmd#begin-a-paragraph-with-its-topic-sentence).
-  Start that sentence from an idea that the reader already has.
-  To check a draft, read only the first sentence of each paragraph.
-- [Compare the document's statements with each other](paper-organization.qmd#check-for-contradictions):
-  numbers with each other,
-  general statements with the numbers that they cover,
-  confident statements with the stated limitations,
-  and each new passage with the old text on the same subject.
-- [Put each link to a video or other media right after the text that it supports](paper-organization.qmd#links-to-videos-and-other-media),
-  not in a list at the end of the document.
-  When the media support several sections, but not the topic of the whole document,
-  put the link after the first of them.
-  When the media cover the topic of the whole document,
-  put the link in Further reading.
-  When the text is a question with its answer,
-  put the link after the answer.
-  When you break up an old list of links,
-  move a link that has no place in the document to an outtakes file instead of deleting it.
-  Link public sites, even a course site that posts the solutions to its own exercises.
-  Do not link private repositories.
 - When you summarize data with a mean,
   [describe how much the data vary with the SD, not the standard error](manuscript-submission.qmd#sd-not-se),
   and write "mean (SD)", not "mean ± SD".

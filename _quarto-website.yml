@@ -30,6 +30,7 @@ project:
     - "!chapters/mathematical-writing/"
     - "!chapters/theorems/"
     - "!chapters/notation/"
+    - "!chapters/organizing-a-document/"
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
     - "!chapters/referring-to-terms/"
@@ -118,6 +119,7 @@ website:
           - chapters/inclusive-writing.qmd
           - chapters/grammar.qmd
           - chapters/conciseness.qmd
+          - chapters/organizing-a-document.qmd
       - section: "Papers and presentations"
         contents:
           - chapters/paper-organization.qmd

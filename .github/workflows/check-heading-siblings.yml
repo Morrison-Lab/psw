@@ -1,7 +1,7 @@
 # Flags a heading a PR adds to a group of more than 7 sibling headings, and a
 # lone numbered subheading (a 1.1 with no 1.2) a PR adds or changes
 # (gha#2170; the rule is "A heading with no sibling" in
-# chapters/paper-organization.qmd). Headings inside divs and tabsets, and
+# chapters/organizing-a-document/heading-levels.qmd). Headings inside divs and tabsets, and
 # .unnumbered or .unlisted headings, are not counted.
 # The fix for a lone subheading is usually to add a sibling or promote a child,
 # not to remove the lone heading.

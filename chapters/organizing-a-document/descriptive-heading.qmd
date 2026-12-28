@@ -1,0 +1,65 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+Use descriptive subsection headings to guide readers through your document.
+Headings should clearly indicate the content of each section.
+
+**Poor heading**: "Analysis 1"
+
+**Better heading**: "Association between treatment and mortality"
+
+**Best heading**: "Treatment reduced mortality by 30%"
+(when appropriate and not overstating findings)
+
+Write each heading as a verb phrase that names what the section does,
+such as "Interpreting the coefficients",
+or as a plain statement of the result, as in the best heading above.
+Prefer the verb to a noun made from it:
+"Interpreting the coefficients" rather than "Interpretation of the coefficients".
+A heading is not a question and does not tease the answer.
+Do not begin a heading, or a phrase after its colon,
+with who, what, when, where, why, how or which.
+A heading is not only a prepositional phrase either,
+such as "From a data table to the design matrix" or "In code". <!-- check-term-links: allow: quoted title, not a use of the term -->
+A prepositional phrase with nothing after it names a direction or a place,
+not what the section does.
+A heading may open with a prepositional phrase when a clause follows it,
+as a result's title often does:
+"Without an intercept, the residuals need not add up to zero". <!-- check-term-links: allow: quoted title, not a use of the term -->
+
+These rules hold for the title of an example, exercise, or remark div too.
+A definition's title names the [term](defining-terms.qmd#def-term) it defines,
+and a result's title is a sentence
+(see the [Title a result with the sentence it states](theorems.qmd#title-a-result-with-the-sentence-it-states) section).
+
+**Poor headings**:
+
+- "What the coefficients mean"
+- "Fitting: where the cost comes from"
+- "How sure are the coefficients?"
+- "Regularization of the model"
+- "From a data table to the design matrix" <!-- check-term-links: allow: quoted title, not a use of the term -->
+- "In code"
+
+**Better headings**:
+
+- "Interpreting the coefficients"
+- "Fitting the model by maximum likelihood"
+- "Quantifying the uncertainty of the coefficients"
+- "Regularizing the model"
+- "Building the design matrix from a data table" <!-- check-term-links: allow: quoted title, not a use of the term -->
+- "Fitting the model in R"
+
+The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd)
+fails a pull request that adds a heading or div title breaking these rules.
+
+[]{#no-links-in-div-titles}Do not put a hyperlink in the title of a div,
+such as a definition, a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), an example, an exercise, a remark, or a callout
+(Ezra, 2026-12-23).
+The title names what the div holds,
+and the body explains it,
+so leave the title's words plain and link them where the body uses them.
+This covers a Markdown link, a bare URL, a cross-reference such as `@thm-x`,
+and a link that Quarto or an extension adds to code when the page renders.
+
+> ❌ `#### The [chain rule](calculus.qmd#thm-chain-rule) for vectors`
+>
+> ✅ `#### The chain rule for vectors`

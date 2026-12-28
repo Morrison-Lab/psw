@@ -323,7 +323,7 @@ once per paragraph.
 Where you can, use the target's name instead of "above" or "earlier",
 since a word that names a position becomes wrong
 when a later edit moves the content
-(see [Avoid forward references](paper-organization.qmd#avoid-forward-references)).
+(see [Avoid forward references](organizing-a-document.qmd#avoid-forward-references)).
 
 ::: {#exm-link-back-reference}
 

@@ -1,4 +1,4 @@
-<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
 []{#menu-order}
 List the pages of a website's menu in the order in which they build on each other:
 put each page after the pages whose content it uses

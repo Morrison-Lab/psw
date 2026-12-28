@@ -1,4 +1,4 @@
-<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
 A page covers one topic,
 so a reader who wants that topic knows which page to open.
 Three signs show that a page holds two:
