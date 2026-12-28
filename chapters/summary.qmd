@@ -1439,15 +1439,21 @@ Follow its link for the reasons and the exceptions.
   - what the project is
   - why someone would use it
   - whether it is ready to use
-  - how to install it, with a short example
+  - how to start: the installation commands and a short example for software,
+    the first file to open or run for a dataset or an analysis,
+    or a link to the published version of a book or a website
   - where to get help
   - who maintains it, its license, and how to cite it and contribute
 
   Keep it short, and link longer documents.
-  Run its commands in a fresh clone before you publish them.
+  Before you publish its commands,
+  run them in a fresh clone on a computer or in a container that has never run the project.
   Update it in the same pull request as the change that makes it wrong.
-  For the analysis behind a paper, also say how to get the data and rerun each table and figure.
-  For a dataset, also say how it was collected, and define each variable.
+  For the analysis behind a paper, also say how to get the data,
+  the order of the scripts, which script makes each table and figure, and the software versions.
+  For a dataset, also say who collected it, when, where, and how,
+  how the files were made from the raw data, and what each file holds,
+  and define each variable with its units and missing-value codes.
 - [Write release notes by their effect on the user](software-text.qmd#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](software-text.qmd#decide-writing-style-here-not-by-imitation),
   not from a neighboring page.

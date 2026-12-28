@@ -15,8 +15,10 @@ and answer that reader's questions in this order:
 3. **Is it ready to use?**
    Say whether the project is being developed, finished, or no longer maintained.
 4. **How do I start?**
-   Give the commands that install it,
+   For software, give the commands that install it,
    and then the shortest example that shows some output.
+   For a dataset or an analysis, say which file to open or run first.
+   For a book or a website, link the published version.
 5. **Where do I get help?**
    Link the full documentation,
    and say where to ask a question or report a problem.
@@ -24,11 +26,11 @@ and answer that reader's questions in this order:
    Name the maintainers and the license.
    Say how to cite the project and how to contribute to it.
 
-GitHub's page recommends five of these answers:
-what the project does, why it is useful, how to start, where to get help, and who maintains it.
-Many READMEs leave some of them out.
-In a random sample of 393 READMEs of software projects on GitHub,
-97.0% said what the project was and 88.5% said how to use it,
+GitHub's page says that READMEs typically answer five of these questions, all but the third.
+Many READMEs leave some of the six answers out.
+One study read a random sample of 393 READMEs of software projects on GitHub,
+all in English and at least 2 KB long.
+Of these, 97.0% said what the project was and 88.5% said how to use it,
 but only 25.7% said why someone would use it
 and 21.4% gave its status [@prana2019readme, Table 3].
 
@@ -40,7 +42,8 @@ Three habits keep a README useful:
   and link that document.
 - **Run the commands before you publish them.**
   Copy them from the README into a fresh clone of the repository,
-  so that a step that only your computer has already done shows up as an error.
+  on a computer or in a container that has never run the project.
+  On your own computer, a package that you installed long ago hides a missing installation step.
 - **Update it with the project.**
   Change the README in the same pull request as the change that makes it wrong,
   such as a renamed function, a new installation step, or a new maintainer.
@@ -53,7 +56,9 @@ Two kinds of repository need more:
   the script that makes each table and figure,
   and the versions of the software.
 - **A dataset.**
-  Say who collected the data, when, where, and how.
+  Say who collected the data, when, where, and how,
+  and how the files were made from the raw data.
+  Describe each file in a sentence.
   Define each variable, with its units and its codes for missing values.
   Cornell University's [guide to READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) has a template.
 

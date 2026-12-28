@@ -113,8 +113,8 @@ A name that CRAN has used is usually unavailable for a new package and confuses 
 
 # Write for the people who use the project <!-- not-a-rule: the heading only groups the sections under it -->
 
-A README and release notes are for the project's users,
-who may never read its code.
+A README and release notes are for people who did not write the project.
+Many of them never read its code.
 
 ## Answer a newcomer's questions in the README {#readme}
 
