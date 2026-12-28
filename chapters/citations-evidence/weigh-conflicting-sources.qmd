@@ -42,8 +42,9 @@ When you write about a question that others have argued over:
 
 Give each position the space that its evidence earns.
 Equal space suggests that the evidence is evenly split.
-@boykoff2004balance studied how four large newspapers in the United States covered global warming from 1988 to 2002,
-and concluded that balanced reporting had made the coverage biased.
+@boykoff2004balance studied how four large newspapers in the United States covered global warming from 1988 to 2002.
+They concluded that balanced reporting had biased the coverage,
+because the scientific evidence was not balanced.
 When the evidence clearly favors one position,
 say that first,
 and give the other position a sentence.
@@ -54,10 +55,9 @@ Leave out a disagreement in only two cases:
 - The evidence clearly favors one position,
   and your readers are unlikely to have met the other.
 
-This guide weighs conflicting advice about
+Three of the places where this guide weighs conflicting advice are its sections on
 [the order of a data analysis report](paper-organization.qmd#analysis-reports),
 [causal words](manuscript-submission.qmd#causal-claims),
-the [word "significant"](manuscript-submission.qmd#significance),
 and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guidelines). <!-- check-forward-crossrefs: allow: a list of places in the book that apply the rule -->
 
 ::: {#exm-weigh-conflicting-sources}
@@ -78,7 +78,7 @@ The authors must choose whether to [adjust the four p-values](@sds:def-adjusted-
 > because multiple comparisons require an adjustment [@bender2001adjusting].
 >
 > ✅ Published advice about adjusting p-values disagrees.
-> @rothman1990no advises against it,
+> @rothman1990no advises against it as a general policy,
 > because an adjustment misses more of the associations that are real.
 > @bender2001adjusting require it in a study like ours,
 > which tests claims stated in advance and combines several tests in one decision,
@@ -87,7 +87,7 @@ The authors must choose whether to [adjust the four p-values](@sds:def-adjusted-
 > A chance difference in any one of the four scores
 > would change how the district teaches reading.
 > We also report the unadjusted p-values,
-> so that readers can see which differences the adjustment removed.
+> so that readers can see how much the adjustment changed each one.
 
 The ❌ version cites only the side that the authors took,
 and turns advice about one kind of study into a rule for every study.
