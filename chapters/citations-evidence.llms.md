@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 19:08:54 (PST)
+Last modified: 2026-12-27 19:31:45 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
