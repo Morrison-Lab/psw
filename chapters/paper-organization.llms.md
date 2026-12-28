@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 19:31:45 (PST)
+Last modified: 2026-12-27 19:47:14 (PST)
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 
@@ -344,7 +344,7 @@ An “and” in a heading often means the section covers two topics. Ask whether
 How the “and” joins its parts says how likely the pair is one unit.
 
 - **Unlike parts, a strong sign of two topics**: the “and” joins a prepositional phrase to another phrase, a phrase to a clause, or one action to another. A comma before the “and” in a title of two parts is a sign of this case too. Split the section, or name the concept that covers both parts.
-- **Two noun phrases, often one unit**: “Terms and evidence” names one module, and so do “Words and sentences” and “Papers and presentations”. Keep such a pair when the section treats it as one subject. Split it when the section treats each noun on its own.
+- **Two noun phrases, often one unit**: “Words and sentences” names one module, and so does “Papers and presentations”. Keep such a pair when the section treats it as one subject. Split it when the section treats each noun on its own.
 
 **Poor headings**:
 

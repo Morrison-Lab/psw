@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 19:31:45 (PST)
+Last modified: 2026-12-27 19:47:14 (PST)
 
 > **NOTE:**
 >
@@ -342,7 +342,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Line up the numbers in a table for comparison](../chapters/paper-organization.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
 - [Use descriptive subsection headings](../chapters/paper-organization.llms.md#subsection-headings): [write a verb phrase or a statement of the result](../chapters/paper-organization.llms.md#write-a-descriptive-heading). Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Keep hyperlinks out of div titles](../chapters/paper-organization.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
-- [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Terms and evidence”.
+- [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Words and sentences”.
 - [Give each page one topic](../chapters/paper-organization.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
 - [Keep heading levels in order](../chapters/paper-organization.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](../chapters/paper-organization.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 19:31:45 (PST)
+Last modified: 2026-12-27 19:47:14 (PST)
 
 > **NOTE:**
 >
@@ -14,7 +14,7 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Ten chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Eleven chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
@@ -61,18 +61,20 @@ The maxims describe what a reader expects. They are not a checklist, because whe
 
 # 4 How the book is organized
 
-The sidebar lists this Introduction and the Summary under “Overview”, and the other chapters in four groups:
+The sidebar lists this Introduction and the Summary under “Overview”. The other chapters come in seven groups, followed by one chapter that is in no group:
 
-- Terms, notation, and evidence:
+- Terms:
   - [Defining terms clearly](../chapters/defining-terms.llms.md)
   - [Naming terms](../chapters/naming-terms.llms.md)
   - [Linking terms and making assumptions explicit](../chapters/referring-to-terms.llms.md)
   - [Naming statistical quantities](../chapters/statistical-terms.llms.md)
+- Mathematics:
   - [Notation for functions and variables](../chapters/functions-variables.llms.md)
   - [Mathematical notation](../chapters/notation.llms.md)
   - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Writing theorems and proofs](../chapters/theorems.llms.md)
+- Claims and evidence:
   - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
 - Words and sentences:
@@ -86,8 +88,10 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)
   - [Slides, posters, and figures](../chapters/slides-posters-figures.llms.md)
+- The writing process:
+  - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
-- Other kinds of writing:
+- Teaching materials:
   - [Writing for teaching](../chapters/teaching.llms.md)
   - [Dividing notes into units](../chapters/note-units.llms.md)
   - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md)
@@ -95,8 +99,7 @@ The sidebar lists this Introduction and the Summary under “Overview”, and th
   - [Writing exercises](../chapters/exercises.llms.md)
   - [Writing code for teaching](../chapters/teaching-code.llms.md)
   - [Designing assessments](../chapters/assessment.llms.md)
-  - [Writing for code review and software](../chapters/software-text.llms.md)
-  - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
+- [Writing for code review and software](../chapters/software-text.llms.md)
 
 The [Summary](../chapters/summary.llms.md) chapter lists every rule of the book as a checklist for revising a draft.
 
