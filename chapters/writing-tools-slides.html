@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 17:32:15 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 18:31:25 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -430,6 +430,10 @@ Table&nbsp;1: Common writing tools, the documents that each suits, and the drawb
 </section>
 <section class="slide level2">
 
+<h3 data-number="5.1" id="share-one-copy"><span class="header-section-number">5.1</span> Share one copy of the draft</h3>
+</section>
+<section class="slide level2">
+
 <!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
 <p>Keep one copy of the draft that holds the current text, and tell every coauthor which copy it is. When two people edit copies that they got by email, someone must combine the changes by hand, and edits can get lost.</p>
 <p>Pick the way of sharing that fits the tool:</p>
@@ -440,6 +444,33 @@ Table&nbsp;1: Common writing tools, the documents that each suits, and the drawb
 <li><strong>Quarto or LaTeX files on your own computer</strong>: keep them in a Git repository. Each coauthor works on a separate copy, and Git combines the changes. Review each change as a pull request.</li>
 </ul>
 <p>Some coauthors will want a Word file of a Quarto paper. Send them the Word output for comments, and make each change that you accept in the Quarto source. Never edit the output itself: the next build overwrites it, as the <a href="../chapters/manuscript-submission.html#rendering-and-layout-in-quarto">Rendering and layout in Quarto</a> section says.</p>
+<h3 data-number="5.2" id="start-each-sentence-on-its-own-line"><span class="header-section-number">5.2</span> Start each sentence on its own source line</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of chapters/writing-tools.qmd, not a page -->
+<p>A Quarto, LaTeX, or Markdown source file is plain text that Git compares one line at a time. If each paragraph is one long line, a change to one word marks the whole paragraph as changed. Coauthors then cannot see which sentence changed, and two coauthors who edit different sentences of the same paragraph get a conflict that Git cannot settle by itself.</p>
+<p>Start every sentence on its own source line, and break a long sentence at a clause boundary, such as after a comma or before “because” or “which”. These breaks are called <a href="https://sembr.org/">semantic line breaks</a>. Quarto, Markdown, and LaTeX join the lines of a paragraph, so the output looks the same as before. A blank line still starts a new paragraph.</p>
+<div id="exm-semantic-line-breaks" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (One edited word in a paragraph)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares source lines, shown as quoted text -->
+<p>Suppose that a coauthor changes “significant” to “statistically significant” in the second sentence. With one line per paragraph, the comparison shows the whole paragraph twice, once removed and once added:</p>
+<pre><code>- The trial enrolled 120 patients. The difference was significant, and the effect was larger in older patients.
++ The trial enrolled 120 patients. The difference was statistically significant, and the effect was larger in older patients.</code></pre>
+<p>With one sentence per line, and a break before the long sentence’s second clause, the comparison shows only the changed line:</p>
+<pre><code>  The trial enrolled 120 patients.
+- The difference was significant,
++ The difference was statistically significant,
+  and the effect was larger in older patients.</code></pre>
+</div>
+<p>Three habits keep the breaks in place:</p>
+<ul>
+<li><strong>Do not refill a paragraph.</strong> A command that rewraps text at a fixed width, such as an editor’s “reflow paragraph”, joins your breaks. It also changes every line of the paragraph. Turn off automatic wrapping for source files, or let the editor wrap lines on screen only.</li>
+<li><strong>Do not break after an abbreviation.</strong> A period in “Fig. 1” or “e.g.” does not end a sentence, so keep the text that follows it on the same line.</li>
+<li><strong>Break inside a long sentence only at a clause.</strong> A break in the middle of a phrase, such as between an article and its noun, makes the lines harder to read and no easier to compare.</li>
+</ul>
+<p>A word processor has no source lines to compare, so the rule applies only to plain-text sources. Word and Google Docs already show each change as a tracked edit or a suggestion.</p>
 </section>
 <section id="test-every-conversion-early" class="slide level2" data-number="6">
 <h2><span class="header-section-number">6</span> Test every conversion early</h2>

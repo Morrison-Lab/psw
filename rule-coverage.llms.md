@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 17:32:15 (PST)
+Last modified: 2026-12-27 18:31:25 (PST)
 
 > **NOTE:**
 >
@@ -53,8 +53,8 @@ Each rule is in one of three groups:
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 10 | 7 | 3 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
-| [Choosing writing tools](chapters/writing-tools.llms.md) | 1 | 3 | 3 |
-| **All chapters** | **138** | **191** | **108** |
+| [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 3 | 4 |
+| **All chapters** | **139** | **191** | **109** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -371,6 +371,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | [Revise in several passes](chapters/writing-to-think.llms.md#revise-in-passes) |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Start from what the document needs](chapters/writing-tools.llms.md#start-from-what-the-document-needs) |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Keep one copy that everyone edits](chapters/writing-tools.llms.md#keep-one-copy-that-everyone-edits) |
+| [Choosing writing tools](chapters/writing-tools.llms.md) | [Share one copy of the draft](chapters/writing-tools.llms.md#share-one-copy) |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Test every conversion early](chapters/writing-tools.llms.md#test-every-conversion-early) |
 
 Table 3: Rules that need a reader.
@@ -388,7 +389,6 @@ These checks run on this guide, but the list of rules names none of them. Either
 | [check-language-suffix-names](https://github.com/Morrison-Lab/gha/tree/main/check-language-suffix-names) | Fails |
 | [check-list-markers](https://github.com/Morrison-Lab/gha/tree/main/check-list-markers) | Fails |
 | [check-nested-python-calls](https://github.com/Morrison-Lab/gha/tree/main/check-nested-python-calls) | Fails |
-| [check-new-line-breaks](https://github.com/Morrison-Lab/gha/tree/main/check-new-line-breaks) | Fails |
 | [check-ojs-blocks](https://github.com/Morrison-Lab/gha/tree/main/check-ojs-blocks) | Fails |
 | [check-swallowed-citations](https://github.com/Morrison-Lab/gha/tree/main/check-swallowed-citations) | Fails |
 | [check-tautological-equations](https://github.com/Morrison-Lab/gha/tree/main/check-tautological-equations) | Fails |

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 17:32:15 (PST)
+Last modified: 2026-12-27 18:31:25 (PST)
 
 > **NOTE:**
 >
@@ -406,7 +406,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
 - [Protect each typed word that depends on a computed number](../chapters/writing-tools.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
 - [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/writing-tools.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.
-- [Keep one current copy of a draft](../chapters/writing-tools.llms.md#keep-one-copy-that-everyone-edits), and make accepted changes in the source, not in the output.
+- [Keep one current copy of a draft](../chapters/writing-tools.llms.md#share-one-copy), and make accepted changes in the source, not in the output.
+- Give each sentence of a plain-text source [its own line](../chapters/writing-tools.llms.md#start-each-sentence-on-its-own-line), and break a long sentence at a clause, so that a comparison shows only the changed sentence.
 - [Convert a one-page draft](../chapters/writing-tools.llms.md#test-every-conversion-early) to the format that the journal or a coauthor needs, in the first week of writing.
 - [Keep references in a reference manager](../chapters/writing-tools.llms.md#keep-references-in-a-manager), check each imported entry against its source, and let one person at a time insert citations in a shared document.
 

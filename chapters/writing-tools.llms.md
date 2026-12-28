@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 17:32:15 (PST)
+Last modified: 2026-12-27 18:31:25 (PST)
 
 > **NOTE:**
 >
@@ -98,6 +98,8 @@ Some direction words need a number with the opposite sign: an estimate of $-3$ r
 
 # 5 Keep one copy that everyone edits
 
+## 5.1 Share one copy of the draft
+
 Keep one copy of the draft that holds the current text, and tell every coauthor which copy it is. When two people edit copies that they got by email, someone must combine the changes by hand, and edits can get lost.
 
 Pick the way of sharing that fits the tool:
@@ -108,6 +110,36 @@ Pick the way of sharing that fits the tool:
 - **Quarto or LaTeX files on your own computer**: keep them in a Git repository. Each coauthor works on a separate copy, and Git combines the changes. Review each change as a pull request.
 
 Some coauthors will want a Word file of a Quarto paper. Send them the Word output for comments, and make each change that you accept in the Quarto source. Never edit the output itself: the next build overwrites it, as the [Rendering and layout in Quarto](../chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto) section says.
+
+## 5.2 Start each sentence on its own source line
+
+A Quarto, LaTeX, or Markdown source file is plain text that Git compares one line at a time. If each paragraph is one long line, a change to one word marks the whole paragraph as changed. Coauthors then cannot see which sentence changed, and two coauthors who edit different sentences of the same paragraph get a conflict that Git cannot settle by itself.
+
+Start every sentence on its own source line, and break a long sentence at a clause boundary, such as after a comma or before “because” or “which”. These breaks are called [semantic line breaks](https://sembr.org/). Quarto, Markdown, and LaTeX join the lines of a paragraph, so the output looks the same as before. A blank line still starts a new paragraph.
+
+> **NOTE:**
+>
+> **Example 2 (One edited word in a paragraph)**  
+>
+> Suppose that a coauthor changes “significant” to “statistically significant” in the second sentence. With one line per paragraph, the comparison shows the whole paragraph twice, once removed and once added:
+>
+>     - The trial enrolled 120 patients. The difference was significant, and the effect was larger in older patients.
+>     + The trial enrolled 120 patients. The difference was statistically significant, and the effect was larger in older patients.
+>
+> With one sentence per line, and a break before the long sentence’s second clause, the comparison shows only the changed line:
+>
+>       The trial enrolled 120 patients.
+>     - The difference was significant,
+>     + The difference was statistically significant,
+>       and the effect was larger in older patients.
+
+Three habits keep the breaks in place:
+
+- **Do not refill a paragraph.** A command that rewraps text at a fixed width, such as an editor’s “reflow paragraph”, joins your breaks. It also changes every line of the paragraph. Turn off automatic wrapping for source files, or let the editor wrap lines on screen only.
+- **Do not break after an abbreviation.** A period in “Fig. 1” or “e.g.” does not end a sentence, so keep the text that follows it on the same line.
+- **Break inside a long sentence only at a clause.** A break in the middle of a phrase, such as between an article and its noun, makes the lines harder to read and no easier to compare.
+
+A word processor has no source lines to compare, so the rule applies only to plain-text sources. Word and Google Docs already show each change as a tracked edit or a suggestion.
 
 # 6 Test every conversion early
 
