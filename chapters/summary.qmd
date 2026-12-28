@@ -522,8 +522,6 @@ Follow its link for the reasons and the exceptions.
 
 # Papers
 
-- [Write to clarify your thinking](paper-organization.qmd#write-to-clarify-your-thinking):
-  write each question or idea down as it comes.
 - [Follow the standard structure](paper-organization.qmd#standard-paper-structure)
   of a research paper,
   with [its sections in the usual order](paper-organization.qmd#put-the-sections-in-the-usual-order):
@@ -1370,7 +1368,9 @@ Follow its link for the reasons and the exceptions.
 
 # Thinking
 
-- [Write the question down first](writing-to-think.qmd#write-the-question-down-first).
+- [Write the question down first](writing-to-think.qmd#write-the-question-down-first): <!-- check-title-references: allow: the entry states the rule itself -->
+  write each question or idea down as it comes,
+  before you search for an answer or ask anyone.
 - [Send a written question that gives the reader the context to answer it](writing-to-think.qmd#send-a-written-question).
 - [Write notes while you read a source](writing-to-think.qmd#write-while-you-read):
   decide what role each passage plays before you mark it,
