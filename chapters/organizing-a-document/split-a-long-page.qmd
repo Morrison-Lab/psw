@@ -1,6 +1,5 @@
 <!-- check-sources-record: allow: a partial of a chapter, not a page -->
-A long web page costs its reader time:
-it can be slow to open,
+A long web page can be slow to open,
 and a passage in it is hard to find.
 Judge the length by the page that the reader sees and by what the page holds,
 not only by its source,
