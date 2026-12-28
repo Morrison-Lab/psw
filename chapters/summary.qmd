@@ -110,6 +110,11 @@ Follow its link for the reasons and the exceptions.
 - [Say which error you mean](statistical-terms.qmd#say-which-error):
   the quantity measured, the data, and whether it is a sample value or an [expectation](@pds:def-expectation).
 - [Qualify "mean" and "average"](statistical-terms.qmd#qualify-mean-and-average-as-population-or-sample) as population or sample.
+- [Name each quantity for the kind of quantity it is](statistical-terms.qmd#name-a-quantity-for-what-it-is):
+  a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
+- [Name the model and the method that fits it separately](statistical-terms.qmd#name-the-model-and-the-fitting-method-separately):
+  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
+  since only the method is Bayesian.
 - [Make the fitted model the subject](statistical-terms.qmd#make-the-fitted-model-the-subject-not-the-fitting-procedure),
   not the fitting procedure.
 - [Write "prediction rule"](statistical-terms.qmd#use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor) only for a fitted model in its role as a predictor. <!-- prose-allow: prediction rule -->
@@ -119,6 +124,11 @@ Follow its link for the reasons and the exceptions.
 - [Apply a function to its argument](statistical-terms.qmd#apply-a-function-to-its-argument-with-the-macros-f-form) with the macro's `f` form.
 - [Write "the intercept term"](statistical-terms.qmd#tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression) for the constant term of an expression,
   and "the intercept of" a named function for its value at 0.
+- [Call the distribution Gaussian](statistical-terms.qmd#call-the-distribution-gaussian), not normal, <!-- check-title-references: allow: the entry states the rule itself -->
+  and keep "normal" in a quoted title, in a name such as `rnorm`,
+  and for other concepts, such as the [normal equations](@sds:def-normal-equations).
+- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](statistical-terms.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
+  not an odds factor.
 - [Keep an entrenched misnomer, and explain it at its definition](naming-terms.qmd#keep-an-entrenched-misnomer),
   in the definition div or in a remark right after it.
 - [Define and link every technical term at its first use](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)
@@ -559,16 +569,6 @@ Follow its link for the reasons and the exceptions.
 - [Choose each preposition for the relationship that it states](word-choice.qmd#choose-each-preposition-on-purpose).
   When you cannot name the relationship in one phrase,
   write a verb that names it.
-- [Call the distribution Gaussian](word-choice.qmd#call-the-distribution-gaussian), not normal, <!-- check-title-references: allow: the entry states the rule itself -->
-  and keep "normal" in a quoted title, in a name such as `rnorm`,
-  and for other concepts, such as the [normal equations](@sds:def-normal-equations).
-- [Call an exponentiated coefficient of a logistic regression model an odds multiplier](word-choice.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
-  not an odds factor.
-- [Name the model and the method that fits it separately](word-choice.qmd#name-the-model-and-the-fitting-method-separately):
-  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
-  since only the method is Bayesian.
-- [Name each quantity for the kind of quantity it is](word-choice.qmd#name-a-quantity-for-what-it-is):
-  a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
 - [Name a group](word-choice.qmd#name-a-group) instead of saying what it is not:
   "nondeclarative sentences", not "sentences that are not".
 - [Replace a pronoun with its noun](word-choice.qmd#name-the-referent-when-a-closer-noun-could-take-the-pronoun)
@@ -1119,13 +1119,13 @@ Follow its link for the reasons and the exceptions.
 - [Show the data where the text first mentions it](teaching-illustrations.qmd#use-real-data-and-compute-every-number),
   and show a toy dataset as a table.
 - [Pair exploratory data analysis with plots](teaching-illustrations.qmd#pair-exploratory-data-analysis-with-plots).
+- [Keep a list of like items in a data file](teaching-illustrations.qmd#store-structured-data-in-structured-formats),
+  and build the page's table from that file.
+  A short list that no other page reads can stay as prose.
 - [Use the datasets of the reference texts](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts),
   and say why when you use a different one.
 - [Describe each dataset once](teaching.qmd#describe-each-dataset-once),
   in a dataset callout that other passages link.
-- [Keep a list of like items in a data file](teaching.qmd#store-structured-data-in-structured-formats),
-  and build the page's table from that file.
-  A short list that no other page reads can stay as prose.
 - Show each idea applied and in a figure (see the [Show each idea applied and in a figure](teaching-illustrations.qmd#show-each-idea-applied-and-in-a-figure) section),
   with one example per div:
   an example that illustrates two divs is split, each half after its own div.
@@ -1316,10 +1316,6 @@ Follow its link for the reasons and the exceptions.
   Give a short check of understanding every 10 to 15 minutes of class.
 - [Fix the parts of a project that the rubric grades](teaching.qmd#limit-a-project-so-that-one-rubric-fits),
   and let students choose the question.
-- [Write a rubric as a checklist](teaching.qmd#write-grading-rubrics-as-checklists),
-  with one item, and its points, for each criterion that a grader can observe. <!-- check-term-links: allow: points here are grading points, not points in space -->
-- [Turn a rubric into a peer-review checklist](teaching.qmd#turn-a-rubric-into-a-peer-review-checklist)
-  by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
 - [Hold an assessment that must be secure](teaching.qmd#match-datasets-and-assignments-to-the-reference-texts)
   in a setting that the instructor controls,
   because a take-home problem cannot be secure.
@@ -1334,6 +1330,10 @@ Follow its link for the reasons and the exceptions.
 - [Supply a new number](assessment.qmd#ask-for-one-task-per-question)
   when one part needs the answer to an earlier part.
 - [Write the solution and its rubric](assessment.qmd#ask-for-one-task-per-question) with the question.
+- [Write a rubric as a checklist](assessment.qmd#write-grading-rubrics-as-checklists),
+  with one item, and its points, for each criterion that a grader can observe. <!-- check-term-links: allow: points here are grading points, not points in space -->
+- [Turn a rubric into a peer-review checklist](assessment.qmd#turn-a-rubric-into-a-peer-review-checklist)
+  by removing the points and any item that gives away an answer. <!-- check-term-links: allow: points here are grading points, not points in space -->
 - [Leave room for a complete answer](assessment.qmd#match-the-space-to-the-answer),
   and check it in the rendered student PDF.
   Start each question on its own page by default.

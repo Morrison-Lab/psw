@@ -16,7 +16,8 @@ format:
 <!-- check-page-figures: allow: this page states wording rules, and its examples are paired sentences and formulas, which no figure shows -->
 
 Words such as "error", "mean", and "[intercept](@mds:def-intercept)" each name more than one quantity.
-This chapter gives the rules for saying which one you mean.
+This chapter gives the rules for saying which one you mean,
+and for naming quantities, [distribution](@pds:def-distribution)s, models, and the methods that fit them.
 The [Defining terms clearly](defining-terms.qmd) chapter gives the rules for definitions of every kind.
 
 # Quantities that a study estimates
@@ -39,9 +40,17 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 {{< include statistical-terms/qualify-mean.qmd >}}
 
+## Name a quantity for what it is
+
+{{< include statistical-terms/kind-of-quantity.qmd >}}
+
 # Fitted models
 
-These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds:def-fitted-model), its parts, and its [predictions](@lds:def-predicted-value).
+These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds:def-fitted-model), its parts, its [predictions](@lds:def-predicted-value), and the method that produces it.
+
+## Name the model and the fitting method separately
+
+{{< include statistical-terms/model-and-method.qmd >}}
 
 ## Make the fitted model the subject, not the fitting procedure
 
@@ -63,3 +72,16 @@ These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds
 ## Tell the intercept of a function from the intercept term of an expression
 
 {{< include statistical-terms/intercept-or-intercept-term.qmd >}}
+
+# Words with other meanings <!-- not-a-rule: the heading only groups the sections under it -->
+
+The words "normal" and "factor" each have several meanings.
+These rules replace each word, in one of its uses, with a word that does not have those other meanings.
+
+## Call the distribution Gaussian
+
+{{< include statistical-terms/gaussian.qmd >}}
+
+## Call the exponentiated coefficient an odds multiplier
+
+{{< include statistical-terms/odds-multiplier.qmd >}}
