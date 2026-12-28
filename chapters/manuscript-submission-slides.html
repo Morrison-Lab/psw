@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 07:38:31 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 08:00:24 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -312,7 +312,7 @@
 <li>Figures, numbered in citation order.</li>
 <li>The supplement, or a separate supplement file if the journal requires one.</li>
 </ol>
-<p>Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow <a href="../chapters/paper-organization.html#sec-submission-layout">Manuscript layout for journal submission</a> in Paper organization. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.</p>
+<p>Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow the <a href="#/sec-submission-layout">Manuscript layout for journal submission</a> section. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.</p>
 </section>
 <section class="slide level2">
 
@@ -718,7 +718,7 @@ Table&nbsp;1: Common reporting guidelines by study design
 <li>Label axes with units, and use the same fonts across figures.</li>
 <li>Size each figure for the page. The plot should fill the available width, meaning the text width or the journal’s stated figure width, with no large blank margins or empty space inside the image. All of its text should meet the journal’s stated minimum size, and in any case be about 8 points or larger at the printed size. Set the figure’s width and height to that width and an aspect ratio that fits the content, rather than exporting at a default size and letting the document shrink it. In a Quarto document, set these with the chunk options <code>fig-width</code> and <code>fig-height</code>. Wide diagrams such as Sankey plots often fail the size rule: the plot ends up tiny in a field of white space. For a ggplot in R, the <a href="https://github.com/idmn/ggview">ggview</a> package previews the plot at its exact final width and height (<code>canvas()</code>) and saves it at that size (<code>save_ggplot()</code>), so you can fix the layout before rendering the document. The preview needs the RStudio IDE; in another editor, save the plot with <code>save_ggplot()</code> and open the saved file instead. Remove <code>canvas()</code> from any plot that the document prints. A printed plot that still carries it goes to the IDE’s viewer pane instead of the document, so the render either stops with an error or leaves the figure out. A plot saved with <code>save_ggplot()</code> can keep its <code>canvas()</code>, since that is where the saved size comes from. Check each figure on the rendered page. Figure text far smaller than the caption beneath it is almost certainly below 8 points.</li>
 <li>Use colorblind-safe palettes. Pair color with shape or line type, so that color is never the only way to tell groups apart.</li>
-<li>Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the <a href="../chapters/slides-posters-figures.html#sec-misleading-scales">Match sizes on the page to the numbers</a> section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs --></li>
+<li>Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the <a href="../chapters/figures-and-tables.html#sec-misleading-scales">Match sizes on the page to the numbers</a> section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs --></li>
 <li>Save plots in a vector format (PDF, EPS, or SVG). Save raster images at 300 dpi or more, or 600 to 1200 dpi for line art.</li>
 <li>Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.</li>
 <li>Add alt text when the journal supports it.</li>
@@ -1022,13 +1022,28 @@ Table&nbsp;1: Common reporting guidelines by study design
 </section>
 <section class="slide level2">
 
-<h3 data-number="7.2" id="rendering-and-layout-in-quarto"><span class="header-section-number">7.2</span> Rendering and layout in Quarto</h3>
+<h3 data-number="7.2" id="sec-submission-layout"><span class="header-section-number">7.2</span> Manuscript layout for journal submission</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+<p>Many journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:</p>
+<ul>
+<li><strong>Put all main-text figures and tables at the end of the main manuscript</strong>, after the main text and the references, and before the supplementary material. The main text still cites each one by number.</li>
+<li><strong>Insert a page break before the supplementary material header</strong>, so the supplement starts on a new page.</li>
+<li><strong>Keep each caption with its figure or table.</strong> Insert a page break before the first figure or table and between consecutive ones, so that each one starts on a page where it fits with its caption. Do not let a caption fall on a different page from its figure or table, or split across a page break, unless it cannot be avoided, as when a figure or table and its caption together are taller than a full page.</li>
+</ul>
+<p>In Quarto, the <code>{{&lt; pagebreak &gt;}}</code> shortcode inserts a page break in PDF and Word output, and a <code>::: {#refs}</code> div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="7.3" id="rendering-and-layout-in-quarto"><span class="header-section-number">7.3</span> Rendering and layout in Quarto</h3>
 </section>
 <section class="slide level2">
 
 <ul>
 <li>Render from source every time, and never edit the output file by hand.</li>
-<li>Place page breaks and captions as described in <a href="../chapters/paper-organization.html#sec-submission-layout">Manuscript layout for journal submission</a> in Paper organization.</li>
+<li>Place page breaks and captions as described in the <a href="#/sec-submission-layout">Manuscript layout for journal submission</a> section.</li>
 <li>Put table captions above (<code>tbl-cap-location: top</code>) and figure captions below (<code>fig-cap-location: bottom</code>).</li>
 <li>Use double spacing, line numbers, and page numbers if the journal asks for them.</li>
 <li>Check that every cross-reference resolves.</li>
@@ -1036,7 +1051,21 @@ Table&nbsp;1: Common reporting guidelines by study design
 </section>
 <section class="slide level2">
 
-<h3 data-number="7.3" id="submission-checklist"><span class="header-section-number">7.3</span> Submission checklist</h3>
+<h3 data-number="7.4" id="check-the-rendered-layout"><span class="header-section-number">7.4</span> Check the rendered layout</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+<p>Captions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:</p>
+<ul>
+<li>Does every figure and table have a numbered caption?</li>
+<li>Does each caption sit on the same page as its figure or table?</li>
+<li>For a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 data-number="7.5" id="submission-checklist"><span class="header-section-number">7.5</span> Submission checklist</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 

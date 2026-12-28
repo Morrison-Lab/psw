@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 > **NOTE:**
 >
@@ -32,18 +32,19 @@ Each rule is in one of three groups:
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 3 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 27 | 3 |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 29 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 4 | 2 |
-| [Paper organization](chapters/paper-organization.llms.md) | 2 | 5 | 5 |
+| [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 3 |
+| [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
@@ -55,7 +56,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 3 | 4 |
-| **All chapters** | **139** | **191** | **108** |
+| **All chapters** | **139** | **192** | **108** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -114,6 +115,15 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing exercises](chapters/exercises.llms.md) | [Leave a step to the reader only as an exercise](chapters/exercises.llms.md#leave-a-step-to-the-reader-only-as-an-exercise) | “left to the reader” and similar phrases outside an exercise |
 | [Writing exercises](chapters/exercises.llms.md) | [Follow every example with an exercise and solution](chapters/exercises.llms.md#follow-every-example-with-an-exercise-and-solution) | An example with no exercise and solution right after it |
 | [Writing exercises](chapters/exercises.llms.md) | [Limit the repeats of one example or exercise](chapters/exercises.llms.md#limit-the-repeats-of-one-example-or-exercise) | Three or more examples or exercises whose wording matches once numbers, math, and code are masked, for a reader to judge |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Show the result in a figure](chapters/figures-and-tables.llms.md#sec-show-in-a-figure) | A results section with no figure |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Place each figure and table near its text](chapters/figures-and-tables.llms.md#figures-and-tables) | A figure or table that no earlier sentence cites |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Match sizes on the page to the numbers](chapters/figures-and-tables.llms.md#sec-misleading-scales) | A bar chart whose axis does not include zero |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Match the color map to the data](chapters/figures-and-tables.llms.md#sec-color-maps) | A rainbow color map in the code of a figure |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Combine panels with Quarto layout or in code](chapters/figures-and-tables.llms.md#sec-combine-panels) | A chunk with `fig-subcap` inside a parent figure div |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Subfigures with language tabsets](chapters/figures-and-tables.llms.md#subfigures-with-language-tabsets) | Subfigure divs inside a language tabset |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Subtables](chapters/figures-and-tables.llms.md#subtables) | A subtable with no caption of its own |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Give a summary table one column per group](chapters/figures-and-tables.llms.md#summary-table-by-group) | A summary table with no count in a column’s heading |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Line up the numbers in a table for comparison](chapters/figures-and-tables.llms.md#comparable-numbers) | A column of numbers that is not aligned to the right, or that mixes numbers of decimal places |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Functions and their values](chapters/functions-variables.llms.md#functions-and-their-values) | “the function $f(x)$” and similar phrases |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Types of functions and procedures](chapters/functions-variables.llms.md#types-of-functions-and-procedures) | “a map from” and “the map”, for a reader to judge |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Name a function’s domain and codomain in words, with “from” and “to”](chapters/functions-variables.llms.md#naming-domain-and-codomain) | A function definition with no “from” and “to”, or no arrow notation |
@@ -162,6 +172,8 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Datasets](chapters/manuscript-submission.llms.md#cite-datasets) | A named dataset with no citation |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Required statements](chapters/manuscript-submission.llms.md#required-statements) | A manuscript with a missing statement, such as the funding statement |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Rendering and layout in Quarto](chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto) | A rendered file with a broken cross-reference or a missing caption |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Manuscript layout for journal submission](chapters/manuscript-submission.llms.md#sec-submission-layout) | A float before the references, or a caption apart from its float |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Check the rendered layout](chapters/manuscript-submission.llms.md#check-the-rendered-layout) | A rendered page with a split table or an overflowing line |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep formulas inside sentences](chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences) | A displayed formula with no sentence around it |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Separate formulas with words](chapters/mathematical-writing.llms.md#separate-formulas-with-words) | Two inline formulas with only a comma or a space between them |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Do not start a sentence with a symbol](chapters/mathematical-writing.llms.md#do-not-start-a-sentence-with-a-symbol) | A sentence that starts with a formula |
@@ -194,20 +206,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Lead with what is true](chapters/organizing-a-document.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |
 | [Paper organization](chapters/paper-organization.llms.md) | [Put the sections in the usual order](chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order) | Paper sections that are out of order |
-| [Paper organization](chapters/paper-organization.llms.md) | [Give a summary table one column per group](chapters/paper-organization.llms.md#summary-table-by-group) | A summary table with no count in a column’s heading |
-| [Paper organization](chapters/paper-organization.llms.md) | [Line up the numbers in a table for comparison](chapters/paper-organization.llms.md#comparable-numbers) | A column of numbers that is not aligned to the right, or that mixes numbers of decimal places |
-| [Paper organization](chapters/paper-organization.llms.md) | [Manuscript layout for journal submission](chapters/paper-organization.llms.md#sec-submission-layout) | A float before the references, or a caption apart from its float |
-| [Paper organization](chapters/paper-organization.llms.md) | [Check the rendered layout](chapters/paper-organization.llms.md#check-the-rendered-layout) | A rendered page with a split table or an overflowing line |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Show the result in a figure](chapters/slides-posters-figures.llms.md#sec-show-in-a-figure) | A results section with no figure |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Match sizes on the page to the numbers](chapters/slides-posters-figures.llms.md#sec-misleading-scales) | A bar chart whose axis does not include zero |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Match the color map to the data](chapters/slides-posters-figures.llms.md#sec-color-maps) | A rainbow color map in the code of a figure |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Combine panels with Quarto layout or in code](chapters/slides-posters-figures.llms.md#sec-combine-panels) | A chunk with `fig-subcap` inside a parent figure div |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Subfigures with language tabsets](chapters/slides-posters-figures.llms.md#subfigures-with-language-tabsets) | Subfigure divs inside a language tabset |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Subtables](chapters/slides-posters-figures.llms.md#subtables) | A subtable with no caption of its own |
+| [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
+| [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Settle each question you raise](chapters/software-text.llms.md#settle-each-question-you-raise) | “whether” with “is not settled”, “remains open”, or a similar phrase |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Comment code sparingly](chapters/software-text.llms.md#comment-code-sparingly) | A comment that repeats the words of the line under it |
@@ -295,6 +297,9 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing exercises](chapters/exercises.llms.md) | [Give each question’s answer its own paragraph](chapters/exercises.llms.md#give-each-questions-answer-its-own-paragraph) |
 | [Writing exercises](chapters/exercises.llms.md) | [Fade worked examples into exercises](chapters/exercises.llms.md#fade-worked-examples-into-exercises) |
 | [Writing exercises](chapters/exercises.llms.md) | [Revisit earlier units in later exercises](chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises) |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/figures-and-tables.llms.md#plot-against-the-input) |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Describe what the reader sees in a caption](chapters/figures-and-tables.llms.md#sec-describe-what-is-visible) |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Combine several figures with patchwork](chapters/figures-and-tables.llms.md#combine-several-figures-with-patchwork) |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Writing a quantity’s argument as what it depends on](chapters/functions-variables.llms.md#writing-a-quantitys-argument-as-what-it-depends-on) |
 | [Grammar](chapters/grammar.llms.md) | [Relative pronouns](chapters/grammar.llms.md#relative-pronouns) |
 | [Grammar](chapters/grammar.llms.md) | [Attach a relative pronoun to the nearest noun](chapters/grammar.llms.md#attach-a-relative-pronoun-to-the-nearest-noun) |
@@ -332,9 +337,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/slides-posters-figures.llms.md#plot-against-the-input) |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Describe what the reader sees in a caption](chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) |
-| [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Combine several figures with patchwork](chapters/slides-posters-figures.llms.md#combine-several-figures-with-patchwork) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |

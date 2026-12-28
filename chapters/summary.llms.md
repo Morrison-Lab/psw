@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 > **NOTE:**
 >
@@ -427,25 +427,44 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 # 4 Papers and presentations
 
+## 4.1 Structure of a paper
+
 - [Follow the standard structure](../chapters/paper-organization.llms.md#standard-paper-structure) of a research paper, with [its sections in the usual order](../chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order): Introduction, Methods, Results, and Discussion.
 - [Choose one contribution for the paper](../chapters/paper-organization.llms.md#one-contribution), and state it in the title. Outline the paper with one sentence for each paragraph before you draft it.
 - [Answer the question on the first page](../chapters/paper-organization.llms.md#analysis-reports) of a data analysis report, with the uncertainty and with what the data cannot settle. Give each question its own section, and put code, diagnostic plots, and full tables in an appendix. List there each analysis that you tried and dropped, and say in the main text how many there were.
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - When you analyzed several outcomes separately, [finish each outcome before the next one](../chapters/paper-organization.llms.md#how-to-organize-by-outcome): its descriptive statistics, main analysis, sensitivity analyses, and any subgroup analyses. [Do not group the results by type of analysis](../chapters/paper-organization.llms.md#what-to-avoid). If the same descriptive statistics apply to all the outcomes, give them once, at the start.
-- [Show a result in a figure when you can draw it](../chapters/slides-posters-figures.llms.md#sec-show-in-a-figure), and say in the text what to look at. Use a table when readers need exact values.
-- [Make each figure clear without the text](../chapters/slides-posters-figures.llms.md#sec-scientific-figures):
+
+## 4.2 Figures and tables
+
+- [Show a result in a figure when you can draw it](../chapters/figures-and-tables.llms.md#sec-show-in-a-figure), and say in the text what to look at. Use a table when readers need exact values.
+- [Place each figure and table near the text that describes it](../chapters/figures-and-tables.llms.md#figures-and-tables) in a reading copy, such as a website, a preprint, or a draft for coauthors. Number figures and tables in order, refer to each one before it appears, and give each one a caption that lets a reader understand it without the main text.
+- [Make each figure clear without the text](../chapters/figures-and-tables.llms.md#sec-scientific-figures):
   - Open the caption with what the figure shows, and do not rely on another figure’s caption.
   - Label each axis in plain words, and put its ticks in the original units.
   - Give the figure alt text, and put its key to colors, shapes, and line types at the bottom, unless you have a reason to put the key elsewhere.
   - On a website or in slides, draw a graph as an interactive figure where you can, and draw a static version for the other formats.
-- [Describe what the reader sees](../chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) in a caption’s first sentence, not only a property of the model or the method:
+- [Plot a quantity that depends on another variable against that variable](../chapters/figures-and-tables.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.
+- [Key every style a figure uses](../chapters/figures-and-tables.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
+- [Match the lengths, areas, and positions in a figure to the numbers](../chapters/figures-and-tables.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
+- [Pick the kind of color map by the kind of data](../chapters/figures-and-tables.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
+- [Label variables in plain words](../chapters/figures-and-tables.llms.md#label-variables-in-plain-words) in figures and tables.
+- [Attach a numbered caption to every figure and table](../chapters/figures-and-tables.llms.md#captions-are-captions-not-headings) with your writing tool’s caption feature, never as a heading.
+- [Describe what the reader sees](../chapters/figures-and-tables.llms.md#sec-describe-what-is-visible) in a caption’s first sentence, not only a property of the model or the method:
   - In a graph, describe the points, lines, bars, or panels. In a diagram, describe the boxes and arrows. In a table, describe the rows and columns.
   - To test the sentence, point at the place that shows the sentence’s main claim. Rewrite a main claim that has no such place, or move it to a later sentence or to the text.
   - Describe the same feature of every panel, in the same grammatical form and in the order of the panels. If the panels have subcaptions, put the descriptions in the subcaptions, and open the main caption with the comparison that the panels show together. If one caption covers all the panels, name each panel by its tag.
-- [Attach a numbered caption to every figure and table](../chapters/paper-organization.llms.md#captions-are-captions-not-headings) with your writing tool’s caption feature, never as a heading.
-- [Label variables in plain words](../chapters/paper-organization.llms.md#label-variables-in-plain-words) in figures and tables.
-- [Give a summary table one column per group](../chapters/paper-organization.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
-- [Line up the numbers in a table for comparison](../chapters/paper-organization.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
+- [Make each subfigure in a parent figure div one plot](../chapters/figures-and-tables.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
+- [Give a figure no subfigures or at least two](../chapters/figures-and-tables.llms.md#sec-no-lone-subfigure), and give a table no subtables or at least two. Count the subfigures or subtables in each tab of a language tabset. When a figure or table div wraps the tabset, give the chunks in its tabs labels without `fig-` or `tbl-`.
+- When each panel has R and Python versions, [put a language tabset inside each subfigure](../chapters/figures-and-tables.llms.md#subfigures-with-language-tabsets), not the subfigures inside one tabset.
+- [Put tables with the same rows into one table](../chapters/figures-and-tables.llms.md#subtables), with a header over each group of columns. Use subtables for tables that a reader compares side by side but whose rows differ.
+- Lay out separate panels as Quarto subfigures by default. When `ggplot2` panels share an axis or a legend, [combine them with `patchwork`](../chapters/figures-and-tables.llms.md#combine-several-figures-with-patchwork) and label each panel.
+- [Pair a contour or level-set plot with a 3D plot of its function](../chapters/figures-and-tables.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
+- [Give a summary table one column per group](../chapters/figures-and-tables.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
+- [Line up the numbers in a table for comparison](../chapters/figures-and-tables.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
+
+## 4.3 Manuscript for a journal
+
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
 - [Put each sensitivity analysis right after the main analysis that it checks](../chapters/manuscript-submission.llms.md#put-the-results-in-order). When you analyzed several outcomes separately, put each outcome’s sensitivity analyses before the results for the next outcome. Give the main finding of each sensitivity analysis, and say whether that finding changes the paper’s answer. Put the full output of each sensitivity analysis in the supplement.
@@ -468,8 +487,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write what you did and found in the past tense](../chapters/manuscript-submission.llms.md#prose), and write established knowledge and the meaning of the findings in the present tense. Keep file names, variable names, and process notes out of the main text.
 - [Include the statements that the journal requires](../chapters/manuscript-submission.llms.md#required-statements), such as funding, conflicts of interest, ethics approval, and the availability of data and code.
 - [Render the manuscript from its source every time](../chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto), and never edit the output file by hand.
-- In a manuscript that you submit to a journal, [put the main text’s figures and tables after the references](../chapters/paper-organization.llms.md#sec-submission-layout) and before the supplement, unless the journal says otherwise. Start the supplement on a new page, and keep each caption on the same page as its figure or table. On a website or in a preprint, put each figure and table near the text that describes it.
-- [Page through the rendered manuscript](../chapters/paper-organization.llms.md#check-the-rendered-layout) before you call it reviewed, and check its captions, page breaks, and figure placement.
+- In a manuscript that you submit to a journal, [put the main text’s figures and tables after the references](../chapters/manuscript-submission.llms.md#sec-submission-layout) and before the supplement, unless the journal says otherwise. Start the supplement on a new page, and keep each caption on the same page as its figure or table.
+- [Page through the rendered manuscript](../chapters/manuscript-submission.llms.md#check-the-rendered-layout) before you call it reviewed, and check its captions, page breaks, and figure placement.
 - [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report each regression model](../chapters/manuscript-submission.llms.md#regression-models) for its purpose: to describe, to predict, or to estimate a causal effect.
   - For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.
@@ -483,11 +502,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/manuscript-submission.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
 - [Give the number](../chapters/manuscript-submission.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
+
+## 4.4 Response to reviewers
+
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
 - [Revise a sentence that a reviewer misread](../chapters/answering-reviewers.llms.md#decide-what-to-change), even when you believe that it was clear.
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
+
+## 4.5 Talks and posters
+
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
@@ -548,16 +573,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [State the idea and link its term](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes), instead of writing about [which page or which notes define it](../chapters/conciseness.llms.md#write-about-the-ideas-not-the-document).
 - [Name what a back-reference reuses](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes), such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible).
-- [Pair a contour or level-set plot with a 3D plot of its function](../chapters/slides-posters-figures.llms.md#sec-3d-graphs), and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface.
-- [Make each subfigure in a parent figure div one plot](../chapters/slides-posters-figures.llms.md#sec-combine-panels), since a chunk with a `fig-subcap` list inside a parent div fails the PDF build.
-- [Give a figure no subfigures or at least two](../chapters/slides-posters-figures.llms.md#sec-no-lone-subfigure), and give a table no subtables or at least two. Count the subfigures or subtables in each tab of a language tabset. When a figure or table div wraps the tabset, give the chunks in its tabs labels without `fig-` or `tbl-`.
-- When each panel has R and Python versions, [put a language tabset inside each subfigure](../chapters/slides-posters-figures.llms.md#subfigures-with-language-tabsets), not the subfigures inside one tabset.
-- [Put tables with the same rows into one table](../chapters/slides-posters-figures.llms.md#subtables), with a header over each group of columns. Use subtables for tables that a reader compares side by side but whose rows differ.
-- Lay out separate panels as Quarto subfigures by default. When `ggplot2` panels share an axis or a legend, [combine them with `patchwork`](../chapters/slides-posters-figures.llms.md#combine-several-figures-with-patchwork) and label each panel.
-- [Plot a quantity that depends on another variable against that variable](../chapters/slides-posters-figures.llms.md#plot-against-the-input), such as a conditional mean against its input, or against the input that the text discusses when a model has many.
-- [Match the lengths, areas, and positions in a figure to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
-- [Pick the kind of color map by the kind of data](../chapters/slides-posters-figures.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
-- [Key every style a figure uses](../chapters/slides-posters-figures.llms.md#key-every-encoding), diagrams included: say on the figure or in its caption what each line type, color, and weight means.
 - [Place each topic on the earliest page whose readers need it](../chapters/teaching.llms.md#put-each-topic-where-its-readers-first-need-it): define it once on the earliest page that needs it, link to it from later pages, and choose the page by the topic, not by the course that uses it.
 - [Write your own version of another course’s material](../chapters/teaching.llms.md#credit-other-courses-without-summarizing-them), and [credit the course](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
 - [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.

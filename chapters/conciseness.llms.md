@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 > **NOTE:**
 >
@@ -315,7 +315,7 @@ The test does not apply to a block whose purpose is to point:
 - a source credit;
 - a hint that sends students to the sections an exercise uses.
 
-A caption has a stricter rule, in the [Scientific figures](../chapters/slides-posters-figures.llms.md#sec-scientific-figures) section: its first sentence says what the figure or table shows.
+A caption has a stricter rule, in the [Scientific figures](../chapters/figures-and-tables.llms.md#sec-scientific-figures) section: its first sentence says what the figure or table shows.
 
 > **NOTE:**
 >

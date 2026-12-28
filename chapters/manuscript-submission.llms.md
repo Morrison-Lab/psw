@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -33,7 +33,7 @@ Assemble the main document in this order:
 7.  Figures, numbered in citation order.
 8.  The supplement, or a separate supplement file if the journal requires one.
 
-Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.
+Tables and figures go at the end of the main text, not inline. For page breaks and caption placement, follow the [Manuscript layout for journal submission](#sec-submission-layout) section. Some journals want figures uploaded as separate files, with the figure legends listed after the references. When that is the instruction, follow it, and keep the end-of-document copies only for review drafts.
 
 ## 1.2 Reporting guidelines
 
@@ -356,7 +356,7 @@ Tables, figures, and the supplement hold the detail that the main text cites.
 - Label axes with units, and use the same fonts across figures.
 - Size each figure for the page. The plot should fill the available width, meaning the text width or the journal’s stated figure width, with no large blank margins or empty space inside the image. All of its text should meet the journal’s stated minimum size, and in any case be about 8 points or larger at the printed size. Set the figure’s width and height to that width and an aspect ratio that fits the content, rather than exporting at a default size and letting the document shrink it. In a Quarto document, set these with the chunk options `fig-width` and `fig-height`. Wide diagrams such as Sankey plots often fail the size rule: the plot ends up tiny in a field of white space. For a ggplot in R, the [ggview](https://github.com/idmn/ggview) package previews the plot at its exact final width and height (`canvas()`) and saves it at that size (`save_ggplot()`), so you can fix the layout before rendering the document. The preview needs the RStudio IDE; in another editor, save the plot with `save_ggplot()` and open the saved file instead. Remove `canvas()` from any plot that the document prints. A printed plot that still carries it goes to the IDE’s viewer pane instead of the document, so the render either stops with an error or leaves the figure out. A plot saved with `save_ggplot()` can keep its `canvas()`, since that is where the saved size comes from. Check each figure on the rendered page. Figure text far smaller than the caption beneath it is almost certainly below 8 points.
 - Use colorblind-safe palettes. Pair color with shape or line type, so that color is never the only way to tell groups apart.
-- Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the [Match sizes on the page to the numbers](../chapters/slides-posters-figures.llms.md#sec-misleading-scales) section gives the reason).
+- Show the data where possible. Points with intervals usually say more than bars of means. With either one, include zero on the axis of a variable such as a weight or a count (the [Match sizes on the page to the numbers](../chapters/figures-and-tables.llms.md#sec-misleading-scales) section gives the reason).
 - Save plots in a vector format (PDF, EPS, or SVG). Save raster images at 300 dpi or more, or 600 to 1200 dpi for line art.
 - Label the panels of a multi-panel figure A, B, C, and refer to them in the legend.
 - Add alt text when the journal supports it.
@@ -624,15 +624,33 @@ Most journals require each of these, either in the text or in the submission for
 - use of AI tools in writing or analysis, if the journal’s policy asks; and
 - prior presentation or preprints.
 
-## 7.2 Rendering and layout in Quarto
+## 7.2 Manuscript layout for journal submission
+
+Many journals ask for figures and tables to follow the main text of a submitted manuscript rather than appear inline. Unless the journal’s instructions say otherwise, lay out a submission manuscript as follows:
+
+- **Put all main-text figures and tables at the end of the main manuscript**, after the main text and the references, and before the supplementary material. The main text still cites each one by number.
+- **Insert a page break before the supplementary material header**, so the supplement starts on a new page.
+- **Keep each caption with its figure or table.** Insert a page break before the first figure or table and between consecutive ones, so that each one starts on a page where it fits with its caption. Do not let a caption fall on a different page from its figure or table, or split across a page break, unless it cannot be avoided, as when a figure or table and its caption together are taller than a full page.
+
+In Quarto, the `{{< pagebreak >}}` shortcode inserts a page break in PDF and Word output, and a `::: {#refs}` div places the references where you put the div instead of at the end of the document. Write the figures and tables after that div.
+
+## 7.3 Rendering and layout in Quarto
 
 - Render from source every time, and never edit the output file by hand.
-- Place page breaks and captions as described in [Manuscript layout for journal submission](../chapters/paper-organization.llms.md#sec-submission-layout) in Paper organization.
+- Place page breaks and captions as described in the [Manuscript layout for journal submission](#sec-submission-layout) section.
 - Put table captions above (`tbl-cap-location: top`) and figure captions below (`fig-cap-location: bottom`).
 - Use double spacing, line numbers, and page numbers if the journal asks for them.
 - Check that every cross-reference resolves.
 
-## 7.3 Submission checklist
+## 7.4 Check the rendered layout
+
+Captions, page breaks, and figure placement are properties of the rendered document’s layout. Problems with them are easy to miss when reading the source, and a check of the text and numbers alone will not catch them. Before calling a rendered manuscript reviewed, page through the PDF or Word output and check its layout, not only its text and numbers:
+
+- Does every figure and table have a numbered caption?
+- Does each caption sit on the same page as its figure or table?
+- For a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?
+
+## 7.5 Submission checklist
 
 A document that renders without errors is not ready to submit. The first item is a hard gate: no one should call a manuscript ready, or merge a change to it, until someone has looked at every page of the current render. Before calling a manuscript ready:
 

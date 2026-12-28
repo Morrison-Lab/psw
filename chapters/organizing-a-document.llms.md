@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 > **NOTE:**
 >
@@ -17,7 +17,7 @@ This chapter gives the rules for organizing any document, such as a paper, a rep
 - how to group and order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;
 - how to order the text so that each part follows from what comes before it, how to check that it does not contradict itself, and where to put links to videos and other media.
 
-The [Paper organization](../chapters/paper-organization.llms.md) chapter gives the rules for the sections, figures, and tables of a paper.
+The [Paper organization](../chapters/paper-organization.llms.md) chapter gives the rules for the sections of a paper.
 
 # 1 Subsection headings
 

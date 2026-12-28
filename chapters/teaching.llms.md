@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 07:38:31 (PST)
+Last modified: 2026-12-28 08:00:24 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Four consequences follow for how you write.
 - **Test the reader’s understanding.** Teaching materials include exercises and solutions. A paper does not.
 - **Use the same notation throughout, and state its alternatives.** A paper fixes one notation for its own argument. A learner also meets other notations in other textbooks and papers.
 
-The rest of this chapter gives the rules for teaching materials. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Laying out teaching materials](../chapters/teaching-layout.llms.md) chapter gives the rules for pages, headings, slides, and note sheets. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The [Designing assessments](../chapters/assessment.llms.md) chapter gives the rules for exam questions and grading rubrics. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers.
+The rest of this chapter gives the rules for teaching materials. The [Dividing notes into units](../chapters/note-units.llms.md) chapter gives the rules for definitions, results, remarks, and the other blocks of the notes. The [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) chapter gives the rules for data, examples, and figures. The [Laying out teaching materials](../chapters/teaching-layout.llms.md) chapter gives the rules for pages, headings, slides, and note sheets. The [Writing exercises](../chapters/exercises.llms.md) chapter gives the rules for exercises and their solutions. The [Writing code for teaching](../chapters/teaching-code.llms.md) chapter gives the rules for labs and for the code that readers see. The [Designing assessments](../chapters/assessment.llms.md) chapter gives the rules for exam questions and grading rubrics. The chapters on [paper organization](../chapters/paper-organization.llms.md) and [manuscript submission](../chapters/manuscript-submission.llms.md) give the rules for papers. The [Figures and tables](../chapters/figures-and-tables.llms.md) chapter gives the rules for the figures and tables of any document.
 
 # 2 Build the lecture from exercises and solutions
 
