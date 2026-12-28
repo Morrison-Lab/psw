@@ -415,7 +415,7 @@ Follow its link for the reasons and the exceptions.
   about your claim or your advice:
   - Look for the other side yourself,
     because the citations in other papers may leave it out.
-  - Check that the sources answer the same question.
+  - Check that the sources answer the same question for the same readers.
     If they do not, say which case each one covers.
   - Give each position its best reason, from a source that holds it.
   - Weigh the reasons, not the number of sources.

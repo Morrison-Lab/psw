@@ -12,7 +12,7 @@ A review that combined earlier studies of citations found
 that articles whose authors concluded that the evidence supported their hypothesis
 were cited 2.7 times as often as other articles
 (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 3.7) [@duyx2017citations].
-The evidence of such a bias was strongest in the biomedical sciences and weakest in the natural sciences. <!-- check-term-links: allow: a preference among authors, not the bias of an estimator -->
+The evidence for this preference was strongest in the biomedical sciences and weakest in the natural sciences.
 
 When you write about a question that others have argued over:
 
@@ -55,7 +55,7 @@ Leave out a disagreement in only two cases:
 - The evidence clearly favors one position,
   and your readers are unlikely to have met the other.
 
-Three of the places where this guide weighs conflicting advice are its sections on
+For examples in this guide, see the sections on
 [the order of a data analysis report](paper-organization.qmd#analysis-reports),
 [causal words](manuscript-submission.qmd#causal-claims),
 and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guidelines). <!-- check-forward-crossrefs: allow: a list of places in the book that apply the rule -->
