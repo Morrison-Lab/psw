@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: a partial of a chapter, not a page -->
 On a phone or in a narrow window, many websites hide the list of pages behind a button.
 Put a word on that button that names what it opens, such as "Chapters".
-An icon alone, such as ☰, does not say which list it opens,
+An icon alone, such as three stacked lines, does not say which list it opens,
 so a reader who does not try it
 may conclude that the site has no list.
 
