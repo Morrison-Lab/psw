@@ -20,7 +20,8 @@ such as a paper, a report, a set of lecture notes, or a website.
 They cover five subjects:
 
 - what a heading or a div's title says, and how many topics one section holds;
-- how to help a reader find a page: how to divide content among pages and group them,
+- how to help a reader find a page: how to divide content among pages,
+  when to split a long page, how to group pages,
   how to name the button that opens the list of pages, and what a site's search covers;
 - how the levels of headings fit together;
 - how to order the pages in a website's menu,
@@ -44,10 +45,15 @@ The [Paper organization](paper-organization.qmd) chapter gives the rules for the
 # Helping readers find a page <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
 
 A reader looks for a topic by its page's title, by the page's place in a menu, or through the site's search.
+On the page itself, the reader has to find the passage.
 
 ## Give each page one topic {#one-topic-per-page}
 
 {{< include organizing-a-document/one-topic-per-page.qmd >}}
+
+## Split a page before it grows too long {#split-a-page-before-it-grows-too-long}
+
+{{< include organizing-a-document/split-a-long-page.qmd >}}
 
 ## Put each topic where a reader looks for it {#group-by-topic}
 

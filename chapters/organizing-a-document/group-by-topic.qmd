@@ -17,7 +17,7 @@ Three signs show that content is on the wrong page:
   Put both parts on the page whose title names the topic,
   or on a new page when neither title names it,
   and link to that page from each page that lost a part.
-  Pages that come from [splitting a long page](teaching-layout.qmd#split-a-page-before-it-grows-too-long), a rule in a later chapter, are not a case of this sign, <!-- check-forward-crossrefs: allow: a pointer to the rule on page length, which belongs with the layout rules -->
+  Pages that come from [splitting a long page](#split-a-page-before-it-grows-too-long) are not a case of this sign,
   as long as each one has a topic of its own.
 - **The section's topic is outside the subject that the page's title names.**
   Advice on choosing writing software in a chapter titled "Grammar" is an example.

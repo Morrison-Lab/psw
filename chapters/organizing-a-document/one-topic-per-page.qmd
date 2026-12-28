@@ -13,12 +13,23 @@ Three signs show that a page holds two:
   each section is a page.
 
 Split the page when one of these signs holds,
+even when the page is not too long
+(Ezra, 2026-11-28),
 and give each new page a title that names its own topic.
+A reader who comes for one topic should not have to scroll past another to find it,
+and a page title can name one topic precisely
+where it can only list two.
 
 Keep a page whose title joins two nouns
 when one is a special case of the other.
 "Variance and covariance" is one topic under a compound name, <!-- check-term-links: allow: quoted title, not a use of the term -->
 because the variance of a variable is its covariance with itself. <!-- check-term-links: allow: a quoted title and its gloss, not a use of the term -->
+
+Keep closely related material together:
+a definition, its examples, and the exercises that apply it are one topic.
+When two pages already cover the same topic,
+keep it on one of them and link to it from the other,
+rather than defining it twice.
 
 ::: {#exm-one-topic-per-page}
 # Splitting a page that holds two topics
