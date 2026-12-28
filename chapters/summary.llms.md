@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:55:48 (PST)
+Last modified: 2026-12-28 11:52:34 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
-- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
+- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression). A formula in a table’s “Definition” column follows the same rule.
 
 - [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own. Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
 
@@ -184,7 +184,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [State each formula on a reference sheet in its general form](../chapters/notation.llms.md#stating-formulas-in-their-general-form), and add a specific case only as a labeled example beside it.
 
-- [Give each quantity](../chapters/functions-variables.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
+- [Give each quantity](../chapters/functions-variables.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph, nor one quantity with two notations. Label an [estimation error](https://morrison-lab.github.io/sds/estimation.html#def-estimation-error) with the hatted symbol of its [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand), as in $\erf{\emean}$.
 
 - [Write each symbol through a shared macro](../chapters/notation.llms.md#using-shared-macros).
 

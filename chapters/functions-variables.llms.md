@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:55:48 (PST)
+Last modified: 2026-12-28 11:52:34 (PST)
 
 > **NOTE:**
 >
@@ -225,6 +225,8 @@ Before you release a document that reuses a quantity from another one, search bo
 ## 2.3 Give each quantity its own symbol
 
 Write two different quantities with two different symbols, in every document that uses both (Ezra, on macros#465). When one glyph stands for two quantities, the reader has to work out from the context which one each use means, and a formula that holds for one of them reads as a claim about the other. Choose the second symbol where you define the second quantity, and change the shared macro that prints it, so every page that uses the macro changes at once.
+
+Give one quantity one symbol, too. Label an [estimation error](https://morrison-lab.github.io/sds/estimation.html#def-estimation-error) with the hatted symbol of its [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand). The error of an estimated mean is $\erf{\emean}$. When the estimate also has another name, such as a [fitted value](../chapters/functions-variables.llms.md#def-fitted-value), state once that the two are equal.
 
 > **NOTE:**
 >
