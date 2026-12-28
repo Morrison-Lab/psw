@@ -8,10 +8,11 @@ a reader who knows the other one cannot tell
 whether you rejected it or never saw it.
 
 Do not rely on the citations in other papers to show you every side.
-In a meta-analysis of citation studies,
-articles whose authors concluded that the evidence supported their hypothesis
+A review that combined earlier studies of citations found
+that articles whose authors concluded that the evidence supported their hypothesis
 were cited 2.7 times as often as other articles
 (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 3.7) [@duyx2017citations].
+The evidence of such a bias was strongest in the biomedical sciences and weakest in the natural sciences.
 
 When you write about a question that others have argued over:
 
@@ -28,7 +29,9 @@ When you write about a question that others have argued over:
 - **Weigh the reasons, not the number of sources.**
   Ask what each position rests on:
   data, an argument, experience, or habit.
-  Ten guides that repeat one older guide add no evidence to it.
+  Independent studies that reach the same finding add evidence,
+  as the [Replication and consensus](#replication-and-consensus) section says.
+  Ten guides that repeat one older guide do not.
   Question the source that you agree with as hard as the one that you do not.
 - **Say what you conclude.**
   Name the position that you follow,
@@ -39,13 +42,17 @@ When you write about a question that others have argued over:
 
 Give each position the space that its evidence earns.
 Equal space suggests that the evidence is evenly split.
-@boykoff2004balance argue that four large newspapers in the United States misled readers about global warming in this way:
-their reports balanced the scientific consensus against the few who disputed it.
+@boykoff2004balance studied how four large newspapers in the United States covered global warming from 1988 to 2002,
+and concluded that balanced reporting had made the coverage biased.
 When the evidence clearly favors one position,
 say that first,
-and mention the other only if your readers are likely to meet it.
+and give the other position a sentence.
 
-Leave out a disagreement that does not affect your claim or your advice.
+Leave out a disagreement in only two cases:
+
+- It does not affect your claim or your advice.
+- The evidence clearly favors one position,
+  and your readers are unlikely to have met the other.
 
 This guide weighs conflicting advice about
 [the order of a data analysis report](paper-organization.qmd#analysis-reports),
@@ -60,33 +67,32 @@ and [the main finding on a poster](slides-posters-figures.qmd#sec-poster-guideli
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares passages, shown as quoted text -->
 
-R's [`swiss` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/swiss.html)
-give a fertility measure and five social and economic indicators
-for 47 French-speaking provinces of Switzerland in about 1888.
-Suppose a report tests the association of fertility with each indicator,
-to choose which ones to study next.
-Its authors must decide whether to [adjust the five p-values](@sds:def-adjusted-p-value).
+Suppose a trial compares a new reading program with the usual lessons
+on four test scores.
+Before the trial,
+the school district decides to adopt the program
+if any one of the four scores improves.
+The authors must choose whether to [adjust the four p-values](@sds:def-adjusted-p-value).
 
-> ❌ We did not adjust the [p-values](@sds:def-p-value),
-> because no adjustments are needed for multiple comparisons [@rothman1990no].
+> ❌ We adjusted the [p-values](@sds:def-p-value),
+> because multiple comparisons require an adjustment [@bender2001adjusting].
 >
 > ✅ Published advice about adjusting p-values disagrees.
-> @rothman1990no advises against it:
-> an adjustment lets fewer chance findings through,
-> but it also misses more of the associations that are real.
-> @bender2001adjusting require it in a confirmatory study
-> when several tests lead to one final decision.
-> Our study is not confirmatory.
-> It only chooses which indicators to study next,
-> and the next study can correct a chance finding,
-> but not an association that we drop here.
-> So we did not adjust,
-> and we report all five p-values for readers who would.
+> @rothman1990no advises against it,
+> because an adjustment misses more of the associations that are real.
+> @bender2001adjusting require it in a study like ours,
+> which tests claims stated in advance and combines several tests in one decision,
+> because it protects against a wrong conclusion.
+> We adjusted the p-values.
+> A chance difference in any one of the four scores
+> would change how the district teaches reading.
+> We also report the unadjusted p-values,
+> so that readers can see which differences the adjustment removed.
 
-The ❌ version presents one side of a debate as a settled fact.
+The ❌ version cites only the side that the authors took,
+and turns advice about one kind of study into a rule for every study.
 The ✅ version gives the reason for each position,
 says which kind of study the second one covers,
-and names the reason that decided the choice.
-A reader who disagrees with that reason has the numbers to adjust.
+and names the fact about this trial that decided the choice.
 
 :::
