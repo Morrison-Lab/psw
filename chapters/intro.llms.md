@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 > **NOTE:**
 >
@@ -55,7 +55,7 @@ The chapters serve the maxims as follows:
   - Obscurity: [Word choice](../chapters/word-choice.llms.md).
   - Ambiguity: [Grammar](../chapters/grammar.llms.md).
   - Brevity: [Conciseness](../chapters/conciseness.llms.md).
-  - Order: the sections on assumptions first in [Writing derivations](../chapters/derivations.llms.md), on forward references in [Paper organization](../chapters/paper-organization.llms.md), and on giving the general definition before examples in [Defining terms clearly](../chapters/defining-terms.llms.md).
+  - Order: the sections on assumptions first in [Writing derivations](../chapters/derivations.llms.md), on forward references in [Organizing a document](../chapters/organizing-a-document.llms.md), and on giving the general definition before examples in [Defining terms clearly](../chapters/defining-terms.llms.md).
 
 The maxims describe what a reader expects. They are not a checklist, because whether a sentence is relevant or informative enough depends on the reader and the purpose of the document. This book therefore states each rule as a check that does not depend on the reader, as the previous section describes, and uses the maxims to explain why each rule exists.
 
@@ -83,6 +83,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Writing for every reader](../chapters/inclusive-writing.llms.md)
   - [Grammar](../chapters/grammar.llms.md)
   - [Conciseness](../chapters/conciseness.llms.md)
+  - [Organizing a document](../chapters/organizing-a-document.llms.md)
 - Papers and presentations:
   - [Paper organization](../chapters/paper-organization.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,8 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
-| [Paper organization](chapters/paper-organization.llms.md) | 12 | 9 | 7 |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 4 | 2 |
+| [Paper organization](chapters/paper-organization.llms.md) | 2 | 5 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | 4 | 8 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
@@ -187,15 +188,15 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Dividing notes into units](chapters/note-units.llms.md) | [Choose a remark or a callout by what the block is about](chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about) | A remark with no math in it, for a reader to judge |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Reuse one written version of each result](chapters/note-units.llms.md#reuse-one-written-version-of-each-result) | Two results with nearly the same statement |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Finish each unit completely](chapters/note-units.llms.md#finish-each-unit-completely) | “TODO”, an empty block, or a sentence that ends in “…” |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Give each page one topic](chapters/organizing-a-document.llms.md#one-topic-per-page) | A page title that joins two nouns with “and” |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep a road map in step with the document](chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document) | A road map whose links are not in the order of the sections |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Lead with what is true](chapters/organizing-a-document.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |
 | [Paper organization](chapters/paper-organization.llms.md) | [Put the sections in the usual order](chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order) | Paper sections that are out of order |
-| [Paper organization](chapters/paper-organization.llms.md) | [Keep a road map in step with the document](chapters/paper-organization.llms.md#keep-a-road-map-in-step-with-the-document) | A road map whose links are not in the order of the sections |
 | [Paper organization](chapters/paper-organization.llms.md) | [Give a summary table one column per group](chapters/paper-organization.llms.md#summary-table-by-group) | A summary table with no count in a column’s heading |
 | [Paper organization](chapters/paper-organization.llms.md) | [Line up the numbers in a table for comparison](chapters/paper-organization.llms.md#comparable-numbers) | A column of numbers that is not aligned to the right, or that mixes numbers of decimal places |
 | [Paper organization](chapters/paper-organization.llms.md) | [Manuscript layout for journal submission](chapters/paper-organization.llms.md#sec-submission-layout) | A float before the references, or a caption apart from its float |
 | [Paper organization](chapters/paper-organization.llms.md) | [Check the rendered layout](chapters/paper-organization.llms.md#check-the-rendered-layout) | A rendered page with a split table or an overflowing line |
-| [Paper organization](chapters/paper-organization.llms.md) | [Give each page one topic](chapters/paper-organization.llms.md#one-topic-per-page) | A page title that joins two nouns with “and” |
-| [Paper organization](chapters/paper-organization.llms.md) | [Lead with what is true](chapters/paper-organization.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
-| [Paper organization](chapters/paper-organization.llms.md) | [Check that the document does not contradict itself](chapters/paper-organization.llms.md#check-for-contradictions) | Two different values for one named number |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
@@ -323,13 +324,13 @@ Only a reader can judge whether a passage follows these rules.
 | [Mathematical notation](chapters/notation.llms.md) | [Using the notation that best represents the concept](chapters/notation.llms.md#using-the-notation-that-best-represents-the-concept) |
 | [Mathematical notation](chapters/notation.llms.md) | [Stating formulas in their general form](chapters/notation.llms.md#stating-formulas-in-their-general-form) |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Lead with the simplest correct form of a definition](chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [State a rule before the case that prompted it](chapters/organizing-a-document.llms.md#rule-before-case) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Begin a paragraph with its topic sentence](chapters/organizing-a-document.llms.md#begin-a-paragraph-with-its-topic-sentence) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Build the paper around one contribution](chapters/paper-organization.llms.md#one-contribution) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Answer first in a data analysis report](chapters/paper-organization.llms.md#analysis-reports) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Organizing the Results section](chapters/paper-organization.llms.md#organizing-the-results-section) |
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
-| [Paper organization](chapters/paper-organization.llms.md) | [State a rule before the case that prompted it](chapters/paper-organization.llms.md#rule-before-case) |
-| [Paper organization](chapters/paper-organization.llms.md) | [Begin a paragraph with its topic sentence](chapters/paper-organization.llms.md#begin-a-paragraph-with-its-topic-sentence) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/slides-posters-figures.llms.md#plot-against-the-input) |
 | [Slides, posters, and figures](chapters/slides-posters-figures.llms.md) | [Describe what the reader sees in a caption](chapters/slides-posters-figures.llms.md#sec-describe-what-is-visible) |

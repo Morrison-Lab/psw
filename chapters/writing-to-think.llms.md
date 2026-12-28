@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 
@@ -126,7 +126,7 @@ Revise a draft more than once, and give each pass one main job. Sommers ([1980](
 
 This guide suggests working from the largest parts to the smallest, because a sentence that you polish early may be cut later:
 
-1.  **Argument.** Check that the sections lead to your main point in an order that a new reader can follow (see the [Paper organization](../chapters/paper-organization.llms.md) chapter). Move, add, or cut whole sections.
+1.  **Argument.** Check that the sections lead to your main point in an order that a new reader can follow (see the [Organizing a document](../chapters/organizing-a-document.llms.md) chapter). Move, add, or cut whole sections.
 2.  **Paragraphs.** Check that each paragraph makes one point, and cut any point that the argument does not need.
 3.  **Sentences.** Check the wording against the chapters on [conciseness](../chapters/conciseness.llms.md), [grammar](../chapters/grammar.llms.md), and [word choice](../chapters/word-choice.llms.md).
 

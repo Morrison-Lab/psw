@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -302,7 +302,7 @@ A link lets a reader check a claim or learn more without searching for the sourc
 - a related section elsewhere in the document, instead of repeating its content;
 - a back-reference, such as “as defined above” or “the model from the previous section”, to the content that it points back to.
 
-A reader who skipped the earlier section, or who opened the page from a link to its middle, can jump to the content that a back-reference points to only if the back-reference is a link. Put the link on the words that name the target, once per paragraph. Where you can, use the target’s name instead of “above” or “earlier”, since a word that names a position becomes wrong when a later edit moves the content (see [Avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references)).
+A reader who skipped the earlier section, or who opened the page from a link to its middle, can jump to the content that a back-reference points to only if the back-reference is a link. Put the link on the words that name the target, once per paragraph. Where you can, use the target’s name instead of “above” or “earlier”, since a word that names a position becomes wrong when a later edit moves the content (see [Avoid forward references](../chapters/organizing-a-document.llms.md#avoid-forward-references)).
 
 > **NOTE:**
 >

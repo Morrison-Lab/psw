@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 > **NOTE:**
 >
@@ -209,7 +209,7 @@ This is the compositional approach of [modular programming](https://en.wikipedia
   - The “and” is part of a term (“If and only if”).
   - The “and” is inside a result’s statement or an exercise’s inputs (“The greatest common divisor of 252 and 198”).
 
-  A definition div is never one of these cases, because it [holds one term](#give-each-defined-term-its-own-div). The [Give each heading one topic](../chapters/paper-organization.llms.md#and-in-headings) section has the matching rule for section headings.
+  A definition div is never one of these cases, because it [holds one term](#give-each-defined-term-its-own-div). The [Give each heading one topic](../chapters/organizing-a-document.llms.md#and-in-headings) section has the matching rule for section headings.
 
 - A proof states the lemmas it needs and links to them, instead of deriving them in the middle of the argument.
 

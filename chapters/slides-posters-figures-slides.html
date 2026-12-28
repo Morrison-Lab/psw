@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 20:15:46 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 07:27:24 (PST)</p>
 </section><section class="slide level2"><p>Talks, posters, and figures carry the same research as a paper, but the reader sees them for less time and cannot reread them. This chapter gives practical rules for each.</p>
 </section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="1"><h2>
 <span class="header-section-number">1</span> Guidelines for slide decks</h2>
@@ -732,7 +732,7 @@ Figure&nbsp;6: A qualitative color map tells the four diets apart without rankin
 <p>A panel combined in code has no label of its own for a cross-reference. Tag the panels in the code, in the same style as Quarto’s subcaptions, with <code>plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")")</code> in patchwork, and refer to them in the text as “panel (b) of <code>@fig-x</code>”. Write one alt text for the whole figure that describes each panel in turn, and give the panels in the caption by their tags. A combined interactive figure, such as one plotly widget with two 3D scenes, needs a static version that shows every panel too.</p>
 <p>Keep panels in separate subfigures when they share nothing. Two 3D surfaces from two models, each with its own rotation, are two subfigures, not one widget with two scenes.</p>
 <h4 id="sec-no-lone-subfigure">A figure with one panel has no subfigures</h4>
-<p>A subfigure exists to be compared with the other subfigures of its figure, so a figure has no subfigures or at least two in every view a reader can pick, and a table has no subtables or at least two (Ezra, 2026-11-20). A lone subfigure labels the only panel “(a)”, splits one caption into a caption and an empty subcaption, and gives one picture two ids to cross-reference. It is the figure’s version of a heading with no sibling (see the <a href="../chapters/paper-organization.html#heading-levels">Heading levels</a> section of the Paper organization chapter).</p>
+<p>A subfigure exists to be compared with the other subfigures of its figure, so a figure has no subfigures or at least two in every view a reader can pick, and a table has no subtables or at least two (Ezra, 2026-11-20). A lone subfigure labels the only panel “(a)”, splits one caption into a caption and an empty subcaption, and gives one picture two ids to cross-reference. It is the figure’s version of a heading with no sibling (see the <a href="../chapters/organizing-a-document.html#heading-levels">Heading levels</a> section of the Organizing a document chapter).</p>
 <p>A lone subfigure is usually made by accident, in one of three ways:</p>
 <ul>
 <li>

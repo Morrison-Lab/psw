@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 > **NOTE:**
 >
@@ -40,9 +40,9 @@ Active learning, in which students work through tasks themselves during class, i
 
 ## 2.1 Order each page from its problem to its answer
 
-A page of course notes answers one problem. The [rule to make each paragraph follow from the one before](../chapters/paper-organization.llms.md#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page. The rules in this section order the page as a whole, from the problem it opens with to the answer it closes with. In between, each section answers a question that the problem or the section before it raised.
+A page of course notes answers one problem. The [rule to make each paragraph follow from the one before](../chapters/organizing-a-document.llms.md#make-each-paragraph-follow-from-the-one-before) orders the paragraphs of a page. The rules in this section order the page as a whole, from the problem it opens with to the answer it closes with. In between, each section answers a question that the problem or the section before it raised.
 
-- **Open each page with a motivating problem** (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an `#exr-` div followed by its `#sol-` div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic. A graded item cannot serve as the problem either. The solution answers informally, names the idea that the answer needs, and links that idea’s definition. That link goes to a later part of the page, which the [rule to avoid forward references](../chapters/paper-organization.llms.md#avoid-forward-references) allows for an exercise that asks before defining.
+- **Open each page with a motivating problem** (Ezra, 2026-12-09). Before the first definition, pose one real problem from the course’s field whose answer needs the page’s main idea, as an `#exr-` div followed by its `#sol-` div. Prefer a documented real-world case, such as a known software bug or a real dataset, and link its source. A drill, such as “list the days that begin with T”, gives the reader no reason to care about the topic. A graded item cannot serve as the problem either. The solution answers informally, names the idea that the answer needs, and links that idea’s definition. That link goes to a later part of the page, which the [rule to avoid forward references](../chapters/organizing-a-document.llms.md#avoid-forward-references) allows for an exercise that asks before defining.
 
 - **Place the problem before the first section heading,** after the page’s “Source” callout, with a slide break before it. The problem motivates the whole page, so it belongs under no single section, and a later move of the first section cannot carry it away. It gets no heading of its own, since a heading would make it one more section rather than the frame for all of them.
 

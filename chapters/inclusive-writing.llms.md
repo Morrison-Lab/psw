@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-27 20:15:46 (PST)
+Last modified: 2026-12-28 07:27:24 (PST)
 
 > **NOTE:**
 >
@@ -277,7 +277,7 @@ Aim for at most 150 words in a paragraph, and split a paragraph of more than 250
 
 Vary the length of your paragraphs within those limits. The same guidelines accept “an occasional one-sentence paragraph”, and they warn that [paragraphs of equal length](../chapters/avoid-cliches.llms.md#formatting-habits) make writing choppy.
 
-[Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) and the [Paper organization](../chapters/paper-organization.llms.md) chapter cover lists and headings in more detail.
+[Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) and the [Organizing a document](../chapters/organizing-a-document.llms.md) chapter cover lists and headings in more detail.
 
 ## 4.2 Present ideas in more than one form
 
