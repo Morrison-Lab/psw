@@ -20,4 +20,4 @@ Split it into three parts, each with its own points. <!-- check-term-links: allo
 - **Say what form the answer takes**,
   such as one number with its units, one sentence, or a sketch.
 - **Write the solution and its rubric with the question.**
-  The [Write grading rubrics as checklists](teaching.qmd#write-grading-rubrics-as-checklists) section gives the form.
+  The [Write grading rubrics as checklists](#write-grading-rubrics-as-checklists) section gives the form.

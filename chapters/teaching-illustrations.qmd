@@ -16,7 +16,9 @@ format:
 <!-- check-page-figures: allow: this page states writing rules, and its examples are quoted text, a small table, and a hand calculation on three points that the text lists -->
 
 Teaching materials illustrate each idea with an example, usually on real data, and with a figure.
-This chapter gives the rules for the data, and for the examples and figures that show each idea.
+This chapter gives the rules for the data,
+for the lists and tables that a page builds from a data file,
+and for the examples and figures that show each idea.
 These rules apply to lecture notes, slides, labs, and problem sets.
 The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching materials.
 
@@ -25,7 +27,8 @@ The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching 
 These rules cover what kind of data an example uses,
 how the notes show the data and compute each number,
 when an example may use invented numbers,
-and how to pair an exploratory analysis with plots.
+how to pair an exploratory analysis with plots,
+and how to store a list or a table.
 
 ## Use real data and compute every number <!-- check-and-in-titles: allow: a moved section keeps its title so that links to it still work --> {#use-real-data-and-compute-every-number}
 
@@ -38,6 +41,10 @@ and how to pair an exploratory analysis with plots.
 ## Pair exploratory data analysis with plots
 
 {{< include teaching-illustrations/plots-in-exploration.qmd >}}
+
+## Store structured data in structured formats
+
+{{< include teaching-illustrations/structured-data.qmd >}}
 
 # Showing each idea
 

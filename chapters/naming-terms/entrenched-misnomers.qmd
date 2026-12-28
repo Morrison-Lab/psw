@@ -26,4 +26,4 @@ A parenthetical at a later first use on another page can then point back to that
 > but "orthogonal" describes the map, which preserves lengths and angles.
 
 No pattern check can tell a misleading name from an accurate one,
-so a reviewer enforces this rule (see the [Name a quantity for what it is](word-choice.qmd#name-a-quantity-for-what-it-is) section).
+so a reviewer enforces this rule (see the [Name a quantity for what it is](statistical-terms.qmd#name-a-quantity-for-what-it-is) section).

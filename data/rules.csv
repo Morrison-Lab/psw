@@ -6,6 +6,8 @@ state-each-learning-objective-as-a-task,State each learning objective as a task,
 draft-the-final-questions-before-the-lesson,Draft the final questions before the lesson,assessment.qmd,draft-the-final-questions-before-the-lesson,2026-12-23,psw#900,,,,no
 match-each-question-to-an-objective,Match each question to an objective,assessment.qmd,match-each-question-to-an-objective,2026-12-23,psw#900,,,,A question that names no objective
 ask-for-one-task-per-question,Ask for one task per question,assessment.qmd,ask-for-one-task-per-question,2026-12-23,psw#900,,,check-single-ask-parts,
+write-grading-rubrics-as-checklists,Write grading rubrics as checklists,assessment.qmd,write-grading-rubrics-as-checklists,2026-10-27,psw#380,,,check-rubric-checklists,
+turn-a-rubric-into-a-peer-review-checklist,Turn a rubric into a peer-review checklist,assessment.qmd,turn-a-rubric-into-a-peer-review-checklist,2026-12-23,psw#915,,,,Points in a peer-review checklist
 match-the-space-to-the-answer,Match the space to the answer,assessment.qmd,match-the-space-to-the-answer,2026-12-23,psw#900,,shared/writing/exam-answer-space.md,check-answer-space,
 work-the-exam-as-a-student,Work the exam as a student,assessment.qmd,work-the-exam-as-a-student,2026-12-23,psw#900,,,,no
 state-which-calculator-the-exam-allows,State which calculator the exam allows,assessment.qmd,state-which-calculator-the-exam-allows,2026-12-27,psw#1060,,shared/writing/exam-calculator.md,,An exam whose cover does not mention a calculator
@@ -320,11 +322,15 @@ name-the-estimand-in-the-estimator,"Name the estimand, with a link, in the first
 name-the-target-of-every-estimator-and-predictor,Name the target of every estimator and predictor,statistical-terms.qmd,name-the-target-of-every-estimator-and-predictor,2026-12-25,psw#973,,shared/workflow/notes-pre-review-pass.md,,"""estimator"" or ""predictor"" with no ""of"" after it"
 say-which-error,Say which error,statistical-terms.qmd,say-which-error,2026-12-25,psw#973,,,,"""error"" with no word before it that says which one"
 qualify-mean-and-average-as-population-or-sample,"Qualify ""mean"" and ""average"" as population or sample",statistical-terms.qmd,qualify-mean-and-average-as-population-or-sample,2026-12-25,psw#973,,,,"""mean"" or ""average"" with no ""population"" or ""sample"" beside it"
+name-a-quantity-for-what-it-is,Name a quantity for what it is,statistical-terms.qmd,name-a-quantity-for-what-it-is,2026-10-27,psw#383,Manner,,,no
+name-the-model-and-the-fitting-method-separately,Name the model and the fitting method separately,statistical-terms.qmd,name-the-model-and-the-fitting-method-separately,2026-11-14,psw#637,Manner,shared/writing/models-vs-inference.md,,"""OLS model"" and similar phrases"
 make-the-fitted-model-the-subject-not-the-fitting-procedure,"Make the fitted model the subject, not the fitting procedure",statistical-terms.qmd,make-the-fitted-model-the-subject-not-the-fitting-procedure,2026-12-25,psw#973,,,,"""the procedure predicts"" and ""choose among procedures"""
 use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,"Use ""prediction rule"" only for a fitted model in its role as a predictor",statistical-terms.qmd,use-prediction-rule-only-for-a-fitted-model-in-its-role-as-a-predictor,2026-12-25,psw#973,,,check-quarto-prose,
 write-a-predicted-value-with-the-predicted-value-macro,Write a predicted value with the predicted-value macro,statistical-terms.qmd,write-a-predicted-value-with-the-predicted-value-macro,2026-12-25,psw#973,,,check-fform-paren,
 apply-a-function-to-its-argument-with-the-macros-f-form,Apply a function to its argument with the macro's f form,statistical-terms.qmd,apply-a-function-to-its-argument-with-the-macros-f-form,2026-12-25,psw#973,,,check-fform-paren,
 tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression,Tell the intercept of a function from the intercept term of an expression,statistical-terms.qmd,tell-the-intercept-of-a-function-from-the-intercept-term-of-an-expression,2026-12-25,psw#973,,,check-avoided-words,
+call-the-distribution-gaussian,Call the distribution Gaussian,statistical-terms.qmd,call-the-distribution-gaussian,2026-11-07,psw#510,Manner,,check-avoided-words,
+call-the-exponentiated-coefficient-an-odds-multiplier,Call the exponentiated coefficient an odds multiplier,statistical-terms.qmd,call-the-exponentiated-coefficient-an-odds-multiplier,2026-11-13,psw#622,Manner,,,"""odds ratio"" beside an exponentiated coefficient"
 why-claims-need-support,Why claims need support,supporting-claims.qmd,why-claims-need-support,2026-01-19,psw#15,Quality,,,no
 claim-only-what-the-argument-needs,Claim only what the argument needs,supporting-claims.qmd,claim-only-what-the-argument-needs,2026-12-24,psw#947,Quality,,,"""only"", ""always"", or ""never"", for a reader to judge"
 empirical-claims,Empirical claims,supporting-claims.qmd,empirical-claims,2026-01-19,psw#15,Quality,,,A sentence with a number and no citation
@@ -359,6 +365,7 @@ put-a-full-command-in-a-code-block-not-in-inline-code,"Put a full command in a c
 use-real-data-and-compute-every-number,Use real data and compute every number,teaching-illustrations.qmd,use-real-data-and-compute-every-number,2026-10-05,psw#70,,shared/writing/hypothetical-examples.md shared/writing/lecture-conventions.md,check-simulated-data check-hardcoded-values check-typed-output,
 invent-numbers-only-when-real-data-cannot-make-the-point,Invent numbers only when real data cannot make the point,teaching-illustrations.qmd,invent-numbers-only-when-real-data-cannot-make-the-point,2026-12-26,psw#1048,,shared/writing/hypothetical-examples.md,,"""suppose"" followed by typed round numbers in an example on a page that loads a dataset, for a reader to judge"
 pair-exploratory-data-analysis-with-plots,Pair exploratory data analysis with plots,teaching-illustrations.qmd,pair-exploratory-data-analysis-with-plots,2026-11-04,psw#478,,,,A data analysis page with no plot
+store-structured-data-in-structured-formats,Store structured data in structured formats,teaching-illustrations.qmd,store-structured-data-in-structured-formats,2026-10-13,psw#182,,shared/workflow/structured-data-in-structured-formats.md,,A long table that is typed by hand
 show-each-idea-applied-and-in-a-figure,Show each idea applied and in a figure,teaching-illustrations.qmd,show-each-idea-applied-and-in-a-figure,2026-10-08,psw#125,,shared/writing/visuals-everywhere.md,check-exm-figures check-figure-placement check-geometric-figures check-page-figures check-visualization-figures,
 draw-each-structure,Draw each structure,teaching-illustrations.qmd,draw-each-structure,2026-12-15,psw#833,,,check-tree-lists,
 make-figures-accessible,Make figures accessible,teaching-illustrations.qmd,make-figures-accessible,2026-10-05,psw#70,,,check-figure-alt-text,
@@ -381,13 +388,10 @@ prepare-the-notes-for-live-coding,Prepare the notes for live coding,teaching.qmd
 limit-a-project-so-that-one-rubric-fits,Limit a project so that one rubric fits,teaching.qmd,limit-a-project-so-that-one-rubric-fits,2026-12-23,psw#915,,,,no
 group-repository,Give each group one private Git repository,teaching.qmd,group-repository,2026-12-24,psw#948,,,,no
 match-datasets-and-assignments-to-the-reference-texts,Match datasets and assignments to the reference texts,teaching.qmd,match-datasets-and-assignments-to-the-reference-texts,2026-11-04,psw#485,,,,A dataset that is not on the list of the reference texts' datasets
-store-structured-data-in-structured-formats,Store structured data in structured formats,teaching.qmd,store-structured-data-in-structured-formats,2026-10-13,psw#182,,shared/workflow/structured-data-in-structured-formats.md,,A long table that is typed by hand
 introduce-a-specific-case-as-a-specific-case,Introduce a specific case as a specific case,teaching.qmd,introduce-a-specific-case-as-a-specific-case,2026-11-05,psw#499,,,,"A case that opens with ""a"" and a bare verb, for a reader to judge"
 talk-about-the-ideas-not-the-notes,"Talk about the ideas, not the notes",teaching.qmd,talk-about-the-ideas-not-the-notes,2026-10-16,psw#216,,,check-self-reference check-avoided-words,
 describe-each-dataset-once,Describe each dataset once,teaching.qmd,describe-each-dataset-once,2026-12-17,psw#854,,,,Two dataset callouts with the same title
 refute-common-misconceptions,Refute common misconceptions,teaching.qmd,refute-common-misconceptions,2026-11-11,psw#582,,,,no
-write-grading-rubrics-as-checklists,Write grading rubrics as checklists,teaching.qmd,write-grading-rubrics-as-checklists,2026-10-27,psw#380,,,check-rubric-checklists,
-turn-a-rubric-into-a-peer-review-checklist,Turn a rubric into a peer-review checklist,teaching.qmd,turn-a-rubric-into-a-peer-review-checklist,2026-12-23,psw#915,,,,Points in a peer-review checklist
 put-each-topic-where-its-readers-first-need-it,Put each topic where its readers first need it,teaching.qmd,put-each-topic-where-its-readers-first-need-it,2026-12-27,psw#1066,,shared/writing/course-sequence.md,check-duplicate-definitions check-forward-crossrefs,
 credit-other-courses-without-summarizing-them,Credit other courses without summarizing them,teaching.qmd,credit-other-courses-without-summarizing-them,2026-10-05,psw#70,,,,no
 state-a-theorem-in-one-short-sentence,State a theorem in one short sentence,theorems.qmd,state-a-theorem-in-one-short-sentence,2026-10-29,psw#434,,,check-proof-statements,
@@ -412,10 +416,6 @@ follow-an-abstract-statement-with-an-example,Follow an abstract statement with a
 say-which-thing,Say which thing,word-choice.qmd,say-which-thing,2026-09-25,psw#59,Manner,shared/writing/plain-prose.md,check-avoided-words,
 choose-each-preposition-on-purpose,Choose each preposition on purpose,word-choice.qmd,choose-each-preposition-on-purpose,2026-10-16,psw#233,Manner,,,no
 give-a-technical-word-one-meaning,Give a technical word one meaning,word-choice.qmd,give-a-technical-word-one-meaning,2026-10-19,psw#303,Manner,,check-avoided-words,
-call-the-distribution-gaussian,Call the distribution Gaussian,word-choice.qmd,call-the-distribution-gaussian,2026-11-07,psw#510,Manner,,check-avoided-words,
-call-the-exponentiated-coefficient-an-odds-multiplier,Call the exponentiated coefficient an odds multiplier,word-choice.qmd,call-the-exponentiated-coefficient-an-odds-multiplier,2026-11-13,psw#622,Manner,,,"""odds ratio"" beside an exponentiated coefficient"
-name-the-model-and-the-fitting-method-separately,Name the model and the fitting method separately,word-choice.qmd,name-the-model-and-the-fitting-method-separately,2026-11-14,psw#637,Manner,shared/writing/models-vs-inference.md,,"""OLS model"" and similar phrases"
-name-a-quantity-for-what-it-is,Name a quantity for what it is,word-choice.qmd,name-a-quantity-for-what-it-is,2026-10-27,psw#383,Manner,,,no
 name-a-group,Name a group instead of saying what it is not,word-choice.qmd,name-a-group,2026-12-27,psw#1050,Manner,,,"""that are not"" or ""that is not"" at the end of a title or clause"
 write-the-full-phrase,Write the full phrase,word-choice.qmd,write-the-full-phrase,2026-10-19,psw#305,Manner,,check-avoided-words,
 name-the-referent-when-a-closer-noun-could-take-the-pronoun,Name the referent when a closer noun could take the pronoun,word-choice.qmd,name-the-referent-when-a-closer-noun-could-take-the-pronoun,2026-11-14,psw#638,Quantity,shared/writing/ambiguous-reference.md,,"""it"" or ""this"" after two nouns, for a reader to judge"

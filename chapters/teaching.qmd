@@ -56,6 +56,7 @@ The [Illustrating teaching materials](teaching-illustrations.qmd) chapter gives 
 The [Laying out teaching materials](teaching-layout.qmd) chapter gives the rules for pages, headings, slides, and note sheets.
 The [Writing exercises](exercises.qmd) chapter gives the rules for exercises and their solutions.
 The [Writing code for teaching](teaching-code.qmd) chapter gives the rules for labs and for the code that readers see.
+The [Designing assessments](assessment.qmd) chapter gives the rules for exam questions and grading rubrics.
 The chapters on [paper organization](paper-organization.qmd) and [manuscript submission](manuscript-submission.qmd) give the rules for papers.
 
 # Build the lecture from exercises and solutions
@@ -208,7 +209,7 @@ can fit the definition to it without noticing the conflict.
 
 # Prepare the course materials <!-- not-a-rule: the heading only groups the sections under it -->
 
-Place each topic, choose the datasets, set the assignments, keep lists in data files, write the rubrics, and credit other courses.
+Place each topic, choose the datasets, set the assignments, and credit other courses.
 
 {{< slidebreak >}}
 
@@ -239,80 +240,6 @@ Choose assignments for their fit with the course, not for novelty.
 
 Check the reference text itself before naming its datasets.
 Open the chapter and list the dataset each section uses, rather than recalling them.
-
-{{< slidebreak >}}
-
-## Store structured data in structured formats
-
-This rule applies to all teaching materials, in every course and every teaching repository.
-
-- Keep a list or table of like items, such as courses, readings, channels or glossary [term](defining-terms.qmd#def-term)s,
-  in a CSV, YAML or JSON file with one record per item.
-  The page reads the file and builds the table or list with a short function, <!-- check-term-links: allow -->
-  instead of holding a hand-written Markdown table.
-- A data file can be counted, filtered, sorted and reused by another page,
-  and a new row is a one-line change that a reviewer recognizes as a data change.
-- List the file under the page's `resources:` when the site publishes it.
-- Convert an existing hand-written table in its own pull request,
-  and render the page before and after to confirm that the output text is identical.
-- A short list that no other page reads can stay as prose.
-
-{{< slidebreak >}}
-
-## Write grading rubrics as checklists
-
-Structure the rubric for most STEM questions as a checklist
-(Ezra, 2026-10-26).
-A grader then marks each item as earned or not,
-and the points are the sum of the earned items.
-A rubric written as a paragraph makes the grader reconstruct the items,
-and two graders reconstruct different items.
-
-- Write one checklist item per observable criterion,
-  and put its points first.
-- Make the points of the items sum to the question's points,
-  and state that total in the line that introduces the checklist.
-- Write each item so that it is either met or not met.
-  Name the answer or the evidence that meets the criterion, as in
-  "cites the gap between training and CV MSE".
-- List an acceptable alternative answer as a sub-bullet without points
-  under the item it also satisfies,
-  so the items still sum to the question's points.
-  Do not put the alternative in a separate paragraph.
-- Keep the rubric in the solution, after the answer,
-  so a course that withholds solutions from students withholds the rubric too.
-- Use another structure when a question has no separable criteria,
-  such as a single holistic judgment of a proof's rigor.
-- []{#turn-a-rubric-into-a-peer-review-checklist}Turn the rubric of a report or project into a checklist for peer review
-  [@timbers2026ten, rule 8].
-  Remove the points,
-  and remove any item that gives away an answer.
-  Ask each reviewer to check the items that the draft meets
-  and to write a comment on each item left unchecked.
-  The checklist tells a new reviewer what to look for.
-
-::: {#exm-rubric-checklist}
-
-# A rubric as a checklist
-
-> ❌ Grading (6 points): two for $\vec r$, one for $\dprod{\vx}{\vec r} = 0$,
-> three for "orthogonal" with its link to the normal equation.
-
-> ✅
->
-> ```markdown
-> Grading (6 points):
->
-> - [ ] 2 points: gives $\vresid = \tp{[-1, -1, 1]}$.
-> - [ ] 1 point: computes $\dprod{\vx}{\vresid} = 0$.
-> - [ ] 3 points: says $\vresid$ is orthogonal to $\vx$
->   and links this orthogonality to the normal equation.
-> ```
-
-The checklist shows the grader each item to mark
-and lets a script check that the points sum to the total.
-
-:::
 
 {{< slidebreak >}}
 
