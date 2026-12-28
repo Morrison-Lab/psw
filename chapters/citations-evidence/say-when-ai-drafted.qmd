@@ -1,0 +1,70 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+When an AI tool drafted text, code, or a figure that you keep in a document,
+say so in that document.
+The notice tells readers whose words they are reading.
+It also helps your coauthors find the text to
+[check before the rest of the draft](#check-bulk-drafted-text).
+
+State three facts:
+
+- **The tool**: give its name,
+  and its maker when the name does not show it.
+- **The parts that it drafted**: name the sections,
+  or say that it drafted all of them.
+- **The check that a person made**: say who reviewed the drafted parts,
+  or say that nobody has reviewed them yet.
+
+The notice is a claim about your own work,
+so its wording must [match the facts](avoid-cliches.qmd#match-quantifiers-to-the-facts). <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
+Do not write that a tool "helped"
+when it wrote most of the text.
+Update the notice when the facts change,
+such as when a second tool drafts a new section.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-say-when-ai-drafted}
+
+### Naming the tools that drafted a chapter
+
+<!-- no-figure: the example compares two notices; it has no data to plot -->
+
+A notice at the start of the [Supporting claims](supporting-claims.qmd) chapter could have been vague:
+
+> ❌ This chapter was prepared with the help of AI tools.
+>
+> ✅ Two AI tools drafted this chapter.
+> GitHub Copilot drafted the introduction to "Why claims need support"
+> and the kinds of claim in "What constitutes adequate support".
+> Claude, an AI model made by Anthropic, drafted the rest.
+> The author reviews each change to the chapter before it is published.
+
+The ❌ notice names no tool,
+and "help" hides that the tools wrote the whole draft.
+The ✅ notice says which tool drafted each part and who reviews it.
+
+:::
+
+Never list an AI tool as an author.
+An author must [answer for the work](manuscript-submission.qmd#title-page), <!-- check-forward-crossrefs: allow: a pointer to the criteria for authors in a later chapter -->
+and a tool cannot.
+
+Where the notice goes depends on the document:
+
+- In a manuscript, follow the journal's policy.
+  When the journal has none, put the notice in the acknowledgments.
+- In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded,
+  because many readers open one page and never see the preface.
+  When several pages have the same notice,
+  keep it in one file that each page includes,
+  so that one edit corrects every copy.
+- In a report or a talk, put it with the acknowledgments.
+
+A tool can also revise sentences that a person wrote.
+Journals differ on whether authors must disclose that use,
+and @hosseini2025voluntary argue that each author should decide.
+Follow the policy that applies to your document.
+When none does,
+name a tool that reworded your sentences in the same notice,
+so that readers can judge for themselves,
+and leave out a tool that only corrected spelling, grammar, and punctuation.

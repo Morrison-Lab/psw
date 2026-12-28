@@ -483,7 +483,9 @@ either in the text or in the submission forms:
 - ethics approval and consent;
 - data availability and code availability;
 - trial or protocol registration;
-- use of AI tools in writing or analysis, if the journal's policy asks;
+- use of AI tools in writing or analysis, as the journal's policy asks,
+  or, when the journal has no policy, as the
+  [Say when an AI tool drafted the text](citations-evidence.qmd#say-when-ai-drafted) section asks;
   and
 - prior presentation or preprints.
 
