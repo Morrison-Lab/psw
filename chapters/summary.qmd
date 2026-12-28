@@ -71,6 +71,7 @@ Follow its link for the reasons and the exceptions.
 - [Give every equation in a definition a left-hand side](defining-terms.qmd#definition-equations-have-a-left-hand-side):
   the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$,
   never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
+  A formula in a table's "Definition" column follows the same rule.
 - [Display only the defining equation in a definition](defining-terms.qmd#put-only-the-defining-equation-in-a-definition),
   and state each equality or equivalence that follows from it as a [result](@mcs:def-result) of its own.
   Outside a definition div,
@@ -268,7 +269,10 @@ Follow its link for the reasons and the exceptions.
 - [State each formula on a reference sheet in its general form](notation.qmd#stating-formulas-in-their-general-form),
   and add a specific case only as a labeled example beside it.
 - [Give each quantity](functions-variables.qmd#give-each-quantity-its-own-symbol) its own symbol:
-  never write two different quantities with one glyph.
+  never write two different quantities with one glyph,
+  nor one quantity with two notations.
+  Label an [estimation error](@sds:def-estimation-error) with the hatted symbol of its [estimand](@sds:def-estimand),
+  as in $\erf{\emean}$.
 - [Write each symbol through a shared macro](notation.qmd#using-shared-macros).
 - [Define a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes):
   say which attributes define the groups and how they combine.
