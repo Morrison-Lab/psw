@@ -20,7 +20,8 @@ such as a paper, a report, a set of lecture notes, or a website.
 They cover five subjects:
 
 - what a heading or a div's title says, and how many topics one section holds;
-- how to divide content among pages, and how to group the pages;
+- how to help a reader find a page: how to divide content among pages and group them,
+  how to name the button that opens the list of pages, and what a site's search covers;
 - how the levels of headings fit together;
 - how to order the pages in a website's menu,
   and how to keep the paragraph that lists a document's sections up to date;
@@ -40,9 +41,9 @@ The [Paper organization](paper-organization.qmd) chapter gives the rules for the
 
 {{< include organizing-a-document/and-in-headings.qmd >}}
 
-# Pages and menu groups <!-- check-and-in-titles: allow: a menu group is a group of pages, so the two are one topic --> <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
+# Helping readers find a page <!-- not-a-rule: a group of rules, with a sentence that introduces them --> {#pages-and-menu-groups}
 
-A reader looks for a topic by its page's title and by the page's place in a menu.
+A reader looks for a topic by its page's title, by the page's place in a menu, or through the site's search.
 
 ## Give each page one topic {#one-topic-per-page}
 
@@ -55,6 +56,14 @@ A reader looks for a topic by its page's title and by the page's place in a menu
 ## Name each menu group for the topic its pages share {#page-groups}
 
 {{< include organizing-a-document/page-groups.qmd >}}
+
+## Name the button that opens the list of pages {#name-the-menu-button}
+
+{{< include organizing-a-document/name-the-menu-button.qmd >}}
+
+## Keep only the web page in a site's search {#search-one-format}
+
+{{< include organizing-a-document/search-one-format.qmd >}}
 
 # Heading levels
 
