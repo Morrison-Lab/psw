@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 08:22:40 (PST)
+Last modified: 2026-12-28 08:49:10 (PST)
 
 Talks and posters carry the same research as a paper, but the audience has less time for them than a reader has for a paper. This chapter gives practical rules for each. The [Figures and tables](../chapters/figures-and-tables.llms.md) chapter gives the rules for the figures in them.
 
