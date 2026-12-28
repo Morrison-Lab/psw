@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:03:37 (PST)
+Last modified: 2026-12-28 09:20:09 (PST)
 
 > **NOTE:**
 >
@@ -283,6 +283,15 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Match the source to the claim](../chapters/citations-evidence.llms.md#match-the-source-to-the-claim): the original study for a specific finding, a review for general background, and newer work where it has replaced an older finding.
 - [Say that a preprint is a preprint](../chapters/citations-evidence.llms.md#preprints-and-non-peer-reviewed-sources), check whether a peer-reviewed version exists, and read its methods with extra care.
 - [Do not rest a claim on a weak source](../chapters/citations-evidence.llms.md#sources-to-generally-avoid), such as a news article about a study, a blog post, a journal without genuine peer review, or a retracted paper. A blog post is fine as the source for what that blog says.
+- [Tell the reader when sources that you trust disagree](../chapters/citations-evidence.llms.md#weigh-conflicting-sources) about your claim or your advice:
+  - Look for the other side yourself, because the citations in other papers may leave it out.
+  - Check that the sources answer the same question for the same readers. If they do not, say which case each one covers.
+  - Give each position its best reason, from a source that holds it.
+  - Weigh the reasons, not the number of sources. Independent studies add evidence, but guides that repeat one another do not.
+  - Question the source that you agree with as hard as the other.
+  - Say which position you follow and why, or say that the question is open and tell the reader how to choose.
+  - Give each position the space that its evidence earns. When the evidence clearly favors one, say that first, and give the other a sentence.
+  - Leave out a disagreement only when it affects neither your claim nor your advice, or when the evidence clearly favors one position and your readers are unlikely to have met the other.
 - [Name the source of each attribution](../chapters/citations-evidence.llms.md#name-the-source): the person, book, paper, or site that makes the claim, never an unnamed group.
 - [Look for the common citation errors](../chapters/citations-evidence.llms.md#common-citation-errors-to-avoid):
   - a claim with no citation or evidence

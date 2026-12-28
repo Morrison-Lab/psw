@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:03:37 (PST)
+Last modified: 2026-12-28 09:20:09 (PST)
 
 > **NOTE:**
 >
@@ -27,7 +27,7 @@ Each rule is in one of three groups:
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 11 |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 12 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
@@ -57,7 +57,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **192** | **108** |
+| **All chapters** | **139** | **192** | **109** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -283,6 +283,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Check bulk-drafted text before the rest of a draft](chapters/citations-evidence.llms.md#check-bulk-drafted-text) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [List related courses at your institution](chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Order each list of resources from introductory to advanced](chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty) |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | [Show each side when sources disagree](chapters/citations-evidence.llms.md#weigh-conflicting-sources) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Best practices](chapters/citations-evidence.llms.md#best-practices) |
 | [Conciseness](chapters/conciseness.llms.md) | [Make every word tell](chapters/conciseness.llms.md#make-every-word-tell) |
 | [Conciseness](chapters/conciseness.llms.md) | [Do not overexplain](chapters/conciseness.llms.md#do-not-overexplain) |
