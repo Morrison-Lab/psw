@@ -520,7 +520,9 @@ Follow its link for the reasons and the exceptions.
 - [Date a claim that can change](citations-evidence.qmd#date-volatile-claims),
   such as what a software package supports.
 
-# Words
+# Words and sentences
+
+## Words
 
 - [Prefer plain words to Latin-derived ones](word-choice.qmd#prefer-old-english-words)
   where a plain word says the same thing.
@@ -582,7 +584,7 @@ Follow its link for the reasons and the exceptions.
 - [Say what something is before what it is not](avoid-cliches.qmd#say-what-it-is-before-what-it-is-not).
 - [Replace a denial with the claim that it points toward](avoid-cliches.qmd#state-the-claim-instead-of-denying-its-opposite).
 
-# Writing for every reader
+## Writing for every reader
 
 - [Use literal language](inclusive-writing.qmd#use-literal-language).
   In place of "rule of thumb", write "guideline", "convention", or "approximation", or say what the method does. <!-- prose-allow: rule of thumb -->
@@ -606,7 +608,7 @@ Follow its link for the reasons and the exceptions.
 - [Present ideas in more than one form](inclusive-writing.qmd#present-ideas-in-more-than-one-form).
 - [Test your writing with a reader](inclusive-writing.qmd#test-your-writing-with-a-reader).
 
-# Sentences
+## Sentences
 
 - [Keep relative pronouns](grammar.qmd#relative-pronouns)
   such as "that" and "which",
