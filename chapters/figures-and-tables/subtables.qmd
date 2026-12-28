@@ -1,0 +1,9 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+The same choice holds for tables:
+
+- Put tables that a reader compares side by side, but that have different rows or columns,
+  in subtables of a `#tbl-` div with `layout-ncol`, each with its own subcaption.
+- Put tables that share their rows in one table,
+  with a header over each group of columns,
+  such as a `tab_spanner()` in the R package [gt](https://gt.rstudio.com/),
+  so the rows line up and each row label appears once.

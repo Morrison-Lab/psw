@@ -120,6 +120,24 @@ follow-every-example-with-an-exercise-and-solution,Follow every example with an 
 fade-worked-examples-into-exercises,Fade worked examples into exercises,exercises.qmd,fade-worked-examples-into-exercises,2026-11-11,psw#582,,,,no
 limit-the-repeats-of-one-example-or-exercise,Limit the repeats of one example or exercise,exercises.qmd,limit-the-repeats-of-one-example-or-exercise,2026-12-26,psw#1042,,shared/writing/lecture-conventions.md,,"Three or more examples or exercises whose wording matches once numbers, math, and code are masked, for a reader to judge"
 revisit-earlier-units-in-later-exercises,Revisit earlier units in later exercises,exercises.qmd,revisit-earlier-units-in-later-exercises,2026-11-11,psw#582,,,,no
+sec-show-in-a-figure,Show the result in a figure,figures-and-tables.qmd,sec-show-in-a-figure,2026-10-14,psw#195,,,,A results section with no figure
+figures-and-tables,Place each figure and table near its text,figures-and-tables.qmd,figures-and-tables,2026-12-27,psw#1077,,,,A figure or table that no earlier sentence cites
+sec-scientific-figures,Scientific figures,figures-and-tables.qmd,sec-scientific-figures,2026-10-12,psw#167,,shared/writing/visuals-everywhere.md,check-self-contained-captions check-static-figures check-legend-position,
+plot-against-the-input,Plot a quantity that depends on another variable against that variable,figures-and-tables.qmd,plot-against-the-input,2026-12-24,psw#934,,,,no
+key-every-encoding,Key every style a figure uses,figures-and-tables.qmd,key-every-encoding,2026-12-21,psw#864,,,check-figure-keys,
+sec-misleading-scales,Match sizes on the page to the numbers,figures-and-tables.qmd,sec-misleading-scales,2026-12-25,psw#959,,,,A bar chart whose axis does not include zero
+sec-color-maps,Match the color map to the data,figures-and-tables.qmd,sec-color-maps,2026-12-25,psw#959,,,,A rainbow color map in the code of a figure
+label-variables-in-plain-words,Label variables in plain words,figures-and-tables.qmd,label-variables-in-plain-words,2026-10-05,psw#110,,shared/writing/axis-tick-labels.md,check-axis-titles,
+captions-are-captions-not-headings,"Captions are captions, not headings",figures-and-tables.qmd,captions-are-captions-not-headings,2026-10-02,psw#74,,shared/writing/quarto-figure-captions.md,check-table-captions,
+sec-describe-what-is-visible,Describe what the reader sees in a caption,figures-and-tables.qmd,sec-describe-what-is-visible,2026-12-27,psw#1056,,shared/writing/quarto-figure-captions.md,,no
+sec-combine-panels,Combine panels with Quarto layout or in code,figures-and-tables.qmd,sec-combine-panels,2026-11-11,psw#579,,,,A chunk with `fig-subcap` inside a parent figure div
+sec-no-lone-subfigure,A figure with one panel has no subfigures,figures-and-tables.qmd,sec-no-lone-subfigure,2026-11-20,psw#697,,,check-lone-subfloats,
+subfigures-with-language-tabsets,Subfigures with language tabsets,figures-and-tables.qmd,subfigures-with-language-tabsets,2026-11-11,psw#579,,,,Subfigure divs inside a language tabset
+subtables,Subtables,figures-and-tables.qmd,subtables,2026-11-11,psw#579,,,,A subtable with no caption of its own
+combine-several-figures-with-patchwork,Combine several figures with patchwork,figures-and-tables.qmd,combine-several-figures-with-patchwork,2026-11-09,psw#535,,,,no
+sec-3d-graphs,Three-dimensional graphs,figures-and-tables.qmd,sec-3d-graphs,2026-10-14,psw#196,,shared/writing/graph-and-equation-defaults.md,check-contour-3d,
+summary-table-by-group,Give a summary table one column per group,figures-and-tables.qmd,summary-table-by-group,2026-12-23,psw#924,,,,A summary table with no count in a column's heading
+comparable-numbers,Line up the numbers in a table for comparison,figures-and-tables.qmd,comparable-numbers,2026-12-25,psw#962,,,,"A column of numbers that is not aligned to the right, or that mixes numbers of decimal places"
 functions-and-their-values,Functions and their values,functions-variables.qmd,functions-and-their-values,2026-10-05,psw#94,,,,"""the function $f(x)$"" and similar phrases"
 types-of-functions-and-procedures,Types of functions and procedures,functions-variables.qmd,types-of-functions-and-procedures,2026-10-16,psw#252,,shared/workflow/notes-pre-review-pass.md,,"""a map from"" and ""the map"", for a reader to judge"
 naming-domain-and-codomain,"Name a function's domain and codomain in words, with ""from"" and ""to""",functions-variables.qmd,naming-domain-and-codomain,2026-12-17,psw#837,,,,"A function definition with no ""from"" and ""to"", or no arrow notation"
@@ -194,6 +212,8 @@ prose,Prose,manuscript-submission.qmd,prose,2026-10-02,psw#74,,,check-ai-tells,
 required-statements,Required statements,manuscript-submission.qmd,required-statements,2026-10-02,psw#74,,,,"A manuscript with a missing statement, such as the funding statement"
 rendering-and-layout-in-quarto,Rendering and layout in Quarto,manuscript-submission.qmd,rendering-and-layout-in-quarto,2026-10-02,psw#74,,,,A rendered file with a broken cross-reference or a missing caption
 submission-checklist,Submission checklist,manuscript-submission.qmd,submission-checklist,2026-10-02,psw#74,,,,no
+sec-submission-layout,Manuscript layout for journal submission,manuscript-submission.qmd,sec-submission-layout,2026-10-02,psw#74,,shared/writing/manuscript-float-layout.md,,"A float before the references, or a caption apart from its float"
+check-the-rendered-layout,Check the rendered layout,manuscript-submission.qmd,check-the-rendered-layout,2026-10-02,psw#74,,shared/workflow/review-rendered-documents.md,,A rendered page with a split table or an overflowing line
 keep-formulas-inside-sentences,Keep formulas inside sentences,mathematical-writing.qmd,keep-formulas-inside-sentences,2026-10-16,psw#204,,,,A displayed formula with no sentence around it
 separate-formulas-with-words,Separate formulas with words,mathematical-writing.qmd,separate-formulas-with-words,2026-10-16,psw#204,,,,Two inline formulas with only a comma or a space between them
 do-not-start-a-sentence-with-a-symbol,Do not start a sentence with a symbol,mathematical-writing.qmd,do-not-start-a-sentence-with-a-symbol,2026-10-16,psw#204,,,,A sentence that starts with a formula
@@ -279,12 +299,6 @@ analysis-reports,Answer first in a data analysis report,paper-organization.qmd,a
 organizing-the-results-section,Organizing the Results section,paper-organization.qmd,organizing-the-results-section,2026-01-20,psw#24,Relation,,,no
 how-to-organize-by-outcome,How to organize by outcome,paper-organization.qmd,how-to-organize-by-outcome,2026-01-20,psw#24,,,,no
 what-to-avoid,What to avoid,paper-organization.qmd,what-to-avoid,2026-01-20,psw#24,,,,no
-label-variables-in-plain-words,Label variables in plain words,paper-organization.qmd,label-variables-in-plain-words,2026-10-05,psw#110,,shared/writing/axis-tick-labels.md,check-axis-titles,
-captions-are-captions-not-headings,"Captions are captions, not headings",paper-organization.qmd,captions-are-captions-not-headings,2026-10-02,psw#74,,shared/writing/quarto-figure-captions.md,check-table-captions,
-summary-table-by-group,Give a summary table one column per group,paper-organization.qmd,summary-table-by-group,2026-12-23,psw#924,,,,A summary table with no count in a column's heading
-comparable-numbers,Line up the numbers in a table for comparison,paper-organization.qmd,comparable-numbers,2026-12-25,psw#962,,,,"A column of numbers that is not aligned to the right, or that mixes numbers of decimal places"
-sec-submission-layout,Manuscript layout for journal submission,paper-organization.qmd,sec-submission-layout,2026-10-02,psw#74,,shared/writing/manuscript-float-layout.md,,"A float before the references, or a caption apart from its float"
-check-the-rendered-layout,Check the rendered layout,paper-organization.qmd,check-the-rendered-layout,2026-10-02,psw#74,,shared/workflow/review-rendered-documents.md,,A rendered page with a split table or an overflowing line
 define-and-link-every-technical-term-at-its-first-use-in-each-div,Define and link every technical term at its first use in each div,referring-to-terms.qmd,define-and-link-every-technical-term-at-its-first-use-in-each-div,2026-12-25,psw#974,,shared/writing/definition-crossrefs.md,check-term-links,
 define-in-the-earliest-document,Define a term in the earliest document that needs it,referring-to-terms.qmd,define-in-the-earliest-document,2026-12-17,psw#820,,,check-duplicate-definitions,
 link-the-longest-defined-phrase,Link the longest defined phrase,referring-to-terms.qmd,link-the-longest-defined-phrase,2026-12-25,psw#974,,,check-term-links,
@@ -297,19 +311,6 @@ the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to 
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
 sec-slide-deck-guidelines,Guidelines for slide decks,slides-posters-figures.qmd,sec-slide-deck-guidelines,2026-10-12,psw#167,,,,"A slide that holds too many words, or a deck with no slide numbers"
 sec-poster-guidelines,Guidelines for posters,slides-posters-figures.qmd,sec-poster-guidelines,2026-12-25,psw#954,,,,A poster with too many words or with small text
-sec-show-in-a-figure,Show the result in a figure,slides-posters-figures.qmd,sec-show-in-a-figure,2026-10-14,psw#195,,,,A results section with no figure
-sec-scientific-figures,Scientific figures,slides-posters-figures.qmd,sec-scientific-figures,2026-10-12,psw#167,,shared/writing/visuals-everywhere.md,check-self-contained-captions check-static-figures check-legend-position,
-plot-against-the-input,Plot a quantity that depends on another variable against that variable,slides-posters-figures.qmd,plot-against-the-input,2026-12-24,psw#934,,,,no
-key-every-encoding,Key every style a figure uses,slides-posters-figures.qmd,key-every-encoding,2026-12-21,psw#864,,,check-figure-keys,
-sec-describe-what-is-visible,Describe what the reader sees in a caption,slides-posters-figures.qmd,sec-describe-what-is-visible,2026-12-27,psw#1056,,shared/writing/quarto-figure-captions.md,,no
-sec-misleading-scales,Match sizes on the page to the numbers,slides-posters-figures.qmd,sec-misleading-scales,2026-12-25,psw#959,,,,A bar chart whose axis does not include zero
-sec-color-maps,Match the color map to the data,slides-posters-figures.qmd,sec-color-maps,2026-12-25,psw#959,,,,A rainbow color map in the code of a figure
-sec-combine-panels,Combine panels with Quarto layout or in code,slides-posters-figures.qmd,sec-combine-panels,2026-11-11,psw#579,,,,A chunk with `fig-subcap` inside a parent figure div
-sec-no-lone-subfigure,A figure with one panel has no subfigures,slides-posters-figures.qmd,sec-no-lone-subfigure,2026-11-20,psw#697,,,check-lone-subfloats,
-subfigures-with-language-tabsets,Subfigures with language tabsets,slides-posters-figures.qmd,subfigures-with-language-tabsets,2026-11-11,psw#579,,,,Subfigure divs inside a language tabset
-subtables,Subtables,slides-posters-figures.qmd,subtables,2026-11-11,psw#579,,,,A subtable with no caption of its own
-combine-several-figures-with-patchwork,Combine several figures with patchwork,slides-posters-figures.qmd,combine-several-figures-with-patchwork,2026-11-09,psw#535,,,,no
-sec-3d-graphs,Three-dimensional graphs,slides-posters-figures.qmd,sec-3d-graphs,2026-10-14,psw#196,,shared/writing/graph-and-equation-defaults.md,check-contour-3d,
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
 settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
 decide-writing-style-here-not-by-imitation,"Decide writing style here, not by imitation",software-text.qmd,decide-writing-style-here-not-by-imitation,2026-11-10,psw#562,,shared/workflow/ad-hoc-choices-are-not-conventions.md,,no

@@ -1,0 +1,13 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+In a reading copy
+(a website, a preprint, or a draft circulated to coauthors),
+place figures and tables near the relevant text that describes them.
+A journal submission often needs a different layout
+(see the [Manuscript layout for journal submission](manuscript-submission.qmd#sec-submission-layout) section). <!-- check-forward-crossrefs: allow: a pointer to the chapter on manuscripts, where the full rules belong -->
+Either way,
+number figures and tables sequentially
+and reference them in the text before they appear.
+
+Each figure and table should have a clear,
+informative caption that allows readers to understand it
+without reading the main text.

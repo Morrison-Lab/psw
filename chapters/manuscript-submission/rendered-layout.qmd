@@ -1,0 +1,16 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+Captions, page breaks, and figure placement
+are properties of the rendered document's layout.
+Problems with them are easy to miss when reading the source,
+and a check of the text and numbers alone will not catch them.
+Before calling a rendered manuscript reviewed,
+page through the PDF or Word output
+and check its layout,
+not only its text and numbers:
+
+- Does every figure and table have a numbered caption?
+- Does each caption sit on the same page as its figure or table?
+- For a journal submission,
+  do the main-text figures and tables come after the references
+  and before the supplement,
+  and does the supplementary material start on a new page?

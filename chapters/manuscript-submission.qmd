@@ -63,8 +63,7 @@ Assemble the main document in this order:
 
 Tables and figures go at the end of the main text, not inline.
 For page breaks and caption placement,
-follow [Manuscript layout for journal submission](paper-organization.qmd#sec-submission-layout)
-in Paper organization.
+follow the [Manuscript layout for journal submission](#sec-submission-layout) section.
 Some journals want figures uploaded as separate files,
 with the figure legends listed after the references.
 When that is the instruction, follow it,
@@ -356,7 +355,7 @@ Tables, figures, and the supplement hold the detail that the main text cites.
 - Show the data where possible.
   Points with intervals usually say more than bars of means.
   With either one, include zero on the axis of a variable such as a weight or a count
-  (the [Match sizes on the page to the numbers](slides-posters-figures.qmd#sec-misleading-scales) section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs -->
+  (the [Match sizes on the page to the numbers](figures-and-tables.qmd#sec-misleading-scales) section gives the reason). <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rule belongs -->
 - Save plots in a vector format (PDF, EPS, or SVG).
   Save raster images at 300 dpi or more,
   or 600 to 1200 dpi for line art.
@@ -589,18 +588,29 @@ either in the text or in the submission forms:
 
 {{< slidebreak >}}
 
+## Manuscript layout for journal submission {#sec-submission-layout}
+
+{{< include manuscript-submission/submission-layout.qmd >}}
+
+{{< slidebreak >}}
+
 ## Rendering and layout in Quarto
 
 - Render from source every time,
   and never edit the output file by hand.
 - Place page breaks and captions as described in
-  [Manuscript layout for journal submission](paper-organization.qmd#sec-submission-layout)
-  in Paper organization.
+  the [Manuscript layout for journal submission](#sec-submission-layout) section.
 - Put table captions above (`tbl-cap-location: top`)
   and figure captions below (`fig-cap-location: bottom`).
 - Use double spacing, line numbers, and page numbers
   if the journal asks for them.
 - Check that every cross-reference resolves.
+
+{{< slidebreak >}}
+
+## Check the rendered layout
+
+{{< include manuscript-submission/rendered-layout.qmd >}}
 
 {{< slidebreak >}}
 

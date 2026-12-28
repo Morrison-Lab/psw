@@ -89,7 +89,7 @@ both help students learn [@pashler2007, recommendations 3 and 4].
   because the reader encounters the reference before the thing it points to.
   This rule is for teaching materials, which are reading copies.
   A journal submission may collect its figures at the end,
-  as [Figures and tables](paper-organization.qmd#figures-and-tables) describes.
+  as the [Manuscript layout for journal submission](manuscript-submission.qmd#sec-submission-layout) section describes.
 - Make each figure follow the accessibility rules below.
 - Discuss and cross-reference every figure in the prose (Ezra, 2026-11-02).
   Cite it with `@fig-id`, and say what the reader should see in it.

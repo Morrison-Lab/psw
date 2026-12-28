@@ -58,6 +58,7 @@ The [Writing exercises](exercises.qmd) chapter gives the rules for exercises and
 The [Writing code for teaching](teaching-code.qmd) chapter gives the rules for labs and for the code that readers see.
 The [Designing assessments](assessment.qmd) chapter gives the rules for exam questions and grading rubrics.
 The chapters on [paper organization](paper-organization.qmd) and [manuscript submission](manuscript-submission.qmd) give the rules for papers.
+The [Figures and tables](figures-and-tables.qmd) chapter gives the rules for the figures and tables of any document.
 
 # Build the lecture from exercises and solutions
 

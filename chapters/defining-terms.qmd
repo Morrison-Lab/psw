@@ -165,7 +165,7 @@ Follow these principles when introducing new terms:
   For a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of one or two inputs,
   the example graphs one specific function that fits the definition,
   in 2D for one input,
-  or in 3D for two inputs by the rules in the [Three-dimensional graphs](slides-posters-figures.qmd#sec-3d-graphs) section. <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rules belong -->
+  or in 3D for two inputs by the rules in the [Three-dimensional graphs](figures-and-tables.qmd#sec-3d-graphs) section. <!-- check-forward-crossrefs: allow: a pointer to the chapter on figures, where the full rules belong -->
   A definition may still carry a schematic that shows the general idea,
   such as a tangent line touching a generic curve,
   but a schematic is optional and does not replace the example's figure.
