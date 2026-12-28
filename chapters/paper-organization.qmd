@@ -19,7 +19,8 @@ from your research question through your methods to your results and conclusions
 
 This chapter gives the rules for the sections, figures, and tables of a paper.
 The [Organizing a document](organizing-a-document.qmd) chapter gives rules for any document, including a paper:
-how to write headings, put the text in order, check it for contradictions, and place links to media.
+how to write headings, keep a road map up to date, put the text in order,
+check it for contradictions, and place links to media.
 
 # Standard paper structure
 
