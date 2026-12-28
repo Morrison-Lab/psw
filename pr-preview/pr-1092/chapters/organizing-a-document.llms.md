@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:47:56 (PST)
+Last modified: 2026-12-28 14:17:05 (PST)
 
 > **NOTE:**
 >
@@ -131,7 +131,7 @@ To split a page:
 
 - Give each new page one coherent topic, a title of its own, and a short introduction. The [math prerequisites](https://morrison-lab.github.io/mds/) page on measures, for example, was too long, and became six pages.
 - Split along the headings that already divide the page.
-- Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html) flags a stub section a pull request adds or edits.
+- Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html) flags a stub section that a pull request adds or edits.
 - Link between the new pages where one page uses a concept that another page defines.
 - Do not delete anything to shorten a page: move it to the page where it belongs.
 
