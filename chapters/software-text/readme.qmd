@@ -28,9 +28,9 @@ and answer that reader's questions in this order:
 
 GitHub's page says that READMEs typically answer five of these questions, all but the third.
 Many READMEs leave some of the six answers out.
-One study read a random sample of 393 READMEs of software projects on GitHub,
-all in English and at least 2 KB long.
-Of these, 97.0% said what the project was and 88.5% said how to use it,
+One study read a random sample of 393 English READMEs of software projects on GitHub,
+leaving out files smaller than 2 KB.
+In that sample, 97.0% said what the project was and 88.5% said how to use it,
 but only 25.7% said why someone would use it
 and 21.4% gave its status [@prana2019readme, Table 3].
 
