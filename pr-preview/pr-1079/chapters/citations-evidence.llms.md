@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 08:08:17 (PST)
+Last modified: 2026-12-28 08:42:04 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -100,7 +100,42 @@ Some sources typically lack the rigor needed for scientific writing:
 - Predatory or pay-to-publish journals without genuine peer review
 - Retracted papers
 
-## 1.3 Cite Wikipedia, beside the primary source
+## 1.3 Show each side when sources disagree
+
+Sometimes sources that you trust disagree about a claim that you make or a practice that you recommend. Tell the reader about the disagreement, and say which side you take and why. If you cite only your own side, a reader who knows the other one cannot tell whether you rejected it or never saw it.
+
+Do not rely on the citations in other papers to show you every side. A review that combined earlier studies of citations found that articles whose authors concluded that the evidence supported their hypothesis were cited 2.7 times as often as other articles (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 2.0 to 3.7) ([Duyx et al. 2017](#ref-duyx2017citations)). The evidence for this preference was strongest in the biomedical sciences and weakest in the natural sciences.
+
+When you write about a question that others have argued over:
+
+- **Look for the other side.** Read some of the papers that cite your source. Search for its topic together with a word such as “criticism” or “debate”.
+- **Check that the sources disagree.** Two sources may answer different questions, or advise different readers. If so, say which case each one covers.
+- **Give each position its best reason.** Take the reason from a source that holds the position, not from a critic’s summary of it.
+- **Weigh the reasons, not the number of sources.** Ask what each position rests on: data, an argument, experience, or habit. Independent studies that reach the same finding add evidence, as the [Replication and consensus](#replication-and-consensus) section says. Ten guides that repeat one older guide do not. Question the source that you agree with as hard as the one that you do not.
+- **Say what you conclude.** Name the position that you follow, and the reason that decided it. If the reasons do not settle the question, say so, and tell the reader how to choose.
+
+Give each position the space that its evidence earns. Equal space suggests that the evidence is evenly split. Boykoff and Boykoff ([2004](#ref-boykoff2004balance)) studied how four large newspapers in the United States covered global warming from 1988 to 2002. The authors concluded that balanced reporting had biased the coverage, because the scientific evidence was not balanced. When the evidence clearly favors one position, say that first, and give the other position a sentence.
+
+Leave out a disagreement in only two cases:
+
+- It does not affect your claim or your advice.
+- The evidence clearly favors one position, and your readers are unlikely to have met the other.
+
+For examples in this guide, see the sections on [the order of a data analysis report](../chapters/paper-organization.llms.md#analysis-reports), [causal words](../chapters/manuscript-submission.llms.md#causal-claims), and [the main finding on a poster](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines).
+
+> **NOTE:**
+>
+> **Example 2 (Reporting a disagreement about multiple comparisons)**  
+>
+> Suppose a trial compares a new reading program with the usual lessons on four test scores. Before the trial, the school district decides to adopt the program if any one of the four scores improves. The authors must choose whether to [adjust the four p-values](https://morrison-lab.github.io/sds/multiple-testing.html#def-adjusted-p-value).
+>
+> > ❌ We adjusted the [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value), because multiple comparisons require an adjustment ([Bender and Lange 2001](#ref-bender2001adjusting)).
+> >
+> > ✅ Published advice about adjusting p-values disagrees. Rothman ([1990](#ref-rothman1990no)) advises against it as a general policy, because an adjustment misses more of the associations that are real. Bender and Lange ([2001](#ref-bender2001adjusting)) require it in a study like ours, which tests claims stated in advance and combines several tests in one decision, because it protects against a wrong conclusion. We adjusted the p-values. A chance difference in any one of the four scores would change how the district teaches reading. We also report the unadjusted p-values, so that readers can see how much the adjustment changed each one.
+>
+> The ❌ version cites only the side that the authors took, and turns advice about one kind of study into a rule for every study. The ✅ version gives the reason for each position, says which kind of study the second one covers, and names the fact about this trial that decided the choice.
+
+## 1.4 Cite Wikipedia, beside the primary source
 
 Wikipedia is free to every reader, and its articles on definitions, theorems and methods are usually reliable enough to orient a newcomer. So cite the Wikipedia article for each definition, theorem or named method whenever one exists: the citation gives readers a second, free presentation without leaving them to search for it.
 
@@ -113,7 +148,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 2 (Citing a definition’s Wikipedia article)**  
+> **Example 3 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -155,7 +190,7 @@ Keep the source’s technical [term](../chapters/defining-terms.llms.md#def-term
 
 > **NOTE:**
 >
-> **Example 3 (Paraphrasing a sentence about plagiarism)**  
+> **Example 4 (Paraphrasing a sentence about plagiarism)**  
 >
 > Suppose that two writers need the claim in this quotation:
 >
@@ -183,7 +218,7 @@ When you cannot trace a passage, do one of these:
 
 > **NOTE:**
 >
-> **Example 4 (Replacing a claim that nobody can trace)**  
+> **Example 5 (Replacing a claim that nobody can trace)**  
 >
 > A draft about hospital waiting times, which are strongly skewed, contains a sentence that no coauthor remembers writing:
 >
@@ -216,7 +251,7 @@ A service can store the documents that it receives and share them with others ([
 
 > **NOTE:**
 >
-> **Example 5 (Reading a similarity report)**  
+> **Example 6 (Reading a similarity report)**  
 >
 > An author submits a draft about plagiarism software to a text-matching program. The program’s report gives a similarity of 2%, and it lists three matches with Foltýnek et al. ([2020](#ref-foltynek2020)):
 >
@@ -247,7 +282,7 @@ The last step lets your coauthors look for other text with the same origin. If y
 
 > **NOTE:**
 >
-> **Example 6 (Reporting a copied passage to coauthors)**  
+> **Example 7 (Reporting a copied passage to coauthors)**  
 >
 > One author finds copied sentences in a report’s background section. The section was assembled from old meeting notes. The author fixes the paragraph and then writes to the team:
 >
@@ -306,7 +341,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 7 (Linking a reference back to earlier content)**  
+> **Example 8 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -320,7 +355,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 8 (Correcting a claim about a model that no page fits)**  
+> **Example 9 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -338,7 +373,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 9 (Adding links a reader would use)**  
+> **Example 10 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -348,7 +383,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 10 (Linking a prerequisite course)**  
+> **Example 11 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -360,7 +395,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 11 (Linking the name of a set of notes)**  
+> **Example 12 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -376,7 +411,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 12 (Ordering a Further reading list on additive models)**  
+> **Example 13 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -393,7 +428,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 13 (Linking a term that no notes site covers)**  
+> **Example 14 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -409,7 +444,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 14 (Linking a named theorem to its Wikipedia article)**  
+> **Example 15 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -419,7 +454,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 15 (Linking the claim instead of pointing to it)**  
+> **Example 16 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -431,7 +466,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 16 (Crediting one section of another course’s syllabus)**  
+> **Example 17 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -454,7 +489,7 @@ On the lab’s notes sites, a reference such as `@mds:thm-log-prod` links to an 
 
 > **NOTE:**
 >
-> **Example 17 (Naming a theorem in another set of notes)**  
+> **Example 18 (Naming a theorem in another set of notes)**  
 >
 > The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number) in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes as “Theorem 15”. A sentence that uses the theorem can cite it by number or by name:
 >
@@ -474,7 +509,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 18 (Citing the figure that a layout follows)**  
+> **Example 19 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -488,7 +523,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 19 (Placing a citation after a definition)**  
+> **Example 20 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -504,7 +539,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 20 (Citing one source once in a definition)**  
+> **Example 21 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026b](#ref-wikipedia_poisson_distribution)).
 >
@@ -518,7 +553,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 21 (Crediting the source of a definition)**  
+> **Example 22 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026c](#ref-wikipedia_theorem)).
 > >
@@ -538,7 +573,7 @@ If the parts are the items of a list in the source, count the source’s items t
 
 > **NOTE:**
 >
-> **Example 22 (Splitting a sentence about grid search)**  
+> **Example 23 (Splitting a sentence about grid search)**  
 >
 > A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
 >
@@ -564,7 +599,7 @@ Tell the reader whose [result](https://morrison-lab.github.io/mcs/chapters/direc
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 21](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 22](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -590,7 +625,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 23 (Crediting Chebyshev’s inequality)**  
+> **Example 24 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -693,13 +728,13 @@ The search takes work, so it is tempting to use a word that weakens the claim in
 
 > **NOTE:**
 >
-> **Example 24 (“May” as a hedge)**  
+> **Example 25 (“May” as a hedge)**  
 >
 > In “the drug may reduce pain”, “may” is a [hedge](#def-hedge): it marks uncertainty about whether the drug works. “Suggests” and “possibly” often do the same job.
 
 > **NOTE:**
 >
-> **Example 25 (“May” as permission)**  
+> **Example 26 (“May” as permission)**  
 >
 > In “participants may leave the study at any time”, “may” is not a [hedge](#def-hedge): it gives permission.
 
@@ -709,7 +744,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 26 (Naming the author who uses a word)**  
+> **Example 27 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -758,7 +793,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 27 (Dating a claim about a package)**  
+> **Example 28 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -774,7 +809,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 - **Circular citation**: Citing a paper that doesn’t contain the claimed information but cites another paper that does (cite the original source)
 - **Redundant citation**: Citing the same source more than once in one div or passage (see [Cite a source once per passage](#cite-once-per-passage))
 - **Citation padding**: Adding citations that don’t actually support your claims just to appear well-referenced
-- **Selective citation**: Only citing work that supports your position while ignoring contradictory evidence
+- **Selective citation**: Only citing work that supports your position while ignoring contradictory evidence (see the [Show each side when sources disagree](#weigh-conflicting-sources) section)
 - **Ghost authorship**: Failing to cite work that directly influenced your ideas
 
 # 6 Examples
@@ -817,13 +852,19 @@ Back to top
 
 ## References
 
+Bender, Ralf, and Stefan Lange. 2001. “Adjusting for Multiple Testing—When and How?” *Journal of Clinical Epidemiology* 54 (4): 343–49. <https://doi.org/10.1016/S0895-4356(00)00314-0>.
+
 Bergstra, James, and Yoshua Bengio. 2012. “Random Search for Hyper-Parameter Optimization.” *Journal of Machine Learning Research* 13: 281–305. <https://www.jmlr.org/papers/v13/bergstra12a.html>.
 
 Bienaymé, Irénée-Jules. 1853. “Considérations à l’appui de La Découverte de Laplace Sur La Loi de Probabilité Dans La Méthode Des Moindres Carrés.” *Comptes Rendus de l’Académie Des Sciences* 37: 309–24. <https://www.numdam.org/item/JMPA_1867_2_12__158_0/>.
 
 Blitzstein, Joseph K., and Jessica Hwang. 2019. *Introduction to Probability*. 2nd ed. Chapman; Hall/CRC. <https://doi.org/10.1201/9780429428357>.
 
+Boykoff, Maxwell T., and Jules M. Boykoff. 2004. “Balance as Bias: Global Warming and the US Prestige Press.” *Global Environmental Change* 14 (2): 125–36. <https://doi.org/10.1016/j.gloenvcha.2003.10.001>.
+
 Carlini, Nicholas, Florian Tramèr, Eric Wallace, et al. 2021. “Extracting Training Data from Large Language Models.” *30th USENIX Security Symposium (USENIX Security 21)*, 2633–50. <https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting>.
+
+Duyx, Bram, Miriam J. E. Urlings, Gerard M. H. Swaen, Lex M. Bouter, and Maurice P. Zeegers. 2017. “Scientific Citations Favor Positive Results: A Systematic Review and Meta-Analysis.” *Journal of Clinical Epidemiology* 88: 92–101. <https://doi.org/10.1016/j.jclinepi.2017.06.002>.
 
 Foltýnek, Tomáš, Dita Dlabolová, Alla Anohina-Naumeca, et al. 2020. “Testing of Support Tools for Plagiarism Detection.” *International Journal of Educational Technology in Higher Education* 17 (1): 46. <https://doi.org/10.1186/s41239-020-00192-4>.
 
@@ -838,6 +879,8 @@ Knuth, Donald E. 1984. “Literate Programming.” *Comput. J.* (USA) 27 (2): 97
 Mitchell, Tom M. 1997. *Machine Learning*. McGraw-Hill.
 
 Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. “The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).” *Behavior Research Methods* 48 (4): 1205–26. <https://doi.org/10.3758/s13428-015-0664-2>.
+
+Rothman, Kenneth J. 1990. “No Adjustments Are Needed for Multiple Comparisons.” *Epidemiology* 1 (1): 43–46. <https://doi.org/10.1097/00001648-199001000-00010>.
 
 Stack Overflow. 2024. *Stack Overflow Developer Survey 2024*. <https://survey.stackoverflow.co/2024/>.
 
