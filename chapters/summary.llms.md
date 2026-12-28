@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:20:09 (PST)
+Last modified: 2026-12-28 09:41:41 (PST)
 
 > **NOTE:**
 >
@@ -311,6 +311,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
 - [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
 - [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
+- [State the use of an AI tool](../chapters/citations-evidence.llms.md#say-when-ai-drafted) that drafted text, code, or a figure. Name the tool (and its maker, when the name does not show it), the parts that it drafted, and the check that a person made, and never list a tool as an author. In a manuscript, follow the journal’s policy, and put the notice in the acknowledgments when the journal has none. In a report or a talk, put it in the acknowledgments too. In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded. When no policy applies, also name a tool that reworded your sentences, and leave out one that only corrected spelling, grammar, and punctuation.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage), [at the claim that it supports](../chapters/citations-evidence.llms.md#cite-once-at-claim). Cite it again only for a different part of the source, with a locator.
 - [Find the pages again](../chapters/citations-evidence.llms.md#recheck-split-citations) after you split a cited sentence, and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
