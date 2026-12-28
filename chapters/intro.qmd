@@ -147,6 +147,7 @@ followed by one chapter that is in no group:
 - Papers and presentations:
   - [Paper organization](paper-organization.qmd)
   - [Figures and tables](figures-and-tables.qmd) <!-- check-title-references: allow -->
+  - [Reporting statistics](reporting-statistics.qmd) <!-- check-title-references: allow -->
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->

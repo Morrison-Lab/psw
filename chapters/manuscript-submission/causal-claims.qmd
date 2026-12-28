@@ -17,7 +17,7 @@ even when the study did not randomize anyone:
   Report the association as an estimate.
   When the study did not randomize,
   use a causal verb only in a sentence that names the assumptions,
-  as the [Statistics and numbers](#statistics-and-numbers) section shows.
+  as the [Format each number](reporting-statistics.qmd#format-each-number) section shows.
 - **Discussion.**
   Argue for and against reading the association as the causal effect.
 

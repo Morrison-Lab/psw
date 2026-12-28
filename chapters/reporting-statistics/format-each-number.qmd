@@ -1,0 +1,77 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+- Give each estimate with its 95% [confidence interval](defining-terms.qmd#def-confidence-interval),
+  in one consistent format,
+  such as "0.82 (95% CI, 0.71 to 0.95)".
+  Use "to" rather than a dash when a bound is negative.
+- Describe an estimate as an estimate, in the abstract too.
+  Write "Under the stated difference-in-differences assumptions,
+  we estimated that the intervention reduced time in notes
+  by 1.26 minutes (95% CI, 0.68 to 1.84)",
+  not "Under the stated difference-in-differences assumptions,
+  the intervention reduced time in notes by 1.26 minutes".
+  A point estimate stated as a bare fact
+  seems to be a known value rather than an estimate from the data.
+- Report exact *P* values to 2 or 3 decimal places
+  ("*P* = .03"), and "*P* < .001" below that.
+  AMA style uses a capital italic *P* and no leading zero.
+  Never write "*P* = 0.000" or "NS".
+- Lead with estimates and intervals, not significance.
+  Avoid "trend toward significance" and "marginally significant".
+  Use "significant" only in its statistical sense.
+- When an interval is wide, say that the estimate
+  **had more uncertainty**, <!-- check-term-links: allow -->
+  rather than calling it "less precise" or "imprecise".
+  An interval that crosses the null is compatible with both benefit
+  and harm, so say that too,
+  rather than reporting "no effect".
+- Summarize roughly symmetric data with the mean (SD),
+  skewed data with the median (IQR),
+  and categorical data with counts and percentages.
+- []{#sd-not-se}When you summarize data with a mean,
+  describe how much the data vary with the [standard deviation](@pds:def-sd),
+  not with the standard error of the mean,
+  and write "mean (SD)", not "mean ± SD" [@lang2015sampl].
+  The standard error of the mean is the estimated standard deviation of the [sample mean](defining-terms.qmd#def-sample-mean) over repeated samples.
+  It says how precisely the sample estimates the mean,
+  and it shrinks as the sample grows.
+  A reader who sees "±" cannot tell which of the two follows it.
+  For the lengths of tooth-growth cells (odontoblasts) in 60 guinea pigs,
+  from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html):
+
+  > ❌ The mean cell length was 18.8 ± 1.0.
+  >
+  > ✅ The mean (SD) cell length was 18.8 (7.6).
+
+  The ❌ version gives the standard error without saying so,
+  and makes the lengths seem far less varied than they are.
+- Report no more decimal places than the data support.
+  Give percentages to one decimal place,
+  or whole numbers when n < 100,
+  and ratios to two decimal places.
+  Use the same precision for the same quantity everywhere,
+  and give a point estimate and both bounds of its interval
+  the same number of decimal places:
+  "1.26 (95% CI, 0.68 to 1.84)", not "1.26 (95% CI, 0.675 to 1.84)".
+- Spell out a number that begins a sentence,
+  or rewrite the sentence.
+  Use digits for measurements and statistics.
+- Put a space between a number and its unit ("5 mg").
+  When you write for a journal, follow its conventions for units and thousands separators.
+- []{#planned-or-exploratory}Report how you did the analysis as well as its numbers [@lang2015sampl]:
+  - which analyses you planned before you saw the data,
+    and which are exploratory;
+  - how you treated outliers;
+  - whether each test was one-sided or two-sided,
+    with the reason for a one-sided test;
+  - when you can state it, the smallest effect that would matter in practice
+    (in a clinical study, the smallest clinically important difference).
+- Name the estimand and the estimator for every effect,
+  for example "the average treatment effect on the treated,
+  estimated with the Callaway and Sant'Anna
+  difference-in-differences estimator".
+- Make the numbers in the abstract, text, tables, and figures agree.
+  Generate every number that comes from the analysis
+  with code, such as an inline R expression in Quarto,
+  rather than typing it into the prose.
+  A typed number goes stale when the data or the analysis changes,
+  and nothing warns you that it no longer matches the tables.

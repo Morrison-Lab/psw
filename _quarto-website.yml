@@ -41,6 +41,7 @@ project:
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
     - "!chapters/note-units/"
+    - "!chapters/reporting-statistics/"
     - "!chapters/teaching-illustrations/"
     - "!chapters/teaching-layout/"
     - "!chapters/word-choice/"
@@ -125,6 +126,7 @@ website:
         contents:
           - chapters/paper-organization.qmd
           - chapters/figures-and-tables.qmd
+          - chapters/reporting-statistics.qmd
           - chapters/manuscript-submission.qmd
           - chapters/answering-reviewers.qmd
           - chapters/slides-posters-figures.qmd
