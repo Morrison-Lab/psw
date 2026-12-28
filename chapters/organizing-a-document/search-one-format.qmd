@@ -1,0 +1,29 @@
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+A website can publish one page in several formats:
+a web page, a slide deck, and a PDF handout.
+Leave the other formats out of the site's own search,
+so that each result of that search opens the web page. <!-- check-term-links: allow: a search result, not a mathematical result -->
+Otherwise a search for one topic lists the same section once for each format,
+and a reader who picks the slide deck lands where the site's menu and its list of pages are missing.
+Link the other formats from the web page instead,
+so that a reader who wants one can still find it.
+A slide deck that has no web page stays in the search.
+
+To check, search the site for the exact title of a section that also appears in another format.
+The search must list the section once, with a link to the web page.
+
+In a Quarto website, slide decks made with the `revealjs` format are in the search
+unless you leave them out.
+In the front matter of each page that also makes slides,
+add the setting to the slides' format:
+
+```yaml
+format:
+  html: default
+  revealjs:
+    output-file: my-page-slides.html
+    search: false
+```
+
+Quarto 1.11 adds only HTML output to the search,
+so PDF and Word files need no setting.
