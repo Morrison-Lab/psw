@@ -302,7 +302,7 @@ the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to 
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
 format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"
 sd-not-se,"Describe how much the data vary with the SD, not the standard error",reporting-statistics.qmd,sd-not-se,2026-12-25,psw#950,,,,"""±"", or a standard error beside a mean of the data"
-planned-or-exploratory,Say which analyses were planned and which are exploratory,reporting-statistics.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A manuscript that never says ""planned"" or ""exploratory"""
+planned-or-exploratory,Say which analyses were planned and which are exploratory,reporting-statistics.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A document that never says ""planned"" or ""exploratory"""
 probability-words,"Give the number beside a word such as ""likely""",reporting-statistics.qmd,probability-words,2026-12-25,psw#977,,,,"""likely"" and similar words with no number beside them"
 words-around-numbers,Check the words around a computed number,reporting-statistics.qmd,words-around-numbers,2026-12-25,psw#1007,,,,"""fell"", ""most"", and similar words beside a computed number"
 reverse-the-interval,"Reverse the signs of a confidence interval's ends, and swap the ends",reporting-statistics.qmd,reverse-the-interval,2026-12-25,psw#1007,,,,An interval whose first end is larger than its second

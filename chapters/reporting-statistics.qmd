@@ -13,6 +13,8 @@ format:
 
 {{< include _claude-disclaimer.qmd >}}
 
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+
 <!-- check-page-figures: allow: the examples compare the wording of sentences -->
 
 This chapter gives the rules for reporting a statistical analysis in any document,
