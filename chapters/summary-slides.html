@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 08:47:57 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 09:03:37 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -664,13 +664,30 @@
 </section>
 <section class="slide level2">
 
-<h3 data-number="4.3" id="manuscript-for-a-journal"><span class="header-section-number">4.3</span> Manuscript for a journal</h3>
+<h3 data-number="4.3" id="reporting-statistics"><span class="header-section-number">4.3</span> Reporting statistics</h3>
 </section>
 <section class="slide level2">
 
 <ul>
-<li>When you summarize data with a mean, <a href="../chapters/manuscript-submission.html#sd-not-se">describe how much the data vary with the SD, not the standard error</a>, and write “mean (SD)”, not “mean ± SD”.</li>
-<li><a href="../chapters/manuscript-submission.html#planned-or-exploratory">Say which analyses were planned and which are exploratory</a>, how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.</li>
+<li><a href="../chapters/reporting-statistics.html#format-each-number">Write each estimate in one consistent format</a>, such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a>, but write “<em>P</em> &lt; .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.</li>
+<li>When you summarize data with a mean, <a href="../chapters/reporting-statistics.html#sd-not-se">describe how much the data vary with the SD, not the standard error</a>, and write “mean (SD)”, not “mean ± SD”.</li>
+<li><a href="../chapters/reporting-statistics.html#planned-or-exploratory">Say which analyses were planned and which are exploratory</a>, how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.</li>
+<li><a href="../chapters/reporting-statistics.html#probability-words">Give the number</a> beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function --></li>
+<li><a href="../chapters/reporting-statistics.html#words-around-numbers">Protect each typed word that depends on a computed number</a>, such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.</li>
+<li><a href="../chapters/reporting-statistics.html#reverse-the-interval">Reverse the signs of a confidence interval’s ends, and swap the ends</a>, when you report a negative estimate as a reduction.</li>
+<li><a href="../chapters/reporting-statistics.html#significance">Report each estimate with its interval, and its <em>P</em> value if you computed one</a>, and do not sort findings into significant and nonsignificant.</li>
+<li><a href="../chapters/reporting-statistics.html#absolute-and-relative">Give the rate or risk in each group</a> beside a ratio, and <a href="../chapters/reporting-statistics.html#percentage-points">say whether a change is in percentage points or in percent</a>. <!-- check-term-links: allow: percentage points are units, not points in a space --></li>
+<li><a href="../chapters/reporting-statistics.html#interval-misreadings">Describe a confidence interval by its method</a>, not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.</li>
+<li><a href="../chapters/reporting-statistics.html#bayesian-analysis">Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors</a> of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 data-number="4.4" id="manuscript-for-a-journal"><span class="header-section-number">4.4</span> Manuscript for a journal</h3>
+</section>
+<section class="slide level2">
+
+<ul>
 <li><a href="../chapters/manuscript-submission.html#put-the-results-in-order">Put each sensitivity analysis right after the main analysis that it checks</a>. When you analyzed several outcomes separately, put each outcome’s sensitivity analyses before the results for the next outcome. Give the main finding of each sensitivity analysis, and say whether that finding changes the paper’s answer. Put the full output of each sensitivity analysis in the supplement.</li>
 <li>Follow the <a href="../chapters/manuscript-submission.html">journal’s conventions for a manuscript</a>, and check the <a href="../chapters/manuscript-submission.html#submission-checklist">submission checklist</a> before you submit.</li>
 <li><a href="../chapters/manuscript-submission.html#document-order">Assemble the manuscript in the usual order</a>: title page, abstract, main text, back matter, references, tables, figures, and supplement.</li>
@@ -684,7 +701,6 @@
 <li><a href="../chapters/manuscript-submission.html#reporting-guidelines">Follow the reporting guideline for the study’s design</a> while you write, such as STROBE for an observational study.</li>
 <li><a href="../chapters/manuscript-submission.html#tables">Make each table self-contained</a>: the caption above it, units in the column headers, horizontal rules only unless the journal allows others, and notes that define every abbreviation.</li>
 <li><a href="../chapters/manuscript-submission.html#figures">Put each figure’s legend, the text that explains it, below the figure</a>, and explain there the panels, symbols, error bars, and abbreviations. Size the figure for the page, so that all its text is about 8 points or larger. <!-- check-term-links: allow: a unit of type size, not points in a space --></li>
-<li><a href="../chapters/manuscript-submission.html#format-each-number">Write each estimate in one consistent format</a>, such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a>, but write “<em>P</em> &lt; .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.</li>
 <li><a href="../chapters/manuscript-submission.html#supplement">Hold the supplement to the standard of the main text</a>. Number its items, and cite each one from the main text, in order.</li>
 <li><a href="../chapters/manuscript-submission.html#abbreviations">Define each abbreviation at its first use</a> in the abstract and again in the main text, and in each table footnote and figure legend. Abbreviate only a <a href="../chapters/defining-terms.html#def-term">term</a> that appears several times, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition --> and check the journal’s list of abbreviations that need no definition.</li>
 <li><a href="../chapters/manuscript-submission.html#reference-list">Generate the reference list from a <code>.bib</code> file</a>. Check that each reference exists, supports its sentence, and has not been retracted.</li>
@@ -702,17 +718,12 @@
 </ul></li>
 <li><a href="../chapters/manuscript-submission.html#missing-data">Report the missing data</a>: how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer. Give both answers in the Results, and explain in the Discussion why they differ and which one you trust more.</li>
 <li><a href="../chapters/manuscript-submission.html#limitations">For each limitation</a>, say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit. <!-- check-term-links: allow: the name of an article section, not the conclusion of an argument --></li>
-<li><a href="../chapters/manuscript-submission.html#significance">Report each estimate with its interval, and its <em>P</em> value if you computed one</a>, and do not sort findings into significant and nonsignificant.</li>
-<li><a href="../chapters/manuscript-submission.html#absolute-and-relative">Give the rate or risk in each group</a> beside a ratio, and <a href="../chapters/manuscript-submission.html#percentage-points">say whether a change is in percentage points or in percent</a>. <!-- check-term-links: allow: percentage points are units, not points in a space --></li>
-<li><a href="../chapters/manuscript-submission.html#interval-misreadings">Describe a confidence interval by its method</a>, not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.</li>
-<li><a href="../chapters/manuscript-submission.html#bayesian-analysis">Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors</a> of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.</li>
-<li><a href="../chapters/manuscript-submission.html#probability-words">Give the number</a> beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function --></li>
 <li><a href="../chapters/manuscript-submission.html#causal-claims">Call a causal aim causal</a>, with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.</li>
 </ul>
 </section>
 <section class="slide level2">
 
-<h3 data-number="4.4" id="response-to-reviewers"><span class="header-section-number">4.4</span> Response to reviewers</h3>
+<h3 data-number="4.5" id="response-to-reviewers"><span class="header-section-number">4.5</span> Response to reviewers</h3>
 </section>
 <section class="slide level2">
 
@@ -726,7 +737,7 @@
 </section>
 <section class="slide level2">
 
-<h3 data-number="4.5" id="talks-and-posters"><span class="header-section-number">4.5</span> Talks and posters</h3>
+<h3 data-number="4.6" id="talks-and-posters"><span class="header-section-number">4.6</span> Talks and posters</h3>
 </section>
 <section class="slide level2">
 
@@ -751,8 +762,6 @@
 <li><a href="../chapters/writing-tools.html#start-from-what-the-document-needs">Choose a writing tool</a> by the journal, the coauthors, and whether the numbers come from code.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Restart a notebook and run all its cells</a> before you share it or copy a number from it.</li>
 <li><a href="../chapters/writing-tools.html#let-code-write-the-numbers">Force a new run of stored Quarto output</a> before you submit.</li>
-<li><a href="../chapters/writing-tools.html#words-around-numbers">Protect each typed word that depends on a computed number</a>, such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.</li>
-<li><a href="../chapters/writing-tools.html#reverse-the-interval">Reverse the signs of a confidence interval’s ends, and swap the ends</a>, when you report a negative estimate as a reduction.</li>
 <li><a href="../chapters/writing-tools.html#share-one-copy">Keep one current copy of a draft</a>, and make accepted changes in the source, not in the output.</li>
 <li>Give each sentence of a plain-text source <a href="../chapters/writing-tools.html#start-each-sentence-on-its-own-line">its own line</a>, and break a long sentence at a clause, so that a comparison shows only the changed sentence.</li>
 <li><a href="../chapters/writing-tools.html#test-every-conversion-early">Convert a one-page draft</a> to the format that the journal or a coauthor needs, in the first week of writing.</li>

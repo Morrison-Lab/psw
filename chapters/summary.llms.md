@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 08:47:57 (PST)
+Last modified: 2026-12-28 09:03:37 (PST)
 
 > **NOTE:**
 >
@@ -463,10 +463,21 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give a summary table one column per group](../chapters/figures-and-tables.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
 - [Line up the numbers in a table for comparison](../chapters/figures-and-tables.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
 
-## 4.3 Manuscript for a journal
+## 4.3 Reporting statistics
 
-- When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/manuscript-submission.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
-- [Say which analyses were planned and which are exploratory](../chapters/manuscript-submission.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Write each estimate in one consistent format](../chapters/reporting-statistics.llms.md#format-each-number), such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value), but write “*P* \< .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.
+- When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/reporting-statistics.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
+- [Say which analyses were planned and which are exploratory](../chapters/reporting-statistics.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Give the number](../chapters/reporting-statistics.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
+- [Protect each typed word that depends on a computed number](../chapters/reporting-statistics.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
+- [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/reporting-statistics.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.
+- [Report each estimate with its interval, and its *P* value if you computed one](../chapters/reporting-statistics.llms.md#significance), and do not sort findings into significant and nonsignificant.
+- [Give the rate or risk in each group](../chapters/reporting-statistics.llms.md#absolute-and-relative) beside a ratio, and [say whether a change is in percentage points or in percent](../chapters/reporting-statistics.llms.md#percentage-points).
+- [Describe a confidence interval by its method](../chapters/reporting-statistics.llms.md#interval-misreadings), not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.
+- [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/reporting-statistics.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
+
+## 4.4 Manuscript for a journal
+
 - [Put each sensitivity analysis right after the main analysis that it checks](../chapters/manuscript-submission.llms.md#put-the-results-in-order). When you analyzed several outcomes separately, put each outcome’s sensitivity analyses before the results for the next outcome. Give the main finding of each sensitivity analysis, and say whether that finding changes the paper’s answer. Put the full output of each sensitivity analysis in the supplement.
 - Follow the [journal’s conventions for a manuscript](../chapters/manuscript-submission.llms.md), and check the [submission checklist](../chapters/manuscript-submission.llms.md#submission-checklist) before you submit.
 - [Assemble the manuscript in the usual order](../chapters/manuscript-submission.llms.md#document-order): title page, abstract, main text, back matter, references, tables, figures, and supplement.
@@ -480,7 +491,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Follow the reporting guideline for the study’s design](../chapters/manuscript-submission.llms.md#reporting-guidelines) while you write, such as STROBE for an observational study.
 - [Make each table self-contained](../chapters/manuscript-submission.llms.md#tables): the caption above it, units in the column headers, horizontal rules only unless the journal allows others, and notes that define every abbreviation.
 - [Put each figure’s legend, the text that explains it, below the figure](../chapters/manuscript-submission.llms.md#figures), and explain there the panels, symbols, error bars, and abbreviations. Size the figure for the page, so that all its text is about 8 points or larger.
-- [Write each estimate in one consistent format](../chapters/manuscript-submission.llms.md#format-each-number), such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value), but write “*P* \< .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.
 - [Hold the supplement to the standard of the main text](../chapters/manuscript-submission.llms.md#supplement). Number its items, and cite each one from the main text, in order.
 - [Define each abbreviation at its first use](../chapters/manuscript-submission.llms.md#abbreviations) in the abstract and again in the main text, and in each table footnote and figure legend. Abbreviate only a [term](../chapters/defining-terms.llms.md#def-term) that appears several times, and check the journal’s list of abbreviations that need no definition.
 - [Generate the reference list from a `.bib` file](../chapters/manuscript-submission.llms.md#reference-list). Check that each reference exists, supports its sentence, and has not been retracted.
@@ -496,14 +506,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - Put the full model in the supplement, and do not interpret the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) of the other variables as findings.
 - [Report the missing data](../chapters/manuscript-submission.llms.md#missing-data): how many values are missing and why, which records lack them, what you did about them, what you assumed, and whether another method or assumption changes the answer. Give both answers in the Results, and explain in the Discussion why they differ and which one you trust more.
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
-- [Report each estimate with its interval, and its *P* value if you computed one](../chapters/manuscript-submission.llms.md#significance), and do not sort findings into significant and nonsignificant.
-- [Give the rate or risk in each group](../chapters/manuscript-submission.llms.md#absolute-and-relative) beside a ratio, and [say whether a change is in percentage points or in percent](../chapters/manuscript-submission.llms.md#percentage-points).
-- [Describe a confidence interval by its method](../chapters/manuscript-submission.llms.md#interval-misreadings), not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.
-- [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/manuscript-submission.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
-- [Give the number](../chapters/manuscript-submission.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.4 Response to reviewers
+## 4.5 Response to reviewers
 
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
@@ -511,7 +516,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
 
-## 4.5 Talks and posters
+## 4.6 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
@@ -528,8 +533,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Choose a writing tool](../chapters/writing-tools.llms.md#start-from-what-the-document-needs) by the journal, the coauthors, and whether the numbers come from code.
 - [Restart a notebook and run all its cells](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you share it or copy a number from it.
 - [Force a new run of stored Quarto output](../chapters/writing-tools.llms.md#let-code-write-the-numbers) before you submit.
-- [Protect each typed word that depends on a computed number](../chapters/writing-tools.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
-- [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/writing-tools.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.
 - [Keep one current copy of a draft](../chapters/writing-tools.llms.md#share-one-copy), and make accepted changes in the source, not in the output.
 - Give each sentence of a plain-text source [its own line](../chapters/writing-tools.llms.md#start-each-sentence-on-its-own-line), and break a long sentence at a clause, so that a comparison shows only the changed sentence.
 - [Convert a one-page draft](../chapters/writing-tools.llms.md#test-every-conversion-early) to the format that the journal or a coauthor needs, in the first week of writing.

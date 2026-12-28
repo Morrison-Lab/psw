@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 08:47:57 (PST)
+Last modified: 2026-12-28 09:03:37 (PST)
 
 > **NOTE:**
 >
@@ -36,7 +36,7 @@ Each rule is in one of three groups:
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 29 | 3 |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
@@ -44,6 +44,7 @@ Each rule is in one of three groups:
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 4 | 2 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
@@ -55,7 +56,7 @@ Each rule is in one of three groups:
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
-| [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 3 | 4 |
+| [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
 | **All chapters** | **139** | **192** | **108** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
@@ -157,15 +158,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Report the missing data](chapters/manuscript-submission.llms.md#missing-data) | A manuscript that never mentions missing data |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [State a causal aim as causal](chapters/manuscript-submission.llms.md#causal-claims) | A causal verb, such as “reduces”, in a sentence that names no assumption, for a reader to judge |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Reporting guidelines](chapters/manuscript-submission.llms.md#reporting-guidelines) | A manuscript that names no reporting guideline |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Format each number](chapters/manuscript-submission.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Describe how much the data vary with the SD, not the standard error](chapters/manuscript-submission.llms.md#sd-not-se) | “±”, or a standard error beside a mean of the data |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Say which analyses were planned and which are exploratory](chapters/manuscript-submission.llms.md#planned-or-exploratory) | A manuscript that never says “planned” or “exploratory” |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Do not sort results by significance](chapters/manuscript-submission.llms.md#significance) | “nonsignificant”, “trend toward”, and similar phrases |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Give absolute effects beside relative ones](chapters/manuscript-submission.llms.md#absolute-and-relative) | A ratio with no rates or risks beside it |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Say whether a change is in percentage points or in percent](chapters/manuscript-submission.llms.md#percentage-points) | A change between two percentages that is given with “%” and no “percentage points” |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Describe a confidence interval without misreading it](chapters/manuscript-submission.llms.md#interval-misreadings) | “95% probability” beside a confidence interval |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Report a Bayesian analysis in full](chapters/manuscript-submission.llms.md#bayesian-analysis) | “confidence interval” in a Bayesian analysis, or an analysis with no stated priors |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Give the number beside a word such as “likely”](chapters/manuscript-submission.llms.md#probability-words) | “likely” and similar words with no number beside them |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Supplement](chapters/manuscript-submission.llms.md#supplement) | A supplement item that the main text never mentions |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Abbreviations](chapters/manuscript-submission.llms.md#abbreviations) | An abbreviation in the title, one that is used once, or one that is never spelled out |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Software](chapters/manuscript-submission.llms.md#cite-software) | A named package with no citation or no version |
@@ -208,6 +200,17 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Paper organization](chapters/paper-organization.llms.md) | [Put the sections in the usual order](chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order) | Paper sections that are out of order |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe how much the data vary with the SD, not the standard error](chapters/reporting-statistics.llms.md#sd-not-se) | “±”, or a standard error beside a mean of the data |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say which analyses were planned and which are exploratory](chapters/reporting-statistics.llms.md#planned-or-exploratory) | A document that never says “planned” or “exploratory” |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Give the number beside a word such as “likely”](chapters/reporting-statistics.llms.md#probability-words) | “likely” and similar words with no number beside them |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Check the words around a computed number](chapters/reporting-statistics.llms.md#words-around-numbers) | “fell”, “most”, and similar words beside a computed number |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Reverse the signs of a confidence interval’s ends, and swap the ends](chapters/reporting-statistics.llms.md#reverse-the-interval) | An interval whose first end is larger than its second |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Do not sort results by significance](chapters/reporting-statistics.llms.md#significance) | “nonsignificant”, “trend toward”, and similar phrases |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Give absolute effects beside relative ones](chapters/reporting-statistics.llms.md#absolute-and-relative) | A ratio with no rates or risks beside it |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say whether a change is in percentage points or in percent](chapters/reporting-statistics.llms.md#percentage-points) | A change between two percentages that is given with “%” and no “percentage points” |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe a confidence interval without misreading it](chapters/reporting-statistics.llms.md#interval-misreadings) | “95% probability” beside a confidence interval |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Report a Bayesian analysis in full](chapters/reporting-statistics.llms.md#bayesian-analysis) | “confidence interval” in a Bayesian analysis, or an analysis with no stated priors |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
@@ -255,8 +258,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Word choice](chapters/word-choice.llms.md) | [Name a group instead of saying what it is not](chapters/word-choice.llms.md#name-a-group) | “that are not” or “that is not” at the end of a title or clause |
 | [Word choice](chapters/word-choice.llms.md) | [Name the referent when a closer noun could take the pronoun](chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) | “it” or “this” after two nouns, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |
-| [Choosing writing tools](chapters/writing-tools.llms.md) | [Check the words around a computed number](chapters/writing-tools.llms.md#words-around-numbers) | “fell”, “most”, and similar words beside a computed number |
-| [Choosing writing tools](chapters/writing-tools.llms.md) | [Reverse the signs of a confidence interval’s ends, and swap the ends](chapters/writing-tools.llms.md#reverse-the-interval) | An interval whose first end is larger than its second |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Keep references in a reference manager](chapters/writing-tools.llms.md#keep-references-in-a-manager) | A bibliography entry with a missing field |
 
 Table 2: Rules with no check, and what a script could flag.
