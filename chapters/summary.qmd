@@ -419,7 +419,7 @@ Follow its link for the reasons and the exceptions.
     If they do not, say which case each one covers.
   - Give each position its best reason, from a source that holds it.
   - Weigh the reasons, not the number of sources.
-    Independent studies add evidence,
+    Independent studies add evidence, <!-- check-term-links: allow: studies by separate groups, not independent random variables -->
     but guides that repeat one another do not.
   - Question the source that you agree with as hard as the other.
   - Say which position you follow and why,

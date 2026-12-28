@@ -12,7 +12,7 @@ A review that combined earlier studies of citations found
 that articles whose authors concluded that the evidence supported their hypothesis
 were cited 2.7 times as often as other articles
 (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 2.0 to 3.7) [@duyx2017citations].
-The evidence of such a bias was strongest in the biomedical sciences and weakest in the natural sciences.
+The evidence of such a bias was strongest in the biomedical sciences and weakest in the natural sciences. <!-- check-term-links: allow: a preference among authors, not the bias of an estimator -->
 
 When you write about a question that others have argued over:
 
@@ -29,7 +29,7 @@ When you write about a question that others have argued over:
 - **Weigh the reasons, not the number of sources.**
   Ask what each position rests on:
   data, an argument, experience, or habit.
-  Independent studies that reach the same finding add evidence,
+  Independent studies that reach the same finding add evidence, <!-- check-term-links: allow: studies by separate groups, not independent random variables -->
   as the [Replication and consensus](#replication-and-consensus) section says.
   Ten guides that repeat one older guide do not.
   Question the source that you agree with as hard as the one that you do not.
@@ -82,7 +82,7 @@ The authors must choose whether to [adjust the four p-values](@sds:def-adjusted-
 > because an adjustment misses more of the associations that are real.
 > @bender2001adjusting require it in a study like ours,
 > which tests claims stated in advance and combines several tests in one decision,
-> because it protects against a wrong conclusion.
+> because it protects against a wrong conclusion. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
 > We adjusted the p-values.
 > A chance difference in any one of the four scores
 > would change how the district teaches reading.
