@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the text is about how words group, which no figure would show -->
+
 ::: {#def-scope-ambiguity}
 
 ## Scope ambiguity

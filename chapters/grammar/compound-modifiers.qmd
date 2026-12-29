@@ -24,7 +24,7 @@ The AICc is a version of the [Akaike information criterion](@sds:def-aic) (AIC) 
 In the ❌ version, "small" can describe the correction.
 In the ✅ version, "small" describes the sample,
 which is the true reading:
-for a given number of parameters, <!-- check-term-links: allow: the example is about a hyphen -->
+for a given number of [parameter](@sds:def-population-parameter)s,
 the correction grows as the sample shrinks.
 
 :::
@@ -48,7 +48,7 @@ Leave the hyphen out in these cases:
 - **The words come after the noun:**
   "a well-known result", but "the result is well known". <!-- check-term-links: allow: quoted phrases, not uses of the term -->
 - **The words are a noun, not a modifier:**
-  "the least-squares line", but "we fit the line by least squares".
+  "the [least-squares](@lads:def-least-squares) line", but "we fit the line by least squares".
 - **The first word is an adverb that ends in "-ly":**
   "a randomly assigned treatment".
   The ending already shows that the adverb describes the word after it.
@@ -70,4 +70,4 @@ as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-nou
 
 > ❌ We report the two-year-follow-up completion rate.
 >
-> ✅ We report the proportion of patients who completed two years of follow-up.
+> ✅ We report the [proportion](@mds:def-proportion) of patients who completed two years of follow-up.
