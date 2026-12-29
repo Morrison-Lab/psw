@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 08:09:13 (PST)
+Last modified: 2026-12-29 09:00:26 (PST)
 
 > **NOTE:**
 >
@@ -285,7 +285,9 @@ Name the purpose or the condition in the same sentence or the one before it, for
 >
 > Version 1 does not say what a small sample would break, so the reader cannot judge how large is large enough. Version 2 names the goal, an approximately Gaussian sample mean, so the reader knows that the Gaussian approximation decides how large the sample must be. Version 3 does not say why standardizing helps, so the reader cannot tell whether the step applies to their data. Version 4 gives the reason, so a reader whose predictors already share one scale knows that the step changes nothing.
 
-# 5 Give every clause its own verb
+# 5 Verbs
+
+## 5.1 Give every clause its own verb
 
 Give every clause its own verb. Do not leave a verb out of a clause and let the reader copy it from the clause before. Linguists call this omission *gapping*, a kind of *ellipsis*: in “statistics calls it the intercept, and machine learning the bias”, the second clause has lost “calls it”. A clause that has lost its verb and everything after it, as in “statistics calls it the intercept, and machine learning too”, has the same problem.
 
@@ -313,6 +315,42 @@ The rule is about clauses, not about lists. One verb can take several subjects o
 
 This rule covers words left out of a sentence. The ellipsis mark for the omitted terms of a sequence belongs in math, as in $x_1, \ldots, x_n$. The section [Do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term) in the inclusive-writing chapter covers words left out of a technical term.
 
+## 5.2 Match each verb to its subject
+
+Give a singular subject a singular verb, and give a plural subject a plural verb. Check with the most care when another noun stands between the subject and the verb, because the verb can end up matching the nearer noun. To check a sentence, find its verb. Ask who or what the verb is about. Then read the verb together with that noun.
+
+> **NOTE:**
+>
+> **Example 17 (Matching a verb to its own subject)**  
+>
+> This sentence describes R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html), which record the weights of 50 chicks as they grew.
+>
+> > ❌ The [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the weights increase with age.
+> >
+> > ✅ The variance of the weights increases with age.
+>
+> The variance increases, so the verb is singular. The plural noun “weights” is only part of the phrase that says which variance is meant.
+
+These subjects need more care:
+
+- **Two nouns joined by “and”** are plural: “the [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) and the [intercept](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept) are estimated together”. A pair that names one idea is singular: “trial and error is slow”. So is a pair after “each” or “every”: “every slope and every intercept is estimated”.
+- **Two nouns joined by “or” or “nor”** take the verb that fits the nearer noun ([Purdue Online Writing Lab, n.d.](#ref-purdue_owl_agreement)): “neither the intercept nor the slopes are zero”.
+- **A phrase such as “as well as” or “together with”** does not change the number of the subject ([Purdue Online Writing Lab, n.d.](#ref-purdue_owl_agreement)): “the intercept, as well as the slopes, is estimated”.
+- “The number of” is singular, because the subject is “number”: “the number of chicks falls over time”.
+- “A number of” means “several”, so a subject that starts with this phrase is plural: “a number of chicks have no weight on day 21”. When you know the count, give the count instead: “five chicks have no weight on day 21”.
+
+## 5.3 Treat “data” as plural
+
+Write “the data are”, not “the data is”. Write “these data”, not “this data”. General writing accepts both forms. Style guides disagree about technical writing. Three examples:
+
+- The Google style guide asks for “the data is” ([Google, n.d.](#ref-google2025style), “data”).
+- The APA style guide lists “data” among the irregular plurals ([American Psychological Association, n.d.](#ref-apa_plural_nouns)).
+- The blog of the AMA Manual of Style quotes the advice to “always treat *data* as plural” in scientific writing ([AMA Style Insider 2013](#ref-ama2013troublesome)).
+
+We follow the plural. When a journal asks for the singular, use the singular throughout the document.
+
+For one value, write “value” or “measurement”. Some other nouns with Latin or Greek plurals also take plural verbs: “this criterion is” but “these criteria are”, and “this phenomenon is” but “these phenomena are”.
+
 # 6 Appositive fronting
 
 An *appositive* is a noun phrase that renames or describes the noun beside it. In “Bovine respiratory disease (BRD), a disease complex with a multifactorial etiology, kills calves”, “a disease complex with a multifactorial etiology” is an appositive of “BRD”. *Appositive fronting* moves the appositive to the start of the sentence, before the noun it describes, which then follows as the subject: “A disease complex with a multifactorial etiology, BRD is a leading cause of mortality in calves.” Often the subject becomes a pronoun, as in “A disease complex with a multifactorial etiology, it is a leading cause of mortality in calves”, which needs an antecedent for “it” in the sentence before.
@@ -337,7 +375,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 17 (Plain and fronted forms)**  
+> **Example 18 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -355,7 +393,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 18 (Adding the serial comma)**  
+> **Example 19 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >
@@ -379,7 +417,7 @@ An *independent clause* has its own subject and verb, and can stand alone as a s
 
 > **NOTE:**
 >
-> **Example 19 (Repairing a comma splice)**  
+> **Example 20 (Repairing a comma splice)**  
 >
 > These sentences describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html), which record the weights of 50 chicks as they grew.
 >
@@ -403,7 +441,7 @@ The opposite error splits one sentence in two ([Strunk 1920](#ref-strunk1920elem
 
 > **NOTE:**
 >
-> **Example 20 (Telling a compound modifier from separate adjectives)**  
+> **Example 21 (Telling a compound modifier from separate adjectives)**  
 >
 > - **A small-sample correction:** “small” describes the sample, not the correction, so “small-sample” is a [compound modifier](#def-compound-modifier).
 > - **A large retrospective study:** each adjective describes the study by itself, so the two adjectives are not a compound modifier and take no hyphen.
@@ -412,7 +450,7 @@ When a [compound modifier](#def-compound-modifier) comes right before its noun, 
 
 > **NOTE:**
 >
-> **Example 21 (Joining the words that belong together)**  
+> **Example 22 (Joining the words that belong together)**  
 >
 > The [Akaike information criterion](https://morrison-lab.github.io/sds/model-validation.html#def-aic) has a corrected version for small samples ([Hurvich and Tsai 1989](#ref-hurvich1989regression)).
 >
@@ -449,9 +487,15 @@ Back to top
 
 ## References
 
+AMA Style Insider. 2013. *Ex Libris: Grammar Girl’s 101 Troublesome Words You’ll Master in No Time*. Blog post. <https://amastyleinsider.com/2013/06/19/ex-libris-grammar-girls-101-troublesome-words-youll-master-in-no-time/>.
+
+American Psychological Association. n.d. *Plural Nouns*. APA Style, web page. <https://apastyle.apa.org/style-grammar-guidelines/grammar/plural-nouns>.
+
 Google. n.d. *Google Developer Documentation Style Guide*. Web page. <https://developers.google.com/style>.
 
 Hurvich, Clifford M., and Chih-Ling Tsai. 1989. “Regression and Time Series Model Selection in Small Samples.” *Biometrika* 76 (2): 297–307. <https://doi.org/10.1093/biomet/76.2.297>.
+
+Purdue Online Writing Lab. n.d. *Subject/Verb Agreement*. Web page. <https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html>.
 
 Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
 

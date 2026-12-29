@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 08:09:13 (PST)
+Last modified: 2026-12-29 09:00:26 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Each rule is in one of three groups:
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 3 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
-| [Grammar](chapters/grammar.llms.md) | 2 | 9 | 6 |
+| [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
@@ -59,7 +59,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **208** | **129** |
+| **All chapters** | **152** | **210** | **129** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -149,6 +149,8 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Grammar](chapters/grammar.llms.md) | [Put “only” right before what it limits](chapters/grammar.llms.md#put-only-next-to-what-it-limits) | “only” right before a verb, for a reader to judge |
 | [Grammar](chapters/grammar.llms.md) | [Name the object of a relational noun](chapters/grammar.llms.md#relational-nouns) | A listed noun, such as “effect” or “reason”, with no “of”, “on”, or “for” after it |
 | [Grammar](chapters/grammar.llms.md) | [State what a necessity word is for](chapters/grammar.llms.md#state-what-a-necessity-word-is-for) | “must” or “should” with no purpose or condition in the sentence |
+| [Grammar](chapters/grammar.llms.md) | [Match each verb to its subject](chapters/grammar.llms.md#match-each-verb-to-its-subject) | A verb whose number differs from its subject’s, found by a grammar parser |
+| [Grammar](chapters/grammar.llms.md) | [Treat “data” as plural](chapters/grammar.llms.md#treat-data-as-plural) | “data is”, “data was”, or “this data” |
 | [Grammar](chapters/grammar.llms.md) | [Join two independent clauses with more than a comma](chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma) | A comma splice or a sentence fragment, found by a grammar parser |
 | [Grammar](chapters/grammar.llms.md) | [Hyphenate a compound modifier before its noun](chapters/grammar.llms.md#hyphenate-a-compound-modifier-before-its-noun) | A number and a spelled-out unit with no hyphen before a noun, or a hyphen after an “-ly” adverb |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Use common words, and define technical ones](chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones) | A rare word that no definition covers |

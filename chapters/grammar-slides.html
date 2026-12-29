@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 08:09:13 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 09:00:26 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -542,8 +542,12 @@
 <p>Version 1 does not say what a small sample would break, so the reader cannot judge how large is large enough. Version 2 names the goal, an approximately Gaussian sample mean, so the reader knows that the Gaussian approximation decides how large the sample must be. Version 3 does not say why standardizing helps, so the reader cannot tell whether the step applies to their data. Version 4 gives the reason, so a reader whose predictors already share one scale knows that the step changes nothing.</p>
 </div>
 </section>
-<section id="give-every-clause-its-own-verb" class="slide level2" data-number="5">
-<h2><span class="header-section-number">5</span> Give every clause its own verb</h2>
+<section id="verbs" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Verbs</h2>
+</section>
+<section class="slide level2">
+
+<h3 data-number="5.1" id="give-every-clause-its-own-verb"><span class="header-section-number">5.1</span> Give every clause its own verb</h3>
 </section>
 <section class="slide level2">
 
@@ -568,6 +572,42 @@
 </div>
 <p>The rule is about clauses, not about lists. One verb can take several subjects or several objects in a single clause: “Statistics and machine learning both use the <a href="../chapters/defining-terms.html#def-term">term</a>” has one clause and one verb. One subject can also take several verbs, each written out: “The lasso shrinks the coefficients and sets some of them to zero.” A short verb such as “does” can stand in for a verb phrase in the same sentence, as in “Ridge regression shrinks the coefficients, and the lasso does too”, because the reader still sees a verb in each clause.</p>
 <p>This rule covers words left out of a sentence. The ellipsis mark for the omitted terms of a sequence belongs in math, as in <span class="math inline">\(x_1, \ldots, x_n\)</span>. <!-- no-figure: the punctuation mark, not the conic --> The section <a href="../chapters/inclusive-writing.html#do-not-clip-a-term">Do not clip a term</a> in the inclusive-writing chapter covers words left out of a technical term.</p>
+<h3 data-number="5.2" id="match-each-verb-to-its-subject"><span class="header-section-number">5.2</span> Match each verb to its subject</h3>
+</section>
+<section class="slide level2">
+
+<p>Give a singular subject a singular verb, and give a plural subject a plural verb. Check with the most care when another noun stands between the subject and the verb, because the verb can end up matching the nearer noun. To check a sentence, find its verb. Ask who or what the verb is about. Then read the verb together with that noun.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-verb-agreement" class="theorem example">
+<p><span class="theorem-title"><strong>Example 17 (Matching a verb to its own subject)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about the form of a verb, and there is nothing to plot -->
+<p>This sentence describes R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>, which record the weights of 50 chicks as they grew.</p>
+<blockquote>
+<p>❌ The <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> of the weights increase with age.</p>
+<p>✅ The variance of the weights increases with age.</p>
+</blockquote>
+<p>The variance increases, so the verb is singular. The plural noun “weights” is only part of the phrase that says which variance is meant.</p>
+</div>
+<p>These subjects need more care:</p>
+<ul>
+<li><strong>Two nouns joined by “and”</strong> are plural: “the <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope" class="cross-site-xref">slope</a> and the <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept" class="cross-site-xref">intercept</a> are estimated together”. A pair that names one idea is singular: “trial and error is slow”. So is a pair after “each” or “every”: “every slope and every intercept is estimated”.</li>
+<li><strong>Two nouns joined by “or” or “nor”</strong> take the verb that fits the nearer noun <span class="citation" data-cites="purdue_owl_agreement">(<a href="#/references" role="doc-biblioref" onclick="">Purdue Online Writing Lab, n.d.</a>)</span>: “neither the intercept nor the slopes are zero”.</li>
+<li><strong>A phrase such as “as well as” or “together with”</strong> does not change the number of the subject <span class="citation" data-cites="purdue_owl_agreement">(<a href="#/references" role="doc-biblioref" onclick="">Purdue Online Writing Lab, n.d.</a>)</span>: “the intercept, as well as the slopes, is estimated”.</li>
+<li>“The number of” is singular, because the subject is “number”: “the number of chicks falls over time”.</li>
+<li>“A number of” means “several”, so a subject that starts with this phrase is plural: “a number of chicks have no weight on day 21”. When you know the count, give the count instead: “five chicks have no weight on day 21”.</li>
+</ul>
+<h3 data-number="5.3" id="treat-data-as-plural"><span class="header-section-number">5.3</span> Treat “data” as plural</h3>
+</section>
+<section class="slide level2">
+
+<p>Write “the data are”, not “the data is”. Write “these data”, not “this data”. General writing accepts both forms. Style guides disagree about technical writing. Three examples:</p>
+<ul>
+<li>The Google style guide asks for “the data is” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, “data”)</span>.</li>
+<li>The APA style guide lists “data” among the irregular plurals <span class="citation" data-cites="apa_plural_nouns">(<a href="#/references" role="doc-biblioref" onclick="">American Psychological Association, n.d.</a>)</span>.</li>
+<li>The blog of the AMA Manual of Style quotes the advice to “always treat <em>data</em> as plural” in scientific writing <span class="citation" data-cites="ama2013troublesome">(<a href="#/references" role="doc-biblioref" onclick="">AMA Style Insider 2013</a>)</span>.</li>
+</ul>
+<p>We follow the plural. When a journal asks for the singular, use the singular throughout the document.</p>
+<p>For one value, write “value” or “measurement”. Some other nouns with Latin or Greek plurals also take plural verbs: “this criterion is” but “these criteria are”, and “this phenomenon is” but “these phenomena are”.</p>
 </section>
 <section id="appositive-fronting" class="slide level2" data-number="6">
 <h2><span class="header-section-number">6</span> Appositive fronting</h2>
@@ -592,7 +632,7 @@
 </ul>
 <p><strong>Guideline.</strong> Front an appositive when it is short, familiar to the reader, and describes the subject. Keep the plain “X is Y” form when the description is the new information the paper depends on, when it is long, or when the subject is a pronoun without a clear antecedent.</p>
 <div id="exm-appositive-fronting" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Plain and fronted forms)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Plain and fronted forms)</strong></span> &nbsp;</p>
 <blockquote>
 <p>Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.</p>
 <p>Fronted: A disease complex with a multifactorial etiology, BRD is a leading cause of mortality in both preweaned calves and weaned cattle.</p>
@@ -612,7 +652,7 @@
 <p>In a list of three or more items, put a comma before the “and” or “or” that closes the list. This comma is called the <em>serial comma</em>, or the <em>Oxford comma</em>. With it, the reader sees where each item ends, and does not have to guess whether the last two items form a pair.</p>
 <p>Write “the mean, the median, and the mode”, not “the mean, the median and the mode”. <!-- check-serial-comma: allow --> The same holds when the items are long, are split across source lines, or contain math.</p>
 <div id="exm-serial-comma" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Adding the serial comma)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 19 (Adding the serial comma)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ We compare the lasso, ridge regression and elastic net. <!-- check-serial-comma: allow --></p>
 <p>✅ We compare the lasso, ridge regression, and elastic net.</p>
@@ -634,7 +674,7 @@
 <p>“However” and “therefore” are adverbs, not conjunctions. Put a period or a semicolon before one that starts an independent clause, and a comma after it.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 <div id="exm-comma-splice" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Repairing a comma splice)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 20 (Repairing a comma splice)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about joining two clauses, and there is nothing to plot -->
 <p>These sentences describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>, which record the weights of 50 chicks as they grew.</p>
 <blockquote>
@@ -659,7 +699,7 @@
 <!-- def-prose-ok: a grammatical term, with no mathematical form -->
 </div>
 <div id="exm-compound-or-separate" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Telling a compound modifier from separate adjectives)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 21 (Telling a compound modifier from separate adjectives)</strong></span> &nbsp;</p>
 <!-- no-figure: a grouping of words has nothing to plot -->
 <ul>
 <li><strong>A small-sample correction:</strong> “small” describes the sample, not the correction, so “small-sample” is a <a href="#/def-compound-modifier">compound modifier</a>.</li>
@@ -669,7 +709,7 @@
 <p>When a <a href="#/def-compound-modifier">compound modifier</a> comes right before its noun, join its words with a hyphen. The hyphen shows the reader which words belong together. The Google style guide asks for this hyphen “if needed for clarity”, and says that adding one is “almost never wrong”, apart from the exceptions that the guide lists <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, “Hyphens”)</span>. We recommend adding it by default: you know which reading you mean, so you may not notice that there is another one.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 <div id="exm-compound-modifier" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Joining the words that belong together)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 22 (Joining the words that belong together)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about a hyphen, and there is nothing to plot -->
 <p>The <a href="https://morrison-lab.github.io/sds/model-validation.html#def-aic" class="cross-site-xref">Akaike information criterion</a> has a corrected version for small samples <span class="citation" data-cites="hurvich1989regression">(<a href="#/references" role="doc-biblioref" onclick="">Hurvich and Tsai 1989</a>)</span>.</p>
 <blockquote>
@@ -1089,11 +1129,20 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-ama2013troublesome" class="csl-entry" role="listitem">
+AMA Style Insider. 2013. <em>Ex Libris: <span class="nocase">Grammar Girl’s</span> 101 Troublesome Words You’ll Master in No Time</em>. Blog post. <a href="https://amastyleinsider.com/2013/06/19/ex-libris-grammar-girls-101-troublesome-words-youll-master-in-no-time/">https://amastyleinsider.com/2013/06/19/ex-libris-grammar-girls-101-troublesome-words-youll-master-in-no-time/</a>.
+</div>
+<div id="ref-apa_plural_nouns" class="csl-entry" role="listitem">
+American Psychological Association. n.d. <em>Plural Nouns</em>. <span>APA Style</span>, web page. <a href="https://apastyle.apa.org/style-grammar-guidelines/grammar/plural-nouns">https://apastyle.apa.org/style-grammar-guidelines/grammar/plural-nouns</a>.
+</div>
 <div id="ref-google2025style" class="csl-entry" role="listitem">
 Google. n.d. <em>Google Developer Documentation Style Guide</em>. Web page. <a href="https://developers.google.com/style">https://developers.google.com/style</a>.
 </div>
 <div id="ref-hurvich1989regression" class="csl-entry" role="listitem">
 Hurvich, Clifford M., and Chih-Ling Tsai. 1989. <span>“Regression and Time Series Model Selection in Small Samples.”</span> <em>Biometrika</em> 76 (2): 297–307. <a href="https://doi.org/10.1093/biomet/76.2.297">https://doi.org/10.1093/biomet/76.2.297</a>.
+</div>
+<div id="ref-purdue_owl_agreement" class="csl-entry" role="listitem">
+Purdue Online Writing Lab. n.d. <em>Subject/Verb Agreement</em>. Web page. <a href="https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html">https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html</a>.
 </div>
 <div id="ref-strunk1920elements" class="csl-entry" role="listitem">
 Strunk, William, Jr. 1920. <em>The Elements of Style</em>. Harcourt, Brace; Howe. <a href="https://www.gutenberg.org/ebooks/37134">https://www.gutenberg.org/ebooks/37134</a>.

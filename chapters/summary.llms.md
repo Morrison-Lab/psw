@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 08:09:13 (PST)
+Last modified: 2026-12-29 09:00:26 (PST)
 
 > **NOTE:**
 >
@@ -444,6 +444,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [State what a necessity word is for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for): next to a word such as “must” or “should”, name the purpose or the condition that makes the action necessary.
 - [Do not join two independent clauses with only a comma](../chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma), and do not write a dependent clause as a sentence of its own.
 - [Write the verb in every clause](../chapters/grammar.llms.md#give-every-clause-its-own-verb): “R stores it as a list, and Python stores it as a dictionary”, not “and Python as a dictionary”.
+- [Make each verb agree with its own subject](../chapters/grammar.llms.md#match-each-verb-to-its-subject), not with a noun that stands between them.
+- [Write “the data are”](../chapters/grammar.llms.md#treat-data-as-plural), not “the data is”.
 - [Open a sentence with a phrase that renames its subject](../chapters/grammar.llms.md#appositive-fronting) only when the phrase is short, is familiar to the reader, and describes the subject that follows it. Write “X is Y” when the description is the point of the sentence.
 - [Put a comma before the “and” or “or” that closes a list](../chapters/grammar.llms.md#put-a-comma-before-the-last-item-of-a-list) of three or more items.
 - [Join the words of a compound modifier with a hyphen](../chapters/grammar.llms.md#hyphenate-a-compound-modifier-before-its-noun) when it comes right before its noun: “a small-sample correction”, “a 12-week trial”, “first- and second-order derivatives”. Keep the unit singular, and use a space before an abbreviated unit, as in “a 5 mg dose”. Unless the reader could misread the phrase, leave the hyphen out after the noun, after an adverb that ends in “-ly”, after an adverb of degree such as “very”, and in a familiar name that is usually written without a hyphen, such as “machine learning model”. When both spellings of a name are common, use the hyphen, as in “least-squares line”. Usually leave the hyphen out when the words are themselves a noun, as in “by least squares”. Follow the dictionary for a word that it lists with a hyphen, such as “cross-sectional”. When the modifier has more than two words and is not an established name, or when the reader could still take the phrase in two ways, move words after the noun.
