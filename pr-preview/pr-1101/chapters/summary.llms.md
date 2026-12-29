@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 22:16:16 (PST)
+Last modified: 2026-12-28 23:28:31 (PST)
 
 > **NOTE:**
 >
@@ -531,7 +531,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
 
-## 4.6 Talks and posters
+## 4.6 Research proposals
+
+- [Answer each review criterion of a funder’s call](../chapters/research-proposals.llms.md#answer-the-call) in a direct sentence that uses the criterion’s own words. First check that the work fits the call, and list every requirement. Ask for any criteria that are not published.
+- [Write a proposal’s one-page summary first](../chapters/research-proposals.llms.md#summary-page): the problem, your solution, the aims, and what will change. Open with the specific problem. Then ask a scientist who does not know the topic to tell you what the page says.
+- [Name what each aim of a proposal will produce](../chapters/research-proposals.llms.md#aim-products) and what you will work with. Start the aim with a verb that has an end point, such as “estimate” or “build”. Propose only what the time and the money allow.
+- [Let each aim succeed without the others](../chapters/research-proposals.llms.md#independent-aims). Give a dependent aim a second route, turn the first aim into a comparison, or leave the dependent aim for the next study.
+- [Say what each piece of your earlier data implies for an aim](../chapters/research-proposals.llms.md#preliminary-data), and include data that count against the plan. Say how precise the answer will be, and why that is precise enough. Give every number that the study size depends on, and do not plan as if your earlier estimate were the truth.
+- [Say what you would conclude from each possible answer](../chapters/research-proposals.llms.md#each-possible-answer). Choose aims for which every clear answer would teach the reader something. If an aim estimates a difference or a percentage, say which estimates would not settle the question. Name the problem most likely to stop each aim, how you would notice it, and what you would do instead.
+- [Describe the same plan in every document of an application](../chapters/research-proposals.llms.md#same-plan-everywhere): the same aims, the same numbers, and a budget that pays for each promise. When you apply again, say at the start what you changed, answer each criticism with facts, and do not argue that the earlier review was wrong.
+
+## 4.7 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.

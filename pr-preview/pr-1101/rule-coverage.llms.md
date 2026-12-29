@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 22:16:16 (PST)
+Last modified: 2026-12-28 23:28:31 (PST)
 
 > **NOTE:**
 >
@@ -45,6 +45,7 @@ Each rule is in one of three groups:
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 7 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
@@ -57,7 +58,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **196** | **112** |
+| **All chapters** | **139** | **199** | **116** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -214,6 +215,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say whether a change is in percentage points or in percent](chapters/reporting-statistics.llms.md#percentage-points) | A change between two percentages that is given with “%” and no “percentage points” |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe a confidence interval without misreading it](chapters/reporting-statistics.llms.md#interval-misreadings) | “95% probability” beside a confidence interval |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Report a Bayesian analysis in full](chapters/reporting-statistics.llms.md#bayesian-analysis) | “confidence interval” in a Bayesian analysis, or an analysis with no stated priors |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Name what each aim will produce](chapters/research-proposals.llms.md#aim-products) | An aim that starts with “explore” or “investigate” |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what your earlier data imply for the plan](chapters/research-proposals.llms.md#preliminary-data) | A study size with no interval width or power beside it |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
@@ -346,6 +350,10 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Answer the call’s questions where a reviewer looks for them](chapters/research-proposals.llms.md#answer-the-call) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Let each aim succeed without the others](chapters/research-proposals.llms.md#independent-aims) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what you would conclude from each possible answer](chapters/research-proposals.llms.md#each-possible-answer) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |
