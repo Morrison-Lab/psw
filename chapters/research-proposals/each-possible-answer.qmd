@@ -7,7 +7,7 @@ write down what you would conclude in each of the main cases:
 - the interval holds both kinds of value, so you cannot tell.
 
 If the difference could go in either direction,
-do this for each direction.
+write down the cases for each direction.
 
 Choose aims for which either of the first two cases would teach the reader something [@monte2018aims].
 The third case teaches little,

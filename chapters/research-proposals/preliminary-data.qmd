@@ -53,7 +53,7 @@ says why 100 g is precise enough,
 states its assumption,
 and gives the numbers that a reviewer needs to check it.
 A real proposal would also say how the 1986 births were chosen.
-Of the 189 babies, 59 (31%) weighed less than 2,500 g,
-so these births may not represent the hospital's births.
+If heavy or light babies were chosen on purpose,
+the 1986 standard deviations would not describe the new births.
 
 :::
