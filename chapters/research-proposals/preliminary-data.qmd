@@ -1,5 +1,6 @@
-Show the reviewer the earlier data that support your plan,
-which funders often call preliminary data.
+Show the reviewer the earlier data that bear on your plan,
+including any that count against it.
+Funders often call such data preliminary data.
 For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2]. <!-- check-term-links: allow: "implies" in its everyday sense, not logical implication -->
 A graph with no such sentence leaves the reviewer to guess why it is there.
 Earlier data can show that:

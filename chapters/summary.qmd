@@ -1129,8 +1129,7 @@ Follow its link for the reasons and the exceptions.
   in a direct sentence that uses the criterion's own words.
   First check that the work fits the call,
   and list every requirement.
-  When no criteria are published,
-  ask for them.
+  Ask for any criteria that are not published.
 - [Write a proposal's one-page summary first](research-proposals.qmd#summary-page):
   the problem, your solution, the aims, and what will change.
   Open with the specific problem.
@@ -1143,7 +1142,8 @@ Follow its link for the reasons and the exceptions.
   Give a dependent aim a second route,
   turn the first aim into a comparison,
   or leave the dependent aim for the next study.
-- [Say what each piece of your earlier data implies for an aim](research-proposals.qmd#preliminary-data).
+- [Say what each piece of your earlier data implies for an aim](research-proposals.qmd#preliminary-data),
+  and include data that count against the plan.
   Say how precise the answer will be,
   and why that is precise enough.
   Give every number that the study size depends on,
