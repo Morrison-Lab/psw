@@ -8,9 +8,10 @@ Preliminary data can show that:
 - the outcome varies by a certain amount,
   which tells you how large the study has to be.
 
-Then say how precise your answer will be.
+Say how precise your answer will be.
 Decide how narrow the [confidence interval](defining-terms.qmd#def-confidence-interval) has to be to answer the question,
-and compute the study size that would give that interval [@rothman2018planning].
+and say why.
+Then compute the study size that would give that interval [@rothman2018planning].
 Give every number that goes into the computation,
 so that a reviewer can repeat it.
 If the call asks for a [power](@sds:def-power) calculation, give that too,
@@ -40,11 +41,19 @@ The team from @exm-proposal-opening explains the number of births in its first a
 > 386 births in each group will give a 95% [confidence interval](defining-terms.qmd#def-confidence-interval)
 > that reaches about 100 g on each side of the estimated difference.
 > The interval from 1986 reaches 205 g on each side.
+> The hospital has told us that a difference of less than 100 g would not change
+> which patients it offers extra prenatal visits.
+> If the estimated difference is again about 284 g,
+> the whole new interval will lie above 100 g.
 
 The [*P* value](@sds:def-p-value) in the ❌ version does not tell the reviewer
 how many births the study needs or how precise its answer will be.
 The ✅ version uses the same data to answer both questions,
+says why 100 g is precise enough,
 states its assumption,
 and gives the numbers that a reviewer needs to check it.
+A real proposal would also say how the 1986 births were chosen.
+Of the 189 babies, 59 (31%) weighed less than 2,500 g,
+so these births may not represent the hospital's births.
 
 :::

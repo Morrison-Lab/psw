@@ -34,7 +34,7 @@ The team from @exm-proposal-opening drafts its aims.
 > 1. Estimate the difference in mean birth weight
 >    between babies whose mothers smoked during pregnancy and babies whose mothers did not,
 >    to within about 100 g,
->    from the records of 772 recent births.
+>    from the records of 772 recent births, 386 in each group.
 > 2. Of the patients who smoke at their first prenatal visit,
 >    measure the percentage who still smoke at their last one,
 >    from a questionnaire that we will give at both visits.
@@ -45,5 +45,7 @@ the third ❌ aim has nothing to test.
 Each ✅ aim names a number that it will produce and the source of the data.
 The two ✅ aims use different data,
 so either one can succeed if the other fails.
+The first ✅ aim describes a difference.
+It does not claim that smoking causes the difference.
 
 :::

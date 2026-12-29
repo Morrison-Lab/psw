@@ -1143,19 +1143,21 @@ Follow its link for the reasons and the exceptions.
   turn the first aim into a comparison,
   or leave the dependent aim for the next study.
 - [Say what each piece of preliminary data implies for an aim](research-proposals.qmd#preliminary-data).
-  Say how precise the answer will be,
-  with every number that the study size depends on,
+  Say how precise the answer will be, and why that is precise enough.
+  Give every number that the study size depends on,
   and do not plan as if the preliminary estimate were the truth.
 - [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
   Choose aims that would teach the reader something
-  whether the answer is large enough to matter or close to zero.
+  whether the answer is large enough to matter or is clearly too small to matter.
+  Plan a study large enough to tell the two apart.
   Name the problem most likely to stop each aim,
   how you would notice it,
   and what you would do instead.
 - [Describe the same plan in every document of an application](research-proposals.qmd#same-plan-everywhere):
   the same aims, the same numbers, and a budget that pays for each promise.
   When you apply again, say at the start what you changed,
-  and answer each criticism with facts.
+  answer each criticism with facts,
+  and do not argue that the earlier review was wrong.
 
 {{< slidebreak >}}
 

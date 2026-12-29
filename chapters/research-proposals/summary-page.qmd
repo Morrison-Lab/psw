@@ -20,7 +20,7 @@ Give the page four parts, in this order [@monte2018aims]:
    what people will know or be able to do when the work is finished,
    and what study would come next.
 
-Open with the specific problem, not with the size of the whole field.
+Open with the specific problem, not with the size of the whole field [@monte2018aims].
 A reader of the first sentence should be able to guess what you will study.
 
 Some of the reviewers will work in other fields [@bourne2006grants, rule 6].

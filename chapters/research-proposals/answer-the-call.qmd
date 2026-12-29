@@ -6,7 +6,7 @@ Read all of it before you write.
   If it does not, apply to a program that it fits [@bourne2006grants, rule 3].
 - **List every requirement:**
   the sections, the page limits, the fonts, and the deadlines,
-  including the earlier deadline that your own institution may set.
+  including the earlier deadline that your own institution may set [@yuan2016fellowship, rule 1].
   Some funders reject an application that breaks the format rules
   before anyone reviews the science [@bourne2006grants, rule 4].
 - **Copy out the review criteria.**
@@ -17,14 +17,16 @@ Read all of it before you write.
   ask your advisor for the department's rules
   and for a recent proposal that the committee approved.
 
-Reviewers look hard at the plan.
-One study looked at more than 123,700 applications to the National Institutes of Health (NIH) in the United States.
+One study covered more than 123,700 applications to the National Institutes of Health (NIH) in the United States.
 All were for its R01 research project grants, from the fiscal years 2010 to 2013.
-It compared the reviewers' scores on five criteria with their overall score [@eblen2016criterion].
+The study compared the reviewers' scores on five criteria with their overall score [@eblen2016criterion].
 The score for the research plan predicted the overall score best,
 and the score for the importance of the problem came second.
 The same order held for which applications were funded.
-The criteria change:
-since January 2025, NIH has scored
+The criteria change.
+For research project grants due since 25 January 2025, reviewers score
 [the importance of the research, and its rigor and feasibility](https://grants.nih.gov/policy-and-compliance/policy-topics/peer-review/simplifying-review/framework).
+NIH fellowships due since that date have
+[their own three criteria](https://grants.nih.gov/policy-and-compliance/policy-topics/peer-review/revisions-nih-fellowship-application-review-process/reviewer-guidance),
+which are about the candidate, the training plan, and the support that the candidate will get.
 So use the criteria in the current call, not the ones in an old application.

@@ -20,8 +20,7 @@ A research proposal asks someone to approve or pay for work that you have not do
 Its reader may sit on a funder's review panel,
 a fellowship committee,
 or your thesis committee.
-From the proposal alone,
-that reader decides whether the question is worth answering
+That reader decides whether the question is worth answering
 and whether your plan would answer it.
 
 Much of the advice in this chapter comes from four guides to grant writing
@@ -30,7 +29,7 @@ Their authors work mostly in biomedical research in the United States,
 so check their advice about format against the rules of your own funder or department.
 The examples are ours.
 They describe a made-up proposal to a hospital,
-but every number about births in them comes from real data.
+but every number about the 1986 births in them comes from real data.
 
 # Write for the reviewer
 
