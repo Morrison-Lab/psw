@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:13:23 (PST)
+Last modified: 2026-12-29 09:38:13 (PST)
 
 > **NOTE:**
 >
@@ -57,10 +57,10 @@ Each rule is in one of three groups:
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
-| [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
+| [Word choice](chapters/word-choice.llms.md) | 9 | 6 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **210** | **129** |
+| **All chapters** | **152** | **211** | **129** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -276,6 +276,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Use no symbol that the statement does not need](chapters/theorems.llms.md#use-no-symbol-that-the-statement-does-not-need) | A symbol that appears only once in a theorem, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Minimize unnecessary jargon](chapters/word-choice.llms.md#minimize-unnecessary-jargon) | A listed jargon word |
 | [Word choice](chapters/word-choice.llms.md) | [Write about people in a formal register](chapters/word-choice.llms.md#write-about-people-in-a-formal-register) | A listed phrase, such as “whatever your background” |
+| [Word choice](chapters/word-choice.llms.md) | [Use “fewer” for a count and “less” for an amount](chapters/word-choice.llms.md#fewer-and-less) | “less” right before a plural noun, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Name a group instead of saying what it is not](chapters/word-choice.llms.md#name-a-group) | “that are not” or “that is not” at the end of a title or clause |
 | [Word choice](chapters/word-choice.llms.md) | [Name the referent when a closer noun could take the pronoun](chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) | “it” or “this” after two nouns, for a reader to judge |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |

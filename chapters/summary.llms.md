@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:13:23 (PST)
+Last modified: 2026-12-29 09:38:13 (PST)
 
 > **NOTE:**
 >
@@ -404,6 +404,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
 - In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
 - [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
+- [Use “fewer” for items that you count](../chapters/word-choice.llms.md#fewer-and-less), and “less” for an amount that you measure: “fewer chicks”, but “less feed” and “less than 5 years”.
 - [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
 - [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
 - [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.

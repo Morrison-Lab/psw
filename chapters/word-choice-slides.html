@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 09:13:23 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 09:38:13 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -533,14 +533,39 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </section>
 <section class="slide level2">
 
-<h3 data-number="2.4" id="choose-each-preposition-on-purpose"><span class="header-section-number">2.4</span> Choose each preposition on purpose</h3>
+<h3 data-number="2.4" id="fewer-and-less"><span class="header-section-number">2.4</span> Use “fewer” for a count and “less” for an amount</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+<p>Use “fewer” for items that you count, and use “less” for an amount that you measure <span class="citation" data-cites="microsoft_less_fewer">(<a href="#/references" role="doc-biblioref" onclick="">Microsoft, n.d.</a>)</span>: “fewer chicks”, but “less feed”.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-fewer-and-less" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Counting chicks)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> hold the weights of 50 chicks at birth and of 45 chicks on day 21.</p>
+<blockquote>
+<p>❌ Less chicks were weighed on day 21 than at birth.</p>
+<p>✅ Fewer chicks were weighed on day 21 than at birth.</p>
+</blockquote>
+</div>
+<p>Write “less than” in these cases, even beside a plural noun such as “years”:</p>
+<ul>
+<li><strong>A measurement with a unit:</strong> “less than 5 years”, “less than 10 mg”, and “less than $1000” <span class="citation" data-cites="merriam_fewer_less">(<a href="#/references" role="doc-biblioref" onclick="">Merriam-Webster, n.d.</a>)</span>.</li>
+<li><strong>A number by itself:</strong> “a <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref">p-value</a> less than 0.05”.</li>
+</ul>
+<p>Usage guides do not settle which word a percentage takes <span class="citation" data-cites="lawprose_less_fewer">(<a href="#/references" role="doc-biblioref" onclick="">LawProse, n.d.</a>)</span>. We choose the word by what the percentage is a share of. Items that you count take “fewer”: “fewer than 5% of the students”. An amount takes “less”: “less than 5% of the variation”.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="2.5" id="choose-each-preposition-on-purpose"><span class="header-section-number">2.5</span> Choose each preposition on purpose</h3>
 </section>
 <section class="slide level2">
 
 <p>A preposition states a relationship between two things. Small words such as <em>of</em>, <em>for</em>, <em>with</em> and <em>using</em> are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.</p>
 <p>For each preposition, ask what relationship it states. If you cannot answer in one phrase, replace it with a verb that names the relationship.</p>
 <div id="exm-prepositions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Naming the relationship)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Naming the relationship)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The error of the prediction is large.</p>
 <p>✅ The prediction misses the observed outcome by a large amount.</p>
@@ -597,7 +622,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </ol>
 <p>Check that the name covers exactly the group you mean. A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that is not increasing need not be decreasing, so “decreasing functions” cannot replace “functions that are not increasing”. <!-- check-term-links: allow: the sentence before links the term, and these are quoted phrases --></p>
 <div id="exm-name-a-group" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5</strong></span> &nbsp;</p>
 <!-- no-figure: two wordings of a title; nothing to plot -->
 <!-- check-example-placement: allow: the example illustrates the section's writing rule, which is prose and has no div -->
 <section id="naming-the-second-group-in-a-title" class="slide level2" data-number="4">
@@ -625,14 +650,14 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>Name the input in the sentence or its context, so the reader can tell a value from the function. <!-- check-term-links: allow --></p>
 <p>The same rule applies to symbols. Write a function with its argument, such as <span class="math inline">\(\truemeanf{\predvar}\)</span>, not the bare function name, unless the sentence is about the function as a whole and the page has said so. A symbol in a sentence should look like the same symbol in the display equation it refers to.</p>
 <div id="exm-full-phrase" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Writing the full phrase and the argument)</strong></span> The display equation is <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 6 (Writing the full phrase and the argument)</strong></span> The display equation is <span class="math inline">\(\Outvar = \truemeanf{\predvar} + \noise\)</span>.</p>
 <blockquote>
 <p>❌ The outcome variable is the true mean function plus noise. <!-- check-term-links: allow --></p>
 <p>✅ The outcome variable is the true mean function of the outcome variable given the input value <span class="math inline">\(\predvar\)</span>, namely <span class="math inline">\(\truemeanf{\predvar}\)</span>, plus noise.</p>
 </blockquote>
 </div>
 <div id="exm-function-named-in-full" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Naming a function in full)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Naming a function in full)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The cost is convex in the parameters.</p>
 <p>✅ The cost <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> is convex in the parameters.</p>
@@ -678,7 +703,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 
 <p>Do not use “above” or “below” for a position in a document. The same source renders as a web page, a slide deck and a handout, and each format orders and breaks the content differently, so “above” can point at nothing, or at the wrong thing. Style guides advise “earlier” or “preceding” and “later” or “following” for a position in a document <span class="citation" data-cites="google2025style google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “above”; <a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “below”)</span>. Prefer the label of the result, figure, table or section, because a label tells the reader what to find and survives a reordering.</p>
 <div id="exm-position-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Replacing “above” with a label)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Replacing “above” with a label)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The next figure draws the fits behind the table above.</p>
 <p>✅ The next figure draws the fits behind <code>@tbl-fits</code>.</p>
@@ -695,7 +720,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 <p>Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, “Timeless documentation”)</span> and says of “currently”: “Avoid because this word is implied” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “currently”)</span>. Say which date, version or release the statement holds for.</p>
 <p>The guide does not list “recently”, but it fails the same way. In course notes it also fails when pages reorder, because “recently” assumed an order of lectures that the page does not fix.</p>
 <div id="exm-time-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A missing <em>that</em> is a common cause of garden-path sentences, as we recently saw.</p>
 <p>✅ A missing <em>that</em> is a common cause of garden-path sentences, as <a href="../chapters/grammar.html#avoid-garden-path-sentences">Avoid garden-path sentences</a> shows.</p>
@@ -710,7 +735,7 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 
 <p>The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>, point 9)</span>. So avoid using “this” or “also” in two sentences in a row.</p>
 <div id="exm-sticky-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This model also fits the training data well. This fit also holds on the test set.</p>
 <p>✅ The model also fits the training data well. Its fit carries over to the test set.</p>
@@ -1117,6 +1142,15 @@ Google. n.d. <em>Google Developer Documentation Style Guide</em>. Web page. <a h
 </div>
 <div id="ref-knuth1987mathematical" class="csl-entry" role="listitem">
 Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. <em>Mathematical Writing</em>. <a href="https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf">https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf</a>.
+</div>
+<div id="ref-lawprose_less_fewer" class="csl-entry" role="listitem">
+LawProse. n.d. <em><span>LawProse</span> Lesson #144: <span>“Less”</span> Vs. <span>“Fewer”</span></em>. Web page. <a href="https://www.lawprose.org/lawprose-lesson-144-less-vs-fewer/">https://www.lawprose.org/lawprose-lesson-144-less-vs-fewer/</a>.
+</div>
+<div id="ref-merriam_fewer_less" class="csl-entry" role="listitem">
+Merriam-Webster. n.d. <em>Fewer Vs. Less</em>. Web page. <a href="https://www.merriam-webster.com/grammar/fewer-vs-less">https://www.merriam-webster.com/grammar/fewer-vs-less</a>.
+</div>
+<div id="ref-microsoft_less_fewer" class="csl-entry" role="listitem">
+Microsoft. n.d. <em>Less Vs. Fewer Vs. Under</em>. Microsoft Writing Style Guide. <a href="https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under">https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under</a>.
 </div>
 <div id="ref-wikipedia_history_of_english" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026. <em>History of <span>English</span> — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/History_of_English">https://en.wikipedia.org/wiki/History_of_English</a>.

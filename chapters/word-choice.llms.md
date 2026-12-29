@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:13:23 (PST)
+Last modified: 2026-12-29 09:38:13 (PST)
 
 > **NOTE:**
 >
@@ -202,7 +202,28 @@ The plural and the filler phrases built on it (“a number of things”, “othe
 
 If you cannot name the object, quantity, step or idea, the sentence is not yet ready to write.
 
-## 2.4 Choose each preposition on purpose
+## 2.4 Use “fewer” for a count and “less” for an amount
+
+Use “fewer” for items that you count, and use “less” for an amount that you measure ([Microsoft, n.d.](#ref-microsoft_less_fewer)): “fewer chicks”, but “less feed”.
+
+> **NOTE:**
+>
+> **Example 3 (Counting chicks)**  
+>
+> R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) hold the weights of 50 chicks at birth and of 45 chicks on day 21.
+>
+> > ❌ Less chicks were weighed on day 21 than at birth.
+> >
+> > ✅ Fewer chicks were weighed on day 21 than at birth.
+
+Write “less than” in these cases, even beside a plural noun such as “years”:
+
+- **A measurement with a unit:** “less than 5 years”, “less than 10 mg”, and “less than \$1000” ([Merriam-Webster, n.d.](#ref-merriam_fewer_less)).
+- **A number by itself:** “a [p-value](https://morrison-lab.github.io/sds/inference.html#def-p-value) less than 0.05”.
+
+Usage guides do not settle which word a percentage takes ([LawProse, n.d.](#ref-lawprose_less_fewer)). We choose the word by what the percentage is a share of. Items that you count take “fewer”: “fewer than 5% of the students”. An amount takes “less”: “less than 5% of the variation”.
+
+## 2.5 Choose each preposition on purpose
 
 A preposition states a relationship between two things. Small words such as *of*, *for*, *with* and *using* are easy to reach for by reflex, and each one can stand for many different relationships (ownership, purpose, cause, part and whole, tool, source). When the sentence does not say which relationship it means, the reader has to guess. Readers who are learning English, and readers who read literally, guess worst.
 
@@ -210,7 +231,7 @@ For each preposition, ask what relationship it states. If you cannot answer in o
 
 > **NOTE:**
 >
-> **Example 3 (Naming the relationship)**  
+> **Example 4 (Naming the relationship)**  
 >
 > > ❌ The error of the prediction is large.
 > >
@@ -266,7 +287,7 @@ Check that the name covers exactly the group you mean. A [function](https://morr
 
 > **NOTE:**
 >
-> **Example 4**  
+> **Example 5**  
 >
 > # 4 Naming the second group in a title
 >
@@ -290,7 +311,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 5 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
+> **Example 6 (Writing the full phrase and the argument)** The display equation is $\Outvar = \truemeanf{\predvar} + \noise$.
 >
 > > ❌ The outcome variable is the true mean function plus noise.
 > >
@@ -298,7 +319,7 @@ The same rule applies to symbols. Write a function with its argument, such as $\
 
 > **NOTE:**
 >
-> **Example 6 (Naming a function in full)**  
+> **Example 7 (Naming a function in full)**  
 >
 > > ❌ The cost is convex in the parameters.
 > >
@@ -334,7 +355,7 @@ Do not use “above” or “below” for a position in a document. The same sou
 
 > **NOTE:**
 >
-> **Example 7 (Replacing “above” with a label)**  
+> **Example 8 (Replacing “above” with a label)**  
 >
 > > ❌ The next figure draws the fits behind the table above.
 > >
@@ -350,7 +371,7 @@ The guide does not list “recently”, but it fails the same way. In course not
 
 > **NOTE:**
 >
-> **Example 8 (Replacing “recently” with a pointer)**  
+> **Example 9 (Replacing “recently” with a pointer)**  
 >
 > > ❌ A missing *that* is a common cause of garden-path sentences, as we recently saw.
 > >
@@ -362,7 +383,7 @@ The Stanford course notes on mathematical writing say to “avoid words like ‘
 
 > **NOTE:**
 >
-> **Example 9 (Spacing out “this” and “also”)**  
+> **Example 10 (Spacing out “this” and “also”)**  
 >
 > > ❌ This model also fits the training data well. This fit also holds on the test set.
 > >
@@ -379,5 +400,11 @@ Back to top
 Google. n.d. *Google Developer Documentation Style Guide*. Web page. <https://developers.google.com/style>.
 
 Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. *Mathematical Writing*. <https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf>.
+
+LawProse. n.d. *LawProse Lesson \#144: “Less” Vs. “Fewer”*. Web page. <https://www.lawprose.org/lawprose-lesson-144-less-vs-fewer/>.
+
+Merriam-Webster. n.d. *Fewer Vs. Less*. Web page. <https://www.merriam-webster.com/grammar/fewer-vs-less>.
+
+Microsoft. n.d. *Less Vs. Fewer Vs. Under*. Microsoft Writing Style Guide. <https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under>.
 
 Wikipedia contributors. 2026. *History of English — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/History_of_English>.
