@@ -4,7 +4,7 @@ Two concepts that happen to be equivalent are different concepts,
 however often they coincide.
 Give each its own definition, an example after each,
 and a theorem showing that they agree
-(see the [Put only the defining equation in a definition, and state equivalences as results](defining-terms.qmd#put-only-the-defining-equation-in-a-definition) guideline).
+(see the [Put only the defining equation in a definition](defining-terms.qmd#put-only-the-defining-equation-in-a-definition) section).
 A test: if each name has its own natural definition,
 they are two concepts.
 For example, a loss [function](@mcs:def-function) defined as the negative log of the predicted probability of the observed class

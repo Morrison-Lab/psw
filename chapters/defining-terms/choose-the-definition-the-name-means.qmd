@@ -1,0 +1,18 @@
+When a concept has several equivalent definitions,
+define it by the one most directly tied to the plain-language meaning and the etymology of its name
+(Ezra, 2026-12-09).
+State each other definition as a result (a theorem, lemma, corollary, or proposition) after the definition,
+with its proof or a citation of one.
+For example, *[congruent](https://en.wiktionary.org/wiki/congruent)* comes from the Latin *congruere*, "to agree",
+so define integers $a$ and $b$ to be congruent modulo $n$
+when they leave the same remainder on division by $n$,
+and state as a theorem that the congruence holds exactly when $n \divides (a - b)$.
+The divisibility form is shorter and is easier to use in proofs,
+but it does not say in what way $a$ and $b$ agree.
+With the remainder form, the name tells the reader what the definition says, <!-- removed-content-ok: reworded so "the name" points at the remainder form -->
+and each other form comes with the proof that it describes the same concept.
+As of 2026-12-22, mcs [defines congruence](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) by remainders. <!-- removed-content-ok: mcs has since moved its definition from the divisibility form to the remainder form -->
+When the name's meaning does not pick one form,
+for example because the name is a person's name,
+choose by the rule for equivalent defining expressions
+in the [Write the defining expression with the highest-level macros available](#use-the-highest-level-macros) section.

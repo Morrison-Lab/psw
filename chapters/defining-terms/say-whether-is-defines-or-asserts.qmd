@@ -1,0 +1,60 @@
+In mathematics, $\eqdef$ marks a definition
+and $=$ marks a result. <!-- hybrid-ok: the sentence names two symbols, and states no condition -->
+Prose often puts the verb "is" in place of both symbols.
+Grammar has a name for this use of "is":
+
+::: {#def-copula}
+
+## Copula
+
+A **copula** is a word, in English usually a form of the verb "to be",
+that links the subject of a sentence to a description of it
+[@wiktionary_copula; @wikipedia_copula_linguistics].
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a grammatical term, with no mathematical form -->
+
+:::
+
+::: {#exm-copula}
+
+## "Is" as a copula
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In "the estimate is biased", "is" is a [copula](#def-copula):
+it links "the estimate" to its description, "biased".
+
+:::
+
+::: {#exm-not-copula}
+
+## "Is" as a helping verb
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In "the estimate is shrinking", "is" is not a [copula](#def-copula):
+it helps another verb, "shrink", to form "is shrinking".
+
+:::
+
+A sentence whose verb is the [copula](#def-copula) "is" can state a definition or a result. <!-- removed-content-ok: the sentence is split, so that the definition of a copula comes before the word -->
+Inside a definition div,
+the bold [term](#def-term) with "is" defines it, as $\eqdef$ does.
+Outside one,
+write "is defined as" when a sentence restates a definition,
+and link that definition.
+When two concepts that each have their own definition turn out to agree,
+write "equals" or "is the same as",
+and link the result that proves it.
+A bare "is" between two defined concepts leaves the reader to guess
+whether the sentence is a definition or a claim that needs a proof.
+
+> ❌ [Cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) is [log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-log-loss).
+>
+> ✅ [Cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) [equals](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#thm-cross-entropy-loss-is-log-loss) [log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-log-loss).
+
+Each loss has its own definition,
+so the ✅ sentence links the theorem that proves they agree.
+
+Neither "is defined as" nor "equals" is an inflated copula such as "serves as",
+so the rule keeps the plain verbs that [Avoiding clichés](avoid-cliches.qmd) asks for.

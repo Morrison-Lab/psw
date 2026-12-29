@@ -1,0 +1,22 @@
+Define a named distribution directly,
+by its probability density [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) (pdf) or probability mass function (pmf)
+and its support.
+State any relationship to other distributions as a theorem
+proved from those definitions.
+For example, define the chi-square distribution with $\df$ degrees of freedom
+by its probability density function
+
+<!-- check-literal-math-letters: allow: f names the density function being defined, and x is its argument -->
+$$f(x) := \frac{x^{\df/2 - 1} \e{-x/2}}{2^{\df/2}\,\gammafn\paren{\df/2}}, \quad x \in (0, \infty),$$ {#eq-chi-square-density-example}
+
+and state as a theorem that, for a positive integer $\df$,
+the sum of the squares of $\df$ independent standard Gaussian random variables
+has this distribution.
+<!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
+The density function is defined for every real $\df > 0$.
+<!-- check-literal-math-letters: allow: the line states the range of the degrees of freedom in an example about definitions -->
+The theorem covers only integer $\df$.
+Defining the chi-square distribution as that sum
+turns a result into a definition,
+and leaves the reader without the density function <!-- check-term-links: allow -->
+that later calculations need.

@@ -16,7 +16,7 @@ check that its case meets every hypothesis,
 and say so where the argument cites the result.
 A definition is the mirror case:
 a condition that only a later result needs belongs in that result's hypotheses,
-as the [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section says.
+as the [State only the conditions a definition uses](defining-terms.qmd#state-only-the-conditions-a-definition-uses) section says.
 
 ::: {#exm-state-every-hypothesis}
 

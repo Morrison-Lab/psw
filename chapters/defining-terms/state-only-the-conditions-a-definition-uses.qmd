@@ -1,0 +1,15 @@
+An assumption that a later result needs belongs in that result's hypotheses, not in the definition.
+For each condition in a definition, ask what breaks without it.
+If nothing breaks, remove the condition, along with any proof step that cites it
+(Ezra, 2026-11-12).
+For example, the bias of a prediction is the expected value of its prediction error,
+where the error compares the prediction with a new outcome.
+[Linearity of expectation](https://morrison-lab.github.io/pds/expectation.html#thm-linearity-expectation) splits that expected difference
+whatever the joint distribution of the training set and the new outcome,
+so the definition needs no independence between them.
+The bias-variance decomposition uses that independence,
+so its hypotheses state it.
+
+> ❌ The bias is the expected value of the prediction error, where the new outcome is independent of the training set.
+>
+> ✅ The bias is the expected value of the prediction error.

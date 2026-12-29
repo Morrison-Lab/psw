@@ -1,0 +1,10 @@
+Each display in a definition div puts the symbol of the defined [term](#def-term) on its left.
+For example, define the per-observation [cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) with the display $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$,
+not with the bare expression $\crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$.
+A display that holds only an expression gives the term no symbol,
+so later pages cannot use it,
+and the reader cannot tell what the expression defines.
+gha's [`check-definition-equations`](https://morrison-lab.github.io/gha/reference/check-definition-equations.html) fails a definition display with no relation symbol.
+The same holds in a table:
+a formula in a "Definition" column puts the symbol of its term on the left,
+unless another column shows that symbol.

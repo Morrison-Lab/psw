@@ -1,0 +1,5 @@
+Put each special case in its own example block right after the definition,
+ordered from the most general to the most specific,
+each linking back to the definition
+or to the example it specializes
+(see [Order: general definition, then examples](#order-general-definition-then-examples)).

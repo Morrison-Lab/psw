@@ -1,0 +1,11 @@
+The symbol on the left names an object,
+and the right side expands that object's own definition.
+It does not describe the object in another way,
+because the step from one description to the other is a result.
+For example, with the conditional expectation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemean$ and its prediction error $\prederrf{\truemean}$,
+define the residual risk as $\popriskf{\truemean} = \E{\sqf{\prederrf{\truemean}}}$,
+not as $\popriskf{\truemean} = \E{\sqf{\Outvar - \E{\Outvar \mid \Predvar}}}$.
+The second form spells the function $\truemean$ out on the right
+but names it on the left,
+so a reader cannot tell whether the two sides describe the same object.
+Derive the second form from the first in a proof.
