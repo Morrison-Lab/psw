@@ -1,0 +1,30 @@
+A funder's call says what the funder will pay for
+and how it will judge the applications.
+Read all of it before you write.
+
+- **Check that your work fits the call.**
+  If it does not, apply to a program that it fits [@bourne2006grants, rule 3].
+- **List every requirement:**
+  the sections, the page limits, the fonts, and the deadlines,
+  including the earlier deadline that your own institution may set.
+  Some funders reject an application that breaks the format rules
+  before anyone reviews the science [@bourne2006grants, rule 4].
+- **Copy out the review criteria.**
+  Answer each one in a direct sentence that uses the criterion's own words,
+  so that the reviewer does not have to search for the answer or infer it [@botham2017career, rule 2].
+- **Ask for the criteria when none are published.**
+  For a thesis proposal,
+  ask your advisor for the department's rules
+  and for a recent proposal that the committee approved.
+
+Reviewers look hard at the plan.
+A study of about 123,700 applications to the U.S. National Institutes of Health (NIH),
+for the fiscal years 2010 to 2013,
+compared the reviewers' scores on five criteria with their overall score [@eblen2016criterion].
+The score for the research plan predicted the overall score best,
+and the score for the importance of the problem came second.
+The same order held for which applications were funded.
+The criteria change:
+since January 2025, NIH has scored
+[the importance of the research, and its rigor and feasibility](https://grants.nih.gov/policy-and-compliance/policy-topics/peer-review/simplifying-review/framework).
+So use the criteria in the current call, not the ones in an old application.

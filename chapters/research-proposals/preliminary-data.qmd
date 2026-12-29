@@ -1,0 +1,50 @@
+Preliminary data are the data that you already have when you write the proposal.
+For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2].
+A graph with no such sentence leaves the reviewer to guess why it is there.
+Preliminary data can show that:
+
+- you can recruit the people, or get the records or the material;
+- your method works when you use it;
+- the outcome varies by a certain amount,
+  which tells you how large the study has to be.
+
+Then say how precise your answer will be.
+Decide how narrow the [confidence interval](defining-terms.qmd#def-confidence-interval) has to be to answer the question,
+and compute the study size that would give that interval [@rothman2018planning].
+Give every number that goes into the computation,
+so that a reviewer can repeat it.
+If the call asks for a power calculation, give that too,
+and say why the difference that you chose to detect would matter.
+
+Do not plan the study as if the preliminary estimate were the truth.
+A small study gives a wide interval,
+and the true value may be far from the estimate.
+
+::: {#exm-preliminary-data}
+
+# Planning a study size from earlier data
+
+<!-- no-figure: the example compares two passages about study size -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- MASS::birthwt in R: SDs 659.6 (74 smokers) and 752.7 (115 others). With n per group, the half-width is qt(0.975, 2 * n - 2) * sqrt((659.6^2 + 752.7^2) / n), which is 100.0 at n = 386. The 1986 Welch interval has half-width 205.2. -->
+
+The team from @exm-proposal-opening explains the number of births in its first aim.
+
+> ❌ Our preliminary data show a significant effect of smoking on birth weight (*P* = 0.007),
+> which demonstrates the feasibility of our approach.
+>
+> ✅ In the 1986 data,
+> the [standard deviation](@pds:def-sd) of birth weight was 660 g for the 74 babies whose mothers smoked
+> and 753 g for the 115 other babies.
+> If birth weights vary as much now,
+> 386 births in each group will give a 95% confidence interval
+> that reaches about 100 g on each side of the estimated difference.
+> The interval from 1986 reaches 205 g on each side.
+
+The *P* value in the ❌ version does not tell the reviewer
+how many births the study needs or how precise its answer will be.
+The ✅ version uses the same data to answer both questions,
+states its assumption,
+and gives the numbers that a reviewer needs to check it.
+
+:::

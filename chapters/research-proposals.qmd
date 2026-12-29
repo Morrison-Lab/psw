@@ -1,0 +1,67 @@
+---
+title: "Writing a research proposal"
+format:
+  html: default
+  revealjs:
+    output-file: research-proposals-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: research-proposals-handout.pdf
+  docx:
+    output-file: research-proposals.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of proposals, which no figure shows -->
+
+A research proposal asks someone to approve or pay for work that you have not done yet.
+Its reader may sit on a funder's review panel,
+a fellowship committee,
+or your thesis committee.
+From the proposal alone,
+that reader decides whether the question is worth answering
+and whether your plan would answer it.
+
+Much of the advice in this chapter comes from four guides to grant writing
+[@bourne2006grants; @yuan2016fellowship; @botham2017career; @monte2018aims].
+Their authors work mostly in biomedical research in the United States,
+so check their advice about format against the rules of your own funder or department.
+The examples are ours.
+They describe a made-up proposal to a hospital,
+but every number about births in them comes from real data.
+
+# Write for the reviewer
+
+## Answer the call's questions where a reviewer looks for them {#answer-the-call}
+
+{{< include research-proposals/answer-the-call.qmd >}}
+
+## Write the one-page summary first {#summary-page}
+
+{{< include research-proposals/summary-page.qmd >}}
+
+# State the aims
+
+## Name what each aim will produce {#aim-products}
+
+{{< include research-proposals/aim-products.qmd >}}
+
+## Let each aim succeed without the others {#independent-aims}
+
+{{< include research-proposals/independent-aims.qmd >}}
+
+# Show that the plan can work
+
+## Say what your earlier data imply for the plan {#preliminary-data}
+
+{{< include research-proposals/preliminary-data.qmd >}}
+
+## Say what you would conclude from each possible answer {#each-possible-answer}
+
+{{< include research-proposals/each-possible-answer.qmd >}}
+
+# Describe the same plan in every document {#same-plan-everywhere}
+
+{{< include research-proposals/same-plan-everywhere.qmd >}}

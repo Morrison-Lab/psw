@@ -1,0 +1,54 @@
+Many funders ask for a one-page summary of the proposal.
+NIH calls it the Specific Aims page.
+Write it before the rest of the proposal, even when nobody asks for it:
+a colleague can read one page quickly,
+and you find out whether the idea makes sense
+before you spend weeks on the details [@yuan2016fellowship, rule 4].
+
+Give the page four parts, in this order [@monte2018aims]:
+
+1. **The problem:**
+   what is known,
+   and the gap in that knowledge that you will fill.
+2. **Your solution:**
+   what you will do about the gap,
+   why that is the right approach,
+   and why you can carry it out.
+3. **The aims:**
+   the two to four pieces of work that make up the solution.
+4. **What will change:**
+   what people will know or be able to do when the work is finished,
+   and what study would come next.
+
+Open with the specific problem, not with the size of the whole field.
+A reader of the first sentence should be able to guess what you will study.
+
+Some of the reviewers will work in other fields [@bourne2006grants, rule 6].
+So give the page to a scientist who does not know your topic,
+and ask them to tell you the problem, the solution, and what will change.
+If they cannot, revise the page before you write anything else.
+
+::: {#exm-proposal-opening}
+
+# Opening a proposal about birth weight
+
+<!-- no-figure: the example compares two opening passages -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The numbers are from MASS::birthwt in R: t.test(bwt ~ smoke) gives means 3055.7 and 2771.9, and an interval for the difference of 78.6 to 489.0. -->
+
+Suppose a team asks a hospital to pay for a study of smoking and birth weight.
+The hospital's earlier data are the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
+
+> ❌ Low birth weight is a serious problem that affects many families.
+> Many factors contribute to it, and more research is needed.
+>
+> ✅ In data on 189 births at this hospital in 1986,
+> babies whose mothers smoked during pregnancy weighed 284 g less on average than other babies.
+> With so few births, the difference is uncertain:
+> its 95% [confidence interval](defining-terms.qmd#def-confidence-interval) runs from 79 g to 489 g.
+> We will estimate the difference about twice as precisely, from recent births.
+
+After the ❌ version, the team could propose almost any study.
+The ✅ version says what is known, what is missing, and what the team will do.
+
+:::

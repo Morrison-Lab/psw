@@ -308,6 +308,13 @@ turn-a-presupposition-into-an-explicit-entailment,Turn a presupposition into an 
 do-not-presuppose-what-the-reader-has-not-encountered,Do not presuppose what the reader has not encountered,referring-to-terms.qmd,do-not-presuppose-what-the-reader-has-not-encountered,2026-12-17,psw#820,,,check-definite-antecedents,
 the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to be unique",referring-to-terms.qmd,the-claims-uniqueness,2026-12-17,psw#843,,,,"""the"" before ""minimizer"" and similar words, for a reader to judge"
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
+answer-the-call,Answer the call's questions where a reviewer looks for them,research-proposals.qmd,answer-the-call,2026-12-28,psw#1101,,,,no
+summary-page,Write the one-page summary first,research-proposals.qmd,summary-page,2026-12-28,psw#1101,,,,no
+aim-products,Name what each aim will produce,research-proposals.qmd,aim-products,2026-12-28,psw#1101,,,,"An aim that starts with ""explore"", ""investigate"", or ""study"""
+independent-aims,Let each aim succeed without the others,research-proposals.qmd,independent-aims,2026-12-28,psw#1101,,,,no
+preliminary-data,Say what your earlier data imply for the plan,research-proposals.qmd,preliminary-data,2026-12-28,psw#1101,,,,A study size with no interval width or power beside it
+each-possible-answer,Say what you would conclude from each possible answer,research-proposals.qmd,each-possible-answer,2026-12-28,psw#1101,,,,no
+same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
 format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"
 sd-not-se,"Describe how much the data vary with the SD, not the standard error",reporting-statistics.qmd,sd-not-se,2026-12-25,psw#950,,,,"""±"", or a standard error beside a mean of the data"
 planned-or-exploratory,Say which analyses were planned and which are exploratory,reporting-statistics.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A document that never says ""planned"" or ""exploratory"""

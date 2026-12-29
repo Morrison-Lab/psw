@@ -1,0 +1,18 @@
+You do not know yet what the study will find.
+For each aim,
+write down what you would conclude if the answer were:
+
+- large enough to matter;
+- close to zero, with a narrow interval;
+- too uncertain to tell.
+
+Choose aims for which either of the first two answers would teach the reader something.
+The third answer teaches little,
+so plan a study that is [large enough](#preliminary-data) to avoid it.
+
+Then name the problem that is most likely to stop each aim.
+Say how you would notice the problem,
+and what you would do instead.
+A reviewer may think of the same problem,
+and the proposal has to answer for you,
+because you will not be in the room.

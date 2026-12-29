@@ -35,6 +35,7 @@ project:
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
     - "!chapters/referring-to-terms/"
+    - "!chapters/research-proposals/"
     - "!chapters/slides-posters-figures/"
     - "!chapters/software-text/"
     - "!chapters/statistical-terms/"
@@ -130,6 +131,7 @@ website:
           - chapters/reporting-statistics.qmd
           - chapters/manuscript-submission.qmd
           - chapters/answering-reviewers.qmd
+          - chapters/research-proposals.qmd
           - chapters/slides-posters-figures.qmd
       - section: "The writing process"
         contents:
