@@ -3,7 +3,8 @@ check four conditions:
 
 - **You know enough about the topic or the methods.**
   If you can judge only part of the manuscript,
-  tell the editor which part before you accept.
+  tell the editor which part
+  before you accept.
 - **You can meet the deadline.**
   If you cannot,
   say so at once,

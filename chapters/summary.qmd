@@ -1136,7 +1136,8 @@ Follow its link for the reasons and the exceptions.
   If the main claim cannot be saved,
   explain why in full,
   and leave out the comments on wording.
-  When you review a revision, raise any problem that the revision caused.
+  When you review a revision,
+  raise any problem that the revision caused.
   Raise a problem that you missed the first time
   only if it is a major one,
   and say that you missed it.
@@ -1157,7 +1158,8 @@ Follow its link for the reasons and the exceptions.
   Say what you did not understand,
   do not guess at who the authors are or at their motives, experience, or first language,
   and do not hide a serious problem in a mild phrase.
-  Reread the review as if you were the author.
+  Reread the review
+  as if you were the author.
   If the journal hides reviewers' names,
   check that the review does not reveal yours.
 - [Give the editor the same judgment as the authors](peer-reviews.qmd#same-judgment-to-the-editor).

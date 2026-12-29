@@ -28,5 +28,6 @@ When you review a revised manuscript,
 check the changes against your first comments.
 Raise any problem that the revision caused.
 If you find a problem that you missed the first time,
-raise it only if it is a major one,
+raise it only
+if it is a major one,
 and say that you missed it.

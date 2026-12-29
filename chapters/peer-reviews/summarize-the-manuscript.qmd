@@ -11,7 +11,8 @@ If your summary is wrong,
 the authors learn that their text misled a careful reader,
 and they can see which of your comments come from that misreading.
 Name real strengths, not polite ones,
-because the authors need to know what to keep when they revise.
+because the authors need to know what to keep
+when they revise.
 
 ::: {#exm-review-summary}
 
