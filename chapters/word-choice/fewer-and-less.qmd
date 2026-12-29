@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
 
 Use "fewer" for items that you count,
-and use "less" for an amount that you measure [@ama2012fewer]:
+and use "less" for an amount that you measure [@microsoft_less_fewer]:
 "fewer chicks", but "less feed".
 
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
@@ -21,12 +21,13 @@ and of 45 chicks on day 21.
 
 :::
 
-A plural noun can still name an amount.
-These cases take "less than":
+Write "less than" in these cases,
+even beside a plural noun such as "years":
 
 - **A measurement with a unit:** "less than 5 years", "less than 10 mg", and "less than \$1000" [@merriam_fewer_less].
 - **A number by itself:** "a [p-value](@sds:def-p-value) less than 0.05".
 
-For a percentage, look at what it is a percentage of:
-"fewer than 5% of the students",
-but "less than 5% of the variation".
+Usage guides do not settle which word a percentage takes [@lawprose_less_fewer].
+We choose the word by what the percentage is a share of.
+Items that you count take "fewer": "fewer than 5% of the students".
+An amount takes "less": "less than 5% of the variation".
