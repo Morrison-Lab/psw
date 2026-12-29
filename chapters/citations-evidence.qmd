@@ -11,6 +11,25 @@ format:
     output-file: citations-evidence.docx
 ---
 
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Two AI tools drafted this chapter.
+GitHub Copilot drafted the first version.
+The text that remains from it is in these sections:
+
+- "What makes a citation relevant"
+- "What makes a source trustworthy"
+- "Best practices"
+- "Common citation errors to avoid"
+- "Examples"
+- "Conclusion" <!-- check-term-links: allow: the title of a section, not a use of the term -->
+
+Claude, an AI model made by Anthropic, drafted the rest.
+It also revised some of the text by Copilot.
+The author reviews each change to the chapter before it is published.
+:::
+
 <!-- check-page-figures: allow: this page gives rules for citing and crediting sources, and no figure shows an idea of it -->
 
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.

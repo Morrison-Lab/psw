@@ -11,6 +11,20 @@ format:
     output-file: defining-terms.docx
 ---
 
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Three AI tools drafted this chapter.
+GitHub Copilot drafted the first version.
+Most of "Why examples matter" and "Mathematical statements require examples" remains from it, <!-- check-term-links: allow: the title of a section, not a use of the term -->
+as do shorter passages in other sections.
+Antigravity, a coding tool made by Google, drafted some of the advice on the order of definitions
+in the introduction, "Guidelines for defining terms", and "Order: general definition, then examples".
+Claude, an AI model made by Anthropic, drafted the rest.
+It also revised some of the text by the other two tools.
+The author reviews each change to the chapter before it is published.
+:::
+
 <!-- check-page-figures: allow: the examples are paired text rules about wording definitions, with no data or model to plot -->
 
 ::: {.content-visible when-format="docx"}

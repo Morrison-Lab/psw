@@ -11,8 +11,11 @@ format:
     output-file: manuscript-submission.docx
 ---
 
+{{< include _claude-disclaimer.qmd >}}
+
 <!-- check-page-figures: allow: the examples compare the wording of sentences -->
 
+<!-- check-stranded-transitions: allow: the notice above is a box, and the text below still opens the chapter -->
 This chapter collects the conventions that journals expect
 of a research manuscript at submission.
 Apply them by default, without waiting for a reviewer to ask.
