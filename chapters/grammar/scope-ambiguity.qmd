@@ -1,3 +1,5 @@
+<!-- check-page-figures: allow: the text is about how words group, which no figure would show -->
+
 ::: {#def-scope-ambiguity}
 
 ## Scope ambiguity
@@ -43,6 +45,9 @@ and the reader cannot ask which one you meant.
 Decide which grouping you mean,
 and rewrite the phrase with a preposition or a relative clause
 so that only that grouping fits.
+When two of the words form a [compound modifier](#def-compound-modifier),
+a hyphen can also fix the grouping,
+as the [Hyphenate a compound modifier before its noun](#hyphenate-a-compound-modifier-before-its-noun) section shows later on this page.
 When every modifier is a noun,
 the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section
 gives the same advice.

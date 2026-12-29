@@ -1,0 +1,116 @@
+<!-- check-page-figures: allow: the text is about how words group, which no figure would show -->
+
+::: {#def-compound-modifier}
+
+### Compound modifier
+
+A **compound modifier** is a group of two or more words
+that describes a noun as a single adjective would
+[@wikipedia_compound_modifier; @wiktionary_compound_modifier].
+
+<!-- no-figure: a grouping of words has nothing to plot -->
+<!-- def-prose-ok: a grammatical term, with no mathematical form -->
+
+:::
+
+::: {#exm-compound-or-separate}
+
+### Telling a compound modifier from separate adjectives
+
+<!-- no-figure: a grouping of words has nothing to plot -->
+
+- **A small-sample correction:** "small" describes the sample, not the correction,
+  so "small-sample" is a [compound modifier](#def-compound-modifier).
+- **A large retrospective study:** each adjective describes the study by itself,
+  so the two adjectives are not a compound modifier and take no hyphen.
+
+:::
+
+When a [compound modifier](#def-compound-modifier) comes right before its noun,
+join its words with a hyphen.
+The hyphen shows the reader which words belong together.
+The Google style guide asks for this hyphen "if needed for clarity",
+and says that adding one is "almost never wrong",
+apart from the exceptions that the guide lists [@google2025style, "Hyphens"].
+We recommend adding it by default:
+you know which reading you mean,
+so you may not notice that there is another one.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-compound-modifier}
+
+### Joining the words that belong together
+
+<!-- no-figure: the example is about a hyphen, and there is nothing to plot -->
+
+The [Akaike information criterion](@sds:def-aic) has a corrected version for small samples [@hurvich1989regression].
+
+> ❌ The corrected version adds a small sample correction to the original criterion.
+>
+> ✅ The corrected version adds a small-sample correction to the original criterion.
+
+In the ❌ version, "small" can describe the correction.
+In the ✅ version, "small" describes the sample,
+which is the true reading:
+for a given number of [parameter](@lds:def-parameter)s,
+the correction grows
+as the sample shrinks.
+
+:::
+
+A number and its unit also form a compound modifier.
+Keep the unit singular:
+"a 12-week trial", not "a 12 weeks trial".
+Before an abbreviated unit, use a space instead of a hyphen:
+"a 5 mg dose".
+
+When two modifiers share their last word,
+you can write that word once.
+Keep the hyphen on the first modifier:
+"first- and second-order [derivatives](@mds:def-derivative)".
+
+Leave the hyphen out in these common cases,
+unless the reader could misread the phrase without the hyphen:
+
+- **The modifier comes after its noun:**
+  "an age-adjusted rate", but "the rate is age adjusted".
+- **The first word is an adverb that ends in "-ly":**
+  "a randomly assigned treatment".
+  The ending already shows that the adverb describes the word after it.
+  In "early-stage cancer", "early" is an adjective,
+  so the hyphen stays.
+- **The first word is an adverb of degree, such as "very" or "more":**
+  "a very small sample".
+  Add the hyphen
+  when "more" could mean a greater number:
+  "more-precise estimates" are not additional estimates.
+- **The compound is a familiar name that is usually written without a hyphen:**
+  "a machine learning model".
+  When both spellings are common,
+  as with "[least-squares](@lads:def-least-squares) line",
+  use the hyphen.
+
+The words of a compound modifier can also form a noun.
+The noun usually takes no hyphen:
+"we fit the line by least squares".
+
+When the dictionary lists an adjective or a noun with a hyphen,
+always keep that hyphen.
+Examples are the adjective in "the study was cross-sectional"
+and the noun in "two years of follow-up".
+
+A hyphen shows which words belong together,
+but it does not say how they are related.
+When a modifier has more than two words and is not an established name,
+or when the reader could still take the phrase in two ways,
+move words after the noun,
+as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section describes:
+
+> ❌ We report the two-year-follow-up completion rate.
+>
+> ✅ We report the [proportion](@mds:def-proportion) of patients who completed two years of follow-up.
+
+Keep an established name of more than two words before its noun,
+and spell the name as your field does:
+"an intention-to-treat analysis", "a [Markov chain Monte Carlo](@sds:def-mcmc) sampler".

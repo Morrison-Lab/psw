@@ -101,10 +101,10 @@ our ultimate goal of producing clear, easy-to-read writing.
 
 Just to be clear,
 although I prefer Anglish words,
-I have no particular preference for Anglish people or culture;
-it is only a practical consideration,
+I have no particular preference for Anglish people or culture.
+My preference is only a practical consideration,
 based on the realities of English as the current default language of science
-and the relatively-recent hybridization of the English language.
+and the relatively recent hybridization of the English language.
 
 {{< slidebreak >}}
 
