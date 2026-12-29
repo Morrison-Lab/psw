@@ -11,7 +11,8 @@ change the plan:
   such as an existing method that it can use
   if your new method does not work.
 - **Turn the first aim into a comparison.**
-  "Compare three methods" gives the next aim a method to use, whichever one is best.
+  "Compare three methods" gives the next aim a method to use,
+  whichever one is best.
   "Develop a new method" may not.
 - **Leave the dependent aim for the next study,**
   and say at the end of the proposal that it comes next.

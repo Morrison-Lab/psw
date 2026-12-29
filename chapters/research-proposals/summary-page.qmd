@@ -43,7 +43,8 @@ Suppose a team asks a hospital to pay for a study of smoking and birth weight.
 The hospital's earlier data are the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS.
 
 > ❌ Low birth weight is a serious problem that affects many families.
-> Many factors contribute to it, and more research is needed.
+> Many factors contribute to it,
+> and more research is needed.
 >
 > ✅ In data on 189 births at this hospital in 1986,
 > babies whose mothers smoked during pregnancy weighed 284 g less on average than other babies.

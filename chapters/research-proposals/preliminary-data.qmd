@@ -20,7 +20,8 @@ If the call asks for a [power](@sds:def-power) calculation,
 give that too,
 and say why the difference that you chose to detect would matter.
 
-Do not plan the study as if your earlier [estimate](@sds:def-estimate) were the truth.
+Do not plan the study
+as if your earlier [estimate](@sds:def-estimate) were the truth.
 A small study gives a wide interval,
 and the true value may be far from the estimate.
 

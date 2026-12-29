@@ -8,11 +8,13 @@ the main cases are:
   such as differences large enough to matter;
 - the interval holds only values that would lead to another decision,
   such as differences too small to matter;
-- the interval holds both kinds of value, so you cannot tell.
+- the interval holds both kinds of value,
+  so you cannot tell.
 
 If a difference in either direction would matter,
 write down the cases for each direction.
-Say which estimates would lead to the third case, which does not settle the question.
+Say which estimates would lead to the third case,
+which does not settle the question.
 A [larger study](#preliminary-data) makes that case less likely,
 unless the true value is close to the limit between the two decisions.
 
@@ -23,7 +25,8 @@ If the aim proves something,
 say what the reader would learn
 if the [conjecture](@mcs:def-conjecture) turns out to be false.
 
-Choose aims for which every clear answer would teach the reader something [@monte2018aims].
+Choose aims
+for which every clear answer would teach the reader something [@monte2018aims].
 
 Then name the problem that is most likely to stop each aim.
 Say how you would notice the problem,
