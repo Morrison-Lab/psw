@@ -4,37 +4,21 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:55:55 (PST)
+Last modified: 2026-12-28 17:36:34 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Lecture notes, slides, and note sheets each need their own layout. This chapter gives the rules for dividing notes among pages and headings, for building slides, and for arranging a note sheet. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives other rules for teaching materials.
+Lecture notes, slides, and note sheets each need their own layout. This chapter gives the rules for opening a page and arranging its headings, for building slides, and for arranging a note sheet. The [Writing for teaching](../chapters/teaching.llms.md) chapter gives other rules for teaching materials.
 
 # 1 Organizing a page
 
-These rules cover when to split a page, how to open it with a list of its prerequisites, how many headings to put under one parent heading, and when a short section belongs inside its neighbor.
+These rules cover how to open a page with a list of its prerequisites, how many headings to put under one parent heading, and when a short section belongs inside its neighbor. The rules on [giving each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page) and on [page length](../chapters/organizing-a-document.llms.md#split-a-page-before-it-grows-too-long) say when to split a page.
 
-## 1.1 Split a page before it grows too long
+## 1.1 Open each page with a list of its prerequisites
 
-A page should load and finish rendering its math in under 5 seconds, and its scroll bar should not shrink to its smallest length (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish. A page tall enough to shrink the scroll bar to its minimum leaves the reader no way to see where they are in it.
-
-- Split a page that fails either test into several pages, one coherent topic each. The [math prerequisites](https://morrison-lab.github.io/mds/) page on measures, for example, became six pages for this reason.
-- Split along the headings that already divide the page, and give each new page its own title and a short introduction.
-- Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html) flags a stub section a pull request adds or edits.
-- Link between the new pages where one page uses a concept that another page defines.
-- Do not delete anything to shorten a page: move it to the page where it belongs.
-
-The `check-page-length` check in [`gha`](https://github.com/Morrison-Lab/gha) ([gha#1377](https://github.com/Morrison-Lab/gha/pull/1377)) warns when a pull request adds to a page that, with its includes expanded, has more than 600 math expressions or 5000 source lines. Those limits are proxies, since the check does not run a browser. It warns only on pages a pull request touches, so split a long page when you next edit it, and do not sweep the others.
-
-Put separate topics on separate pages too, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.
-
-- Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.
-- Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.
-- When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.
-
-Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.
+When teaching material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.
 
 - List the direct prerequisites, each linked to the div that states it, and group them by the page that holds them, in the order of the site’s sidebar.
 - Fold the list in a collapsed callout, so a reader who knows the material can pass over it.
@@ -47,7 +31,7 @@ Aim for at most about five sibling headings under one parent heading, and split 
 A reader who scans a list of headings holds the whole list in mind while choosing among them. Miller’s [“magical number seven, plus or minus two”](https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two) is the classic estimate of how many items a person can hold at once. Cowan’s [reconsideration](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496) puts the capacity nearer four chunks. Those estimates concern memory, and a reader can look at a table of contents again, so the limit is a guideline and not a hard rule. Aim for five so that the guideline still holds when a few headings are added later.
 
 - Group related sibling headings under a new parent heading that names what they share.
-- Split a page with too many top-level headings into several pages, as in [Split a page before it grows too long](#split-a-page-before-it-grows-too-long).
+- Split a page with too many top-level headings into several pages, as the [rule on page length](../chapters/organizing-a-document.llms.md#split-a-page-before-it-grows-too-long) describes.
 - Leave a list of parallel parts, such as one heading per lab or per week, alone when the parts have no natural grouping, and say in the introduction how many there are.
 - Do not delete a heading to meet the guideline: move its content under the heading it belongs to.
 

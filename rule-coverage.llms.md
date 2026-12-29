@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:55:55 (PST)
+Last modified: 2026-12-28 17:36:34 (PST)
 
 > **NOTE:**
 >
@@ -41,7 +41,7 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
-| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 7 | 3 |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | 11 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
@@ -51,7 +51,7 @@ Each rule is in one of three groups:
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
-| [Laying out teaching materials](chapters/teaching-layout.llms.md) | 4 | 3 | 1 |
+| [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
@@ -194,7 +194,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Dividing notes into units](chapters/note-units.llms.md) | [Reuse one written version of each result](chapters/note-units.llms.md#reuse-one-written-version-of-each-result) | Two results with nearly the same statement |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Finish each unit completely](chapters/note-units.llms.md#finish-each-unit-completely) | “TODO”, an empty block, or a sentence that ends in “…” |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Give each page one topic](chapters/organizing-a-document.llms.md#one-topic-per-page) | A page title that joins two nouns with “and” |
-| [Organizing a document](chapters/organizing-a-document.llms.md) | [Name each menu group for the topic its pages share](chapters/organizing-a-document.llms.md#page-groups) | A menu group name that joins nouns (for review) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Name each menu group for the topic its pages share](chapters/organizing-a-document.llms.md#page-groups) | A menu group name that joins nouns |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Name the button that opens the list of pages](chapters/organizing-a-document.llms.md#name-the-menu-button) | A Quarto site with a sidebar whose style sheet never shows the button’s label |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep only the web page in a site’s search](chapters/organizing-a-document.llms.md#search-one-format) | A Quarto site that publishes revealjs slides without `search: false` |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep a road map in step with the document](chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document) | A road map whose links are not in the order of the sections |

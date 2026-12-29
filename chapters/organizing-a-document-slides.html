@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 13:55:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 17:36:34 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -359,7 +359,7 @@
 <p>This chapter gives the rules for organizing any document, such as a paper, a report, a set of lecture notes, or a website. They cover five subjects:</p>
 <ul>
 <li>what a heading or a div’s title says, and how many topics one section holds;</li>
-<li>how to help a reader find a page: how to divide content among pages and group them, how to name the button that opens the list of pages, and what a site’s search covers;</li>
+<li>how to help a reader find a page: how to divide content among pages, when to split a long page, how to group pages, how to name the button that opens the list of pages, and what a site’s search covers;</li>
 <li>how the levels of headings fit together;</li>
 <li>how to order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;</li>
 <li>how to order the text so that each part follows from what comes before it, how to check that it does not contradict itself, and where to put links to videos and other media.</li>
@@ -435,7 +435,7 @@
 </section>
 <section class="slide level2">
 
-<p>A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search.</p>
+<p>A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search. On the page itself, the reader has to find the passage.</p>
 <h3 data-number="2.1" id="one-topic-per-page"><span class="header-section-number">2.1</span> Give each page one topic</h3>
 </section>
 <section class="slide level2">
@@ -447,8 +447,9 @@
 <li><strong>A vague catch-all title.</strong> A title such as “Miscellaneous” or “Other topics” names no subject, so nothing in it says what the page is for.</li>
 <li><strong>Top-level sections that do not build on each other.</strong> If you could reorder the sections, or delete one, without the others noticing, each section is a page.</li>
 </ul>
-<p>Split the page when one of these signs holds, and give each new page a title that names its own topic.</p>
+<p>Split the page when one of these signs holds, even when the page is not too long (Ezra, 2026-11-28), and give each new page a title that names its own topic. A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.</p>
 <p>Keep a page whose title joins two nouns when one is a special case of the other. “Variance and covariance” is one topic under a compound name, <!-- check-term-links: allow: quoted title, not a use of the term --> because the variance of a variable is its covariance with itself. <!-- check-term-links: allow: a quoted title and its gloss, not a use of the term --></p>
+<p>Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic. When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.</p>
 <div id="exm-one-topic-per-page" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (Splitting a page that holds two topics)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of page outlines, shown as quoted text -->
@@ -460,7 +461,39 @@
 <p>In the ❌ outline, the title names two subjects, and the sections fall into two groups that do not build on each other. In the ✅ outline, each title names one subject, and each page’s sections build on its title.</p>
 </div>
 <p>When you split a page, keep each moved section’s <code>{#sec-...}</code> id, and check that no link or cross-reference still points at the old page. <!-- check-term-links: allow: "points" is a verb here, not the term --></p>
-<h3 data-number="2.2" id="group-by-topic"><span class="header-section-number">2.2</span> Put each topic where a reader looks for it</h3>
+<h3 data-number="2.2" id="split-a-page-before-it-grows-too-long"><span class="header-section-number">2.2</span> Split a page before it grows too long</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+<p>A long web page can be slow to open, and a passage in it is hard to find. Judge the length by the page that the reader sees and by what the page holds, not only by its source, because one line of source can draw a figure that fills the screen. Three signs show that a page may be too long:</p>
+<ul>
+<li><strong>It is slow to finish loading.</strong> A page should load and finish rendering its math in under 5 seconds (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish.</li>
+<li><strong>It is so tall that its scroll bar shrinks to its smallest length</strong> (Ezra, 2026-10-31). The reader of such a page has no way to see where they are in it.</li>
+<li><strong>It holds many more components than most of the site’s other pages.</strong> Count the headings, the boxes (such as definitions and examples), the equations, the figures, the tables, and the code blocks. No one limit fits every site, so compare the page with the others.</li>
+</ul>
+<p>Split a page that shows any of these signs. When only the third sign holds, a page whose sections do not divide into smaller topics can stay whole.</p>
+<p>To split a page:</p>
+<ul>
+<li>Give each new page one coherent topic, a title of its own, and a short introduction. The <a href="https://morrison-lab.github.io/mds/">math prerequisites</a> page on measures, for example, was too long, and became six pages.</li>
+<li>Split along the headings that already divide the page.</li>
+<li>Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The <code>check-stub-sections</code> check in <a href="https://morrison-lab.github.io/gha/reference/check-stub-sections.html"><code>gha</code></a> flags a stub section that a pull request adds or edits.</li>
+<li>Link between the new pages where one page uses a concept that another page defines.</li>
+<li>Do not delete anything to shorten a page: move it to the page where it belongs.</li>
+</ul>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
+<div id="exm-split-a-long-page" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Splitting the chapter on teaching materials)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is a pair of outlines, shown as quoted text -->
+<p>On 2026-12-24, the <a href="../chapters/teaching.html">Writing for teaching</a> chapter held about 18,000 words under 60 headings, with 29 numbered boxes. <!-- check-forward-crossrefs: allow: the example names the page that was split --> In a browser window 1280 pixels wide and 800 pixels high, it was 58 screens tall.</p>
+<blockquote>
+<p>❌ One chapter, “Writing for teaching”, 58 screens tall.</p>
+<p>✅ Six chapters, each 7 to 17 screens tall: “Writing for teaching”, “Writing code for teaching”, “Writing exercises”, “Dividing notes into units”, “Illustrating teaching materials”, and “Laying out teaching materials”.</p>
+</blockquote>
+<p>In the ❌ version, a reader who wants the rules on exercises scrolls past the rules on code, units, and figures. In the ✅ version, each title names the topic of its own chapter, and the same reader finds those rules alone in “Writing exercises”.</p>
+</div>
+<p>The <code>check-page-length</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1377">gha#1377</a>) fails a pull request that adds to a page when that page, with its includes expanded, has more than 600 formulas or 5000 source lines. Those limits are proxies, since the check does not run a browser, and it does not count the other components. It reads only the pages that a pull request touches, so split a long page when you next edit it, and do not sweep the others.</p>
+<h3 data-number="2.3" id="group-by-topic"><span class="header-section-number">2.3</span> Put each topic where a reader looks for it</h3>
 </section>
 <section class="slide level2">
 
@@ -469,7 +502,7 @@
 <p>Three signs show that content is on the wrong page:</p>
 <ul>
 <li><strong>The content applies to more documents, methods, or readers than the page’s title names.</strong> A rule for any document does not belong on a page about papers, because a reader who is writing lecture notes has no reason to open that page. Move the rule to a page whose title names its full scope.</li>
-<li><strong>Two pages whose titles name different topics each hold a part of one topic.</strong> A reader who finds one part cannot tell that the other part exists. Put both parts on the page whose title names the topic, or on a new page when neither title names it, and link to that page from each page that lost a part. Pages that come from <a href="../chapters/teaching-layout.html#split-a-page-before-it-grows-too-long">splitting a long page</a>, a rule in a later chapter, are not a case of this sign, <!-- check-forward-crossrefs: allow: a pointer to the rule on page length, which belongs with the layout rules --> as long as each one has a topic of its own.</li>
+<li><strong>Two pages whose titles name different topics each hold a part of one topic.</strong> A reader who finds one part cannot tell that the other part exists. Put both parts on the page whose title names the topic, or on a new page when neither title names it, and link to that page from each page that lost a part. Pages that come from <a href="#/split-a-page-before-it-grows-too-long">splitting a long page</a> are not a case of this sign, as long as each one has a topic of its own.</li>
 <li><strong>The section’s topic is outside the subject that the page’s title names.</strong> Advice on choosing writing software in a chapter titled “Grammar” is an example. Move the section to the page on its topic. When no page has that topic, <a href="#/one-topic-per-page">give it a page of its own</a>.</li>
 </ul>
 <p>To find these signs, write an outline of the whole document or site, with each section listed under its page. For each section, name the page where a reader would look for it, and compare that page with the one that holds the section. Reading one page at a time does not show that another page holds a part of the same topic.</p>
@@ -481,7 +514,7 @@
 </ul>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
 <div id="exm-group-by-topic" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Moving the rules for any document out of the chapter on papers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Moving the rules for any document out of the chapter on papers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of outlines, shown as quoted text -->
 <p>The <a href="../chapters/paper-organization.html">Paper organization</a> chapter once had three sections that apply to lecture notes, reports, and websites too. They were about 8,200 of its 11,700 words.</p>
 <blockquote>
@@ -490,7 +523,7 @@
 </blockquote>
 <p>In the ❌ outline, a reader who is writing lecture notes sees only a chapter about papers, and has no reason to look inside it for rules on headings. In the ✅ outline, which <a href="https://github.com/Morrison-Lab/psw/pull/1075">psw#1075</a> introduced, the second chapter’s title names every kind of document that those rules cover.</p>
 </div>
-<h3 data-number="2.3" id="page-groups"><span class="header-section-number">2.3</span> Name each menu group for the topic its pages share</h3>
+<h3 data-number="2.4" id="page-groups"><span class="header-section-number">2.4</span> Name each menu group for the topic its pages share</h3>
 </section>
 <section class="slide level2">
 
@@ -504,7 +537,7 @@
 <p>The <a href="#/navigation-groups">rule on one-page modules</a>, later in this chapter, gives the reason for the direct link.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
 <div id="exm-page-groups" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Naming menu groups for their topics)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Naming menu groups for their topics)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of menus, shown as quoted text -->
 <p>The <a href="../chapters/intro.html#how-the-book-is-organized">groups in this guide’s menu</a> once included one with 11 chapters on three topics, and one whose name began with “Other”. The example leaves out the groups whose chapters stayed the same.</p>
 <blockquote>
@@ -513,7 +546,7 @@
 </blockquote>
 <p>In the ❌ menu, a reader who wants the chapters on teaching finds no name that mentions teaching. In the ✅ menu, which <a href="https://github.com/Morrison-Lab/psw/pull/1071">psw#1071</a> introduced, the chapters on teaching have a group of their own, and “The writing process” holds the chapter on tools and the one on writing to clarify your thinking.</p>
 </div>
-<h3 data-number="2.4" id="name-the-menu-button"><span class="header-section-number">2.4</span> Name the button that opens the list of pages</h3>
+<h3 data-number="2.5" id="name-the-menu-button"><span class="header-section-number">2.5</span> Name the button that opens the list of pages</h3>
 </section>
 <section class="slide level2">
 
@@ -533,7 +566,7 @@
 <span id="cb1-9"><a aria-label="9"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
 <div id="exm-name-the-menu-button" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Naming the button that opens this guide’s chapter list)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Naming the button that opens this guide’s chapter list)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of button labels, shown as quoted text -->
 <p>On a phone, this guide once hid its chapter list behind a small icon. A second icon, in the menu bar at the top, opened a list of only three pages.</p>
 <blockquote>
@@ -542,7 +575,7 @@
 </blockquote>
 <p>A reader who saw the ❌ version reported that the menu and the sidebar were missing (<a href="https://github.com/Morrison-Lab/psw/issues/1008">psw#1008</a>). The chapter list was there, behind an icon that did not say what it opened. <a href="https://github.com/Morrison-Lab/psw/pull/1009">psw#1009</a> introduced the ✅ version.</p>
 </div>
-<h3 data-number="2.5" id="search-one-format"><span class="header-section-number">2.5</span> Keep only the web page in a site’s search</h3>
+<h3 data-number="2.6" id="search-one-format"><span class="header-section-number">2.6</span> Keep only the web page in a site’s search</h3>
 </section>
 <section class="slide level2">
 
@@ -572,7 +605,7 @@
 </ul>
 <p>The <code>####</code> title of a definition, example or exercise div is not a heading in this sense.</p>
 <div id="exm-lone-heading" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Dropping a heading that wraps the whole page)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until <a href="https://github.com/Morrison-Lab/mds/pull/11">mds#11</a> removed that heading.</p>
 <blockquote>
@@ -582,7 +615,7 @@
 <p>In the ❌ outline, the table of contents has one entry, which restates the title, and the sections that divide the topic sit one level below it. In the ✅ outline, those sections are the entries of the table of contents.</p>
 </div>
 <div id="exm-lone-subsection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Adding siblings beside a lone subsection)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a heading outline, shown as two quoted outlines -->
 <p>The <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html">bias-variance page</a> of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias">bias</a> and <a href="https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance">variance</a> of a prediction, and the decomposition itself sat untitled above it.</p>
 <blockquote>
@@ -619,7 +652,7 @@
 </ul>
 <p>In gha, the <a href="https://morrison-lab.github.io/gha/reference/check-forward-crossrefs.html"><code>check-forward-crossrefs</code> check</a> reads the pages in the order of the sidebar and warns when a change to that order creates a forward reference. The <a href="https://morrison-lab.github.io/gha/reference/check-nav-sync.html"><code>check-nav-sync</code> check</a> fails when the navbar and the sidebar list the pages in different orders.</p>
 <div id="exm-menu-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Moving a page after the pages that it uses)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Moving a page after the pages that it uses)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of menus, shown as quoted text -->
 <p>The navbar of the <a href="https://morrison-lab.github.io/mds/">mathematics prerequisites site</a> once listed the page “Proof Writing” second. The worked example on that page was a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof" class="cross-site-xref">proof</a> about a <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a>, and the proof used a definition and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">results</a> from the page “Linear Algebra”.</p>
 <blockquote>
@@ -652,7 +685,7 @@
 <p>Fix a forward reference by moving the content ahead of the pointer, so that each definition or result precedes the sentences that use it. Then change “below” to “above”, or delete the directional word. Do not fix a forward reference by removing the hyperlink to the later definition or theorem while leaving the term in the sentence: the sentence still uses a concept the reader has not encountered, and the reader also loses the link to its definition.</p>
 <p>When there is no good way to reorder the material, because every order would break the argument or split a group the reader needs together, keep the forward reference, and make it a working link. A linked forward reference is better than no link at all. Say what the link points to and where it is, as in “Table 2 (later in this section)”, with “Table 2” linked to the table. Do not delete the link and leave only the name. The reader then loses both the warning and the jump.</p>
 <div id="exm-forward-reference" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Removing a forward reference)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Removing a forward reference)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is a pair of passages, shown as quoted text -->
 <blockquote>
 <p>❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.</p>
@@ -683,7 +716,7 @@
 <p>This order comes naturally when you learn the facts in that order. You started from the simple version, found the correction, and the prose retraces your path. The reader did not take that path and does not need to.</p>
 <p>Fix the passage by reordering it, not by softening the retraction. State first, in full, what the method, program, or system does. Then present the simpler version or the earlier approach as an alternative, and the planned work as future work.</p>
 <div id="exm-lead-with-what-is-true" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Stating what a script does first)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Stating what a script does first)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.</p>
 <p>✅ The script reads every file in the data folder whose name does not start with an underscore.</p>
@@ -705,7 +738,7 @@
 <p>A rule often starts from one case, such as a comment on one sentence of a draft. A section that opens with that case seems to cover only that case, so a reader with a different case may not apply the rule.</p>
 <p>To find the general form, ask why the rule holds in the first case, and then name every case that the same reason covers. If the reason covers only the first case, state the narrow rule.</p>
 <div id="exm-rule-before-case" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Widening a rule about gradients)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Widening a rule about gradients)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two openings of a section -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>The <a href="../chapters/derivations.html#writing-a-quantitys-symbol-on-the-left">Writing a quantity’s symbol on the left</a> section of this guide began as a rule about <a href="https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative" class="cross-site-xref">gradient</a>s. A review comment asked for the general principle instead (<a href="https://github.com/Morrison-Lab/psw/pull/489">psw#489</a>).</p>
@@ -731,7 +764,7 @@
 </ul>
 <p>A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around each changed line, not only the changed lines, and check that the unchanged text before and after an edit still reads as one argument. A coherence defect that an edit causes often sits entirely in lines the diff does not show, such as an example whose definition the diff removed from the page. The <a href="https://morrison-lab.github.io/gha/reference/check-stranded-transitions.html"><code>check-stranded-transitions</code> check</a> in Morrison-Lab/gha flags an unchanged line that opens with such a transition right after a changed passage. The check cannot tell whether that line still follows, so a person or a reviewer reads the two together.</p>
 <div id="exm-stranded-for-example" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Rereading the sentence after an edit)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Rereading the sentence after an edit)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to reread an edit; the accumulation function is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 <p>A page of calculus notes derived a formula for an <a href="https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function" class="cross-site-xref">accumulation function</a> <span class="math inline">\(\antideriv\)</span> and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at <span class="math inline">\(0\)</span>.</p>
 <blockquote>
@@ -741,7 +774,7 @@
 <p>In the ❌ version, “For example” announces an instance of the sentence before it, and the value at <span class="math inline">\(1.5\)</span> is not an instance of the value at <span class="math inline">\(0\)</span>. In the ✅ version, the last sentence names the formula it applies.</p>
 </div>
 <div id="exm-anchor-example-after-move" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Anchoring an example whose result moved away)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to word an edit; the hyperplane is the subject matter of the quoted text, and a plot of it would not show the writing rule -->
 <p>A page of machine learning notes finds a <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane">hyperplane</a> of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> that a hyperplane with a nonzero <a href="https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset">offset</a> misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.</p>
 <blockquote>
@@ -767,7 +800,7 @@
 <p>The same order holds across the pages of a site and the chapters of a book. Put content on the earliest page, in reading order, that needs it, not on a later page whose topic it fits better. For a term, the <a href="../chapters/referring-to-terms.html#define-in-the-earliest-document">guidance on linking terms</a> already says to define it in the earliest document that needs it. Judge a move, split, or merge of pages by the reader’s whole path through them, not by the one page that it tidies. Moving a definition to a later page turns every earlier use of it into a forward reference, whether that use is a link or a plain mention of the term, so count those uses before the move. State the count, with the reason for the move, in the comment or issue that proposes the move and in the pull request description.</p>
 <p>To check a page, do a read-through: read the page from top to bottom as a student who is meeting it for the first time. At each paragraph, name the question that it answers and the earlier text that raised that question. At each exercise or example, list the tables, figures, terms, and datasets that it needs, and check that each one comes before it. Do a read-through after writing a page, and review a change to it as the <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">section on keeping the narrative intact</a> describes.</p>
 <div id="exm-flow-dataset-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Saying what question a dataset answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of paragraphs; a plot of the cohort's data would not show the writing rule -->
 <blockquote>
 <p>❌ A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule">classification rule</a> splits the set of all <a href="https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector">feature vectors</a> into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.</p>
@@ -780,7 +813,7 @@
 <p>In the ❌ version, the second paragraph turns from classification rules to a cohort study with nothing to connect them, and “the examples” names examples that the reader has not met. In the ✅ version, the second paragraph opens from the rule that the first paragraph describes, states a question that such a rule answers about one man, says what data would show how well the rule answers it, and only then brings in the study that has that data.</p>
 </div>
 <div id="exm-flow-exercise-after-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (Placing an exercise after the table it needs)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows the order of an exercise and a table; the table itself is described in the quoted text -->
 <p>A page of machine learning notes asks students to translate a sentence into the words that statisticians use.</p>
 <blockquote>
@@ -792,7 +825,7 @@
 <p>In the ❌ version, the student meets the exercise before the words that it tests, so the exercise asks for knowledge that the page has not given. In the ✅ version, the table comes first, and the exercise asks the student to apply it.</p>
 </div>
 <div id="exm-flow-state-the-question" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 16 (Stating the question that a figure answers)</strong></span> &nbsp;</p>
 <!-- no-figure: the example shows how to introduce a figure; the figure it introduces is part of the quoted text's subject, not of the writing rule -->
 <blockquote>
 <p>❌ Figure 6 asks an inference question about four inputs of the <code>Auto</code> data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.</p>
@@ -813,7 +846,7 @@
 <p>Give each paragraph one topic, and begin it with a <em>topic sentence</em> that states the topic or the paragraph’s main claim <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, rules 8, 9)</span>. Every later sentence supports, explains, or limits that first one. The rule to <a href="#/make-each-paragraph-follow-from-the-one-before">open from what the reader has</a> applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.</p>
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 <div id="exm-topic-sentence" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (Moving the finding to the start of a paragraph)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about the order of sentences, and a plot of the weights would not show it -->
 <p>These paragraphs describe R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a>.</p>
 <blockquote>
@@ -848,7 +881,7 @@
 <p>If two statements differ on purpose, say so where the reader meets the second one, and give the reason.</p>
 <p>Two other rules ask for a similar reading. <a href="../chapters/supporting-claims.html#check-summaries">Checking a summary</a> compares the summary with the text that it summarizes, and <a href="#/keep-the-narrative-intact-when-you-insert-or-remove-content">keeping the narrative intact</a> asks whether the text still flows after an edit. The four comparisons apply to any two statements in the document.</p>
 <div id="exm-check-for-contradictions" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Matching a general statement to the reported means)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 18 (Matching a general statement to the reported means)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 <p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html"><code>ToothGrowth</code> data</a> give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:</p>

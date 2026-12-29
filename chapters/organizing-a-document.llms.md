@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:55:55 (PST)
+Last modified: 2026-12-28 17:36:34 (PST)
 
 > **NOTE:**
 >
@@ -13,7 +13,7 @@ Last modified: 2026-12-28 13:55:55 (PST)
 This chapter gives the rules for organizing any document, such as a paper, a report, a set of lecture notes, or a website. They cover five subjects:
 
 - what a heading or a div’s title says, and how many topics one section holds;
-- how to help a reader find a page: how to divide content among pages and group them, how to name the button that opens the list of pages, and what a site’s search covers;
+- how to help a reader find a page: how to divide content among pages, when to split a long page, how to group pages, how to name the button that opens the list of pages, and what a site’s search covers;
 - how the levels of headings fit together;
 - how to order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;
 - how to order the text so that each part follows from what comes before it, how to check that it does not contradict itself, and where to put links to videos and other media.
@@ -87,7 +87,7 @@ A pull request can add headings and div titles with an “and” in them to a Qu
 
 # 2 Helping readers find a page
 
-A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search.
+A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search. On the page itself, the reader has to find the passage.
 
 ## 2.1 Give each page one topic
 
@@ -97,9 +97,11 @@ A page covers one topic, so a reader who wants that topic knows which page to op
 - **A vague catch-all title.** A title such as “Miscellaneous” or “Other topics” names no subject, so nothing in it says what the page is for.
 - **Top-level sections that do not build on each other.** If you could reorder the sections, or delete one, without the others noticing, each section is a page.
 
-Split the page when one of these signs holds, and give each new page a title that names its own topic.
+Split the page when one of these signs holds, even when the page is not too long (Ezra, 2026-11-28), and give each new page a title that names its own topic. A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.
 
 Keep a page whose title joins two nouns when one is a special case of the other. “Variance and covariance” is one topic under a compound name, because the variance of a variable is its covariance with itself.
+
+Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic. When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.
 
 > **NOTE:**
 >
@@ -115,14 +117,46 @@ Keep a page whose title joins two nouns when one is a special case of the other.
 
 When you split a page, keep each moved section’s `{#sec-...}` id, and check that no link or cross-reference still points at the old page.
 
-## 2.2 Put each topic where a reader looks for it
+## 2.2 Split a page before it grows too long
+
+A long web page can be slow to open, and a passage in it is hard to find. Judge the length by the page that the reader sees and by what the page holds, not only by its source, because one line of source can draw a figure that fills the screen. Three signs show that a page may be too long:
+
+- **It is slow to finish loading.** A page should load and finish rendering its math in under 5 seconds (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish.
+- **It is so tall that its scroll bar shrinks to its smallest length** (Ezra, 2026-10-31). The reader of such a page has no way to see where they are in it.
+- **It holds many more components than most of the site’s other pages.** Count the headings, the boxes (such as definitions and examples), the equations, the figures, the tables, and the code blocks. No one limit fits every site, so compare the page with the others.
+
+Split a page that shows any of these signs. When only the third sign holds, a page whose sections do not divide into smaller topics can stay whole.
+
+To split a page:
+
+- Give each new page one coherent topic, a title of its own, and a short introduction. The [math prerequisites](https://morrison-lab.github.io/mds/) page on measures, for example, was too long, and became six pages.
+- Split along the headings that already divide the page.
+- Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html) flags a stub section that a pull request adds or edits.
+- Link between the new pages where one page uses a concept that another page defines.
+- Do not delete anything to shorten a page: move it to the page where it belongs.
+
+> **NOTE:**
+>
+> **Example 2 (Splitting the chapter on teaching materials)**  
+>
+> On 2026-12-24, the [Writing for teaching](../chapters/teaching.llms.md) chapter held about 18,000 words under 60 headings, with 29 numbered boxes. In a browser window 1280 pixels wide and 800 pixels high, it was 58 screens tall.
+>
+> > ❌ One chapter, “Writing for teaching”, 58 screens tall.
+> >
+> > ✅ Six chapters, each 7 to 17 screens tall: “Writing for teaching”, “Writing code for teaching”, “Writing exercises”, “Dividing notes into units”, “Illustrating teaching materials”, and “Laying out teaching materials”.
+>
+> In the ❌ version, a reader who wants the rules on exercises scrolls past the rules on code, units, and figures. In the ✅ version, each title names the topic of its own chapter, and the same reader finds those rules alone in “Writing exercises”.
+
+The `check-page-length` check in [`gha`](https://github.com/Morrison-Lab/gha) ([gha#1377](https://github.com/Morrison-Lab/gha/pull/1377)) fails a pull request that adds to a page when that page, with its includes expanded, has more than 600 formulas or 5000 source lines. Those limits are proxies, since the check does not run a browser, and it does not count the other components. It reads only the pages that a pull request touches, so split a long page when you next edit it, and do not sweep the others.
+
+## 2.3 Put each topic where a reader looks for it
 
 Put each topic on the page where a reader who needs it would look first. A reader who wants to know how to label an axis opens the page on figures. That reader would not open a page on slides, although many slides hold a figure. This rule is about how to group content, and the [rule on the order of a website’s menu](#menu-order), later in this chapter, is about how to order it.
 
 Three signs show that content is on the wrong page:
 
 - **The content applies to more documents, methods, or readers than the page’s title names.** A rule for any document does not belong on a page about papers, because a reader who is writing lecture notes has no reason to open that page. Move the rule to a page whose title names its full scope.
-- **Two pages whose titles name different topics each hold a part of one topic.** A reader who finds one part cannot tell that the other part exists. Put both parts on the page whose title names the topic, or on a new page when neither title names it, and link to that page from each page that lost a part. Pages that come from [splitting a long page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long), a rule in a later chapter, are not a case of this sign, as long as each one has a topic of its own.
+- **Two pages whose titles name different topics each hold a part of one topic.** A reader who finds one part cannot tell that the other part exists. Put both parts on the page whose title names the topic, or on a new page when neither title names it, and link to that page from each page that lost a part. Pages that come from [splitting a long page](#split-a-page-before-it-grows-too-long) are not a case of this sign, as long as each one has a topic of its own.
 - **The section’s topic is outside the subject that the page’s title names.** Advice on choosing writing software in a chapter titled “Grammar” is an example. Move the section to the page on its topic. When no page has that topic, [give it a page of its own](#one-topic-per-page).
 
 To find these signs, write an outline of the whole document or site, with each section listed under its page. For each section, name the page where a reader would look for it, and compare that page with the one that holds the section. Reading one page at a time does not show that another page holds a part of the same topic.
@@ -136,7 +170,7 @@ After a move, make two checks:
 
 > **NOTE:**
 >
-> **Example 2 (Moving the rules for any document out of the chapter on papers)**  
+> **Example 3 (Moving the rules for any document out of the chapter on papers)**  
 >
 > The [Paper organization](../chapters/paper-organization.llms.md) chapter once had three sections that apply to lecture notes, reports, and websites too. They were about 8,200 of its 11,700 words.
 >
@@ -146,7 +180,7 @@ After a move, make two checks:
 >
 > In the ❌ outline, a reader who is writing lecture notes sees only a chapter about papers, and has no reason to look inside it for rules on headings. In the ✅ outline, which [psw#1075](https://github.com/Morrison-Lab/psw/pull/1075) introduced, the second chapter’s title names every kind of document that those rules cover.
 
-## 2.3 Name each menu group for the topic its pages share
+## 2.4 Name each menu group for the topic its pages share
 
 A menu’s groups help a reader only when the name of each group tells the reader which pages are in it. Make three checks on each group:
 
@@ -158,7 +192,7 @@ The [rule on one-page modules](#navigation-groups), later in this chapter, gives
 
 > **NOTE:**
 >
-> **Example 3 (Naming menu groups for their topics)**  
+> **Example 4 (Naming menu groups for their topics)**  
 >
 > The [groups in this guide’s menu](../chapters/intro.llms.md#how-the-book-is-organized) once included one with 11 chapters on three topics, and one whose name began with “Other”. The example leaves out the groups whose chapters stayed the same.
 >
@@ -168,7 +202,7 @@ The [rule on one-page modules](#navigation-groups), later in this chapter, gives
 >
 > In the ❌ menu, a reader who wants the chapters on teaching finds no name that mentions teaching. In the ✅ menu, which [psw#1071](https://github.com/Morrison-Lab/psw/pull/1071) introduced, the chapters on teaching have a group of their own, and “The writing process” holds the chapter on tools and the one on writing to clarify your thinking.
 
-## 2.4 Name the button that opens the list of pages
+## 2.5 Name the button that opens the list of pages
 
 On a phone or in a narrow window, many websites hide the list of pages behind a button. Put a word on that button that names what it opens, such as “Chapters”. An icon alone, such as three stacked lines, does not say which list it opens, so a reader who does not try it may conclude that the site has no list.
 
@@ -192,7 +226,7 @@ In a Quarto website whose sidebar holds the list of pages, set the option `toggl
 
 > **NOTE:**
 >
-> **Example 4 (Naming the button that opens this guide’s chapter list)**  
+> **Example 5 (Naming the button that opens this guide’s chapter list)**  
 >
 > On a phone, this guide once hid its chapter list behind a small icon. A second icon, in the menu bar at the top, opened a list of only three pages.
 >
@@ -202,7 +236,7 @@ In a Quarto website whose sidebar holds the list of pages, set the option `toggl
 >
 > A reader who saw the ❌ version reported that the menu and the sidebar were missing ([psw#1008](https://github.com/Morrison-Lab/psw/issues/1008)). The chapter list was there, behind an icon that did not say what it opened. [psw#1009](https://github.com/Morrison-Lab/psw/pull/1009) introduced the ✅ version.
 
-## 2.5 Keep only the web page in a site’s search
+## 2.6 Keep only the web page in a site’s search
 
 A website can publish one page in several formats: a web page, a slide deck, and a PDF handout. Leave the other formats out of the site’s own search, so that each result of that search opens the web page. Otherwise a search for one topic lists the same section once for each format, and a reader who picks the slide deck lands where the site’s menu and its list of pages are missing. Link the other formats from the web page instead, so that a reader who wants one can still find it. A slide deck that has no web page stays in the search.
 
@@ -233,7 +267,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 5 (Dropping a heading that wraps the whole page)**  
+> **Example 6 (Dropping a heading that wraps the whole page)**  
 >
 > The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until [mds#11](https://github.com/Morrison-Lab/mds/pull/11) removed that heading.
 >
@@ -245,7 +279,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 6 (Adding siblings beside a lone subsection)**  
+> **Example 7 (Adding siblings beside a lone subsection)**  
 >
 > The [bias-variance page](https://morrison-lab.github.io/lds/chapters/bias-variance.html) of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) and [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) of a prediction, and the decomposition itself sat untitled above it.
 >
@@ -288,7 +322,7 @@ In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha
 
 > **NOTE:**
 >
-> **Example 7 (Moving a page after the pages that it uses)**  
+> **Example 8 (Moving a page after the pages that it uses)**  
 >
 > The navbar of the [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once listed the page “Proof Writing” second. The worked example on that page was a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) about a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix), and the proof used a definition and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) from the page “Linear Algebra”.
 >
@@ -321,7 +355,7 @@ When there is no good way to reorder the material, because every order would bre
 
 > **NOTE:**
 >
-> **Example 8 (Removing a forward reference)**  
+> **Example 9 (Removing a forward reference)**  
 >
 > > ❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.
 > >
@@ -354,7 +388,7 @@ Fix the passage by reordering it, not by softening the retraction. State first, 
 
 > **NOTE:**
 >
-> **Example 9 (Stating what a script does first)**  
+> **Example 10 (Stating what a script does first)**  
 >
 > > ❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.
 > >
@@ -380,7 +414,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 > **NOTE:**
 >
-> **Example 10 (Widening a rule about gradients)**  
+> **Example 11 (Widening a rule about gradients)**  
 >
 > The [Writing a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 >
@@ -406,7 +440,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 11 (Rereading the sentence after an edit)**  
+> **Example 12 (Rereading the sentence after an edit)**  
 >
 > A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at $0$.
 >
@@ -418,7 +452,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 12 (Anchoring an example whose result moved away)**  
+> **Example 13 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -447,7 +481,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 13 (Saying what question a dataset answers)**  
+> **Example 14 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -461,7 +495,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 14 (Placing an exercise after the table it needs)**  
+> **Example 15 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -473,7 +507,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 15 (Stating the question that a figure answers)**  
+> **Example 16 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >
@@ -495,7 +529,7 @@ Give each paragraph one topic, and begin it with a *topic sentence* that states 
 
 > **NOTE:**
 >
-> **Example 16 (Moving the finding to the start of a paragraph)**  
+> **Example 17 (Moving the finding to the start of a paragraph)**  
 >
 > These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 >
@@ -530,7 +564,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 
 > **NOTE:**
 >
-> **Example 17 (Matching a general statement to the reported means)**  
+> **Example 18 (Matching a general statement to the reported means)**  
 >
 > R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
 >

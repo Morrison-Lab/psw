@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 13:55:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 17:36:34 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -271,34 +271,20 @@
 </div>
 </div>
 <!-- check-page-figures: allow: this page states writing rules, and its examples are lists of table rows, which no figure shows -->
-<p>Lecture notes, slides, and note sheets each need their own layout. This chapter gives the rules for dividing notes among pages and headings, for building slides, and for arranging a note sheet. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter gives other rules for teaching materials.</p>
+<p>Lecture notes, slides, and note sheets each need their own layout. This chapter gives the rules for opening a page and arranging its headings, for building slides, and for arranging a note sheet. The <a href="../chapters/teaching.html">Writing for teaching</a> chapter gives other rules for teaching materials.</p>
 </section>
 <section id="organizing-a-page" class="slide level2" data-number="1">
 <h2><span class="header-section-number">1</span> Organizing a page</h2>
 </section>
 <section class="slide level2">
 
-<p>These rules cover when to split a page, how to open it with a list of its prerequisites, how many headings to put under one parent heading, and when a short section belongs inside its neighbor.</p>
-<h3 data-number="1.1" id="split-a-page-before-it-grows-too-long"><span class="header-section-number">1.1</span> Split a page before it grows too long</h3>
+<p>These rules cover how to open a page with a list of its prerequisites, how many headings to put under one parent heading, and when a short section belongs inside its neighbor. The rules on <a href="../chapters/organizing-a-document.html#one-topic-per-page">giving each page one topic</a> and on <a href="../chapters/organizing-a-document.html#split-a-page-before-it-grows-too-long">page length</a> say when to split a page.</p>
+<h3 data-number="1.1" id="open-each-page-with-its-prerequisites"><span class="header-section-number">1.1</span> Open each page with a list of its prerequisites</h3>
 </section>
 <section class="slide level2">
 
-<p>A page should load and finish rendering its math in under 5 seconds, and its scroll bar should not shrink to its smallest length (Ezra, 2026-10-31). The browser typesets every formula on a page, so a page with hundreds of formulas takes seconds to finish. A page tall enough to shrink the scroll bar to its minimum leaves the reader no way to see where they are in it.</p>
-<ul>
-<li>Split a page that fails either test into several pages, one coherent topic each. The <a href="https://morrison-lab.github.io/mds/">math prerequisites</a> page on measures, for example, became six pages for this reason.</li>
-<li>Split along the headings that already divide the page, and give each new page its own title and a short introduction.</li>
-<li>Redirect each moved id to its new page, so links from other pages and other sites still reach the content. Do not leave a stub section behind: a heading whose body only says where its content went adds a numbered section and a slide that teach nothing (Ezra, 2026-12-11). A note that a section moved, if readers need one while a course runs, is one sentence in a section that has content of its own, and comes out when the course ends. The <code>check-stub-sections</code> check in <a href="https://morrison-lab.github.io/gha/reference/check-stub-sections.html"><code>gha</code></a> flags a stub section a pull request adds or edits.</li>
-<li>Link between the new pages where one page uses a concept that another page defines.</li>
-<li>Do not delete anything to shorten a page: move it to the page where it belongs.</li>
-</ul>
-<p>The <code>check-page-length</code> check in <a href="https://github.com/Morrison-Lab/gha"><code>gha</code></a> (<a href="https://github.com/Morrison-Lab/gha/pull/1377">gha#1377</a>) warns when a pull request adds to a page that, with its includes expanded, has more than 600 math expressions or 5000 source lines. Those limits are proxies, since the check does not run a browser. It warns only on pages a pull request touches, so split a long page when you next edit it, and do not sweep the others.</p>
-<p>Put separate topics on separate pages too, even when the page holding both is not yet too long (Ezra, 2026-11-28). A reader who comes for one topic should not have to scroll past another to find it, and a page title can name one topic precisely where it can only list two.</p>
-<ul>
-<li>Test a page by asking whether its title needs “and” to join unrelated ideas. “Measuring Error and Feature Expansion” joins a family of metrics to a modeling technique, so it is two pages.</li>
-<li>Keep closely related material together: a definition, its examples, and the exercises that apply it are one topic.</li>
-<li>When two pages already cover the same topic, keep it on one of them and link to it from the other, rather than defining it twice.</li>
-</ul>
-<p><span id="open-each-page-with-its-prerequisites"></span> Once the material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">results</a> on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.</p>
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+<p>When teaching material spans several pages, open each page with a list of its prerequisites (Ezra, 2026-12-03, on lds#3653): the definitions and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">results</a> on other pages that the page uses. A reader who arrives from a search or a link can then see what to review before reading on.</p>
 <ul>
 <li>List the direct prerequisites, each linked to the div that states it, and group them by the page that holds them, in the order of the site’s sidebar.</li>
 <li>Fold the list in a collapsed callout, so a reader who knows the material can pass over it.</li>
@@ -312,7 +298,7 @@
 <p>A reader who scans a list of headings holds the whole list in mind while choosing among them. Miller’s <a href="https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two">“magical number seven, plus or minus two”</a> is the classic estimate of how many items a person can hold at once. Cowan’s <a href="https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496">reconsideration</a> puts the capacity nearer four chunks. Those estimates concern memory, and a reader can look at a table of contents again, so the limit is a guideline and not a hard rule. Aim for five so that the guideline still holds when a few headings are added later.</p>
 <ul>
 <li>Group related sibling headings under a new parent heading that names what they share.</li>
-<li>Split a page with too many top-level headings into several pages, as in <a href="#/split-a-page-before-it-grows-too-long">Split a page before it grows too long</a>.</li>
+<li>Split a page with too many top-level headings into several pages, as the <a href="../chapters/organizing-a-document.html#split-a-page-before-it-grows-too-long">rule on page length</a> describes.</li>
 <li>Leave a list of parallel parts, such as one heading per lab or per week, alone when the parts have no natural grouping, and say in the introduction how many there are.</li>
 <li>Do not delete a heading to meet the guideline: move its content under the heading it belongs to.</li>
 </ul>

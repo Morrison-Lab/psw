@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 13:55:55 (PST)
+Last modified: 2026-12-28 17:36:34 (PST)
 
 > **NOTE:**
 >
@@ -421,7 +421,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Use descriptive subsection headings](../chapters/organizing-a-document.llms.md#subsection-headings): [write a verb phrase or a statement of the result](../chapters/organizing-a-document.llms.md#write-a-descriptive-heading). Never write a question or a bare prepositional phrase, in a heading or in a div title.
 - [Keep hyperlinks out of div titles](../chapters/organizing-a-document.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/organizing-a-document.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Words and sentences”.
-- [Give each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
+- [Give each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other. Split it even when it is not too long, but keep a definition together with its examples and exercises. When two pages cover the same topic, keep it on one of them and link to it from the other.
+- [Split a page before it grows too long](../chapters/organizing-a-document.llms.md#split-a-page-before-it-grows-too-long): split a page that takes 5 seconds or more to load and render its math, that is so tall that its scroll bar shrinks to its smallest length, or that holds many more headings, boxes, equations, figures, tables, and code blocks than most of the site’s other pages. When only the last sign holds, a page whose sections do not divide into smaller topics can stay whole. Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Put each topic on the page where a reader who needs it would look first](../chapters/organizing-a-document.llms.md#group-by-topic). To check, list every section under its page, and name the page where a reader would look for each one. Move content that applies to more than its page’s title names to a page whose title names its full scope. When two pages with different topics each hold a part of one topic, put both parts on the page whose title names it, or on a new page when neither title does, and link to that page from each page that lost a part. When a section’s topic is outside the subject that its page’s title names, move the section to the page on its topic, or give it a page of its own. Reading order comes first: content that several pages use stays on the earliest page that needs it. After a move, check that the old links still lead to the content and that the move added no forward reference.
 - [Name each group of pages in a menu for the one topic that its pages share](../chapters/organizing-a-document.llms.md#page-groups): move a page that the name does not cover to the group that covers it, or, when no group covers it, to a new group with the other pages on its topic, or to a direct link when it has none, split a group whose name joins topics from different subjects, and replace a name such as “Other”.
 - [Put a word on the button that opens a site’s list of pages](../chapters/organizing-a-document.llms.md#name-the-menu-button): use a word that names the list, such as “Chapters”, because a phone often hides the list behind an icon.
@@ -597,7 +598,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 ## 6.2 Page layout
 
-- [Split a page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long) before it grows too long, and put separate topics on separate pages. Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](../chapters/teaching-layout.llms.md#open-each-page-with-its-prerequisites), each linked to the div that states it.
 - [Aim for about five sibling headings](../chapters/teaching-layout.llms.md#keep-sibling-headings-to-about-five) under one parent heading, and split or group the headings when there are more than seven.
 - [Fold a section of one short paragraph](../chapters/teaching-layout.llms.md#fold-a-one-paragraph-section-into-its-neighbor) into the section that it qualifies or follows.
