@@ -1,0 +1,28 @@
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+
+"Respectively" tells the reader to match two lists by position:
+the first value goes with the first name, the second value with the second name, and so on.
+The reader has to look back and count.
+Strunk advises that the word "may usually be omitted with advantage" [@strunk1920elements, "Respective, respectively"].
+Put each value beside its name instead.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-respectively}
+
+### Putting each value beside its name
+
+<!-- no-figure: the example is about word order, and there is nothing to plot -->
+
+These sentences describe the chicks in R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) on day 21.
+
+> ❌ The mean weights on diets 1, 2, 3, and 4 were 178, 215, 270, and 239 g, respectively.
+>
+> ✅ The mean weight was 178 g on diet 1, 215 g on diet 2, 270 g on diet 3, and 239 g on diet 4.
+
+In the ❌ version, a reader has to count to the third value
+to find the mean for diet 3.
+
+:::
+
+For more than a few pairs, use a table.

@@ -682,6 +682,8 @@ Follow its link for the reasons and the exceptions.
   when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),
   not by its position on the page.
+- [Put each value beside its name](word-choice.qmd#avoid-respectively)
+  instead of matching two lists with "respectively".
 - [Give a date or a version](word-choice.qmd#give-a-date-or-a-version-instead-of-a-time-relative-word)
   for a state that will change,
   instead of a word whose meaning depends on when it is read,

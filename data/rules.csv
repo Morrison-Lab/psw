@@ -476,6 +476,7 @@ name-a-group,Name a group instead of saying what it is not,word-choice.qmd,name-
 write-the-full-phrase,Write the full phrase,word-choice.qmd,write-the-full-phrase,2026-10-19,psw#305,Manner,,check-avoided-words,
 name-the-referent-when-a-closer-noun-could-take-the-pronoun,Name the referent when a closer noun could take the pronoun,word-choice.qmd,name-the-referent-when-a-closer-noun-could-take-the-pronoun,2026-11-14,psw#638,Quantity,shared/writing/ambiguous-reference.md,,"""it"" or ""this"" after two nouns, for a reader to judge"
 refer-to-a-place-in-the-document-by-its-label,Refer to a place in the document by its label,word-choice.qmd,refer-to-a-place-in-the-document-by-its-label,2026-10-29,psw#418,Manner,,check-avoided-words,
+avoid-respectively,"Put each value beside its name instead of writing ""respectively""",word-choice.qmd,avoid-respectively,2026-12-29,psw#PRNUM,Manner,,,"""respectively"""
 give-a-date-or-a-version-instead-of-a-time-relative-word,Give a date or a version instead of a time-relative word,word-choice.qmd,give-a-date-or-a-version-instead-of-a-time-relative-word,2026-10-29,psw#418,Manner,,check-avoided-words,
 keep-this-and-also-out-of-consecutive-sentences,"Keep ""this"" and ""also"" out of consecutive sentences",word-choice.qmd,keep-this-and-also-out-of-consecutive-sentences,2026-11-11,psw#588,Manner,,,"""this"" or ""also"" in two sentences in a row"
 write-the-question-down-first,Write the question down first,writing-to-think.qmd,write-the-question-down-first,2026-10-16,psw#211,,,,no

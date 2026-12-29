@@ -618,6 +618,12 @@ does not refer to a position in the document and is fine.
 
 {{< slidebreak >}}
 
+## Put each value beside its name instead of writing "respectively" {#avoid-respectively}
+
+{{< include word-choice/respectively.qmd >}}
+
+{{< slidebreak >}}
+
 ## Give a date or a version instead of a time-relative word
 
 Do not write "now", "new" or "currently" for a state that will change.
