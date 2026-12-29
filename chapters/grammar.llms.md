@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 06:06:39 (PST)
+Last modified: 2026-12-29 06:22:14 (PST)
 
 > **NOTE:**
 >
@@ -218,7 +218,7 @@ A phrase that opens a sentence with a verb ending in “-ing”, such as “Sett
 > >
 > > ✅ Criteria from competing notions of fairness
 
-[Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When every modifier is a noun, the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section gives the same advice.
+[Scope ambiguity](#def-scope-ambiguity) is most common when two or more modifiers stand in front of a noun. Each modifier may describe the noun at the end, or the modifier next to it, and the reader cannot ask which one you meant. Decide which grouping you mean, and rewrite the phrase with a preposition or a relative clause so that only that grouping fits. When two of the words form a [compound modifier](#def-compound-modifier), a hyphen can also fix the grouping, as the [Hyphenate a compound modifier before its noun](#hyphenate-a-compound-modifier-before-its-noun) section shows later on this page. When every modifier is a noun, the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section gives the same advice.
 
 A limiting word such as “only” or “even” can attach to more than one part of a sentence in the same way. Put it right before the word or phrase that it limits ([Strunk 1920](#ref-strunk1920elements), rule 16).
 
@@ -395,8 +395,66 @@ The opposite error splits one sentence in two ([Strunk 1920](#ref-strunk1920elem
 >
 > ✅ We kept chick 18 in the analysis, although it has only two weighings.
 
+## 7.3 Hyphenate a compound modifier before its noun
+
+> **NOTE:**
+>
+> **Definition 4 (Compound modifier)** A **compound modifier** is a group of two or more words that describes a noun as a single adjective would ([Wikipedia contributors 2026](#ref-wikipedia_compound_modifier); [Wiktionary contributors 2026](#ref-wiktionary_compound_modifier)).
+
+> **NOTE:**
+>
+> **Example 20 (Telling a compound modifier from separate adjectives)**  
+>
+> - **A small-sample correction:** “small” describes the sample, not the correction, so “small-sample” is a [compound modifier](#def-compound-modifier).
+> - **A large retrospective study:** each adjective describes the study by itself, so the two adjectives are not a compound modifier and take no hyphen.
+
+When a [compound modifier](#def-compound-modifier) comes right before its noun, join its words with a hyphen. The hyphen shows the reader which words belong together. The Google style guide asks for this hyphen “if needed for clarity”, and says that adding one is “almost never wrong”, apart from the exceptions that the guide lists ([Google, n.d.](#ref-google2025style), “Hyphens”). We recommend adding it by default: you know which reading you mean, so you may not notice that there is another one.
+
+> **NOTE:**
+>
+> **Example 21 (Joining the words that belong together)**  
+>
+> The [Akaike information criterion](https://morrison-lab.github.io/sds/model-validation.html#def-aic) has a corrected version for small samples ([Hurvich and Tsai 1989](#ref-hurvich1989regression)).
+>
+> > ❌ The corrected version adds a small sample correction to the original criterion.
+> >
+> > ✅ The corrected version adds a small-sample correction to the original criterion.
+>
+> In the ❌ version, “small” can describe the correction. In the ✅ version, “small” describes the sample, which is the true reading: for a given number of [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter)s, the correction grows as the sample shrinks.
+
+A number and its unit also form a compound modifier. Keep the unit singular: “a 12-week trial”, not “a 12 weeks trial”. Before an abbreviated unit, use a space instead of a hyphen: “a 5 mg dose”.
+
+When two modifiers share their last word, you can write that word once. Keep the hyphen on the first modifier: “first- and second-order [derivatives](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative)”.
+
+Leave the hyphen out in these common cases, unless the reader could misread the phrase without the hyphen:
+
+- **The modifier comes after its noun:** “an age-adjusted rate”, but “the rate is age adjusted”.
+- **The first word is an adverb that ends in “-ly”:** “a randomly assigned treatment”. The ending already shows that the adverb describes the word after it. In “early-stage cancer”, “early” is an adjective, so the hyphen stays.
+- **The first word is an adverb of degree, such as “very” or “more”:** “a very small sample”. Add the hyphen when “more” could mean a greater number: “more-precise estimates” are not additional estimates.
+- **The compound is a familiar name that is usually written without a hyphen:** “a machine learning model”. When both spellings are common, as with “[least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) line”, use the hyphen.
+
+The words of a compound modifier can also form a noun. The noun usually takes no hyphen: “we fit the line by least squares”.
+
+When the dictionary lists an adjective or a noun with a hyphen, always keep that hyphen. Examples are the adjective in “the study was cross-sectional” and the noun in “two years of follow-up”.
+
+A hyphen shows which words belong together, but it does not say how they are related. When a modifier has more than two words and is not an established name, or when the reader could still take the phrase in two ways, move words after the noun, as the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section describes:
+
+> ❌ We report the two-year-follow-up completion rate.
+>
+> ✅ We report the [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion) of patients who completed two years of follow-up.
+
+Keep an established name of more than two words before its noun, and spell the name as your field does: “an intention-to-treat analysis”, “a [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc) sampler”.
+
 Back to top
 
 ## References
 
+Google. n.d. *Google Developer Documentation Style Guide*. Web page. <https://developers.google.com/style>.
+
+Hurvich, Clifford M., and Chih-Ling Tsai. 1989. “Regression and Time Series Model Selection in Small Samples.” *Biometrika* 76 (2): 297–307. <https://doi.org/10.1093/biomet/76.2.297>.
+
 Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
+
+Wikipedia contributors. 2026. *Compound Modifier — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Compound_modifier>.
+
+Wiktionary contributors. 2026. *Compound Modifier — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/compound_modifier>.

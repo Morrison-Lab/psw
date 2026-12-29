@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 06:06:39 (PST)
+Last modified: 2026-12-29 06:22:14 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Open a definition with the bold term](../chapters/defining-terms.llms.md#open-with-the-term), then say what the term is, and put the defining expression after that sentence.
 
-- [Define a term by what it is, not by what it does](../chapters/defining-terms.llms.md#define-by-what-it-is): name the category of what the term refers to, say which members of that category it covers, and put what it does in a remark after the definition.
+- [Define a term by what it is, not by what it does](../chapters/defining-terms.llms.md#define-by-what-it-is): name the category of what the term refers to, say which members of that category it covers, and put what it does in a remark after the definition. For a property or a relation, say what it applies to. For a term with no earlier category, such as “set”, say that the definition is informal.
 
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
 
@@ -437,7 +437,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Follow “this” or “that” with the noun that it refers to](../chapters/grammar.llms.md#demonstrative-pronouns).
 - [Follow a quantifier such as “both” or “each” with its noun](../chapters/grammar.llms.md#quantifiers-used-as-pronouns).
 - [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences).
-- [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause.
+- [Avoid scope ambiguity](../chapters/grammar.llms.md#avoid-scope-ambiguity): when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause, or join the words of a [compound modifier](../chapters/grammar.llms.md#hyphenate-a-compound-modifier-before-its-noun) with a hyphen.
 - [Put “only” right before what it limits](../chapters/grammar.llms.md#put-only-next-to-what-it-limits): “sets only some coefficients to zero”, not “only sets some coefficients to zero”.
 - [Make the subject of a sentence the one that does the action of its opening “-ing” phrase](../chapters/grammar.llms.md#attach-an-opening-phrase-to-the-subject), so the phrase does not dangle.
 - [Name the object of a relational noun](../chapters/grammar.llms.md#relational-nouns).
@@ -446,6 +446,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write the verb in every clause](../chapters/grammar.llms.md#give-every-clause-its-own-verb): “R stores it as a list, and Python stores it as a dictionary”, not “and Python as a dictionary”.
 - [Open a sentence with a phrase that renames its subject](../chapters/grammar.llms.md#appositive-fronting) only when the phrase is short, is familiar to the reader, and describes the subject that follows it. Write “X is Y” when the description is the point of the sentence.
 - [Put a comma before the “and” or “or” that closes a list](../chapters/grammar.llms.md#put-a-comma-before-the-last-item-of-a-list) of three or more items.
+- [Join the words of a compound modifier with a hyphen](../chapters/grammar.llms.md#hyphenate-a-compound-modifier-before-its-noun) when it comes right before its noun: “a small-sample correction”, “a 12-week trial”, “first- and second-order derivatives”. Keep the unit singular, and use a space before an abbreviated unit, as in “a 5 mg dose”. Unless the reader could misread the phrase, leave the hyphen out after the noun, after an adverb that ends in “-ly”, after an adverb of degree such as “very”, and in a familiar name that is usually written without a hyphen, such as “machine learning model”. When both spellings of a name are common, use the hyphen, as in “least-squares line”. Usually leave the hyphen out when the words are themselves a noun, as in “by least squares”. Follow the dictionary for a word that it lists with a hyphen, such as “cross-sectional”. When the modifier has more than two words and is not an established name, or when the reader could still take the phrase in two ways, move words after the noun.
 - [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject).
 - [Let the subject of a sentence be the person or object that acts](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause), not a whole clause: “This review does not check whether …”, not “Whether … is not settled by this review”.
 - [Use the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) unless the actor is unknown, does not matter, or would be a vague “someone”. The passive is also fine when the paragraph is about the receiver of the action and the sentence is easier to follow with that receiver as its subject.

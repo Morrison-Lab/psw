@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 06:06:39 (PST)
+Last modified: 2026-12-29 06:22:14 (PST)
 
 > **NOTE:**
 >
@@ -43,7 +43,7 @@ To find a replacement for a word, look the word up on the [Open English Wordnet 
 
 I am aware that this book, and even this chapter, contains many Latin word choices where there are Anglish alternatives. It is a work in progress, and also, I am not advocating 100% Anglish purity. Use whichever words and phrases you think your readers are most likely to understand easily. Preferring Anglish is merely a useful heuristic to help achieve our ultimate goal of producing clear, easy-to-read writing.
 
-Just to be clear, although I prefer Anglish words, I have no particular preference for Anglish people or culture; it is only a practical consideration, based on the realities of English as the current default language of science and the relatively-recent hybridization of the English language.
+Just to be clear, although I prefer Anglish words, I have no particular preference for Anglish people or culture. My preference is only a practical consideration, based on the realities of English as the current default language of science and the relatively recent hybridization of the English language.
 
 ## 1.2 Minimize unnecessary jargon
 

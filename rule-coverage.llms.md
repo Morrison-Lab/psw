@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 06:06:39 (PST)
+Last modified: 2026-12-29 06:22:14 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Each rule is in one of three groups:
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 3 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
-| [Grammar](chapters/grammar.llms.md) | 2 | 8 | 6 |
+| [Grammar](chapters/grammar.llms.md) | 2 | 9 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
@@ -59,7 +59,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **207** | **129** |
+| **All chapters** | **152** | **208** | **129** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -150,6 +150,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Grammar](chapters/grammar.llms.md) | [Name the object of a relational noun](chapters/grammar.llms.md#relational-nouns) | A listed noun, such as “effect” or “reason”, with no “of”, “on”, or “for” after it |
 | [Grammar](chapters/grammar.llms.md) | [State what a necessity word is for](chapters/grammar.llms.md#state-what-a-necessity-word-is-for) | “must” or “should” with no purpose or condition in the sentence |
 | [Grammar](chapters/grammar.llms.md) | [Join two independent clauses with more than a comma](chapters/grammar.llms.md#join-two-independent-clauses-with-more-than-a-comma) | A comma splice or a sentence fragment, found by a grammar parser |
+| [Grammar](chapters/grammar.llms.md) | [Hyphenate a compound modifier before its noun](chapters/grammar.llms.md#hyphenate-a-compound-modifier-before-its-noun) | A number and a spelled-out unit with no hyphen before a noun, or a hyphen after an “-ly” adverb |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Use common words, and define technical ones](chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones) | A rare word that no definition covers |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Say when a common word has a technical meaning](chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning) | A listed word, such as “significant”, with no link to its definition |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Spell out abbreviations](chapters/inclusive-writing.llms.md#spell-out-abbreviations) | An abbreviation with no full form before it |

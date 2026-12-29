@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 06:06:39 (PST)
+Last modified: 2026-12-29 06:22:14 (PST)
 
 > **NOTE:**
 >
@@ -95,6 +95,18 @@ Start the sentence with the term, then state what it is, and put the defining ex
 ### 1.2.2 Define a term by what it is, not by what it does
 
 After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 18](#exm-activity-quality-estimation)).
+
+Writers often leave out the category when the term names something with parts or steps:
+
+- ❌ “A truth table has one row for each combination of truth values.”
+- ✅ “A truth table is a table that has one row for each combination of truth values.”
+
+In the same way, say that a Venn diagram is a diagram, and that a proof by contradiction is a proof, before saying what each one draws or shows.
+
+Two kinds of term have no category to name, and their definitions state something else first ([psw#1119](https://github.com/Morrison-Lab/psw/issues/1119)):
+
+- **A property or a relation:** say what the term applies to. For example, a definition that opens “A set is [countable](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-countable-set) if” names the kind of object that can be countable, and one that opens “An integer [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) another integer if” names both of the objects that the relation compares.
+- **A starting point:** say that the definition is informal. A few terms, such as [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), come before every term that could serve as their category. Describe such a term in everyday words, as in “Informally, a set is a collection of distinct objects.”
 
 ### 1.2.3 Name a function’s inputs as arguments, and make the analyst’s choice the subject
 
