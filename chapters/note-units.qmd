@@ -37,6 +37,10 @@ These rules cover which blocks go in a div or callout, and which type each one t
 
 {{< include note-units/comments-out-of-results.qmd >}}
 
+## Introduce each term in a definition and each rule in a result <!-- check-and-in-titles: allow: the two halves are one rule about which block introduces what --> {#introduce-each-term-in-a-definition-and-each-rule-in-a-result}
+
+{{< include note-units/terms-and-rules-in-their-own-blocks.qmd >}}
+
 # Writing each unit
 
 These rules cover how much one unit holds,
