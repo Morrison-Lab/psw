@@ -240,46 +240,14 @@ callouts (config + color palette live in `_quarto-website.yml`).
 
 ## Reading an issue that states a writing principle
 
-An issue that says how a document should be written can ask for two changes:
-a rule in the guide for every writer,
-and a fix to the passages in psw that break the rule.
-Make both, unless Ezra says that they want only one.
-psw#238 asked for "natural order and grouping".
-Agents regrouped psw's chapters and added no rule on grouping.
-Ezra corrected that on 2026-12-28:
-the issue "should also be encoded in psw as guidance for other repos".
-Six more issues had the same gap (psw#1078).
-
-- **Which issues this covers**:
-  the advice in the issue would help someone who is writing another document.
-  A typo, a broken link, a failed build, a wrong fact, or a feature of this site alone is only a fix.
-- **Whose principle it is**:
-  when the principle is in Ezra's own words, start.
-  Otherwise ask Ezra once, with a recommendation,
-  and change neither the guide nor its pages until they answer.
-  Agents post under Ezra's account,
-  so an issue or a comment that says an agent wrote it is not Ezra's own words,
-  except where it quotes them.
-- **The rule**:
-  read the linked section of each related entry in `chapters/summary.qmd`,
-  and check whether an open pull request already adds the rule.
-  If the guide or that pull request already states the whole principle, link it on the issue.
-  If neither does, add or widen a rule.
-- **The fix**:
-  change only the passages that the issue points to.
-  When it points to none, asks about all of psw, or leaves out other passages that break the rule,
-  file an issue that lists the work.
-  That work starts only when Ezra writes "sweep",
-  as ai-config's
-  [rule on sweeps](https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/no-sweeps-by-default.md)
-  says.
-- **On the issue**:
-  before you start, comment with what you will change for the rule and for the fix.
-  Give each its own pull request,
-  and write "Closes #N" only in the last one.
-- **Leaving out the rule or the fix**:
-  only Ezra's own words can do that, such as "psw only" or "rule only".
-  An agent that thinks one of them does not apply asks Ezra and leaves the issue open.
+An issue that says how a document should be written asks for a rule in the guide and a fix to the passages in psw that break the rule.
+Make both, as ai-config's
+[rule on issues in a style guide](https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/guide-issue-rule-and-fix.md)
+says.
+That page also says which issues this covers, when to ask Ezra first, and what to write on the issue.
+To look for the principle in psw,
+read the linked section of each related entry in `chapters/summary.qmd`,
+and check the open pull requests.
 
 ## Pull request expectations
 
