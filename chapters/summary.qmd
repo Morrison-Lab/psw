@@ -744,6 +744,9 @@ Follow its link for the reasons and the exceptions.
 - [Write the verb in every clause](grammar.qmd#give-every-clause-its-own-verb):
   "R stores it as a list, and Python stores it as a dictionary",
   not "and Python as a dictionary".
+- [Make each verb agree with its own subject](grammar.qmd#match-each-verb-to-its-subject),
+  not with a noun that stands between them.
+- [Write "the data are"](grammar.qmd#treat-data-as-plural), not "the data is".
 - [Open a sentence with a phrase that renames its subject](grammar.qmd#appositive-fronting)
   only when the phrase is short, is familiar to the reader, and describes the subject that follows it.
   Write "X is Y"

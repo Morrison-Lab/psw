@@ -1,0 +1,19 @@
+Write "the data are", not "the data is".
+Write "these data", not "this data".
+General writing accepts both forms.
+Style guides disagree about technical writing.
+Three examples:
+
+- The Google style guide asks for "the data is" [@google2025style, "data"].
+- The APA style guide lists "data" among the irregular plurals [@apa_plural_nouns].
+- The blog of the AMA Manual of Style quotes the advice to
+  "always treat *data* as plural" in scientific writing [@ama2013troublesome].
+
+We follow the plural.
+When a journal asks for the singular,
+use the singular throughout the document.
+
+For one value, write "value" or "measurement".
+Some other nouns with Latin or Greek plurals also take plural verbs:
+"this criterion is" but "these criteria are",
+and "this phenomenon is" but "these phenomena are".
