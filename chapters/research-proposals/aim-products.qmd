@@ -5,7 +5,7 @@ Write each aim so that a reader can tell when it is finished.
   @monte2018aims list "explore" and "investigate" among the verbs to avoid.
   You can explore for a year and still have nothing to show.
 - **Name what the aim will produce:**
-  an estimate, a dataset, a program, or a theorem.
+  an estimate, a dataset, a program, or a [theorem](@mcs:def-theorem).
 - **Name what you will work with:**
   the people, the records, the material, or the class of problems.
 

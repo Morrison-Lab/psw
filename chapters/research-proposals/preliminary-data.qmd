@@ -1,5 +1,5 @@
 Preliminary data are the data that you already have when you write the proposal.
-For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2].
+For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2]. <!-- check-term-links: allow: "implies" in its everyday sense, not logical implication -->
 A graph with no such sentence leaves the reviewer to guess why it is there.
 Preliminary data can show that:
 
@@ -13,10 +13,10 @@ Decide how narrow the [confidence interval](defining-terms.qmd#def-confidence-in
 and compute the study size that would give that interval [@rothman2018planning].
 Give every number that goes into the computation,
 so that a reviewer can repeat it.
-If the call asks for a power calculation, give that too,
+If the call asks for a [power](@sds:def-power) calculation, give that too,
 and say why the difference that you chose to detect would matter.
 
-Do not plan the study as if the preliminary estimate were the truth.
+Do not plan the study as if the preliminary [estimate](@sds:def-estimate) were the truth.
 A small study gives a wide interval,
 and the true value may be far from the estimate.
 
@@ -37,11 +37,11 @@ The team from @exm-proposal-opening explains the number of births in its first a
 > the [standard deviation](@pds:def-sd) of birth weight was 660 g for the 74 babies whose mothers smoked
 > and 753 g for the 115 other babies.
 > If birth weights vary as much now,
-> 386 births in each group will give a 95% confidence interval
+> 386 births in each group will give a 95% [confidence interval](defining-terms.qmd#def-confidence-interval)
 > that reaches about 100 g on each side of the estimated difference.
 > The interval from 1986 reaches 205 g on each side.
 
-The *P* value in the ❌ version does not tell the reviewer
+The [*P* value](@sds:def-p-value) in the ❌ version does not tell the reviewer
 how many births the study needs or how precise its answer will be.
 The ✅ version uses the same data to answer both questions,
 states its assumption,

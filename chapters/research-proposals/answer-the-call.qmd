@@ -18,9 +18,9 @@ Read all of it before you write.
   and for a recent proposal that the committee approved.
 
 Reviewers look hard at the plan.
-A study of about 123,700 applications to the U.S. National Institutes of Health (NIH),
-for the fiscal years 2010 to 2013,
-compared the reviewers' scores on five criteria with their overall score [@eblen2016criterion].
+One study looked at more than 123,700 applications to the National Institutes of Health (NIH) in the United States.
+All were for its R01 research project grants, from the fiscal years 2010 to 2013.
+It compared the reviewers' scores on five criteria with their overall score [@eblen2016criterion].
 The score for the research plan predicted the overall score best,
 and the score for the importance of the problem came second.
 The same order held for which applications were funded.

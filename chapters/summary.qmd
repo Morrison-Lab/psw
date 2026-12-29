@@ -1138,7 +1138,7 @@ Follow its link for the reasons and the exceptions.
   and what you will work with.
   Start the aim with a verb that has an end point, such as "estimate" or "build".
   Propose only what the time and the money allow.
-- [Let each aim succeed without the others](research-proposals.qmd#independent-aims).
+- [Let each aim succeed without the others](research-proposals.qmd#independent-aims). <!-- check-title-references: allow: the entry states the rule itself -->
   Give a dependent aim a second route,
   turn the first aim into a comparison,
   or leave the dependent aim for the next study.
@@ -1146,11 +1146,16 @@ Follow its link for the reasons and the exceptions.
   Say how precise the answer will be,
   with every number that the study size depends on,
   and do not plan as if the preliminary estimate were the truth.
-- [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer).
-  Name the problem most likely to stop each aim, and what you would do instead.
+- [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
+  Choose aims that would teach the reader something
+  whether the answer is large enough to matter or close to zero.
+  Name the problem most likely to stop each aim,
+  how you would notice it,
+  and what you would do instead.
 - [Describe the same plan in every document of an application](research-proposals.qmd#same-plan-everywhere):
   the same aims, the same numbers, and a budget that pays for each promise.
-  When you apply again, say at the start what you changed.
+  When you apply again, say at the start what you changed,
+  and answer each criticism with facts.
 
 {{< slidebreak >}}
 
