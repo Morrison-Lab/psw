@@ -1155,7 +1155,8 @@ Follow its link for the reasons and the exceptions.
   do not accuse the authors in the report,
   and do not investigate it yourself
   unless the journal asks you to.
-  Tell the editor also about your own conflicts of interest or bias and about anyone who helped you.
+  Tell the editor also about your own conflicts of interest or bias, <!-- check-term-links: allow: a reviewer's prejudice, not the bias of an estimator -->
+  and about anyone who helped you.
 
 {{< slidebreak >}}
 
