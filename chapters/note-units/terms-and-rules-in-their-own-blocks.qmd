@@ -1,0 +1,58 @@
+A definition introduces a [term](defining-terms.qmd#def-term),
+and a [result](@mcs:def-result) states a general rule.
+Other pages link to the term or the rule through that block.
+A term or a rule that first appears in another block has no block of its own,
+so no page can link to it,
+and a reader who looks for the definition does not find one.
+
+@tbl-terms-and-rules says what each type of block may introduce (Ezra, 2026-12-28).
+
+::: {#tbl-terms-and-rules}
+
+Block | New [term](defining-terms.qmd#def-term) | New general rule
+---- | ---- | --------
+Definition | Yes | Only the condition that defines the term
+[Result](@mcs:def-result) | No, except its own name, such as "the product rule" | Yes
+Example or remark | No | No
+Exercise or solution | No | Only the rule that the next definition or result states
+
+What each type of block may introduce
+
+:::
+
+An exercise can ask for a rule that the page has not stated yet,
+and its solution can work that rule out.
+A definition or result right after the solution then states the rule.
+
+A result can also set up its symbols, as in "let a number be even".
+A symbol that holds only inside one block is not a new term.
+
+When a block other than a definition needs a term that has no definition,
+write the definition first, and link to it from the block.
+When an example or a remark needs a rule that no result states,
+write the result with its proof, and link to it in the same way.
+
+::: {#exm-term-out-of-a-remark}
+
+<!-- check-example-placement: allow: illustrates the writing rule that this section states -->
+<!-- check-informal-definitions: allow: the marked excerpt shows the mistake on purpose -->
+
+# Moving a term out of a remark
+
+<!-- no-figure: a before-and-after of two blocks of text, with no data to plot -->
+
+> ❌ A remark on reading [implication](@mcs:def-implication)s says:
+> "An implication with a false [premise](@mcs:def-implication-premise) is sometimes called *vacuously true*."
+>
+> ✅ A definition titled "Vacuously true implication" says:
+> "An implication is **vacuously true** when its premise is false." <!-- check-term-links: allow: quotes a definition from another site -->
+> The remark links to that definition.
+
+The ❌ remark gives the only meaning of "vacuously true" on the page,
+so an exercise that uses the [term](defining-terms.qmd#def-term) has nothing to link to.
+
+:::
+
+The `check-informal-definitions` check flags common wordings, such as "is called" before a term in italics.
+It cannot recognize every way to introduce a term or a rule,
+so the writer and the reviewer read each example, exercise, solution, and remark for one.

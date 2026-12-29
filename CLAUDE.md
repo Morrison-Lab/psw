@@ -22,6 +22,8 @@ output, CI workflows).
 - `_quarto.yml`, `_quarto-website.yml` — Quarto base + website-profile config
 - `_extensions/` — vendored Quarto extensions (callouty-theorem, custom-callout,
   div-anchors, equation-anchors, slidebreak)
+- `_extensions/Morrison-Lab/qwx/cross-page-refs.lua` --- filter from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) that gives each link to another page its published address, in PDF and Word handouts.
+  Do not edit it here: the weekly site-scaffolding sync copies it.
 - `docx-math-macros.lua` — expands the shared math macros in Word output,
   which has no MathJax or LaTeX preamble to define them
 - `docx-panel-widths.lua`: shrinks side-by-side panels in Word output,
