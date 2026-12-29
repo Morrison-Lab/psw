@@ -1170,6 +1170,80 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
+## Peer reviews {#summary-peer-reviews}
+
+- [Accept only a review that you can do well](peer-reviews.qmd#accept-only-if-able): <!-- check-title-references: allow: the entry states the rule itself -->
+  you know enough, can meet the deadline, have no conflict of interest,
+  and can keep the manuscript confidential.
+  Ask the editor
+  before a colleague helps you,
+  and do not upload the manuscript to an AI tool
+  unless you can be sure that the tool keeps it confidential.
+  Follow the journal's policy on AI tools,
+  or ask for permission
+  if you find none.
+  Check what the tool writes,
+  and tell the journal that you used it.
+- [Read the whole manuscript](peer-reviews.qmd#read-the-whole-manuscript)
+  before you write any comments.
+  Then read it again with a list of questions,
+  and say which parts you could not judge.
+- [Open a review with a summary of the manuscript](peer-reviews.qmd#summarize-the-manuscript)
+  in your own words,
+  then what it does well,
+  then your main concern and whether the authors could fix it.
+- [Separate major comments from minor ones](peer-reviews.qmd#important-comments-first).
+  A major comment is about a problem that could change a main claim,
+  or that keeps a reader from judging one.
+  Put the most serious major comment first,
+  and give the minor ones in page order.
+  Number the comments,
+  and make one request in each.
+  Say how much each major comment matters to your judgment.
+  If the main claim cannot be saved,
+  explain why in full,
+  and leave out the comments on wording.
+  When you review a revision,
+  raise any problem that the revision caused.
+  Raise a problem that you missed the first time
+  only if it is a major one,
+  and say that you missed it.
+- [In each major comment, give the place, the problem, the reason, and a remedy](peer-reviews.qmd#answerable-comments).
+  If the reason is your own opinion or preference,
+  say that it is.
+  A minor comment needs the place and the problem,
+  and the reason and a remedy only
+  when they are not obvious.
+  Cite the earlier work
+  when you say that a finding is already known or that the authors missed earlier work.
+- [Ask only for work that a claim in the manuscript needs](peer-reviews.qmd#needed-work-only),
+  and say whether a weaker claim would do instead.
+  Call any other work optional,
+  or leave it out.
+  Suggest your own papers only for a scientific reason that you give.
+- [Make the manuscript, not its authors, the subject of each criticism](peer-reviews.qmd#comment-on-the-manuscript).
+  Say what you did not understand,
+  do not guess at who the authors are or at their motives, experience, or first language,
+  and do not hide a serious problem in a mild phrase.
+  Reread the review
+  as if you were the author.
+  If the journal hides reviewers' names,
+  check that the review does not reveal yours.
+- [Give the editor the same judgment as the authors](peer-reviews.qmd#same-judgment-to-the-editor).
+  Put every reason for your recommendation in the report to the authors,
+  except a suspicion of misconduct.
+  Tell only the editor about that suspicion,
+  do not accuse the authors in the report,
+  and do not investigate it yourself
+  unless the journal asks you to.
+  If the journal asks for a recommendation,
+  give a clear one,
+  and leave the decision to the editor.
+  Tell the editor also about your own conflicts of interest or bias, <!-- check-term-links: allow: a reviewer's prejudice, not the bias of an estimator -->
+  and about anyone who helped you.
+
+{{< slidebreak >}}
+
 ## Response to reviewers
 
 - [Start a response to reviewers with an overview](answering-reviewers.qmd#lay-out-the-response).
@@ -1187,6 +1261,47 @@ Follow its link for the reasons and the exceptions.
 - [Stay polite to every reviewer](answering-reviewers.qmd#decide-what-to-change),
   and write to the editor separately about a reviewer who seems unfair.
   If a review makes you angry, write the response twice, and send only the later version.
+
+{{< slidebreak >}}
+
+## Research proposals {#summary-research-proposals}
+
+- [Answer each review criterion of a funder's call](research-proposals.qmd#answer-the-call)
+  in a direct sentence that uses the criterion's own words.
+  First check that the work fits the call,
+  and list every requirement.
+  Ask for any criteria that are not published.
+- [Write a proposal's one-page summary first](research-proposals.qmd#summary-page):
+  the problem, your solution, the aims, and what will change.
+  Open with the specific problem.
+  Then ask a scientist who does not know the topic to tell you what the page says.
+- [Name what each aim of a proposal will produce](research-proposals.qmd#aim-products)
+  and what you will work with.
+  Start the aim with a verb that has an end point, such as "estimate" or "build".
+  Propose only what the time and the money allow.
+- [Let each aim succeed without the others](research-proposals.qmd#independent-aims). <!-- check-title-references: allow: the entry states the rule itself -->
+  Give a dependent aim a second route,
+  turn the first aim into a comparison,
+  or leave the dependent aim for the next study.
+- [Say what each piece of your earlier data implies for an aim](research-proposals.qmd#preliminary-data),
+  and include data that count against the plan.
+  Say how precise the answer will be,
+  and why that is precise enough.
+  Give every number that the study size depends on,
+  and do not plan as if your earlier estimate were the truth.
+- [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
+  Choose aims for which every clear answer would teach the reader something.
+  If an aim estimates a difference or a percentage,
+  say which estimates would not settle the question.
+  Name the problem most likely to stop each aim,
+  how you would notice it,
+  and what you would do instead.
+- [Describe the same plan in every document of an application](research-proposals.qmd#same-plan-everywhere):
+  the same aims, the same numbers, and a budget that pays for each promise.
+  When you apply again,
+  say at the start what you changed,
+  answer each criticism with facts,
+  and do not argue that the earlier review was wrong.
 
 {{< slidebreak >}}
 

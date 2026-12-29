@@ -1,0 +1,33 @@
+An editor who reads twenty comments in page order
+has to work out which ones bear on the decision to publish.
+So divide the comments into two groups:
+
+- **Major comments:**
+  problems that could change the manuscript's main claims,
+  or that keep a reader from judging those claims.
+  Start with the most serious one.
+- **Minor comments:**
+  problems that the authors can fix without changing a main claim,
+  such as an unclear sentence, a missing unit, or a wrong label.
+  Give them in page order,
+  so that the authors can go through the manuscript once.
+
+Number the comments,
+so that the authors and the editor can refer to each one.
+Make one request in each comment.
+For each major comment, say how much it matters to your judgment [@bourne2006reviewers, rule 9].
+For example, say whether the main claim could stand
+if the problem stayed.
+
+If the main claim cannot be saved,
+explain why in full,
+and leave out the comments on wording.
+Knuth did not spend time on the grammar of a paper with obviously bad content [@knuth1987mathematical, p. 33].
+
+When you review a revised manuscript,
+check the changes against your first comments.
+Raise any problem that the revision caused.
+If you find a problem that you missed the first time,
+raise it only
+if it is a major one,
+and say that you missed it.

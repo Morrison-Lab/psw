@@ -1,0 +1,29 @@
+Most journals let you send the editor comments that the authors do not see.
+Those comments and your recommendation must agree with your report to the authors [@cope2017reviewers].
+If the report asks only for small changes
+and the editor's note says "reject",
+the editor cannot defend the decision to the authors,
+and the authors never learn what was wrong.
+
+Follow two practices
+when you make a recommendation:
+
+- **Put every reason for your recommendation in the report to the authors,**
+  except a suspicion of misconduct, which goes only to the editor.
+  If the journal asks you to leave the recommendation itself out of the report,
+  leave it out,
+  but keep the reasons in.
+- **Give a clear recommendation,**
+  if the journal asks for one,
+  and leave the decision to the editor.
+
+Use the comments to the editor for what the authors do not need in order to revise:
+
+- any conflict of interest or bias that you may have; <!-- check-term-links: allow: a reviewer's prejudice, not the bias of an estimator -->
+- the name of anyone who helped you with the review;
+- a suspicion of misconduct,
+  such as copied text or an altered image.
+  Describe what you saw.
+  Do not investigate it yourself
+  unless the journal asks you to [@cope2017reviewers],
+  and do not accuse the authors in the report.

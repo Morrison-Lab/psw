@@ -25,6 +25,7 @@ without searching the manuscript.
 The rules in this chapter come from William Noble's
 "Ten simple rules for writing a response to reviewers" [@noble2017ten],
 and the example is ours.
+The [Writing a peer review](peer-reviews.qmd) chapter covers the reviewer's side.
 
 # Lay out the response
 

@@ -1,0 +1,72 @@
+---
+title: "Writing a peer review"
+format:
+  html: default
+  revealjs:
+    output-file: peer-reviews-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: peer-reviews-handout.pdf
+  docx:
+    output-file: peer-reviews.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of review comments, which no figure shows -->
+
+A peer review has two readers.
+The editor uses it to decide what to do with the manuscript,
+and the authors use it to improve the manuscript [@superchi2020arcadia].
+So write a review that supports the editor's decision
+and that the authors can act on.
+
+Much of the advice in this chapter comes from three sources:
+
+- "Ten simple rules for reviewers" [@bourne2006reviewers];
+- the guidelines for reviewers from the Committee on Publication Ethics [@cope2017reviewers];
+- the classes on refereeing from a Stanford course on mathematical writing [@knuth1987mathematical, pp. 31--35].
+
+Journals differ,
+so follow the instructions of the journal that asked you
+wherever they differ from this chapter.
+The examples are ours.
+They review a made-up manuscript,
+but the numbers in them come from real data.
+
+# Prepare to review
+
+## Accept only a review that you can do well {#accept-only-if-able}
+
+{{< include peer-reviews/accept-only-if-able.qmd >}}
+
+## Read the whole manuscript before you comment {#read-the-whole-manuscript}
+
+{{< include peer-reviews/read-the-whole-manuscript.qmd >}}
+
+# Write to the authors
+
+## Open with a summary of the manuscript {#summarize-the-manuscript}
+
+{{< include peer-reviews/summarize-the-manuscript.qmd >}}
+
+## Put the most important comments first {#important-comments-first}
+
+{{< include peer-reviews/important-comments-first.qmd >}}
+
+## Give the authors what they need to answer each comment {#answerable-comments}
+
+{{< include peer-reviews/answerable-comments.qmd >}}
+
+## Ask only for work that the manuscript's claims need {#needed-work-only}
+
+{{< include peer-reviews/needed-work-only.qmd >}}
+
+## Comment on the manuscript, not on its authors {#comment-on-the-manuscript}
+
+{{< include peer-reviews/comment-on-the-manuscript.qmd >}}
+
+# Tell the editor the same judgment that you tell the authors {#same-judgment-to-the-editor}
+
+{{< include peer-reviews/same-judgment-to-the-editor.qmd >}}

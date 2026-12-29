@@ -1,0 +1,23 @@
+An application can have many parts:
+a summary, a research plan, a budget, a timeline, and letters of support.
+You will revise them at different times,
+so one part can end up contradicting another.
+Leave at least a week or two after the last draft to compare them [@yuan2016fellowship, rule 8].
+
+- **Compare the aims.**
+  Each part that lists the aims gives them in the same order and the same words.
+- **Compare the numbers.**
+  The study size, the dates, and the staff are the same in the plan, the timeline, and the budget.
+- **Trace each promise to the budget.**
+  If the plan says that you will visit a collaborator's laboratory,
+  the budget pays for the trip [@botham2017career, rule 10].
+
+The [Check that the document does not contradict itself](organizing-a-document.qmd#check-for-contradictions) section
+shows how to compare the parts.
+
+Good proposals are often rejected.
+When you apply again,
+say at the start what you changed.
+Answer each criticism with facts,
+and do not argue that the earlier review was wrong [@bourne2006grants, rule 10].
+The [Answering reviewers](answering-reviewers.qmd) chapter shows how to lay out such answers.

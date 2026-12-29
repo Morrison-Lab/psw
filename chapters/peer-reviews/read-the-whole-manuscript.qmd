@@ -1,0 +1,31 @@
+Read the manuscript from start to finish
+before you write any comments [@bourne2006reviewers, rule 6].
+A question that you have on page 3 may be answered on page 9.
+
+Then read it again with a list of questions,
+so that you do not judge only the parts that caught your attention.
+If the journal gives you a form,
+use its questions.
+If it does not,
+start with the questions below,
+which are based on a checklist for judging reviews of biomedical papers [@superchi2020arcadia, table 4]:
+
+- What does the study add to what is known,
+  and does the manuscript describe the earlier work accurately?
+- Can the design and the statistical methods answer the research question?
+- Do the conclusions answer that question, <!-- check-term-links: allow: the conclusions of a paper, not the conclusion of one argument -->
+  and do they match the numbers?
+- Does the manuscript state its limitations,
+  and say to whom or to what the findings apply?
+- Could another researcher repeat the study from what the manuscript, its data, and its materials give?
+- Are the text, the tables, and the figures clear?
+
+The [Check that the document does not contradict itself](organizing-a-document.qmd#check-for-contradictions) section
+shows how to compare what a manuscript says with its numbers,
+and the [Check each argument for a fallacy](supporting-claims.qmd#check-for-fallacies) section
+lists errors in reasoning to look for.
+
+If you could not judge a part,
+such as a proof or a laboratory method,
+say so in the review.
+Otherwise the editor may take your silence as approval.
