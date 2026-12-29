@@ -44,3 +44,6 @@ To keep your own review on the manuscript, follow four practices:
 - **Reread the review as if you were the author.**
   Change any sentence that you would not want to receive,
   or would not sign.
+  If the journal hides reviewers' names,
+  check also that nothing in the review reveals yours [@bourne2006reviewers, rule 8],
+  such as a list of your own papers.

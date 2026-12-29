@@ -20,18 +20,8 @@ Suggest one only
 when the manuscript needs it for a scientific reason,
 and give the reason.
 Never suggest it to raise your citation count [@cope2017reviewers].
-If the journal hides reviewers' names,
-check that the review does not reveal yours [@bourne2006reviewers, rule 8]:
-a list of your own papers can.
 @thombs2015selfcitation studied 616 reviews of manuscripts that were submitted to one biomedical journal in 2012.
 Of the 428 citations that the reviewers suggested,
 122 (29%) were to the reviewer's own work.
 The reviewers gave no reason for 21% of the citations to their own work,
 and for 5% of the citations to other people's work.
-
-When you review a revised manuscript,
-check the changes against your first comments.
-Raise any problem that the revision caused.
-If you find a problem that you missed the first time,
-raise it only if it is a [major one](#important-comments-first),
-and say that you missed it.

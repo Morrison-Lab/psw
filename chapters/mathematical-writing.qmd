@@ -20,9 +20,10 @@ It draws on the lecture notes of a Stanford course on mathematical writing
 This chapter selects the rules that bear most on formulas.
 Several of the course's other rules appear in other chapters,
 and @tbl-knuth-elsewhere points to them.
-The notes also cover spelling and punctuation,
-which this book does not, <!-- removed-content-ok: the book now covers refereeing, so the sentence links that chapter -->
-and refereeing, which the [Writing a peer review](peer-reviews.qmd) chapter covers.
+The notes also cover refereeing, <!-- removed-content-ok: the book now covers refereeing, so the sentence links that chapter -->
+which the [Writing a peer review](peer-reviews.qmd) chapter covers.
+They cover spelling and punctuation too,
+which this book does not.
 The [Writing theorems and proofs](theorems.qmd) chapter gives the rules for stating and proving a [result](@mcs:def-result).
 
 # Keep formulas inside sentences
