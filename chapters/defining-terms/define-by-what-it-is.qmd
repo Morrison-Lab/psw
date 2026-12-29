@@ -14,3 +14,28 @@ in a remark after the definition.
 The definition of a term for an activity says which activity it is,
 as in "*Estimation* is the computation of a value for a parameter from a sample"
 (@exm-activity-quality-estimation).
+
+Writers often leave out the category when the term names something with parts or steps:
+
+- ❌ "A truth table has one row for each combination of truth values."
+- ✅ "A truth table is a table that has one row for each combination of truth values."
+
+In the same way, say that a Venn diagram is a diagram,
+and that a proof by contradiction is a proof,
+before saying what each one draws or shows.
+
+Two kinds of term have no category to name,
+and their definitions state something else first
+([psw#1119](https://github.com/Morrison-Lab/psw/issues/1119)):
+
+- **A property or a relation:**
+  say what the term applies to.
+  For example, a definition that opens "A set is [countable](@mcs:def-countable-set) if"
+  names the kind of object that can be countable,
+  and one that opens "An integer [divides](@mcs:def-divides) another integer if"
+  names both of the objects that the relation compares.
+- **A starting point:**
+  say that the definition is informal.
+  A few terms, such as [set](@mcs:def-set), come before every term that could serve as their category.
+  Describe such a term in everyday words,
+  as in "Informally, a set is a collection of distinct objects."

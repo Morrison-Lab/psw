@@ -49,6 +49,8 @@ Follow its link for the reasons and the exceptions.
   name the category of what the term refers to,
   say which members of that category it covers,
   and put what it does in a remark after the definition.
+  For a property or a relation, say what it applies to.
+  For a term with no earlier category, such as "set", say that the definition is informal.
 - [Name a function's inputs as arguments, and make the analyst's choice the subject](defining-terms.qmd#definition-arguments-and-choices):
   never say that inputs "vary" or that data are "fixed",
   and open the definition of a chosen object with the choice.
