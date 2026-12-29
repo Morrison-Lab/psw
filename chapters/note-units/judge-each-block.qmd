@@ -1,0 +1,57 @@
+A block can be correct and still teach nothing.
+Ask one question of each block that you write or review:
+could a reader who has the idea wrong read this block and not notice?
+If so, change the block until the wrong idea gives that reader a wrong answer or meets a sentence that rules it out.
+
+To answer the question, first write down the mistake that a reader is most likely to make.
+Then read the block as that reader would.
+
+@tbl-block-tests gives one more test for each type of block.
+
+::: {#tbl-block-tests}
+
+Block | Test
+---- | ----------------
+Definition | A reader can decide whether any given case fits it.
+Example | It works through one concrete case and names the definition or [result](@mcs:def-result) that it applies.
+Exercise | It sets one task and needs only earlier material.
+Solution | Each step has a reason, and the last step answers the question that the exercise asked.
+Result | It makes one claim and states every hypothesis that the claim needs.
+Proof | Each step cites its reason, and the proof uses every hypothesis.
+Remark | It tells the reader something that the block before it does not.
+Figure or table | A reader can see the stated point in it, and its caption makes sense alone.
+Read or Watch callout | It says what the reader will learn from the source.
+
+One test for each type of block
+
+:::
+
+::: {#exm-judge-each-block}
+
+# Changing one case so that a misreading fails
+
+<!-- no-figure: a before-and-after of the cases that an example uses, with no data to plot -->
+
+Some students think that one [statement](@mcs:def-proposition) [implies](@mcs:def-implies) another only when the second follows from the first in every case.
+An example tests three [implications](@mcs:def-implication) about the number 3.
+
+> ❌ The three cases are:
+>
+> 1. "If the number is greater than 2, then it is greater than 1" is true.
+> 2. "If the number is greater than 2, then it is greater than 4" is false.
+> 3. "If the number is greater than 5, then it is greater than 4" is true.
+>
+> ✅ The third case becomes:
+> "If the number is greater than 4, then it is greater than 5" is true.
+
+A student with the misreading gets all three ❌ cases right,
+because the two true implications there also hold for every number.
+The ✅ case is true for the number 3,
+since its [premise](@mcs:def-implication-premise), that 3 is greater than 4, is false.
+But a number greater than 4 need not be greater than 5,
+so the misreading now gives the wrong answer.
+
+:::
+
+No check can tell what a reader would misunderstand,
+so the writer and the reviewer make that call.

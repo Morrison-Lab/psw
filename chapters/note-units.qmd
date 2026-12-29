@@ -43,7 +43,8 @@ These rules cover how much one unit holds,
 how the notes state their notation and its alternatives,
 which form of a definition comes first,
 when to reuse a written definition, theorem, or exercise,
-and what makes a unit complete.
+what makes a unit complete,
+and how to judge whether a block does its job.
 
 ## Build every unit from smaller atomic units
 
@@ -68,3 +69,7 @@ and what makes a unit complete.
 ## Finish each unit completely
 
 {{< include note-units/finish-units.qmd >}}
+
+## Test each block against a likely misreading
+
+{{< include note-units/judge-each-block.qmd >}}
