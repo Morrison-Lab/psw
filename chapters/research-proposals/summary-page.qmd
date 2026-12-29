@@ -18,7 +18,8 @@ Give the page four parts, in this order [@monte2018aims]:
 3. **The aims:**
    the two to four pieces of work that make up the solution.
 4. **What will change:**
-   what people will know or be able to do when the work is finished,
+   what people will know or be able to do
+   when the work is finished,
    and what study would come next.
 
 Open with the specific problem, not with the size of the whole field [@monte2018aims].

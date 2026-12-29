@@ -1,7 +1,8 @@
-Show the reviewer the data that you already have.
+Show the reviewer the earlier data that support your plan,
+which funders often call preliminary data.
 For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2]. <!-- check-term-links: allow: "implies" in its everyday sense, not logical implication -->
 A graph with no such sentence leaves the reviewer to guess why it is there.
-Your data can show that:
+Earlier data can show that:
 
 - you can recruit the people, or get the records or the material;
 - your method works when you use it;

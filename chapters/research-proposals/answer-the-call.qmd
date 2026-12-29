@@ -13,7 +13,7 @@ Read all of it before you write.
 - **Copy out the review criteria.**
   Answer each one in a direct sentence that uses the criterion's own words,
   so that the reviewer does not have to search for the answer or infer it [@botham2017career, rule 2].
-- **Ask for the criteria when none are published.**
+- **Ask for any criteria that are not published.**
   For a thesis proposal,
   ask your advisor for the department's rules
   and for a recent proposal that the committee approved.
@@ -25,7 +25,7 @@ The score for the research plan predicted the overall score best,
 and the score for the importance of the problem came second.
 The same order held for which applications were funded.
 The criteria change.
-For research project grants due since 25 January 2025, reviewers score
+For most research project grants due since 25 January 2025, reviewers score
 the importance of the research, and its rigor and feasibility [@nih2023framework].
 NIH fellowships due since that date have
 their own three criteria,

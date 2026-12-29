@@ -12,15 +12,16 @@ the main cases are:
 
 If a difference in either direction would matter,
 write down the cases for each direction.
-The third case does not settle the question.
-Say which estimates would lead to it.
-A [larger study](#preliminary-data) makes the third case less likely,
+Say which estimates would lead to the third case, which does not settle the question.
+A [larger study](#preliminary-data) makes that case less likely,
 unless the true value is close to the limit between the two decisions.
 
 If the aim builds something, such as a program,
-say what the reader would learn if your program is no better than the ones that people use now.
+say what the reader would learn
+if your program is no better than the ones that people use now.
 If the aim proves something,
-say what the reader would learn if the [conjecture](@mcs:def-conjecture) turns out to be false.
+say what the reader would learn
+if the [conjecture](@mcs:def-conjecture) turns out to be false.
 
 Choose aims for which every clear answer would teach the reader something [@monte2018aims].
 
