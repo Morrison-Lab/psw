@@ -679,6 +679,15 @@ Follow its link for the reasons and the exceptions.
   Write "X is Y"
   when the description is the point of the sentence.
 - [Put a comma before the "and" or "or" that closes a list](grammar.qmd#put-a-comma-before-the-last-item-of-a-list) of three or more items.
+- [Join the words of a compound modifier with a hyphen](grammar.qmd#hyphenate-a-compound-modifier-before-its-noun)
+  when it comes right before its noun:
+  "a small-sample correction", "a 12-week trial".
+  Leave the hyphen out after the noun, after an adverb that ends in "-ly",
+  and where your field writes the compound without one.
+  Keep it everywhere in a word that the dictionary hyphenates, such as "cross-sectional".
+  When the modifier has more than two words,
+  or the reader could still take the phrase in two ways,
+  move words after the noun.
 - [Lead with the subject](conciseness.qmd#lead-with-the-subject).
 - [Let the subject of a sentence be the person or object that acts](conciseness.qmd#make-the-actor-the-subject-not-a-clause),
   not a whole clause:
