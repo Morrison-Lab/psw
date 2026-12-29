@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 09:38:13 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 10:11:14 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -713,14 +713,36 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </section>
 <section class="slide level2">
 
-<h3 data-number="5.3" id="give-a-date-or-a-version-instead-of-a-time-relative-word"><span class="header-section-number">5.3</span> Give a date or a version instead of a time-relative word</h3>
+<h3 data-number="5.3" id="avoid-respectively"><span class="header-section-number">5.3</span> Put each value beside its name instead of writing “respectively”</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+<p>Put each value beside its name. The word “respectively” tells the reader to match two lists by position: the first value goes with the first name, the second value with the second name, and so on. The reader has to look back and count. Do not only delete the word: the reader would still have to match the two lists.</p>
+<p>Strunk writes that “respectively” “may usually be omitted with advantage”, and allows it in formal writing such as geometrical proofs <span class="citation" data-cites="strunk1920elements">(<a href="#/references" role="doc-biblioref" onclick="">Strunk 1920</a>, “Respective, respectively”)</span>.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-respectively" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Putting each value beside its name)</strong></span> &nbsp;</p>
+<!-- no-figure: the example is about word order, and there is nothing to plot -->
+<p>These sentences describe the chicks in R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html"><code>ChickWeight</code> data</a> on day 21.</p>
+<blockquote>
+<p>❌ The mean weights on diets 1 and 3 were 178 g and 270 g, respectively.</p>
+<p>✅ The mean weight was 178 g on diet 1 and 270 g on diet 3.</p>
+</blockquote>
+<p>In the ❌ version, a reader has to go back to the list of diets to find which diet had the mean of 270 g.</p>
+</div>
+<p>For three or more pairs, use a table or a <a href="../chapters/conciseness.html#put-lists-in-bullet-points">bullet list</a>.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="5.4" id="give-a-date-or-a-version-instead-of-a-time-relative-word"><span class="header-section-number">5.4</span> Give a date or a version instead of a time-relative word</h3>
 </section>
 <section class="slide level2">
 
 <p>Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, “Timeless documentation”)</span> and says of “currently”: “Avoid because this word is implied” <span class="citation" data-cites="google2025style">(<a href="#/references" role="doc-biblioref" onclick="">Google, n.d.</a>, entry “currently”)</span>. Say which date, version or release the statement holds for.</p>
 <p>The guide does not list “recently”, but it fails the same way. In course notes it also fails when pages reorder, because “recently” assumed an order of lectures that the page does not fix.</p>
 <div id="exm-time-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Replacing “recently” with a pointer)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ A missing <em>that</em> is a common cause of garden-path sentences, as we recently saw.</p>
 <p>✅ A missing <em>that</em> is a common cause of garden-path sentences, as <a href="../chapters/grammar.html#avoid-garden-path-sentences">Avoid garden-path sentences</a> shows.</p>
@@ -729,13 +751,13 @@ Table&nbsp;2: Vague or metaphorical phrases and more precise alternatives
 </section>
 <section class="slide level2">
 
-<h3 data-number="5.4" id="keep-this-and-also-out-of-consecutive-sentences"><span class="header-section-number">5.4</span> Keep “this” and “also” out of consecutive sentences</h3>
+<h3 data-number="5.5" id="keep-this-and-also-out-of-consecutive-sentences"><span class="header-section-number">5.5</span> Keep “this” and “also” out of consecutive sentences</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
 <p>The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987</a>, point 9)</span>. So avoid using “this” or “also” in two sentences in a row.</p>
 <div id="exm-sticky-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Spacing out “this” and “also”)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ This model also fits the training data well. This fit also holds on the test set.</p>
 <p>✅ The model also fits the training data well. Its fit carries over to the test set.</p>
@@ -1151,6 +1173,9 @@ Merriam-Webster. n.d. <em>Fewer Vs. Less</em>. Web page. <a href="https://www.me
 </div>
 <div id="ref-microsoft_less_fewer" class="csl-entry" role="listitem">
 Microsoft. n.d. <em>Less Vs. Fewer Vs. Under</em>. Microsoft Writing Style Guide. <a href="https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under">https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under</a>.
+</div>
+<div id="ref-strunk1920elements" class="csl-entry" role="listitem">
+Strunk, William, Jr. 1920. <em>The Elements of Style</em>. Harcourt, Brace; Howe. <a href="https://www.gutenberg.org/ebooks/37134">https://www.gutenberg.org/ebooks/37134</a>.
 </div>
 <div id="ref-wikipedia_history_of_english" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026. <em>History of <span>English</span> — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/History_of_English">https://en.wikipedia.org/wiki/History_of_English</a>.

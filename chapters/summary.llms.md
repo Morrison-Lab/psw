@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:38:13 (PST)
+Last modified: 2026-12-29 10:11:14 (PST)
 
 > **NOTE:**
 >
@@ -409,6 +409,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Name a group](../chapters/word-choice.llms.md#name-a-group) instead of saying what it is not: “nondeclarative sentences”, not “sentences that are not”.
 - [Replace a pronoun with its noun](../chapters/word-choice.llms.md#name-the-referent-when-a-closer-noun-could-take-the-pronoun) when a closer noun could take the pronoun.
 - [Refer to a result, a figure, or a section by its label](../chapters/word-choice.llms.md#refer-to-a-place-in-the-document-by-its-label), not by its position on the page.
+- [Put each value beside its name](../chapters/word-choice.llms.md#avoid-respectively) instead of matching two lists with “respectively”.
 - [Give a date or a version](../chapters/word-choice.llms.md#give-a-date-or-a-version-instead-of-a-time-relative-word) for a state that will change, instead of a word whose meaning depends on when it is read, such as “now” or “new”.
 - [Keep “this” and “also” out of consecutive sentences](../chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences).
 - [Write about people in a formal register](../chapters/word-choice.llms.md#write-about-people-in-a-formal-register): no “whatever your background”, and no list of the reader’s traits that the text after it never uses.

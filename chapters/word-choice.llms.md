@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:38:13 (PST)
+Last modified: 2026-12-29 10:11:14 (PST)
 
 > **NOTE:**
 >
@@ -363,7 +363,27 @@ Do not use “above” or “below” for a position in a document. The same sou
 >
 > The rewrite needs a label on the table, so labeling it is part of the fix. Quarto renders `@tbl-fits` as “Table 2”, and the number follows the table when the page changes. A comparison, such as “a value above the threshold”, does not refer to a position in the document and is fine.
 
-## 5.3 Give a date or a version instead of a time-relative word
+## 5.3 Put each value beside its name instead of writing “respectively”
+
+Put each value beside its name. The word “respectively” tells the reader to match two lists by position: the first value goes with the first name, the second value with the second name, and so on. The reader has to look back and count. Do not only delete the word: the reader would still have to match the two lists.
+
+Strunk writes that “respectively” “may usually be omitted with advantage”, and allows it in formal writing such as geometrical proofs ([Strunk 1920](#ref-strunk1920elements), “Respective, respectively”).
+
+> **NOTE:**
+>
+> **Example 9 (Putting each value beside its name)**  
+>
+> These sentences describe the chicks in R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) on day 21.
+>
+> > ❌ The mean weights on diets 1 and 3 were 178 g and 270 g, respectively.
+> >
+> > ✅ The mean weight was 178 g on diet 1 and 270 g on diet 3.
+>
+> In the ❌ version, a reader has to go back to the list of diets to find which diet had the mean of 270 g.
+
+For three or more pairs, use a table or a [bullet list](../chapters/conciseness.llms.md#put-lists-in-bullet-points).
+
+## 5.4 Give a date or a version instead of a time-relative word
 
 Do not write “now”, “new” or “currently” for a state that will change. The Google style guide says these words “can render such documentation inaccurate, outdated, or unmeaningful” ([Google, n.d.](#ref-google2025style), “Timeless documentation”) and says of “currently”: “Avoid because this word is implied” ([Google, n.d.](#ref-google2025style), entry “currently”). Say which date, version or release the statement holds for.
 
@@ -371,19 +391,19 @@ The guide does not list “recently”, but it fails the same way. In course not
 
 > **NOTE:**
 >
-> **Example 9 (Replacing “recently” with a pointer)**  
+> **Example 10 (Replacing “recently” with a pointer)**  
 >
 > > ❌ A missing *that* is a common cause of garden-path sentences, as we recently saw.
 > >
 > > ✅ A missing *that* is a common cause of garden-path sentences, as [Avoid garden-path sentences](../chapters/grammar.llms.md#avoid-garden-path-sentences) shows.
 
-## 5.4 Keep “this” and “also” out of consecutive sentences
+## 5.5 Keep “this” and “also” out of consecutive sentences
 
 The Stanford course notes on mathematical writing say to “avoid words like ‘this’ or ‘also’ in consecutive sentences”. They explain that such words, and “unusual or polysyllabic utterances”, “tend to stick in a reader’s mind longer than other words, and good style will keep ‘sticky’ words spaced well apart” ([Knuth et al. 1987](#ref-knuth1987mathematical), point 9). So avoid using “this” or “also” in two sentences in a row.
 
 > **NOTE:**
 >
-> **Example 10 (Spacing out “this” and “also”)**  
+> **Example 11 (Spacing out “this” and “also”)**  
 >
 > > ❌ This model also fits the training data well. This fit also holds on the test set.
 > >
@@ -406,5 +426,7 @@ LawProse. n.d. *LawProse Lesson \#144: “Less” Vs. “Fewer”*. Web page. <h
 Merriam-Webster. n.d. *Fewer Vs. Less*. Web page. <https://www.merriam-webster.com/grammar/fewer-vs-less>.
 
 Microsoft. n.d. *Less Vs. Fewer Vs. Under*. Microsoft Writing Style Guide. <https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/less-vs-fewer-vs-under>.
+
+Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
 
 Wikipedia contributors. 2026. *History of English — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/History_of_English>.
