@@ -1,0 +1,78 @@
+<!-- check-sources-record: allow: a partial of a chapter, not a page -->
+A long web page can be slow to open,
+and a passage in it is hard to find.
+Judge the length by the page that the reader sees and by what the page holds,
+not only by its source,
+because one line of source can draw a figure that fills the screen.
+Three signs show that a page may be too long:
+
+- **It is slow to finish loading.**
+  A page should load and finish rendering its math in under 5 seconds
+  (Ezra, 2026-10-31).
+  The browser typesets every formula on a page,
+  so a page with hundreds of formulas takes seconds to finish.
+- **It is so tall that its scroll bar shrinks to its smallest length**
+  (Ezra, 2026-10-31).
+  The reader of such a page has no way to see where they are in it.
+- **It holds many more components than most of the site's other pages.**
+  Count the headings, the boxes (such as definitions and examples), the equations,
+  the figures, the tables, and the code blocks.
+  No one limit fits every site,
+  so compare the page with the others.
+
+Split a page that shows any of these signs.
+When only the third sign holds,
+a page whose sections do not divide into smaller topics can stay whole.
+
+To split a page:
+
+- Give each new page one coherent topic, a title of its own, and a short introduction.
+  The [math prerequisites](https://morrison-lab.github.io/mds/) page on measures,
+  for example, was too long, and became six pages.
+- Split along the headings that already divide the page.
+- Redirect each moved id to its new page,
+  so links from other pages and other sites still reach the content.
+  Do not leave a stub section behind:
+  a heading whose body only says where its content went
+  adds a numbered section and a slide that teach nothing
+  (Ezra, 2026-12-11).
+  A note that a section moved, if readers need one while a course runs,
+  is one sentence in a section that has content of its own,
+  and comes out when the course ends.
+  The `check-stub-sections` check in [`gha`](https://morrison-lab.github.io/gha/reference/check-stub-sections.html)
+  flags a stub section that a pull request adds or edits.
+- Link between the new pages where one page uses a concept that another page defines.
+- Do not delete anything to shorten a page:
+  move it to the page where it belongs.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, which has no div -->
+::: {#exm-split-a-long-page}
+# Splitting the chapter on teaching materials
+<!-- no-figure: the example is a pair of outlines, shown as quoted text -->
+On 2026-12-24, the [Writing for teaching](teaching.qmd) chapter held about 18,000 words under 60 headings, with 29 numbered boxes. <!-- check-forward-crossrefs: allow: the example names the page that was split -->
+In a browser window 1280 pixels wide and 800 pixels high,
+it was 58 screens tall.
+
+> ❌ One chapter, "Writing for teaching", 58 screens tall.
+>
+> ✅ Six chapters, each 7 to 17 screens tall:
+> "Writing for teaching", "Writing code for teaching", "Writing exercises",
+> "Dividing notes into units", "Illustrating teaching materials", and "Laying out teaching materials".
+
+In the ❌ version,
+a reader who wants the rules on exercises scrolls past the rules on code, units, and figures.
+In the ✅ version, each title names the topic of its own chapter,
+and the same reader finds those rules alone in "Writing exercises".
+:::
+
+The `check-page-length` check in
+[`gha`](https://github.com/Morrison-Lab/gha)
+([gha#1377](https://github.com/Morrison-Lab/gha/pull/1377))
+fails a pull request that adds to a page
+when that page, with its includes expanded,
+has more than 600 formulas or 5000 source lines.
+Those limits are proxies,
+since the check does not run a browser,
+and it does not count the other components.
+It reads only the pages that a pull request touches,
+so split a long page when you next edit it, and do not sweep the others.

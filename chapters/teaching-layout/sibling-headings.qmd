@@ -15,7 +15,7 @@ Aim for five so that the guideline still holds when a few headings are added lat
 
 - Group related sibling headings under a new parent heading that names what they share.
 - Split a page with too many top-level headings into several pages,
-  as in [Split a page before it grows too long](#split-a-page-before-it-grows-too-long).
+  as the [rule on page length](organizing-a-document.qmd#split-a-page-before-it-grows-too-long) describes.
 - Leave a list of parallel parts, such as one heading per lab or per week, alone
   when the parts have no natural grouping,
   and say in the introduction how many there are.

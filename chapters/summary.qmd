@@ -738,6 +738,17 @@ Follow its link for the reasons and the exceptions.
   Keep an "and" that joins one unit, such as "Words and sentences".
 - [Give each page one topic](organizing-a-document.qmd#one-topic-per-page): <!-- check-title-references: allow -->
   split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
+  Split it even when it is not too long,
+  but keep a definition together with its examples and exercises.
+  When two pages cover the same topic,
+  keep it on one of them and link to it from the other.
+- [Split a page before it grows too long](organizing-a-document.qmd#split-a-page-before-it-grows-too-long): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> <!-- check-title-references: allow -->
+  split a page that takes 5 seconds or more to load and render its math,
+  that is so tall that its scroll bar shrinks to its smallest length,
+  or that holds many more headings, boxes, equations, figures, tables, and code blocks than most of the site's other pages.
+  When only the last sign holds,
+  a page whose sections do not divide into smaller topics can stay whole.
+  Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Put each topic on the page where a reader who needs it would look first](organizing-a-document.qmd#group-by-topic). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   To check, list every section under its page,
   and name the page where a reader would look for each one.
@@ -1280,9 +1291,6 @@ Follow its link for the reasons and the exceptions.
 
 ## Page layout
 
-- [Split a page](teaching-layout.qmd#split-a-page-before-it-grows-too-long) before it grows too long,
-  and put separate topics on separate pages.
-  Redirect moved ids instead of leaving stub sections that only say where content went.
 - [Open each page with a list of its prerequisites](teaching-layout.qmd#open-each-page-with-its-prerequisites),
   each linked to the div that states it.
 - [Aim for about five sibling headings](teaching-layout.qmd#keep-sibling-headings-to-about-five) under one parent heading,

@@ -16,21 +16,22 @@ format:
 <!-- check-page-figures: allow: this page states writing rules, and its examples are lists of table rows, which no figure shows -->
 
 Lecture notes, slides, and note sheets each need their own layout.
-This chapter gives the rules for dividing notes among pages and headings,
+This chapter gives the rules for opening a page and arranging its headings,
 for building slides,
 and for arranging a note sheet.
 The [Writing for teaching](teaching.qmd) chapter gives other rules for teaching materials.
 
 # Organizing a page
 
-These rules cover when to split a page,
-how to open it with a list of its prerequisites,
+These rules cover how to open a page with a list of its prerequisites,
 how many headings to put under one parent heading,
 and when a short section belongs inside its neighbor.
+The rules on [giving each page one topic](organizing-a-document.qmd#one-topic-per-page)
+and on [page length](organizing-a-document.qmd#split-a-page-before-it-grows-too-long) say when to split a page.
 
-## Split a page before it grows too long
+## Open each page with a list of its prerequisites {#open-each-page-with-its-prerequisites}
 
-{{< include teaching-layout/split-a-page.qmd >}}
+{{< include teaching-layout/page-prerequisites.qmd >}}
 
 ## Keep sibling headings to about five
 
