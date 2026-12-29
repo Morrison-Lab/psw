@@ -13,6 +13,8 @@
 - Put on a slide only what you want the audience to look at.
   Put an example in an `#exm-` div and short commentary in a `#rem-` div,
   because a `::: notes` div is plain text without a box on the web page.
+  Text that joins two blocks does go in a `::: notes` div,
+  as the [Choose unboxed prose or a div](note-units.qmd#choose-unboxed-prose-or-a-div) section says.
 - Put a long paragraph of commentary in a remark that is also speaker notes:
   `::: {#rem-name .remark .notes}`.
   Reveal.js shows it only in speaker view, so the audience does not have to read it,

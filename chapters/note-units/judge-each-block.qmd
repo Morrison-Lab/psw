@@ -1,0 +1,82 @@
+A block can be correct and still teach nothing.
+Ask two questions of each block that you write or review:
+
+- **Could a reader who has the idea wrong read this block and not notice?**
+  First write down the mistake that a reader is most likely to make.
+  Then read the block as that reader would.
+  Change the block until the wrong idea gives that reader a wrong answer or meets a sentence that rules it out.
+- **Does the block fit the larger narrative of the page?**
+  Read the text just before the block and just after it.
+  The block should follow from the text before it, and the text after it should build on the block.
+  The [Make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) section says how to check the order of a text.
+
+When a block does not fit, find out why, because the reason decides the fix:
+
+- **Nothing before it raises the question that it answers**:
+  move it to just after the text that does, or add the missing question or definition before it.
+- **It uses other data, [terms](defining-terms.qmd#def-term), or notation than its neighbors**:
+  rewrite it on the case that they already use.
+- **It does two jobs**:
+  split it, and put each part where it belongs.
+- **It repeats a neighbor**:
+  merge the two.
+- **It has the wrong type**:
+  change the type, as when an example that asks the reader a question becomes an exercise.
+- **It fits, but the page does not say how**:
+  add a sentence or two before it in a `::: notes` div,
+  as the [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says.
+- **Nothing on the page needs it**:
+  move it to the page that needs it, or cut it.
+
+Joining text cannot repair a block that is in the wrong place,
+so rule out the other reasons before you add it.
+
+@tbl-block-tests gives one more test for each type of block.
+
+::: {#tbl-block-tests}
+
+Block | Test
+---- | ----------------
+Definition | A reader can decide whether any given case fits it.
+Example | It is relevant to its context: it works through one concrete case of the definition or [result](@mcs:def-result) that the passage teaches, and it names that definition or result.
+Exercise | It sets one task and needs only earlier material.
+Solution | Each step has a reason, and the last step answers the question that the exercise asked.
+Result | It makes one claim and states every hypothesis that the claim needs.
+Proof | Each step cites its reason, and the proof uses every hypothesis.
+Remark | It tells the reader something that the block before it does not.
+Figure or table | A reader can see the stated point in it, and its caption makes sense alone.
+Read or Watch callout | It says what the reader will learn from the source.
+
+One test for each type of block
+
+:::
+
+::: {#exm-judge-each-block}
+
+# Changing one case so that a misreading fails
+
+<!-- no-figure: a before-and-after of the cases that an example uses, with no data to plot -->
+
+Some students think that one [statement](@mcs:def-proposition) [implies](@mcs:def-implies) another only when the second follows from the first in every case.
+An example tests three [implications](@mcs:def-implication) about the number 3.
+
+> ❌ The three cases are:
+>
+> 1. "If the number is greater than 2, then it is greater than 1" is true.
+> 2. "If the number is greater than 2, then it is greater than 4" is false.
+> 3. "If the number is greater than 5, then it is greater than 4" is true.
+>
+> ✅ The third case becomes:
+> "If the number is greater than 4, then it is greater than 5" is true.
+
+A student with the misreading gets all three ❌ cases right,
+because the two true implications there also hold for every number.
+The ✅ case is true for the number 3,
+since its [premise](@mcs:def-implication-premise), that 3 is greater than 4, is false.
+But a number greater than 4 need not be greater than 5,
+so the misreading now gives the wrong answer.
+
+:::
+
+No check can tell what a reader would misunderstand or whether a block fits the narrative,
+so the writer and the reviewer make that call.
