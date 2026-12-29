@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -186,7 +186,7 @@ A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-res
 
 When you review a document, read each sentence that introduces a display, and each result title, against the math it describes. Flag a relation word whose symbol the math does not show. Also check what no pattern can: that the sentence’s two sides are the formula’s two sides, that “increases” and “decreases” match the sign of the change, and that “for every” and “for some” match the [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier). The [`check-prose-math-relations`](https://morrison-lab.github.io/gha/reference/check-prose-math-relations.html) check in gha flags the relation words above on the lines a pull request adds, and it leaves the other cases to review.
 
-Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover [using one notation for one quantity](../chapters/functions-variables.llms.md#matching-names-and-notation) and [defining every variable when you introduce it](../chapters/defining-terms.llms.md#guidelines-for-defining-terms).
+Before you submit, reread each formula next to the sentence that describes it. Do the same after every edit to either one. Related rules cover [using one notation for one quantity](../chapters/functions-variables.llms.md#matching-names-and-notation) and [defining every variable when you introduce it](../chapters/defining-terms.llms.md#define-terms-at-first-use).
 
 ## 1.7 Pair words with formulas
 
@@ -414,7 +414,7 @@ Write “assume that $G$ is finite”, not “assume $G$ is finite”. The word 
 
 | Rule | Where it appears |
 |----|----|
-| Define every variable when you introduce it | [Defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) |
+| Define every variable when you introduce it | The [Define terms at first use](../chapters/defining-terms.llms.md#define-terms-at-first-use) section |
 | Use one notation for one quantity, and one quantity for each notation | [Notation for functions and variables](../chapters/functions-variables.llms.md#matching-names-and-notation) |
 | Motivate a result before you derive it | [Show why you need a result before you derive it](../chapters/derivations.llms.md#show-why-you-need-a-result-before-you-derive-it) |
 | Use a direct proof where one will do, not a proof by contradiction | The [Choose the proof that fits the claim](../chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) section |

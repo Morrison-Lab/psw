@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Each rule is in one of three groups:
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 13 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 7 | 12 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 3 |
@@ -59,7 +59,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **140** | **203** | **120** |
+| **All chapters** | **152** | **207** | **129** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -112,8 +112,12 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Conciseness](chapters/conciseness.llms.md) | [Avoid double negatives](chapters/conciseness.llms.md#avoid-double-negatives) | Two negative words in one clause |
 | [Conciseness](chapters/conciseness.llms.md) | [Put lists in bullet points](chapters/conciseness.llms.md#put-lists-in-bullet-points) | A sentence that lists three or more long phrases |
 | [Conciseness](chapters/conciseness.llms.md) | [Write to communicate, not to impress](chapters/conciseness.llms.md#write-to-communicate-not-to-impress) | A listed word that has a plainer synonym |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Open a definition with the bold term as its subject](chapters/defining-terms.llms.md#open-with-the-term) | A `#def-` div whose first sentence does not open with its bold term |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term by what it is, not by what it does](chapters/defining-terms.llms.md#define-by-what-it-is) | A definition that says “is used to” and names no category |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Name a function’s inputs as arguments, and make the analyst’s choice the subject](chapters/defining-terms.llms.md#definition-arguments-and-choices) | “varies” or “is fixed” in a definition |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term directly, not as a modification of another term](chapters/defining-terms.llms.md#define-a-term-directly) | “with … replaced by” in a `#def-` div |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Common pitfalls to avoid](chapters/defining-terms.llms.md#common-pitfalls-to-avoid) | A definition that uses its bold term again after “is” |
 | [Writing derivations](chapters/derivations.llms.md) | [Stating assumptions before using them](chapters/derivations.llms.md#stating-assumptions-before-using-them) | A step whose reason names an assumption that the text above it does not state |
 | [Writing derivations](chapters/derivations.llms.md) | [Name a step by its standard rule](chapters/derivations.llms.md#name-a-step-by-its-standard-rule) | “split the sum”, “pull out the constant”, and similar informal reasons |
@@ -308,8 +312,17 @@ Only a reader can judge whether a passage follows these rules.
 | [Conciseness](chapters/conciseness.llms.md) | [Start a sentence from what the reader already knows](chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) |
 | [Conciseness](chapters/conciseness.llms.md) | [Connect each sentence to the one before it](chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before) |
 | [Conciseness](chapters/conciseness.llms.md) | [Express coordinate ideas in parallel form](chapters/conciseness.llms.md#express-coordinate-ideas-in-parallel-form) |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | [Among equivalent definitions, define a concept by the one its name means](chapters/defining-terms.llms.md#choose-the-definition-the-name-means) |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a set by one of the two kinds of description, and state the other as a result](chapters/defining-terms.llms.md#implicit-or-generative-definition) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Provide explicit definitions](chapters/defining-terms.llms.md#provide-explicit-definitions) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Make a definition as concise as possible](chapters/defining-terms.llms.md#make-a-definition-concise) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Say in prose whether “is” defines or asserts](chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Among equivalent definitions, choose the one that the name means](chapters/defining-terms.llms.md#choose-the-definition-the-name-means) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a set by one of the two kinds of description](chapters/defining-terms.llms.md#implicit-or-generative-definition) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define in the most general form the document needs](chapters/defining-terms.llms.md#define-in-the-most-general-form) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [State only the conditions a definition uses](chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Write both sides of a definition in the same notation](chapters/defining-terms.llms.md#same-notation-on-both-sides) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a definition a symbol when the object recurs in formulas](chapters/defining-terms.llms.md#give-a-recurring-object-a-symbol) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a new symbol by its most direct, literal meaning](chapters/defining-terms.llms.md#define-a-symbol-by-its-literal-meaning) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Reuse the notation and the concept names of the result that introduces an object](chapters/defining-terms.llms.md#reuse-the-introducing-notation) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define an activity separately from doing it well](chapters/defining-terms.llms.md#define-an-activity-separately-from-doing-it-well) |
 | [Writing derivations](chapters/derivations.llms.md) | [Separating the framing from the conclusions](chapters/derivations.llms.md#separating-the-framing-from-the-conclusions) |
 | [Writing derivations](chapters/derivations.llms.md) | [Using a fact the reader has not seen](chapters/derivations.llms.md#using-a-fact-the-reader-has-not-seen) |

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -161,7 +161,7 @@ Reading a worked example is passive. A reader who has just seen one method appli
 - After every `#exm-` div, add an `#exr-` div that asks the reader to do the same thing for a different case, followed by its `#sol-` div. The exercise changes the data, the function or the question, so the solution is not a copy of the example.
 - The full sequence for a new idea is therefore: the exercise that poses the question and its solution, the definition or theorem, an example, and a practice exercise with its solution.
 - More generally, give readers an opportunity to think at every stage: a question they can answer before the next paragraph, a calculation to try, a prediction to make before the code runs.
-- A counterexample (see [Defining terms clearly](../chapters/defining-terms.llms.md#guidelines-for-defining-terms)) can stand in for the practice exercise when the exercise would be “decide whether this case fits the definition”.
+- A counterexample (see the [Provide examples and counterexamples](../chapters/defining-terms.llms.md#provide-examples-and-counterexamples) section) can stand in for the practice exercise when the exercise would be “decide whether this case fits the definition”.
 - Give the practice exercise its own slug, and follow the numbering and slide-break rules in the [Pair each exercise with its solution](#pair-each-exercise-with-its-solution) section.
 
 > **NOTE:**

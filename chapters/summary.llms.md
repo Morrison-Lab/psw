@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -14,11 +14,69 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 # 1 Terms and notation
 
-- [Define every technical term](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) explicitly, before its first use, and follow the definition with examples and counterexamples.
+- [State what each term means in an explicit definition](../chapters/defining-terms.llms.md#provide-explicit-definitions), instead of leaving the reader to infer the meaning from context.
+
+- [Define a term before the first passage that relies on it](../chapters/defining-terms.llms.md#define-terms-at-first-use), so that every link to a definition points backward. When no order allows that, keep the link and say that the definition comes later.
+
+- [Put each definition in a div of its own](../chapters/defining-terms.llms.md#give-each-term-its-own-definition-block). Only full synonyms share one. Put commentary after the div, and never nest one theorem-type block inside another.
+
+- [Give every key term a `#def-` div](../chapters/defining-terms.llms.md#give-every-key-term-a-formal-definition), even when an exercise, a solution, an example, or a sentence already explains the term. When another page defines the term, link that page instead.
+
+- [Don’t nest definitions](../chapters/defining-terms.llms.md#do-not-nest-definitions): when a definition names a further term, define that term first, in its own div, and link it.
+
+- [Keep only the defining statement in a definition block](../chapters/defining-terms.llms.md#put-only-the-defining-statement-in-a-definition-block), with no examples, special cases, motivation, or caveats. The block may also hold a schematic that shows the general idea, and the HTML comments that exempt it from checks.
+
+- [Open a definition with the bold term](../chapters/defining-terms.llms.md#open-with-the-term), then say what the term is, and put the defining expression after that sentence.
 
 - [Define a term by what it is, not by what it does](../chapters/defining-terms.llms.md#define-by-what-it-is): name the category of what the term refers to, say which members of that category it covers, and put what it does in a remark after the definition.
 
 - [Name a function’s inputs as arguments, and make the analyst’s choice the subject](../chapters/defining-terms.llms.md#definition-arguments-and-choices): never say that inputs “vary” or that data are “fixed”, and open the definition of a chosen object with the choice.
+
+- [Define a term directly, not as a list of changes to another term](../chapters/defining-terms.llms.md#define-a-term-directly). Relate the two terms in an example or a remark after the definition.
+
+- [Use the fewest words and symbols that fix a term exactly](../chapters/defining-terms.llms.md#make-a-definition-concise): build on terms that are already defined, and link them, instead of spelling them out again.
+
+- [Say in prose whether “is” defines or asserts](../chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts). Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
+
+- [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
+
+- [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
+
+- [Define a concept by the parts it is made of](../chapters/defining-terms.llms.md#define-from-primary-objects), and state each provable relationship to another concept as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) after the definition. A comparison with another concept goes in a remark.
+
+- [Define a regression model by the distribution of its outcome](../chapters/defining-terms.llms.md#define-a-model-by-its-distribution) given the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate)s, centered on a named [mean function](https://morrison-lab.github.io/sds/model-validation.html#def-mean-function). Derive the form with an error term as a result.
+
+- [Define a distribution by its density or mass function](../chapters/defining-terms.llms.md#define-a-distribution-by-its-density) and its support, and prove its relationships to other distributions as theorems.
+
+- [Define a concept in the most general form that the document needs](../chapters/defining-terms.llms.md#define-in-the-most-general-form), not only for the first case that the reader meets.
+
+- [Keep a condition in a definition only when the definition breaks without it](../chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses). An assumption that a later result needs goes in that result.
+
+- [State a quantitative term or a result in a sentence and in a display equation](../chapters/defining-terms.llms.md#state-definitions-in-prose-and-an-equation), both in the same block, and build the equation from terms already defined.
+
+- [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own.
+
+- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression). A formula in a table’s “Definition” column follows the same rule, unless another column shows the symbol.
+
+- [Write both sides of a definition in the same notation](../chapters/defining-terms.llms.md#same-notation-on-both-sides): the right side expands the definition of the object that the left side names, and does not describe that object in another way.
+
+- [Write a definition with an expectation operator](../chapters/defining-terms.llms.md#write-a-definition-with-an-expectation) when the quantity is a probability-weighted sum or integral of a function of a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable). Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one of expectation itself.
+
+- [Write the defining expression with the highest-level macros available](../chapters/defining-terms.llms.md#use-the-highest-level-macros). Among equivalent expressions that the name does not choose between, use the one that shows the most important property.
+
+- [Give a term a symbol or a macro when it appears in two or more formulas](../chapters/defining-terms.llms.md#give-a-recurring-object-a-symbol). A term that appears only in words needs none.
+
+- [Define a new symbol directly from the objects it summarizes](../chapters/defining-terms.llms.md#define-a-symbol-by-its-literal-meaning), and prove each equivalent form as a result.
+
+- [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#pair-each-term-with-its-symbol), once in each div or passage, including each quantity in a chain of “of” phrases.
+
+- [Keep the symbols and the concept names of the result that introduces an object](../chapters/defining-terms.llms.md#reuse-the-introducing-notation) in every later definition about that object.
+
+- [Give every definition an example and a counterexample](../chapters/defining-terms.llms.md#provide-examples-and-counterexamples), each in its own block after the definition. A counterexample looks as if it fits the definition but does not.
+
+- [Put a figure in the first example after each definition](../chapters/defining-terms.llms.md#follow-a-definition-with-a-figured-example), unless nothing can be drawn. A schematic in the definition does not replace that figure.
+
+- [Put each special case in an example block of its own](../chapters/defining-terms.llms.md#examples-from-general-to-specific) right after the definition, and link each block back to the definition or to the example that it specializes.
 
 - [Name the synonyms](../chapters/naming-terms.llms.md#name-the-synonyms): list every name of a concept in its `#def-` div title, separated by commas, with the primary name first, bold each name where it first appears in the definition, and say which one the document uses. Name each near-synonym in the definition block or in a callout beside it, and state how it differs.
 
@@ -28,8 +86,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Cite the Wiktionary or Wikipedia entry for a defined name, when the whole name has one](../chapters/naming-terms.llms.md#cite-defined-name-entries) as an ordinary `[@key]` citation at the end of the defining sentence, never as a link on the bolded name, so a name with an entry of its own gets one citation.
 
-- [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#guidelines-for-defining-terms), once in each div or passage, including each quantity in a chain of “of” phrases.
-
 - [Give each mathematical statement an example](../chapters/defining-terms.llms.md#mathematical-statements-require-examples) that applies it.
 
 - [Link an earlier site’s definition instead of defining a concept again](../chapters/naming-terms.llms.md#link-an-earlier-sites-definition): before adding a definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), search the same site and earlier sites for it, by name and by meaning.
@@ -37,12 +93,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - When no earlier page or site defines a term, [write its definition in the earliest document that needs it](../chapters/referring-to-terms.llms.md#define-in-the-earliest-document).
 
 - [Put a definition restated in local notation in a recall div](../chapters/naming-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
-
-- [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
-
-- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression). A formula in a table’s “Definition” column follows the same rule.
-
-- [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own. Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
 
 - [State a defined quantity’s expression, and then read it aloud in a sentence](../chapters/defining-terms.llms.md#give-a-defined-quantity-its-expression-and-its-prose-reading) that says the same as the expression. A term with no mathematical form needs only the prose.
 
@@ -53,8 +103,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Check each definition for the common faults](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid): a term used in its own definition, vague words, no example, and a characteristic without its object, such as “the mode” with no “of the density function”.
 
 - [Put each definition and each result in its Quarto div](../chapters/defining-terms.llms.md#using-theorem-environments-in-quarto), and choose the type of a result by its role. Test the names corollary, lemma, theorem, and proposition in that order, and use the first one that fits.
-
-- [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
 - [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
 

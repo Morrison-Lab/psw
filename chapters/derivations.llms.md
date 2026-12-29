@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -122,7 +122,7 @@ A “let” in front of a consequence presents a fact as a choice. The reader th
 > >
 > > ✅ Choose an input value $\predvar$. By the definition of the noise $\noise \eqdef \Outvar - \truemeanf{\predvar}$, the output variable $\Outvar$ equals $\truemeanf{\predvar} + \noise$.
 >
-> The “let” in the ❌ sentence suggests that the equation is an assumption about the output variable. The noise is defined as the output variable minus its mean, so the equation follows from that definition. The [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section asks for the same order: define a model by the distribution of its outcome, then derive the sum of the mean and the noise as a result. The ✅ sentence names the definition of the noise as the source.
+> The “let” in the ❌ sentence suggests that the equation is an assumption about the output variable. The noise is defined as the output variable minus its mean, so the equation follows from that definition. The [Define a statistical model by its distribution](../chapters/defining-terms.llms.md#define-a-model-by-its-distribution) section asks for the same order: define a model by the distribution of its outcome, then derive the sum of the mean and the noise as a result. The ✅ sentence names the definition of the noise as the source.
 
 Use “denote”, not “write”, to name notation. “Write” names the physical act of putting marks on a page, and “write $X$ in terms of $Y$” already means “express”, as the [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language) section explains. “Denote” names the relation between a symbol and the object that the symbol stands for.
 

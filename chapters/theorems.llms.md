@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:24:38 (PST)
+Last modified: 2026-12-29 05:48:11 (PST)
 
 > **NOTE:**
 >
@@ -108,7 +108,7 @@ The check [`check-result-titles`](https://github.com/Morrison-Lab/gha/blob/main/
 
 ## 1.5 State every hypothesis that the result needs
 
-A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say [what it is needed for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for). When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [Guidelines for defining terms](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) section says.
+A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) holds only under its hypotheses. A statement that leaves one out is false, even when every case that its author had in mind meets the missing hypothesis. Before you state a result, look for a counterexample that meets every hypothesis that you wrote. If you find one, a hypothesis is missing: add it to the statement, and give the counterexample in a remark after the result, so the reader sees why the hypothesis is there. Title that remark with a sentence that says what can happen without the hypothesis. A title that says only that the hypothesis is needed does not say [what it is needed for](../chapters/grammar.llms.md#state-what-a-necessity-word-is-for). When an argument applies the result, check that its case meets every hypothesis, and say so where the argument cites the result. A definition is the mirror case: a condition that only a later result needs belongs in that result’s hypotheses, as the [State only the conditions a definition uses](../chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses) section says.
 
 > **NOTE:**
 >
