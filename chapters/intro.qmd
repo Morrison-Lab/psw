@@ -23,7 +23,7 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Thirteen chapters cover one kind of document:
+Each of the other chapters covers one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
