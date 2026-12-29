@@ -1,0 +1,38 @@
+Before you accept an invitation to review,
+check four conditions:
+
+- **You know enough about the topic or the methods.**
+  If you can judge only part of the manuscript,
+  tell the editor which part before you accept.
+- **You can meet the deadline.**
+  If you cannot,
+  say so at once,
+  so that the editor can ask someone else [@bourne2006reviewers, rule 1].
+- **You have no conflict of interest.**
+  A close collaborator of the authors has one,
+  and so does someone who is about to publish the same finding.
+  If you are not sure,
+  describe the situation to the editor
+  and let the editor decide [@bourne2006reviewers, rule 2].
+- **You can keep the manuscript confidential.**
+  Do not share it,
+  discuss it,
+  or use its ideas
+  before it is published.
+
+Two kinds of help can break confidentiality:
+
+- **A colleague or a student:**
+  ask the editor
+  before you show them the manuscript [@bourne2006reviewers, rule 8].
+  If they help,
+  name them in your comments to the editor [@icmje2026recommendations, section II.C].
+- **An AI tool:**
+  do not upload the manuscript to a tool
+  unless you can be sure that the tool keeps it confidential.
+  Follow the journal's policy on AI tools,
+  or ask for permission
+  if you find no policy.
+  If you used a tool,
+  tell the journal,
+  and check whatever it wrote [@icmje2026recommendations, section V.B].

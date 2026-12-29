@@ -1103,6 +1103,52 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
+## Peer reviews {#summary-peer-reviews}
+
+- [Accept only a review that you can do well](peer-reviews.qmd#accept-only-if-able): <!-- check-title-references: allow: the entry states the rule itself -->
+  you know enough, can meet the deadline, have no conflict of interest,
+  and can keep the manuscript confidential.
+  Ask the editor
+  before a colleague helps you,
+  and follow the journal's policy
+  before you use an AI tool.
+- [Read the whole manuscript](peer-reviews.qmd#read-the-whole-manuscript)
+  before you write any comments.
+  Then read it again with a list of questions,
+  and say which parts you could not judge.
+- [Open a review with a summary of the manuscript](peer-reviews.qmd#summarize-the-manuscript)
+  in your own words,
+  then what it does well,
+  then your main concern and whether the authors could fix it.
+- [Separate major comments from minor ones](peer-reviews.qmd#important-comments-first).
+  Put the most serious major comment first,
+  and give the minor ones in page order.
+  Number the comments,
+  and make one request in each.
+  Say how much each major comment matters to your judgment.
+  If the main claim cannot be saved,
+  leave out the comments on wording.
+- [In each major comment, give the place, the problem, the reason, and a remedy](peer-reviews.qmd#answerable-comments).
+  If the reason is your own opinion,
+  say that it is.
+  Cite the earlier work
+  when you say that a finding is already known or that the authors missed earlier work.
+- [Ask only for work that a claim in the manuscript needs](peer-reviews.qmd#needed-work-only),
+  and say whether a weaker claim would do instead.
+  Call any other work optional, or leave it out.
+  Suggest your own papers only for a scientific reason that you give.
+- [Make the manuscript, not its authors, the subject of each criticism](peer-reviews.qmd#comment-on-the-manuscript).
+  Say what you did not understand,
+  do not guess at who the authors are,
+  and do not hide a serious problem in a mild phrase.
+- [Give the editor the same judgment as the authors](peer-reviews.qmd#same-judgment-to-the-editor).
+  Put every reason for your recommendation in the report to the authors.
+  Tell the editor about your own conflicts, anyone who helped you, and any suspicion of misconduct,
+  and do not investigate the suspicion yourself
+  unless the journal asks you to.
+
+{{< slidebreak >}}
+
 ## Response to reviewers
 
 - [Start a response to reviewers with an overview](answering-reviewers.qmd#lay-out-the-response).

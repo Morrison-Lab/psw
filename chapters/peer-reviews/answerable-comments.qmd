@@ -1,0 +1,62 @@
+Authors have to answer every comment,
+and usually they cannot ask the reviewer what it meant.
+So put four parts in each major comment:
+
+1. **The place:**
+   the page, line, table, or figure.
+   Quote the words
+   if the comment is about wording.
+2. **The problem:**
+   what is wrong, missing, or unclear there.
+3. **The reason:**
+   the number, the source, or the argument that shows the problem [@bourne2006reviewers, rule 3].
+   If the reason is your own opinion or preference,
+   say that it is.
+4. **A remedy:**
+   at least one change that would resolve the comment.
+   If several changes would,
+   say so,
+   and let the authors choose.
+
+A minor comment needs the place and the problem,
+and the other two parts only
+when they are not obvious.
+
+Sometimes a finding is already known, or the authors missed earlier work.
+Find the earlier work,
+and cite it.
+The comment "This finding is already known" gives the authors nothing to check.
+
+::: {#exm-answerable-comment}
+
+# Commenting on a claim that the data do not support
+
+<!-- no-figure: the example compares two review comments -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- ToothGrowth in R, t.test(len ~ supp) at each dose. At 2 mg: means 26.06 (OJ) and 26.14 (VC), difference -0.08, 95% interval -3.80 to 3.64. At 0.5 mg: 5.25 (1.72 to 8.78). At 1 mg: 5.93 (2.80 to 9.06). -->
+
+The reviewer from @exm-review-summary writes the first major comment.
+
+> ❌ The conclusions are not supported by the data. <!-- check-term-links: allow: the conclusions of a paper, not the conclusion of one argument -->
+> The authors should consult a statistician.
+>
+> ✅ **Major comment 1.**
+> The Abstract (line 12) says that cells were longer with orange juice "at every dose".
+> Table 2 does not support this claim at 2 mg per day,
+> where the mean length was 26.1 units with each source.
+> The [confidence interval](defining-terms.qmd#def-confidence-interval) in that row
+> runs from 3.8 units shorter with orange juice to 3.6 units longer,
+> so the data do not show which source gives longer cells at that dose.
+> At 0.5 and 1 mg per day, the whole interval lies on the side of longer cells with orange juice,
+> so the data support the claim there.
+> Please limit the claim to those two doses in the Abstract and the Discussion.
+> I could not recommend the manuscript with the present claim,
+> because it is the main finding.
+
+The authors cannot tell from the ❌ comment which claim or which data it means,
+and its second sentence judges the authors.
+The ✅ comment says where the problem is, what it is, which numbers show it, and what would fix it.
+It also says which part of the claim is sound,
+so the authors know what they can keep.
+
+:::

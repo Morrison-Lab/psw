@@ -1,0 +1,27 @@
+A request for more work can cost the authors months.
+Before you ask for a new analysis or a new experiment,
+name the claim in the manuscript that needs it.
+
+- **If a claim needs the work,**
+  say which claim,
+  and say whether a weaker claim would do instead.
+  The authors can then choose between more work and a smaller claim.
+- **If no claim needs the work,**
+  call it a suggestion
+  and say that it is optional,
+  or leave it out.
+  It is not a reviewer's job to extend the study beyond its scope [@cope2017reviewers].
+- **If you would have asked a different question,**
+  review the study that the authors did.
+  Do not use the review to promote your own hypothesis [@bourne2006reviewers, rule 9].
+
+Treat your own papers with special care.
+Suggest one only
+when the manuscript needs it for a scientific reason,
+and give the reason.
+Never suggest it to raise your citation count [@cope2017reviewers].
+@thombs2015selfcitation studied 616 reviews of manuscripts that were submitted to one biomedical journal in 2012.
+Of the 428 citations that the reviewers suggested,
+122 (29%) were to the reviewer's own work.
+The reviewers gave no reason for 21% of the citations to their own work,
+and for 5% of the citations to other people's work.

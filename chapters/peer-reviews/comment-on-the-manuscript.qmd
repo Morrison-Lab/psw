@@ -1,0 +1,36 @@
+Make the text, the methods, or the data the subject of each criticism,
+not the authors.
+
+> ❌ The authors do not understand [confidence intervals](defining-terms.qmd#def-confidence-interval).
+>
+> ❌ You carelessly left out the group sizes.
+>
+> ✅ The second paragraph of the Results treats the interval as the spread of the data. <!-- check-term-links: allow: the Results section of a paper, not a mathematical result -->
+>
+> ✅ Table 1 does not give the group sizes.
+
+A comment about the authors gives them nothing to change in the manuscript.
+It can also do harm.
+In a 2019 survey, 642 of 1,106 researchers in science, technology, engineering, and mathematics (58%)
+said that they had received at least one unprofessional review [@silbiger2019unprofessional].
+The survey counted a review as unprofessional
+if it was aimed at the authors instead of the work,
+was cruel,
+gave no constructive criticism,
+or relied on personal opinion instead of evidence.
+The respondents chose to take part,
+so the percentage among all researchers may differ.
+
+- **Say what you did not understand.**
+  "I could not tell which animals were excluded" is true
+  even if the answer is in the manuscript,
+  and it shows the authors where a reader got lost.
+- **Do not guess at who the authors are, or at their motives, experience, or first language.**
+  If the English is hard to follow,
+  quote a sentence that you could not understand.
+- **Keep your criticism as strong as the evidence.**
+  A polite review can still say that the main claim is wrong.
+  Do not hide a serious problem in a mild phrase.
+- **Reread the review as if you were the author.**
+  Change any sentence that you would not want to receive,
+  or would not sign.
