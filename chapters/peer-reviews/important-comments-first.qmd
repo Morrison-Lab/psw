@@ -1,5 +1,5 @@
 An editor who reads twenty comments in page order
-cannot tell which ones decide whether to publish the manuscript.
+has to work out which ones bear on the decision to publish.
 So divide the comments into two groups:
 
 - **Major comments:**
@@ -16,10 +16,10 @@ Number the comments,
 so that the authors and the editor can refer to each one.
 Make one request in each comment.
 For each major comment, say how much it matters to your judgment [@bourne2006reviewers, rule 9].
-For example, say whether you could recommend the manuscript
+For example, say whether the main claim could stand
 if the problem stayed.
 
 If the main claim cannot be saved,
-explain that problem in full
+explain why in full,
 and leave out the comments on wording.
 Knuth did not spend time on the grammar of a paper with obviously bad content [@knuth1987mathematical, p. 33].

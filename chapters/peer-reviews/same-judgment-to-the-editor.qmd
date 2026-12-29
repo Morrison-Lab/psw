@@ -5,7 +5,10 @@ and the editor's note says "reject",
 the editor cannot defend the decision to the authors,
 and the authors never learn what was wrong.
 
-- **Put every reason for your recommendation in the report to the authors.**
+Two practices keep the two in agreement:
+
+- **Put every reason for your recommendation in the report to the authors,**
+  except a suspicion of misconduct, which goes only to the editor.
   If the journal asks you to leave the recommendation itself out of the report,
   leave it out,
   but keep the reasons in.
@@ -14,8 +17,6 @@ and the authors never learn what was wrong.
 
 Use the comments to the editor for what the authors do not need in order to revise:
 
-- which parts of the manuscript you could not judge,
-  which you also say in the report;
 - any conflict of interest or bias that you may have; <!-- check-term-links: allow: a reviewer's prejudice, not the bias of an estimator -->
 - the name of anyone who helped you with the review;
 - a suspicion of misconduct,

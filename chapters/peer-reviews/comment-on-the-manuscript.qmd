@@ -1,6 +1,8 @@
 Make the text, the methods, or the data the subject of each criticism,
 not the authors.
 
+These sentences differ in their subject:
+
 > ❌ The authors do not understand [confidence intervals](defining-terms.qmd#def-confidence-interval).
 >
 > ❌ You carelessly left out the group sizes.
@@ -9,17 +11,24 @@ not the authors.
 >
 > ✅ Table 1 does not give the group sizes.
 
+Each ✅ sentence would still need a reason and a remedy
+if it opened a [major comment](#answerable-comments).
+
 A comment about the authors gives them nothing to change in the manuscript.
-It can also do harm.
+A harsh one makes the author angry and teaches the author nothing [@knuth1987mathematical, p. 32].
 In a 2019 survey, 642 of 1,106 researchers in science, technology, engineering, and mathematics (58%)
 said that they had received at least one unprofessional review [@silbiger2019unprofessional].
-The survey counted a review as unprofessional
-if it was aimed at the authors instead of the work,
-was cruel,
-gave no constructive criticism,
-or relied on personal opinion instead of evidence.
 The respondents chose to take part,
 so the percentage among all researchers may differ.
+The survey counted a review as unprofessional
+if it did any of the following:
+
+- criticized the authors instead of the work;
+- was cruel;
+- gave no constructive criticism;
+- relied on personal opinion instead of evidence.
+
+To keep your own review on the manuscript, follow four practices:
 
 - **Say what you did not understand.**
   "I could not tell which animals were excluded" is true

@@ -33,6 +33,6 @@ Two kinds of help can break confidentiality:
   Follow the journal's policy on AI tools,
   or ask for permission
   if you find no policy.
-  If you used a tool,
-  tell the journal,
-  and check whatever it wrote [@icmje2026recommendations, section V.B].
+  If you use a tool,
+  check whatever the tool writes,
+  and tell the journal that you used it [@icmje2026recommendations, section V.B].

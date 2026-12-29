@@ -1110,8 +1110,10 @@ Follow its link for the reasons and the exceptions.
   and can keep the manuscript confidential.
   Ask the editor
   before a colleague helps you,
-  and follow the journal's policy
-  before you use an AI tool.
+  and do not upload the manuscript to an AI tool
+  unless you can be sure that the tool keeps it confidential.
+  Follow the journal's policy on AI tools, or ask for permission if you find none.
+  Check what the tool writes, and tell the journal that you used it.
 - [Read the whole manuscript](peer-reviews.qmd#read-the-whole-manuscript)
   before you write any comments.
   Then read it again with a list of questions,
@@ -1127,9 +1129,10 @@ Follow its link for the reasons and the exceptions.
   and make one request in each.
   Say how much each major comment matters to your judgment.
   If the main claim cannot be saved,
-  leave out the comments on wording.
+  explain why in full,
+  and leave out the comments on wording.
 - [In each major comment, give the place, the problem, the reason, and a remedy](peer-reviews.qmd#answerable-comments).
-  If the reason is your own opinion,
+  If the reason is your own opinion or preference,
   say that it is.
   Cite the earlier work
   when you say that a finding is already known or that the authors missed earlier work.
@@ -1137,15 +1140,22 @@ Follow its link for the reasons and the exceptions.
   and say whether a weaker claim would do instead.
   Call any other work optional, or leave it out.
   Suggest your own papers only for a scientific reason that you give.
+  If the journal hides reviewers' names, check that the review does not reveal yours.
+  In a second round, raise a new major comment only
+  if the revision caused the problem
+  or a main claim cannot stand with it.
 - [Make the manuscript, not its authors, the subject of each criticism](peer-reviews.qmd#comment-on-the-manuscript).
   Say what you did not understand,
-  do not guess at who the authors are,
+  do not guess at who the authors are or at their motives, experience, or first language,
   and do not hide a serious problem in a mild phrase.
 - [Give the editor the same judgment as the authors](peer-reviews.qmd#same-judgment-to-the-editor).
-  Put every reason for your recommendation in the report to the authors.
-  Tell the editor about your own conflicts, anyone who helped you, and any suspicion of misconduct,
-  and do not investigate the suspicion yourself
+  Put every reason for your recommendation in the report to the authors,
+  except a suspicion of misconduct.
+  Tell only the editor about that suspicion,
+  do not accuse the authors in the report,
+  and do not investigate it yourself
   unless the journal asks you to.
+  Tell the editor also about your own conflicts of interest or bias and about anyone who helped you.
 
 {{< slidebreak >}}
 

@@ -7,7 +7,7 @@ Start with one paragraph that says, in this order:
    and whether the authors could fix it.
 
 The summary shows the editor and the authors how you understood the manuscript.
-If it is wrong,
+If your summary is wrong,
 the authors learn that their text misled a careful reader,
 and they can see which of your comments come from that misreading.
 Name real strengths, not polite ones,
