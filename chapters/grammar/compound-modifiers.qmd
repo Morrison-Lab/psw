@@ -1,11 +1,27 @@
-Two or more words that describe a noun together are a [*compound modifier*](https://en.wikipedia.org/wiki/Compound_modifier).
-When they come right before the noun, join them with a hyphen.
+::: {#def-compound-modifier}
+
+### Compound modifier
+
+A **compound modifier** is a group of two or more words
+that describes a noun as a single adjective would [@wikipedia_compound_modifier].
+
+<!-- no-figure: a grouping of words has nothing to plot -->
+
+:::
+
+In "a small-sample correction", "small" describes the sample, not the correction,
+so "small-sample" is a compound modifier.
+In "a large retrospective study", each adjective describes the study by itself,
+so the two adjectives are not a compound modifier and take no hyphen.
+
+When a compound modifier comes right before its noun,
+join its words with a hyphen.
 The hyphen shows the reader which words belong together.
-Without the hyphen, the reader can take the first word as a description of the noun by itself.
-You know which reading you mean, so you may not notice the other one.
-The Google style guide says that
-"it's almost never wrong to hyphenate a compound before a noun to ensure clarity"
-[@google2025style, "Hyphens"].
+The Google style guide asks for this hyphen "if needed for clarity",
+and says that adding one is "almost never wrong" [@google2025style, "Hyphens"].
+We recommend adding it by default:
+you know which reading you mean,
+so you may not notice that there is another one.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 
@@ -15,7 +31,7 @@ The Google style guide says that
 
 <!-- no-figure: the example is about a hyphen, and there is nothing to plot -->
 
-The AICc is a version of the [Akaike information criterion](@sds:def-aic) (AIC) for small samples [@hurvich1989regression].
+The corrected AIC (AICc) is a version of the [Akaike information criterion](@sds:def-aic) (AIC) for small samples [@hurvich1989regression].
 
 > ❌ The AICc adds a small sample correction to the AIC.
 >
@@ -29,41 +45,45 @@ the correction grows as the sample shrinks.
 
 :::
 
-The same guide gives the rules in this section for units,
-for modifiers that share a word,
-and for adverbs that end in "-ly".
-
-Hyphenate a number and its unit in the same way,
-and keep the unit singular:
+A number and its unit also form a compound modifier.
+Keep the unit singular:
 "a 12-week trial", not "a 12 weeks trial".
-Use a space, not a hyphen, before an abbreviated unit: "a 5 mg dose".
+Before an abbreviated unit, use a space instead of a hyphen:
+"a 5 mg dose".
 
 When two modifiers share their last word,
 you can write that word once.
 Keep the hyphen on the first modifier:
 "first- and second-order [derivatives](@mds:def-derivative)".
 
-Leave the hyphen out in these cases:
+Leave the hyphen out in these cases,
+unless the reader could misread the phrase without it:
 
-- **The words come after the noun:**
+- **The modifier comes after its noun:**
   "an age-adjusted rate", but "the rate is age adjusted".
-- **The words are a noun, not a modifier:**
-  "the [least-squares](@lads:def-least-squares) line", but "we fit the line by least squares".
 - **The first word is an adverb that ends in "-ly":**
   "a randomly assigned treatment".
   The ending already shows that the adverb describes the word after it.
   In "early-stage cancer", "early" is an adjective,
   so the hyphen stays.
-- **Your field writes the compound without a hyphen:**
+- **The compound is a familiar name that is usually written without a hyphen:**
   "a machine learning model".
+  When both spellings are common,
+  as with "[least-squares](@lads:def-least-squares) line",
+  use the hyphen.
 
-A word that the dictionary lists with a hyphen, such as "cross-sectional",
-keeps the hyphen in every position:
-"the study was cross-sectional".
+Words that would form a compound modifier before a noun can also be a noun themselves.
+The noun takes no hyphen:
+"we fit the line by least squares".
+
+Follow the dictionary for a word that it lists with a hyphen.
+The adjective "cross-sectional" keeps its hyphen after the noun,
+as in "the study was cross-sectional",
+and so does the noun "follow-up".
 
 A hyphen shows which words belong together,
 but it does not say how they are related.
-When the modifier has more than two words,
+When a modifier has more than two words,
 or when the reader could still take the phrase in two ways,
 move words after the noun,
 as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section describes:
@@ -71,3 +91,7 @@ as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-nou
 > ❌ We report the two-year-follow-up completion rate.
 >
 > ✅ We report the [proportion](@mds:def-proportion) of patients who completed two years of follow-up.
+
+Keep an established name of more than two words,
+and put a hyphen between each pair of its words:
+"an intention-to-treat analysis".
