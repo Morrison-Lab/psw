@@ -1112,7 +1112,9 @@ Follow its link for the reasons and the exceptions.
   before a colleague helps you,
   and do not upload the manuscript to an AI tool
   unless you can be sure that the tool keeps it confidential.
-  Follow the journal's policy on AI tools, or ask for permission if you find none.
+  Follow the journal's policy on AI tools,
+  or ask for permission
+  if you find none.
   Check what the tool writes, and tell the journal that you used it.
 - [Read the whole manuscript](peer-reviews.qmd#read-the-whole-manuscript)
   before you write any comments.
@@ -1134,6 +1136,7 @@ Follow its link for the reasons and the exceptions.
 - [In each major comment, give the place, the problem, the reason, and a remedy](peer-reviews.qmd#answerable-comments).
   If the reason is your own opinion or preference,
   say that it is.
+  A minor comment needs the place and the problem.
   Cite the earlier work
   when you say that a finding is already known or that the authors missed earlier work.
 - [Ask only for work that a claim in the manuscript needs](peer-reviews.qmd#needed-work-only),
@@ -1141,9 +1144,10 @@ Follow its link for the reasons and the exceptions.
   Call any other work optional, or leave it out.
   Suggest your own papers only for a scientific reason that you give.
   If the journal hides reviewers' names, check that the review does not reveal yours.
-  In a second round, raise a new major comment only
-  if the revision caused the problem
-  or a main claim cannot stand with it.
+  When you review a revision, raise any problem that the revision caused.
+  Raise a problem that you missed the first time
+  only if it is a major one,
+  and say that you missed it.
 - [Make the manuscript, not its authors, the subject of each criticism](peer-reviews.qmd#comment-on-the-manuscript).
   Say what you did not understand,
   do not guess at who the authors are or at their motives, experience, or first language,
@@ -1155,6 +1159,9 @@ Follow its link for the reasons and the exceptions.
   do not accuse the authors in the report,
   and do not investigate it yourself
   unless the journal asks you to.
+  If the journal asks for a recommendation,
+  give a clear one,
+  and leave the decision to the editor.
   Tell the editor also about your own conflicts of interest or bias, <!-- check-term-links: allow: a reviewer's prejudice, not the bias of an estimator -->
   and about anyone who helped you.
 

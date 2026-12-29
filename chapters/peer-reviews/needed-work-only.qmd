@@ -31,6 +31,7 @@ and for 5% of the citations to other people's work.
 
 When you review a revised manuscript,
 check the changes against your first comments.
-Raise a new major comment only
-if the revision caused the problem,
-or if a main claim cannot stand with it.
+Raise any problem that the revision caused.
+If you find a problem that you missed the first time,
+raise it only if it is a [major one](#important-comments-first),
+and say that you missed it.
