@@ -23,11 +23,13 @@ Most of its rules apply to any writing that explains technical ideas.
 
 Most chapters give rules for every kind of technical writing,
 such as a paper or a set of lecture notes.
-Twelve chapters cover one kind of document:
+Thirteen chapters cover one kind of document:
 
 - [Paper organization](paper-organization.qmd)
   and [Preparing a manuscript for submission](manuscript-submission.qmd)
   cover research papers.
+- [Writing a peer review](peer-reviews.qmd) <!-- check-title-references: allow -->
+  covers the report that a reviewer writes about someone else's manuscript.
 - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   covers the response that goes with a revised paper.
 - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
@@ -149,6 +151,7 @@ followed by one chapter that is in no group:
   - [Figures and tables](figures-and-tables.qmd) <!-- check-title-references: allow -->
   - [Reporting statistics](reporting-statistics.qmd) <!-- check-title-references: allow -->
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
+  - [Writing a peer review](peer-reviews.qmd) <!-- check-title-references: allow -->
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
 - The writing process:

@@ -34,6 +34,7 @@ project:
     - "!chapters/organizing-a-document/"
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
+    - "!chapters/peer-reviews/"
     - "!chapters/referring-to-terms/"
     - "!chapters/slides-posters-figures/"
     - "!chapters/software-text/"
@@ -129,6 +130,7 @@ website:
           - chapters/figures-and-tables.qmd
           - chapters/reporting-statistics.qmd
           - chapters/manuscript-submission.qmd
+          - chapters/peer-reviews.qmd
           - chapters/answering-reviewers.qmd
           - chapters/slides-posters-figures.qmd
       - section: "The writing process"

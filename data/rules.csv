@@ -2,6 +2,14 @@ id,title,chapter,anchor,added,source,maxim,fragment,checks,possible_check
 lay-out-the-response,Lay out the response,answering-reviewers.qmd,lay-out-the-response,2026-12-25,psw#954,,,,An answer in the same style as the reviewer's comment above it
 answer-each-request,Answer each request,answering-reviewers.qmd,answer-each-request,2026-12-25,psw#954,,,,A reviewer's comment with no answer under it
 decide-what-to-change,Decide what to change,answering-reviewers.qmd,decide-what-to-change,2026-12-25,psw#954,,,,no
+accept-only-if-able,Accept only a review that you can do well,peer-reviews.qmd,accept-only-if-able,2026-12-29,psw#1106,,,,no
+read-the-whole-manuscript,Read the whole manuscript before you comment,peer-reviews.qmd,read-the-whole-manuscript,2026-12-29,psw#1106,,,,no
+summarize-the-manuscript,Open with a summary of the manuscript,peer-reviews.qmd,summarize-the-manuscript,2026-12-29,psw#1106,,,,A review whose first paragraph names nothing from the manuscript
+important-comments-first,Put the most important comments first,peer-reviews.qmd,important-comments-first,2026-12-29,psw#1106,,,,A review with no numbered comments
+answerable-comments,Give the authors what they need to answer each comment,peer-reviews.qmd,answerable-comments,2026-12-29,psw#1106,,,,"A comment that names no page, line, table, or figure"
+needed-work-only,Ask only for work that the manuscript's claims need,peer-reviews.qmd,needed-work-only,2026-12-29,psw#1106,,,,no
+comment-on-the-manuscript,"Comment on the manuscript, not on its authors",peer-reviews.qmd,comment-on-the-manuscript,2026-12-29,psw#1106,,,,"A sentence with ""the authors do not understand"" or ""you failed to"""
+same-judgment-to-the-editor,Tell the editor the same judgment that you tell the authors,peer-reviews.qmd,same-judgment-to-the-editor,2026-12-29,psw#1106,,,,no
 state-each-learning-objective-as-a-task,State each learning objective as a task,assessment.qmd,state-each-learning-objective-as-a-task,2026-12-23,psw#900,,,,"An objective that starts with ""understand"", ""know"", or ""learn"""
 draft-the-final-questions-before-the-lesson,Draft the final questions before the lesson,assessment.qmd,draft-the-final-questions-before-the-lesson,2026-12-23,psw#900,,,,no
 match-each-question-to-an-objective,Match each question to an objective,assessment.qmd,match-each-question-to-an-objective,2026-12-23,psw#900,,,,A question that names no objective

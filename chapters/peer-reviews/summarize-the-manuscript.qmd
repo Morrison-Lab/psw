@@ -1,0 +1,48 @@
+Start with one paragraph that says, in this order:
+
+1. what the manuscript asks, what the authors did, and what they found,
+   in your own words;
+2. what the manuscript does well;
+3. your main concern,
+   and whether the authors could fix it.
+
+The summary shows the editor and the authors how you understood the manuscript.
+If your summary is wrong,
+the authors learn that their text misled a careful reader,
+and they can see which of your comments come from that misreading.
+Name real strengths, not polite ones,
+because the authors need to know what to keep
+when they revise.
+
+::: {#exm-review-summary}
+
+# Opening a review with a summary
+
+<!-- no-figure: the example compares two opening paragraphs of a review -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+The numbers in the examples of this chapter come from R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html).
+Suppose that a manuscript reports those data.
+Its Abstract says that guinea pigs given orange juice had longer tooth-growth cells
+than guinea pigs given ascorbic acid "at every dose".
+
+> ❌ The paper is interesting and covers an important topic.
+> However, I have several concerns.
+>
+> ✅ The manuscript asks whether the source of vitamin C affects the length of the cells that grow teeth.
+> The authors gave each of 60 guinea pigs one of three doses,
+> from orange juice or from ascorbic acid,
+> with 10 animals in each of the six groups.
+> They report that the cells were longer with orange juice at every dose.
+> Because every dose was given from both sources,
+> the authors can compare the sources at each dose,
+> which is a strength of the design.
+> My main concern is that the data support the claim at two of the three doses, not at every dose.
+> The authors can fix the problem by changing the claim (major comment 1).
+
+The ❌ version would fit any manuscript.
+The ✅ version shows what the reviewer understood,
+names one strength that is specific to this study,
+and tells the editor what the main problem is and that it can be fixed.
+
+:::
