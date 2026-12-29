@@ -44,11 +44,11 @@ so you may not notice that there is another one.
 
 <!-- no-figure: the example is about a hyphen, and there is nothing to plot -->
 
-The corrected AIC (AICc) is a version of the [Akaike information criterion](@sds:def-aic) (AIC) for small samples [@hurvich1989regression].
+The [Akaike information criterion](@sds:def-aic) has a corrected version for small samples [@hurvich1989regression].
 
-> ❌ The AICc adds a small sample correction to the AIC.
+> ❌ The corrected version adds a small sample correction to the original criterion.
 >
-> ✅ The AICc adds a small-sample correction to the AIC.
+> ✅ The corrected version adds a small-sample correction to the original criterion.
 
 In the ❌ version, "small" can describe the correction.
 In the ✅ version, "small" describes the sample,
