@@ -5,7 +5,8 @@
 ### Compound modifier
 
 A **compound modifier** is a group of two or more words
-that describes a noun as a single adjective would [@wikipedia_compound_modifier; @wiktionary_compound_modifier].
+that describes a noun as a single adjective would
+[@wikipedia_compound_modifier; @wiktionary_compound_modifier].
 
 <!-- no-figure: a grouping of words has nothing to plot -->
 <!-- def-prose-ok: a grammatical term, with no mathematical form -->
@@ -14,7 +15,7 @@ that describes a noun as a single adjective would [@wikipedia_compound_modifier;
 
 ::: {#exm-compound-or-separate}
 
-### One compound modifier, and two separate adjectives
+### Telling a compound modifier from separate adjectives
 
 <!-- no-figure: a grouping of words has nothing to plot -->
 
