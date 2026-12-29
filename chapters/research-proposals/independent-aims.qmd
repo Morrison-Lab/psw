@@ -1,9 +1,11 @@
-If one aim needs another aim to succeed, the two can fail together.
+If one aim needs another aim to succeed,
+the two can fail together.
 Avoid such pairs [@monte2018aims].
 To find them,
 suppose that each aim fails in turn,
 and ask what the other aims could still produce.
-When an aim would be left with nothing to do, change the plan:
+When an aim would be left with nothing to do,
+change the plan:
 
 - **Give the dependent aim a second route,**
   such as an existing method that it can use
@@ -35,8 +37,8 @@ The team from @exm-proposal-opening drafts its aims.
 >    between babies whose mothers smoked during pregnancy and babies whose mothers did not,
 >    to within about 100 g,
 >    from the records of 772 recent births, 386 in each group.
-> 2. Of the patients who smoke at their first prenatal visit,
->    measure the percentage who still smoke at their last one,
+> 2. Measure the percentage of patients who still smoke at their last prenatal visit,
+>    among those who smoke at their first one,
 >    from a questionnaire that we will give at both visits.
 
 The first ❌ aim has no end point.

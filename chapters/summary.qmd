@@ -1147,9 +1147,9 @@ Follow its link for the reasons and the exceptions.
   Give every number that the study size depends on,
   and do not plan as if the preliminary estimate were the truth.
 - [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
-  Choose aims that would teach the reader something
-  whether the answer is large enough to matter or is clearly too small to matter.
-  Plan a study large enough to tell the two apart.
+  Choose aims for which every clear answer would teach the reader something.
+  If an aim estimates a difference,
+  plan a study large enough to tell a difference that matters from one that is too small to matter.
   Name the problem most likely to stop each aim,
   how you would notice it,
   and what you would do instead.

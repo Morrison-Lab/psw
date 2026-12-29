@@ -26,7 +26,8 @@ A reader of the first sentence should be able to guess what you will study.
 Some of the reviewers will work in other fields [@bourne2006grants, rule 6].
 So give the page to a scientist who does not know your topic,
 and ask them to tell you the problem, the solution, and what will change.
-If they cannot, revise the page before you write anything else.
+If they cannot,
+revise the page before you write anything else.
 
 ::: {#exm-proposal-opening}
 

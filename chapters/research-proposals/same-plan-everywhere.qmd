@@ -16,7 +16,8 @@ The [Check that the document does not contradict itself](organizing-a-document.q
 shows how to compare the parts.
 
 Good proposals are often rejected.
-When you apply again, say at the start what you changed.
+When you apply again,
+say at the start what you changed.
 Answer each criticism with facts,
 and do not argue that the earlier review was wrong [@bourne2006grants, rule 10].
 The [Answering reviewers](answering-reviewers.qmd) chapter shows how to lay out such answers.

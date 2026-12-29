@@ -1,6 +1,8 @@
 You do not know yet what the study will find.
 For each aim,
-write down what you would conclude in each of the main cases:
+write down the possible answers and what you would conclude from each one.
+If the aim estimates a difference,
+the main cases are:
 
 - the [confidence interval](defining-terms.qmd#def-confidence-interval) holds only values large enough to matter;
 - the interval holds only values too small to matter;
@@ -8,10 +10,14 @@ write down what you would conclude in each of the main cases:
 
 If the difference could go in either direction,
 write down the cases for each direction.
-
-Choose aims for which either of the first two cases would teach the reader something [@monte2018aims].
 The third case teaches little,
-so plan a study that is [large enough](#preliminary-data) to avoid it.
+so plan a study that is [large enough](#preliminary-data) to make it unlikely.
+
+If the aim builds or proves something,
+say what the reader would learn if the program is no better than the old one,
+or if the statement turns out to be false.
+
+Choose aims for which every clear answer would teach the reader something [@monte2018aims].
 
 Then name the problem that is most likely to stop each aim.
 Say how you would notice the problem,
