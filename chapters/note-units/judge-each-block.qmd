@@ -13,7 +13,7 @@ Then read the block as that reader would.
 Block | Test
 ---- | ----------------
 Definition | A reader can decide whether any given case fits it.
-Example | It works through one concrete case and names the definition or [result](@mcs:def-result) that it applies.
+Example | It is relevant to its context: it works through one concrete case of the definition or [result](@mcs:def-result) that the passage teaches, and it names that definition or result.
 Exercise | It sets one task and needs only earlier material.
 Solution | Each step has a reason, and the last step answers the question that the exercise asked.
 Result | It makes one claim and states every hypothesis that the claim needs.
