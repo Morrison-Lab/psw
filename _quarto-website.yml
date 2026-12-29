@@ -44,6 +44,7 @@ project:
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
     - "!chapters/note-units/"
+    - "!chapters/quoting-and-crediting/"
     - "!chapters/reporting-statistics/"
     - "!chapters/teaching-illustrations/"
     - "!chapters/teaching-layout/"
@@ -117,6 +118,7 @@ website:
         contents:
           - chapters/supporting-claims.qmd
           - chapters/citations-evidence.qmd
+          - chapters/quoting-and-crediting.qmd
       - section: "Words, sentences, and documents"
         contents:
           - chapters/avoid-cliches.qmd
