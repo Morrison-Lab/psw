@@ -57,7 +57,8 @@ One test for each type of block
 
 <!-- no-figure: a before-and-after of the cases that an example uses, with no data to plot -->
 
-Some students think that an [implication](@mcs:def-implication) is false whenever its [premise](@mcs:def-implication-premise) is false.
+Some students think that an [implication](@mcs:def-implication) is false
+whenever its [premise](@mcs:def-implication-premise) is false.
 An example of the definition of [implies](@mcs:def-implies) tests three implications.
 
 > ❌ The three cases are:
