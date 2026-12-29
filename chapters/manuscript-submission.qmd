@@ -453,7 +453,7 @@ Read the whole manuscript once for its words, from its abbreviations to its verb
   rather than formatting it by hand.
 - A citation inside a table or figure is numbered
   at the point where that table or figure is first cited.
-- Cite primary sources.
+- [Cite primary sources](quoting-and-crediting.qmd#quote-the-original).
   Check that every reference exists and supports the sentence it is
   attached to, and check for retractions.
   See [Citations and evidence](citations-evidence.qmd).
@@ -488,7 +488,7 @@ either in the text or in the submission forms:
 - trial or protocol registration;
 - use of AI tools in writing or analysis, as the journal's policy asks,
   or, when the journal has no policy, as the
-  [Say when an AI tool drafted the text](citations-evidence.qmd#say-when-ai-drafted) section asks;
+  [Say when an AI tool drafted the text](quoting-and-crediting.qmd#say-when-ai-drafted) section asks;
   and
 - prior presentation or preprints.
 
