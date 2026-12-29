@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 05:48:11 (PST)
+Last modified: 2026-12-29 06:06:39 (PST)
 
 > **NOTE:**
 >
@@ -80,7 +80,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
 - Claims and evidence:
   - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
-- Words and sentences:
+- Words, sentences, and documents:
   - [Avoiding clichés](../chapters/avoid-cliches.llms.md)
   - [Word choice](../chapters/word-choice.llms.md)
   - [Writing for every reader](../chapters/inclusive-writing.llms.md)
