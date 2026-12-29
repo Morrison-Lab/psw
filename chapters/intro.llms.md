@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:36:42 (PST)
+Last modified: 2026-12-29 04:54:11 (PST)
 
 > **NOTE:**
 >
@@ -14,7 +14,7 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Thirteen chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Each of the other chapters covers one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Writing a peer review](../chapters/peer-reviews.llms.md) covers the report that a reviewer writes about someone else’s manuscript.
