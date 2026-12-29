@@ -70,6 +70,6 @@ and how to judge whether a block does its job.
 
 {{< include note-units/finish-units.qmd >}}
 
-## Test each block against a likely misreading
+## Judge whether each block does its job
 
 {{< include note-units/judge-each-block.qmd >}}

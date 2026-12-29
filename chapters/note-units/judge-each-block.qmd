@@ -1,10 +1,16 @@
 A block can be correct and still teach nothing.
-Ask one question of each block that you write or review:
-could a reader who has the idea wrong read this block and not notice?
-If so, change the block until the wrong idea gives that reader a wrong answer or meets a sentence that rules it out.
+Ask two questions of each block that you write or review:
 
-To answer the question, first write down the mistake that a reader is most likely to make.
-Then read the block as that reader would.
+- **Could a reader who has the idea wrong read this block and not notice?**
+  First write down the mistake that a reader is most likely to make.
+  Then read the block as that reader would.
+  Change the block until the wrong idea gives that reader a wrong answer or meets a sentence that rules it out.
+- **Does the block fit the larger narrative of the page?**
+  Read the text just before the block and just after it.
+  The block should follow from the text before it, and the text after it should build on the block.
+  If the block does not fit, add text that joins it to its neighbors, move it, or cut it.
+  The [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says what form the joining text takes.
+  The [Make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) section says how to check the order of a text.
 
 @tbl-block-tests gives one more test for each type of block.
 
@@ -53,5 +59,5 @@ so the misreading now gives the wrong answer.
 
 :::
 
-No check can tell what a reader would misunderstand,
+No check can tell what a reader would misunderstand or whether a block fits the narrative,
 so the writer and the reviewer make that call.

@@ -1225,8 +1225,9 @@ Follow its link for the reasons and the exceptions.
   including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](note-units.qmd#finish-each-unit-completely),
   so the reader never has to complete a sentence, a step, or an exercise for you.
-- [Test every block for a likely misreading](note-units.qmd#test-each-block-against-a-likely-misreading):
-  change it if a reader who has the idea wrong could read it and not notice.
+- [Ask whether each block does its job](note-units.qmd#judge-whether-each-block-does-its-job).
+  Change a block if a reader who has the idea wrong could read it and not notice.
+  Move, connect, or cut a block that does not fit the larger narrative of the page.
   Then apply the [test for its type of block](note-units.qmd#tbl-block-tests). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives)
   in the definition div rather than in a separate remark or callout.
