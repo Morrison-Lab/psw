@@ -27,6 +27,7 @@ jobs:
       source-repo: Morrison-Lab/qwt
       dest-files: |
         Morrison-Lab/qwx:_extensions/qwx/cross-site-xrefs.lua=cross-site-xrefs.lua
+        Morrison-Lab/qwx:_extensions/qwx/cross-page-refs.lua=_extensions/Morrison-Lab/qwx/cross-page-refs.lua
       manifest-path: .github/site-scaffolding.json
       pr-branch: automated/sync-site-scaffolding
     secrets:
