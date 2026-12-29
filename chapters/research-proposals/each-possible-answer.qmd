@@ -1,0 +1,35 @@
+You do not know yet what the study will find.
+For each aim,
+write down the possible answers and what you would conclude from each one.
+If the aim estimates a difference or a percentage,
+the main cases are:
+
+- the [confidence interval](defining-terms.qmd#def-confidence-interval) holds only values that would lead to one decision,
+  such as differences large enough to matter;
+- the interval holds only values that would lead to another decision,
+  such as differences too small to matter;
+- the interval holds both kinds of value,
+  so you cannot tell.
+
+If a difference in either direction would matter,
+write down the cases for each direction.
+Say which estimates would lead to the third case,
+which does not settle the question.
+A [larger study](#preliminary-data) makes that case less likely,
+unless the true value is close to the limit between the two decisions.
+
+If the aim builds something, such as a program,
+say what the reader would learn
+if your program is no better than the ones that people use now.
+If the aim proves something,
+say what the reader would learn
+if the [conjecture](@mcs:def-conjecture) turns out to be false.
+
+Choose aims
+for which every clear answer would teach the reader something [@monte2018aims].
+
+Then name the problem that is most likely to stop each aim.
+Say how you would notice the problem,
+and what you would do instead.
+A reviewer may think of the same problem,
+and a funder's reviewers usually cannot ask you about it.

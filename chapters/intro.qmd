@@ -32,6 +32,8 @@ Thirteen chapters cover one kind of document:
   covers the report that a reviewer writes about someone else's manuscript.
 - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   covers the response that goes with a revised paper.
+- [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
+  covers proposals to a funder, a fellowship committee, or a thesis committee.
 - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   covers research talks and posters.
 - [Writing for teaching](teaching.qmd)
@@ -153,6 +155,7 @@ followed by one chapter that is in no group:
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
   - [Writing a peer review](peer-reviews.qmd) <!-- check-title-references: allow -->
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
+  - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
   - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
 - The writing process:
   - [Writing to clarify your thinking](writing-to-think.qmd)

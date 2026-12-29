@@ -328,6 +328,13 @@ absolute-and-relative,Give absolute effects beside relative ones,reporting-stati
 percentage-points,Say whether a change is in percentage points or in percent,reporting-statistics.qmd,percentage-points,2026-12-25,psw#953,,,,"A change between two percentages that is given with ""%"" and no ""percentage points"""
 interval-misreadings,Describe a confidence interval without misreading it,reporting-statistics.qmd,interval-misreadings,2026-12-25,psw#956,,,,"""95% probability"" beside a confidence interval"
 bayesian-analysis,Report a Bayesian analysis in full,reporting-statistics.qmd,bayesian-analysis,2026-12-25,psw#956,,,,"""confidence interval"" in a Bayesian analysis, or an analysis with no stated priors"
+answer-the-call,Answer the call's questions where a reviewer looks for them,research-proposals.qmd,answer-the-call,2026-12-28,psw#1101,,,,no
+summary-page,Write the one-page summary first,research-proposals.qmd,summary-page,2026-12-28,psw#1101,,,,no
+aim-products,Name what each aim will produce,research-proposals.qmd,aim-products,2026-12-28,psw#1101,,,,"An aim that starts with ""explore"" or ""investigate"""
+independent-aims,Let each aim succeed without the others,research-proposals.qmd,independent-aims,2026-12-28,psw#1101,,,,no
+preliminary-data,Say what your earlier data imply for the plan,research-proposals.qmd,preliminary-data,2026-12-28,psw#1101,,,,A study size with no interval width or power beside it
+each-possible-answer,Say what you would conclude from each possible answer,research-proposals.qmd,each-possible-answer,2026-12-28,psw#1101,,,,no
+same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
 sec-slide-deck-guidelines,Guidelines for slide decks,slides-posters-figures.qmd,sec-slide-deck-guidelines,2026-10-12,psw#167,,,,"A slide that holds too many words, or a deck with no slide numbers"
 sec-poster-guidelines,Guidelines for posters,slides-posters-figures.qmd,sec-poster-guidelines,2026-12-25,psw#954,,,,A poster with too many words or with small text
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body

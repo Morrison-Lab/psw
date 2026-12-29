@@ -1,0 +1,21 @@
+Write each aim
+so that a reader can tell when it is finished.
+
+- **Start with a verb that has an end point,**
+  such as "estimate", "measure", "compare", "build", or "prove".
+  @monte2018aims list "explore" and "investigate" among the verbs to avoid.
+  You can explore for a year and still have nothing to show.
+- **Name what the aim will produce:**
+  an estimate, a dataset, a program, or a [theorem](@mcs:def-theorem).
+- **Name what you will work with:**
+  the people, the records, the material, or the class of problems.
+
+For an aim that estimates something,
+name the [estimand](@sds:def-estimand), the quantity that you want to know,
+and then give the details in the [analysis plan](writing-to-think.qmd#analysis-plan).
+If the aim is causal,
+[say so](manuscript-submission.qmd#causal-claims).
+
+Propose only what the time and the money allow.
+Inexperienced applicants often propose too much,
+and reviewers usually give such applications poor scores [@bourne2006grants, rule 5].

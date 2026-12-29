@@ -1,0 +1,54 @@
+If one aim needs another aim to succeed,
+the two can fail together.
+Avoid such pairs [@monte2018aims].
+To find them,
+suppose that each aim fails in turn,
+and ask what the other aims could still produce.
+When an aim would be left with nothing to do,
+change the plan:
+
+- **Give the dependent aim a second route,**
+  such as an existing method that it can use
+  if your new method does not work.
+- **Turn the first aim into a comparison.**
+  "Compare three methods" gives the next aim a method to use,
+  whichever one is best.
+  "Develop a new method" may not.
+- **Leave the dependent aim for the next study,**
+  and say at the end of the proposal that it comes next.
+
+::: {#exm-independent-aims}
+
+# Rewriting aims that depend on each other
+
+<!-- no-figure: the example compares two lists of aims -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+The team from @exm-proposal-opening drafts its aims.
+
+> ❌
+>
+> 1. Explore the link between smoking and birth weight.
+> 2. Develop a score that predicts low birth weight.
+> 3. Test whether doctors who use the score give better care.
+>
+> ✅
+>
+> 1. Estimate the difference in mean birth weight
+>    between babies whose mothers smoked during pregnancy and babies whose mothers did not,
+>    to within about 100 g,
+>    from the records of 772 recent births, 386 in each group.
+> 2. Measure the percentage of patients who still smoke at their last prenatal visit,
+>    among those who smoke at their first one,
+>    from a questionnaire that we will give at both visits.
+
+The first ❌ aim has no end point.
+If the score in the second ❌ aim predicts poorly,
+the third ❌ aim has nothing to test.
+Each ✅ aim names a number that it will produce and the source of the data.
+The two ✅ aims use different data,
+so either one can succeed if the other fails.
+The first ✅ aim describes a difference.
+It does not claim that smoking causes the difference.
+
+:::
