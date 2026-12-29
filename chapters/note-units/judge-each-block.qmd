@@ -8,9 +8,28 @@ Ask two questions of each block that you write or review:
 - **Does the block fit the larger narrative of the page?**
   Read the text just before the block and just after it.
   The block should follow from the text before it, and the text after it should build on the block.
-  If the block does not fit, join it to its neighbors with a sentence or two in a `::: notes` div, move it, or cut it.
-  The [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says more about joining text.
   The [Make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) section says how to check the order of a text.
+
+When a block does not fit, find out why, because the reason decides the fix:
+
+- **Nothing before it raises the question that it answers**:
+  move it to just after the text that does, or add the missing question or definition before it.
+- **It uses other data, [terms](defining-terms.qmd#def-term), or notation than its neighbors**:
+  rewrite it on the case that they already use.
+- **It does two jobs**:
+  split it, and put each part where it belongs.
+- **It repeats a neighbor**:
+  merge the two.
+- **It has the wrong type**:
+  change the type, as when an example that asks the reader a question becomes an exercise.
+- **It fits, but the page does not say how**:
+  add a sentence or two before it in a `::: notes` div,
+  as the [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says.
+- **Nothing on the page needs it**:
+  move it to the page that needs it, or cut it.
+
+Joining text cannot repair a block that is in the wrong place,
+so rule out the other reasons before you add it.
 
 @tbl-block-tests gives one more test for each type of block.
 

@@ -2,7 +2,7 @@
 
 What a block is about also decides whether the block gets a box at all.
 Put every block that has a type in a div or callout of that type,
-and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks
+and leave unboxed only the narrative that opens, joins, motivates, or places the blocks
 (Ezra, 2026-10-02: "the div structure helps with reading").
 The frame of a div tells the reader what kind of block they are about to read,
 so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame.
@@ -31,16 +31,17 @@ Give a block a div or a callout when it is one of these:
 Leave a block as unboxed prose when it does one of these:
 
 - **Opens a page or a section**: it says what the section covers and why the reader needs it.
-- **Joins two blocks**: it says how the next block follows from the last one.
-  Put joining text in a `::: notes` div,
-  just before the block that it leads into and after any slide break
-  (Ezra, 2026-12-28).
-  The web page and the PDF show that div as plain text, with no frame.
-  Slides show it only in speaker view, so the speaker has the transition to say aloud.
 - **Motivates a group of blocks**: it gives the reason for studying a topic as a whole,
   not the reason for one definition or result.
 - **Places the material in the course**: it says how a subject relates to neighboring subjects,
   or what the course covers and leaves out.
+
+Put text that joins two blocks in a `::: notes` div,
+just before the block that it leads into and after any slide break
+(Ezra, 2026-12-28).
+Such text says how the next block follows from the last one.
+The web page and the PDF show the div as plain text, so it stays unboxed.
+Slides show it only in speaker view, so the speaker has the transition to say aloud.
 
 To decide a borderline sentence, ask what it is about.
 

@@ -1206,7 +1206,7 @@ Follow its link for the reasons and the exceptions.
 - [Give each defined term its own div](note-units.qmd#give-each-defined-term-its-own-div).
 - [Put each block in a div or leave it as unboxed prose](note-units.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
-  and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+  and unboxed prose for text that opens a section, motivates a whole topic, or places it in the course.
   Put text that joins blocks in a `::: notes` div, which has no frame on the page and is speaker notes on slides.
 - [Use a remark for commentary on the math](note-units.qmd#choose-a-remark-or-a-callout-by-what-the-block-is-about),
   and use a callout for guidance to the reader.
@@ -1228,7 +1228,8 @@ Follow its link for the reasons and the exceptions.
   so the reader never has to complete a sentence, a step, or an exercise for you.
 - [Ask whether each block does its job](note-units.qmd#judge-whether-each-block-does-its-job).
   Change a block if a reader who has the idea wrong could read it and not notice.
-  Move, connect, or cut a block that does not fit the larger narrative of the page.
+  When a block does not fit the larger narrative of the page, find out why before you choose a fix:
+  move, rewrite, split, merge, retype, or cut it, or join it to its neighbors with a `::: notes` div.
   Then apply the [test for its type of block](note-units.qmd#tbl-block-tests). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
 - [State the notation and its alternatives](note-units.qmd#state-the-notation-and-its-alternatives)
   in the definition div rather than in a separate remark or callout.
