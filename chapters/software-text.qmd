@@ -11,6 +11,8 @@ format:
     output-file: software-text.docx
 ---
 
+{{< include _claude-disclaimer.qmd >}}
+
 Software projects depend on short documents:
 
 - pull requests

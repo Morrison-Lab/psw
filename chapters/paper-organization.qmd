@@ -11,6 +11,21 @@ format:
     output-file: paper-organization.docx
 ---
 
+::: {.callout-note}
+# AI-Assisted Authorship
+
+Two AI tools drafted this chapter.
+GitHub Copilot drafted these parts:
+
+- the first paragraph of the introduction
+- the "Put the sections in the usual order" section
+- most of "Organizing the Results section" <!-- check-term-links: allow: the title of a section, not a use of the term -->
+
+Claude, an AI model made by Anthropic, drafted the rest.
+It also revised some of the text by Copilot.
+The author reviews each change to the chapter before it is published.
+:::
+
 <!-- check-page-figures: allow: the examples are paired text rules about organizing a paper, with no data or model to plot -->
 Effective organization helps readers navigate your scientific paper
 and understand your findings.

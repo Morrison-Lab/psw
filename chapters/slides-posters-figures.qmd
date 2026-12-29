@@ -11,6 +11,8 @@ format:
     output-file: slides-posters-figures.docx
 ---
 
+{{< include _claude-disclaimer.qmd >}}
+
 <!-- check-page-figures: allow: the page is about planning a talk or a poster, and no figure shows it -->
 
 Talks and posters carry the same research as a paper,
