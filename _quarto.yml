@@ -42,6 +42,11 @@ format:
       - _extensions/Morrison-Lab/qwx/cross-page-refs.lua
       - sun123zxy/callouty-theorem
       - coatless-quarto/custom-callout
+      # Numbers examples, definitions, and the like 1, 2, 3, ... through the
+      # whole handout, as the web page does. Without it, Quarto restarts them
+      # at each section, and several are called "Example 0.1" (#1102). From the
+      # qwx extension (qwx#38).
+      - _extensions/Morrison-Lab/qwx/handout-numbers.lua
     include-in-header:
       - text: |
           \usepackage{needspace}
