@@ -1207,6 +1207,7 @@ Follow its link for the reasons and the exceptions.
 - [Put each block in a div or leave it as unboxed prose](note-units.qmd#choose-unboxed-prose-or-a-div) by its type:
   a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type,
   and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+  Put text that joins blocks in a `::: notes` div, which has no frame on the page and is speaker notes on slides.
 - [Use a remark for commentary on the math](note-units.qmd#choose-a-remark-or-a-callout-by-what-the-block-is-about),
   and use a callout for guidance to the reader.
 - [Give a comment a block of its own](note-units.qmd#move-comments-out-of-results),

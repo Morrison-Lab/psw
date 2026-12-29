@@ -8,8 +8,8 @@ Ask two questions of each block that you write or review:
 - **Does the block fit the larger narrative of the page?**
   Read the text just before the block and just after it.
   The block should follow from the text before it, and the text after it should build on the block.
-  If the block does not fit, add text that joins it to its neighbors, move it, or cut it.
-  The [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says what form the joining text takes.
+  If the block does not fit, join it to its neighbors with a sentence or two in a `::: notes` div, move it, or cut it.
+  The [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says more about joining text.
   The [Make each paragraph follow from the one before](organizing-a-document.qmd#make-each-paragraph-follow-from-the-one-before) section says how to check the order of a text.
 
 @tbl-block-tests gives one more test for each type of block.

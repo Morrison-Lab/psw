@@ -32,6 +32,11 @@ Leave a block as unboxed prose when it does one of these:
 
 - **Opens a page or a section**: it says what the section covers and why the reader needs it.
 - **Joins two blocks**: it says how the next block follows from the last one.
+  Put joining text in a `::: notes` div,
+  just before the block that it leads into and after any slide break
+  (Ezra, 2026-12-28).
+  The web page and the PDF show that div as plain text, with no frame.
+  Slides show it only in speaker view, so the speaker has the transition to say aloud.
 - **Motivates a group of blocks**: it gives the reason for studying a topic as a whole,
   not the reason for one definition or result.
 - **Places the material in the course**: it says how a subject relates to neighboring subjects,
@@ -149,13 +154,16 @@ and as the [Show each idea applied and in a figure](teaching-illustrations.qmd#s
 > ✅
 >
 > ```markdown
+> ::: notes
 > A loss scores one prediction.
 > To compare models, we need a score for a whole model.
+> :::
 > ```
 
 The two sentences sit between the definition of a loss function and the definition of risk,
 and say why the second definition is needed after the first.
 They comment on neither definition alone,
 so a remark frame tells the reader to expect commentary that is not there.
+The `::: notes` div has no frame on the web page.
 
 :::
