@@ -44,8 +44,8 @@ The reviewer from @exm-review-summary writes the first major comment.
 > The Abstract (line 12) says that cells were longer with orange juice "at every dose".
 > Table 2 does not support this claim at 2 mg per day,
 > where the mean length was 26.1 units with each source.
-> The 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the difference in means, also in Table 2,
-> runs from 3.8 units shorter with orange juice to 3.6 units longer,
+> Table 2 also gives the 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the difference in means at that dose.
+> The interval runs from 3.8 units shorter with orange juice to 3.6 units longer,
 > so the data do not show which source gives longer cells there.
 > At 0.5 and 1 mg per day, the whole interval lies on the side of longer cells with orange juice,
 > so the data support the claim there.

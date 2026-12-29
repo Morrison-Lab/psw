@@ -5,7 +5,7 @@ and the editor's note says "reject",
 the editor cannot defend the decision to the authors,
 and the authors never learn what was wrong.
 
-Two practices keep your report and your recommendation in agreement:
+Follow two practices when you make a recommendation:
 
 - **Put every reason for your recommendation in the report to the authors,**
   except a suspicion of misconduct, which goes only to the editor.

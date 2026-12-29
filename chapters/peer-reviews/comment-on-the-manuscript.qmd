@@ -15,7 +15,7 @@ Each ✅ sentence would still need a reason and a remedy
 if it opened a [major comment](#answerable-comments).
 
 A comment about the authors gives them nothing to change in the manuscript.
-Even when a harsh comment is about the manuscript,
+Even when an insulting comment is about the manuscript,
 it makes the authors angry and teaches them nothing [@knuth1987mathematical, p. 32].
 In a 2019 survey, 642 of 1,106 researchers in science, technology, engineering, and mathematics (58%)
 said that they had received at least one unprofessional review [@silbiger2019unprofessional].

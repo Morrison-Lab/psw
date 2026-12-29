@@ -1125,6 +1125,8 @@ Follow its link for the reasons and the exceptions.
   then what it does well,
   then your main concern and whether the authors could fix it.
 - [Separate major comments from minor ones](peer-reviews.qmd#important-comments-first).
+  A major comment is about a problem that could change a main claim,
+  or that keeps a reader from judging one.
   Put the most serious major comment first,
   and give the minor ones in page order.
   Number the comments,
@@ -1136,7 +1138,9 @@ Follow its link for the reasons and the exceptions.
 - [In each major comment, give the place, the problem, the reason, and a remedy](peer-reviews.qmd#answerable-comments).
   If the reason is your own opinion or preference,
   say that it is.
-  A minor comment needs the place and the problem.
+  A minor comment needs the place and the problem,
+  and the reason and a remedy only
+  when they are not obvious.
   Cite the earlier work
   when you say that a finding is already known or that the authors missed earlier work.
 - [Ask only for work that a claim in the manuscript needs](peer-reviews.qmd#needed-work-only),
