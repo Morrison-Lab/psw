@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:00:26 (PST)
+Last modified: 2026-12-29 09:13:23 (PST)
 
 > **NOTE:**
 >
@@ -416,7 +416,7 @@ Read the whole manuscript once for its words, from its abbreviations to its verb
 - Use the journal’s reference style. AMA and Vancouver, numbered in order of first citation, are the usual defaults.
 - Generate the reference list from a `.bib` file with a CSL style, rather than formatting it by hand.
 - A citation inside a table or figure is numbered at the point where that table or figure is first cited.
-- Cite primary sources. Check that every reference exists and supports the sentence it is attached to, and check for retractions. See [Citations and evidence](../chapters/citations-evidence.llms.md).
+- [Cite primary sources](../chapters/quoting-and-crediting.llms.md#quote-the-original). Check that every reference exists and supports the sentence it is attached to, and check for retractions. See [Citations and evidence](../chapters/citations-evidence.llms.md).
 - Include DOIs when the style allows them.
 
 ## 5.2 Software
@@ -486,7 +486,7 @@ Most journals require each of these, either in the text or in the submission for
 - ethics approval and consent;
 - data availability and code availability;
 - trial or protocol registration;
-- use of AI tools in writing or analysis, as the journal’s policy asks, or, when the journal has no policy, as the [Say when an AI tool drafted the text](../chapters/citations-evidence.llms.md#say-when-ai-drafted) section asks; and
+- use of AI tools in writing or analysis, as the journal’s policy asks, or, when the journal has no policy, as the [Say when an AI tool drafted the text](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted) section asks; and
 - prior presentation or preprints.
 
 ## 6.2 Manuscript layout for journal submission

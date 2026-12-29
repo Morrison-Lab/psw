@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:00:26 (PST)
+Last modified: 2026-12-29 09:13:23 (PST)
 
 > **NOTE:**
 >
@@ -353,13 +353,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Copy an organization’s name from its own page](../chapters/citations-evidence.llms.md#copy-organization-names-from-their-source) into a bibliography entry, instead of expanding its acronym from memory.
 - [Cite as you write](../chapters/citations-evidence.llms.md#best-practices), and check before you submit that every citation supports its claim. Balance older work with recent work, and cite more than one research group when you can.
 - [Check each summary](../chapters/supporting-claims.llms.md#check-summaries) against the text that it summarizes. Examples are an abstract and a list of key points. A summary claims no more than the text that it summarizes. Reread the summary whenever you correct the text.
-- [Copy exact wording with caution](../chapters/citations-evidence.llms.md#copy-paste-with-caution), even from your own earlier work.
-- [Prefer a paraphrase to a quotation](../chapters/citations-evidence.llms.md#decide-whether-to-copy). Mark another author’s exact words as a quotation, with a citation. Cite your earlier publications instead of repeating their text, and cross-reference a passage that your document already holds.
-- [Build a paraphrase from your own sentences](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
-- [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
-- [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
-- [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
-- [State the use of an AI tool](../chapters/citations-evidence.llms.md#say-when-ai-drafted) that drafted text, code, or a figure. Name the tool (and its maker, when the name does not show it), the parts that it drafted, and the check that a person made, and never list a tool as an author. In a manuscript, follow the journal’s policy, and put the notice in the acknowledgments when the journal has none. In a report or a talk, put it in the acknowledgments too. In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded. When no policy applies, also name a tool that reworded your sentences, and leave out one that only corrected spelling, grammar, and punctuation.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage), [at the claim that it supports](../chapters/citations-evidence.llms.md#cite-once-at-claim). Cite it again only for a different part of the source, with a locator.
 - [Find the pages again](../chapters/citations-evidence.llms.md#recheck-split-citations) after you split a cited sentence, and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
@@ -368,7 +361,6 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Let an in-text citation print the author names](../chapters/citations-evidence.llms.md#let-citation-name-source), and do not type them beside it. Point to a part of the source with a locator, as in `@key [p. 18]`, not with words such as “a figure in”.
 - [Write an alias in bold, with its citation right after it](../chapters/citations-evidence.llms.md#cite-an-alias-directly), and no sentence saying that the source uses the name.
 - [Cite the Wikipedia article for each definition, theorem, and named method](../chapters/citations-evidence.llms.md#cite-wikipedia-beside-the-primary-source) beside the primary source, never in its place, whenever an article exists. Never list the article under Further reading.
-- [Cite the publication where a named result first appeared](../chapters/citations-evidence.llms.md#cite-the-original-for-named-results), beside a modern textbook that teaches it. When the first source is unclear, say so and cite a history of the result.
 - [Link liberally](../chapters/citations-evidence.llms.md#link-liberally) to the sources and tools that you mention, and to the page of each person named in the text, on first mention in each page.
 - [Link the name of a set of notes, a book, or a website](../chapters/citations-evidence.llms.md#link-named-sites) to its home page, even when the same sentence links to one of its pages, and put a word between the two links.
 - When a sentence says that the notes already did something, [link the words that name the work](../chapters/citations-evidence.llms.md#link-claims-about-earlier-work) to the place that did it, and read that place to confirm it. If no place did it, the claim is false, so state the fact or the assumption directly.
@@ -380,9 +372,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [List related courses at your institution](../chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) in each topic’s Further reading, linked to their catalog pages.
 - [Order each list of resources from introductory to advanced](../chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty).
 - [Link a phrase that no notes site covers](../chapters/citations-evidence.llms.md#link-out-of-scope-phrases) to the official documentation of a named API, command, or language feature, to Wikipedia for a general concept, or to a new page of your own; never leave it without a link.
-- [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
-- [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Date a claim that can change](../chapters/citations-evidence.llms.md#date-volatile-claims), such as what a software package supports.
+- [Copy exact wording with caution](../chapters/quoting-and-crediting.llms.md#copy-paste-with-caution), even from your own earlier work.
+- [Prefer a paraphrase to a quotation](../chapters/quoting-and-crediting.llms.md#decide-whether-to-copy). Mark another author’s exact words as a quotation, with a citation. Cite your earlier publications instead of repeating their text, and cross-reference a passage that your document already holds.
+- [Build a paraphrase from your own sentences](../chapters/quoting-and-crediting.llms.md#paraphrase-in-your-own-structure). Swapping synonyms into a source’s sentence is still copying, even with a citation.
+- [Know where each passage came from](../chapters/quoting-and-crediting.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
+- [Compare a draft with its sources](../chapters/quoting-and-crediting.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
+- [Check bulk-drafted text](../chapters/quoting-and-crediting.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
+- [State the use of an AI tool](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted) that drafted text, code, or a figure. Name the tool (and its maker, when the name does not show it), the parts that it drafted, and the check that a person made, and never list a tool as an author. In a manuscript, follow the journal’s policy, and put the notice in the acknowledgments when the journal has none. In a report or a talk, put it in the acknowledgments too. In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded. When no policy applies, also name a tool that reworded your sentences, and leave out one that only corrected spelling, grammar, and punctuation.
+- [Quote the original](../chapters/quoting-and-crediting.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
+- [Put the content first](../chapters/quoting-and-crediting.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
+- [Cite the publication where a named result first appeared](../chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results), beside a modern textbook that teaches it. When the first source is unclear, say so and cite a history of the result.
 
 # 3 Words, sentences, and documents
 
@@ -666,9 +666,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Name what a back-reference reuses](../chapters/teaching.llms.md#talk-about-the-ideas-not-the-notes), such as the data, the variables, or the model of an earlier exercise.
 - [Make figures accessible](../chapters/teaching-illustrations.llms.md#make-figures-accessible).
 - [Place each topic on the earliest page whose readers need it](../chapters/teaching.llms.md#put-each-topic-where-its-readers-first-need-it): define it once on the earliest page that needs it, link to it from later pages, and choose the page by the topic, not by the course that uses it.
-- [Write your own version of another course’s material](../chapters/teaching.llms.md#credit-other-courses-without-summarizing-them), and [credit the course](../chapters/citations-evidence.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
-- [Say what you adapted](../chapters/citations-evidence.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
-- [Do not formally acknowledge material borrowed from your own work](../chapters/citations-evidence.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
+- [Write your own version of another course’s material](../chapters/teaching.llms.md#credit-other-courses-without-summarizing-them), and [credit the course](../chapters/quoting-and-crediting.llms.md#adapting-another-courses-material) in a collapsed “Source” callout, not in running prose.
+- [Say what you adapted](../chapters/quoting-and-crediting.llms.md#adapting-another-courses-material): the content, the structure, or both, and any difference a reader would want to know.
+- [Do not formally acknowledge material borrowed from your own work](../chapters/quoting-and-crediting.llms.md#material-from-your-own-work), and remove any existing credit to your own work, but keep what that work itself credits.
 
 ## 6.2 Page layout
 

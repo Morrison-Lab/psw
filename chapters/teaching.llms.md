@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:00:26 (PST)
+Last modified: 2026-12-29 09:13:23 (PST)
 
 > **NOTE:**
 >
@@ -320,9 +320,9 @@ Check the reference text itself before naming its datasets. Open the chapter and
 
 ## 4.3 Credit other courses without summarizing them
 
-- Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/citations-evidence.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
-- Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/citations-evidence.llms.md#quote-the-original) explains why.
-- Title a section by its topic, not by its author or course. [Put the content first](../chapters/citations-evidence.llms.md#put-the-content-first) explains why.
+- Write your own version of another course’s material, and credit the source in a collapsed `.callout-note` titled “Source”, not in running prose. [Adapting another course’s material](../chapters/quoting-and-crediting.llms.md#adapting-another-courses-material) gives the details, including when a `::: notes` div is a safe alternative.
+- Quote the primary source directly, and check the wording and page against the original. [Quote the original](../chapters/quoting-and-crediting.llms.md#quote-the-original) explains why.
+- Title a section by its topic, not by its author or course. [Put the content first](../chapters/quoting-and-crediting.llms.md#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title, because a bare citation key renders as the author list.
 
 # 5 Rules that apply to all writing

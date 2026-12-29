@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:00:26 (PST)
+Last modified: 2026-12-29 09:13:23 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ When you copy a passage into your notes, take two steps while the source is open
 - record the citation and the page number;
 - put quotation marks around the copied words.
 
-A copied sentence without quotation marks looks like your own sentence a month later, which is one way that [copied wording](../chapters/citations-evidence.llms.md#trace-every-passage) gets into a draft.
+A copied sentence without quotation marks looks like your own sentence a month later, which is one way that [copied wording](../chapters/quoting-and-crediting.llms.md#trace-every-passage) gets into a draft.
 
 After you read, close the source. Writing from memory is a form of practice testing, while a summary written with the source in view is not. Write down:
 
@@ -62,7 +62,7 @@ After you read, close the source. Writing from memory is a form of practice test
 - what evidence it gives;
 - what you would need to know to believe the claim.
 
-Then reopen the source, and correct what you wrote. Each correction shows you something that you had missed or forgotten. The same steps help you [paraphrase a passage](../chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure) in your own sentences.
+Then reopen the source, and correct what you wrote. Each correction shows you something that you had missed or forgotten. The same steps help you [paraphrase a passage](../chapters/quoting-and-crediting.llms.md#paraphrase-in-your-own-structure) in your own sentences.
 
 # 4 Keep writing as the work grows
 

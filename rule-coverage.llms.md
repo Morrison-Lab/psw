@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 09:00:26 (PST)
+Last modified: 2026-12-29 09:13:23 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,7 @@ Each rule is in one of three groups:
 | [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 13 |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 7 | 12 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
@@ -44,6 +44,7 @@ Each rule is in one of three groups:
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 11 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
@@ -94,11 +95,8 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Number bracketed citations](chapters/citations-evidence.llms.md#number-bracketed-citations) | A sentence or list item that starts with a bare `@key`, for a reader to judge |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Cite at the end of the sentence, not in a “Source:” line](chapters/citations-evidence.llms.md#cite-at-sentence-end) | A line that starts with “Source:” |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Find the pages again after you split a cited sentence](chapters/citations-evidence.llms.md#recheck-split-citations) | An edited sentence whose citation kept its page numbers |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Quote the original](chapters/citations-evidence.llms.md#quote-the-original) | “quoted in” or “as cited in” |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Copy organization names from their source](chapters/citations-evidence.llms.md#copy-organization-names-from-their-source) | A listed organization’s name with a different spelling |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Cite an alias directly](chapters/citations-evidence.llms.md#cite-an-alias-directly) | “also called” and a bold name with no citation after it |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Cite the original for named results](chapters/citations-evidence.llms.md#cite-the-original-for-named-results) | A named theorem or method with no citation |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Put the content first](chapters/citations-evidence.llms.md#put-the-content-first) | A heading or sentence that starts with an author’s name |
 | [Conciseness](chapters/conciseness.llms.md) | [Let a self-describing link stand alone](chapters/conciseness.llms.md#let-a-self-describing-link-stand-alone) | A site or repository name beside a bare URL that already shows it |
 | [Conciseness](chapters/conciseness.llms.md) | [Write in the active voice](chapters/conciseness.llms.md#write-in-the-active-voice) | A passive verb, found by a grammar parser |
 | [Conciseness](chapters/conciseness.llms.md) | [Lead with the subject](chapters/conciseness.llms.md#lead-with-the-subject) | A sentence that opens with “when”, “if”, or a phrase such as “in this study” |
@@ -214,6 +212,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Lead with what is true](chapters/organizing-a-document.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |
 | [Paper organization](chapters/paper-organization.llms.md) | [Put the sections in the usual order](chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order) | Paper sections that are out of order |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Quote the original](chapters/quoting-and-crediting.llms.md#quote-the-original) | “quoted in” or “as cited in” |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Put the content first](chapters/quoting-and-crediting.llms.md#put-the-content-first) | A heading or sentence that starts with an author’s name |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Cite the original for named results](chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results) | A named theorem or method with no citation |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
@@ -301,11 +302,6 @@ Only a reader can judge whether a passage follows these rules.
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Match the source to the claim](chapters/citations-evidence.llms.md#match-the-source-to-the-claim) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Keep the unit that the source counted](chapters/citations-evidence.llms.md#keep-the-sources-unit) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [What makes a source trustworthy](chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy) |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Decide whether to copy](chapters/citations-evidence.llms.md#decide-whether-to-copy) |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Paraphrase in your own sentence structure](chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure) |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Trace every passage to its origin](chapters/citations-evidence.llms.md#trace-every-passage) |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Check bulk-drafted text before the rest of a draft](chapters/citations-evidence.llms.md#check-bulk-drafted-text) |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | [Say when an AI tool drafted the text](chapters/citations-evidence.llms.md#say-when-ai-drafted) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [List related courses at your institution](chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Order each list of resources from introductory to advanced](chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Show each side when sources disagree](chapters/citations-evidence.llms.md#weigh-conflicting-sources) |
@@ -374,6 +370,11 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [Organizing the Results section](chapters/paper-organization.llms.md#organizing-the-results-section) |
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Decide whether to copy](chapters/quoting-and-crediting.llms.md#decide-whether-to-copy) |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Paraphrase in your own sentence structure](chapters/quoting-and-crediting.llms.md#paraphrase-in-your-own-structure) |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Trace every passage to its origin](chapters/quoting-and-crediting.llms.md#trace-every-passage) |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Check bulk-drafted text before the rest of a draft](chapters/quoting-and-crediting.llms.md#check-bulk-drafted-text) |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Say when an AI tool drafted the text](chapters/quoting-and-crediting.llms.md#say-when-ai-drafted) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Answer the call’s questions where a reviewer looks for them](chapters/research-proposals.llms.md#answer-the-call) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
