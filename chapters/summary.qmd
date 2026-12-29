@@ -661,7 +661,7 @@ Follow its link for the reasons and the exceptions.
 - [Avoid garden-path sentences](grammar.qmd#avoid-garden-path-sentences).
 - [Avoid scope ambiguity](grammar.qmd#avoid-scope-ambiguity): <!-- check-title-references: allow -->
   when stacked modifiers can be grouped two ways, rewrite with a preposition or a relative clause,
-  or join the words of a compound modifier with a hyphen.
+  or join the words of a [compound modifier](grammar.qmd#hyphenate-a-compound-modifier-before-its-noun) with a hyphen.
 - [Put "only" right before what it limits](grammar.qmd#put-only-next-to-what-it-limits):
   "sets only some coefficients to zero", not "only sets some coefficients to zero". <!-- check-term-links: allow: quoted example sentences, not uses of the term -->
 - [Make the subject of a sentence the one that does the action of its opening "-ing" phrase](grammar.qmd#attach-an-opening-phrase-to-the-subject),
