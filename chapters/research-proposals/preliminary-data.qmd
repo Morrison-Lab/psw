@@ -44,14 +44,15 @@ The team from @exm-proposal-opening explains the number of births in its first a
 > The interval from 1986 reaches 205 g on each side.
 > The hospital has told us that a difference of less than 150 g would not change
 > which patients it offers extra prenatal visits.
-> The new interval is narrow enough to show either answer.
-> If the new estimate is near 284 g, the whole interval will lie above 150 g.
-> If it is near zero, the whole interval will lie within 150 g of zero.
+> The new study can show either answer.
+> If the new estimate is above 250 g, the whole interval will lie above 150 g.
+> If the new estimate is less than 50 g from zero, the whole interval will lie within 150 g of zero.
+> An estimate between 50 g and 250 g would not settle the question.
 
 The [*P* value](@sds:def-p-value) in the ❌ version does not tell the reviewer
 how many births the study needs or how precise its answer will be.
 The ✅ version uses the same data to answer both questions,
-says why the interval is narrow enough,
+says what the new interval could show,
 states its assumption,
 and gives the numbers that a reviewer needs to check it.
 A real proposal would also say how the 1986 births were chosen.

@@ -1,21 +1,25 @@
 You do not know yet what the study will find.
 For each aim,
 write down the possible answers and what you would conclude from each one.
-If the aim estimates a difference,
+If the aim estimates a difference or a percentage,
 the main cases are:
 
-- the [confidence interval](defining-terms.qmd#def-confidence-interval) holds only values large enough to matter;
-- the interval holds only values too small to matter;
+- the [confidence interval](defining-terms.qmd#def-confidence-interval) holds only values that would lead to one decision,
+  such as differences large enough to matter;
+- the interval holds only values that would lead to another decision,
+  such as differences too small to matter;
 - the interval holds both kinds of value, so you cannot tell.
 
-If the difference could go in either direction,
+If a difference could go in either direction,
 write down the cases for each direction.
-The third case teaches little,
-so plan a study that is [large enough](#preliminary-data) to make it unlikely.
+The third case teaches little.
+Say which estimates would lead to it.
+A [larger study](#preliminary-data) makes the third case less likely.
 
-If the aim builds or proves something,
-say what the reader would learn if the program is no better than the old one,
-or if the [conjecture](@mcs:def-conjecture) turns out to be false.
+If the aim builds something, such as a program,
+say what the reader would learn if your program is no better than the ones that people use now.
+If the aim proves something,
+say what the reader would learn if the [conjecture](@mcs:def-conjecture) turns out to be false.
 
 Choose aims for which every clear answer would teach the reader something [@monte2018aims].
 

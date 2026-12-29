@@ -1148,8 +1148,8 @@ Follow its link for the reasons and the exceptions.
   and do not plan as if the preliminary estimate were the truth.
 - [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
   Choose aims for which every clear answer would teach the reader something.
-  If an aim estimates a difference,
-  plan a study large enough to tell a difference that matters from one that is too small to matter.
+  If an aim estimates a difference or a percentage,
+  say which estimates would not settle the question.
   Name the problem most likely to stop each aim,
   how you would notice it,
   and what you would do instead.
