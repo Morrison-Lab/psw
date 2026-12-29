@@ -1,0 +1,32 @@
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+
+Use "fewer" for items that you count,
+and use "less" for an amount that you measure [@ama2012fewer]:
+"fewer chicks", but "less feed".
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-fewer-and-less}
+
+### Counting chicks
+
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+
+R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) hold the weights of 50 chicks at birth
+and of 45 chicks on day 21.
+
+> ❌ Less chicks were weighed on day 21 than at birth.
+>
+> ✅ Fewer chicks were weighed on day 21 than at birth.
+
+:::
+
+A plural noun can still name an amount.
+These cases take "less than":
+
+- **A measurement with a unit** [@merriam_fewer_less]: "less than 5 years", "less than 10 mg", and "less than \$1000".
+- **A number by itself:** "a [p-value](@sds:def-p-value) less than 0.05".
+
+For a percentage, look at what it is a percentage of:
+"fewer than 5% of the students",
+but "less than 5% of the variation".

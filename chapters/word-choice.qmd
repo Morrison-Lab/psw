@@ -389,6 +389,12 @@ the sentence is not yet ready to write.
 
 {{< slidebreak >}}
 
+## Use "fewer" for a count and "less" for an amount {#fewer-and-less}
+
+{{< include word-choice/fewer-and-less.qmd >}}
+
+{{< slidebreak >}}
+
 ## Choose each preposition on purpose
 
 A preposition states a relationship between two things.
