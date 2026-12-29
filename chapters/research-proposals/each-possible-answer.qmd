@@ -15,7 +15,7 @@ so plan a study that is [large enough](#preliminary-data) to make it unlikely.
 
 If the aim builds or proves something,
 say what the reader would learn if the program is no better than the old one,
-or if the statement turns out to be false.
+or if the [conjecture](@mcs:def-conjecture) turns out to be false.
 
 Choose aims for which every clear answer would teach the reader something [@monte2018aims].
 

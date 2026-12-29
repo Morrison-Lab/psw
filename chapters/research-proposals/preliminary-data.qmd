@@ -51,7 +51,7 @@ The team from @exm-proposal-opening explains the number of births in its first a
 The [*P* value](@sds:def-p-value) in the ❌ version does not tell the reviewer
 how many births the study needs or how precise its answer will be.
 The ✅ version uses the same data to answer both questions,
-says why that precision is enough,
+says why the interval is narrow enough,
 states its assumption,
 and gives the numbers that a reviewer needs to check it.
 A real proposal would also say how the 1986 births were chosen.
