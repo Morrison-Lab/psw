@@ -565,7 +565,7 @@ Follow its link for the reasons and the exceptions.
 - [Date a claim that can change](citations-evidence.qmd#date-volatile-claims),
   such as what a software package supports.
 
-# Words and sentences
+# Words, sentences, and documents {#words-and-sentences}
 
 ## Words
 
@@ -735,7 +735,7 @@ Follow its link for the reasons and the exceptions.
 - [Give each heading one topic](organizing-a-document.qmd#and-in-headings): <!-- check-title-references: allow -->
   an "and" in a heading or div title that joins unlike parts means two topics,
   so split the section or name the concept that covers both.
-  Keep an "and" that joins one unit, such as "Words and sentences".
+  Keep an "and" that joins one unit, such as "Claims and evidence".
 - [Give each page one topic](organizing-a-document.qmd#one-topic-per-page): <!-- check-title-references: allow -->
   split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
   Split it even when it is not too long,

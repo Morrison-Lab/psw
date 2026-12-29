@@ -141,7 +141,7 @@ followed by one chapter that is in no group:
 - Claims and evidence:
   - [Supporting claims](supporting-claims.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
-- Words and sentences:
+- Words, sentences, and documents:
   - [Avoiding clichés](avoid-cliches.qmd)
   - [Word choice](word-choice.qmd)
   - [Writing for every reader](inclusive-writing.qmd)
