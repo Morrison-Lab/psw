@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 22:11:43 (PST)
+Last modified: 2026-12-29 03:32:06 (PST)
 
 > **NOTE:**
 >
@@ -569,6 +569,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, motivates a whole topic, or places it in the course. Put text that joins blocks in a `::: notes` div, which has no frame on the page and is speaker notes on slides.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
 - [Give a comment a block of its own](../chapters/note-units.llms.md#move-comments-out-of-results), outside the definition, result, or example that it comments on. Choose its new block from what it says: a result with a proof for a new claim, a definition for the meaning of another term, an example for one concrete case, a callout for a common mistake or software advice, and a remark for a comment that adds no claim. A restatement in words or symbols, a synonym, the credit for the source, and the working of an example stay in the div.
+- [Introduce each term in a definition and each general rule in a result](../chapters/note-units.llms.md#introduce-each-term-in-a-definition-and-each-rule-in-a-result). An example, exercise, solution, or remark introduces neither, and a result introduces no term except its own name. An exercise and its solution can lead up to a rule when the next block states it.
 - [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark or other titled div. Split a div whose title joins two topics with a comma and “and”.
 - [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark, including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.

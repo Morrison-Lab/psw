@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 22:11:43 (PST)
+Last modified: 2026-12-29 03:32:06 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Each rule is in one of three groups:
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
-| [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 2 |
+| [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 11 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
@@ -57,7 +57,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **196** | **112** |
+| **All chapters** | **140** | **196** | **112** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
