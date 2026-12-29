@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 03:46:58 (PST)
+Last modified: 2026-12-29 04:03:45 (PST)
 
 > **NOTE:**
 >
@@ -25,6 +25,7 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 13 |
@@ -45,6 +46,7 @@ Each rule is in one of three groups:
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 7 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
@@ -57,7 +59,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **140** | **196** | **112** |
+| **All chapters** | **140** | **203** | **120** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -69,6 +71,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 |:---|:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Lay out the response](chapters/answering-reviewers.llms.md#lay-out-the-response) | An answer in the same style as the reviewer’s comment above it |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Open with a summary of the manuscript](chapters/peer-reviews.llms.md#summarize-the-manuscript) | A review whose first paragraph names nothing from the manuscript |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Put the most important comments first](chapters/peer-reviews.llms.md#important-comments-first) | A review with no numbered comments |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Give the authors what they need to answer each comment](chapters/peer-reviews.llms.md#answerable-comments) | A comment that names no page, line, table, or figure |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Comment on the manuscript, not on its authors](chapters/peer-reviews.llms.md#comment-on-the-manuscript) | A sentence with “the authors do not understand” or “you failed to” |
 | [Designing assessments](chapters/assessment.llms.md) | [State each learning objective as a task](chapters/assessment.llms.md#state-each-learning-objective-as-a-task) | An objective that starts with “understand”, “know”, or “learn” |
 | [Designing assessments](chapters/assessment.llms.md) | [Match each question to an objective](chapters/assessment.llms.md#match-each-question-to-an-objective) | A question that names no objective |
 | [Designing assessments](chapters/assessment.llms.md) | [Turn a rubric into a peer-review checklist](chapters/assessment.llms.md#turn-a-rubric-into-a-peer-review-checklist) | Points in a peer-review checklist |
@@ -214,6 +220,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say whether a change is in percentage points or in percent](chapters/reporting-statistics.llms.md#percentage-points) | A change between two percentages that is given with “%” and no “percentage points” |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe a confidence interval without misreading it](chapters/reporting-statistics.llms.md#interval-misreadings) | “95% probability” beside a confidence interval |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Report a Bayesian analysis in full](chapters/reporting-statistics.llms.md#bayesian-analysis) | “confidence interval” in a Bayesian analysis, or an analysis with no stated priors |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Name what each aim will produce](chapters/research-proposals.llms.md#aim-products) | An aim that starts with “explore” or “investigate” |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what your earlier data imply for the plan](chapters/research-proposals.llms.md#preliminary-data) | A study size with no interval width or power beside it |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
@@ -273,6 +282,10 @@ Only a reader can judge whether a passage follows these rules.
 | Chapter | Rule |
 |:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Decide what to change](chapters/answering-reviewers.llms.md#decide-what-to-change) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Accept only a review that you can do well](chapters/peer-reviews.llms.md#accept-only-if-able) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Read the whole manuscript before you comment](chapters/peer-reviews.llms.md#read-the-whole-manuscript) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Ask only for work that the manuscript’s claims need](chapters/peer-reviews.llms.md#needed-work-only) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Tell the editor the same judgment that you tell the authors](chapters/peer-reviews.llms.md#same-judgment-to-the-editor) |
 | [Designing assessments](chapters/assessment.llms.md) | [Draft the final questions before the lesson](chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson) |
 | [Designing assessments](chapters/assessment.llms.md) | [Work the exam as a student](chapters/assessment.llms.md#work-the-exam-as-a-student) |
 | [Designing assessments](chapters/assessment.llms.md) | [Learn from the wrong answers](chapters/assessment.llms.md#learn-from-the-wrong-answers) |
@@ -346,6 +359,10 @@ Only a reader can judge whether a passage follows these rules.
 | [Paper organization](chapters/paper-organization.llms.md) | [How to organize by outcome](chapters/paper-organization.llms.md#how-to-organize-by-outcome) |
 | [Paper organization](chapters/paper-organization.llms.md) | [What to avoid](chapters/paper-organization.llms.md#what-to-avoid) |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Turn a presupposition into an explicit entailment](chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Answer the call’s questions where a reviewer looks for them](chapters/research-proposals.llms.md#answer-the-call) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Let each aim succeed without the others](chapters/research-proposals.llms.md#independent-aims) |
+| [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what you would conclude from each possible answer](chapters/research-proposals.llms.md#each-possible-answer) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |
