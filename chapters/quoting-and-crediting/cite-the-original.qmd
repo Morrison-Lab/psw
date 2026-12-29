@@ -1,0 +1,58 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+
+When you present a result that carries a person's name,
+or whose first appearance is well documented,
+cite the publication where it first appeared
+alongside a modern textbook that teaches it.
+The original shows readers where the result comes from
+and credits its authors.
+The textbook is where a student will actually learn it.
+
+When the credit is only a citation,
+end the last sentence of the definition or theorem with the citation `[@key, locator]`,
+as in the [Crediting the source of a definition](citations-evidence.qmd#exm-cite-at-sentence-end) example. <!-- check-page-prefixed-links: allow: psw's filter finds pages only for the PDF, so a bare id is a dead link on the website -->
+A reference adds no commentary to the statement,
+and a separate remark that holds only a citation is clutter.
+When the credit needs substantial prose about the source or history of the content,
+put that prose in a short remark after the statement and its proof,
+not inside the definition or theorem itself,
+so that each theorem div still holds one result.
+
+Apply the rule to:
+
+- named theorems, inequalities, and algorithms;
+- definitions that a specific paper introduced;
+- results whose usual name is not the whole story,
+  such as Chebyshev's inequality,
+  which Bienaymé derived earlier.
+
+Do not apply it to:
+
+- routine lemmas;
+- textbook exercises;
+- results with no identifiable first source.
+
+When the credit is disputed or the first source is unclear,
+say so in one sentence and cite a history of the result
+instead of naming a source you have not checked.
+
+Check every detail of the original against an official source, such as:
+
+- the publisher;
+- the journal's archive;
+- a library such as [Numdam](https://www.numdam.org/).
+
+Never cite an unauthorized copy,
+and never fill in a title, volume, or page number from memory.
+
+::::{#exm-cite-original}
+
+# Crediting Chebyshev's inequality
+
+> ❌ Chebyshev's inequality bounds the probability that ...
+>
+> ✅ Chebyshev's inequality bounds the probability that ...
+> Bienaymé derived the bound [@bienayme1853], and Tchébychef proved a more general form [@tchebichef1867].
+> A modern treatment is in @blitzstein2019introduction.
+
+::::

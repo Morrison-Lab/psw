@@ -36,13 +36,6 @@ keep-the-sources-unit,Keep the unit that the source counted,citations-evidence.q
 what-makes-a-source-trustworthy,What makes a source trustworthy,citations-evidence.qmd,what-makes-a-source-trustworthy,2026-01-19,psw#15,Quality,,,no
 preprints-and-non-peer-reviewed-sources,Preprints and non-peer-reviewed sources,citations-evidence.qmd,preprints-and-non-peer-reviewed-sources,2026-01-19,psw#15,Quality,,,A cited preprint that the text does not call a preprint
 sources-to-generally-avoid,Sources to generally avoid,citations-evidence.qmd,sources-to-generally-avoid,2026-01-19,psw#15,Quality,,,A citation of a site on a list of weak sources
-copy-paste-with-caution,Copy-paste with caution,citations-evidence.qmd,copy-paste-with-caution,2026-06-18,psw#35,Quality,shared/writing/avoid-unintentional-plagiarism.md,check-source-overlap,
-decide-whether-to-copy,Decide whether to copy,citations-evidence.qmd,decide-whether-to-copy,2026-12-23,psw#913,Quality,,,no
-paraphrase-in-your-own-structure,Paraphrase in your own sentence structure,citations-evidence.qmd,paraphrase-in-your-own-structure,2026-12-23,psw#913,Quality,,,no
-trace-every-passage,Trace every passage to its origin,citations-evidence.qmd,trace-every-passage,2026-12-23,psw#913,Quality,,,no
-compare-with-sources,Compare a draft with its sources before sharing it,citations-evidence.qmd,compare-with-sources,2026-12-23,psw#917,Quality,,check-source-overlap,
-check-bulk-drafted-text,Check bulk-drafted text before the rest of a draft,citations-evidence.qmd,check-bulk-drafted-text,2026-12-23,psw#917,Quality,,,no
-say-when-ai-drafted,Say when an AI tool drafted the text,citations-evidence.qmd,say-when-ai-drafted,2026-12-28,psw#1084,Quality,,,no
 link-liberally,Link liberally,citations-evidence.qmd,link-liberally,2026-10-05,psw#109,Quality,shared/writing/hyperlink-liberally.md,,"A named package, site, or person with no link on its first mention in a page"
 link-claims-about-earlier-work,Link the words that name earlier work,citations-evidence.qmd,link-claims-about-earlier-work,2026-12-21,psw#866,Quality,,check-back-references,
 link-named-sites,"Link the name of a set of notes, a book, or a website",citations-evidence.qmd,link-named-sites,2026-12-23,psw#912,Quality,,,The name of a listed site with no link
@@ -61,14 +54,9 @@ cite-once-at-claim,"Cite once, at the claim",citations-evidence.qmd,cite-once-at
 cite-at-sentence-end,"Cite at the end of the sentence, not in a ""Source:"" line",citations-evidence.qmd,cite-at-sentence-end,2026-12-22,psw#887,Quality,,,"A line that starts with ""Source:"""
 recheck-split-citations,Find the pages again after you split a cited sentence,citations-evidence.qmd,recheck-split-citations,2026-12-25,psw#985,Quality,,,An edited sentence whose citation kept its page numbers
 best-practices,Best practices,citations-evidence.qmd,best-practices,2026-01-19,psw#15,Quality,,,no
-quote-the-original,Quote the original,citations-evidence.qmd,quote-the-original,2026-09-25,psw#59,Quality,shared/writing/citations.md,,"""quoted in"" or ""as cited in"""
 copy-organization-names-from-their-source,Copy organization names from their source,citations-evidence.qmd,copy-organization-names-from-their-source,2026-10-16,psw#222,Quality,,,A listed organization's name with a different spelling
 verify-each-bibliography-entry,Verify each bibliography entry,citations-evidence.qmd,verify-each-bibliography-entry,2026-10-16,psw#231,Quality,,check-bibliography-dois,
 cite-an-alias-directly,Cite an alias directly,citations-evidence.qmd,cite-an-alias-directly,2026-10-16,psw#222,Quality,,,"""also called"" and a bold name with no citation after it"
-cite-the-original-for-named-results,Cite the original for named results,citations-evidence.qmd,cite-the-original-for-named-results,2026-10-13,psw#180,Quality,,,A named theorem or method with no citation
-put-the-content-first,Put the content first,citations-evidence.qmd,put-the-content-first,2026-09-25,psw#59,Quality,shared/writing/citations.md,,A heading or sentence that starts with an author's name
-adapting-another-courses-material,Adapting another course's material,citations-evidence.qmd,adapting-another-courses-material,2026-09-25,psw#59,Quality,shared/workflow/grep-is-not-coverage.md shared/writing/citations.md shared/writing/visible-attributions.md,check-source-credits,
-material-from-your-own-work,Material from your own work,citations-evidence.qmd,material-from-your-own-work,2026-10-16,psw#213,Quality,shared/writing/citations.md shared/writing/visible-attributions.md,check-self-credits,
 name-the-source,Name the source of every attribution,citations-evidence.qmd,name-the-source,2026-11-07,psw#504,Quality,shared/writing/no-vague-attribution.md,check-avoided-words,
 date-volatile-claims,Date a claim that can change,citations-evidence.qmd,date-volatile-claims,2026-11-13,psw#632,Quality,shared/writing/timestamp-volatile-claims.md,check-avoided-words,
 common-citation-errors-to-avoid,Common citation errors to avoid,citations-evidence.qmd,common-citation-errors-to-avoid,2026-01-19,psw#15,Quality,,check-avoided-words check-redundant-citations,
@@ -335,6 +323,18 @@ analysis-reports,Answer first in a data analysis report,paper-organization.qmd,a
 organizing-the-results-section,Organizing the Results section,paper-organization.qmd,organizing-the-results-section,2026-01-20,psw#24,Relation,,,no
 how-to-organize-by-outcome,How to organize by outcome,paper-organization.qmd,how-to-organize-by-outcome,2026-01-20,psw#24,,,,no
 what-to-avoid,What to avoid,paper-organization.qmd,what-to-avoid,2026-01-20,psw#24,,,,no
+copy-paste-with-caution,Copy-paste with caution,quoting-and-crediting.qmd,copy-paste-with-caution,2026-06-18,psw#35,Quality,shared/writing/avoid-unintentional-plagiarism.md,check-source-overlap,
+decide-whether-to-copy,Decide whether to copy,quoting-and-crediting.qmd,decide-whether-to-copy,2026-12-23,psw#913,Quality,,,no
+paraphrase-in-your-own-structure,Paraphrase in your own sentence structure,quoting-and-crediting.qmd,paraphrase-in-your-own-structure,2026-12-23,psw#913,Quality,,,no
+trace-every-passage,Trace every passage to its origin,quoting-and-crediting.qmd,trace-every-passage,2026-12-23,psw#913,Quality,,,no
+compare-with-sources,Compare a draft with its sources before sharing it,quoting-and-crediting.qmd,compare-with-sources,2026-12-23,psw#917,Quality,,check-source-overlap,
+check-bulk-drafted-text,Check bulk-drafted text before the rest of a draft,quoting-and-crediting.qmd,check-bulk-drafted-text,2026-12-23,psw#917,Quality,,,no
+say-when-ai-drafted,Say when an AI tool drafted the text,quoting-and-crediting.qmd,say-when-ai-drafted,2026-12-28,psw#1084,Quality,,,no
+quote-the-original,Quote the original,quoting-and-crediting.qmd,quote-the-original,2026-09-25,psw#59,Quality,shared/writing/citations.md,,"""quoted in"" or ""as cited in"""
+put-the-content-first,Put the content first,quoting-and-crediting.qmd,put-the-content-first,2026-09-25,psw#59,Quality,shared/writing/citations.md,,A heading or sentence that starts with an author's name
+cite-the-original-for-named-results,Cite the original for named results,quoting-and-crediting.qmd,cite-the-original-for-named-results,2026-10-13,psw#180,Quality,,,A named theorem or method with no citation
+adapting-another-courses-material,Adapting another course's material,quoting-and-crediting.qmd,adapting-another-courses-material,2026-09-25,psw#59,Quality,shared/workflow/grep-is-not-coverage.md shared/writing/citations.md shared/writing/visible-attributions.md,check-source-credits,
+material-from-your-own-work,Material from your own work,quoting-and-crediting.qmd,material-from-your-own-work,2026-10-16,psw#213,Quality,shared/writing/citations.md shared/writing/visible-attributions.md,check-self-credits,
 define-and-link-every-technical-term-at-its-first-use-in-each-div,Define and link every technical term at its first use in each div,referring-to-terms.qmd,define-and-link-every-technical-term-at-its-first-use-in-each-div,2026-12-25,psw#974,,shared/writing/definition-crossrefs.md,check-term-links,
 define-in-the-earliest-document,Define a term in the earliest document that needs it,referring-to-terms.qmd,define-in-the-earliest-document,2026-12-17,psw#820,,,check-duplicate-definitions,
 link-the-longest-defined-phrase,Link the longest defined phrase,referring-to-terms.qmd,link-the-longest-defined-phrase,2026-12-25,psw#974,,,check-term-links,

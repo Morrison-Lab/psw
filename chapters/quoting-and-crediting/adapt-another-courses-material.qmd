@@ -1,0 +1,64 @@
+<!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content -->
+
+When teaching material draws on another course,
+write your own version of the content
+rather than summarizing how that course presents it.
+Credit the source in a note at the start or end of the adapted section.
+
+Put that note in a div, never in running prose.
+An attribution is not part of the argument,
+and a reader skimming the section should be able to tell it apart
+from the content it credits.
+In Quarto, use a collapsed `.callout-note` titled "Source",
+which frames the credit and keeps it out of the way on the page.
+A `::: notes` div keeps the credit out of the slides,
+but on an HTML page it renders as a plain unstyled `<div>`,
+which looks like running prose;
+use it only on a site whose stylesheet sets `.notes` apart.
+
+The same applies to license notices
+and to statements of how the adaptation differs from the source.
+
+❌ A plain paragraph between the heading and the first definition:
+
+```markdown
+This section is adapted from @zhou2024, used under the MIT License.
+```
+
+✅ The same credit in a collapsed callout:
+
+```markdown
+::: {.callout-note collapse="true"}
+#### Source
+
+This section is adapted from @zhou2024, used under the MIT License.
+:::
+```
+
+Say what you adapted.
+A credit names the content
+(definitions,
+[result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)s,
+examples, data, or wording),
+the structure (the order of topics and the section outline),
+or both.
+"Adapted from" alone does not tell a reader which parts follow the source,
+and a license that limits adaptation,
+such as ShareAlike or NonCommercial,
+applies differently to each.
+When the adaptation differs from the source in a way a reader would want to know,
+say how in a few words.
+
+❌ A credit that does not say what was adapted:
+
+```markdown
+This section is adapted from @zhou2024.
+```
+
+✅ The same credit, naming the structure, the content, and the change:
+
+```markdown
+This section is adapted from @zhou2024:
+it follows the source's order of topics and its examples,
+with the code rewritten for R.
+```

@@ -30,7 +30,7 @@ while the source is open:
 - put quotation marks around the copied words.
 
 A copied sentence without quotation marks looks like your own sentence a month later,
-which is one way that [copied wording](citations-evidence.qmd#trace-every-passage) gets into a draft.
+which is one way that [copied wording](quoting-and-crediting.qmd#trace-every-passage) gets into a draft.
 
 After you read, close the source.
 Writing from memory is a form of practice testing,
@@ -44,4 +44,4 @@ Write down:
 Then reopen the source,
 and correct what you wrote.
 Each correction shows you something that you had missed or forgotten.
-The same steps help you [paraphrase a passage](citations-evidence.qmd#paraphrase-in-your-own-structure) in your own sentences.
+The same steps help you [paraphrase a passage](quoting-and-crediting.qmd#paraphrase-in-your-own-structure) in your own sentences.

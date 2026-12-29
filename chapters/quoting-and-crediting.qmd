@@ -1,0 +1,108 @@
+---
+title: "Quoting and crediting sources"
+format:
+  html: default
+  revealjs:
+    output-file: quoting-and-crediting-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: quoting-and-crediting-handout.pdf
+  docx:
+    output-file: quoting-and-crediting.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-page-figures: allow: this page gives rules for quoting and crediting sources, and no figure shows an idea of it -->
+
+This chapter gives the rules for using the words, the [result](@mcs:def-result)s, and the materials of other people,
+and for reusing your own earlier work.
+They cover four subjects:
+
+- how to copy, paraphrase, or quote a source, and how to put its content before its author;
+- how to trace each passage of a draft to its origin, and how to check the draft against its sources;
+- how to say that an AI tool drafted some of the text;
+- how to credit the people whose results and materials you use, and when to leave out a credit.
+
+The [Citations and evidence](citations-evidence.qmd) chapter says how to choose a source for a claim
+and where to put its citation or its link.
+
+# Use a source's own words carefully <!-- not-a-rule: the heading only groups the sections under it -->
+
+Decide which words to take from a source,
+check them against it,
+and present them without drawing attention away from the content.
+When an AI tool drafted some of your text, say so.
+
+{{< slidebreak >}}
+
+## Copy-paste with caution
+
+Copying exact wording —
+whether from another writer or from your own earlier work,
+and even with a citation —
+can cause problems:
+plagiarism, if the wording is not clearly marked as a quotation,
+and a shift in voice that makes the text harder to read.
+
+### Decide whether to copy {#decide-whether-to-copy}
+
+{{< include quoting-and-crediting/decide-whether-to-copy.qmd >}}
+
+### Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
+
+{{< include quoting-and-crediting/paraphrase-in-your-own-structure.qmd >}}
+
+### Trace every passage to its origin {#trace-every-passage}
+
+{{< include quoting-and-crediting/trace-every-passage.qmd >}}
+
+### Compare a draft with its sources before sharing it {#compare-with-sources}
+
+{{< include quoting-and-crediting/compare-with-sources.qmd >}}
+
+### Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
+
+{{< include quoting-and-crediting/check-bulk-drafted-text.qmd >}}
+
+{{< slidebreak >}}
+
+## Say when an AI tool drafted the text {#say-when-ai-drafted}
+
+{{< include quoting-and-crediting/say-when-ai-drafted.qmd >}}
+
+{{< slidebreak >}}
+
+## Quote the original
+
+{{< include quoting-and-crediting/quote-the-original.qmd >}}
+
+{{< slidebreak >}}
+
+## Put the content first
+
+{{< include quoting-and-crediting/put-the-content-first.qmd >}}
+
+# Credit the people whose work you use <!-- not-a-rule: the heading only groups the sections under it -->
+
+Tell the reader whose [result](@mcs:def-result)s and materials the text rests on.
+When you reuse material of your own, link to it instead of crediting it,
+but keep the credit of anyone outside your group who worked on it.
+
+{{< slidebreak >}}
+
+## Cite the original for named results
+
+{{< include quoting-and-crediting/cite-the-original.qmd >}}
+
+{{< slidebreak >}}
+
+## Adapting another course's material
+
+{{< include quoting-and-crediting/adapt-another-courses-material.qmd >}}
+
+{{< slidebreak >}}
+
+## Material from your own work
+
+{{< include quoting-and-crediting/your-own-work.qmd >}}

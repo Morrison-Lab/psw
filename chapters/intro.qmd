@@ -100,6 +100,8 @@ The chapters serve the maxims as follows:
   which asks for support for each claim,
   [Citations and evidence](citations-evidence.qmd),
   which gives the rules for choosing, checking, and citing sources,
+  [Quoting and crediting sources](quoting-and-crediting.qmd), <!-- check-title-references: allow -->
+  which gives the rules for using a source's words and crediting its authors,
   and [Avoiding clichés](avoid-cliches.qmd).
 - **Relation:**
   the sections of [Conciseness](conciseness.qmd)
@@ -141,6 +143,7 @@ followed by one chapter that is in no group:
 - Claims and evidence:
   - [Supporting claims](supporting-claims.qmd) <!-- check-title-references: allow -->
   - [Citations and evidence](citations-evidence.qmd)
+  - [Quoting and crediting sources](quoting-and-crediting.qmd) <!-- check-title-references: allow -->
 - Words, sentences, and documents:
   - [Avoiding clichés](avoid-cliches.qmd)
   - [Word choice](word-choice.qmd)

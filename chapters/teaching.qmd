@@ -250,14 +250,14 @@ Open the chapter and list the dataset each section uses, rather than recalling t
 - Write your own version of another course's material,
   and credit the source in a collapsed `.callout-note` titled "Source",
   not in running prose.
-  [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material)
+  [Adapting another course's material](quoting-and-crediting.qmd#adapting-another-courses-material)
   gives the details,
   including when a `::: notes` div is a safe alternative.
 - Quote the primary source directly,
   and check the wording and page against the original.
-  [Quote the original](citations-evidence.qmd#quote-the-original) explains why.
+  [Quote the original](quoting-and-crediting.qmd#quote-the-original) explains why.
 - Title a section by its topic, not by its author or course.
-  [Put the content first](citations-evidence.qmd#put-the-content-first) explains why.
+  [Put the content first](quoting-and-crediting.qmd#put-the-content-first) explains why.
 - Where the book is the subject rather than its authors, name the book by its title,
   because a bare citation key renders as the author list.
 

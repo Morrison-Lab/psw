@@ -30,15 +30,18 @@ It also revised some of the text by Copilot.
 The author reviews each change to the chapter before it is published.
 :::
 
-<!-- check-page-figures: allow: this page gives rules for citing and crediting sources, and no figure shows an idea of it -->
+<!-- check-page-figures: allow: this page gives rules for citing sources, and no figure shows an idea of it -->
 
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
+The [Quoting and crediting sources](quoting-and-crediting.qmd) chapter says how to use a source's words
+and how to credit the people whose work you use.
 
 # Choose a source that supports the claim <!-- not-a-rule: the heading only groups the sections under it -->
 
-A citation helps the reader only when the source is about the claim
-and the reader can trust it.
+Choose a source that is about the claim and that the reader can trust,
+tell the reader when such sources disagree,
+and name the source instead of pointing to unnamed authors or studies.
 
 {{< slidebreak >}}
 
@@ -185,127 +188,87 @@ and the definition itself still comes from your own text and its traditional ref
 
 :::
 
-# Use a source's own words carefully <!-- not-a-rule: the heading only groups the sections under it -->
+{{< slidebreak >}}
 
-Decide which words to take from a source,
-check them against it,
-and present them without drawing attention away from the content.
-When an AI tool drafted some of your text, say so.
+## Name the source of every attribution {#name-the-source}
+
+Name the person, book, paper, or site that makes a claim.
+Do not write phrases such as these:
+
+- "some authors", "some people", or "many researchers" <!-- check-avoided-words: allow: names the phrase to avoid -->
+- "studies have shown" or "experts agree" <!-- check-avoided-words: allow: names the phrase to avoid -->
+- "it is well known" or "it is commonly said" <!-- check-avoided-words: allow: names the phrase to avoid -->
+- "instructors often observe" or "in practice, people find"
+
+Each of these phrases tells the reader that a source exists and withholds it,
+so the reader can neither check the claim nor read further.
 
 {{< slidebreak >}}
 
-## Copy-paste with caution
+When a claim has no source in your draft, find one.
+Start with where the claim came from, such as a paper, another author's slides,
+or a source that an earlier version of the page cited,
+because that origin is often the right source to cite.
+If the origin does not support the claim,
+search the books and papers that the project already cites, then the literature,
+and cite what you find with a locator.
 
-Copying exact wording —
-whether from another writer or from your own earlier work,
-and even with a citation —
-can cause problems:
-plagiarism, if the wording is not clearly marked as a quotation,
-and a shift in voice that makes the text harder to read.
+The search takes work,
+so it is tempting to use a word that weakens the claim instead:
 
-### Decide whether to copy {#decide-whether-to-copy}
+::: {#def-hedge}
 
-A few guidelines:
+# Hedge
 
-- **Do not copy-paste prose from anyone who is not a coauthor**
-  of the document you are currently writing.
-  If you must reproduce someone else's exact words,
-  mark them as a direct quotation and cite the source.
-- **Prefer paraphrasing over quoting.**
-  Restating an idea in your own words, with a citation,
-  usually reads better than a block quotation,
-  and it shows that you understand the idea.
-- **Do not recycle your own published text without thought.**
-  Reusing passages from your earlier papers (self-plagiarism)
-  can violate journal policies;
-  cite the earlier work instead of repeating it.
+A **hedge** is a word or phrase that softens a claim
+or marks uncertainty about it
+[@wiktionary_hedge; @wikipedia_hedge_linguistics].
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
 
-A related case is repetition *within* your own document.
-When a passage you are tempted to copy already appears elsewhere,
-cross-reference it instead of repeating it:
-this keeps a single source of truth and improves concision.
+:::
 
-### Paraphrase in your own sentence structure {#paraphrase-in-your-own-structure}
+::: {#exm-hedge}
 
-{{< include citations-evidence/paraphrase-in-your-own-structure.qmd >}}
+# "May" as a hedge
 
-### Trace every passage to its origin {#trace-every-passage}
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-{{< include citations-evidence/trace-every-passage.qmd >}}
+In "the drug may reduce pain", "may" is a [hedge](#def-hedge):
+it marks uncertainty about whether the drug works.
+"Suggests" and "possibly" often do the same job.
 
-### Compare a draft with its sources before sharing it {#compare-with-sources}
+:::
 
-{{< include citations-evidence/compare-with-sources.qmd >}}
+::: {#exm-not-hedge}
 
-### Check bulk-drafted text before the rest of a draft {#check-bulk-drafted-text}
+# "May" as permission
 
-{{< include citations-evidence/check-bulk-drafted-text.qmd >}}
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-{{< slidebreak >}}
+In "participants may leave the study at any time", "may" is not a [hedge](#def-hedge):
+it gives permission.
 
-## Say when an AI tool drafted the text {#say-when-ai-drafted}
+:::
 
-{{< include citations-evidence/say-when-ai-drafted.qmd >}}
+Do not delete the claim or [hedge](#def-hedge) it to avoid the search:
+the claim was worth writing, so it is worth the work of sourcing it.
 
-{{< slidebreak >}}
+If, after searching, no source states the claim,
+write it in your own voice ("I expect", "the example below shows") instead of attributing it to others.
 
-## Quote the original
+:::{#exm-name-the-source}
 
-Quote and cite the source that said it,
-not a later source that quotes it.
-Check the wording and the page against the original.
+# Naming the author who uses a word
 
-> ❌ Mitchell (1997), as quoted in Goodfellow et al. (2016), defines ...
+> ❌ Some authors call the part of the error that no model can remove "irreducible".
 >
-> ✅ "A computer program is said to learn ..." [@mitchell1997]
+> ✅ @james2021islr2 [p. 18] call the part of the error that no model can remove the "irreducible error".
 
-Never take a quotation or a citation from a secondary quotation,
-such as a blog post, a wiki, or a lecture that quotes the work,
-even with a note that it came from there,
-and never ask a reader or reviewer to check it against their own copy.
-Find the primary source instead:
-the book or paper itself,
-a library copy,
-or a preview from its publisher or Google Books,
-and read the passage there before you quote or cite it.
-If you cannot reach the primary source,
-leave the quotation out.
+The ✅ sentence names the authors and gives a page,
+so a reader can check the wording and the claim against the book.
 
-> ❌ Knuth's finiteness requirement, quoted from a blog post and a wiki,
-> with the note "taken from secondary quotations, so check it against your copy."
->
-> ✅ Knuth's finiteness requirement, quoted after reading section 1.1 of
-> *The Art of Computer Programming*, volume 1, in a preview of the book.
-
-Credit a quotation to whoever speaks it in the primary source,
-even when the speaker is quoting someone else.
-When attribution is in doubt, read the primary source (a transcript, the original page) first.
-Uncertainty about who said a line is not evidence about who said it.
-
-{{< slidebreak >}}
-
-## Put the content first
-
-Headings and sentences should name the topic, not its author:
-"A formal definition of machine learning",
-not "Mitchell's definition".
-Follow a quotation with its citation alone,
-without commentary on who said it or where it was repeated.
-Do not narrate the source's materials either,
-such as which slides or chapter the words open:
-set the quotation off as a block quote,
-end it with the citation,
-and go on with the content (Ezra, 2026-11-24).
-The citation already says who wrote the words and where.
-
-> ❌ Hastie and Tibshirani open their slides on this topic with
-> "The truth is never linear!"
-> \[3\].
->
-> ✅
->
-> > The truth is never linear!
-> > \[3\]
+:::
 
 # Point the reader to the source <!-- not-a-rule: the heading only groups the sections under it -->
 
@@ -775,7 +738,7 @@ The second one is shorter, and its citation sits beside the claim that the artic
 
 This rule covers a citation that only credits a source.
 A page that adapts another course's material still credits it in a collapsed "Source" callout,
-as the [Adapting another course's material](citations-evidence.qmd#adapting-another-courses-material) section asks.
+as the [Adapting another course's material](quoting-and-crediting.qmd#adapting-another-courses-material) section asks.
 
 ### Find the pages again after you split a cited sentence {#recheck-split-citations}
 
@@ -794,288 +757,6 @@ so do not add a sentence such as "The source uses that name".
 > ❌ `also called the **alias**. The cited textbook uses that name.`
 >
 > ✅ `also called the **alias** [@key, section]`
-
-# Credit the people whose work you use <!-- not-a-rule: the heading only groups the sections under it -->
-
-Tell the reader whose [result](@mcs:def-result)s, materials, and claims the text rests on.
-
-{{< slidebreak >}}
-
-## Cite the original for named results
-
-When you present a result that carries a person's name,
-or whose first appearance is well documented,
-cite the publication where it first appeared
-alongside a modern textbook that teaches it.
-The original shows readers where the result comes from
-and credits its authors.
-The textbook is where a student will actually learn it.
-
-When the credit is only a citation,
-end the last sentence of the definition or theorem with the citation `[@key, locator]`,
-as in @exm-cite-at-sentence-end.
-A reference adds no commentary to the statement,
-and a separate remark that holds only a citation is clutter.
-When the credit needs substantial prose about the source or history of the content,
-put that prose in a short remark after the statement and its proof,
-not inside the definition or theorem itself,
-so that each theorem div still holds one result.
-
-Apply the rule to:
-
-- named theorems, inequalities, and algorithms;
-- definitions that a specific paper introduced;
-- results whose usual name is not the whole story,
-  such as Chebyshev's inequality,
-  which Bienaymé derived earlier.
-
-Do not apply it to:
-
-- routine lemmas;
-- textbook exercises;
-- results with no identifiable first source.
-
-When the credit is disputed or the first source is unclear,
-say so in one sentence and cite a history of the result
-instead of naming a source you have not checked.
-
-Check every detail of the original against an official source, such as:
-
-- the publisher;
-- the journal's archive;
-- a library such as [Numdam](https://www.numdam.org/).
-
-Never cite an unauthorized copy,
-and never fill in a title, volume, or page number from memory.
-
-::::{#exm-cite-original}
-
-# Crediting Chebyshev's inequality
-
-> ❌ Chebyshev's inequality bounds the probability that ...
->
-> ✅ Chebyshev's inequality bounds the probability that ...
-> Bienaymé derived the bound [@bienayme1853], and Tchébychef proved a more general form [@tchebichef1867].
-> A modern treatment is in @blitzstein2019introduction.
-
-::::
-
-{{< slidebreak >}}
-
-## Adapting another course's material
-
-When teaching material draws on another course,
-write your own version of the content
-rather than summarizing how that course presents it.
-Credit the source in a note at the start or end of the adapted section.
-
-Put that note in a div, never in running prose.
-An attribution is not part of the argument,
-and a reader skimming the section should be able to tell it apart
-from the content it credits.
-In Quarto, use a collapsed `.callout-note` titled "Source",
-which frames the credit and keeps it out of the way on the page.
-A `::: notes` div keeps the credit out of the slides,
-but on an HTML page it renders as a plain unstyled `<div>`,
-which looks like running prose;
-use it only on a site whose stylesheet sets `.notes` apart.
-
-The same applies to license notices
-and to statements of how the adaptation differs from the source.
-
-❌ A plain paragraph between the heading and the first definition:
-
-```markdown
-This section is adapted from @zhou2024, used under the MIT License.
-```
-
-✅ The same credit in a collapsed callout:
-
-```markdown
-::: {.callout-note collapse="true"}
-#### Source
-
-This section is adapted from @zhou2024, used under the MIT License.
-:::
-```
-
-Say what you adapted.
-A credit names the content
-(definitions,
-[result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result)s,
-examples, data, or wording),
-the structure (the order of topics and the section outline),
-or both.
-"Adapted from" alone does not tell a reader which parts follow the source,
-and a license that limits adaptation,
-such as ShareAlike or NonCommercial,
-applies differently to each.
-When the adaptation differs from the source in a way a reader would want to know,
-say how in a few words.
-
-❌ A credit that does not say what was adapted:
-
-```markdown
-This section is adapted from @zhou2024.
-```
-
-✅ The same credit, naming the structure, the content, and the change:
-
-```markdown
-This section is adapted from @zhou2024:
-it follows the source's order of topics and its examples,
-with the code rewritten for R.
-```
-
-{{< slidebreak >}}
-
-## Material from your own work
-
-Do not formally acknowledge material you borrow from yourself or your own group.
-"Your group" means you and the other members of the labs that maintain the work, such as the Morrison Lab and UCD-SERG.
-Link to it, but do not credit it,
-except for the credits and citations listed below.
-This covers:
-
-- Material your group wrote that moves between repositories you maintain.
-  When lecture notes move from one course repository to another,
-  leave the sister-repository credit out of the new work.
-  Material in those repositories that someone outside the group wrote keeps its credit (see below).
-- Text, figures or code reused from work that you or your group wrote elsewhere,
-  such as a lab manual your group maintains (the UCD-SERG lab manual, for example),
-  your own papers, or your own software.
-- A template or tool of your group's that you built the site from.
-
-A formal acknowledgment tells the reader the material came from someone else,
-so it does not belong on material that is your own, wherever that material is stored.
-A co-author outside your group is someone else:
-when you reuse a co-written paper or manual,
-the work itself gets no credit (a publisher-required citation aside, see below),
-but credit each outside co-author by name, in a sentence or an author line.
-The rule concerns acknowledging reuse of your own material.
-Citing a published paper or released software of yours
-as the original publication of a result, or as a tool you used,
-is ordinary citation and stays.
-A passage or figure reused from a published paper of yours
-follows the publisher's reuse terms, which may require a citation<!-- check-term-links: allow -->;
-that is the only citation the reuse itself can require.
-
-Do not cite your own course notes or sites as the source of a definition or result either.
-Instead, cite the original publication where you can identify one, and a modern textbook
-(see [Cite the original for named results](#cite-the-original-for-named-results)),
-and link to your own page as further reading.
-
-❌ A citation of the group's own notes as the source of a definition:
-
-```markdown
-The Cauchy-Schwarz inequality bounds the inner product by the product of the norms [@morrison2026mds].
-```
-
-✅ The original source and a textbook, with a cross-reference link to the group's page:
-
-```markdown
-The Cauchy-Schwarz inequality bounds the inner product by the product of the norms [@original, sec. 2; @textbook, ch. 3].
-See also the
-[Cauchy-Schwarz inequality](https://morrison-lab.github.io/lads/linear-algebra-inner-products.html#thm-cauchy-schwarz)
-in the sister notes.
-```
-
-Carry over what the source of your material itself credits:
-
-- A book, paper or other work the material follows.
-  For example, the Benjamin-Chung Lab Manual, which the UCD-SERG manual credits.
-- A person outside your group whose lecture or notes that source adapted,
-  credited by name.
-  For example, the lds course credits Kameron Decker Harris,
-  Brian Hutchinson and Logan Sizemore,
-  so any repository that reuses those lectures credits them too.
-
-A link to a sister site that sends the reader to further reading
-is a cross-reference, not an attribution, so it stays.
-
-When you find an existing credit to your own work, remove it and add or keep a link to it.
-
-{{< slidebreak >}}
-
-## Name the source of every attribution {#name-the-source}
-
-Name the person, book, paper, or site that makes a claim.
-Do not write phrases such as these:
-
-- "some authors", "some people", or "many researchers" <!-- check-avoided-words: allow: names the phrase to avoid -->
-- "studies have shown" or "experts agree" <!-- check-avoided-words: allow: names the phrase to avoid -->
-- "it is well known" or "it is commonly said" <!-- check-avoided-words: allow: names the phrase to avoid -->
-- "instructors often observe" or "in practice, people find"
-
-Each of these phrases tells the reader that a source exists and withholds it,
-so the reader can neither check the claim nor read further.
-
-{{< slidebreak >}}
-
-When a claim has no source in your draft, find one.
-Start with where the claim came from, such as a paper, another author's slides,
-or a source that an earlier version of the page cited,
-because that origin is often the right source to cite.
-If the origin does not support the claim,
-search the books and papers that the project already cites, then the literature,
-and cite what you find with a locator.
-
-The search takes work,
-so it is tempting to use a word that weakens the claim instead:
-
-::: {#def-hedge}
-
-# Hedge
-
-A **hedge** is a word or phrase that softens a claim
-or marks uncertainty about it
-[@wiktionary_hedge; @wikipedia_hedge_linguistics].
-<!-- no-figure: a rule about wording, so there is nothing to plot -->
-<!-- def-prose-ok: a term about wording, with no mathematical form -->
-
-:::
-
-::: {#exm-hedge}
-
-# "May" as a hedge
-
-<!-- no-figure: a rule about wording, so there is nothing to plot -->
-
-In "the drug may reduce pain", "may" is a [hedge](#def-hedge):
-it marks uncertainty about whether the drug works.
-"Suggests" and "possibly" often do the same job.
-
-:::
-
-::: {#exm-not-hedge}
-
-# "May" as permission
-
-<!-- no-figure: a rule about wording, so there is nothing to plot -->
-
-In "participants may leave the study at any time", "may" is not a [hedge](#def-hedge):
-it gives permission.
-
-:::
-
-Do not delete the claim or [hedge](#def-hedge) it to avoid the search:
-the claim was worth writing, so it is worth the work of sourcing it.
-
-If, after searching, no source states the claim,
-write it in your own voice ("I expect", "the example below shows") instead of attributing it to others.
-
-:::{#exm-name-the-source}
-
-# Naming the author who uses a word
-
-> ❌ Some authors call the part of the error that no model can remove "irreducible".
->
-> ✅ @james2021islr2 [p. 18] call the part of the error that no model can remove the "irreducible error".
-
-The ✅ sentence names the authors and gives a page,
-so a reader can check the wording and the claim against the book.
-
-:::
 
 # Keep citations and claims accurate <!-- not-a-rule: the heading only groups the sections under it -->
 
