@@ -54,7 +54,8 @@ In the ❌ version, "small" can describe the correction.
 In the ✅ version, "small" describes the sample,
 which is the true reading:
 for a given number of [parameter](@lds:def-parameter)s,
-the correction grows as the sample shrinks.
+the correction grows
+as the sample shrinks.
 
 :::
 
@@ -81,7 +82,8 @@ unless the reader could misread the phrase without the hyphen:
   so the hyphen stays.
 - **The first word is an adverb of degree, such as "very" or "more":**
   "a very small sample".
-  Add the hyphen when "more" could mean a greater number:
+  Add the hyphen
+  when "more" could mean a greater number:
   "more-precise estimates" are not additional estimates.
 - **The compound is a familiar name that is usually written without a hyphen:**
   "a machine learning model".
