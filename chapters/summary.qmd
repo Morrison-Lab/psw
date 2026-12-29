@@ -25,7 +25,7 @@ Follow its link for the reasons and the exceptions.
 - [State what each term means in an explicit definition](defining-terms.qmd#provide-explicit-definitions),
   instead of leaving the reader to infer the meaning from context.
 - [Define a term before the first passage that relies on it](defining-terms.qmd#define-terms-at-first-use),
-  so that every link to a definition points backward.
+  so that every link to a definition points backward. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
   When no order allows that,
   keep the link and say that the definition comes later.
 - [Give every key term a `#def-` div](defining-terms.qmd#give-every-key-term-a-formal-definition),
@@ -37,7 +37,7 @@ Follow its link for the reasons and the exceptions.
 - [Don't nest definitions](defining-terms.qmd#do-not-nest-definitions): <!-- check-title-references: allow: the entry states the rule itself -->
   when a definition names a further term, define that term first, in its own div,
   and link it.
-- [Put only the defining statement in a definition block](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
+- [Keep only the defining statement in a definition block](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
   with no examples, special cases, motivation, or caveats.
   The block may also hold a schematic that shows the general idea.
 - [Open a definition with the bold term](defining-terms.qmd#open-with-the-term),
@@ -68,12 +68,12 @@ Follow its link for the reasons and the exceptions.
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
 - [Define a concept by the parts it is made of](defining-terms.qmd#define-from-primary-objects),
-  and state each provable relationship to another concept as a theorem after the definition.
+  and state each provable relationship to another concept as a [theorem](@mcs:def-theorem) after the definition.
   A comparison with another concept goes in a remark.
 - [Define a statistical model by the distribution of its outcome](defining-terms.qmd#define-a-model-by-its-distribution)
-  given the covariates, centered on a named mean function.
+  given the [covariate](@sds:def-covariate)s, centered on a named [mean function](@sds:def-mean-function).
   Derive the form with an error term as a result.
-- [Define a probability distribution by its density or mass function](defining-terms.qmd#define-a-distribution-by-its-density) and its support,
+- [Define a distribution by its density or mass function](defining-terms.qmd#define-a-distribution-by-its-density) and its support,
   and prove its relationships to other distributions as theorems.
 - [Define a concept in the most general form that the document needs](defining-terms.qmd#define-in-the-most-general-form),
   not only for the first case that the reader meets.
@@ -93,7 +93,7 @@ Follow its link for the reasons and the exceptions.
   the right side expands the definition of the object that the left side names,
   and does not describe that object in another way.
 - [Write a definition with an expectation operator](defining-terms.qmd#write-a-definition-with-an-expectation)
-  when the quantity is a probability-weighted sum or integral of a function of a random variable.
+  when the quantity is a probability-weighted sum or integral of a function of a [random variable](@pds:def-random-variable).
   Keep the sum or integral when no expectation expresses the quantity,
   or when the definition is the one of expectation itself.
 - [Write the defining expression with the highest-level macros available](defining-terms.qmd#use-the-highest-level-macros). <!-- check-title-references: allow: the entry states the rule itself -->

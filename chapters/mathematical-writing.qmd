@@ -508,7 +508,7 @@ Do not write "we have that $y = z$"; write "we have $y = z$".
 
 Rule | Where it appears
 ---- | ----------------
-Define every variable when you introduce it | [Define terms at first use](defining-terms.qmd#define-terms-at-first-use)
+Define every variable when you introduce it | The [Define terms at first use](defining-terms.qmd#define-terms-at-first-use) section
 Use one notation for one quantity, and one quantity for each notation | [Notation for functions and variables](functions-variables.qmd#matching-names-and-notation)
 Motivate a result before you derive it | [Show why you need a result before you derive it](derivations.qmd#show-why-you-need-a-result-before-you-derive-it)
 Use a direct proof where one will do, not a proof by contradiction | The [Choose the proof that fits the claim](theorems.qmd#choose-the-proof-that-fits-the-claim) section

@@ -25,6 +25,8 @@ so the reader can check the step.
 
 ### Stating a consequence with "by"
 
+<!-- no-figure: the example is about how to word a step, so there is nothing to plot -->
+
 > ❌ Choose an input value $\predvar$,
 > and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 >
