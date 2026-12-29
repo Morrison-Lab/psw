@@ -30,7 +30,8 @@ When a [compound modifier](#def-compound-modifier) comes right before its noun,
 join its words with a hyphen.
 The hyphen shows the reader which words belong together.
 The Google style guide asks for this hyphen "if needed for clarity",
-and says that adding one is "almost never wrong" [@google2025style, "Hyphens"].
+and says that adding one is "almost never wrong",
+apart from the exceptions that the guide lists [@google2025style, "Hyphens"].
 We recommend adding it by default:
 you know which reading you mean,
 so you may not notice that there is another one.
@@ -69,7 +70,7 @@ Keep the hyphen on the first modifier:
 "first- and second-order [derivatives](@mds:def-derivative)".
 
 Leave the hyphen out in these cases,
-unless the reader could misread the phrase without it:
+unless the reader could misread the phrase without the hyphen:
 
 - **The modifier comes after its noun:**
   "an age-adjusted rate", but "the rate is age adjusted".
@@ -84,14 +85,14 @@ unless the reader could misread the phrase without it:
   as with "[least-squares](@lads:def-least-squares) line",
   use the hyphen.
 
-Words that would form a compound modifier before a noun can also be a noun themselves.
-The noun takes no hyphen:
+The words of a compound modifier can also form a noun.
+The noun usually takes no hyphen:
 "we fit the line by least squares".
 
-Follow the dictionary for a word that it lists with a hyphen.
-The adjective "cross-sectional" keeps its hyphen after the noun,
-as in "the study was cross-sectional",
-and so does the noun "follow-up".
+When the dictionary lists an adjective or a noun with a hyphen,
+always keep that hyphen.
+Examples are the adjective in "the study was cross-sectional"
+and the noun in "two years of follow-up".
 
 A hyphen shows which words belong together,
 but it does not say how they are related.
