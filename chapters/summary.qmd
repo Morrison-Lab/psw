@@ -28,18 +28,20 @@ Follow its link for the reasons and the exceptions.
   so that every link to a definition points backward. <!-- check-term-links: allow: "points" is a verb here, not the defined term -->
   When no order allows that,
   keep the link and say that the definition comes later.
-- [Give every key term a `#def-` div](defining-terms.qmd#give-every-key-term-a-formal-definition),
-  even when an exercise, a solution, an example, or a sentence already explains the term.
 - [Put each definition in a div of its own](defining-terms.qmd#give-each-term-its-own-definition-block).
   Only full synonyms share one.
   Put commentary after the div,
   and never nest one theorem-type block inside another.
+- [Give every key term a `#def-` div](defining-terms.qmd#give-every-key-term-a-formal-definition),
+  even when an exercise, a solution, an example, or a sentence already explains the term.
+  When another page defines the term, link that page instead.
 - [Don't nest definitions](defining-terms.qmd#do-not-nest-definitions): <!-- check-title-references: allow: the entry states the rule itself -->
   when a definition names a further term, define that term first, in its own div,
   and link it.
 - [Keep only the defining statement in a definition block](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
   with no examples, special cases, motivation, or caveats.
-  The block may also hold a schematic that shows the general idea.
+  The block may also hold a schematic that shows the general idea,
+  and the HTML comments that exempt it from checks.
 - [Open a definition with the bold term](defining-terms.qmd#open-with-the-term),
   then say what the term is,
   and put the defining expression after that sentence.
@@ -70,7 +72,7 @@ Follow its link for the reasons and the exceptions.
 - [Define a concept by the parts it is made of](defining-terms.qmd#define-from-primary-objects),
   and state each provable relationship to another concept as a [theorem](@mcs:def-theorem) after the definition.
   A comparison with another concept goes in a remark.
-- [Define a statistical model by the distribution of its outcome](defining-terms.qmd#define-a-model-by-its-distribution)
+- [Define a regression model by the distribution of its outcome](defining-terms.qmd#define-a-model-by-its-distribution)
   given the [covariate](@sds:def-covariate)s, centered on a named [mean function](@sds:def-mean-function).
   Derive the form with an error term as a result.
 - [Define a distribution by its density or mass function](defining-terms.qmd#define-a-distribution-by-its-density) and its support,

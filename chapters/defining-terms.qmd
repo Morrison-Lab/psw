@@ -123,15 +123,15 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
-### Give every key term a formal definition in a `#def-` div {#give-every-key-term-a-formal-definition}
-
-{{< include defining-terms/give-every-key-term-a-formal-definition.qmd >}}
-
-{{< slidebreak >}}
-
 ### Give each term its own definition block {#give-each-term-its-own-definition-block}
 
 {{< include defining-terms/give-each-term-its-own-definition-block.qmd >}}
+
+{{< slidebreak >}}
+
+### Give every key term a formal definition in a `#def-` div {#give-every-key-term-a-formal-definition}
+
+{{< include defining-terms/give-every-key-term-a-formal-definition.qmd >}}
 
 {{< slidebreak >}}
 
@@ -267,7 +267,7 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
-## Choosing the symbols {#choosing-the-symbols}
+## Using symbols for defined terms {#using-symbols-for-defined-terms}
 
 ### Give a definition a symbol when the object recurs in formulas {#give-a-recurring-object-a-symbol}
 
