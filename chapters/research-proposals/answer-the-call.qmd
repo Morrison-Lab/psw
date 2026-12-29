@@ -25,8 +25,8 @@ and the score for the importance of the problem came second.
 The same order held for which applications were funded.
 The criteria change.
 For research project grants due since 25 January 2025, reviewers score
-[the importance of the research, and its rigor and feasibility](https://grants.nih.gov/policy-and-compliance/policy-topics/peer-review/simplifying-review/framework).
+the importance of the research, and its rigor and feasibility [@nih2023framework].
 NIH fellowships due since that date have
-[their own three criteria](https://grants.nih.gov/policy-and-compliance/policy-topics/peer-review/revisions-nih-fellowship-application-review-process/reviewer-guidance),
-which are about the candidate, the training plan, and the support that the candidate will get.
+their own three criteria,
+which are about the candidate, the training plan, and the support that the candidate will get [@nih2024fellowship].
 So use the criteria in the current call, not the ones in an old application.
