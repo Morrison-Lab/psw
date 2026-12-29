@@ -469,6 +469,7 @@ avoid-vague-and-metaphorical-language,Avoid vague and metaphorical language,word
 recheck-precise-sentences,Check a sentence again after you make it more precise,word-choice.qmd,recheck-precise-sentences,2026-12-24,psw#923,Manner,,,no
 follow-an-abstract-statement-with-an-example,Follow an abstract statement with an example,word-choice.qmd,follow-an-abstract-statement-with-an-example,2026-10-05,psw#76,Quantity,shared/writing/plain-prose.md,check-example-placement,
 say-which-thing,Say which thing,word-choice.qmd,say-which-thing,2026-09-25,psw#59,Manner,shared/writing/plain-prose.md,check-avoided-words,
+fewer-and-less,"Use ""fewer"" for a count and ""less"" for an amount",word-choice.qmd,fewer-and-less,2026-12-29,psw#1125,Manner,,,"""less"" right before a plural noun, for a reader to judge"
 choose-each-preposition-on-purpose,Choose each preposition on purpose,word-choice.qmd,choose-each-preposition-on-purpose,2026-10-16,psw#233,Manner,,,no
 give-a-technical-word-one-meaning,Give a technical word one meaning,word-choice.qmd,give-a-technical-word-one-meaning,2026-10-19,psw#303,Manner,,check-avoided-words,
 name-a-group,Name a group instead of saying what it is not,word-choice.qmd,name-a-group,2026-12-27,psw#1050,Manner,,,"""that are not"" or ""that is not"" at the end of a title or clause"
