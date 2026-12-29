@@ -1218,6 +1218,10 @@ Follow its link for the reasons and the exceptions.
   and a remark for a comment that adds no claim.
   A restatement in words or symbols, a synonym, the credit for the source,
   and the working of an example stay in the div.
+- [Introduce each term in a definition and each general rule in a result](note-units.qmd#introduce-each-term-in-a-definition-and-each-rule-in-a-result).
+  An example, exercise, solution, or remark introduces neither,
+  and a result introduces no term except its own name.
+  An exercise and its solution can lead up to a rule when the next block states it.
 - [Build each unit from smaller pieces](note-units.qmd#build-every-unit-from-smaller-atomic-units):
   one idea per display, one definition per div, and one point per remark or other titled div.
   Split a div whose title joins two topics with a comma and "and".
