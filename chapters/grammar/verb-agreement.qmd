@@ -1,5 +1,7 @@
-Give a singular subject a singular verb, and a plural subject a plural verb.
-Check with the most care when another noun stands between the subject and the verb,
+Give a singular subject a singular verb,
+and give a plural subject a plural verb.
+Check with the most care
+when another noun stands between the subject and the verb,
 because the verb can end up matching the nearer noun.
 To check a sentence, find its verb.
 Ask who or what the verb is about.
@@ -20,7 +22,8 @@ which record the weights of 50 chicks as they grew.
 >
 > ✅ The variance of the weights increases with age.
 
-The variance increases, so the verb is singular.
+The variance increases,
+so the verb is singular.
 The plural noun "weights" is only part of the phrase that says which variance is meant.
 
 :::
@@ -36,9 +39,11 @@ These subjects need more care:
   "neither the intercept nor the slopes are zero".
 - **A phrase such as "as well as" or "together with"** does not change the number of the subject [@purdue_owl_agreement]:
   "the intercept, as well as the slopes, is estimated".
-- "The number of" is singular, because the subject is "number":
+- "The number of" is singular,
+  because the subject is "number":
   "the number of chicks falls over time".
 - "A number of" means "several",
   so a subject that starts with this phrase is plural:
   "a number of chicks have no weight on day 21".
-  When you know the count, give it instead: "five chicks have no weight on day 21".
+  When you know the count,
+  give the count instead: "five chicks have no weight on day 21".
