@@ -1,9 +1,11 @@
+<!-- check-page-figures: allow: the text is about how words group, which no figure would show -->
+
 ::: {#def-compound-modifier}
 
 ### Compound modifier
 
 A **compound modifier** is a group of two or more words
-that describes a noun as a single adjective would [@wikipedia_compound_modifier].
+that describes a noun as a single adjective would [@wikipedia_compound_modifier; @wiktionary_compound_modifier].
 
 <!-- no-figure: a grouping of words has nothing to plot -->
 <!-- def-prose-ok: a grammatical term, with no mathematical form -->
