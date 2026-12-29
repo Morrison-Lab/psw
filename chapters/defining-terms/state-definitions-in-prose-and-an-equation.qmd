@@ -1,0 +1,26 @@
+Give a quantitative term, or a theorem or corollary,
+a one-sentence prose statement
+and the formula it stands for as a display equation,
+in the same definition or theorem block.
+Together the sentence and the formula are the statement.
+A formula left inline in the sentence is easy to miss
+and hard for later derivations to point to.
+The prose tells the reader what the quantity means.
+The formula makes it exact and lets later derivations cite it.
+For example, define the ordinary least squares estimate
+of a [parameter](@lds:def-parameter) vector $\vparam$
+as "a value of $\vparam$ that minimizes <!-- removed-content-ok: "the value" became "a value" because arg min is a set, not one value -->
+the [residual sum of squares](@sds:def-rss)"
+*and* as
+
+$$\evparam \in \amin_{\vparam} \RSS(\vparam),$$ {#eq-ols-estimate-example}
+
+not with only one of the two.
+Build the formula from terms already defined,
+rather than expanding them again:
+once the residual and total sums of squares are defined,
+write
+
+$$R^2 := 1 - \frac{\text{RSS}}{\text{TSS}},$$
+
+not the two sums that RSS and TSS stand for.

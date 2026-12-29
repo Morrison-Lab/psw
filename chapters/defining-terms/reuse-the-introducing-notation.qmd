@@ -1,0 +1,8 @@
+When an earlier theorem names an object,
+every later definition about it uses the same symbols and the same concept.
+Do not coin an alias symbol or a synonym [term](#def-term) for it.
+For example, a theorem that decomposes the squared-error risk
+and names the minimizing [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\truemean$
+fixes the residual risk as the risk $\popriskf{\truemean}$ of that function.
+A definition that names the residual risk through a second symbol for the same function
+leaves the reader to check that the two symbols denote one object.

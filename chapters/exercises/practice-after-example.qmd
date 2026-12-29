@@ -19,7 +19,7 @@ an example teaches most when a practice problem of the same kind sits next to it
 - More generally, give readers an opportunity to think at every stage:
   a question they can answer before the next paragraph, a calculation to try,
   a prediction to make before the code runs.
-- A counterexample (see [Defining terms clearly](defining-terms.qmd#guidelines-for-defining-terms))
+- A counterexample (see the [Provide examples and counterexamples](defining-terms.qmd#provide-examples-and-counterexamples) section)
   can stand in for the practice exercise
   when the exercise would be "decide whether this case fits the definition".
 - Give the practice exercise its own slug,

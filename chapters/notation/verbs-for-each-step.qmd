@@ -25,6 +25,8 @@ so the reader can check the step.
 
 ### Stating a consequence with "by"
 
+<!-- no-figure: the example is about how to word a step, so there is nothing to plot -->
+
 > ❌ Choose an input value $\predvar$,
 > and let the output variable $\Outvar = \truemeanf{\predvar} + \noise$.
 >
@@ -35,7 +37,7 @@ so the reader can check the step.
 The "let" in the ❌ sentence suggests that the equation is an assumption about the output variable.
 The noise is defined as the output variable minus its mean,
 so the equation follows from that definition.
-The [Guidelines for defining terms](defining-terms.qmd#guidelines-for-defining-terms) section asks for the same order:
+The [Define a statistical model by its distribution](defining-terms.qmd#define-a-model-by-its-distribution) section asks for the same order:
 define a model by the distribution of its outcome,
 then derive the sum of the mean and the noise as a result.
 The ✅ sentence names the definition of the noise as the source.

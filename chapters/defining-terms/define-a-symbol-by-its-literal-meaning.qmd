@@ -1,0 +1,11 @@
+Define a shorthand symbol directly from the objects it summarizes,
+then prove any equivalent form as a result.
+For example, with deviations $\delta_i := y_i - \mu$
+from the [population](#def-population) mean $\mu$,
+define the [sample mean](@sds:def-sample-mean) of the deviations as
+
+$$\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,$$
+
+then show that $\bar{\delta} = \bar{y} - \mu$.
+Defining $\bar{\delta}$ as $\bar{y} - \mu$ states a result in place of the meaning,
+and hides that the symbol is a mean of the deviations.

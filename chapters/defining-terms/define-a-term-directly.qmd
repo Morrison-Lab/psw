@@ -1,0 +1,12 @@
+State what the term is, in its own words and symbols.
+Do not make the reader recall a different term
+and then apply a list of changes to it.
+For example, define the expected prediction error
+as the population mean of the squared prediction error
+over training sets and new observations,
+rather than as "the sample mean squared error of predictions, <!-- check-forward-crossrefs: allow: quoted wording that the rule rejects -->
+with the average over observations replaced by an expectation".
+The second wording makes the reader build a term
+that the definition then discards.
+Link a related term when it helps,
+and relate the two in an example or a remark after the definition.

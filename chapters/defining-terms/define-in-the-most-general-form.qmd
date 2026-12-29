@@ -1,0 +1,9 @@
+State the concept at the level of generality
+the rest of the document relies on,
+not just for the first case the reader encounters.
+For example, define the residual sum of squares
+as the sum of squared residuals of any fitted model,
+not as a formula for a straight line.
+A definition tied to one special case
+has to be restated, or silently stretched,
+the first time the document needs the general case.

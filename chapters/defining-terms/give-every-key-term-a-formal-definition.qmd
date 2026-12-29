@@ -1,0 +1,15 @@
+A term that the document relies on needs its own definition div,
+even if an exercise, a solution, an example or a sentence of prose
+has already explained it.
+An explanation inside an exercise or solution cannot be linked to as a definition,
+and a student who skips the exercise never sees it.
+Find the gaps by listing the terms the document uses,
+such as the bolded phrases and the terms in section titles,
+and checking that each one has a `#def-` div,
+or a link to the page that has one.
+This extends the rule in the [Give each term its own definition block](#give-each-term-its-own-definition-block) section
+from terms defined in passing to terms explained only in exercises.
+For example, if "loss function" first appears in an exercise
+that asks students to compute one,
+add a `#def-loss-function` div before the exercise,
+and link the exercise's mentions to it.

@@ -1,0 +1,2 @@
+State clearly what a term means,
+rather than assuming readers will understand from context.

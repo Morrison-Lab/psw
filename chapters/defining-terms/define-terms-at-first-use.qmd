@@ -1,0 +1,9 @@
+Place the definition of a term before the first definition, theorem or passage that relies on it,
+so that every link to a definition points backward rather than forward
+(see [Avoid forward references](organizing-a-document.qmd#avoid-forward-references)).
+When a definition or theorem uses a term whose definition comes later in the document,
+reorder the content so the definition comes first.
+When there is no good way to reorder the content,
+keep the forward reference and its hyperlink,
+and say that the definition comes later.
+Never remove the hyperlink to hide the forward reference.
