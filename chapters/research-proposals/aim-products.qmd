@@ -1,4 +1,5 @@
-Write each aim so that a reader can tell when it is finished.
+Write each aim
+so that a reader can tell when it is finished.
 
 - **Start with a verb that has an end point,**
   such as "estimate", "measure", "compare", "build", or "prove".
@@ -12,7 +13,8 @@ Write each aim so that a reader can tell when it is finished.
 For an aim that estimates something,
 name the [estimand](@sds:def-estimand), the quantity that you want to know,
 and then give the details in the [analysis plan](writing-to-think.qmd#analysis-plan).
-If the aim is causal, [say so](manuscript-submission.qmd#causal-claims).
+If the aim is causal,
+[say so](manuscript-submission.qmd#causal-claims).
 
 Propose only what the time and the money allow.
 Inexperienced applicants often propose too much,

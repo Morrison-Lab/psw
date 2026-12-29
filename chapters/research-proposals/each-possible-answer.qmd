@@ -12,7 +12,7 @@ the main cases are:
 
 If a difference in either direction would matter,
 write down the cases for each direction.
-The third case teaches little.
+The third case does not settle the question.
 Say which estimates would lead to it.
 A [larger study](#preliminary-data) makes the third case less likely,
 unless the true value is close to the limit between the two decisions.

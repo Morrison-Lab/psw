@@ -3,7 +3,8 @@ and how it will judge the applications.
 Read all of it before you write.
 
 - **Check that your work fits the call.**
-  If it does not, apply to a program that it fits [@bourne2006grants, rule 3].
+  If it does not,
+  apply to a program that it fits [@bourne2006grants, rule 3].
 - **List every requirement:**
   the sections, the page limits, the fonts, and the deadlines,
   including the earlier deadline that your own institution may set [@yuan2016fellowship, rule 1].

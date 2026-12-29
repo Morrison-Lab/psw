@@ -1,8 +1,7 @@
-Preliminary data are the data that you already have
-when you write the proposal.
+Show the reviewer the data that you already have.
 For each piece that you show, say what it implies for an aim [@bourne2006grants, rule 2]. <!-- check-term-links: allow: "implies" in its everyday sense, not logical implication -->
 A graph with no such sentence leaves the reviewer to guess why it is there.
-Preliminary data can show that:
+Your data can show that:
 
 - you can recruit the people, or get the records or the material;
 - your method works when you use it;
@@ -15,10 +14,11 @@ and say why.
 Then compute the study size that would give that interval [@rothman2018planning].
 Give every number that goes into the computation,
 so that a reviewer can repeat it.
-If the call asks for a [power](@sds:def-power) calculation, give that too,
+If the call asks for a [power](@sds:def-power) calculation,
+give that too,
 and say why the difference that you chose to detect would matter.
 
-Do not plan the study as if the preliminary [estimate](@sds:def-estimate) were the truth.
+Do not plan the study as if your earlier [estimate](@sds:def-estimate) were the truth.
 A small study gives a wide interval,
 and the true value may be far from the estimate.
 
@@ -45,8 +45,10 @@ The team from @exm-proposal-opening explains the number of births in its first a
 > The hospital has told us that it will offer extra prenatal visits to patients who smoke
 > if their babies weigh at least 150 g less on average than other babies.
 > The new interval is narrow enough to support either decision.
-> If the new estimate is above 250 g, the whole interval will lie above 150 g.
-> If the new estimate is below 50 g, the whole interval will lie below 150 g.
+> If the new estimate is above 250 g,
+> the whole interval will lie above 150 g.
+> If the new estimate is below 50 g,
+> the whole interval will lie below 150 g.
 > An estimate between 50 g and 250 g would not settle the question.
 
 The [*P* value](@sds:def-p-value) in the ❌ version does not tell the reviewer

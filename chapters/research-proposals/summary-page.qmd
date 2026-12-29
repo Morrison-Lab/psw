@@ -1,6 +1,7 @@
 Many funders ask for a one-page summary of the proposal.
 NIH calls it the Specific Aims page.
-Write it before the rest of the proposal, even when nobody asks for it:
+Write it before the rest of the proposal,
+even when nobody asks for it:
 a colleague can read one page quickly,
 and you find out whether the idea makes sense
 before you spend weeks on the details [@yuan2016fellowship, rule 4].

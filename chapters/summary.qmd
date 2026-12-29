@@ -1129,7 +1129,8 @@ Follow its link for the reasons and the exceptions.
   in a direct sentence that uses the criterion's own words.
   First check that the work fits the call,
   and list every requirement.
-  When no criteria are published, ask for them.
+  When no criteria are published,
+  ask for them.
 - [Write a proposal's one-page summary first](research-proposals.qmd#summary-page):
   the problem, your solution, the aims, and what will change.
   Open with the specific problem.
@@ -1142,10 +1143,11 @@ Follow its link for the reasons and the exceptions.
   Give a dependent aim a second route,
   turn the first aim into a comparison,
   or leave the dependent aim for the next study.
-- [Say what each piece of preliminary data implies for an aim](research-proposals.qmd#preliminary-data).
-  Say how precise the answer will be, and why that is precise enough.
+- [Say what each piece of your earlier data implies for an aim](research-proposals.qmd#preliminary-data).
+  Say how precise the answer will be,
+  and why that is precise enough.
   Give every number that the study size depends on,
-  and do not plan as if the preliminary estimate were the truth.
+  and do not plan as if your earlier estimate were the truth.
 - [Say what you would conclude from each possible answer](research-proposals.qmd#each-possible-answer). <!-- check-title-references: allow: the entry states the rule itself -->
   Choose aims for which every clear answer would teach the reader something.
   If an aim estimates a difference or a percentage,
@@ -1155,7 +1157,8 @@ Follow its link for the reasons and the exceptions.
   and what you would do instead.
 - [Describe the same plan in every document of an application](research-proposals.qmd#same-plan-everywhere):
   the same aims, the same numbers, and a budget that pays for each promise.
-  When you apply again, say at the start what you changed,
+  When you apply again,
+  say at the start what you changed,
   answer each criticism with facts,
   and do not argue that the earlier review was wrong.
 
