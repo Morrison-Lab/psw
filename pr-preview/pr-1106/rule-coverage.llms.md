@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 23:54:00 (PST)
+Last modified: 2026-12-29 00:36:50 (PST)
 
 > **NOTE:**
 >
@@ -25,6 +25,7 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 13 |
@@ -57,7 +58,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **196** | **112** |
+| **All chapters** | **139** | **200** | **116** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -69,6 +70,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 |:---|:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Lay out the response](chapters/answering-reviewers.llms.md#lay-out-the-response) | An answer in the same style as the reviewer’s comment above it |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Open with a summary of the manuscript](chapters/peer-reviews.llms.md#summarize-the-manuscript) | A review whose first paragraph names nothing from the manuscript |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Put the most important comments first](chapters/peer-reviews.llms.md#important-comments-first) | A review with no numbered comments |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Give the authors what they need to answer each comment](chapters/peer-reviews.llms.md#answerable-comments) | A comment that names no page, line, table, or figure |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Comment on the manuscript, not on its authors](chapters/peer-reviews.llms.md#comment-on-the-manuscript) | A sentence with “the authors do not understand” or “you failed to” |
 | [Designing assessments](chapters/assessment.llms.md) | [State each learning objective as a task](chapters/assessment.llms.md#state-each-learning-objective-as-a-task) | An objective that starts with “understand”, “know”, or “learn” |
 | [Designing assessments](chapters/assessment.llms.md) | [Match each question to an objective](chapters/assessment.llms.md#match-each-question-to-an-objective) | A question that names no objective |
 | [Designing assessments](chapters/assessment.llms.md) | [Turn a rubric into a peer-review checklist](chapters/assessment.llms.md#turn-a-rubric-into-a-peer-review-checklist) | Points in a peer-review checklist |
@@ -273,6 +278,10 @@ Only a reader can judge whether a passage follows these rules.
 | Chapter | Rule |
 |:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Decide what to change](chapters/answering-reviewers.llms.md#decide-what-to-change) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Accept only a review that you can do well](chapters/peer-reviews.llms.md#accept-only-if-able) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Read the whole manuscript before you comment](chapters/peer-reviews.llms.md#read-the-whole-manuscript) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Ask only for work that the manuscript’s claims need](chapters/peer-reviews.llms.md#needed-work-only) |
+| [Writing a peer review](chapters/peer-reviews.llms.md) | [Tell the editor the same judgment that you tell the authors](chapters/peer-reviews.llms.md#same-judgment-to-the-editor) |
 | [Designing assessments](chapters/assessment.llms.md) | [Draft the final questions before the lesson](chapters/assessment.llms.md#draft-the-final-questions-before-the-lesson) |
 | [Designing assessments](chapters/assessment.llms.md) | [Work the exam as a student](chapters/assessment.llms.md#work-the-exam-as-a-student) |
 | [Designing assessments](chapters/assessment.llms.md) | [Learn from the wrong answers](chapters/assessment.llms.md#learn-from-the-wrong-answers) |

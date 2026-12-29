@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 23:54:00 (PST)
+Last modified: 2026-12-29 00:36:50 (PST)
 
 > **NOTE:**
 >
@@ -523,7 +523,18 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.5 Response to reviewers
+## 4.5 Peer reviews
+
+- [Accept only a review that you can do well](../chapters/peer-reviews.llms.md#accept-only-if-able): you know enough, can meet the deadline, have no conflict of interest, and can keep the manuscript confidential. Ask the editor before a colleague helps you, and do not upload the manuscript to an AI tool unless you can be sure that the tool keeps it confidential. Follow the journal’s policy on AI tools, or ask for permission if you find none. Check what the tool writes, and tell the journal that you used it.
+- [Read the whole manuscript](../chapters/peer-reviews.llms.md#read-the-whole-manuscript) before you write any comments. Then read it again with a list of questions, and say which parts you could not judge.
+- [Open a review with a summary of the manuscript](../chapters/peer-reviews.llms.md#summarize-the-manuscript) in your own words, then what it does well, then your main concern and whether the authors could fix it.
+- [Separate major comments from minor ones](../chapters/peer-reviews.llms.md#important-comments-first). A major comment is about a problem that could change a main claim, or that keeps a reader from judging one. Put the most serious major comment first, and give the minor ones in page order. Number the comments, and make one request in each. Say how much each major comment matters to your judgment. If the main claim cannot be saved, explain why in full, and leave out the comments on wording. When you review a revision, raise any problem that the revision caused. Raise a problem that you missed the first time only if it is a major one, and say that you missed it.
+- [In each major comment, give the place, the problem, the reason, and a remedy](../chapters/peer-reviews.llms.md#answerable-comments). If the reason is your own opinion or preference, say that it is. A minor comment needs the place and the problem, and the reason and a remedy only when they are not obvious. Cite the earlier work when you say that a finding is already known or that the authors missed earlier work.
+- [Ask only for work that a claim in the manuscript needs](../chapters/peer-reviews.llms.md#needed-work-only), and say whether a weaker claim would do instead. Call any other work optional, or leave it out. Suggest your own papers only for a scientific reason that you give.
+- [Make the manuscript, not its authors, the subject of each criticism](../chapters/peer-reviews.llms.md#comment-on-the-manuscript). Say what you did not understand, do not guess at who the authors are or at their motives, experience, or first language, and do not hide a serious problem in a mild phrase. Reread the review as if you were the author. If the journal hides reviewers’ names, check that the review does not reveal yours.
+- [Give the editor the same judgment as the authors](../chapters/peer-reviews.llms.md#same-judgment-to-the-editor). Put every reason for your recommendation in the report to the authors, except a suspicion of misconduct. Tell only the editor about that suspicion, do not accuse the authors in the report, and do not investigate it yourself unless the journal asks you to. If the journal asks for a recommendation, give a clear one, and leave the decision to the editor. Tell the editor also about your own conflicts of interest or bias, and about anyone who helped you.
+
+## 4.6 Response to reviewers
 
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
@@ -531,7 +542,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
 
-## 4.6 Talks and posters
+## 4.7 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.

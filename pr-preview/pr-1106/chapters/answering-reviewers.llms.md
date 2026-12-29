@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-28 23:54:00 (PST)
+Last modified: 2026-12-29 00:36:50 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-When a journal asks for a revision, you return the revised manuscript with a response to the reviewers. The editor and the reviewers use the response to check whether the revision answers the reviews. So write a response that they can check without searching the manuscript. The rules in this chapter come from William Noble’s “Ten simple rules for writing a response to reviewers” ([Noble 2017](#ref-noble2017ten)), and the example is ours.
+When a journal asks for a revision, you return the revised manuscript with a response to the reviewers. The editor and the reviewers use the response to check whether the revision answers the reviews. So write a response that they can check without searching the manuscript. The rules in this chapter come from William Noble’s “Ten simple rules for writing a response to reviewers” ([Noble 2017](#ref-noble2017ten)), and the example is ours. The [Writing a peer review](../chapters/peer-reviews.llms.md) chapter covers the reviewer’s side.
 
 # 1 Lay out the response
 

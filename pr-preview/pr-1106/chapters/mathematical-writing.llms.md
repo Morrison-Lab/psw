@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-28 23:54:00 (PST)
+Last modified: 2026-12-29 00:36:50 (PST)
 
 > **NOTE:**
 >
 > This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
-A mathematical paper is made of sentences, and the formulas are part of the sentences. This chapter collects rules for fitting formulas into prose. It draws on the lecture notes of a Stanford course on mathematical writing ([Knuth et al. 1987](#ref-knuth1987mathematical)). This chapter selects the rules that bear most on formulas. Several of the course’s other rules appear in other chapters, and [Table 1](#tbl-knuth-elsewhere) points to them. The notes also cover spelling, punctuation and refereeing, which this book does not. The [Writing theorems and proofs](../chapters/theorems.llms.md) chapter gives the rules for stating and proving a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+A mathematical paper is made of sentences, and the formulas are part of the sentences. This chapter collects rules for fitting formulas into prose. It draws on the lecture notes of a Stanford course on mathematical writing ([Knuth et al. 1987](#ref-knuth1987mathematical)). This chapter selects the rules that bear most on formulas. Several of the course’s other rules appear in other chapters, and [Table 1](#tbl-knuth-elsewhere) points to them. The notes also cover refereeing, which the [Writing a peer review](../chapters/peer-reviews.llms.md) chapter covers. They cover spelling and punctuation too, which this book does not. The [Writing theorems and proofs](../chapters/theorems.llms.md) chapter gives the rules for stating and proving a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 
 # 1 Keep formulas inside sentences
 
