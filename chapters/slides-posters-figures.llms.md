@@ -4,7 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
 Talks and posters carry the same research as a paper, but the audience has less time for them than a reader has for a paper. This chapter gives practical rules for each. The [Figures and tables](../chapters/figures-and-tables.llms.md) chapter gives the rules for the figures in them.
 

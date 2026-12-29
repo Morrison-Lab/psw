@@ -4,7 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
 Software projects depend on short documents:
 

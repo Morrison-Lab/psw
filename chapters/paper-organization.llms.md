@@ -4,7 +4,17 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Two AI tools drafted this chapter. GitHub Copilot drafted these parts:
+>
+> - the first paragraph of the introduction
+> - the “Put the sections in the usual order” section
+> - most of “Organizing the Results section”
+>
+> Claude, an AI model made by Anthropic, drafted the rest. It also revised some of the text by Copilot. The author reviews each change to the chapter before it is published.
 
 Effective organization helps readers navigate your scientific paper and understand your findings. The structure of your paper should guide readers logically from your research question through your methods to your results and conclusions.
 

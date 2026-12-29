@@ -4,7 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
 Writing helps you find out what you think, as well as report what you already know. For further reading, see the section [Writing to clarify your thinking](https://ucd-serg.github.io/lab-manual/writing.html#writing-to-clarify-your-thinking) in the UCD-SERG lab manual.
 

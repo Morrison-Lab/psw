@@ -4,7 +4,20 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Two AI tools drafted this chapter. GitHub Copilot drafted the first version. The text that remains from it is in these sections:
+>
+> - “What makes a citation relevant”
+> - “What makes a source trustworthy”
+> - “Best practices”
+> - “Common citation errors to avoid”
+> - “Examples”
+> - “Conclusion”
+>
+> Claude, an AI model made by Anthropic, drafted the rest. It also revised some of the text by Copilot. The author reviews each change to the chapter before it is published.
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 

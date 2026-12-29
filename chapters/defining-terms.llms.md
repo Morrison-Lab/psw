@@ -4,7 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-29 04:54:11 (PST)
+Last modified: 2026-12-29 05:24:38 (PST)
+
+> **NOTE:**
+>
+> Three AI tools drafted this chapter. GitHub Copilot drafted the first version. Most of “Why examples matter” and “Mathematical statements require examples” remains from it, as do shorter passages in other sections. Antigravity, a coding tool made by Google, drafted some of the advice on the order of definitions in the introduction, “Guidelines for defining terms”, and “Order: general definition, then examples”. Claude, an AI model made by Anthropic, drafted the rest. It also revised some of the text by the other two tools. The author reviews each change to the chapter before it is published.
 
 Clear definitions are essential to effective scientific writing. Every specialized [term](#def-term) should have an explicit, concise definition before its first use. Readers should not need to search for the meaning of a term or infer it from context alone. For example:
 
