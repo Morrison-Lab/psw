@@ -69,8 +69,7 @@ you can write that word once.
 Keep the hyphen on the first modifier:
 "first- and second-order [derivatives](@mds:def-derivative)".
 
-Usage leaves the hyphen out in some common cases.
-Follow it there,
+Leave the hyphen out in these common cases,
 unless the reader could misread the phrase without the hyphen:
 
 - **The modifier comes after its noun:**
@@ -112,4 +111,4 @@ as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-nou
 
 Keep an established name of more than two words before its noun,
 and spell the name as your field does:
-"an intention-to-treat analysis", "a Markov chain Monte Carlo sampler".
+"an intention-to-treat analysis", "a [Markov chain Monte Carlo](@sds:def-mcmc) sampler".
