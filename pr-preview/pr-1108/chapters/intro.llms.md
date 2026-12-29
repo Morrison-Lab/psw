@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 03:16:45 (PST)
+Last modified: 2026-12-29 03:54:27 (PST)
 
 > **NOTE:**
 >
@@ -14,10 +14,12 @@ This book is a style guide for writing in science, technology, engineering, and 
 
 # 1 What the book covers
 
-Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Twelve chapters cover one kind of document:
+Most chapters give rules for every kind of technical writing, such as a paper or a set of lecture notes. Thirteen chapters cover one kind of document:
 
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
+- [Writing a peer review](../chapters/peer-reviews.llms.md) covers the report that a reviewer writes about someone else’s manuscript.
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
+- [Writing a research proposal](../chapters/research-proposals.llms.md) covers proposals to a funder, a fellowship committee, or a thesis committee.
 - [Slides and posters](../chapters/slides-posters-figures.llms.md) covers research talks and posters.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
@@ -90,7 +92,9 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Figures and tables](../chapters/figures-and-tables.llms.md)
   - [Reporting statistics](../chapters/reporting-statistics.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
+  - [Writing a peer review](../chapters/peer-reviews.llms.md)
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)
+  - [Writing a research proposal](../chapters/research-proposals.llms.md)
   - [Slides and posters](../chapters/slides-posters-figures.llms.md)
 - The writing process:
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 03:16:45 (PST)
+Last modified: 2026-12-29 03:54:27 (PST)
 
 > **NOTE:**
 >
@@ -184,11 +184,46 @@ Some text beside the main statement is part of the item, so it stays:
 
 The `check-def-commentary` check fails a pull request that nests a new note, warning, caution, or important callout in one of these divs, other than the “Source” callout. It also flags some sentences in a definition that open like a comment, such as “Note that”. Apart from a few stock phrases, such as “moreover”, no check can tell that a plain sentence in a theorem is a comment, so the writer and the reviewer make that call.
 
-# 2 Writing each unit
+## 1.4 Introduce each term in a definition and each rule in a result
+
+A definition introduces a [term](../chapters/defining-terms.llms.md#def-term), and a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) states a general rule. Other pages link to the term or the rule through that block. A term or a rule that first appears in another block has no block of its own, so no page can link to it, and a reader who looks for the definition does not find one.
+
+[Table 1](#tbl-terms-and-rules) says what each type of block may introduce (Ezra, 2026-12-28).
+
+| Block | New [term](../chapters/defining-terms.llms.md#def-term) | New general rule |
+|----|----|----|
+| Definition | Yes | Only the condition that defines the term |
+| [Result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) | No, except its own name, such as “the product rule” | Yes |
+| Example or remark | No | No |
+| Exercise or solution | No | Only the rule that the next definition or result states |
+
+Table 1: What each type of block may introduce
+
+An exercise can ask for a rule that the page has not stated yet, and its solution can work that rule out. A definition or result right after the solution then states the rule.
+
+A result can also set up its symbols, as in “let a number be even”. A symbol that holds only inside one block is not a new term.
+
+When a block other than a definition needs a term that has no definition, write the definition first, and link to it from the block. When an example or a remark needs a rule that no result states, write the result with its proof, and link to it in the same way.
+
+> **NOTE:**
+>
+> **Example 6**  
+>
+> # 2 Moving a term out of a remark
+>
+> > ❌ A remark on reading [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication)s says: “An implication with a false [premise](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication-premise) is sometimes called *vacuously true*.”
+> >
+> > ✅ A definition titled “Vacuously true implication” says: “An implication is **vacuously true** when its premise is false.” The remark links to that definition.
+>
+> The ❌ remark gives the only meaning of “vacuously true” on the page, so an exercise that uses the [term](../chapters/defining-terms.llms.md#def-term) has nothing to link to.
+
+The `check-informal-definitions` check flags common wordings, such as “is called” before a term in italics. It cannot recognize every way to introduce a term or a rule, so the writer and the reviewer read each example, exercise, solution, and remark for one.
+
+# 3 Writing each unit
 
 These rules cover how much one unit holds, how the notes state their notation and its alternatives, which form of a definition comes first, when to reuse a written definition, theorem, or exercise, what makes a unit complete, and how to judge whether a block does its job.
 
-## 2.1 Build every unit from smaller atomic units
+## 3.1 Build every unit from smaller atomic units
 
 Make every unit of analysis as concise and minimal as possible. The units are mathematical expressions and divs of every kind: definitions, theorems, lemmas, corollaries, examples, remarks and proofs. When a unit grows complicated, do not write the complexity into it. Abstract the complexity out into smaller, atomic definitions, results and expressions, each with its own name and identifier, and glue the pieces together with hyperlinks.
 
@@ -202,11 +237,11 @@ This is the compositional approach of [modular programming](https://en.wikipedia
 
 - Never put a result in a `#rem-` div. A remark holds commentary: motivation, history, a limit on the scope of a statement, how to read a result. When a remark states something that is true, such as an equation with its conditions, move the statement into a `#thm-`, `#lem-`, `#cor-`, or `#prp-` div with its proof, and leave the commentary in the remark, which links to the result (Ezra, 2026-11-07). An example pointer or a worked number is not a result: put it in an `#exm-` div.
 
-- Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 9](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
+- Look for a claim that a remark argues in words, with no equation. When a remark gives reasons for a claim (“because”, “so”, “it follows that”), the claim is a result and the reasons are its proof, so move them to a result div and a proof div (see [Example 10](#exm-argued-remark)). The check `check-results-in-remarks` looks for a displayed equation, or for a sentence that starts with “Let” and a later one that starts with “Then”, so it misses most claims of this kind, and the writer and the reviewer have to look for them.
 
 - A remark makes one point. When a remark makes two points that a reader could need separately, split it into two remarks, each titled by its own idea, and link from one to the other when one builds on the other (Ezra, 2026-11-12).
 
-- So does every other titled div. A title that joins two topics with a comma and “and” is the sign of two points, so give each point its own div, title, and identifier (see [Example 8](#exm-two-topic-title)). Keep one div in three cases:
+- So does every other titled div. A title that joins two topics with a comma and “and” is the sign of two points, so give each point its own div, title, and identifier (see [Example 9](#exm-two-topic-title)). Keep one div in three cases:
 
   - The pair is the point, as in a contrast (“Even and odd integers”).
   - The “and” is part of a term (“If and only if”).
@@ -224,7 +259,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 6 (Splitting one long definition)**  
+> **Example 7 (Splitting one long definition)**  
 >
 > > ❌ One div defines the ridge estimator, defines its penalty function, and proves that it shrinks the coefficients.
 > >
@@ -234,7 +269,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 7 (Splitting a remark that makes two points)**  
+> **Example 8 (Splitting a remark that makes two points)**  
 >
 > > ❌ One remark says that the prediction error of a [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) is the negative of its residual, and that the expected value of the squared prediction error for a new observation is the expected squared prediction error.
 > >
@@ -244,7 +279,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 8 (Splitting a remark whose title joins two topics)**  
+> **Example 9 (Splitting a remark whose title joins two topics)**  
 >
 > [The notes on math for computer science](https://morrison-lab.github.io/mcs/) had two topics in one remark about the symbol $\equiv$.
 >
@@ -256,7 +291,7 @@ When a unit still looks long, ask what could be named and moved out.
 
 > **NOTE:**
 >
-> **Example 9 (Moving an argued claim out of a remark)**  
+> **Example 10 (Moving an argued claim out of a remark)**  
 >
 > [The probability notes](https://morrison-lab.github.io/pds/) had a remark titled “Mean zero holds by definition”. It claimed that requiring the noise to have mean zero does not change which distributions the data can have, and argued for the claim in several sentences. It displayed no equation, so the check said nothing, and four rounds of review passed it too.
 >
@@ -266,7 +301,7 @@ When a unit still looks long, ask what could be named and moved out.
 >
 > A reader can check the ✅ version, and another page can cite it. A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) also has to state its conditions: the review of the new proposition found that “mean zero” had to say “given every value of the input”. The probability notes now hold [that proposition](https://morrison-lab.github.io/pds/noise-models.html#prp-prediction-error-gap).
 
-## 2.2 Give each defined term its own div
+## 3.2 Give each defined term its own div
 
 [Defining terms clearly](../chapters/defining-terms.llms.md#guidelines-for-defining-terms) covers what a good definition contains. For teaching materials, four further rules keep definitions findable.
 
@@ -279,21 +314,21 @@ Every `#thm-`, `#lem-`, `#cor-`, and `#prp-` div links each defined [term](../ch
 
 Every alternative name for the same concept stays in the div of the term it names and is treated like the primary name: it appears in the div title and is bold where it first appears in the definition. Name synonyms and near-synonyms where the term is defined, and say which one the notes use. A student who encounters one name here and another in a textbook cannot tell whether the difference matters. For a near-synonym, name the seam: critical points include the stationary points and also the points where the derivative does not exist.
 
-## 2.3 State the notation and its alternatives
+## 3.3 State the notation and its alternatives
 
 When a symbol or convention has more than one common form, state the one the notes use and name the others a reader will encounter elsewhere. Put the alternatives in the definition div rather than in a separate remark or callout, so a reader who looks up either symbol finds both in one place. For example, some sources include 0 in the natural numbers and others exclude it, so denote the set as $\nonnegints$ or $\posints$ to make the choice explicit. When a convention has no definition div, name its alternatives where the notes first state it.
 
-## 2.4 Lead with the simplest correct form of a definition
+## 3.4 Lead with the simplest correct form of a definition
 
 Define a quantity in the form that needs the fewest symbols, and state the textbook form as a theorem that follows. For example, define [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) as the mean squared deviation $\operatorname{E}\left[\operatorname{devn}(X)^2\right]$, where $\operatorname{devn}(X) = X - \operatorname{E}[X]$, and then prove that it equals $\operatorname{E}[X^2] - (\operatorname{E}[X])^2$.
 
 Parsimony outranks convention when choosing a primary definition. The conventional form still appears in the notes, as a named result.
 
-## 2.5 Reuse one written version of each result
+## 3.5 Reuse one written version of each result
 
 When several courses or repositories have already written the same definition, theorem, or exercise, compare the versions on notation, decomposition, parsimony, and clarity. Use the best one, or merge them, and make it the single copy. Other places include or link to that copy instead of keeping a second wording that can drift.
 
-## 2.6 Finish each unit completely
+## 3.6 Finish each unit completely
 
 Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term), result and exercise, and do not leave part of it implied, merged into a neighbor, or half done. A reader should never have to finish a unit for you. Several rules in this guide are cases of this one:
 
@@ -305,7 +340,7 @@ Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term
 
 When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
 
-## 2.7 Judge whether each block does its job
+## 3.7 Judge whether each block does its job
 
 A block can be correct and still teach nothing. Ask two questions of each block that you write or review:
 
@@ -324,7 +359,7 @@ When a block does not fit, find out why, because the reason decides the fix:
 
 Joining text cannot repair a block that is in the wrong place, so rule out the other reasons before you add it.
 
-[Table 1](#tbl-block-tests) gives one more test for each type of block.
+[Table 2](#tbl-block-tests) gives one more test for each type of block.
 
 | Block | Test |
 |----|----|
@@ -338,11 +373,11 @@ Joining text cannot repair a block that is in the wrong place, so rule out the o
 | Figure or table | A reader can see the stated point in it, and its caption makes sense alone. |
 | Read or Watch callout | It says what the reader will learn from the source. |
 
-Table 1: One test for each type of block
+Table 2: One test for each type of block
 
 > **NOTE:**
 >
-> **Example 10 (Changing one case so that a misreading fails)**  
+> **Example 11 (Changing one case so that a misreading fails)**  
 >
 > Some students think that an [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication) is false whenever its [premise](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication-premise) is false. An example of the definition of [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) tests three implications.
 >

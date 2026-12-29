@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 03:16:45 (PST)
+Last modified: 2026-12-29 03:54:27 (PST)
 
 > **NOTE:**
 >
@@ -571,7 +571,18 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.5 Response to reviewers
+## 4.5 Peer reviews
+
+- [Accept only a review that you can do well](../chapters/peer-reviews.llms.md#accept-only-if-able): you know enough, can meet the deadline, have no conflict of interest, and can keep the manuscript confidential. Ask the editor before a colleague helps you, and do not upload the manuscript to an AI tool unless you can be sure that the tool keeps it confidential. Follow the journal’s policy on AI tools, or ask for permission if you find none. Check what the tool writes, and tell the journal that you used it.
+- [Read the whole manuscript](../chapters/peer-reviews.llms.md#read-the-whole-manuscript) before you write any comments. Then read it again with a list of questions, and say which parts you could not judge.
+- [Open a review with a summary of the manuscript](../chapters/peer-reviews.llms.md#summarize-the-manuscript) in your own words, then what it does well, then your main concern and whether the authors could fix it.
+- [Separate major comments from minor ones](../chapters/peer-reviews.llms.md#important-comments-first). A major comment is about a problem that could change a main claim, or that keeps a reader from judging one. Put the most serious major comment first, and give the minor ones in page order. Number the comments, and make one request in each. Say how much each major comment matters to your judgment. If the main claim cannot be saved, explain why in full, and leave out the comments on wording. When you review a revision, raise any problem that the revision caused. Raise a problem that you missed the first time only if it is a major one, and say that you missed it.
+- [In each major comment, give the place, the problem, the reason, and a remedy](../chapters/peer-reviews.llms.md#answerable-comments). If the reason is your own opinion or preference, say that it is. A minor comment needs the place and the problem, and the reason and a remedy only when they are not obvious. Cite the earlier work when you say that a finding is already known or that the authors missed earlier work.
+- [Ask only for work that a claim in the manuscript needs](../chapters/peer-reviews.llms.md#needed-work-only), and say whether a weaker claim would do instead. Call any other work optional, or leave it out. Suggest your own papers only for a scientific reason that you give.
+- [Make the manuscript, not its authors, the subject of each criticism](../chapters/peer-reviews.llms.md#comment-on-the-manuscript). Say what you did not understand, do not guess at who the authors are or at their motives, experience, or first language, and do not hide a serious problem in a mild phrase. Reread the review as if you were the author. If the journal hides reviewers’ names, check that the review does not reveal yours.
+- [Give the editor the same judgment as the authors](../chapters/peer-reviews.llms.md#same-judgment-to-the-editor). Put every reason for your recommendation in the report to the authors, except a suspicion of misconduct. Tell only the editor about that suspicion, do not accuse the authors in the report, and do not investigate it yourself unless the journal asks you to. If the journal asks for a recommendation, give a clear one, and leave the decision to the editor. Tell the editor also about your own conflicts of interest or bias, and about anyone who helped you.
+
+## 4.6 Response to reviewers
 
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
@@ -579,7 +590,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
 
-## 4.6 Talks and posters
+## 4.7 Research proposals
+
+- [Answer each review criterion of a funder’s call](../chapters/research-proposals.llms.md#answer-the-call) in a direct sentence that uses the criterion’s own words. First check that the work fits the call, and list every requirement. Ask for any criteria that are not published.
+- [Write a proposal’s one-page summary first](../chapters/research-proposals.llms.md#summary-page): the problem, your solution, the aims, and what will change. Open with the specific problem. Then ask a scientist who does not know the topic to tell you what the page says.
+- [Name what each aim of a proposal will produce](../chapters/research-proposals.llms.md#aim-products) and what you will work with. Start the aim with a verb that has an end point, such as “estimate” or “build”. Propose only what the time and the money allow.
+- [Let each aim succeed without the others](../chapters/research-proposals.llms.md#independent-aims). Give a dependent aim a second route, turn the first aim into a comparison, or leave the dependent aim for the next study.
+- [Say what each piece of your earlier data implies for an aim](../chapters/research-proposals.llms.md#preliminary-data), and include data that count against the plan. Say how precise the answer will be, and why that is precise enough. Give every number that the study size depends on, and do not plan as if your earlier estimate were the truth.
+- [Say what you would conclude from each possible answer](../chapters/research-proposals.llms.md#each-possible-answer). Choose aims for which every clear answer would teach the reader something. If an aim estimates a difference or a percentage, say which estimates would not settle the question. Name the problem most likely to stop each aim, how you would notice it, and what you would do instead.
+- [Describe the same plan in every document of an application](../chapters/research-proposals.llms.md#same-plan-everywhere): the same aims, the same numbers, and a budget that pays for each promise. When you apply again, say at the start what you changed, answer each criticism with facts, and do not argue that the earlier review was wrong.
+
+## 4.8 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
@@ -617,6 +638,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, motivates a whole topic, or places it in the course. Put text that joins blocks in a `::: notes` div, which has no frame on the page and is speaker notes on slides.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
 - [Give a comment a block of its own](../chapters/note-units.llms.md#move-comments-out-of-results), outside the definition, result, or example that it comments on. Choose its new block from what it says: a result with a proof for a new claim, a definition for the meaning of another term, an example for one concrete case, a callout for a common mistake or software advice, and a remark for a comment that adds no claim. A restatement in words or symbols, a synonym, the credit for the source, and the working of an example stay in the div.
+- [Introduce each term in a definition and each general rule in a result](../chapters/note-units.llms.md#introduce-each-term-in-a-definition-and-each-rule-in-a-result). An example, exercise, solution, or remark introduces neither, and a result introduces no term except its own name. An exercise and its solution can lead up to a rule when the next block states it.
 - [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark or other titled div. Split a div whose title joins two topics with a comma and “and”.
 - [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark, including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.
