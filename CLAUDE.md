@@ -27,6 +27,9 @@ output, CI workflows).
 - `docx-panel-widths.lua`: shrinks side-by-side panels in Word output,
   where the cell margins would cut off their right edge
 - `pdf-code-breaks.lua` — lets long inline code break across lines in the PDF handouts
+- `_extensions/Morrison-Lab/qwx/handout-numbers.lua`: filter from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx)
+  that numbers examples, definitions, and the like through a whole PDF handout, as the web page does.
+  Do not edit it here: the weekly site-scaffolding sync copies it
 - `references.bib` — BibTeX bibliography
 - `data/rules.csv`: the rule registry, one row per writing rule, with the checks that enforce it
 - `offwhite.scss` and `theme-picker.html` — the website's theme dropdown (Light, Off-white, Parchment, and Dark), saved under `lds-theme` with `mln-theme` read as a legacy fallback;
