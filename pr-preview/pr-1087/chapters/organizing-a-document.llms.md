@@ -4,17 +4,18 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:27:27 (PST)
+Last modified: 2026-12-28 16:19:53 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-This chapter gives the rules for organizing any document, such as a paper, a report, a set of lecture notes, or a website. They cover four subjects:
+This chapter gives the rules for organizing any document, such as a paper, a report, a set of lecture notes, or a website. They cover five subjects:
 
-- what a heading or a div’s title says, and how many topics one section or one page holds;
+- what a heading or a div’s title says, and how many topics one section holds;
+- how to help a reader find a page: how to divide content among pages and group them, how to name the button that opens the list of pages, and what a site’s search covers;
 - how the levels of headings fit together;
-- how to group and order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;
+- how to order the pages in a website’s menu, and how to keep the paragraph that lists a document’s sections up to date;
 - how to order the text so that each part follows from what comes before it, how to check that it does not contradict itself, and where to put links to videos and other media.
 
 The [Paper organization](../chapters/paper-organization.llms.md) chapter gives the rules for the sections of a paper.
@@ -84,7 +85,11 @@ How the “and” joins its parts says how likely the pair is one unit.
 
 A pull request can add headings and div titles with an “and” in them to a Quarto file. The check [`check-heading-titles`](https://morrison-lab.github.io/gha/reference/check-heading-titles.html#review-list-of-titles-with-a-conjunction) lists these titles, strong cases first. The list is on the summary page of the pull request’s “Content checks” run. An “and” in a title never fails the pull request, because only you can tell whether a pair is one unit. Put `<!-- check-and-in-titles: allow: <reason> -->` on the heading’s line to leave it out of the list.
 
-## 1.3 Give each page one topic
+# 2 Helping readers find a page
+
+A reader looks for a topic by its page’s title, by the page’s place in a menu, or through the site’s search.
+
+## 2.1 Give each page one topic
 
 A page covers one topic, so a reader who wants that topic knows which page to open. Three signs show that a page holds two:
 
@@ -110,7 +115,112 @@ Keep a page whose title joins two nouns when one is a special case of the other.
 
 When you split a page, keep each moved section’s `{#sec-...}` id, and check that no link or cross-reference still points at the old page.
 
-# 2 Heading levels
+## 2.2 Put each topic where a reader looks for it
+
+Put each topic on the page where a reader who needs it would look first. A reader who wants to know how to label an axis opens the page on figures. That reader would not open a page on slides, although many slides hold a figure. This rule is about how to group content, and the [rule on the order of a website’s menu](#menu-order), later in this chapter, is about how to order it.
+
+Three signs show that content is on the wrong page:
+
+- **The content applies to more documents, methods, or readers than the page’s title names.** A rule for any document does not belong on a page about papers, because a reader who is writing lecture notes has no reason to open that page. Move the rule to a page whose title names its full scope.
+- **Two pages whose titles name different topics each hold a part of one topic.** A reader who finds one part cannot tell that the other part exists. Put both parts on the page whose title names the topic, or on a new page when neither title names it, and link to that page from each page that lost a part. Pages that come from [splitting a long page](../chapters/teaching-layout.llms.md#split-a-page-before-it-grows-too-long), a rule in a later chapter, are not a case of this sign, as long as each one has a topic of its own.
+- **The section’s topic is outside the subject that the page’s title names.** Advice on choosing writing software in a chapter titled “Grammar” is an example. Move the section to the page on its topic. When no page has that topic, [give it a page of its own](#one-topic-per-page).
+
+To find these signs, write an outline of the whole document or site, with each section listed under its page. For each section, name the page where a reader would look for it, and compare that page with the one that holds the section. Reading one page at a time does not show that another page holds a part of the same topic.
+
+Reading order comes first when it conflicts with grouping. Content that several pages use stays on the earliest page that needs it, even when a later page fits its topic better, as the [rule on the flow of a text](#make-each-paragraph-follow-from-the-one-before), later in this chapter, says. Group the content by topic wherever the reading order leaves you a choice. For course notes that build on each other, the [rule on where readers first need a topic](../chapters/teaching.llms.md#put-each-topic-where-its-readers-first-need-it) in a later chapter says how to choose the page or the site.
+
+After a move, make two checks:
+
+- **Every old link still leads to the content.** Keep each moved section’s id, and update the links in your own pages. Links from other sites still name the old page, so redirect each moved id to its new page. A redirect of the whole old page does not do this when that page still exists. This site uses a [script](https://github.com/Morrison-Lab/psw/blob/main/anchor-landing.html) that looks up an id missing from a page and opens the page that now holds it.
+- **The move added no [forward reference](#avoid-forward-references).** The [rule on the flow of a text](#make-each-paragraph-follow-from-the-one-before) says what to count before a move. Both rules are later in this chapter.
+
+> **NOTE:**
+>
+> **Example 2 (Moving the rules for any document out of the chapter on papers)**  
+>
+> The [Paper organization](../chapters/paper-organization.llms.md) chapter once had three sections that apply to lecture notes, reports, and websites too. They were about 8,200 of its 11,700 words.
+>
+> > ❌ One chapter, “Paper organization”, with the sections of a paper, then “Subsection headings”, “Heading levels”, and “Keep the text in reading order”.
+> >
+> > ✅ Two chapters: “Paper organization”, with the sections of a paper, and “Organizing a document”, with the three sections that apply to any document.
+>
+> In the ❌ outline, a reader who is writing lecture notes sees only a chapter about papers, and has no reason to look inside it for rules on headings. In the ✅ outline, which [psw#1075](https://github.com/Morrison-Lab/psw/pull/1075) introduced, the second chapter’s title names every kind of document that those rules cover.
+
+## 2.3 Name each menu group for the topic its pages share
+
+A menu’s groups help a reader only when the name of each group tells the reader which pages are in it. Make three checks on each group:
+
+- **The name covers every page in the group.** Move a page that the name does not cover to the group that does cover it. When no group covers it, make a new group for it and the other pages on its topic. When it is the only page on its topic, link it directly in the menu.
+- **The group holds one topic.** Split a group whose name joins topics that belong to different subjects. Keep a name whose nouns name parts of one subject. “Claims and evidence” names two parts of one argument, and “Papers and presentations” names two ways to report one study.
+- **The name says what the pages are about.** A name such as “Other” says only that the pages are not in another group.
+
+The [rule on one-page modules](#navigation-groups), later in this chapter, gives the reason for the direct link.
+
+> **NOTE:**
+>
+> **Example 3 (Naming menu groups for their topics)**  
+>
+> The [groups in this guide’s menu](../chapters/intro.llms.md#how-the-book-is-organized) once included one with 11 chapters on three topics, and one whose name began with “Other”. The example leaves out the groups whose chapters stayed the same.
+>
+> > ❌ “Terms, notation, and evidence”, with 11 chapters; “Papers and presentations”, with four chapters about papers and talks, and one about choosing writing tools; “Other kinds of writing”, with seven chapters about teaching, one about software, and one about writing to clarify your thinking.
+> >
+> > ✅ “Terms”, “Mathematics”, “Claims and evidence”, “Papers and presentations”, “The writing process”, and “Teaching materials”, with a direct link to the chapter about software.
+>
+> In the ❌ menu, a reader who wants the chapters on teaching finds no name that mentions teaching. In the ✅ menu, which [psw#1071](https://github.com/Morrison-Lab/psw/pull/1071) introduced, the chapters on teaching have a group of their own, and “The writing process” holds the chapter on tools and the one on writing to clarify your thinking.
+
+## 2.4 Name the button that opens the list of pages
+
+On a phone or in a narrow window, many websites hide the list of pages behind a button. Put a word on that button that names what it opens, such as “Chapters”. An icon alone, such as three stacked lines, does not say which list it opens, so a reader who does not try it may conclude that the site has no list.
+
+When the page has a second button, such as one for a short menu at the top, the word also tells the reader which of the two opens the list of pages. The second button can keep its icon.
+
+To check, open the site on a phone, or make the browser window narrow. If a button now hides the list of pages, the button must show a word that names the list.
+
+In a Quarto website whose sidebar holds the list of pages, set the option `toggle-sidebar`, under `language` in `_quarto.yml`, to the word that you chose. Screen readers then read that word aloud, but the page does not show it. To show it on the button, add these rules to the site’s style sheet:
+
+``` css
+.quarto-secondary-nav .quarto-btn-toggle {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.quarto-secondary-nav .quarto-btn-toggle::after {
+  content: attr(aria-label);
+  margin-left: 0.4em;
+}
+```
+
+> **NOTE:**
+>
+> **Example 4 (Naming the button that opens this guide’s chapter list)**  
+>
+> On a phone, this guide once hid its chapter list behind a small icon. A second icon, in the menu bar at the top, opened a list of only three pages.
+>
+> > ❌ An icon with no words
+> >
+> > ✅ The icon, and “Chapters” beside it
+>
+> A reader who saw the ❌ version reported that the menu and the sidebar were missing ([psw#1008](https://github.com/Morrison-Lab/psw/issues/1008)). The chapter list was there, behind an icon that did not say what it opened. [psw#1009](https://github.com/Morrison-Lab/psw/pull/1009) introduced the ✅ version.
+
+## 2.5 Keep only the web page in a site’s search
+
+A website can publish one page in several formats: a web page, a slide deck, and a PDF handout. Leave the other formats out of the site’s own search, so that each result of that search opens the web page. Otherwise a search for one topic lists the same section once for each format, and a reader who picks the slide deck lands where the site’s menu and its list of pages are missing. Link the other formats from the web page instead, so that a reader who wants one can still find it. A slide deck that has no web page stays in the search.
+
+To check, search the site for the exact title of a section that also appears in another format. The search must list the section once, with a link to the web page.
+
+In a Quarto website, slide decks made with the `revealjs` format are in the search unless you leave them out. In the front matter of each page that also makes slides, add the setting to the slides’ format:
+
+``` yaml
+format:
+  html: default
+  revealjs:
+    output-file: my-page-slides.html
+    search: false
+```
+
+Quarto 1.11 adds only HTML output to the search, so PDF and Word files need no setting.
+
+# 3 Heading levels
 
 A page’s title is not a numbered level, so the sections of the page start at level 1. A page whose sections start at level 2 numbers them 0.1, 0.2 and so on under `number-sections: true`. Each heading is at most one level deeper than the heading before it. Four mistakes break this outline:
 
@@ -123,7 +233,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 2 (Dropping a heading that wraps the whole page)**  
+> **Example 5 (Dropping a heading that wraps the whole page)**  
 >
 > The [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once had a page titled “Algebra” whose whole body sat under one heading, “Elementary Algebra,” until [mds#11](https://github.com/Morrison-Lab/mds/pull/11) removed that heading.
 >
@@ -135,7 +245,7 @@ The `####` title of a definition, example or exercise div is not a heading in th
 
 > **NOTE:**
 >
-> **Example 3 (Adding siblings beside a lone subsection)**  
+> **Example 6 (Adding siblings beside a lone subsection)**  
 >
 > The [bias-variance page](https://morrison-lab.github.io/lds/chapters/bias-variance.html) of the machine learning notes had one subsection, 1.1 “Reading the decomposition”, under its section 1, until the fix shown in the ✅ outline. The noise model, the definitions of the [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) and [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance) of a prediction, and the decomposition itself sat untitled above it.
 >
@@ -178,7 +288,7 @@ In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha
 
 > **NOTE:**
 >
-> **Example 4 (Moving a page after the pages that it uses)**  
+> **Example 7 (Moving a page after the pages that it uses)**  
 >
 > The navbar of the [mathematics prerequisites site](https://morrison-lab.github.io/mds/) once listed the page “Proof Writing” second. The worked example on that page was a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) about a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix), and the proof used a definition and [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) from the page “Linear Algebra”.
 >
@@ -190,11 +300,11 @@ In gha, the [`check-forward-crossrefs` check](https://morrison-lab.github.io/gha
 >
 > The new order did not remove every use of later content. For instance, an example on the page “Notation” used the [identity matrix](https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-identity-matrix), which the page “Linear Algebra” defined. A later pull request, [mds#56](https://github.com/Morrison-Lab/mds/pull/56), moved the sentence about the identity matrix from “Notation” to “Linear Algebra”.
 
-# 3 Keep the text in reading order
+# 4 Keep the text in reading order
 
 A reader takes the text in the order it is written. The rules in this section keep each sentence, paragraph, and page readable from what comes before it.
 
-## 3.1 Avoid forward references
+## 4.1 Avoid forward references
 
 A forward reference points the reader to content they have not reached yet. Common forms are:
 
@@ -211,7 +321,7 @@ When there is no good way to reorder the material, because every order would bre
 
 > **NOTE:**
 >
-> **Example 5 (Removing a forward reference)**  
+> **Example 8 (Removing a forward reference)**  
 >
 > > ❌ The adjusted estimates, discussed in the next section, differ from the crude estimates. The adjustment, described below, uses age and sex.
 > >
@@ -230,7 +340,7 @@ A word such as “below” in an ordinary comparison, as in “values below the 
 
 When you insert or move a section, check the references that name a position, such as “the two sections above”, “the previous section”, or “the next exercises”. Name the target instead, as in “the sections on mortality and morbidity”, so that a later insertion does not make the position wrong. When the target has a cross-reference label, link it instead of describing its position: write “Exercises `@exr-a` through `@exr-b` establish the properties”, not “The next exercises establish the properties”.
 
-## 3.2 Lead with what is true
+## 4.2 Lead with what is true
 
 Do not state a claim and then retract or replace it a sentence or two later. Each sentence in such a passage can be true and cited. The defect is in the order. The reader builds a picture from the first sentence and has to discard it on reading the second. Common forms are:
 
@@ -244,7 +354,7 @@ Fix the passage by reordering it, not by softening the retraction. State first, 
 
 > **NOTE:**
 >
-> **Example 6 (Stating what a script does first)**  
+> **Example 9 (Stating what a script does first)**  
 >
 > > ❌ The script reads every file in the data folder. In practice, it skips files whose names start with an underscore.
 > >
@@ -256,7 +366,7 @@ Stating a wrong idea first is right when the reader already holds it and the pas
 
 The same rule applies to a review comment or reply that you revise. Where the platform allows replies, reply to the earlier comment with what is now true, instead of rewriting it. Where you can only edit the comment, replace its text with what is now true, and do not describe what it used to say.
 
-## 3.3 State a rule before the case that prompted it
+## 4.3 State a rule before the case that prompted it
 
 State a rule in its general form first, then list the cases that it covers, and then show the case that prompted it as an example. This order holds for any text that tells its reader what to do:
 
@@ -270,7 +380,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 > **NOTE:**
 >
-> **Example 7 (Widening a rule about gradients)**  
+> **Example 10 (Widening a rule about gradients)**  
 >
 > The [Writing a quantity’s symbol on the left](../chapters/derivations.llms.md#writing-a-quantitys-symbol-on-the-left) section of this guide began as a rule about [gradient](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-vector-derivative)s. A review comment asked for the general principle instead ([psw#489](https://github.com/Morrison-Lab/psw/pull/489)).
 >
@@ -282,7 +392,7 @@ To find the general form, ask why the rule holds in the first case, and then nam
 
 A lesson is different, because its reader learns the idea by working toward it. There, start from a problem, as the [Order each page from its problem to its answer](../chapters/teaching.llms.md#order-each-page-from-its-problem-to-its-answer) section says.
 
-## 3.4 Keep the narrative intact when you insert or remove content
+## 4.4 Keep the narrative intact when you insert or remove content
 
 An edit that inserts or removes a passage also changes the text around it (Ezra, 2026-12-10). Removing a passage includes moving it to another page or site, splitting a page, sending the passage to the outtakes, and deleting a duplicate. After the edit, read from the paragraph before the change to the paragraph after it, as a reader who never saw the old version, and check that each sentence still follows from the text now in front of it.
 
@@ -296,7 +406,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 8 (Rereading the sentence after an edit)**  
+> **Example 11 (Rereading the sentence after an edit)**  
 >
 > A page of calculus notes derived a formula for an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) $\antideriv$ and then evaluated it at one point. An edit reworded the passage between the two, which gives the value at $0$.
 >
@@ -308,7 +418,7 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 
 > **NOTE:**
 >
-> **Example 9 (Anchoring an example whose result moved away)**  
+> **Example 12 (Anchoring an example whose result moved away)**  
 >
 > A page of machine learning notes finds a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) of the horsepower and weight values whose predicted fuel economy is 25 miles per gallon. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that a hyperplane with a nonzero [offset](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-affine-offset) misses the origin moved to the linear algebra notes, and the example that applied the result stayed behind.
 >
@@ -318,11 +428,11 @@ A reviewer applies the same test (Ezra, 2026-12-10). Read the paragraphs around 
 >
 > In the ❌ version, the reader meets a check with no reason to make it, because the result that motivates the check now lives on another page. In the ✅ version, the first sentence states the result, and its link leads to the result’s new home, so the example reads as an application of the result.
 
-## 3.5 Order paragraphs for the reader
+## 4.5 Order paragraphs for the reader
 
 The start of each paragraph should show the reader what the paragraph is about and why it comes next.
 
-### 3.5.1 Make each paragraph follow from the one before
+### 4.5.1 Make each paragraph follow from the one before
 
 A page reads as one argument when each paragraph starts from what the reader already has and answers a question that the text before it raised. The rule to [start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows) orders the sentences of a paragraph. Paragraphs, exercises, examples, figures, and tables follow the same order: what the reader already knows comes first, and new information comes last.
 
@@ -337,7 +447,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 10 (Saying what question a dataset answers)**  
+> **Example 13 (Saying what question a dataset answers)**  
 >
 > > ❌ A [classification rule](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) splits the set of all [feature vectors](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-feature-vector) into pieces, one for each class that it predicts. Each piece holds the feature vectors that the rule assigns to its class.
 > >
@@ -351,7 +461,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 11 (Placing an exercise after the table it needs)**  
+> **Example 14 (Placing an exercise after the table it needs)**  
 >
 > A page of machine learning notes asks students to translate a sentence into the words that statisticians use.
 >
@@ -363,7 +473,7 @@ To check a page, do a read-through: read the page from top to bottom as a studen
 
 > **NOTE:**
 >
-> **Example 12 (Stating the question that a figure answers)**  
+> **Example 15 (Stating the question that a figure answers)**  
 >
 > > ❌ Figure 6 asks an inference question about four inputs of the `Auto` data at once, each input holding the other three fixed: horsepower, weight, acceleration, and model year.
 >
@@ -379,13 +489,13 @@ A program can do part of the read-through. The [`check-forward-crossrefs`](https
 
 On a pull request, the check compares the site with the pull request’s merge base and reports the forward references that the change creates, including one that a deletion creates, such as removing the earlier of two copies of a definition. It does not see a change inside a submodule. Its whole-tree mode reports the forward references on the whole site. In both modes it reports each term once per page. So the number it reports is not the count of uses that a move strands, nor a bound on it: it misses repeated mentions and one-word terms, and it can include an edited line that already held a use, or an ordinary word that matches a term. Count the uses by hand. By default it warns rather than fails. It warns on an exercise that asks before defining only when a line of the exercise or its solution cites the definition’s label or names a term of two or more words that the definition states. Such a line uses the term or label before the definition gives it, so reword the line to describe the idea without the term or the label. The check cannot see a citation of a label further down the same page in prose outside an exercise, example, solution, definition, or result div, or an exercise that needs a table without citing it. So it supports the read-through and does not replace it.
 
-### 3.5.2 Begin a paragraph with its topic sentence
+### 4.5.2 Begin a paragraph with its topic sentence
 
 Give each paragraph one topic, and begin it with a *topic sentence* that states the topic or the paragraph’s main claim ([Strunk 1920](#ref-strunk1920elements), rules 8, 9). Every later sentence supports, explains, or limits that first one. The rule to [open from what the reader has](#make-each-paragraph-follow-from-the-one-before) applies inside the topic sentence: start it with an idea that the reader already has, and end it with the paragraph’s claim. A reader who skims the page then reads its main claims in order.
 
 > **NOTE:**
 >
-> **Example 13 (Moving the finding to the start of a paragraph)**  
+> **Example 16 (Moving the finding to the start of a paragraph)**  
 >
 > These paragraphs describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html).
 >
@@ -401,7 +511,7 @@ To check a draft, read only the first sentence of each paragraph, in order. Toge
 - **The paragraph holds two topics:** split it.
 - **The paragraph supports no claim of the section:** move it or delete it.
 
-## 3.6 Check that the document does not contradict itself
+## 4.6 Check that the document does not contradict itself
 
 Two sentences in one document can each read well and still contradict each other. A reader who notices has a reason to doubt both. A reader who does not notice may remember the false one. So compare the document’s statements with each other before you share it.
 
@@ -420,7 +530,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 
 > **NOTE:**
 >
-> **Example 14 (Matching a general statement to the reported means)**  
+> **Example 17 (Matching a general statement to the reported means)**  
 >
 > R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth in 60 guinea pigs. Each animal received vitamin C at one of three doses, from one of two sources: orange juice or ascorbic acid. A report on the data contains two sentences, a page apart:
 >
@@ -434,7 +544,7 @@ Two other rules ask for a similar reading. [Checking a summary](../chapters/supp
 > >
 > > At 2 mg per day, the average length was 26.1 units with each source.
 
-## 3.7 Links to videos and other media
+## 4.7 Links to videos and other media
 
 Place each link to a video, podcast, demo, or other external material by what the material covers:
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:27:27 (PST)
+Last modified: 2026-12-28 16:19:53 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
-- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
+- [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression). A formula in a table’s “Definition” column follows the same rule.
 
 - [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own. Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
 
@@ -184,7 +184,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [State each formula on a reference sheet in its general form](../chapters/notation.llms.md#stating-formulas-in-their-general-form), and add a specific case only as a labeled example beside it.
 
-- [Give each quantity](../chapters/functions-variables.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph.
+- [Give each quantity](../chapters/functions-variables.llms.md#give-each-quantity-its-own-symbol) its own symbol: never write two different quantities with one glyph, nor one quantity with two notations. Label an [estimation error](https://morrison-lab.github.io/sds/estimation.html#def-estimation-error) with the hatted symbol of its [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand), as in $\erf{\emean}$.
 
 - [Write each symbol through a shared macro](../chapters/notation.llms.md#using-shared-macros).
 
@@ -311,6 +311,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Know where each passage came from](../chapters/citations-evidence.llms.md#trace-every-passage): your own reasoning, your own data, a source that you can name, or common knowledge in your field. Cut a passage that you can neither derive nor trace.
 - [Compare a draft with its sources](../chapters/citations-evidence.llms.md#compare-with-sources) before you share it. Read each match yourself. Rewrite or quote copied wording. Do not judge the draft by a similarity percentage. Before you upload an unpublished draft to a text-matching service, read the service’s storage policy and ask your coauthors whether they agree.
 - [Check bulk-drafted text](../chapters/citations-evidence.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
+- [State the use of an AI tool](../chapters/citations-evidence.llms.md#say-when-ai-drafted) that drafted text, code, or a figure. Name the tool (and its maker, when the name does not show it), the parts that it drafted, and the check that a person made, and never list a tool as an author. In a manuscript, follow the journal’s policy, and put the notice in the acknowledgments when the journal has none. In a report or a talk, put it in the acknowledgments too. In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded. When no policy applies, also name a tool that reworded your sentences, and leave out one that only corrected spelling, grammar, and punctuation.
 - [Cite a source once per passage](../chapters/citations-evidence.llms.md#cite-once-per-passage), [at the claim that it supports](../chapters/citations-evidence.llms.md#cite-once-at-claim). Cite it again only for a different part of the source, with a locator.
 - [Find the pages again](../chapters/citations-evidence.llms.md#recheck-split-citations) after you split a cited sentence, and cite each new part to the page that it rests on.
 - [Cite a source at the end of the sentence it supports](../chapters/citations-evidence.llms.md#cite-at-sentence-end), not on a separate `Source:` line.
@@ -421,6 +422,10 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Keep hyperlinks out of div titles](../chapters/organizing-a-document.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/organizing-a-document.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Words and sentences”.
 - [Give each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other.
+- [Put each topic on the page where a reader who needs it would look first](../chapters/organizing-a-document.llms.md#group-by-topic). To check, list every section under its page, and name the page where a reader would look for each one. Move content that applies to more than its page’s title names to a page whose title names its full scope. When two pages with different topics each hold a part of one topic, put both parts on the page whose title names it, or on a new page when neither title does, and link to that page from each page that lost a part. When a section’s topic is outside the subject that its page’s title names, move the section to the page on its topic, or give it a page of its own. Reading order comes first: content that several pages use stays on the earliest page that needs it. After a move, check that the old links still lead to the content and that the move added no forward reference.
+- [Name each group of pages in a menu for the one topic that its pages share](../chapters/organizing-a-document.llms.md#page-groups): move a page that the name does not cover to the group that covers it, or, when no group covers it, to a new group with the other pages on its topic, or to a direct link when it has none, split a group whose name joins topics from different subjects, and replace a name such as “Other”.
+- [Put a word on the button that opens a site’s list of pages](../chapters/organizing-a-document.llms.md#name-the-menu-button): use a word that names the list, such as “Chapters”, because a phone often hides the list behind an icon.
+- [Let a site’s search cover only its web pages](../chapters/organizing-a-document.llms.md#search-one-format): leave out the slide deck, handout, and other copies of each web page, and link them from that page. Keep a slide deck that has no web page in the search.
 - [Keep heading levels in order](../chapters/organizing-a-document.llms.md#heading-levels): skip no level, and give each level at least two headings.
 - [Link a one-page module directly in the navigation](../chapters/organizing-a-document.llms.md#navigation-groups): a sidebar section or navbar menu with one entry becomes a direct link to that page.
 - [Keep a road map in step with the document](../chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document): a paragraph that lists the order of sections must match it.
@@ -667,6 +672,15 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say what changed and why](../chapters/software-text.llms.md#say-what-changed-and-why) in a pull request or commit message.
 - [Answer each question that a review, a reply, or a status note raises](../chapters/software-text.llms.md#settle-each-question-you-raise). When you cannot check the answer, say what you did not check, why, and who will check it.
 - [Comment why, not what](../chapters/software-text.llms.md#comment-code-sparingly).
+- [Answer a newcomer’s questions in the README](../chapters/software-text.llms.md#readme), in this order:
+  - what kind of project it is and what it does, in one sentence, with a link to its website or paper if it has one
+  - what problem it solves, and how it differs from the alternatives
+  - whether it is being developed, finished, or no longer maintained
+  - how to start: the installation commands and a short example with output for software, the first file to open or run for a dataset or an analysis, or a link to the published version of a book or a website
+  - where to find the full documentation, get help, and report a problem
+  - who maintains it, its license, and how to cite it and contribute
+
+  Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and define each variable with its units and missing-value codes.
 - [Write release notes by their effect on the user](../chapters/software-text.llms.md#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](../chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation), not from a neighboring page. When the book does not cover the choice, open an [issue on psw](https://github.com/Morrison-Lab/psw/issues) with your recommendation.
 - [Check CRAN, its archive, and Bioconductor](../chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) before you propose a name for an R package.

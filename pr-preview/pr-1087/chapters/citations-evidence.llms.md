@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:27:27 (PST)
+Last modified: 2026-12-28 16:19:53 (PST)
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation.
 
@@ -158,7 +158,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 # 2 Use a source’s own words carefully
 
-Decide which words to take from a source, check them against it, and present them without drawing attention away from the content.
+Decide which words to take from a source, check them against it, and present them without drawing attention away from the content. When an AI tool drafted some of your text, say so.
 
 ## 2.1 Copy-paste with caution
 
@@ -292,7 +292,41 @@ The last step lets your coauthors look for other text with the same origin. If y
 >
 > The ❌ message hides the copying, so nobody knows to check the other paragraphs. The ✅ message names the passage, the source, and the origin, and it says which paragraphs still need a check.
 
-## 2.2 Quote the original
+## 2.2 Say when an AI tool drafted the text
+
+When an AI tool drafted text, code, or a figure that you keep in a document, say so in that document. The notice tells readers whose words they are reading. It also helps your coauthors find the text to [check before the rest of the draft](#check-bulk-drafted-text).
+
+State three facts:
+
+- **The tool**: give its name, and its maker when the name does not show it.
+- **The parts that it drafted**: name the sections, or say that it drafted all of them.
+- **The check that a person made**: say who reviewed the drafted parts, or say that nobody has reviewed them yet.
+
+The notice is a claim about your own work, so its wording must [match the facts](../chapters/avoid-cliches.llms.md#match-quantifiers-to-the-facts). Do not write that a tool “helped” when it wrote most of the text. Update the notice when the facts change, such as when a second tool drafts a new section.
+
+> **NOTE:**
+>
+> **Example 8 (Naming the tools that drafted a chapter)**  
+>
+> A notice at the start of the [Supporting claims](../chapters/supporting-claims.llms.md) chapter could have been vague:
+>
+> > ❌ This chapter was prepared with the help of AI tools.
+> >
+> > ✅ Two AI tools drafted this chapter. GitHub Copilot drafted the introduction to “Why claims need support” and the kinds of claim in “What constitutes adequate support”. Claude, an AI model made by Anthropic, drafted the rest. The author reviews each change to the chapter before it is published.
+>
+> The ❌ notice names no tool, and “help” hides that the tools wrote the whole draft. The ✅ notice says which tool drafted each part and who reviews it.
+
+Never list an AI tool as an author. An author must [answer for the work](../chapters/manuscript-submission.llms.md#title-page), and a tool cannot.
+
+Where the notice goes depends on the document:
+
+- In a manuscript, follow the journal’s policy. When the journal has none, put the notice in the acknowledgments.
+- In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded, because many readers open one page and never see the preface. When several pages have the same notice, keep it in one file that each page includes, so that one edit corrects every copy.
+- In a report or a talk, put it with the acknowledgments.
+
+A tool can also revise sentences that a person wrote. Journals differ on whether authors must disclose that use, and Hosseini et al. ([2025](#ref-hosseini2025voluntary)) argue that each author should decide. Follow the policy that applies to your document. When none does, name a tool that reworded your sentences in the same notice, so that readers can judge for themselves, and leave out a tool that only corrected spelling, grammar, and punctuation.
+
+## 2.3 Quote the original
 
 Quote and cite the source that said it, not a later source that quotes it. Check the wording and the page against the original.
 
@@ -308,7 +342,7 @@ Never take a quotation or a citation from a secondary quotation, such as a blog 
 
 Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.
 
-## 2.3 Put the content first
+## 2.4 Put the content first
 
 Headings and sentences should name the topic, not its author: “A formal definition of machine learning”, not “Mitchell’s definition”. Follow a quotation with its citation alone, without commentary on who said it or where it was repeated. Do not narrate the source’s materials either, such as which slides or chapter the words open: set the quotation off as a block quote, end it with the citation, and go on with the content (Ezra, 2026-11-24). The citation already says who wrote the words and where.
 
@@ -341,7 +375,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 8 (Linking a reference back to earlier content)**  
+> **Example 9 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -355,7 +389,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 9 (Correcting a claim about a model that no page fits)**  
+> **Example 10 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -373,7 +407,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 10 (Adding links a reader would use)**  
+> **Example 11 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -383,7 +417,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 11 (Linking a prerequisite course)**  
+> **Example 12 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -395,7 +429,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 12 (Linking the name of a set of notes)**  
+> **Example 13 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -411,7 +445,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 13 (Ordering a Further reading list on additive models)**  
+> **Example 14 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -428,7 +462,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 14 (Linking a term that no notes site covers)**  
+> **Example 15 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -444,7 +478,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 15 (Linking a named theorem to its Wikipedia article)**  
+> **Example 16 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -454,7 +488,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 16 (Linking the claim instead of pointing to it)**  
+> **Example 17 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -466,7 +500,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 17 (Crediting one section of another course’s syllabus)**  
+> **Example 18 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -489,7 +523,7 @@ On the lab’s notes sites, a reference such as `@mds:thm-log-prod` links to an 
 
 > **NOTE:**
 >
-> **Example 18 (Naming a theorem in another set of notes)**  
+> **Example 19 (Naming a theorem in another set of notes)**  
 >
 > The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number) in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes as “Theorem 15”. A sentence that uses the theorem can cite it by number or by name:
 >
@@ -509,7 +543,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 19 (Citing the figure that a layout follows)**  
+> **Example 20 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -523,7 +557,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 20 (Placing a citation after a definition)**  
+> **Example 21 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -539,7 +573,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 21 (Citing one source once in a definition)**  
+> **Example 22 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026b](#ref-wikipedia_poisson_distribution)).
 >
@@ -553,7 +587,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 22 (Crediting the source of a definition)**  
+> **Example 23 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026c](#ref-wikipedia_theorem)).
 > >
@@ -573,7 +607,7 @@ If the parts are the items of a list in the source, count the source’s items t
 
 > **NOTE:**
 >
-> **Example 23 (Splitting a sentence about grid search)**  
+> **Example 24 (Splitting a sentence about grid search)**  
 >
 > A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
 >
@@ -599,7 +633,7 @@ Tell the reader whose [result](https://morrison-lab.github.io/mcs/chapters/direc
 
 When you present a result that carries a person’s name, or whose first appearance is well documented, cite the publication where it first appeared alongside a modern textbook that teaches it. The original shows readers where the result comes from and credits its authors. The textbook is where a student will actually learn it.
 
-When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 22](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
+When the credit is only a citation, end the last sentence of the definition or theorem with the citation `[@key, locator]`, as in [Example 23](#exm-cite-at-sentence-end). A reference adds no commentary to the statement, and a separate remark that holds only a citation is clutter. When the credit needs substantial prose about the source or history of the content, put that prose in a short remark after the statement and its proof, not inside the definition or theorem itself, so that each theorem div still holds one result.
 
 Apply the rule to:
 
@@ -625,7 +659,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 24 (Crediting Chebyshev’s inequality)**  
+> **Example 25 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -728,13 +762,13 @@ The search takes work, so it is tempting to use a word that weakens the claim in
 
 > **NOTE:**
 >
-> **Example 25 (“May” as a hedge)**  
+> **Example 26 (“May” as a hedge)**  
 >
 > In “the drug may reduce pain”, “may” is a [hedge](#def-hedge): it marks uncertainty about whether the drug works. “Suggests” and “possibly” often do the same job.
 
 > **NOTE:**
 >
-> **Example 26 (“May” as permission)**  
+> **Example 27 (“May” as permission)**  
 >
 > In “participants may leave the study at any time”, “may” is not a [hedge](#def-hedge): it gives permission.
 
@@ -744,7 +778,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 27 (Naming the author who uses a word)**  
+> **Example 28 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -793,7 +827,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 28 (Dating a claim about a package)**  
+> **Example 29 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -869,6 +903,8 @@ Duyx, Bram, Miriam J. E. Urlings, Gerard M. H. Swaen, Lex M. Bouter, and Maurice
 Foltýnek, Tomáš, Dita Dlabolová, Alla Anohina-Naumeca, et al. 2020. “Testing of Support Tools for Plagiarism Detection.” *International Journal of Educational Technology in Higher Education* 17 (1): 46. <https://doi.org/10.1186/s41239-020-00192-4>.
 
 Hawkins, Douglas M. 2004. “The Problem of Overfitting.” *Journal of Chemical Information and Computer Sciences* 44 (1): 1–12. <https://doi.org/10.1021/ci0342472>.
+
+Hosseini, Mohammad, Bert Gordijn, Gregory E. Kaebnick, and Kristi Holmes. 2025. “Disclosing Generative AI Use for Writing Assistance Should Be Voluntary.” *Research Ethics*, ahead of print. <https://doi.org/10.1177/17470161251345499>.
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
 

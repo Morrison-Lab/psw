@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:27:27 (PST)
+Last modified: 2026-12-28 16:19:53 (PST)
 
 This chapter collects the conventions that journals expect of a research manuscript at submission. Apply them by default, without waiting for a reviewer to ask.
 
@@ -482,7 +482,7 @@ Most journals require each of these, either in the text or in the submission for
 - ethics approval and consent;
 - data availability and code availability;
 - trial or protocol registration;
-- use of AI tools in writing or analysis, if the journal’s policy asks; and
+- use of AI tools in writing or analysis, as the journal’s policy asks, or, when the journal has no policy, as the [Say when an AI tool drafted the text](../chapters/citations-evidence.llms.md#say-when-ai-drafted) section asks; and
 - prior presentation or preprints.
 
 ## 6.2 Manuscript layout for journal submission

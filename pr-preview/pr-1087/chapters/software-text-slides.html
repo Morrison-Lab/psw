@@ -33,7 +33,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -253,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 09:27:27 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 16:19:53 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -345,8 +364,50 @@
 </ul>
 <p>A name that CRAN has used is usually unavailable for a new package and confuses users, so pick a different name.</p>
 </section>
-<section id="write-release-notes-for-the-user" class="slide level2" data-number="6">
-<h2><span class="header-section-number">6</span> Write release notes for the user</h2>
+<section id="write-for-the-people-who-use-the-project" class="slide level2" data-number="6">
+<h2><span class="header-section-number">6</span> Write for the people who use the project <!-- not-a-rule: the heading only groups the sections under it --></h2>
+</section>
+<section class="slide level2">
+
+<p>A README and release notes are for people who did not write the project. Many of them never read its code.</p>
+<h3 data-number="6.1" id="readme"><span class="header-section-number">6.1</span> Answer a newcomer’s questions in the README</h3>
+</section>
+<section class="slide level2 scrollable">
+
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<p>A README is the first file that a visitor to a repository reads. Hosting sites such as <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes">GitHub</a> show it on the repository’s main page. Write it for someone who has never heard of the project, and answer that reader’s questions in this order:</p>
+<ol type="1">
+<li><strong>What is it?</strong> Say in one sentence what kind of project it is, such as an R package, a dataset, or the analysis behind a paper, and what it does. Link the website or the paper, if there is one.</li>
+<li><strong>Why would I use it?</strong> Name the problem that it solves, and how it differs from the other ways to solve that problem.</li>
+<li><strong>Is it ready to use?</strong> Say whether the project is being developed, finished, or no longer maintained.</li>
+<li><strong>How do I start?</strong> For software, give the commands that install it, and then the shortest example that shows some output. For a dataset or an analysis, say which file to open or run first. For a book or a website, link the published version.</li>
+<li><strong>Where do I get help?</strong> Link the full documentation, and say where to ask a question or report a problem.</li>
+<li><strong>Who maintains it, and what may I do with it?</strong> Name the maintainers and the license. Say how to cite the project and how to contribute to it.</li>
+</ol>
+<p>GitHub’s page says that READMEs typically answer five of these questions, all but the third. Many READMEs leave some of the six answers out. One study read a random sample of 393 English READMEs of software projects on GitHub, leaving out files smaller than 2 KB. In that sample, 97.0% said what the project was and 88.5% said how to use it, but only 25.7% said why someone would use it and 21.4% gave its status <span class="citation" data-cites="prana2019readme">(<a href="#/references" role="doc-biblioref" onclick="">Prana et al. 2019</a>, Table 3)</span>.</p>
+<p>Three habits keep a README useful:</p>
+<ul>
+<li><strong>Keep it short.</strong> Move anything that a newcomer does not need, such as a full reference or a design history, to its own document, and link that document.</li>
+<li><strong>Run the commands before you publish them.</strong> Copy them from the README into a fresh clone of the repository, on a computer or in a container that has never run the project. On your own computer, a package that you installed long ago hides a missing installation step.</li>
+<li><strong>Update it with the project.</strong> Change the README in the same pull request as the change that makes it wrong, such as a renamed function, a new installation step, or a new maintainer.</li>
+</ul>
+<p>Two kinds of repository need more:</p>
+<ul>
+<li><strong>The analysis behind a paper.</strong> Say where the data are and how a reader gets access to them. Give the order in which to run the scripts, the script that makes each table and figure, and the versions of the software.</li>
+<li><strong>A dataset.</strong> Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Define each variable, with its units and its codes for missing values. Cornell University’s <a href="https://data.research.cornell.edu/data-management/sharing/readme/">guide to READMEs for research data</a> has a template.</li>
+</ul>
+<div id="exm-readme" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Opening this guide’s README)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares passages, shown as quoted text -->
+<blockquote>
+<p>❌ This repository holds the Quarto source of psw. Run <code>quarto render</code> to build it.</p>
+<p>✅ A style guide for writing in science, technology, engineering, and mathematics (STEM), with a focus on writing about statistical data analysis.</p>
+<p>Read it at <a href="https://morrison-lab.github.io/psw/" class="uri">https://morrison-lab.github.io/psw/</a>.</p>
+</blockquote>
+<p>The ❌ version does not say what psw is, and its command helps only someone who wants to change the guide. The ✅ version is how <a href="https://github.com/Morrison-Lab/psw/blob/main/README.md">this guide’s README</a> opens. It says what the project is, and then sends the reader to the website, because most people come to read the guide, not to build it. The commands that build the site come later in the file.</p>
+</div>
+<h3 data-number="6.2" id="write-release-notes-for-the-user"><span class="header-section-number">6.2</span> Write release notes for the user</h3>
 </section>
 <section class="slide level2">
 
@@ -358,7 +419,7 @@
 <section id="nest-document-source-files-by-heading-level" class="slide level2" data-number="7">
 <h2><span class="header-section-number">7</span> Nest document source files by heading level</h2>
 </section>
-<section class="slide level2">
+<section class="slide level2 smaller scrollable" id="references">
 
 <p>Split a long Quarto document into files that follow its headings:</p>
 <ul>
@@ -761,6 +822,11 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 })();
 </script>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-prana2019readme" class="csl-entry" role="listitem">
+Prana, Gede Artha Azriadi, Christoph Treude, Ferdian Thung, Thushari Atapattu, and David Lo. 2019. <span>“Categorizing the Content of <span>GitHub</span> <span>README</span> Files.”</span> <em>Empirical Software Engineering</em> 24 (3): 1296–327. <a href="https://doi.org/10.1007/s10664-018-9660-3">https://doi.org/10.1007/s10664-018-9660-3</a>.
+</div>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

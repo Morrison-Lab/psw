@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 09:27:27 (PST)
+Last modified: 2026-12-28 16:19:53 (PST)
 
 > **NOTE:**
 >
@@ -27,7 +27,7 @@ Each rule is in one of three groups:
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 12 |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | 13 | 16 | 13 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 9 | 3 | 3 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
@@ -41,12 +41,12 @@ Each rule is in one of three groups:
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
-| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 4 | 2 |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | 10 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
-| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 6 | 1 |
+| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 7 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
@@ -57,7 +57,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **192** | **109** |
+| **All chapters** | **139** | **196** | **111** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -194,6 +194,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Dividing notes into units](chapters/note-units.llms.md) | [Reuse one written version of each result](chapters/note-units.llms.md#reuse-one-written-version-of-each-result) | Two results with nearly the same statement |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Finish each unit completely](chapters/note-units.llms.md#finish-each-unit-completely) | “TODO”, an empty block, or a sentence that ends in “…” |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Give each page one topic](chapters/organizing-a-document.llms.md#one-topic-per-page) | A page title that joins two nouns with “and” |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Name each menu group for the topic its pages share](chapters/organizing-a-document.llms.md#page-groups) | A menu group name that joins nouns (for review) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Name the button that opens the list of pages](chapters/organizing-a-document.llms.md#name-the-menu-button) | A Quarto site with a sidebar whose style sheet never shows the button’s label |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep only the web page in a site’s search](chapters/organizing-a-document.llms.md#search-one-format) | A Quarto site that publishes revealjs slides without `search: false` |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Keep a road map in step with the document](chapters/organizing-a-document.llms.md#keep-a-road-map-in-step-with-the-document) | A road map whose links are not in the order of the sections |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Lead with what is true](chapters/organizing-a-document.llms.md#lead-with-what-is-true) | “however” or “actually” soon after a claim, for a reader to judge |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |
@@ -217,6 +220,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for code review and software](chapters/software-text.llms.md) | [Settle each question you raise](chapters/software-text.llms.md#settle-each-question-you-raise) | “whether” with “is not settled”, “remains open”, or a similar phrase |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Comment code sparingly](chapters/software-text.llms.md#comment-code-sparingly) | A comment that repeats the words of the line under it |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Check CRAN before you name an R package](chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) | A new package whose name is already on CRAN |
+| [Writing for code review and software](chapters/software-text.llms.md) | [Answer a newcomer’s questions in the README](chapters/software-text.llms.md#readme) | A README that names no license or a software README with no install command |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Write release notes for the user](chapters/software-text.llms.md#write-release-notes-for-the-user) | A release note that names an internal function or file |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Nest document source files by heading level](chapters/software-text.llms.md#nest-document-source-files-by-heading-level) | An include file whose folder does not match its heading |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Distinguish estimands from estimators](chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators) | An estimator that is defined before its estimand |
@@ -281,6 +285,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Paraphrase in your own sentence structure](chapters/citations-evidence.llms.md#paraphrase-in-your-own-structure) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Trace every passage to its origin](chapters/citations-evidence.llms.md#trace-every-passage) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Check bulk-drafted text before the rest of a draft](chapters/citations-evidence.llms.md#check-bulk-drafted-text) |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | [Say when an AI tool drafted the text](chapters/citations-evidence.llms.md#say-when-ai-drafted) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [List related courses at your institution](chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Order each list of resources from introductory to advanced](chapters/citations-evidence.llms.md#order-reference-lists-by-difficulty) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Show each side when sources disagree](chapters/citations-evidence.llms.md#weigh-conflicting-sources) |
@@ -331,6 +336,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Mathematical notation](chapters/notation.llms.md) | [Using the notation that best represents the concept](chapters/notation.llms.md#using-the-notation-that-best-represents-the-concept) |
 | [Mathematical notation](chapters/notation.llms.md) | [Stating formulas in their general form](chapters/notation.llms.md#stating-formulas-in-their-general-form) |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Lead with the simplest correct form of a definition](chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition) |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | [Put each topic where a reader looks for it](chapters/organizing-a-document.llms.md#group-by-topic) |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [State a rule before the case that prompted it](chapters/organizing-a-document.llms.md#rule-before-case) |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Begin a paragraph with its topic sentence](chapters/organizing-a-document.llms.md#begin-a-paragraph-with-its-topic-sentence) |
 | [Paper organization](chapters/paper-organization.llms.md) | [Build the paper around one contribution](chapters/paper-organization.llms.md#one-contribution) |
