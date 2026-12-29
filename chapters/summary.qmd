@@ -686,6 +686,7 @@ Follow its link for the reasons and the exceptions.
   Keep the unit singular, and use a space before an abbreviated unit, as in "a 5 mg dose".
   Unless the reader could misread the phrase,
   leave the hyphen out after the noun, after an adverb that ends in "-ly",
+  after an adverb of degree such as "very",
   and in a familiar name that is usually written without a hyphen, such as "machine learning model".
   When both spellings of a name are common, use the hyphen, as in "least-squares line". <!-- check-term-links: allow: quoted example phrase -->
   Usually leave the hyphen out when the words are themselves a noun, as in "by least squares". <!-- check-term-links: allow: quoted example phrase -->

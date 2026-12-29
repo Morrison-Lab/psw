@@ -69,7 +69,8 @@ you can write that word once.
 Keep the hyphen on the first modifier:
 "first- and second-order [derivatives](@mds:def-derivative)".
 
-Leave the hyphen out in these cases,
+Usage leaves the hyphen out in some common cases.
+Follow it there,
 unless the reader could misread the phrase without the hyphen:
 
 - **The modifier comes after its noun:**
@@ -79,6 +80,10 @@ unless the reader could misread the phrase without the hyphen:
   The ending already shows that the adverb describes the word after it.
   In "early-stage cancer", "early" is an adjective,
   so the hyphen stays.
+- **The first word is an adverb of degree, such as "very" or "more":**
+  "a very small sample".
+  Add the hyphen when "more" could mean a greater number:
+  "more-precise estimates" are not additional estimates.
 - **The compound is a familiar name that is usually written without a hyphen:**
   "a machine learning model".
   When both spellings are common,
@@ -105,6 +110,6 @@ as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-nou
 >
 > ✅ We report the [proportion](@mds:def-proportion) of patients who completed two years of follow-up.
 
-Keep an established name of more than two words,
-and put a hyphen between each pair of its words:
-"an intention-to-treat analysis".
+Keep an established name of more than two words before its noun,
+and spell the name as your field does:
+"an intention-to-treat analysis", "a Markov chain Monte Carlo sampler".
