@@ -1,10 +1,14 @@
 <!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
 
-"Respectively" tells the reader to match two lists by position:
+Put each value beside its name.
+The word "respectively" tells the reader to match two lists by position:
 the first value goes with the first name, the second value with the second name, and so on.
 The reader has to look back and count.
-Strunk advises that the word "may usually be omitted with advantage" [@strunk1920elements, "Respective, respectively"].
-Put each value beside its name instead.
+Do not only delete the word:
+the reader would still have to match the two lists.
+
+Strunk writes that "respectively" "may usually be omitted with advantage",
+and allows it in formal writing such as geometrical proofs [@strunk1920elements, "Respective, respectively"].
 
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
 
@@ -16,13 +20,13 @@ Put each value beside its name instead.
 
 These sentences describe the chicks in R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) on day 21.
 
-> ❌ The mean weights on diets 1, 2, 3, and 4 were 178, 215, 270, and 239 g, respectively.
+> ❌ The mean weights on diets 1 and 3 were 178 g and 270 g, respectively.
 >
-> ✅ The mean weight was 178 g on diet 1, 215 g on diet 2, 270 g on diet 3, and 239 g on diet 4.
+> ✅ The mean weight was 178 g on diet 1 and 270 g on diet 3.
 
-In the ❌ version, a reader has to count to the third value
-to find the mean for diet 3.
+In the ❌ version, a reader has to go back to the list of diets
+to find which diet had the mean of 270 g.
 
 :::
 
-For more than a few pairs, use a table.
+For three or more pairs, use a table or a [bullet list](conciseness.qmd#put-lists-in-bullet-points).
