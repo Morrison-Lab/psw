@@ -6,15 +6,24 @@ A **compound modifier** is a group of two or more words
 that describes a noun as a single adjective would [@wikipedia_compound_modifier].
 
 <!-- no-figure: a grouping of words has nothing to plot -->
+<!-- def-prose-ok: a grammatical term, with no mathematical form -->
 
 :::
 
-In "a small-sample correction", "small" describes the sample, not the correction,
-so "small-sample" is a compound modifier.
-In "a large retrospective study", each adjective describes the study by itself,
-so the two adjectives are not a compound modifier and take no hyphen.
+::: {#exm-compound-or-separate}
 
-When a compound modifier comes right before its noun,
+### One compound modifier, and two separate adjectives
+
+<!-- no-figure: a grouping of words has nothing to plot -->
+
+- **A small-sample correction:** "small" describes the sample, not the correction,
+  so "small-sample" is a [compound modifier](#def-compound-modifier).
+- **A large retrospective study:** each adjective describes the study by itself,
+  so the two adjectives are not a compound modifier and take no hyphen.
+
+:::
+
+When a [compound modifier](#def-compound-modifier) comes right before its noun,
 join its words with a hyphen.
 The hyphen shows the reader which words belong together.
 The Google style guide asks for this hyphen "if needed for clarity",
