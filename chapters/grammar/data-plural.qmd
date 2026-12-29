@@ -12,4 +12,5 @@ use the singular throughout the document.
 
 For one value, write "value" or "measurement".
 Some other nouns with Latin or Greek plurals also take plural verbs:
-"this criterion is" but "these criteria are", and "this phenomenon is" but "these phenomena are".
+"this criterion is" but "these criteria are",
+and "this phenomenon is" but "these phenomena are".

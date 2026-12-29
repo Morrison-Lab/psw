@@ -16,7 +16,8 @@ Then read the verb together with that noun.
 <!-- no-figure: the example is about the form of a verb, and there is nothing to plot -->
 
 This sentence describes R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html),
-which record the weights of 50 chicks as they grew.
+which record the weights of 50 chicks
+as they grew.
 
 > ❌ The [variance](@pds:def-variance) of the weights increase with age.
 >
@@ -24,7 +25,8 @@ which record the weights of 50 chicks as they grew.
 
 The variance increases,
 so the verb is singular.
-The plural noun "weights" is only part of the phrase that says which variance is meant.
+The plural noun "weights" is only part of the phrase
+that says which variance is meant.
 
 :::
 
