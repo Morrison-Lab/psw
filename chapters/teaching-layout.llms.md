@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 17:53:02 (PST)
+Last modified: 2026-12-28 20:51:41 (PST)
 
 > **NOTE:**
 >
@@ -53,7 +53,7 @@ Give a heading to a point that can stand alone, and fold a section of a single s
 - Put a list of three or more phrases in a bullet list, as [Put lists in bullet points](../chapters/conciseness.llms.md#put-lists-in-bullet-points) describes.
 - Show every proof on the slides. Do not wrap a proof in `{.content-hidden when-format="revealjs"}`. Remove an existing wrapper from a proof when you edit the file for another reason, and do not sweep the others (Ezra, 2026-10-29).
 - Put each named example in an `#exm-` div.
-- Put on a slide only what you want the audience to look at. Put an example in an `#exm-` div and short commentary in a `#rem-` div, because a `::: notes` div is plain text without a box on the web page.
+- Put on a slide only what you want the audience to look at. Put an example in an `#exm-` div and short commentary in a `#rem-` div, because a `::: notes` div is plain text without a box on the web page. Text that joins two blocks does go in a `::: notes` div, as the [Choose unboxed prose or a div](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) section says.
 - Put a long paragraph of commentary in a remark that is also speaker notes: `::: {#rem-name .remark .notes}`. Reveal.js shows it only in speaker view, so the audience does not have to read it, and the web page shows it as a boxed remark. Readers who did not attend the lecture use the web page, so nothing is lost, and nothing is said twice. Give a long paragraph a separate short `#rem-` div only when the slide needs a takeaway to look at.
 - Add structure only where content has a shape. Do not put a heading over a single item, or over the same topic as the heading just before it.
 - Aim to fit each slide on one screen, even when the deck sets `scrollable: true` (Ezra, 2026-12-15), but do not force it (Ezra, 2026-12-19). The audience sees one screen at a time, and a slide that scrolls hides its lower half while the speaker talks about the upper half. Change a long slide only where the change makes the slide better in its own right: a slide break at a natural seam between two blocks, a figure that reads as well at a smaller size, or a long paragraph that belongs in a speaker-notes remark. None of these comes first. Do not shrink a figure, cut prose, or add several slide breaks only to make a slide fit. A slide that scrolls is better than a slide whose content got worse.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 17:53:02 (PST)
+Last modified: 2026-12-28 20:51:41 (PST)
 
 > **NOTE:**
 >
@@ -42,7 +42,7 @@ A limit on what a result says is a remark, because it is about the math. A mista
 
 ## 1.2 Choose unboxed prose or a div
 
-What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave as unboxed prose only the narrative that opens, joins, motivates, or places the blocks (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
+What a block is about also decides whether the block gets a box at all. Put every block that has a type in a div or callout of that type, and leave unboxed only the narrative that opens, motivates, or places the blocks, plus the text that joins them, which goes in a `::: notes` div that shows no frame (Ezra, 2026-10-02: “the div structure helps with reading”). The frame of a div tells the reader what kind of block they are about to read, so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame. A frame around every paragraph tells the reader nothing.
 
 Give a block a div or a callout when it is one of these:
 
@@ -59,14 +59,15 @@ Give a block a div or a callout when it is one of these:
 Leave a block as unboxed prose when it does one of these:
 
 - **Opens a page or a section**: it says what the section covers and why the reader needs it.
-- **Joins two blocks**: it says how the next block follows from the last one.
 - **Motivates a group of blocks**: it gives the reason for studying a topic as a whole, not the reason for one definition or result.
 - **Places the material in the course**: it says how a subject relates to neighboring subjects, or what the course covers and leaves out.
+
+Put text that joins two blocks in a `::: notes` div, just before the block that it leads into and after any slide break (Ezra, 2026-12-28). Such text says how the next block follows from the last one. The web page and the PDF show the div as plain text, so it stays unboxed. Slides show it only in speaker view, so the speaker has the transition to say aloud.
 
 To decide a borderline sentence, ask what it is about.
 
 - **About one block**: a sentence that gives one block’s motivation or a caveat about it is commentary on that block, so it goes in a remark or a callout after the block. A synonym and an alternative symbol are the exceptions: each stays in the definition div of the concept it stands for.
-- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative.
+- **About the passage**: a sentence that opens a section, or says how the next block depends on the last one, is narrative, so it stays unboxed. A sentence that leads into the next block from before it counts as narrative. Put a joining sentence in a `::: notes` div, which shows on the page without a frame.
 - **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses goes in a definition or result div, wherever it sits. A bolded keyword in prose usually marks such a definition (see the [Give each defined term its own div](#give-each-defined-term-its-own-div) section later in this chapter).
 
 Give each box one type. A paragraph that states a definition and then warns about a common mistake becomes a `#def-` div followed by a `.callout-warning`. Two checks catch parts of this rule: `check-def-commentary` flags commentary inside a definition div, and `check-results-in-remarks` flags a result inside a remark. No check can tell a sentence that joins blocks from a sentence about one block, so the writer and the reviewer make that call.
@@ -135,11 +136,13 @@ Give each box one type. A paragraph that states a definition and then warns abou
 > > ✅
 > >
 > > ``` markdown
+> > ::: notes
 > > A loss scores one prediction.
 > > To compare models, we need a score for a whole model.
+> > :::
 > > ```
 >
-> The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there.
+> The two sentences sit between the definition of a loss function and the definition of risk, and say why the second definition is needed after the first. They comment on neither definition alone, so a remark frame tells the reader to expect commentary that is not there. The `::: notes` div has no frame on the web page.
 
 ## 1.3 Move each comment out of a definition, result, or example
 
@@ -183,7 +186,7 @@ The `check-def-commentary` check fails a pull request that nests a new note, war
 
 # 2 Writing each unit
 
-These rules cover how much one unit holds, how the notes state their notation and its alternatives, which form of a definition comes first, when to reuse a written definition, theorem, or exercise, and what makes a unit complete.
+These rules cover how much one unit holds, how the notes state their notation and its alternatives, which form of a definition comes first, when to reuse a written definition, theorem, or exercise, what makes a unit complete, and how to judge whether a block does its job.
 
 ## 2.1 Build every unit from smaller atomic units
 
@@ -261,7 +264,7 @@ When a unit still looks long, ask what could be named and moved out.
 > >
 > > ✅ A proposition writes the error of any prediction function as its gap from the conditional mean plus the noise, and a proof follows it. An example then works one case with numbers.
 >
-> A reader can check the ✅ version, and another page can cite it. A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) also has to state its conditions: the review of the new proposition found that “mean zero” had to say “given every value of the input”. The probability notes now hold [that proposition](https://morrison-lab.github.io/pds/loss-risk.html#prp-prediction-error-gap).
+> A reader can check the ✅ version, and another page can cite it. A [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) also has to state its conditions: the review of the new proposition found that “mean zero” had to say “given every value of the input”. The probability notes now hold [that proposition](https://morrison-lab.github.io/pds/noise-models.html#prp-prediction-error-gap).
 
 ## 2.2 Give each defined term its own div
 
@@ -301,5 +304,58 @@ Complete each sentence, step, [term](../chapters/defining-terms.llms.md#def-term
 - **Exercise.** [Split an exercise with several parts](../chapters/exercises.llms.md#pair-each-exercise-with-its-solution), so each exercise asks for one thing.
 
 When you catch yourself taking a shortcut, finish the unit instead. A shortcut saves the writer a few lines and costs every reader the work of rebuilding them.
+
+## 2.7 Judge whether each block does its job
+
+A block can be correct and still teach nothing. Ask two questions of each block that you write or review:
+
+- **Could a reader who has the idea wrong read this block and not notice?** First write down the mistake that a reader is most likely to make. Then read the block as that reader would. Change the block until the wrong idea gives that reader a wrong answer or meets a sentence that rules it out.
+- **Does the block fit the larger narrative of the page?** Read the text just before the block and just after it. The block should follow from the text before it, and the text after it should build on the block. The [Make each paragraph follow from the one before](../chapters/organizing-a-document.llms.md#make-each-paragraph-follow-from-the-one-before) section says how to check the order of a text.
+
+When a block does not fit, find out why, because the reason decides the fix:
+
+- **Nothing before it raises the question that it answers**: move it to just after the text that does, or add the missing question or definition before it.
+- **It uses other data, [terms](../chapters/defining-terms.llms.md#def-term), or notation than its neighbors**: rewrite it on the case that they already use.
+- **It does two jobs**: split it, and put each part where it belongs.
+- **It repeats a neighbor**: merge the two.
+- **It has the wrong type**: change the type, as when an example that asks the reader a question becomes an exercise.
+- **It fits, but the page does not say how**: add a sentence or two before it in a `::: notes` div, as the [Choose unboxed prose or a div](#choose-unboxed-prose-or-a-div) section says.
+- **Nothing on the page needs it**: move it to the page that needs it, or cut it.
+
+Joining text cannot repair a block that is in the wrong place, so rule out the other reasons before you add it.
+
+[Table 1](#tbl-block-tests) gives one more test for each type of block.
+
+| Block | Test |
+|----|----|
+| Definition | A reader can decide whether any given case fits it. |
+| Example | It is relevant to its context: it works through one concrete case of the definition or [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) that the passage teaches, and it names that definition or result. |
+| Exercise | It sets one task and needs only earlier material. |
+| Solution | Each step has a reason, and the last step answers the question that the exercise asked. |
+| Result | It makes one claim and states every hypothesis that the claim needs. |
+| Proof | Each step cites its reason, and the proof uses every hypothesis. |
+| Remark | It tells the reader something that the block before it does not. |
+| Figure or table | A reader can see the stated point in it, and its caption makes sense alone. |
+| Read or Watch callout | It says what the reader will learn from the source. |
+
+Table 1: One test for each type of block
+
+> **NOTE:**
+>
+> **Example 10 (Changing one case so that a misreading fails)**  
+>
+> Some students think that one [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) another only when the second follows from the first in every case. An example tests three [implications](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication) about the number 3.
+>
+> > ❌ The three cases are:
+> >
+> > 1.  “If the number is greater than 2, then it is greater than 1” is true.
+> > 2.  “If the number is greater than 2, then it is greater than 4” is false.
+> > 3.  “If the number is greater than 5, then it is greater than 4” is true.
+> >
+> > ✅ The third case becomes: “If the number is greater than 4, then it is greater than 5” is true.
+>
+> A student with the misreading gets all three ❌ cases right, because the two true implications there also hold for every number. The ✅ case is true for the number 3, since its [premise](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication-premise), that 3 is greater than 4, is false. But a number greater than 4 need not be greater than 5, so the misreading now gives the wrong answer.
+
+No check can tell what a reader would misunderstand or whether a block fits the narrative, so the writer and the reviewer make that call.
 
 Back to top

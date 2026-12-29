@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 17:53:02 (PST)
+Last modified: 2026-12-28 20:51:41 (PST)
 
 > **NOTE:**
 >
@@ -566,12 +566,13 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Type code live in class](../chapters/teaching.llms.md#prepare-the-notes-for-live-coding), and put the finished code in the notes.
 - [Present a derivation](../chapters/defining-terms.llms.md#presenting-a-derivation-exercise-solution-theorem-proof) as an exercise and solution, then the theorem and its proof. A proof that only [cites the solution just before the theorem](../chapters/theorems.llms.md#cite-results-not-solutions) is enough.
 - [Give each defined term its own div](../chapters/note-units.llms.md#give-each-defined-term-its-own-div).
-- [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, joins blocks, motivates a whole topic, or places it in the course.
+- [Put each block in a div or leave it as unboxed prose](../chapters/note-units.llms.md#choose-unboxed-prose-or-a-div) by its type: a div or callout for a definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), proof, example, exercise, remark, recall, figure, table, or custom type, and unboxed prose for text that opens a section, motivates a whole topic, or places it in the course. Put text that joins blocks in a `::: notes` div, which has no frame on the page and is speaker notes on slides.
 - [Use a remark for commentary on the math](../chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about), and use a callout for guidance to the reader.
 - [Give a comment a block of its own](../chapters/note-units.llms.md#move-comments-out-of-results), outside the definition, result, or example that it comments on. Choose its new block from what it says: a result with a proof for a new claim, a definition for the meaning of another term, an example for one concrete case, a callout for a common mistake or software advice, and a remark for a comment that adds no claim. A restatement in words or symbols, a synonym, the credit for the source, and the working of an example stay in the div.
 - [Build each unit from smaller pieces](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units): one idea per display, one definition per div, and one point per remark or other titled div. Split a div whose title joins two topics with a comma and “and”.
 - [Keep reasoning out of a theorem’s statement](../chapters/note-units.llms.md#build-every-unit-from-smaller-atomic-units), and keep every theorem out of a remark, including a claim that a remark argues for in words, with no equation.
 - [Finish every unit that you start](../chapters/note-units.llms.md#finish-each-unit-completely), so the reader never has to complete a sentence, a step, or an exercise for you.
+- [Ask whether each block does its job](../chapters/note-units.llms.md#judge-whether-each-block-does-its-job). Change a block if a reader who has the idea wrong could read it and not notice. When a block does not fit the larger narrative of the page, find out why before you choose a fix: move, rewrite, split, merge, retype, or cut it, or join it to its neighbors with a `::: notes` div. Then apply the [test for its type of block](../chapters/note-units.llms.md#tbl-block-tests).
 - [State the notation and its alternatives](../chapters/note-units.llms.md#state-the-notation-and-its-alternatives) in the definition div rather than in a separate remark or callout.
 - [Lead with the simplest correct form of a definition](../chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition).
 - [Reuse one written version of each result](../chapters/note-units.llms.md#reuse-one-written-version-of-each-result).

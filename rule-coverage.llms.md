@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-28 17:53:02 (PST)
+Last modified: 2026-12-28 20:51:41 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Each rule is in one of three groups:
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
-| [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 1 |
+| [Dividing notes into units](chapters/note-units.llms.md) | 5 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 11 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
@@ -57,7 +57,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 5 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **139** | **196** | **111** |
+| **All chapters** | **139** | **196** | **112** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -336,6 +336,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Mathematical notation](chapters/notation.llms.md) | [Using the notation that best represents the concept](chapters/notation.llms.md#using-the-notation-that-best-represents-the-concept) |
 | [Mathematical notation](chapters/notation.llms.md) | [Stating formulas in their general form](chapters/notation.llms.md#stating-formulas-in-their-general-form) |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Lead with the simplest correct form of a definition](chapters/note-units.llms.md#lead-with-the-simplest-correct-form-of-a-definition) |
+| [Dividing notes into units](chapters/note-units.llms.md) | [Judge whether each block does its job](chapters/note-units.llms.md#judge-whether-each-block-does-its-job) |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Put each topic where a reader looks for it](chapters/organizing-a-document.llms.md#group-by-topic) |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [State a rule before the case that prompted it](chapters/organizing-a-document.llms.md#rule-before-case) |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Begin a paragraph with its topic sentence](chapters/organizing-a-document.llms.md#begin-a-paragraph-with-its-topic-sentence) |
