@@ -22,7 +22,8 @@ A minor comment needs the place and the problem,
 and the other two parts only
 when they are not obvious.
 
-Sometimes a finding is already known, or the authors missed earlier work.
+Sometimes a finding is already known,
+or the authors missed earlier work.
 Find the earlier work,
 and cite it.
 The comment "This finding is already known" gives the authors nothing to check.

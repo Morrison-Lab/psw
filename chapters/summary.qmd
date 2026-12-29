@@ -1115,7 +1115,8 @@ Follow its link for the reasons and the exceptions.
   Follow the journal's policy on AI tools,
   or ask for permission
   if you find none.
-  Check what the tool writes, and tell the journal that you used it.
+  Check what the tool writes,
+  and tell the journal that you used it.
 - [Read the whole manuscript](peer-reviews.qmd#read-the-whole-manuscript)
   before you write any comments.
   Then read it again with a list of questions,
@@ -1145,7 +1146,8 @@ Follow its link for the reasons and the exceptions.
   when you say that a finding is already known or that the authors missed earlier work.
 - [Ask only for work that a claim in the manuscript needs](peer-reviews.qmd#needed-work-only),
   and say whether a weaker claim would do instead.
-  Call any other work optional, or leave it out.
+  Call any other work optional,
+  or leave it out.
   Suggest your own papers only for a scientific reason that you give.
   If the journal hides reviewers' names, check that the review does not reveal yours.
   When you review a revision, raise any problem that the revision caused.

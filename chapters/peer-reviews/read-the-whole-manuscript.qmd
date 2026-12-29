@@ -13,7 +13,8 @@ which are based on a checklist for judging reviews of biomedical papers [@superc
 - What does the study add to what is known,
   and does the manuscript describe the earlier work accurately?
 - Can the design and the statistical methods answer the research question?
-- Do the conclusions answer that question, and do they match the numbers? <!-- check-term-links: allow: the conclusions of a paper, not the conclusion of one argument -->
+- Do the conclusions answer that question, <!-- check-term-links: allow: the conclusions of a paper, not the conclusion of one argument -->
+  and do they match the numbers?
 - Does the manuscript state its limitations,
   and say to whom or to what the findings apply?
 - Could another researcher repeat the study from what the manuscript, its data, and its materials give?
