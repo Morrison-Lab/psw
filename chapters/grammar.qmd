@@ -54,9 +54,19 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/necessity-words.qmd >}}
 
-# Give every clause its own verb
+# Verbs
+
+## Give every clause its own verb
 
 {{< include grammar/dropped-verbs.qmd >}}
+
+## Match each verb to its subject
+
+{{< include grammar/verb-agreement.qmd >}}
+
+## Treat "data" as plural
+
+{{< include grammar/data-plural.qmd >}}
 
 # Appositive fronting
 

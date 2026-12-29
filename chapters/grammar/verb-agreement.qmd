@@ -1,0 +1,41 @@
+Give a singular subject a singular verb, and a plural subject a plural verb.
+Check with the most care when another noun stands between the subject and the verb,
+because the verb can end up matching the nearer noun.
+To check a sentence, find its verb,
+ask what does the action or has the property,
+and read those two words together.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-verb-agreement}
+
+### Matching a verb to its own subject
+
+<!-- no-figure: the example is about the form of a verb, and there is nothing to plot -->
+
+This sentence describes R's [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html),
+which record the weights of 50 chicks as they grew.
+
+> ❌ The [variance](@pds:def-variance) of the weights increase with age.
+>
+> ✅ The variance of the weights increases with age.
+
+The variance increases, so the verb is singular.
+The plural noun "weights" is only part of the phrase that says which variance is meant.
+
+:::
+
+These subjects need more care:
+
+- **Two nouns joined by "and"** are plural:
+  "the [slope](@mds:def-slope) and the [intercept](@mds:def-intercept) are estimated together".
+  A pair that names one idea is singular: "trial and error is slow".
+- **Two nouns joined by "or" or "nor"** take the verb that fits the nearer noun [@purdue_owl_agreement]:
+  "neither the intercept nor the slopes are zero".
+- **A phrase such as "as well as" or "together with"** does not change the number of the subject [@purdue_owl_agreement]:
+  "the intercept, as well as the slopes, is estimated".
+- "The number of" is singular, because the subject is "number":
+  "the number of chicks falls over time".
+- "A number of" means "several", so it is plural:
+  "a number of chicks have no weight on day 21".
+  When you know the count, give it instead: "five chicks have no weight on day 21".
