@@ -3,7 +3,8 @@
 What a block is about also decides whether the block gets a box at all.
 Put every block that has a type in a div or callout of that type,
 and leave unboxed only the narrative that opens, motivates, or places the blocks,
-plus the text that joins them, which goes in a `::: notes` div
+plus the text that joins them,
+which goes in a `::: notes` div that shows no frame
 (Ezra, 2026-10-02: "the div structure helps with reading").
 The frame of a div tells the reader what kind of block they are about to read,
 so a reader skimming for a definition or a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) finds it by its frame.
@@ -55,8 +56,9 @@ To decide a borderline sentence, ask what it is about.
   or says how the next block depends on the last one,
   is narrative,
   so it stays unboxed.
-  A sentence that leads into the next block from before it counts as narrative,
-  and it goes in a `::: notes` div.
+  A sentence that leads into the next block from before it counts as narrative.
+  Put a joining sentence in a `::: notes` div,
+  which shows on the page without a frame.
 - **A claim the notes rely on**: a sentence that defines a term or states a fact that a later block uses
   goes in a definition or result div,
   wherever it sits.
