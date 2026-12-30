@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 10:11:14 (PST)
+Last modified: 2026-12-29 20:23:29 (PST)
 
 > **NOTE:**
 >
@@ -92,6 +92,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Paper organization](../chapters/paper-organization.llms.md)
   - [Figures and tables](../chapters/figures-and-tables.llms.md)
   - [Reporting statistics](../chapters/reporting-statistics.llms.md)
+  - [Writing a literature review](../chapters/literature-reviews.llms.md)
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
   - [Writing a peer review](../chapters/peer-reviews.llms.md)
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)

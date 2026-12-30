@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 10:11:14 (PST)
+Last modified: 2026-12-29 20:23:29 (PST)
 
 > **NOTE:**
 >
@@ -503,7 +503,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Organize the Results section](../chapters/paper-organization.llms.md#organizing-the-results-section) to fit the design of the study.
 - When you analyzed several outcomes separately, [finish each outcome before the next one](../chapters/paper-organization.llms.md#how-to-organize-by-outcome): its descriptive statistics, main analysis, sensitivity analyses, and any subgroup analyses. [Do not group the results by type of analysis](../chapters/paper-organization.llms.md#what-to-avoid). If the same descriptive statistics apply to all the outcomes, give them once, at the start.
 
-## 4.2 Figures and tables
+## 4.2 Results of a study
+
+### 4.2.1 Figures and tables
 
 - [Show a result in a figure when you can draw it](../chapters/figures-and-tables.llms.md#sec-show-in-a-figure), and say in the text what to look at. Use a table when readers need exact values.
 - [Place each figure and table near the text that describes it](../chapters/figures-and-tables.llms.md#figures-and-tables) in a reading copy, such as a website, a preprint, or a draft for coauthors. Number figures and tables in order, refer to each one before it appears, and give each one a caption that lets a reader understand it without the main text.
@@ -531,7 +533,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give a summary table one column per group](../chapters/figures-and-tables.llms.md#summary-table-by-group), and one for all the groups together, when the text compares the groups. Show the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s in each column’s heading, and give the table its own label and caption.
 - [Line up the numbers in a table for comparison](../chapters/figures-and-tables.llms.md#comparable-numbers): align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.
 
-## 4.3 Reporting statistics
+### 4.2.2 Reporting statistics
 
 - [Write each estimate in one consistent format](../chapters/reporting-statistics.llms.md#format-each-number), such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value), but write “*P* \< .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/reporting-statistics.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
@@ -543,6 +545,15 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give the rate or risk in each group](../chapters/reporting-statistics.llms.md#absolute-and-relative) beside a ratio, and [say whether a change is in percentage points or in percent](../chapters/reporting-statistics.llms.md#percentage-points).
 - [Describe a confidence interval by its method](../chapters/reporting-statistics.llms.md#interval-misreadings), not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/reporting-statistics.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
+
+## 4.3 Literature reviews
+
+- [Choose the kind of review that your question needs](../chapters/literature-reviews.llms.md#kind-of-review): a systematic review for one specific question that someone will act on, or a narrative review for a wide topic. First look for a review that already answers the question. Follow the checklist for your kind of review.
+- [Say how you looked for studies](../chapters/literature-reviews.llms.md#report-the-search): where, with which words, when, what you kept, and how many you found. Report all of it in a systematic review, and a short paragraph in a narrative one. In the background of a paper, give an account only when a claim depends on the search. Search again before you submit, and when you revise.
+- [Enter every study in one table](../chapters/literature-reviews.llms.md#study-table) before you write about any of them. Fill the same columns for each, from the study itself, and include your own studies.
+- [Organize the review by question, not by study](../chapters/literature-reviews.llms.md#organize-by-question). Begin each paragraph with the answer, and cite the studies as evidence for it. Use the order of the dates only when the history is the question, and give one study its own paragraph only when it decides the answer.
+- [Compare the studies’ estimates, not their significance](../chapters/literature-reviews.llms.md#compare-estimates). Do not count significant studies against nonsignificant ones. You can say how many estimates point in each direction. Give the lowest and the highest estimate, and a combined estimate when one number is meaningful. Call a reason for the differences between studies a possible one.
+- [Say what the studies leave unanswered](../chapters/literature-reviews.llms.md#state-the-gap), and why the answer matters. Say whether nobody asked, the studies covered other people or places, the estimate has too much uncertainty, or the studies disagree. Write “we found no study” with where and when you searched, not “no study exists”.
 
 ## 4.4 Manuscript for a journal
 
@@ -576,7 +587,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.5 Peer reviews
+## 4.5 Peer review of a manuscript
+
+### 4.5.1 Peer reviews
 
 - [Accept only a review that you can do well](../chapters/peer-reviews.llms.md#accept-only-if-able): you know enough, can meet the deadline, have no conflict of interest, and can keep the manuscript confidential. Ask the editor before a colleague helps you, and do not upload the manuscript to an AI tool unless you can be sure that the tool keeps it confidential. Follow the journal’s policy on AI tools, or ask for permission if you find none. Check what the tool writes, and tell the journal that you used it.
 - [Read the whole manuscript](../chapters/peer-reviews.llms.md#read-the-whole-manuscript) before you write any comments. Then read it again with a list of questions, and say which parts you could not judge.
@@ -587,7 +600,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Make the manuscript, not its authors, the subject of each criticism](../chapters/peer-reviews.llms.md#comment-on-the-manuscript). Say what you did not understand, do not guess at who the authors are or at their motives, experience, or first language, and do not hide a serious problem in a mild phrase. Reread the review as if you were the author. If the journal hides reviewers’ names, check that the review does not reveal yours.
 - [Give the editor the same judgment as the authors](../chapters/peer-reviews.llms.md#same-judgment-to-the-editor). Put every reason for your recommendation in the report to the authors, except a suspicion of misconduct. Tell only the editor about that suspicion, do not accuse the authors in the report, and do not investigate it yourself unless the journal asks you to. If the journal asks for a recommendation, give a clear one, and leave the decision to the editor. Tell the editor also about your own conflicts of interest or bias, and about anyone who helped you.
 
-## 4.6 Response to reviewers
+### 4.5.2 Response to reviewers
 
 - [Start a response to reviewers with an overview](../chapters/answering-reviewers.llms.md#lay-out-the-response). Copy every comment in full, with your answer directly under it, and give comments, answers, and quoted text different styles.
 - [Leave no reviewer’s request unanswered](../chapters/answering-reviewers.llms.md#answer-each-request). Open with the answer, quote the new text, and say which text is new.
@@ -595,7 +608,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
 
-## 4.7 Research proposals
+## 4.6 Research proposals
 
 - [Answer each review criterion of a funder’s call](../chapters/research-proposals.llms.md#answer-the-call) in a direct sentence that uses the criterion’s own words. First check that the work fits the call, and list every requirement. Ask for any criteria that are not published.
 - [Write a proposal’s one-page summary first](../chapters/research-proposals.llms.md#summary-page): the problem, your solution, the aims, and what will change. Open with the specific problem. Then ask a scientist who does not know the topic to tell you what the page says.
@@ -605,7 +618,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say what you would conclude from each possible answer](../chapters/research-proposals.llms.md#each-possible-answer). Choose aims for which every clear answer would teach the reader something. If an aim estimates a difference or a percentage, say which estimates would not settle the question. Name the problem most likely to stop each aim, how you would notice it, and what you would do instead.
 - [Describe the same plan in every document of an application](../chapters/research-proposals.llms.md#same-plan-everywhere): the same aims, the same numbers, and a budget that pays for each promise. When you apply again, say at the start what you changed, answer each criticism with facts, and do not argue that the earlier review was wrong.
 
-## 4.8 Talks and posters
+## 4.7 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 10:11:14 (PST)
+Last modified: 2026-12-29 20:23:29 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,7 @@ Each rule is in one of three groups:
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
@@ -60,7 +61,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **212** | **129** |
+| **All chapters** | **152** | **216** | **131** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -157,6 +158,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Write positive statements](chapters/inclusive-writing.llms.md#write-positive-statements) | A listed negative phrase, such as “not many” |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Rewrite noun strings and hidden verbs](chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) | Four or more nouns in a row, or “the standardization of” and similar phrases |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Aim for at most 150 words in a paragraph](chapters/inclusive-writing.llms.md#keep-paragraphs-short) | A paragraph of more than 250 words |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Say how you looked for studies](chapters/literature-reviews.llms.md#report-the-search) | A review article with no database named in it |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Organize the review by question, not by study](chapters/literature-reviews.llms.md#organize-by-question) | Several paragraphs in a row that open with an author-year citation |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Compare the studies’ estimates, not their significance](chapters/literature-reviews.llms.md#compare-estimates) | A count of studies beside “significant” or “found no effect” |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Say what the studies leave unanswered](chapters/literature-reviews.llms.md#state-the-gap) | “Little is known” or “more research is needed” |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Document order](chapters/manuscript-submission.llms.md#document-order) | Manuscript sections that are out of order |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Title page](chapters/manuscript-submission.llms.md#title-page) | A title page with a missing item |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Structured abstract](chapters/manuscript-submission.llms.md#structured-abstract) | An abstract with a missing heading, or with too many words |
@@ -347,6 +352,8 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Keep a predictable structure](chapters/inclusive-writing.llms.md#keep-a-predictable-structure) |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Present ideas in more than one form](chapters/inclusive-writing.llms.md#present-ideas-in-more-than-one-form) |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Test your writing with a reader](chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader) |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Choose the kind of review that your question needs](chapters/literature-reviews.llms.md#kind-of-review) |
+| [Writing a literature review](chapters/literature-reviews.llms.md) | [Enter every study in one table](chapters/literature-reviews.llms.md#study-table) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Put the results in order](chapters/manuscript-submission.llms.md#put-the-results-in-order) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Order of the Discussion](chapters/manuscript-submission.llms.md#order-of-the-discussion) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Submission checklist](chapters/manuscript-submission.llms.md#submission-checklist) |

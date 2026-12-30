@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 10:11:14 (PST)
+Last modified: 2026-12-29 20:23:29 (PST)
 
 > **NOTE:**
 >
@@ -143,7 +143,7 @@ A readability score counts features such as word length and sentence length. It 
 
 ## 2.1 Introduction
 
-Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. End with a sentence that states the aim. Do not preview the results. The abstract has already given them. Advice differs on this point: Mensh and Kording ([2017](#ref-mensh2017ten), rule 6) advise ending the introduction with a compact summary of the findings. If recent articles in your journal do the same, follow the journal.
+Three short paragraphs are usually enough: what is known, the gap, and the objective or hypothesis. The [Writing a literature review](../chapters/literature-reviews.llms.md) chapter says how to write the first two. End with a sentence that states the aim. Do not preview the results. The abstract has already given them. Advice differs on this point: Mensh and Kording ([2017](#ref-mensh2017ten), rule 6) advise ending the introduction with a compact summary of the findings. If recent articles in your journal do the same, follow the journal.
 
 ## 2.2 Methods
 
