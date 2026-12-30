@@ -1401,34 +1401,43 @@ Follow its link for the reasons and the exceptions.
   what you found, then whom you studied and how, then what the finding does not show, and last why you asked.
   A plain-language summary opens with the question instead. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Keep the headline within what the study shows](public-writing.qmd#headline-within-the-study). <!-- check-title-references: allow: the entry states the rule itself -->
-  Do not turn an association into a cause,
-  give advice that the paper does not give,
-  or write about people
-  when the study used animals, cells, or a simulation:
-  name those in the headline.
+  Use a verb such as "lowers" in the headline
+  only if the study randomized and the paper makes the same causal claim.
+  Do not give advice that the paper does not give.
+  When the study used animals, cells, or a simulation,
+  name them in the headline.
   Do not rely on a softer verb such as "might".
   If the study cannot show a cause,
   say so in a sentence of its own.
 - [Give a risk as a count of people](public-writing.qmd#risk-as-a-count) <!-- check-title-references: allow: the entry states the rule itself -->
   out of the same round number for every group and every outcome, over a stated time.
+  Choose a number large enough that the rarest outcome is at least 1.
   Include the count without the treatment or the exposure.
   Describe benefits and harms in the same form,
   and put any relative change after the counts.
 - [Say what you do not know in the main text](public-writing.qmd#say-what-you-do-not-know), <!-- check-title-references: allow: the entry states the rule itself -->
   beside the finding:
   how far off the number could be, which question the study could not answer, and whom it did not cover.
-  Do not write "more research is needed" in place of these limits.
+  Do not write "more research is needed" in place of these limits,
+  and leave out the words "confidence interval" and "statistically significant".
 - [Say who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands). <!-- check-title-references: allow: the entry states the rule itself -->
   Name the kind of study and whom or what it studied.
   Link the paper,
   and warn the reader about any charge.
   Do not rely on the word "preprint".
+  Include the earlier studies that disagree with yours.
   If the study is the first of its question,
   say that one study does not settle it.
   A plain-language summary printed beside its paper can leave these facts out. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
-  the finding and its counts, who was studied, the harms, the limits, who paid, the paper,
-  an author who will answer questions, and the time when journalists may publish.
+  the finding with its main number, and with counts for a risk;
+  who or what was studied;
+  the harms of a treatment;
+  the limits;
+  who checked the study, who paid for it, and how it compares with earlier ones;
+  the paper;
+  an author who will answer questions;
+  and the time when journalists may publish.
   Hold a quotation to the same standard as the text.
   Ask the journal
   before you send anything.

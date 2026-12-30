@@ -47,14 +47,17 @@ Two facts make any text for the public different from a paper:
 
 The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) section says how to retell one paper in everyday words,
 and the [Writing for every reader](inclusive-writing.qmd) chapter covers words and sentences.
-Follow both here too.
+Follow both here too,
+except that a text for the public [opens with the finding](#open-with-the-finding), not with the question.
 The rules below come on top of those two sets.
 
 Most of the examples use the Physicians' Health Study,
 which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo, a pill with no drug in it,
 and followed them for about five years [@steering1989final].
-The quoted sentences are ours,
-written as they could have been in 1989, the year of the final report.
+The quoted sentences are ours.
+Those about aspirin say what the authors could have said in 1989,
+the year of the final report,
+with links that work today.
 They are not medical advice.
 In 2022, a task force on prevention in the United States recommended
 that people aged 60 or older not start taking aspirin to prevent a first heart attack or stroke [@uspstf2022aspirin].

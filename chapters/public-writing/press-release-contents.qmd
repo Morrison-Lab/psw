@@ -5,11 +5,11 @@ when the press release gave it:
 
 | Fact in the story | Press release gave it | Press release left it out |
 |---|---|---|
-| Absolute [risk](@rme:def-risk-epi)s | 53% | 9% |
-| Harms, or a sentence that there were none | 68% | 24% |
-| An important limitation | 48% | 16% |
+| Absolute [risk](@rme:def-risk-epi)s (all stories) | 53% | 9% |
+| Harms, or a sentence that there were none (stories about a helpful treatment) | 68% | 24% |
+| Any limitation (stories about a study with an important one) | 48% | 16% |
 
-: Percentage of newspaper stories that reported each fact, among stories about papers that had one to report {#tbl-press-release-facts}
+: Percentage of newspaper stories that reported each fact, by whether the press release gave it {#tbl-press-release-facts}
 
 The study did not assign the press releases at random,
 so other differences between the papers may explain part of the gap.
@@ -17,9 +17,11 @@ so other differences between the papers may explain part of the gap.
 Include at least:
 
 - a [headline that stays within the study](#headline-within-the-study);
-- the finding, with its [counts](#risk-as-a-count) if it is about a risk, or its main number if not;
+- the finding, with its main number;
+- for a finding about a risk, the [counts](#risk-as-a-count);
 - who or what was studied, how many, and for how long;
-- for a treatment, the harms, or a sentence that says that the study found none or did not measure them;
+- for a treatment, the harms,
+  or a sentence that says that the study found none or did not measure them;
 - [what you do not know](#say-what-you-do-not-know), beside the finding;
 - [who checked the study, who paid for it, and how it compares with earlier ones](#where-the-study-stands);
 - a link to the paper, or a copy before the paper is out;

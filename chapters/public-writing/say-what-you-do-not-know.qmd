@@ -46,12 +46,15 @@ These texts follow the ✅ version of @exm-risk-as-a-count.
 > in every 1,000 men given aspirin.
 > For ulcers, the data fit well with anything from no increase to about 7 more.
 > Slightly more men had a stroke with aspirin than with the placebo,
-> but there were too few strokes and too few deaths from heart disease
+> but there were too few strokes,
+> and too few deaths from heart disease and stroke,
 > to say whether aspirin changes those [risk](@rme:def-risk-epi)s.
 > The drop in heart attacks was clear only among men aged 50 or older.
 > All the participants were male doctors aged 40 to 84
 > who had never had a heart attack or a stroke,
-> so the study cannot say what aspirin does for women, for younger men,
+> so the study cannot say what aspirin does for women, for men under 40,
 > or for people who have already had either.
+> Men with a stomach ulcer could not join,
+> so ulcers may be more common in other groups.
 
 :::

@@ -33,7 +33,11 @@ Make the first sentence state the finding itself.
 > Of every 1,000 men who took aspirin,
 > about 13 had a heart attack within five years,
 > compared with about 22 of every 1,000 who took a placebo, a pill with no drug in it.
-> Ulcers were a little more common with aspirin.
+> These counts are estimates:
+> the data fit well with anything from about 7 to about 12 fewer heart attacks
+> in every 1,000 men given aspirin.
+> About 15 of every 1,000 men given aspirin had an ulcer within five years,
+> compared with about 13 of every 1,000 given a placebo.
 > The study followed 22,071 doctors in the United States,
 > and chance decided which of them got aspirin.
 > The study did not show whether aspirin prevents deaths from heart disease and stroke.
@@ -44,6 +48,6 @@ Make the first sentence state the finding itself.
 A reader who stops after the first sentence of the ❌ version learns nothing about the study.
 A reader who stops after the first sentence of the ✅ version knows the finding and whom it is about.
 The ✅ version is only the opening of the news item:
-the rest gives the count of ulcers, the uncertainty, the source of the money, and a link to the paper.
+the rest gives the other limits, the source of the money, and a link to the paper.
 
 :::

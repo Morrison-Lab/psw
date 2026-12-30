@@ -38,11 +38,11 @@ An abstract with a few words swapped still has the abstract's order, detail, and
   and rewrite each part that the reader explains differently from what you meant.
 
 The rules of the [Writing for the public](public-writing.qmd) chapter apply to this summary too,
-with two exceptions:
+except the ones about [work with journalists](public-writing.qmd#work-with-journalists) and these two:
 
 - Open the summary with the question.
   Other texts for the public [open with the finding](public-writing.qmd#open-with-the-finding).
-- Beside the paper, leave out [who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands),
+- Beside the paper, you may leave out [who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands),
   because the paper gives those facts.
 
 ::: {#exm-plain-language-summary}
