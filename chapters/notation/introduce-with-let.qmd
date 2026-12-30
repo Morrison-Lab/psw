@@ -4,14 +4,14 @@ and use the symbol only in later sentences.
 When a formula needs several new symbols,
 introduce them all first, one sentence each.
 Do not introduce a symbol in an opening phrase that has no verb,
-such as "With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$" (Ezra, 2026-12-30).
+such as "With $\matr{\covmat}$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$" (Ezra, 2026-12-30).
 
 In that phrase, "with" can mean "having", "using", or "given that",
 and nothing says that the words after the symbol define it.
 The reader has to supply the missing verb
 before the main [statement](@mcs:def-proposition) makes sense,
 and that statement is often a displayed equation.
-In "Let $\covmat$ be the covariance matrix of the random vector $\vX$", the verb states the relation.
+In "Let $\matr{\covmat}$ be the covariance matrix of the random vector $\vX$", the verb states the relation.
 
 ::: {#exm-introduce-with-let}
 
@@ -23,15 +23,15 @@ In "Let $\covmat$ be the covariance matrix of the random vector $\vX$", the verb
 Let $\vX$ be a [random vector](@pds:def-random-vector).
 Let $\va$ be a [vector](@lads:def-column-vector) of constants with as many entries as $\vX$.
 
-> ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of $\vX$,
-> the [variance](@pds:def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
+> ❌ With $\matr{\covmat}$ the [covariance matrix](@pds:def-cov-vec-x) of $\vX$,
+> the [variance](@pds:def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\matr{\covmat}}{\va}$.
 >
-> ✅ Let $\covmat$ be the covariance matrix of $\vX$.
-> Then the variance of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
+> ✅ Let $\matr{\covmat}$ be the covariance matrix of $\vX$.
+> Then the variance of the linear combination $\tprod{\va}{\vX}$ is $\qform{\matr{\covmat}}{\va}$.
 
-The ❌ version defines $\covmat$ and uses it in one sentence,
+The ❌ version defines $\matr{\covmat}$ and uses it in one sentence,
 and the definition has no verb.
-The ✅ version defines $\covmat$ in one sentence and uses it in the next.
+The ✅ version defines $\matr{\covmat}$ in one sentence and uses it in the next.
 
 :::
 
