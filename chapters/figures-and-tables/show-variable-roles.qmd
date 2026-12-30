@@ -78,13 +78,20 @@ role_days <- tibble::tibble(
 
 # the layers that both panels share, with a horizontal axis title,
 # which is easier to read than a rotated one
-horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+horizontal_title <- ggplot2::element_text(
+  angle = 0,
+  vjust = 0.5
+)
 title_theme <- ggplot2::theme(axis.title.y = horizontal_title)
 plain_theme <- ggplot2::theme_bw(base_size = 12)
 # let overlapping points show through each other
-day_points <- ggplot2::geom_point(alpha = 0.4, size = 1)
+day_points <- ggplot2::geom_point(
+  alpha = 0.4,
+  size = 1
+)
 ozone_line <- ggplot2::geom_hline(
-  yintercept = ozone_median, linetype = "dashed"
+  yintercept = ozone_median,
+  linetype = "dashed"
 )
 # the same limits in both panels, with room for the labels in panel (b)
 ozone_limits <- c(0, 185)
@@ -102,7 +109,8 @@ plain_days |>
   ) +
   shared_layers +
   ggplot2::geom_vline(
-    xintercept = temperature_boundary, linetype = "dashed"
+    xintercept = temperature_boundary,
+    linetype = "dashed"
   )
 
 # panel (b): roles in the axis titles, and a boundary with its own style
@@ -113,19 +121,31 @@ role_days |>
     y = `Output:\nhigh or low\nozone\n(parts per\nbillion)`
   ) +
   shared_layers +
-  ggplot2::geom_vline(xintercept = temperature_boundary, linewidth = 1) +
-  ggplot2::annotate(
-    "text",
-    x = temperature_boundary - 1, y = 180, label = "predicts low", hjust = 1
+  ggplot2::geom_vline(
+    xintercept = temperature_boundary,
+    linewidth = 1
   ) +
   ggplot2::annotate(
     "text",
-    x = temperature_boundary + 1, y = 180, label = "predicts high", hjust = 0
+    x = temperature_boundary - 1,
+    y = 180,
+    label = "predicts low",
+    hjust = 1
   ) +
   ggplot2::annotate(
     "text",
-    x = 97, y = ozone_median - 9, label = "median ozone",
-    hjust = 1, size = 3.3
+    x = temperature_boundary + 1,
+    y = 180,
+    label = "predicts high",
+    hjust = 0
+  ) +
+  ggplot2::annotate(
+    "text",
+    x = 97,
+    y = ozone_median - 9,
+    label = "median ozone",
+    hjust = 1,
+    size = 3.3
   )
 ```
 
