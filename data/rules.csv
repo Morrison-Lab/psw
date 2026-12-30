@@ -234,7 +234,7 @@ cite-datasets,Datasets,manuscript-submission.qmd,cite-datasets,2026-12-25,psw#97
 prose,Prose,manuscript-submission.qmd,prose,2026-10-02,psw#74,,,check-ai-tells,
 required-statements,Required statements,manuscript-submission.qmd,required-statements,2026-10-02,psw#74,,,,"A manuscript with a missing statement, such as the funding statement"
 rendering-and-layout-in-quarto,Rendering and layout in Quarto,manuscript-submission.qmd,rendering-and-layout-in-quarto,2026-10-02,psw#74,,,,A rendered file with a broken cross-reference or a missing caption
-cover-letter,Write the cover letter for the editor,manuscript-submission.qmd,cover-letter,2026-12-29,psw#1134,,,,"A cover letter that praises the journal, or that has no main number"
+cover-letter,Write the cover letter for the editor,manuscript-submission.qmd,cover-letter,2026-12-29,psw#1134,,,,"A cover letter that praises the journal, or that omits the finding's main number"
 submission-checklist,Submission checklist,manuscript-submission.qmd,submission-checklist,2026-10-02,psw#74,,,,no
 sec-submission-layout,Manuscript layout for journal submission,manuscript-submission.qmd,sec-submission-layout,2026-10-02,psw#74,,shared/writing/manuscript-float-layout.md,,"A float before the references, or a caption apart from its float"
 check-the-rendered-layout,Check the rendered layout,manuscript-submission.qmd,check-the-rendered-layout,2026-10-02,psw#74,,shared/workflow/review-rendered-documents.md,,A rendered page with a split table or an overflowing line

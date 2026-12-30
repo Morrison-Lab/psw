@@ -1206,28 +1206,33 @@ Follow its link for the reasons and the exceptions.
 - [Write the cover letter for the editor](manuscript-submission.qmd#cover-letter), <!-- check-title-references: allow: the entry states the rule itself -->
   on one page,
   and follow the journal's instructions for it.
-  Put in the manuscript too every fact that its readers need to judge the study.
+  Put in the manuscript too every fact that a reader needs to judge the study.
   - Name the manuscript, the type of article, the journal, and the editor.
+    If the journal has several editors,
+    name the one who handles your topic.
     Remove the name of any journal that rejected the manuscript, and the name of that journal's editor.
-  - State the question and the main finding in new sentences,
-    with the main number, if there is one, and its interval.
+  - State the question and the main finding in new sentences.
+    If the finding has a main number,
+    give it with its interval.
     Make the same claim as the manuscript, with its limits.
   - Give a reason for choosing this journal that would not be true of another one.
-  - Tell the editor about overlapping work and conflicts of interest,
-    and about any concern or correction from an institution or a regulator.
+  - Tell the editor about overlapping work and conflicts of interest.
     Cite the overlapping work in the manuscript,
-    and send a copy.
+    and send the editor a copy.
+  - Tell the editor about any concern that an institution or a regulator has raised about how you did the study,
+    and about any correction that one of them recommended.
   - Say how you used AI tools, in the letter and in the manuscript,
     as the journal's policy asks.
     If the journal has no policy,
     follow this guide's [rule on AI tools](quoting-and-crediting.qmd#say-when-ai-drafted). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   - Say that every author approved the manuscript and that no other journal is considering it.
-  - Leave out a fact that the journal's form already asks for,
-    unless the journal wants it in both places.
+  - Leave out of the letter a disclosure that the journal's form already asks for,
+    unless the journal asks you to repeat it in the letter.
   - Leave out praise,
     and any claim about the study that the manuscript does not make.
   - If the journal lets you suggest reviewers,
-    say what each one works on.
+    name people who know the topic or the methods,
+    and say what each one works on.
     Do not suggest a colleague, a collaborator, a friend,
     or anyone else who has a conflict of interest.
     If you ask the editor not to use someone,

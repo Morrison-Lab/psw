@@ -2,9 +2,9 @@
 Many journals ask for a cover letter to the editor with each manuscript.
 The editor decides whether the manuscript goes to reviewers.
 Some editors read every cover letter closely,
-and others ignore them [@nicholas2019journal].
+and others ignore cover letters [@nicholas2019journal].
 So write for an editor who reads the letter,
-and also put in the manuscript every fact that its readers need to judge the study.
+and also put in the manuscript every fact that a reader needs to judge the study.
 
 Follow the journal's instructions for the letter.
 Where they are silent, give it four parts, in this order:
@@ -40,13 +40,13 @@ The disclosures are the facts in this list that apply to your manuscript:
 - **Other journals:**
   that no other journal is considering the manuscript.
   If another journal reviewed it,
-  you can send those reviews with your answers,
-  which may speed up the decision [@icmje2026recommendations, section IV.B].
+  you can send those reviews with your answers.
+  Sending them may speed up the decision [@icmje2026recommendations, section IV.B].
 - **The authors:**
   that every author has approved the manuscript,
   and any conflict of interest.
 - **Concerns about the study:**
-  any that an institution or a regulator has raised about how you did it,
+  any that an institution or a regulator has raised about how you did the study,
   and any correction that one of them recommended [@icmje2026recommendations, section IV.B].
 - **AI tools:**
   how you used them, as the journal's policy asks,
@@ -57,7 +57,8 @@ The disclosures are the facts in this list that apply to your manuscript:
 Some of these facts also belong among the [required statements](#required-statements).
 If the journal's form asks for a fact,
 give it there,
-and repeat it in the letter only if the journal asks you to.
+and repeat it in the letter
+only if the journal asks you to.
 
 Keep the letter to one page.
 @john2011cover sets a limit of 200 words,
@@ -93,8 +94,8 @@ and do not criticize the person.
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <!-- ToothGrowth in R, t.test(len ~ supp) at each dose, OJ minus VC: 5.25 (1.72 to 8.78) at 0.5 mg, 5.93 (2.80 to 9.06) at 1 mg, -0.08 (-3.80 to 3.64) at 2 mg. Crampton (1947), a source of the data, proposed the cell length as a measure of vitamin C intake: doi 10.1093/jn/33.5.491. -->
 
-The manuscript is the one whose [outline](paper-organization.qmd#exm-one-contribution) shows how to build a paper around one contribution,
-about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html).
+The manuscript is about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html).
+The [Outlining a Results section](paper-organization.qmd#exm-one-contribution) example gives the manuscript's outline. <!-- check-term-links: allow: the title of an example, not a mathematical result -->
 The help page for the data does not name the unit of length,
 so the letter says "units".
 In a real letter, name the unit.
