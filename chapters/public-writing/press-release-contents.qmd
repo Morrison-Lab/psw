@@ -6,7 +6,7 @@ when the press release gave it:
 | Fact in the story | Press release gave it | Press release left it out |
 |---|---|---|
 | Absolute [risk](@rme:def-risk-epi)s | 53% | 9% |
-| Harms, or a statement that there were none | 68% | 24% |
+| Harms, or a sentence that there were none | 68% | 24% |
 | An important limitation | 48% | 16% |
 
 : Percentage of newspaper stories that reported each fact, among stories about papers that had one to report {#tbl-press-release-facts}
@@ -24,7 +24,7 @@ Include at least:
 - [who checked the study, who paid for it, and how it compares with earlier ones](#where-the-study-stands);
 - a link to the paper, or a copy before the paper is out;
 - the name of an author who will answer questions on the day, with a phone number and an email address;
-- the first day and hour when journalists may publish, or a statement that they may publish now.
+- the first day and hour when journalists may publish, or a sentence that says that they may publish now.
 
 Two more rules apply:
 

@@ -1425,13 +1425,13 @@ Follow its link for the reasons and the exceptions.
   Do not rely on the word "preprint".
   If the study is the first of its question,
   say that one study does not settle it.
-  A plain-language summary printed beside its paper can leave these facts out.
+  A plain-language summary printed beside its paper can leave these facts out. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
   the finding and its counts, who was studied, the harms, the limits, who paid, the paper,
   an author who will answer questions, and the time when journalists may publish.
   Hold a quotation to the same standard as the text.
   Ask the journal
-  before you send the press release.
+  before you send anything.
 - [Compare every edited version with the paper](public-writing.qmd#check-edited-versions) <!-- check-title-references: allow: the entry states the rule itself -->
   before you approve it, starting with the headline.
   Fix each difference that changes a claim or drops a limit.

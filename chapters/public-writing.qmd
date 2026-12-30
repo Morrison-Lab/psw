@@ -54,7 +54,7 @@ Most of the examples use the Physicians' Health Study,
 which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo, a pill with no drug in it,
 and followed them for about five years [@steering1989final].
 The quoted sentences are ours,
-written as if the study had just come out.
+written as they could have been in 1989, the year of the final report.
 They are not medical advice.
 In 2022, a task force on prevention in the United States recommended
 that people aged 60 or older not start taking aspirin to prevent a first heart attack or stroke [@uspstf2022aspirin].

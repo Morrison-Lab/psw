@@ -18,7 +18,7 @@ Researchers may fear that a caution will lose them readers or trust.
 The evidence is mixed:
 
 - In three experiments, news reports with a caution interested readers as much as reports without one.
-  In a fourth, a caution did not change which press releases journalism students chose to publish [@bott2019caveats].
+  In a fourth, a caution did not change which [press release](#def-press-release)s journalism students chose to publish [@bott2019caveats].
 - In five experiments with 5,780 people,
   stating the uncertainty of a number lowered trust in it only a little,
   and less when the uncertainty was given as a number than in words [@vanderbles2020effects].
