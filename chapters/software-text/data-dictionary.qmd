@@ -1,0 +1,121 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+The name of a column rarely says what the column holds.
+When you share a dataset,
+share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term -->
+
+::: {#def-data-dictionary}
+
+# Data dictionary
+
+<!-- no-figure: a kind of document, which no figure draws -->
+<!-- def-prose-ok: a kind of document, which has no mathematical form -->
+A **data dictionary** is a document that says what each variable in a dataset means
+and which values the variable can take
+[@buchanan2021getting;
+@wikipedia_data_dictionary;
+@wiktionary_data_dictionary].
+
+:::
+
+Many authors use "codebook" as another name for a [data dictionary](#def-data-dictionary).
+In a narrower sense,
+a codebook lists the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
+
+Start the dictionary with the facts that apply to the whole table:
+
+- **Rows.**
+  Say what one row is, such as one person, one visit, or one day.
+  Name the columns that together identify a row.
+- **Known problems.**
+  Say which values are wrong or doubtful,
+  and which ones a reader cannot compare,
+  such as readings from before and after a change of instrument.
+
+Then give each column of the data a row of its own in the dictionary:
+
+- **Name.**
+  Copy the name exactly as the data file spells it.
+- **Meaning.**
+  Say what was measured, and where, when, and how.
+  A description that only repeats the name tells the reader nothing.
+- **Values.**
+  For a measurement, give the units.
+  Also give the smallest and the largest value that you expect,
+  or the ones in the data if the data are final.
+  For a category, give the meaning of each code.
+- **Missing values.**
+  Give each code for a missing value, and its reason.
+  If you do not know the reason, say so.
+- **Source.**
+  For a column that you computed,
+  give the formula and the columns that it uses.
+
+A code that the dictionary leaves out can pass for a measurement.
+In the 2017--2018 data of a United States health survey,
+the column `ALQ130` holds the average number of alcoholic drinks that a person had
+on the days when that person drank.
+The survey's [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm) says
+that 777 means "refused" and 999 means "don't know".
+One person has the code 777, and five have the code 999.
+Someone who took those 6 codes for numbers of drinks
+would raise the mean of the 3,495 entries by about 1.6 drinks.
+
+::: {#exm-data-dictionary}
+
+# Describing two columns of air quality data
+
+<!-- check-example-placement: allow: the example follows the rules that it illustrates -->
+<!-- no-figure: the example compares two versions of a table -->
+<!-- The numbers are from R's airquality data: range() and sum(is.na()) of Ozone and Temp. -->
+
+R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical]
+have six columns.
+Two versions of a dictionary describe the columns `Ozone` and `Temp`.
+
+> ❌ @tbl-data-dictionary-names describes the columns.
+>
+> ::: {#tbl-data-dictionary-names}
+>
+> | Name | Meaning | Values |
+> |:---|:---|:---|
+> | `Ozone` | Ozone level | Number |
+> | `Temp` | Temperature | Number |
+>
+> Two columns of the air quality data, described by their names.
+>
+> :::
+>
+> ✅ Each row is one day in New York, from May 1 to September 30, 1973.
+> The columns `Month` and `Day` identify the row.
+> @tbl-data-dictionary-meanings describes two of the other columns.
+>
+> ::: {#tbl-data-dictionary-meanings}
+>
+> | Name | Meaning | Values | Missing values |
+> |:---|:---|:---|:---|
+> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | 1 to 168 parts per billion | `NA` on 37 days, reason not recorded |
+> | `Temp` | Highest temperature of the day at LaGuardia Airport | 56 to 97 degrees Fahrenheit | None |
+>
+> Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
+>
+> :::
+
+The ❌ version repeats the column names in other words.
+The ✅ version shows that the two columns come from different places,
+so a reader who plots ozone against temperature knows
+that the temperature is not the one at the ozone monitor.
+
+:::
+
+Before you share the dictionary,
+give it to someone who has never worked with the data.
+Ask that person to explain one row of the data in full sentences.
+Each question that they ask you
+is a gap in the dictionary.
+
+Keep the dictionary in a file of its own beside the data.
+When you change the data,
+update the dictionary in the same commit.
+The [chapter on `data-dict.yaml`](https://morrison-lab.github.io/wai/chapters/data-dict.html) in the lab's notes on working with AI
+describes a file format for data dictionaries of Parquet files and database tables, <!-- check-term-links: allow: linked at the first use after the definition -->
+and a program that checks the data against the dictionary.

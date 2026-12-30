@@ -61,7 +61,8 @@ Two kinds of repository need more:
   Say who collected the data, when, where, and how,
   and how the files were made from the raw data.
   Describe each file in a sentence.
-  Define each variable, with its units and its codes for missing values.
+  Link the [data dictionary](#data-dictionary), <!-- check-term-links: allow: the link goes to the section with the definition, which comes later on this page -->
+  which defines each variable. <!-- removed-content-ok: the units and the missing-value codes moved to the data dictionary section -->
   Cornell University's [guide to READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) has a template.
 
 ::: {#exm-readme}

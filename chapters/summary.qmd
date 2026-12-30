@@ -1721,7 +1721,22 @@ Follow its link for the reasons and the exceptions.
   the order of the scripts, which script makes each table and figure, and the software versions.
   For a dataset, also say who collected it, when, where, and how,
   how the files were made from the raw data, and what each file holds,
-  and define each variable with its units and missing-value codes.
+  and link its data dictionary. <!-- check-term-links: allow: a later chapter defines the term --> <!-- removed-content-ok: the units and the missing-value codes moved to the next entry -->
+- [Describe each variable of a dataset in a data dictionary](software-text.qmd#data-dictionary): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> <!-- check-term-links: allow: a later chapter defines the term -->
+  - Say what one row of the data is, and which columns identify it.
+  - Say which values are wrong, doubtful, or not comparable with the others.
+  - Copy each column's name from the file,
+    and say what was measured, and where, when, and how,
+    not only the name in other words.
+  - Give the units and the smallest and largest value of a measurement,
+    or the meaning of each code of a category.
+  - Give each missing-value code with its reason,
+    or say that you do not know the reason.
+  - Give the formula of each column that you computed.
+
+  Ask someone who has never worked with the data to explain one row from the dictionary alone.
+  Keep the dictionary in its own file beside the data,
+  and update both in the same commit.
 - [Write release notes by their effect on the user](software-text.qmd#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](software-text.qmd#decide-writing-style-here-not-by-imitation),
   not from a neighboring page.
