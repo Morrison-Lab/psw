@@ -1,0 +1,91 @@
+<!-- check-page-figures: allow: the definitions name kinds of text, which no figure shows -->
+Decide what the reader will use the review for,
+then choose the kind of review.
+Two common kinds are the systematic review and the narrative review. <!-- check-term-links: allow: the next two blocks define both terms --> <!-- check-forward-crossrefs: allow: the next two blocks define both terms -->
+
+<!-- check-example-placement: allow: one example after both definitions compares the two kinds -->
+::: {#def-systematic-review}
+
+# Systematic review
+
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **systematic review** is a [literature review](#def-literature-review)
+that answers one clearly stated question
+and follows explicit methods to find and select the studies and to summarize their findings
+[@page2021prisma, box 1;
+@wikipedia_systematic_review].
+
+:::
+
+<!-- check-example-placement: allow: one example after both definitions compares the two kinds -->
+::: {#def-narrative-review}
+
+# Narrative review
+
+<!-- no-figure: a kind of text, which no figure draws -->
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **narrative review** is a [literature review](#def-literature-review)
+whose authors choose the studies by their own judgment,
+without a systematic search [@baethge2019sanra, Background;
+@wikipedia_narrative_review].
+
+:::
+
+::: {#exm-kinds-of-review}
+
+# A question and a topic about depression
+
+<!-- no-figure: the example sorts a question and a topic by kind of review -->
+
+@baethge2019sanra [Background] give an example for each kind:
+
+- A [systematic review](#def-systematic-review) suits a specific question,
+  such as whether to change the drug of a patient whose antidepressant has not worked.
+- A [narrative review](#def-narrative-review) suits a wide topic,
+  such as the general principles of diagnosing and treating depression.
+
+:::
+
+For the background of a paper,
+choose a [narrative review](#def-narrative-review) in most cases.
+Choose a [systematic review](#def-systematic-review)
+when someone will act on the answer to one question,
+and when you have the time to look for every study.
+
+Some systematic reviews also combine the numbers:
+
+<!-- check-example-placement: allow: the example follows the paragraph on when to use a meta-analysis -->
+::: {#def-meta-analysis}
+
+# Meta-analysis
+
+<!-- no-figure: @fig-bcg-trials draws the estimates that a meta-analysis combines -->
+<!-- def-prose-ok: a kind of analysis, which this chapter does not carry out -->
+A **meta-analysis** is a statistical analysis
+that combines the [estimate](@sds:def-estimate)s <!-- check-prose-symbols: allow: no formula in this chapter uses the estimates --> from two or more studies [@page2021prisma, box 1;
+@wiktionary_meta-analysis].
+
+:::
+
+The 1994 review of the BCG vaccine is a [systematic review](#def-systematic-review)
+that includes a [meta-analysis](#def-meta-analysis) [@colditz1994bcg].
+
+Before you start,
+look for a review that already answers your question.
+If a good one exists,
+cite it,
+and review only the studies that it does not cover.
+If you write your own anyway,
+say what yours adds [@pautasso2013review, rule 2].
+
+Then follow a checklist made for your kind of review:
+
+- **Systematic review:** the PRISMA checklist has 27 items to report [@page2021prisma].
+- **Narrative review:** the SANRA scale for judging narrative reviews has six items [@baethge2019sanra].
+  They cover:
+  - why the review matters;
+  - its aims;
+  - the search;
+  - the references;
+  - the strength of the evidence;
+  - the numbers that support each claim.

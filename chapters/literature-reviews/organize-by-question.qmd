@@ -1,0 +1,65 @@
+Give each section of the review one question that the reader has,
+and use the studies as evidence for the answer.
+Do not give each study a paragraph of its own,
+in the order in which you read them.
+That order does not give the reader one answer from all of them.
+
+To organize a review by question:
+
+1. List the questions that a reader needs answered.
+2. For each question, use your [table](#study-table) to find every study that bears on it.
+   One study can appear under several questions.
+3. Begin each paragraph with [a sentence that states the answer](organizing-a-document.qmd#begin-a-paragraph-with-its-topic-sentence).
+4. Give the evidence for the answer,
+   and cite the studies there.
+5. End with what is still in doubt.
+
+To test a draft,
+read only the first sentence of each paragraph.
+If most of them have an author's name as the subject,
+the draft is still a list of summaries.
+
+Two cases call for another order:
+
+- **The history is the question.**
+  Use the order of the dates
+  when the reader needs to know how an idea changed.
+- **One study decides the answer.**
+  Give it a paragraph of its own,
+  and say why it counts for more than the others.
+
+::: {#exm-organize-by-question}
+
+# Reviewing four trials in one paragraph
+
+<!-- no-figure: the example compares passages, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+The passages describe the trials in @tbl-bcg-trials.
+
+> ❌ Ferguson and Simes (1949) compared 306 vaccinated people with 303 others
+> and found a [risk ratio](@sds:def-risk-ratio) of 0.20.
+> Hart and Sutherland (1977) found a risk ratio of 0.24.
+> Vandiviere et al. (1973) found a risk ratio of 0.20.
+> The Madras trial (1980) found a risk ratio of 1.01. <!-- check-hardcoded-values: allow: the code chunk that reads the data stops the build if a number here is wrong -->
+>
+> ✅ The BCG vaccine did not protect people equally well everywhere.
+> In three of the four trials,
+> the [risk](@rme:def-risk-epi) of tuberculosis was 76% to 80% lower among vaccinated people
+> (Ferguson and Simes, 1949; Hart and Sutherland, 1977; Vandiviere et al., 1973).
+> In the fourth, near Madras in India, it was 1% higher
+> (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 11% lower to 14% higher).
+> That trial had 505 cases among 88,391 vaccinated people and 499 among 88,391 others (Madras trial, 1980).
+> The table gives the cases and the interval for the other three.
+>
+> The Madras trial was the nearest of the four to the equator.
+> Distance from the equator cannot be the whole explanation,
+> because the trial of Vandiviere et al. was only 6 degrees farther away
+> and found one of the largest reductions.
+
+The ❌ version leaves the reader to notice that one trial disagrees with the others.
+The ✅ version opens with what the trials show together,
+cites them as evidence,
+and ends with what they do not explain.
+
+:::

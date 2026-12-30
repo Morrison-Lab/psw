@@ -1,0 +1,73 @@
+---
+title: "Writing a literature review"
+format:
+  html: default
+  revealjs:
+    output-file: literature-reviews-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: literature-reviews-handout.pdf
+  docx:
+    output-file: literature-reviews.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+
+<!-- check-example-placement: allow: the opening paragraphs and the examples in later sections illustrate the term -->
+::: {#def-literature-review}
+
+# Literature review
+
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **literature review** is an account of what published work says about a question,
+drawn from many sources [@wiktionary_literature_review].
+
+:::
+
+You may need to write one as:
+
+- the background of a paper or a proposal;
+- a chapter of a thesis;
+- an article of its own.
+
+Its readers want one answer from all the studies.
+A list of summaries, one for each study, does not give them that answer.
+
+The examples in this chapter use one real body of work:
+trials that gave some people the BCG (bacille Calmette-Guérin) vaccine against tuberculosis
+and compared them with people who did not get it.
+A review from 1994 combined them [@colditz1994bcg].
+The numbers for 13 of its trials come from the `dat.bcg` data in the R package [`metadat`](https://cran.r-project.org/package=metadat) [@metadat2026],
+which names each trial by its authors and year.
+The quoted sentences are ours.
+
+# Plan the review
+
+## Choose the kind of review that your question needs {#kind-of-review}
+
+{{< include literature-reviews/kind-of-review.qmd >}}
+
+## Say how you looked for studies {#report-the-search}
+
+{{< include literature-reviews/report-the-search.qmd >}}
+
+## Enter every study in one table {#study-table}
+
+{{< include literature-reviews/study-table.qmd >}}
+
+# Write the review
+
+## Organize the review by question, not by study {#organize-by-question}
+
+{{< include literature-reviews/organize-by-question.qmd >}}
+
+## Compare the studies' estimates, not their significance {#compare-estimates}
+
+{{< include literature-reviews/compare-estimates.qmd >}}
+
+## Say what the studies leave unanswered {#state-the-gap}
+
+{{< include literature-reviews/state-the-gap.qmd >}}

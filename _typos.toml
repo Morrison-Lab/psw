@@ -20,3 +20,5 @@ nonsignificant = "nonsignificant"
 nd = "nd"
 # The label of the sds site's definition of a likelihood, as in @sds:def-lik.
 lik = "lik"
+# The R package metadat, which holds data from published meta-analyses.
+metadat = "metadat"

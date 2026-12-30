@@ -1,0 +1,62 @@
+A reader who knows a study that you left out will ask
+whether you rejected it or never found it.
+Say how you looked,
+so that the reader can tell.
+
+Start a record on the first day of the search,
+because you cannot rebuild it later.
+Write down:
+
+- **where you looked:** each database, each reference list, and each person you asked;
+- **what you looked for:** the exact search words, and any limits on date or language;
+- **when you looked:** the date of the last search in each place;
+- **what you kept:** the rule that decides which studies count;
+- **how many you found:** the number of records, and the number left after each step.
+
+How much of the record to publish depends on the kind of review:
+
+- **[Systematic review](#def-systematic-review):**
+  report all of it,
+  as the PRISMA checklist asks [@page2021prisma, items 5--8, 16].
+  Put the full searches in a supplement
+  if the journal limits the length.
+- **[Narrative review](#def-narrative-review)** that is an article or a chapter:
+  give a short paragraph with:
+  - the databases;
+  - the main search words;
+  - the years;
+  - how you chose among the studies.
+- **Background of a paper:**
+  leave the account out in most cases.
+  Give one
+  when a claim depends on it,
+  such as the claim that [no earlier study](#state-the-gap) asked your question.
+
+Search again just before you submit,
+and once more
+when you revise [@pautasso2013review, rule 10].
+A study published in between can answer the question that you call open.
+
+::: {#exm-report-the-search}
+
+# Reading the account of a search
+
+<!-- no-figure: the example quotes how a review describes its search, which holds nothing to plot -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+An abstract can answer most of these questions in a few lines.
+The one for the 1994 review of the BCG vaccine answers four of the five questions [@colditz1994bcg]:
+
+- **Where:** the MEDLINE database,
+  and lists of known studies from experts at organizations such as the World Health Organization.
+- **What for:** the index terms <!-- check-term-links: allow: words that a database uses to index articles --> "BCG vaccine", "tuberculosis", and "human".
+- **What it kept:** studies that followed vaccinated and unvaccinated groups over the same period
+  and counted cases of tuberculosis or deaths from it.
+- **How many:** the authors reviewed 1,264 articles or abstracts, read 70 in depth,
+  and included 14 prospective trials and 12 [case-control studies](@sds:def-case-control-study).
+
+The abstract does not give the date of the last search,
+so a reader of the abstract cannot tell
+whether the review covers the newest studies of its time.
+
+:::

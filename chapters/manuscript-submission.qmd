@@ -182,6 +182,7 @@ use the [CRediT taxonomy](https://credit.niso.org/).
 
 Three short paragraphs are usually enough:
 what is known, the gap, and the objective or hypothesis.
+The [Writing a literature review](literature-reviews.qmd) chapter says how to write the first two.
 End with a sentence that states the aim.
 Do not preview the results.
 The abstract has already given them.

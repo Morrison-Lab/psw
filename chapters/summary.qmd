@@ -964,7 +964,9 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
-## Figures and tables {#summary-figures-and-tables}
+## Results of a study
+
+### Figures and tables {#summary-figures-and-tables}
 
 - [Show a result in a figure when you can draw it](figures-and-tables.qmd#sec-show-in-a-figure), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and say in the text what to look at.
@@ -1051,7 +1053,7 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
-## Reporting statistics
+### Reporting statistics
 
 - [Write each estimate in one consistent format](reporting-statistics.qmd#format-each-number),
   such as "0.82 (95% CI, 0.71 to 0.95)",
@@ -1090,6 +1092,45 @@ Follow its link for the reasons and the exceptions.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](reporting-statistics.qmd#bayesian-analysis) of a Bayesian analysis,
   and share the code and the data.
   Call its interval a credible interval.
+
+{{< slidebreak >}}
+
+## Literature reviews {#summary-literature-reviews}
+
+- [Choose the kind of review that your question needs](literature-reviews.qmd#kind-of-review): <!-- check-title-references: allow: the entry states the rule itself -->
+  a systematic review for one specific question that someone will act on, <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines --> <!-- check-term-links: allow: the linked section defines the term -->
+  or a narrative review for a wide topic. <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines --> <!-- check-term-links: allow: the linked section defines the term -->
+  First look for a review that already answers the question.
+  Follow the checklist for your kind of review.
+- [Say how you looked for studies](literature-reviews.qmd#report-the-search): <!-- check-title-references: allow: the entry states the rule itself -->
+  where, with which words, when, what you kept, and how many you found.
+  Report all of it in a systematic review, <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines --> <!-- check-term-links: allow: the linked section defines the term -->
+  and a short paragraph in a narrative one.
+  In the background of a paper,
+  give an account
+  only when a claim depends on the search.
+  Search again before you submit,
+  and when you revise.
+- [Enter every study in one table](literature-reviews.qmd#study-table) <!-- check-title-references: allow: the entry states the rule itself -->
+  before you write about any of them.
+  Fill the same columns for each, from the study itself,
+  and include your own studies.
+- [Organize the review by question, not by study](literature-reviews.qmd#organize-by-question). <!-- check-title-references: allow: the entry states the rule itself -->
+  Begin each paragraph with the answer,
+  and cite the studies as evidence for it.
+  Use the order of the dates only when the history is the question,
+  and give one study its own paragraph only when it decides the answer.
+- [Compare the studies' estimates, not their significance](literature-reviews.qmd#compare-estimates). <!-- check-title-references: allow: the entry states the rule itself -->
+  Do not count significant studies against nonsignificant ones.
+  You can say how many estimates point in each direction.
+  Give the lowest and the highest estimate,
+  and a combined estimate when one number is meaningful.
+  Call a reason for the differences between studies a possible one.
+- [Say what the studies leave unanswered](literature-reviews.qmd#state-the-gap), <!-- check-title-references: allow: the entry states the rule itself -->
+  and why the answer matters.
+  Say whether nobody asked, the studies covered other people or places, the estimate has too much uncertainty, or the studies disagree.
+  Write "we found no study" with where and when you searched,
+  not "no study exists".
 
 {{< slidebreak >}}
 
@@ -1197,7 +1238,9 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
-## Peer reviews {#summary-peer-reviews}
+## Peer review of a manuscript
+
+### Peer reviews {#summary-peer-reviews}
 
 - [Accept only a review that you can do well](peer-reviews.qmd#accept-only-if-able): <!-- check-title-references: allow: the entry states the rule itself -->
   you know enough, can meet the deadline, have no conflict of interest,
@@ -1271,7 +1314,7 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
-## Response to reviewers
+### Response to reviewers
 
 - [Start a response to reviewers with an overview](answering-reviewers.qmd#lay-out-the-response).
   Copy every comment in full, with your answer directly under it,

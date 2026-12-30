@@ -204,6 +204,12 @@ keep-a-predictable-structure,Keep a predictable structure,inclusive-writing.qmd,
 keep-paragraphs-short,Aim for at most 150 words in a paragraph,inclusive-writing.qmd,keep-paragraphs-short,2026-12-24,psw#942,,,,A paragraph of more than 250 words
 present-ideas-in-more-than-one-form,Present ideas in more than one form,inclusive-writing.qmd,present-ideas-in-more-than-one-form,2026-10-05,psw#79,,,,no
 test-your-writing-with-a-reader,Test your writing with a reader,inclusive-writing.qmd,test-your-writing-with-a-reader,2026-10-05,psw#79,,,,no
+kind-of-review,Choose the kind of review that your question needs,literature-reviews.qmd,kind-of-review,2026-12-29,psw#1128,,,,no
+report-the-search,Say how you looked for studies,literature-reviews.qmd,report-the-search,2026-12-29,psw#1128,,,,A review article with no database named in it
+study-table,Enter every study in one table,literature-reviews.qmd,study-table,2026-12-29,psw#1128,,,,no
+organize-by-question,"Organize the review by question, not by study",literature-reviews.qmd,organize-by-question,2026-12-29,psw#1128,,,,Several paragraphs in a row that open with an author-year citation
+compare-estimates,"Compare the studies' estimates, not their significance",literature-reviews.qmd,compare-estimates,2026-12-29,psw#1128,,,,"A count of studies beside ""significant"" or ""found no effect"""
+state-the-gap,Say what the studies leave unanswered,literature-reviews.qmd,state-the-gap,2026-12-29,psw#1128,,,,"""Little is known"" or ""more research is needed"""
 document-order,Document order,manuscript-submission.qmd,document-order,2026-10-02,psw#74,,,,Manuscript sections that are out of order
 title-page,Title page,manuscript-submission.qmd,title-page,2026-10-02,psw#74,,,,A title page with a missing item
 structured-abstract,Structured abstract,manuscript-submission.qmd,structured-abstract,2026-12-25,psw#980,,,,"An abstract with a missing heading, or with too many words"

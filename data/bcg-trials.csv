@@ -1,0 +1,14 @@
+trial,year,latitude,allocation,vaccinated_cases,vaccinated_total,control_cases,control_total
+Aronson,1948,44,random,4,123,11,139
+Ferguson & Simes,1949,55,random,6,306,29,303
+Rosenthal et al.,1960,42,random,3,231,11,220
+Hart & Sutherland,1977,52,random,62,13598,248,12867
+Frimodt-Moller et al.,1973,13,alternate,33,5069,47,5808
+Stein & Aronson,1953,44,alternate,180,1541,372,1451
+Vandiviere et al.,1973,19,random,8,2545,10,629
+Madras trial,1980,13,random,505,88391,499,88391
+Coetzee & Berjak,1968,27,random,29,7499,45,7277
+Rosenthal et al.,1961,42,systematic,17,1716,65,1665
+Comstock et al.,1974,18,systematic,186,50634,141,27338
+Comstock & Webster,1969,33,systematic,5,2498,3,2341
+Comstock et al.,1976,33,systematic,27,16913,29,17854
