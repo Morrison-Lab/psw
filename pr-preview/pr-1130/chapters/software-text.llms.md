@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 19:46:18 (PST)
+Last modified: 2026-12-29 20:02:59 (PST)
 
 > **NOTE:**
 >
@@ -17,6 +17,7 @@ Software projects depend on short documents:
 - reviews and review comments
 - commit messages
 - READMEs
+- [data dictionaries](#data-dictionary)
 - code comments
 - release notes
 
@@ -79,7 +80,7 @@ A name that CRAN has used is usually unavailable for a new package and confuses 
 
 # 6 Write for the people who use the project
 
-A README and release notes are for people who did not write the project. Many of them never read its code.
+A README, a data dictionary, and release notes are for people who did not do the work behind the project. Many of them never read its code.
 
 ## 6.1 Answer a newcomer’s questions in the README
 
@@ -103,7 +104,7 @@ Three habits keep a README useful:
 Two kinds of repository need more:
 
 - **The analysis behind a paper.** Say where the data are and how a reader gets access to them. Give the order in which to run the scripts, the script that makes each table and figure, and the versions of the software.
-- **A dataset.** Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Define each variable, with its units and its codes for missing values. Cornell University’s [guide to READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) has a template.
+- **A dataset.** Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Link the [data dictionary](#data-dictionary), which defines each variable. Cornell University’s [guide to READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) has a template.
 
 > **NOTE:**
 >
@@ -117,7 +118,74 @@ Two kinds of repository need more:
 >
 > The ❌ version does not say what psw is, and its command helps only someone who wants to change the guide. The ✅ version is how [this guide’s README](https://github.com/Morrison-Lab/psw/blob/main/README.md) opens. It says what the project is, and then sends the reader to the website, because most people come to read the guide, not to build it. The commands that build the site come later in the file.
 
-## 6.2 Write release notes for the user
+## 6.2 Describe each variable in a data dictionary
+
+Column names are short, so they rarely say what the columns hold. When you share a dataset, share a data dictionary with it.
+
+> **NOTE:**
+>
+> **Definition 1 (Data dictionary)**  
+>
+> A **data dictionary** is a document that says what each variable in a dataset means and which [values the variable can take](https://morrison-lab.github.io/mds/algebra-sums.html#def-range-of-variable) ([Buchanan et al. 2021](#ref-buchanan2021getting); [Wikipedia contributors 2026b](#ref-wikipedia_data_dictionary); [Wiktionary contributors 2026](#ref-wiktionary_data_dictionary)).
+
+> **NOTE:**
+>
+> “Codebook” often means the same as “[data dictionary](#def-data-dictionary)” ([Buchanan et al. 2021](#ref-buchanan2021getting)). In a narrower sense, a codebook lists the codes that stand for a dataset’s variables and their values ([Wikipedia contributors 2026a](#ref-wikipedia_codebook)).
+
+> **NOTE:**
+>
+> **Example 2 (A listing that is not a data dictionary)**  
+>
+> R’s [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame. For R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), that output is not a [data dictionary](#def-data-dictionary), because it does not say what any column means.
+
+Start the dictionary with the facts that apply to the whole table:
+
+- **Rows.** Say what one row is, such as one person, one visit, or one day. Name the columns that together identify a row.
+- **Known problems.** Say which values are wrong or doubtful, and which ones a reader cannot compare, such as readings from before and after a change of instrument.
+
+Then give each column of the data a row of its own in the dictionary:
+
+- **Name.** Copy the name exactly as the data file spells it.
+- **Meaning.** Say what was measured, and where, when, and how. A description that only repeats the name tells the reader nothing.
+- **Values.** For a measurement, give the units. Also give the smallest and the largest value that you expect, or the ones in the data if the data are final, and say which of the two you give. For a category, give the meaning of each code.
+- **Missing values.** Give each code for a missing value, and its reason.
+- **Source.** For a column that you computed, give the formula and the columns that it uses.
+
+If you do not know one of these facts, say so.
+
+A code that the dictionary leaves out can pass for a measurement. In the 2017–2018 data of the [National Health and Nutrition Examination Survey](https://www.cdc.gov/nchs/nhanes/index.html), the column `ALQ130` holds the average number of alcoholic drinks that a person had on the days when that person drank. The survey’s [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm) says that 777 means “refused” and 999 means “don’t know”. One person has the code 777, and five have the code 999. Someone who took those six entries for numbers of drinks would raise the mean of the 3,495 entries that are not blank by about 1.6 drinks.
+
+> **NOTE:**
+>
+> **Example 3 (Describing two columns of air quality data)**  
+>
+> R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have six columns. Two versions of a dictionary describe the columns `Ozone` and `Temp`.
+>
+> > ❌ [Table 1](#tbl-data-dictionary-names) describes the columns.
+> >
+> > | Name    | Meaning     | Values |
+> > |:--------|:------------|:-------|
+> > | `Ozone` | Ozone level | Number |
+> > | `Temp`  | Temperature | Number |
+> >
+> > Table 1: Two columns of the air quality data, described by their names.
+> >
+> > ✅ Each row is one day in New York, from May 1 to September 30, 1973. The columns `Month` and `Day` identify the row. The ozone and the temperature were measured at different places, so the temperature is not the one at the ozone monitor. R’s help page lists no wrong or doubtful values, and it does not say which instruments took the readings. [Table 2](#tbl-data-dictionary-meanings) describes the columns `Ozone` and `Temp`.
+> >
+> > | Name | Meaning | Values | Missing values |
+> > |:---|:---|:---|:---|
+> > | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | Parts per billion, 1 to 168 in the data | `NA` on 37 days, reason not given on R’s help page |
+> > | `Temp` | Highest temperature of the day at LaGuardia Airport | Degrees Fahrenheit, 56 to 97 in the data | None |
+> >
+> > Table 2: Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
+>
+> The ❌ version repeats the column names in other words. The ✅ version gives the place, the time, and the units of each column, and it warns a reader who wants to plot ozone against temperature. It also says what its author could not find out.
+
+Before you share the dictionary, give it to someone who has never worked with the data. Ask that person to explain one row of the data in full sentences. Each question that they ask you shows a fact that the dictionary leaves out.
+
+Keep the dictionary in a file of its own beside the data. When you change the data, update the dictionary in the same commit. The [chapter on `data-dict.yaml`](https://morrison-lab.github.io/wai/chapters/data-dict.html) in the lab’s notes on working with AI describes a file format for [data dictionaries](#def-data-dictionary) of Parquet files and database tables, and a program that checks the data against the dictionary.
+
+## 6.3 Write release notes for the user
 
 - Describe each change by its effect on the user, not by the file that changed.
 - Put breaking changes first, because the user must act on them.
@@ -137,4 +205,14 @@ Back to top
 
 ## References
 
+Buchanan, Erin M., Sarah E. Crain, Ari L. Cunningham, et al. 2021. “Getting Started Creating Data Dictionaries: How to Create a Shareable Data Set.” *Advances in Methods and Practices in Psychological Science* 4 (1). <https://doi.org/10.1177/2515245920928007>.
+
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
 Prana, Gede Artha Azriadi, Christoph Treude, Ferdian Thung, Thushari Atapattu, and David Lo. 2019. “Categorizing the Content of GitHub README Files.” *Empirical Software Engineering* 24 (3): 1296–327. <https://doi.org/10.1007/s10664-018-9660-3>.
+
+Wikipedia contributors. 2026a. *Codebook — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Codebook>.
+
+Wikipedia contributors. 2026b. *Data Dictionary — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Data_dictionary>.
+
+Wiktionary contributors. 2026. *Data Dictionary — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/data_dictionary>.

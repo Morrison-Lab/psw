@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 19:46:18 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 20:02:59 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1000,7 +1000,20 @@
 <li>where to find the full documentation, get help, and report a problem</li>
 <li>who maintains it, its license, and how to cite it and contribute</li>
 </ul>
-Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and define each variable with its units and missing-value codes.</li>
+Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and link its data dictionary. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> <!-- removed-content-ok: the units and the missing-value codes moved to the next entry --></li>
+<li>When you share a dataset, <a href="../chapters/software-text.html#data-dictionary">describe each variable in a data dictionary</a>: <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+<ul>
+<li>Say what one row of the data is, and which columns identify it.</li>
+<li>Say which values are wrong, doubtful, or not comparable with the others.</li>
+<li>Give each column of the data a row of its own.</li>
+<li>Copy each column’s name from the file, and say what was measured, and where, when, and how, not only the name in other words.</li>
+<li>For a measurement, give the units, with the smallest and largest value that you expect, or the ones in the data if the data are final, and say which of the two you give.</li>
+<li>For a category, give the meaning of each code.</li>
+<li>Give each missing-value code with its reason.</li>
+<li>For a column that you computed, give the formula and the columns that it uses.</li>
+<li>Say which of these facts you do not know.</li>
+</ul>
+Before you share the dictionary, ask someone who has never worked with the data to explain one row in full sentences. Keep the dictionary in its own file beside the data, and update both in the same commit.</li>
 <li><a href="../chapters/software-text.html#write-release-notes-for-the-user">Write release notes by their effect on the user</a>.</li>
 <li><a href="../chapters/software-text.html#decide-writing-style-here-not-by-imitation">Take each choice of writing style from this book</a>, not from a neighboring page. When the book does not cover the choice, open an <a href="https://github.com/Morrison-Lab/psw/issues">issue on psw</a> with your recommendation.</li>
 <li><a href="../chapters/software-text.html#check-cran-before-you-name-an-r-package">Check CRAN, its archive, and Bioconductor</a> before you propose a name for an R package.</li>

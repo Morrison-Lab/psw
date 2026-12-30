@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 19:46:18 (PST)
+Last modified: 2026-12-29 20:02:59 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Each rule is in one of three groups:
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
-| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 7 | 1 |
+| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 8 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
@@ -60,7 +60,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **212** | **129** |
+| **All chapters** | **152** | **213** | **129** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -238,6 +238,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for code review and software](chapters/software-text.llms.md) | [Comment code sparingly](chapters/software-text.llms.md#comment-code-sparingly) | A comment that repeats the words of the line under it |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Check CRAN before you name an R package](chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) | A new package whose name is already on CRAN |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Answer a newcomer’s questions in the README](chapters/software-text.llms.md#readme) | A README that names no license or a software README with no install command |
+| [Writing for code review and software](chapters/software-text.llms.md) | [Describe each variable in a data dictionary](chapters/software-text.llms.md#data-dictionary) | A data dictionary row whose description only repeats the column name |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Write release notes for the user](chapters/software-text.llms.md#write-release-notes-for-the-user) | A release note that names an internal function or file |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Nest document source files by heading level](chapters/software-text.llms.md#nest-document-source-files-by-heading-level) | An include file whose folder does not match its heading |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Distinguish estimands from estimators](chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators) | An estimator that is defined before its estimand |

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 19:46:18 (PST)
+Last modified: 2026-12-29 20:02:59 (PST)
 
 > **NOTE:**
 >
@@ -756,7 +756,19 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - where to find the full documentation, get help, and report a problem
   - who maintains it, its license, and how to cite it and contribute
 
-  Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and define each variable with its units and missing-value codes.
+  Keep it short, and link longer documents. Before you publish its commands, run them in a fresh clone on a computer or in a container that has never run the project. Update it in the same pull request as the change that makes it wrong. For the analysis behind a paper, also say how to get the data, the order of the scripts, which script makes each table and figure, and the software versions. For a dataset, also say who collected it, when, where, and how, how the files were made from the raw data, and what each file holds, and link its data dictionary.
+- When you share a dataset, [describe each variable in a data dictionary](../chapters/software-text.llms.md#data-dictionary):
+  - Say what one row of the data is, and which columns identify it.
+  - Say which values are wrong, doubtful, or not comparable with the others.
+  - Give each column of the data a row of its own.
+  - Copy each column’s name from the file, and say what was measured, and where, when, and how, not only the name in other words.
+  - For a measurement, give the units, with the smallest and largest value that you expect, or the ones in the data if the data are final, and say which of the two you give.
+  - For a category, give the meaning of each code.
+  - Give each missing-value code with its reason.
+  - For a column that you computed, give the formula and the columns that it uses.
+  - Say which of these facts you do not know.
+
+  Before you share the dictionary, ask someone who has never worked with the data to explain one row in full sentences. Keep the dictionary in its own file beside the data, and update both in the same commit.
 - [Write release notes by their effect on the user](../chapters/software-text.llms.md#write-release-notes-for-the-user).
 - [Take each choice of writing style from this book](../chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation), not from a neighboring page. When the book does not cover the choice, open an [issue on psw](https://github.com/Morrison-Lab/psw/issues) with your recommendation.
 - [Check CRAN, its archive, and Bioconductor](../chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) before you propose a name for an R package.
