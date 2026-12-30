@@ -1,0 +1,40 @@
+When a formula is built on a count,
+define the count first, with its own symbol,
+and then write the formula with that symbol (Ezra, 2026-12-30).
+A rate, a [proportion](@mds:def-proportion), and a mean over a group are all built on counts.
+The formula then reads the way its name does:
+a rate is one count divided by another.
+
+::: {#exm-count-symbol}
+
+### Defining an error rate
+
+<!-- no-figure: the example compares two ways to write one definition, so there is nothing to plot -->
+
+A [classifier](@sds:def-classification-rule) predicts the class $\outvari$ of each of $\nobs$ examples,
+and $\predval_{\iobs}$ denotes its [prediction](@lds:def-predicted-value) for example $\iobs$.
+The error rate is the fraction of the examples that the classifier gets wrong.
+
+> ❌ The error rate is
+> $$\frac{\nobs - \sumin \indicp{\predval_{\iobs} = \outvari}}{\nobs}.$$ {#eq-count-hidden}
+>
+> ✅ Let $\nobs_{\text{err}}$ be the number of examples that the classifier gets wrong:
+> $$\nobs_{\text{err}} \eqdef \sumin \indicp{\predval_{\iobs} \neq \outvari}.$$ {#eq-count-symbol}
+>
+> The error rate is
+> $$\frac{\nobs_{\text{err}}}{\nobs}.$$ {#eq-count-rate}
+
+The ❌ version hides the count inside the numerator,
+as the total minus the examples that the classifier gets right.
+The reader has to simplify the numerator to see that it counts the errors.
+The ✅ version counts the errors directly,
+and its fraction says what the words say: errors divided by examples.
+
+:::
+
+Define the count by [its most literal meaning](#define-a-symbol-by-its-literal-meaning),
+and state an equivalent form, such as the total minus the correct ones, as a [result](@mcs:def-result).
+Define the symbol even when only one formula uses it,
+because the formula is easier to read with the symbol than without it.
+When the count already has a symbol, use that one,
+such as $\nobs$ for the number of [observations](@sds:def-observation).

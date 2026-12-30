@@ -107,6 +107,7 @@ write-a-definition-with-an-expectation,Write a definition with an expectation op
 use-the-highest-level-macros,Write the defining expression with the highest-level macros available,defining-terms.qmd,use-the-highest-level-macros,2026-12-29,psw#1108,Manner,,check-macro-expansions,
 give-a-recurring-object-a-symbol,Give a definition a symbol when the object recurs in formulas,defining-terms.qmd,give-a-recurring-object-a-symbol,2026-12-29,psw#1108,Manner,,,no
 define-a-symbol-by-its-literal-meaning,"Define a new symbol by its most direct, literal meaning",defining-terms.qmd,define-a-symbol-by-its-literal-meaning,2026-12-29,psw#1108,Manner,,,no
+give-a-count-its-own-symbol,Give a count its own symbol,defining-terms.qmd,give-a-count-its-own-symbol,2026-12-30,psw#1142,Manner,,,A fraction whose numerator is a sum with no symbol of its own
 pair-each-term-with-its-symbol,Pair each technical term with its mathematical symbol,defining-terms.qmd,pair-each-term-with-its-symbol,2026-12-29,psw#1108,Quantity,,check-prose-symbols,
 reuse-the-introducing-notation,Reuse the notation and the concept names of the result that introduces an object,defining-terms.qmd,reuse-the-introducing-notation,2026-12-29,psw#1108,Manner,,,no
 provide-examples-and-counterexamples,Provide examples and counterexamples,defining-terms.qmd,provide-examples-and-counterexamples,2026-12-29,psw#1108,Quantity,,check-example-placement,
@@ -122,6 +123,7 @@ presenting-a-derivation-exercise-solution-theorem-proof,"Presenting a derivation
 start-from-the-side-that-simplifies,Start a derivation from the side that simplifies,defining-terms.qmd,start-from-the-side-that-simplifies,2026-12-02,psw#740,Quantity,shared/writing/math-derivation-steps.md,check-derivations check-avoided-words,
 stating-assumptions-before-using-them,Stating assumptions before using them,derivations.qmd,stating-assumptions-before-using-them,2026-10-15,psw#190,Manner,,,A step whose reason names an assumption that the text above it does not state
 choosing-the-verb-for-each-step-let-suppose-by-and-denote,"Choosing the verb for each step: let, suppose, by, and denote",derivations.qmd,choosing-the-verb-for-each-step-let-suppose-by-and-denote,2026-11-16,psw#671,,,check-avoided-words,
+introducing-a-symbol-in-its-own-sentence,Introducing a symbol in its own sentence,derivations.qmd,introducing-a-symbol-in-its-own-sentence,2026-12-30,psw#1142,Manner,,,"A sentence that opens with ""With"" and a formula followed by ""the"" or ""its"""
 separating-the-framing-from-the-conclusions,Separating the framing from the conclusions,derivations.qmd,separating-the-framing-from-the-conclusions,2026-11-05,psw#489,,,,no
 writing-a-quantitys-symbol-on-the-left,Writing a quantity's symbol on the left,derivations.qmd,writing-a-quantitys-symbol-on-the-left,2026-11-05,psw#489,,,check-gradient-lhs,
 one-operation-per-step,One operation per step,derivations.qmd,one-operation-per-step,2026-10-04,psw#88,,shared/writing/math-derivation-steps.md,check-derivations,
@@ -151,6 +153,7 @@ key-every-encoding,Key every style a figure uses,figures-and-tables.qmd,key-ever
 sec-misleading-scales,Match sizes on the page to the numbers,figures-and-tables.qmd,sec-misleading-scales,2026-12-25,psw#959,,,,A bar chart whose axis does not include zero
 sec-color-maps,Match the color map to the data,figures-and-tables.qmd,sec-color-maps,2026-12-25,psw#959,,,,A rainbow color map in the code of a figure
 label-variables-in-plain-words,Label variables in plain words,figures-and-tables.qmd,label-variables-in-plain-words,2026-10-05,psw#110,,shared/writing/axis-tick-labels.md,check-axis-titles,
+sec-variable-roles,Show each variable's role in a figure of a model,figures-and-tables.qmd,sec-variable-roles,2026-12-30,psw#1142,,,,no
 captions-are-captions-not-headings,"Captions are captions, not headings",figures-and-tables.qmd,captions-are-captions-not-headings,2026-10-02,psw#74,,shared/writing/quarto-figure-captions.md,check-table-captions,
 sec-describe-what-is-visible,Describe what the reader sees in a caption,figures-and-tables.qmd,sec-describe-what-is-visible,2026-12-27,psw#1056,,shared/writing/quarto-figure-captions.md,,no
 sec-combine-panels,Combine panels with Quarto layout or in code,figures-and-tables.qmd,sec-combine-panels,2026-11-11,psw#579,,,,A chunk with `fig-subcap` inside a parent figure div

@@ -31,6 +31,10 @@ and the [Presenting a derivation](defining-terms.qmd#presenting-a-derivation-exe
 
 {{< include notation/verbs-for-each-step.qmd >}}
 
+## Introducing a symbol in its own sentence {#introducing-a-symbol-in-its-own-sentence}
+
+{{< include notation/introduce-with-let.qmd >}}
+
 ## Separating the framing from the conclusions
 
 {{< include notation/framing-apart-from-conclusions.qmd >}}

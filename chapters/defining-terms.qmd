@@ -295,6 +295,12 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
+### Give a count its own symbol {#give-a-count-its-own-symbol}
+
+{{< include defining-terms/give-a-count-its-own-symbol.qmd >}}
+
+{{< slidebreak >}}
+
 ### Pair each technical term with its mathematical symbol {#pair-each-term-with-its-symbol}
 
 {{< include defining-terms/pair-each-term-with-its-symbol.qmd >}}

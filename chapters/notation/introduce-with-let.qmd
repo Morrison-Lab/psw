@@ -1,0 +1,34 @@
+Give each new symbol a sentence of its own that begins with "let",
+and use the symbol in the next sentence.
+Do not introduce a symbol in an opening phrase that has no verb,
+such as "With $\covmat$ its [covariance matrix](@pds:def-cov-vec-x)" (Ezra, 2026-12-30).
+
+In that phrase, "with" can mean "having", "using", or "given that",
+and nothing says that the words after the symbol define it.
+The reader has to supply the missing verb
+before the main [statement](@mcs:def-proposition) makes sense,
+and that statement is often a displayed equation.
+In "Let $\covmat$ be its covariance matrix", the verb states the relation.
+
+::: {#exm-introduce-with-let}
+
+### Introducing a matrix before a formula
+
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about how to word the introduction of a symbol, so there is nothing to plot -->
+
+> ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$,
+> the [variance](@pds:def-variance) of the linear combination $\va \' \vX$ is $\va \' \covmat \va$.
+>
+> ✅ Let $\covmat$ be the covariance matrix of the random vector $\vX$.
+> Then the variance of the linear combination $\va \' \vX$ is $\va \' \covmat \va$.
+
+The ❌ version defines $\covmat$ and uses it in one sentence,
+and the definition has no verb.
+The ✅ version defines $\covmat$ in one sentence and uses it in the next.
+
+:::
+
+The rule covers "with" only where it introduces a symbol without a verb.
+"With" keeps its ordinary uses,
+such as "a [matrix](@lads:def-matrix) with $\nobs$ rows" and "with [probability](@pds:def-probability) $\prob$".
