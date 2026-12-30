@@ -10,7 +10,7 @@ So give the facts in this order:
 [Press release](#def-press-release)s and news stories already follow this pattern:
 nearly all of them state their main claim first [@sumner2014exaggeration].
 
-A [plain-language summary](manuscript-submission.qmd#def-plain-language-summary) that is printed with a paper is an exception.
+A [plain-language summary](manuscript-submission.qmd#def-plain-language-summary) is an exception.
 Its readers have already chosen the paper,
 so open it with the question.
 
@@ -30,9 +30,12 @@ Make the first sentence state the finding itself.
 > Now the final report of a large study of aspirin has been published.
 >
 > ✅ Taking an aspirin every other day lowered the number of heart attacks among male doctors.
-> The study followed 22,071 doctors in the United States for about five years.
-> Chance decided which of them got aspirin
-> and which got a placebo, a pill with no drug in it.
+> Of every 1,000 men who took aspirin,
+> about 13 had a heart attack within five years,
+> compared with about 22 of every 1,000 who took a placebo, a pill with no drug in it.
+> Ulcers were a little more common with aspirin.
+> The study followed 22,071 doctors in the United States,
+> and chance decided which of them got aspirin.
 > The study did not show whether aspirin prevents deaths from heart disease and stroke.
 > The researchers tested aspirin
 > because it slows blood clotting,
@@ -40,5 +43,7 @@ Make the first sentence state the finding itself.
 
 A reader who stops after the first sentence of the ❌ version learns nothing about the study.
 A reader who stops after the first sentence of the ✅ version knows the finding and whom it is about.
+The ✅ version is only the opening of the news item:
+the rest gives the count of ulcers, the uncertainty, the source of the money, and a link to the paper.
 
 :::

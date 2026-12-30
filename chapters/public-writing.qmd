@@ -30,7 +30,7 @@ who often start from one kind of text:
 <!-- def-prose-ok: a kind of text, which has no mathematical form -->
 A **press release**, or **news release**,
 is a message that an organization sends to journalists
-so that they can report it
+so that they can report the news in it
 [@wiktionary_press_release; @wikipedia_press_release].
 
 :::
@@ -51,10 +51,10 @@ Follow both here too.
 The rules below come on top of those two sets.
 
 Most of the examples use the Physicians' Health Study,
-which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo
+which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo, a pill with no drug in it,
 and followed them for about five years [@steering1989final].
 The quoted sentences are ours,
-written as if the study had come out that month.
+written as if the study had just come out.
 They are not medical advice.
 In 2022, a task force on prevention in the United States recommended
 that people aged 60 or older not start taking aspirin to prevent a first heart attack or stroke [@uspstf2022aspirin].

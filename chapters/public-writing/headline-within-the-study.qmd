@@ -7,8 +7,11 @@ Check your headline and your first two sentences for each one:
 
 - **A cause, when the study found an association:**
   33% of the press releases about observational studies made a stronger causal claim than the paper did.
-  Use a verb such as "lowers" or "prevents" only when the paper makes a causal claim
-  (see the [State a causal aim as causal](manuscript-submission.qmd#causal-claims) section).
+  Put a verb such as "lowers" or "prevents" in the headline
+  only if the study randomized and the paper makes the same causal claim.
+  Without randomization, a causal verb needs a sentence that names the assumptions,
+  as the [State a causal aim as causal](manuscript-submission.qmd#causal-claims) section says,
+  and a headline has no room for one.
   Do not rely on a softer verb to warn the reader.
   In four experiments, readers did not consistently tell "might cause" from "linked" or "associated with" [@adams2017headlines].
   If the study cannot show a cause,
@@ -18,9 +21,10 @@ Check your headline and your first two sentences for each one:
   40% of the press releases gave more direct advice than the paper did.
   Give only the advice that the paper gives,
   and address it to the same people.
-- **People, when the study used animals or cells:**
-  36% of the press releases about such studies made a stronger claim about people than the paper did.
-  Name the animal or the cells in the headline.
+- **People, when the study used none:**
+  36% of the press releases about studies of animals, cells, or computer simulations
+  made a stronger claim about people than the paper did.
+  Name the animal, the cells, or the simulation in the headline.
 
 Overstatements were much more common in the news
 when the press release already held them.

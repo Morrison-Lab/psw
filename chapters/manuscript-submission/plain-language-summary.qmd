@@ -13,11 +13,7 @@ such as patients, journalists, and policy makers
 
 :::
 
-A text for the public that does not appear beside the paper, such as a press release, <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
-needs the rules of the [Writing for the public](public-writing.qmd) chapter too,
-and it [opens with the finding](public-writing.qmd#open-with-the-finding) instead of the question.
-
-Draft the summary as a new text.
+Write it as a new text.
 An abstract with a few words swapped still has the abstract's order, detail, and assumptions about the reader.
 
 - **Follow the instructions for length**:
@@ -40,6 +36,14 @@ An abstract with a few words swapped still has the abstract's order, detail, and
 - **Ask someone from outside the field to read it**:
   Use the [paraphrase test](inclusive-writing.qmd#test-your-writing-with-a-reader),
   and rewrite each part that the reader explains differently from what you meant.
+
+The rules of the [Writing for the public](public-writing.qmd) chapter apply to this summary too,
+with two exceptions:
+
+- Open the summary with the question.
+  Other texts for the public [open with the finding](public-writing.qmd#open-with-the-finding).
+- Beside the paper, leave out [who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands),
+  because the paper gives those facts.
 
 ::: {#exm-plain-language-summary}
 

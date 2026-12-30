@@ -1,14 +1,15 @@
 A journalist with a deadline may work from the [press release](#def-press-release) alone.
 @schwartz2012influence compared press releases from medical journals with the newspaper stories about the same papers.
-The stories held a fact more often when the press release gave it:
+The stories held a fact more often
+when the press release gave it:
 
 | Fact in the story | Press release gave it | Press release left it out |
 |---|---|---|
 | Absolute [risk](@rme:def-risk-epi)s | 53% | 9% |
-| Harms, for a treatment that helped | 68% | 24% |
-| A limitation | 48% | 16% |
+| Harms, or a statement that there were none | 68% | 24% |
+| An important limitation | 48% | 16% |
 
-: Percentage of newspaper stories that reported each fact {#tbl-press-release-facts}
+: Percentage of newspaper stories that reported each fact, among stories about papers that had one to report {#tbl-press-release-facts}
 
 The study did not assign the press releases at random,
 so other differences between the papers may explain part of the gap.
@@ -16,14 +17,14 @@ so other differences between the papers may explain part of the gap.
 Include at least:
 
 - a [headline that stays within the study](#headline-within-the-study);
-- the finding, with its [counts](#risk-as-a-count);
+- the finding, with its [counts](#risk-as-a-count) if it is about a risk, or its main number if not;
 - who or what was studied, how many, and for how long;
-- the harms, or a sentence that says that the study did not measure them;
+- for a treatment, the harms, or a sentence that says that the study found none or did not measure them;
 - [what you do not know](#say-what-you-do-not-know), beside the finding;
 - [who checked the study, who paid for it, and how it compares with earlier ones](#where-the-study-stands);
-- a link to the paper, or a copy if the paper is not out yet;
+- a link to the paper, or a copy before the paper is out;
 - the name of an author who will answer questions on the day, with a phone number and an email address;
-- the first day and hour when journalists may publish.
+- the first day and hour when journalists may publish, or a statement that they may publish now.
 
 Two more rules apply:
 

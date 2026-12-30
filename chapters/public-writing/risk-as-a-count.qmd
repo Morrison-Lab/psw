@@ -3,14 +3,16 @@ The [Give absolute effects beside relative ones](reporting-statistics.qmd#absolu
 In a text for the public, put the counts first:
 
 - **Say how many people out of a round number, over what time.**
-  Use the same round number for every group and every outcome.
+  Use the same round number for every group and every outcome,
+  and choose one large enough that the rarest outcome is at least 1.
 - **Give the count without the treatment or the exposure too.**
   It shows the reader how common the outcome is.
 - **Describe benefits and harms in the same form.**
   "44% fewer heart attacks, and 3 more ulcers in 1,000 men" makes the benefit look larger beside the harm.
 - **Put any relative change after the counts.**
   In a review of 35 studies, people judged the same benefit to be larger
-  when they read it as a relative reduction than when they read it as an absolute one [@akl2011formats].
+  when they read it as a relative reduction, such as "44% fewer",
+  than when they read it as an absolute one, such as "9 fewer in every 1,000" [@akl2011formats].
   They also found the relative reduction more persuasive,
   but they did not understand it better.
 
@@ -30,12 +32,15 @@ The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) s
 > ✅ Of every 1,000 men given a placebo, about 22 had a heart attack within five years.
 > Of every 1,000 men given aspirin, about 13 did.
 > Ulcers were a little more common with aspirin:
-> about 15 of every 1,000 men had one,
+> about 15 of every 1,000 men had one within five years,
 > compared with about 13 of every 1,000 given a placebo.
+> More men given aspirin also needed a blood transfusion.
 
 The ❌ version gives the benefit as a relative change
 and the harm as an opinion.
 The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men.
+The paper's abstract gives no count of the transfusions,
+so the authors would add that count from their data.
 The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
 
 :::

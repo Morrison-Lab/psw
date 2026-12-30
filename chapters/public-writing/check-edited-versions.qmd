@@ -13,7 +13,8 @@ Look at these parts first:
 - the words for who was studied;
 - each limit that the first version stated.
 
-Do not approve the text until each difference is fixed.
+Fix each difference that changes a claim or drops a limit,
+and only then approve the text.
 
 A journalist's story is different,
 because the journalist decides what it says:
@@ -47,14 +48,20 @@ A journalist asks, "Should everyone take aspirin?"
 > ❌ Aspirin clearly prevents heart attacks.
 > Of course, we studied only male doctors, and there were some side effects.
 >
-> ✅ Our study cannot answer that for everyone,
+> ✅ Our study cannot say whether everyone should take aspirin,
 > because we studied only male doctors.
-> Among those doctors, aspirin lowered the number of heart attacks,
-> but we could not tell whether it lowered the number of deaths from heart disease and stroke.
+> Of every 1,000 male doctors who took aspirin in our study,
+> about 13 had a heart attack within five years,
+> compared with about 22 of every 1,000 who took a placebo.
+> Of every 1,000 male doctors who took aspirin in our study,
+> about 15 had an ulcer within five years,
+> compared with about 13 of every 1,000 who took a placebo.
+> Too few of the male doctors in our study died of heart disease or stroke
+> to show whether aspirin prevents those deaths.
 
 A story could quote the first sentence of the ❌ answer alone,
 and the limits would be lost.
-Each sentence of the ✅ answer names the doctors,
+Each sentence of the ✅ answer says who was studied,
 so it stays true
 when it is quoted alone.
 
