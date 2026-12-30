@@ -371,6 +371,13 @@ each-possible-answer,Say what you would conclude from each possible answer,resea
 same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
 sec-slide-deck-guidelines,Guidelines for slide decks,slides-posters-figures.qmd,sec-slide-deck-guidelines,2026-10-12,psw#167,,,,"A slide that holds too many words, or a deck with no slide numbers"
 sec-poster-guidelines,Guidelines for posters,slides-posters-figures.qmd,sec-poster-guidelines,2026-12-25,psw#954,,,,A poster with too many words or with small text
+open-with-the-finding,Open with the finding,public-writing.qmd,open-with-the-finding,2026-12-29,psw#1132,,,,"A first sentence that says only that a study was published"
+headline-within-the-study,Keep the headline within what the study shows,public-writing.qmd,headline-within-the-study,2026-12-29,psw#1132,,,,no
+risk-as-a-count,Give a risk as a count of people,public-writing.qmd,risk-as-a-count,2026-12-29,psw#1132,,,,A percentage reduction with no count in the same paragraph
+say-what-you-do-not-know,Say what you do not know in the main text,public-writing.qmd,say-what-you-do-not-know,2026-12-29,psw#1132,,,,"""More research is needed"""
+where-the-study-stands,"Say who checked the study, who paid for it, and what earlier studies found",public-writing.qmd,where-the-study-stands,2026-12-29,psw#1132,,,,no
+press-release-contents,Put the facts that a journalist needs in the press release,public-writing.qmd,press-release-contents,2026-12-29,psw#1132,,,,"A press release with no link to the paper, or no contact"
+check-edited-versions,Compare every edited version with the paper,public-writing.qmd,check-edited-versions,2026-12-29,psw#1132,,,,no
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
 settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
 decide-writing-style-here-not-by-imitation,"Decide writing style here, not by imitation",software-text.qmd,decide-writing-style-here-not-by-imitation,2026-11-10,psw#562,,shared/workflow/ad-hoc-choices-are-not-conventions.md,,no

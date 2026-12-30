@@ -1,0 +1,62 @@
+A reader may see only the headline,
+so it has to be true when it stands alone.
+
+@sumner2014exaggeration compared 462 [press release](#def-press-release)s from British universities with the papers that they described.
+Three kinds of overstatement were common.
+Check your headline and your first two sentences for each one:
+
+- **A cause, when the study found an association:**
+  33% of the press releases about observational studies made a stronger causal claim than the paper did.
+  Use a verb such as "lowers" or "prevents" only when the paper makes a causal claim
+  (see the [State a causal aim as causal](manuscript-submission.qmd#causal-claims) section).
+  Do not rely on a softer verb to warn the reader.
+  In four experiments, readers did not consistently tell "might cause" from "linked" or "associated with" [@adams2017headlines].
+  If the study cannot show a cause,
+  say so in a sentence of its own.
+- **Advice that the paper does not give:**
+  where the paper, the press release, or the news gave any advice,
+  40% of the press releases gave more direct advice than the paper did.
+  Give only the advice that the paper gives,
+  and address it to the same people.
+- **People, when the study used animals or cells:**
+  36% of the press releases about such studies made a stronger claim about people than the paper did.
+  Name the animal or the cells in the headline.
+
+Overstatements were much more common in the news
+when the press release already held them.
+For causal claims, 81% of news stories overstated the claim
+when the press release did,
+and 18% did
+when the press release did not.
+The study compared texts that already existed,
+so it does not prove that the press releases caused the difference.
+A later study by the same group found the same pattern for causal claims and for animal studies,
+but not for advice [@bratton2019replication].
+Neither study found clear evidence
+that an overstated press release gets more news coverage.
+
+::: {#exm-headline-within-the-study}
+
+# Writing a headline about an animal study
+
+<!-- no-figure: the example compares two headlines -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- ToothGrowth in R, t.test(len ~ supp) at each dose: difference 5.25 (1.72 to 8.78) at 0.5 mg, 5.93 (2.80 to 9.06) at 1 mg, and -0.08 (-3.80 to 3.64) at 2 mg. -->
+
+R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) give the length of the cells that grow teeth
+in 60 guinea pigs.
+Each animal got one of three doses of vitamin C,
+either as orange juice or as pure vitamin C.
+
+> ❌ Drink orange juice for stronger teeth
+>
+> ✅ Guinea pigs given orange juice had longer tooth-growing cells than those given pure vitamin C, at two of three doses
+
+The ❌ headline gives advice to people,
+although the study tested guinea pigs.
+It also says "stronger",
+although the study measured length.
+The first paragraph under the ✅ headline should add
+that the study did not test people.
+
+:::

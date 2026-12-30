@@ -1,0 +1,41 @@
+A reader who sees "44% fewer heart attacks" cannot tell how many heart attacks there were.
+The [Give absolute effects beside relative ones](reporting-statistics.qmd#absolute-and-relative) section asks a paper for both kinds of number.
+In a text for the public, put the counts first:
+
+- **Say how many people out of a round number, over what time.**
+  Use the same round number for every group and every outcome.
+- **Give the count without the treatment or the exposure too.**
+  It shows the reader how common the outcome is.
+- **Describe benefits and harms in the same form.**
+  "44% fewer heart attacks, and 3 more ulcers in 1,000 men" makes the benefit look larger beside the harm.
+- **Put any relative change after the counts.**
+  In a review of 35 studies, people judged the same benefit to be larger
+  when they read it as a relative reduction than when they read it as an absolute one [@akl2011formats].
+  They also found the relative reduction more persuasive,
+  but they did not understand it better.
+
+The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) section covers the evidence on counts and percentages.
+
+::: {#exm-risk-as-a-count}
+
+# Describing a benefit and a harm
+
+<!-- no-figure: the example compares two short texts -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- Heart attack rates per 100,000 per year, times 60.2 months of average follow-up: 254.8 and 439.7 give 12.8 and 22.1 per 1,000. Ulcers: 169 of 11,037 and 138 of 11,034 give 15.3 and 12.5 per 1,000. -->
+
+> ❌ Aspirin cut the risk of heart attack almost in half,
+> with only a slight increase in ulcers.
+>
+> ✅ Of every 1,000 men given a placebo, about 22 had a heart attack within five years.
+> Of every 1,000 men given aspirin, about 13 did.
+> Ulcers were a little more common with aspirin:
+> about 15 of every 1,000 men had one,
+> compared with about 13 of every 1,000 given a placebo.
+
+The ❌ version gives the benefit as a relative change
+and the harm as an opinion.
+The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men.
+The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
+
+:::

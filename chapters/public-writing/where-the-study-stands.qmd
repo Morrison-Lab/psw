@@ -1,0 +1,45 @@
+Readers outside research cannot tell a finished, checked study from a first report.
+Tell them in plain sentences:
+
+- **Whether other scientists have checked the study.**
+  Do not rely on the word "preprint".
+  In one experiment, calling a study a preprint did not change how readers judged it,
+  and readers' answers showed that they did not know the word well [@ratcliff2024preprint].
+  Write "Other scientists have not yet reviewed this study" instead.
+- **What kind of study it is, and on whom or what.**
+  Press offices in the United Kingdom can use [a set of labels](https://acmedsci.ac.uk/more/news/communicating-medical-science-new-press-release-labelling-system-launched) for the top of a [press release](#def-press-release):
+  one for peer review, one for the kind of evidence,
+  and one for people, animals, or cells.
+- **What earlier studies found.**
+  Include the ones that disagree with yours.
+  If yours is the first study of the question,
+  say that one study does not settle it.
+- **Who paid for the study, and who else had an interest in the finding.**
+  Of 68 press releases from medical journals, only 2 named the source of the money [@schwartz2012influence].
+- **Where to read the paper.**
+  Link it,
+  and warn the reader about any charge.
+
+::: {#exm-where-the-study-stands}
+
+# Placing a trial among earlier studies
+
+<!-- no-figure: the example shows one short text -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- peto1988randomised, abstract: 5139 doctors, six years; no significant difference in nonfatal myocardial infarction or stroke; the lower confidence limit was a 25% reduction. Money and pills: the study's own page, phs.bwh.harvard.edu/phs1.htm. -->
+
+> ❌ This landmark study proves that aspirin prevents heart attacks.
+>
+> ✅ Other scientists reviewed the study before *The New England Journal of Medicine* published it.
+> It is a randomized trial in people:
+> chance decided who got aspirin.
+> A smaller trial of 5,139 male doctors in Britain, published in 1988,
+> did not find a clear drop in heart attacks and strokes,
+> but it could not rule out a drop of one quarter [@peto1988randomised].
+> The National Institutes of Health paid for the new study,
+> and the company Bristol-Myers [supplied the aspirin](https://phs.bwh.harvard.edu/phs1.htm).
+> [Read the paper](https://doi.org/10.1056/NEJM198907203210301).
+
+The ❌ version hides the earlier trial and says "proves" about one study.
+
+:::

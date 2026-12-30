@@ -1,0 +1,87 @@
+---
+title: "Writing for the public"
+format:
+  html: default
+  revealjs:
+    output-file: public-writing-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: public-writing-handout.pdf
+  docx:
+    output-file: public-writing.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of short texts, which no figure shows -->
+
+Research reaches the public through texts such as a page on a lab's website, a post, an answer to a journalist, or a press release.
+
+<!-- check-example-placement: allow: the examples in later sections illustrate the rules, and the opening list gives instances of the term -->
+::: {#def-press-release}
+
+# Press release, news release
+
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **press release**, or **news release**,
+is a statement that an organization sends to journalists
+so that they can report it [@wiktionary_press_release; @wikipedia_press_release].
+
+:::
+
+Two facts make these texts different from a paper:
+
+- Most of their readers will never open the paper,
+  so the text has to carry its own limits.
+- Other people shorten and reword them,
+  so an overstatement can spread.
+
+The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) section says how to retell one paper in everyday words,
+and the [Writing for every reader](inclusive-writing.qmd) chapter covers words and sentences.
+Follow both here too.
+This chapter adds the rules that a text for the public needs besides those.
+
+Most of the examples use the Physicians' Health Study,
+which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo
+and followed them for about five years [@steering1989final].
+The quoted sentences are ours,
+written as if the study had just been published in 1989.
+They are not medical advice.
+In 2022, a task force on prevention in the United States recommended
+that people aged 60 or older not start taking aspirin to prevent a first heart attack or stroke [@uspstf2022aspirin].
+
+# Say what the study found
+
+## Open with the finding {#open-with-the-finding}
+
+{{< include public-writing/open-with-the-finding.qmd >}}
+
+## Keep the headline within what the study shows {#headline-within-the-study}
+
+{{< include public-writing/headline-within-the-study.qmd >}}
+
+## Give a risk as a count of people {#risk-as-a-count}
+
+{{< include public-writing/risk-as-a-count.qmd >}}
+
+# Say how far to trust it
+
+## Say what you do not know in the main text {#say-what-you-do-not-know}
+
+{{< include public-writing/say-what-you-do-not-know.qmd >}}
+
+## Say who checked the study, who paid for it, and what earlier studies found {#where-the-study-stands}
+
+{{< include public-writing/where-the-study-stands.qmd >}}
+
+# Work with journalists
+
+## Put the facts that a journalist needs in the press release {#press-release-contents}
+
+{{< include public-writing/press-release-contents.qmd >}}
+
+## Compare every edited version with the paper {#check-edited-versions}
+
+{{< include public-writing/check-edited-versions.qmd >}}

@@ -36,6 +36,7 @@ project:
     - "!chapters/paper-organization/"
     - "!chapters/naming-terms/"
     - "!chapters/peer-reviews/"
+    - "!chapters/public-writing/"
     - "!chapters/referring-to-terms/"
     - "!chapters/research-proposals/"
     - "!chapters/slides-posters-figures/"
@@ -139,6 +140,7 @@ website:
           - chapters/answering-reviewers.qmd
           - chapters/research-proposals.qmd
           - chapters/slides-posters-figures.qmd
+          - chapters/public-writing.qmd
       - section: "The writing process"
         contents:
           - chapters/writing-to-think.qmd

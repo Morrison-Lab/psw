@@ -1,0 +1,37 @@
+A journalist with a deadline may work from the [press release](#def-press-release) alone.
+@schwartz2012influence compared press releases from medical journals with the newspaper stories about the same papers.
+The stories held a fact more often when the press release gave it:
+
+| Fact in the story | Press release gave it | Press release left it out |
+|---|---|---|
+| Absolute risks | 53% | 9% |
+| Harms, for a treatment that helped | 68% | 24% |
+| A limitation | 48% | 16% |
+
+: Percentage of newspaper stories that reported each fact {#tbl-press-release-facts}
+
+The study did not assign the press releases at random,
+so other differences between the papers may explain part of the gap.
+
+Include at least:
+
+- a [headline that stays within the study](#headline-within-the-study);
+- the finding, with its [counts](#risk-as-a-count);
+- who or what was studied, how many, and for how long;
+- the harms, or a sentence that says that the study did not measure them;
+- [what you do not know](#say-what-you-do-not-know), beside the finding;
+- [who checked the study, who paid for it, and what earlier studies found](#where-the-study-stands);
+- a link to the paper, or a copy if the paper is not out yet;
+- the name of an author who will answer questions on the day, with a phone number and an email address;
+- the first day and hour when journalists may publish.
+
+Two more rules apply:
+
+- **Hold a quotation to the same standard as the text.**
+  "This will change medicine" is still an overstatement
+  when an author says it.
+  Use the quotation to explain or to judge the finding,
+  not to repeat it.
+- **Ask the journal before you send anything.**
+  Many medical journals set an embargo, a time before which nobody may report the paper,
+  and expect authors not to publicize it until then [@icmje2026recommendations].

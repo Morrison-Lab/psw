@@ -1,0 +1,49 @@
+Put the uncertainty next to the finding that it affects,
+not in a last paragraph that the reader may never reach.
+Say three things:
+
+- **How far off the number could be.**
+  Give the lowest and the highest value that fit the data.
+  Leave out the words "confidence interval" and "statistically significant",
+  because both have [a technical meaning that differs from the everyday one](inclusive-writing.qmd#say-when-a-common-word-has-a-technical-meaning).
+- **Which question the study could not answer,** and why.
+- **Which people or places the study did not cover.**
+
+"More research is needed" fits every study,
+so it tells the reader nothing about this one.
+
+Researchers may fear that a caution will cost them readers or trust.
+The evidence is mixed:
+
+- In four experiments, news reports with a caution interested readers as much as reports without one [@bott2019caveats].
+- In five experiments with 5,780 people,
+  stating the uncertainty of a number lowered trust in it only a little,
+  and less when the uncertainty was given as a number than in words [@vanderbles2020effects].
+- In one experiment from 2021, cautious wording in a news article about a COVID-19 vaccine study
+  lowered readers' trust in the scientists and their intention to be vaccinated [@ratcliff2024preprint].
+
+This guide asks for the caution
+even if it costs some trust,
+because a reader who learns of the uncertainty later has been misled.
+
+::: {#exm-say-what-you-do-not-know}
+
+# Stating the uncertainty of a trial
+
+<!-- no-figure: the example compares two short texts -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The placebo counts per 1,000 (22.06 heart attacks and 12.51 ulcers) times one minus the published limits of the relative risks: 0.45 to 0.70 gives 12.1 to 6.6 fewer heart attacks, and 0.98 to 1.53 gives 0.3 fewer to 6.6 more ulcers. -->
+
+These texts follow the ✅ version of @exm-risk-as-a-count.
+
+> ❌ These promising findings are statistically significant, but more research is needed.
+>
+> ✅ These counts are estimates.
+> For heart attacks, the data fit anything from about 7 to about 12 fewer in every 1,000 men given aspirin.
+> For ulcers, the data fit anything from no increase to about 7 more.
+> Too few men had a stroke or died of heart disease
+> for the study to say whether aspirin changes those risks.
+> All the participants were male doctors,
+> so the study cannot say what aspirin does for women.
+
+:::
