@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 21:00:32 (PST)
+Last modified: 2026-12-29 21:32:46 (PST)
 
 > **NOTE:**
 >
@@ -97,9 +97,9 @@ The [Plain-language summary](../chapters/manuscript-submission.llms.md#plain-lan
 >
 > > ❌ Aspirin cut the [risk](https://morrison-lab.github.io/rme/chapters/binary-outcome-associations.html#def-risk-epi) of heart attack almost in half, with only a slight increase in ulcers.
 > >
-> > ✅ Of every 1,000 men given a placebo, about 22 had a heart attack within five years. Of every 1,000 men given aspirin, about 13 did. Ulcers were a little more common with aspirin: about 15 of every 1,000 men had one within five years, compared with about 13 of every 1,000 given a placebo. More men given aspirin also needed a blood transfusion.
+> > ✅ Of every 1,000 men given a placebo, about 22 had a heart attack within five years. Of every 1,000 men given aspirin, about 13 did. Ulcers were a little more common with aspirin: about 15 of every 1,000 men had one within five years, compared with about 13 of every 1,000 given a placebo.
 >
-> The ❌ version gives the benefit as a relative change and the harm as an opinion. The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men. The paper’s abstract gives no count of the transfusions, so the authors would add that count from their data. The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
+> The ❌ version gives the benefit as a relative change and the harm as an opinion. The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men. Ulcers were not the only harm: more men given aspirin also needed a blood transfusion. The paper’s abstract gives no counts of the transfusions, so the example leaves them out. The authors, who have those counts, should add them for both groups. The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
 
 # 2 Say how far to trust it
 
@@ -136,7 +136,7 @@ This guide asks for the caution even if it lowers trust, because a reader who le
 A reader outside research may not know whether a study is finished and checked or only a first report. State these facts in plain sentences:
 
 - **Whether other scientists have checked the study.** Do not rely on the word “preprint”, which means a paper posted before other scientists have reviewed it. In one experiment, calling a study a preprint did not change how readers judged it, and readers’ answers showed that they did not know the word well ([Ratcliff et al. 2024](#ref-ratcliff2024preprint)). Write “Other scientists have not yet reviewed this study” instead.
-- **What kind of study it is, and on whom or what.** Press offices in the United Kingdom can use [a set of labels](https://acmedsci.ac.uk/more/news/communicating-medical-science-new-press-release-labelling-system-launched) for the top of a [press release](#def-press-release): one for peer review, one for the kind of evidence, and one for people, animals, or cells.
+- **What kind of study it is, and on whom or what.** Press offices in the United Kingdom can use a set of labels for the top of a [press release](#def-press-release) ([Academy of Medical Sciences 2018](#ref-acmedsci2018labels)): one for peer review, one for the kind of evidence, and one for people, animals, or cells.
 - **How the finding compares with those of earlier studies.** Include the ones that disagree with yours. If yours is the first study of the question, say that one study does not settle it.
 - **Who paid for the study, and who else had an interest in the finding.** Of 68 press releases from medical journals, only 2 named the source of the money ([Schwartz et al. 2012](#ref-schwartz2012influence)).
 - **Where to read the paper.** Link it, and warn the reader about any charge.
@@ -149,9 +149,9 @@ A [plain-language summary](../chapters/manuscript-submission.llms.md#def-plain-l
 >
 > > ❌ This landmark study proves that aspirin prevents heart attacks.
 > >
-> > ✅ The study appeared in *The New England Journal of Medicine*, which asks other scientists to review a study before it publishes one. It is a randomized trial in people: chance decided who got aspirin. A smaller trial of 5,139 male doctors in Britain, published in 1988, did not find a clear drop in heart attacks and strokes, but it could not rule out a drop of one quarter ([Peto et al. 1988](#ref-peto1988randomised)). The National Institutes of Health paid for the new study, and the company Bristol-Myers [supplied the aspirin](https://phs.bwh.harvard.edu/phs1.htm). [Read the paper](https://doi.org/10.1056/NEJM198907203210301). The journal may charge you for it.
+> > ✅ The study appeared in *The New England Journal of Medicine*, which asks other scientists to review a study before it publishes one. It is a randomized trial in people: chance decided who got aspirin. A smaller trial of 5,139 male doctors in Britain, published in 1988, did not find a clear drop in heart attacks and strokes, but it could not rule out a drop of one quarter ([Peto et al. 1988](#ref-peto1988randomised)). The National Institutes of Health paid for the new study, and the company Bristol-Myers [supplied the aspirin](https://phs.bwh.harvard.edu/phs1.htm). The journal may charge you to read the paper ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
-> The ❌ version hides the earlier trial and says “proves” about one study.
+> The ❌ version hides the earlier trial and says “proves” about one study. On a web page, each citation in the ✅ version would be a link to the paper.
 
 # 3 Work with journalists
 
@@ -194,7 +194,7 @@ A press officer, an editor, or a coauthor may change your text to make it shorte
 Compare each version with the paper, one claim at a time, as the [Check each summary against the text it summarizes](../chapters/supporting-claims.llms.md#check-summaries) section shows. Look at these parts first:
 
 - the headline, the picture, and its caption;
-- every verb that links a cause to an effect, such as “causes” or “is linked to”;
+- every verb that relates a treatment or an exposure to an outcome, such as “prevents”, “causes”, or “is linked to”;
 - every number, with its group and its period;
 - the words for who was studied;
 - each limit that the first version stated.
@@ -222,6 +222,8 @@ A journalist’s story is different, because the journalist decides what it says
 Back to top
 
 ## References
+
+Academy of Medical Sciences. 2018. *Communicating Medical Science: New Press Release Labelling System Launched*. <https://acmedsci.ac.uk/more/news/communicating-medical-science-new-press-release-labelling-system-launched>.
 
 Adams, Rachel C., Petroc Sumner, Solveiga Vivian-Griffiths, et al. 2017. “How Readers Understand Causal and Correlational Expressions Used in News Headlines.” *Journal of Experimental Psychology: Applied* 23 (1): 1–14. <https://doi.org/10.1037/xap0000100>.
 
