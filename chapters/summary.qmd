@@ -1721,8 +1721,8 @@ Follow its link for the reasons and the exceptions.
   the order of the scripts, which script makes each table and figure, and the software versions.
   For a dataset, also say who collected it, when, where, and how,
   how the files were made from the raw data, and what each file holds,
-  and link its data dictionary. <!-- check-term-links: allow: a later chapter defines the term --> <!-- removed-content-ok: the units and the missing-value codes moved to the next entry -->
-- [Describe each variable of a dataset in a data dictionary](software-text.qmd#data-dictionary): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> <!-- check-term-links: allow: a later chapter defines the term -->
+  and link its data dictionary. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> <!-- removed-content-ok: the units and the missing-value codes moved to the next entry -->
+- [Describe each variable of a dataset in a data dictionary](software-text.qmd#data-dictionary): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   - Say what one row of the data is, and which columns identify it.
   - Say which values are wrong, doubtful, or not comparable with the others.
   - Copy each column's name from the file,

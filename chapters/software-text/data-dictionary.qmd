@@ -1,8 +1,9 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
-The name of a column rarely says what the column holds.
+Column names are short, so they rarely say what the columns hold.
 When you share a dataset,
 share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term -->
 
+<!-- check-example-placement: allow: the example follows the rules that it illustrates, at the end of the section -->
 ::: {#def-data-dictionary}
 
 # Data dictionary
@@ -10,14 +11,14 @@ share a data dictionary with it. <!-- check-term-links: allow: the next block de
 <!-- no-figure: a kind of document, which no figure draws -->
 <!-- def-prose-ok: a kind of document, which has no mathematical form -->
 A **data dictionary** is a document that says what each variable in a dataset means
-and which values the variable can take
+and which [values the variable can take](@mds:def-range-of-variable)
 [@buchanan2021getting;
 @wikipedia_data_dictionary;
 @wiktionary_data_dictionary].
 
 :::
 
-Many authors use "codebook" as another name for a [data dictionary](#def-data-dictionary).
+A [data dictionary](#def-data-dictionary) is often called a codebook too [@buchanan2021getting].
 In a narrower sense,
 a codebook lists the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
 
@@ -117,5 +118,5 @@ Keep the dictionary in a file of its own beside the data.
 When you change the data,
 update the dictionary in the same commit.
 The [chapter on `data-dict.yaml`](https://morrison-lab.github.io/wai/chapters/data-dict.html) in the lab's notes on working with AI
-describes a file format for data dictionaries of Parquet files and database tables, <!-- check-term-links: allow: linked at the first use after the definition -->
+describes a file format for data dictionaries of Parquet files and database tables,
 and a program that checks the data against the dictionary.

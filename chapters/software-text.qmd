@@ -13,6 +13,8 @@ format:
 
 {{< include _claude-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the definition and the examples are about the wording of documents, which no figure shows -->
+
 Software projects depend on short documents:
 
 - pull requests
@@ -20,7 +22,7 @@ Software projects depend on short documents:
 - reviews and review comments
 - commit messages
 - READMEs
-- data dictionaries
+- [data dictionaries](#data-dictionary) <!-- check-forward-crossrefs: allow: the list names what the page covers, and a later section defines the term -->
 - code comments
 - release notes
 
