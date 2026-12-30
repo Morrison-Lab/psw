@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
 Column names are short, so they rarely say what the columns hold.
 When you share a dataset,
-share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term -->
+share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term --> <!-- check-forward-crossrefs: allow: the next block defines the term -->
 
 <!-- check-example-placement: allow: the example follows the rules that it illustrates, at the end of the section -->
 ::: {#def-data-dictionary}
@@ -52,7 +52,7 @@ Then give each column of the data a row of its own in the dictionary:
   give the formula and the columns that it uses.
 
 A code that the dictionary leaves out can pass for a measurement.
-In the 2017--2018 data of a United States health survey,
+In the 2017--2018 data of the [National Health and Nutrition Examination Survey](https://www.cdc.gov/nchs/nhanes/index.html),
 the column `ALQ130` holds the average number of alcoholic drinks that a person had
 on the days when that person drank.
 The survey's [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm) says
