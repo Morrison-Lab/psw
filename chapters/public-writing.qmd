@@ -16,7 +16,9 @@ format:
 <!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
 <!-- check-page-figures: allow: the examples compare the wording of short texts, which no figure shows -->
 
-Research reaches the public through texts such as a page on a lab's website, a post, an answer to a journalist, or a press release.
+Research reaches the public through many kinds of text, such as a page on a lab's website, a post, or a leaflet.
+Research also reaches the public through journalists,
+who often start from one kind of text:
 
 <!-- check-example-placement: allow: the examples in later sections illustrate the rules, and the opening list gives instances of the term -->
 ::: {#def-press-release}
@@ -24,14 +26,20 @@ Research reaches the public through texts such as a page on a lab's website, a p
 # Press release, news release
 
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+<!-- no-figure: a kind of text, which no figure shows -->
 <!-- def-prose-ok: a kind of text, which has no mathematical form -->
 A **press release**, or **news release**,
-is a statement that an organization sends to journalists
-so that they can report it [@wiktionary_press_release; @wikipedia_press_release].
+is a message that an organization sends to journalists
+so that they can report it
+[@wiktionary_press_release; @wikipedia_press_release].
 
 :::
 
-Two facts make these texts different from a paper:
+A page that a lab writes for visitors to its own website is not a press release,
+because the lab does not send it to journalists.
+
+This chapter covers all these texts, and answers to journalists too.
+Two facts make them different from a paper:
 
 - Most of their readers will never open the paper,
   so the text has to carry its own limits.
@@ -41,13 +49,13 @@ Two facts make these texts different from a paper:
 The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) section says how to retell one paper in everyday words,
 and the [Writing for every reader](inclusive-writing.qmd) chapter covers words and sentences.
 Follow both here too.
-This chapter adds the rules that a text for the public needs besides those.
+This chapter adds rules that neither of them gives.
 
 Most of the examples use the Physicians' Health Study,
 which randomly assigned 22,071 male doctors in the United States to aspirin or a placebo
 and followed them for about five years [@steering1989final].
 The quoted sentences are ours,
-written as if the study had just been published in 1989.
+written as if the study had come out that month.
 They are not medical advice.
 In 2022, a task force on prevention in the United States recommended
 that people aged 60 or older not start taking aspirin to prevent a first heart attack or stroke [@uspstf2022aspirin].
@@ -72,7 +80,7 @@ that people aged 60 or older not start taking aspirin to prevent a first heart a
 
 {{< include public-writing/say-what-you-do-not-know.qmd >}}
 
-## Say who checked the study, who paid for it, and what earlier studies found {#where-the-study-stands}
+## Say who checked the study, who paid for it, and how it compares with earlier ones {#where-the-study-stands}
 
 {{< include public-writing/where-the-study-stands.qmd >}}
 

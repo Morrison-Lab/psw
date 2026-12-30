@@ -17,7 +17,7 @@ A text for the public that does not appear beside the paper, such as a press rel
 needs the rules of the [Writing for the public](public-writing.qmd) chapter too,
 and it [opens with the finding](public-writing.qmd#open-with-the-finding) instead of the question.
 
-Write the summary as a new text.
+Draft the summary as a new text.
 An abstract with a few words swapped still has the abstract's order, detail, and assumptions about the reader.
 
 - **Follow the instructions for length**:

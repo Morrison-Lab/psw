@@ -4,7 +4,7 @@ The stories held a fact more often when the press release gave it:
 
 | Fact in the story | Press release gave it | Press release left it out |
 |---|---|---|
-| Absolute risks | 53% | 9% |
+| Absolute [risk](@rme:def-risk-epi)s | 53% | 9% |
 | Harms, for a treatment that helped | 68% | 24% |
 | A limitation | 48% | 16% |
 
@@ -20,7 +20,7 @@ Include at least:
 - who or what was studied, how many, and for how long;
 - the harms, or a sentence that says that the study did not measure them;
 - [what you do not know](#say-what-you-do-not-know), beside the finding;
-- [who checked the study, who paid for it, and what earlier studies found](#where-the-study-stands);
+- [who checked the study, who paid for it, and how it compares with earlier ones](#where-the-study-stands);
 - a link to the paper, or a copy if the paper is not out yet;
 - the name of an author who will answer questions on the day, with a phone number and an email address;
 - the first day and hour when journalists may publish.
@@ -28,7 +28,7 @@ Include at least:
 Two more rules apply:
 
 - **Hold a quotation to the same standard as the text.**
-  "This will change medicine" is still an overstatement
+  "These results will change medicine" is still an overstatement
   when an author says it.
   Use the quotation to explain or to judge the finding,
   not to repeat it.

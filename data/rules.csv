@@ -375,7 +375,7 @@ open-with-the-finding,Open with the finding,public-writing.qmd,open-with-the-fin
 headline-within-the-study,Keep the headline within what the study shows,public-writing.qmd,headline-within-the-study,2026-12-29,psw#1132,,,,no
 risk-as-a-count,Give a risk as a count of people,public-writing.qmd,risk-as-a-count,2026-12-29,psw#1132,,,,A percentage reduction with no count in the same paragraph
 say-what-you-do-not-know,Say what you do not know in the main text,public-writing.qmd,say-what-you-do-not-know,2026-12-29,psw#1132,,,,"""More research is needed"""
-where-the-study-stands,"Say who checked the study, who paid for it, and what earlier studies found",public-writing.qmd,where-the-study-stands,2026-12-29,psw#1132,,,,no
+where-the-study-stands,"Say who checked the study, who paid for it, and how it compares with earlier ones",public-writing.qmd,where-the-study-stands,2026-12-29,psw#1132,,,,no
 press-release-contents,Put the facts that a journalist needs in the press release,public-writing.qmd,press-release-contents,2026-12-29,psw#1132,,,,"A press release with no link to the paper, or no contact"
 check-edited-versions,Compare every edited version with the paper,public-writing.qmd,check-edited-versions,2026-12-29,psw#1132,,,,no
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body

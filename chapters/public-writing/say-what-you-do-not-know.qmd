@@ -1,10 +1,10 @@
 Put the uncertainty next to the finding that it affects,
 not in a last paragraph that the reader may never reach.
-Say three things:
+State three limits:
 
 - **How far off the number could be.**
   Give the lowest and the highest value that fit the data.
-  Leave out the words "confidence interval" and "statistically significant",
+  Leave out the words "[confidence interval](defining-terms.qmd#def-confidence-interval)" and "statistically significant",
   because both have [a technical meaning that differs from the everyday one](inclusive-writing.qmd#say-when-a-common-word-has-a-technical-meaning).
 - **Which question the study could not answer,** and why.
 - **Which people or places the study did not cover.**
@@ -42,7 +42,7 @@ These texts follow the ✅ version of @exm-risk-as-a-count.
 > For heart attacks, the data fit anything from about 7 to about 12 fewer in every 1,000 men given aspirin.
 > For ulcers, the data fit anything from no increase to about 7 more.
 > Too few men had a stroke or died of heart disease
-> for the study to say whether aspirin changes those risks.
+> for the study to say whether aspirin changes those [risk](@rme:def-risk-epi)s.
 > All the participants were male doctors,
 > so the study cannot say what aspirin does for women.
 

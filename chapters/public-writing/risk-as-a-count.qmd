@@ -24,7 +24,7 @@ The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) s
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 <!-- Heart attack rates per 100,000 per year, times 60.2 months of average follow-up: 254.8 and 439.7 give 12.8 and 22.1 per 1,000. Ulcers: 169 of 11,037 and 138 of 11,034 give 15.3 and 12.5 per 1,000. -->
 
-> ❌ Aspirin cut the risk of heart attack almost in half,
+> ❌ Aspirin cut the [risk](@rme:def-risk-epi) of heart attack almost in half,
 > with only a slight increase in ulcers.
 >
 > ✅ Of every 1,000 men given a placebo, about 22 had a heart attack within five years.

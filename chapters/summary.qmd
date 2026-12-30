@@ -1398,7 +1398,7 @@ Follow its link for the reasons and the exceptions.
 ### Public writing {#summary-public-writing}
 
 - [Open with the finding](public-writing.qmd#open-with-the-finding): <!-- check-title-references: allow: the entry states the rule itself -->
-  what you found, whom you studied and how, what the finding does not show, and then why you asked.
+  what you found, then whom you studied, then what the finding does not show, and last why you asked.
   A plain-language summary printed with its paper opens with the question instead. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Keep the headline within what the study shows](public-writing.qmd#headline-within-the-study). <!-- check-title-references: allow: the entry states the rule itself -->
   Do not turn an association into a cause,
@@ -1413,12 +1413,12 @@ Follow its link for the reasons and the exceptions.
 - [Say what you do not know in the main text](public-writing.qmd#say-what-you-do-not-know), <!-- check-title-references: allow: the entry states the rule itself -->
   beside the finding:
   how far off the number could be, which question the study could not answer, and whom it did not cover.
-  Do not write "more research is needed" in place of these.
-- [Say who checked the study, who paid for it, and what earlier studies found](public-writing.qmd#where-the-study-stands). <!-- check-title-references: allow: the entry states the rule itself -->
+  Do not write "more research is needed" in place of these limits.
+- [Say who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands). <!-- check-title-references: allow: the entry states the rule itself -->
   Name the kind of study, and link the paper.
   Do not rely on the word "preprint",
   and do not let one study settle a question.
-- [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
+- [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
   the counts, the harms, the limits, the money, the paper, and an author who will answer questions.
   Hold a quotation to the same standard as the text.
   Ask the journal before you send it.

@@ -10,7 +10,7 @@ Tell them in plain sentences:
   Press offices in the United Kingdom can use [a set of labels](https://acmedsci.ac.uk/more/news/communicating-medical-science-new-press-release-labelling-system-launched) for the top of a [press release](#def-press-release):
   one for peer review, one for the kind of evidence,
   and one for people, animals, or cells.
-- **What earlier studies found.**
+- **How the finding compares with those of earlier studies.**
   Include the ones that disagree with yours.
   If yours is the first study of the question,
   say that one study does not settle it.
