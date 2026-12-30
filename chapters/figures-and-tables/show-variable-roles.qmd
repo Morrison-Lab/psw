@@ -62,6 +62,7 @@ temperature_boundary <- median(measured$Temp)
 ozone_median <- median(measured$Ozone)
 
 # stop the build if a number in the caption or the alt text is false
+# (the median is 79 for these 116 days, and also for all 153 days)
 n_days <- nrow(measured)
 stopifnot(n_days == 116, temperature_boundary == 79)
 

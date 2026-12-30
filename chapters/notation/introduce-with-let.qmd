@@ -1,6 +1,8 @@
 Give each new symbol a sentence of its own with its own verb,
 usually "let",
-and use the symbol in the next sentence.
+and use the symbol only in later sentences.
+When a formula needs several new symbols,
+introduce them all first, one sentence each.
 Do not introduce a symbol in an opening phrase that has no verb,
 such as "With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$" (Ezra, 2026-12-30).
 
