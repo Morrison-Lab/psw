@@ -12,7 +12,8 @@ share a data dictionary with it. <!-- check-term-links: allow: the next block de
 
 <!-- no-figure: a kind of document, which no figure draws -->
 <!-- def-prose-ok: a kind of document, which has no mathematical form -->
-A **data dictionary** is a document that says what each variable in a dataset means
+A **data dictionary** is a document that says
+what each variable in a dataset means
 and which [values the variable can take](@mds:def-range-of-variable)
 [@buchanan2021getting;
 @wikipedia_data_dictionary;
@@ -26,7 +27,7 @@ and which [values the variable can take](@mds:def-range-of-variable)
 
 "Codebook" often means the same as "[data dictionary](#def-data-dictionary)" [@buchanan2021getting].
 In a narrower sense,
-a codebook lists only the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
+a codebook lists the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
 
 :::
 
@@ -37,7 +38,8 @@ a codebook lists only the codes that stand for a dataset's variables and their v
 <!-- no-figure: the example describes the text that a command prints -->
 
 R's [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame.
-Its output is not a [data dictionary](#def-data-dictionary),
+For the `airquality` data in the next example,
+that output is not a [data dictionary](#def-data-dictionary),
 because it does not say what any column means.
 
 :::
@@ -114,14 +116,15 @@ Two versions of a dictionary describe the columns `Ozone` and `Temp`.
 > The columns `Month` and `Day` identify the row.
 > The ozone and the temperature were measured at different places,
 > so the temperature is not the one at the ozone monitor.
-> R's help page does not say which instruments took the readings.
-> @tbl-data-dictionary-meanings describes two of the other columns.
+> R's help page lists no wrong or doubtful values,
+> and it does not say which instruments took the readings.
+> @tbl-data-dictionary-meanings describes the columns `Ozone` and `Temp`.
 >
 > ::: {#tbl-data-dictionary-meanings}
 >
 > | Name | Meaning | Values | Missing values |
 > |:---|:---|:---|:---|
-> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | Parts per billion, 1 to 168 in the data | `NA` on 37 days, reason not recorded |
+> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | Parts per billion, 1 to 168 in the data | `NA` on 37 days, reason not given on R's help page |
 > | `Temp` | Highest temperature of the day at LaGuardia Airport | Degrees Fahrenheit, 56 to 97 in the data | None |
 >
 > Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
