@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 20:23:29 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 20:41:55 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -289,6 +289,7 @@
 </div>
 </div>
 </div>
+<!-- check-page-figures: allow: the definition and the examples are about the wording of documents, which no figure shows -->
 <p>Software projects depend on short documents:</p>
 <ul>
 <li>pull requests</li>
@@ -296,6 +297,7 @@
 <li>reviews and review comments</li>
 <li>commit messages</li>
 <li>READMEs</li>
+<li><a href="#/data-dictionary">data dictionaries</a> <!-- check-forward-crossrefs: allow: the list names what the page covers, and a later section defines the term --></li>
 <li>code comments</li>
 <li>release notes</li>
 </ul>
@@ -382,7 +384,7 @@
 </section>
 <section class="slide level2">
 
-<p>A README and release notes are for people who did not write the project. Many of them never read its code.</p>
+<p>A README, a data dictionary, and release notes are for people who did not do the work behind the project. <!-- check-forward-crossrefs: allow: this sentence introduces the section that defines the term --> <!-- check-term-links: allow: the definition comes later on this page --> <!-- removed-content-ok: reworded to cover data dictionaries --> Many of them never read its code.</p>
 <h3 data-number="6.1" id="readme"><span class="header-section-number">6.1</span> Answer a newcomer’s questions in the README</h3>
 </section>
 <section class="slide level2 scrollable">
@@ -407,7 +409,7 @@
 <p>Two kinds of repository need more:</p>
 <ul>
 <li><strong>The analysis behind a paper.</strong> Say where the data are and how a reader gets access to them. Give the order in which to run the scripts, the script that makes each table and figure, and the versions of the software.</li>
-<li><strong>A dataset.</strong> Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Define each variable, with its units and its codes for missing values. Cornell University’s <a href="https://data.research.cornell.edu/data-management/sharing/readme/">guide to READMEs for research data</a> has a template.</li>
+<li><strong>A dataset.</strong> Say who collected the data, when, where, and how, and how the files were made from the raw data. Describe each file in a sentence. Link the <a href="#/data-dictionary">data dictionary</a>, which defines each variable. <!-- removed-content-ok: the units and the missing-value codes moved to the data dictionary section --> Cornell University’s <a href="https://data.research.cornell.edu/data-management/sharing/readme/">guide to READMEs for research data</a> has a template.</li>
 </ul>
 <div id="exm-readme" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (Opening this guide’s README)</strong></span> &nbsp;</p>
@@ -420,7 +422,137 @@
 </blockquote>
 <p>The ❌ version does not say what psw is, and its command helps only someone who wants to change the guide. The ✅ version is how <a href="https://github.com/Morrison-Lab/psw/blob/main/README.md">this guide’s README</a> opens. It says what the project is, and then sends the reader to the website, because most people come to read the guide, not to build it. The commands that build the site come later in the file.</p>
 </div>
-<h3 data-number="6.2" id="write-release-notes-for-the-user"><span class="header-section-number">6.2</span> Write release notes for the user</h3>
+<h3 data-number="6.2" id="data-dictionary"><span class="header-section-number">6.2</span> Describe each variable in a data dictionary</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the definition and the examples are about the wording of a document, which no figure shows -->
+<p>Column names are short, so they rarely say what the columns hold. When you share a dataset, share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term --> <!-- check-forward-crossrefs: allow: the next block defines the term --></p>
+<!-- check-example-placement: allow: the example follows the rules that it illustrates, at the end of the section -->
+<div id="def-data-dictionary" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Data dictionary)</strong></span> &nbsp;</p>
+<!-- no-figure: a kind of document, which no figure draws -->
+<!-- def-prose-ok: a kind of document, which has no mathematical form -->
+<p>A <strong>data dictionary</strong> is a document that says what each variable in a dataset means and which <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-range-of-variable" class="cross-site-xref">values the variable can take</a> <span class="citation" data-cites="buchanan2021getting wikipedia_data_dictionary wiktionary_data_dictionary">(<a href="#/references" role="doc-biblioref" onclick="">Buchanan et al. 2021</a>; <a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>; <a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026</a>)</span>.</p>
+</div>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>The word “codebook”</strong></p>
+</div>
+<div class="callout-content">
+<p>“Codebook” often means the same as “<a href="#/def-data-dictionary">data dictionary</a>” <span class="citation" data-cites="buchanan2021getting">(<a href="#/references" role="doc-biblioref" onclick="">Buchanan et al. 2021</a>)</span>. In a narrower sense, a codebook lists the codes that stand for a dataset’s variables and their values <span class="citation" data-cites="wikipedia_codebook">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>.</p>
+</div>
+</div>
+</div>
+<div id="exm-not-a-data-dictionary" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (A listing that is not a data dictionary)</strong></span> &nbsp;</p>
+<!-- no-figure: the example describes the text that a command prints -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html"><code>str()</code> function</a> prints the name, the type, and the first few values of each column of a data frame. For R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a>, that output is not a <a href="#/def-data-dictionary">data dictionary</a>, because it does not say what any column means.</p>
+</div>
+<p>Start the dictionary with the facts that apply to the whole table:</p>
+<ul>
+<li><strong>Rows.</strong> Say what one row is, such as one person, one visit, or one day. Name the columns that together identify a row.</li>
+<li><strong>Known problems.</strong> Say which values are wrong or doubtful, and which ones a reader cannot compare, such as readings from before and after a change of instrument.</li>
+</ul>
+<p>Then give each column of the data a row of its own in the dictionary:</p>
+<ul>
+<li><strong>Name.</strong> Copy the name exactly as the data file spells it.</li>
+<li><strong>Meaning.</strong> Say what was measured, and where, when, and how. A description that only repeats the name tells the reader nothing.</li>
+<li><strong>Values.</strong> For a measurement, give the units. Also give the smallest and the largest value that you expect, or the ones in the data if the data are final, and say which of the two you give. For a category, give the meaning of each code.</li>
+<li><strong>Missing values.</strong> Give each code for a missing value, and its reason.</li>
+<li><strong>Source.</strong> For a column that you computed, give the formula and the columns that it uses.</li>
+</ul>
+<p>If you do not know one of these facts, say so.</p>
+<p>A code that the dictionary leaves out can pass for a measurement. In the 2017–2018 data of the <a href="https://www.cdc.gov/nchs/nhanes/index.html">National Health and Nutrition Examination Survey</a>, the column <code>ALQ130</code> holds the average number of alcoholic drinks that a person had on the days when that person drank. The survey’s <a href="https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm">codebook</a> says that 777 means “refused” and 999 means “don’t know”. One person has the code 777, and five have the code 999. Someone who took those six entries for numbers of drinks would raise the mean of the 3,495 entries that are not blank by about 1.6 drinks.</p>
+<div id="exm-data-dictionary" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Describing two columns of air quality data)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example follows the rules that it illustrates -->
+<!-- no-figure: the example compares two versions of a table -->
+<!-- The numbers are from R's airquality data: range() and sum(is.na()) of Ozone and Temp. -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span> have six columns. Two versions of a dictionary describe the columns <code>Ozone</code> and <code>Temp</code>.</p>
+<blockquote>
+<p>❌ <a href="#/tbl-data-dictionary-names" class="quarto-xref">Table&nbsp;1</a> describes the columns.</p>
+<div id="tbl-data-dictionary-names" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-data-dictionary-names-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Two columns of the air quality data, described by their names.
+</figcaption>
+<div aria-describedby="tbl-data-dictionary-names-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Values</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>Ozone</code></td>
+<td style="text-align: left;">Ozone level</td>
+<td style="text-align: left;">Number</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>Temp</code></td>
+<td style="text-align: left;">Temperature</td>
+<td style="text-align: left;">Number</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>✅ Each row is one day in New York, from May 1 to September 30, 1973. The columns <code>Month</code> and <code>Day</code> identify the row. The ozone and the temperature were measured at different places, so the temperature is not the one at the ozone monitor. R’s help page lists no wrong or doubtful values, and it does not say which instruments took the readings. <a href="#/tbl-data-dictionary-meanings" class="quarto-xref">Table&nbsp;2</a> describes the columns <code>Ozone</code> and <code>Temp</code>.</p>
+<div id="tbl-data-dictionary-meanings" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-data-dictionary-meanings-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
+</figcaption>
+<div aria-describedby="tbl-data-dictionary-meanings-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Values</th>
+<th style="text-align: left;">Missing values</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>Ozone</code></td>
+<td style="text-align: left;">Mean ozone from 1 to 3 p.m. at Roosevelt Island</td>
+<td style="text-align: left;">Parts per billion, 1 to 168 in the data</td>
+<td style="text-align: left;"><code>NA</code> on 37 days, reason not given on R’s help page</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>Temp</code></td>
+<td style="text-align: left;">Highest temperature of the day at LaGuardia Airport</td>
+<td style="text-align: left;">Degrees Fahrenheit, 56 to 97 in the data</td>
+<td style="text-align: left;">None</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</blockquote>
+<p>The ❌ version repeats the column names in other words. The ✅ version gives the place, the time, and the units of each column, and it warns a reader who wants to plot ozone against temperature. It also says what its author could not find out.</p>
+</div>
+<p>Before you share the dictionary, give it to someone who has never worked with the data. Ask that person to explain one row of the data in full sentences. Each question that they ask you shows a fact that the dictionary leaves out.</p>
+<p>Keep the dictionary in a file of its own beside the data. When you change the data, update the dictionary in the same commit. The <a href="https://morrison-lab.github.io/wai/chapters/data-dict.html">chapter on <code>data-dict.yaml</code></a> in the lab’s notes on working with AI describes a file format for <a href="#/def-data-dictionary">data dictionaries</a> of Parquet files and database tables, and a program that checks the data against the dictionary.</p>
+<h3 data-number="6.3" id="write-release-notes-for-the-user"><span class="header-section-number">6.3</span> Write release notes for the user</h3>
 </section>
 <section class="slide level2">
 
@@ -836,8 +968,23 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 </script>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-buchanan2021getting" class="csl-entry" role="listitem">
+Buchanan, Erin M., Sarah E. Crain, Ari L. Cunningham, et al. 2021. <span>“Getting Started Creating Data Dictionaries: How to Create a Shareable Data Set.”</span> <em>Advances in Methods and Practices in Psychological Science</em> 4 (1). <a href="https://doi.org/10.1177/2515245920928007">https://doi.org/10.1177/2515245920928007</a>.
+</div>
+<div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
+Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
+</div>
 <div id="ref-prana2019readme" class="csl-entry" role="listitem">
 Prana, Gede Artha Azriadi, Christoph Treude, Ferdian Thung, Thushari Atapattu, and David Lo. 2019. <span>“Categorizing the Content of <span>GitHub</span> <span>README</span> Files.”</span> <em>Empirical Software Engineering</em> 24 (3): 1296–327. <a href="https://doi.org/10.1007/s10664-018-9660-3">https://doi.org/10.1007/s10664-018-9660-3</a>.
+</div>
+<div id="ref-wikipedia_codebook" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026a. <em>Codebook — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Codebook">https://en.wikipedia.org/wiki/Codebook</a>.
+</div>
+<div id="ref-wikipedia_data_dictionary" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026b. <em>Data Dictionary — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Data_dictionary">https://en.wikipedia.org/wiki/Data_dictionary</a>.
+</div>
+<div id="ref-wiktionary_data_dictionary" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026. <em>Data Dictionary — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/data_dictionary">https://en.wiktionary.org/wiki/data_dictionary</a>.
 </div>
 </div>
 </section>

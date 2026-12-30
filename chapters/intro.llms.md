@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 20:23:29 (PST)
+Last modified: 2026-12-29 20:41:55 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,7 @@ Most chapters give rules for every kind of technical writing, such as a paper or
 - [Writing exercises](../chapters/exercises.llms.md) covers the exercises in teaching materials and their solutions.
 - [Writing code for teaching](../chapters/teaching-code.llms.md) covers labs and the code in teaching materials.
 - [Designing assessments](../chapters/assessment.llms.md) covers exam questions, including multiple-choice questions.
-- [Writing for code review and software](../chapters/software-text.llms.md) covers pull requests, issues, commit messages, READMEs, code comments, and release notes.
+- [Writing for code review and software](../chapters/software-text.llms.md) covers pull requests, issues, commit messages, READMEs, data dictionaries, code comments, and release notes.
 
 # 2 Who the book is for
 
