@@ -11,7 +11,7 @@ $$a^2 + b^2 = c^2.$$
 
 ::: {#exm-pythagoras}
 
-## Pythagorean theorem example
+## Checking the Pythagorean theorem on a 3-4-5 triangle
 
 For a triangle with sides 3, 4, and 5:
 
@@ -22,5 +22,64 @@ $$
   &= 5^2.
 \end{aligned}
 $$
+
+@fig-pythagoras draws each square on its side of the triangle.
+
+```{r}
+#| label: fig-pythagoras
+#| fig-cap: >-
+#|     The squares on the two shorter sides have areas 9 and 16, which add up
+#|     to 25, the area of the square on the hypotenuse.
+#| fig-alt: >-
+#|     Right triangle with sides 3, 4 and 5, and a square drawn outward on each
+#|     side. The squares are labeled 9, 16 and 25.
+#| fig-width: 4
+#| fig-height: 4
+#| echo: false
+
+# corners of the triangle and of the square on each side
+corners <- tibble::tribble(
+  ~shape,       ~x, ~y,
+  "triangle",    0,  0,
+  "triangle",    3,  0,
+  "triangle",    0,  4,
+  "side 3",      0,  0,
+  "side 3",      3,  0,
+  "side 3",      3, -3,
+  "side 3",      0, -3,
+  "side 4",      0,  0,
+  "side 4",      0,  4,
+  "side 4",     -4,  4,
+  "side 4",     -4,  0,
+  "hypotenuse",  3,  0,
+  "hypotenuse",  7,  3,
+  "hypotenuse",  4,  7,
+  "hypotenuse",  0,  4
+)
+areas <- tibble::tribble(
+  ~x,   ~y,  ~area,
+  1.5, -1.5, "9",
+  -2,   2,   "16",
+  3.5,  3.5, "25"
+)
+
+fill_colors <- c("lightblue", "white")
+
+corners |>
+  ggplot2::ggplot() +
+  ggplot2::aes(x = x, y = y) +
+  ggplot2::geom_polygon(
+    ggplot2::aes(group = shape, fill = shape == "triangle"),
+    color = "gray30"
+  ) +
+  ggplot2::geom_text(
+    data = areas,
+    ggplot2::aes(label = area),
+    size = 6
+  ) +
+  ggplot2::scale_fill_manual(values = fill_colors, guide = "none") +
+  ggplot2::coord_equal() +
+  ggplot2::theme_void()
+```
 
 :::
