@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 23:01:11 (PST)
+Last modified: 2026-12-29 23:24:41 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,11 @@ These rules cover what kind of data an example uses, how the notes show the data
 
 > **NOTE:**
 >
-> **Example 1 (A toy example)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s.
+> **Example 1 (Finding the slope through three points)** Finding the [least-squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) through the three points (0, 1), (1, 2), and (2, 4) is a [toy example](#def-toy-example). A reader can check by hand every number on the way to its slope of 1.5, and nobody needs that slope for its own sake. The same method then applies to a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) collected in a study, with thousands of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s. [Figure 1](#fig-toy-slope) shows the data and the line.
+>
+> [![Three points at (0, 1), (1, 2) and (2, 4) and a rising line of slope 1.5. The line passes just below the first and third points and just above the second.](teaching-illustrations_files/figure-html/fig-toy-slope-1.png)](teaching-illustrations_files/figure-html/fig-toy-slope-1.png "Figure 1: The least-squares line for (0, 1), (1, 2), and (2, 4) has slope 1.5.")
+>
+> Figure 1: The least-squares line for (0, 1), (1, 2), and (2, 4) has slope 1.5.
 
 - Where an example needs data, use a real dataset instead of invented round numbers. Name its original source, link to where it is published, and cite it. The [Invent numbers only when real data cannot make the point](#invent-numbers-only-when-real-data-cannot-make-the-point) section, later on this page, gives the exceptions.
 - Prefer real data to simulated data in data analysis examples and exercises, unless the example or exercise is a simulation study (Ezra, 2026-11-15). When adapting material from a source, [Match datasets and assignments to the reference texts](../chapters/teaching.llms.md#match-datasets-and-assignments-to-the-reference-texts) says which dataset to use.
