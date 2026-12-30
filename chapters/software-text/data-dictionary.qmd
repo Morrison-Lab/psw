@@ -1,4 +1,5 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the definition and the examples are about the wording of a document, which no figure shows -->
 Column names are short,
 so they rarely say what the columns hold.
 When you share a dataset,
@@ -144,5 +145,5 @@ Keep the dictionary in a file of its own beside the data.
 When you change the data,
 update the dictionary in the same commit.
 The [chapter on `data-dict.yaml`](https://morrison-lab.github.io/wai/chapters/data-dict.html) in the lab's notes on working with AI
-describes a file format for data dictionaries of Parquet files and database tables,
+describes a file format for [data dictionaries](#def-data-dictionary) of Parquet files and database tables,
 and a program that checks the data against the dictionary.
