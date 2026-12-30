@@ -8,7 +8,7 @@ State these facts in plain sentences:
   and readers' answers showed that they did not know the word well [@ratcliff2024preprint].
   Write "Other scientists have not yet reviewed this study" instead.
 - **What kind of study it is, and on whom or what.**
-  Press offices in the United Kingdom can use [a set of labels](https://acmedsci.ac.uk/more/news/communicating-medical-science-new-press-release-labelling-system-launched) for the top of a [press release](#def-press-release):
+  Press offices in the United Kingdom can use a set of labels for the top of a [press release](#def-press-release) [@acmedsci2018labels]:
   one for peer review, one for the kind of evidence,
   and one for people, animals, or cells.
 - **How the finding compares with those of earlier studies.**
@@ -43,8 +43,7 @@ because the paper gives them.
 > but it could not rule out a drop of one quarter [@peto1988randomised].
 > The National Institutes of Health paid for the new study,
 > and the company Bristol-Myers [supplied the aspirin](https://phs.bwh.harvard.edu/phs1.htm).
-> [Read the paper](https://doi.org/10.1056/NEJM198907203210301).
-> The journal may charge you for it.
+> The journal may charge you to read the paper [@steering1989final].
 
 The ❌ version hides the earlier trial and says "proves" about one study.
 
