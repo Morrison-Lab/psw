@@ -36,6 +36,10 @@ filters:
 
 format:
   pdf:
+    # Number the sections as the web page and the Word file do.
+    # Without numbers, `@sec-` references print "Section" and nothing more (psc#271).
+    number-sections: true
+    number-depth: 3
     filters:
       # A handout is read away from the site: this gives each link to another
       # page its published address. From the qwx extension (qwx#54).
