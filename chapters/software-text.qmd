@@ -13,6 +13,8 @@ format:
 
 {{< include _claude-disclaimer.qmd >}}
 
+<!-- check-page-figures: allow: the definition and the examples are about the wording of documents, which no figure shows -->
+
 Software projects depend on short documents:
 
 - pull requests
@@ -20,6 +22,7 @@ Software projects depend on short documents:
 - reviews and review comments
 - commit messages
 - READMEs
+- [data dictionaries](#data-dictionary) <!-- check-forward-crossrefs: allow: the list names what the page covers, and a later section defines the term -->
 - code comments
 - release notes
 
@@ -115,12 +118,16 @@ A name that CRAN has used is usually unavailable for a new package and confuses 
 
 # Write for the people who use the project <!-- not-a-rule: the heading only groups the sections under it -->
 
-A README and release notes are for people who did not write the project.
+A README, a data dictionary, and release notes are for people who did not do the work behind the project. <!-- check-forward-crossrefs: allow: this sentence introduces the section that defines the term --> <!-- check-term-links: allow: the definition comes later on this page --> <!-- removed-content-ok: reworded to cover data dictionaries -->
 Many of them never read its code.
 
 ## Answer a newcomer's questions in the README {#readme}
 
 {{< include software-text/readme.qmd >}}
+
+## Describe each variable in a data dictionary {#data-dictionary}
+
+{{< include software-text/data-dictionary.qmd >}}
 
 ## Write release notes for the user
 

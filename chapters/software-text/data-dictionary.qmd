@@ -1,0 +1,152 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the definition and the examples are about the wording of a document, which no figure shows -->
+Column names are short,
+so they rarely say what the columns hold.
+When you share a dataset,
+share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term --> <!-- check-forward-crossrefs: allow: the next block defines the term -->
+
+<!-- check-example-placement: allow: the example follows the rules that it illustrates, at the end of the section -->
+::: {#def-data-dictionary}
+
+# Data dictionary
+
+<!-- no-figure: a kind of document, which no figure draws -->
+<!-- def-prose-ok: a kind of document, which has no mathematical form -->
+A **data dictionary** is a document that says
+what each variable in a dataset means
+and which [values the variable can take](@mds:def-range-of-variable)
+[@buchanan2021getting;
+@wikipedia_data_dictionary;
+@wiktionary_data_dictionary].
+
+:::
+
+::: {.callout-note}
+
+# The word "codebook"
+
+"Codebook" often means the same as "[data dictionary](#def-data-dictionary)" [@buchanan2021getting].
+In a narrower sense,
+a codebook lists the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
+
+:::
+
+::: {#exm-not-a-data-dictionary}
+
+# A listing that is not a data dictionary
+
+<!-- no-figure: the example describes the text that a command prints -->
+
+R's [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame.
+For R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html),
+that output is not a [data dictionary](#def-data-dictionary),
+because it does not say what any column means.
+
+:::
+
+Start the dictionary with the facts that apply to the whole table:
+
+- **Rows.**
+  Say what one row is, such as one person, one visit, or one day.
+  Name the columns that together identify a row.
+- **Known problems.**
+  Say which values are wrong or doubtful,
+  and which ones a reader cannot compare,
+  such as readings from before and after a change of instrument.
+
+Then give each column of the data a row of its own in the dictionary:
+
+- **Name.**
+  Copy the name exactly as the data file spells it.
+- **Meaning.**
+  Say what was measured, and where, when, and how.
+  A description that only repeats the name tells the reader nothing.
+- **Values.**
+  For a measurement, give the units.
+  Also give the smallest and the largest value that you expect,
+  or the ones in the data if the data are final,
+  and say which of the two you give.
+  For a category, give the meaning of each code.
+- **Missing values.**
+  Give each code for a missing value, and its reason.
+- **Source.**
+  For a column that you computed,
+  give the formula and the columns that it uses.
+
+If you do not know one of these facts,
+say so.
+
+A code that the dictionary leaves out can pass for a measurement.
+In the 2017--2018 data of the [National Health and Nutrition Examination Survey](https://www.cdc.gov/nchs/nhanes/index.html),
+the column `ALQ130` holds the average number of alcoholic drinks that a person had
+on the days when that person drank.
+The survey's [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm) says
+that 777 means "refused" and 999 means "don't know".
+One person has the code 777,
+and five have the code 999.
+Someone who took those six entries for numbers of drinks
+would raise the mean of the 3,495 entries that are not blank by about 1.6 drinks.
+
+::: {#exm-data-dictionary}
+
+# Describing two columns of air quality data
+
+<!-- check-example-placement: allow: the example follows the rules that it illustrates -->
+<!-- no-figure: the example compares two versions of a table -->
+<!-- The numbers are from R's airquality data: range() and sum(is.na()) of Ozone and Temp. -->
+
+R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical]
+have six columns.
+Two versions of a dictionary describe the columns `Ozone` and `Temp`.
+
+> ❌ @tbl-data-dictionary-names describes the columns.
+>
+> ::: {#tbl-data-dictionary-names}
+>
+> | Name | Meaning | Values |
+> |:---|:---|:---|
+> | `Ozone` | Ozone level | Number |
+> | `Temp` | Temperature | Number |
+>
+> Two columns of the air quality data, described by their names.
+>
+> :::
+>
+> ✅ Each row is one day in New York, from May 1 to September 30, 1973.
+> The columns `Month` and `Day` identify the row.
+> The ozone and the temperature were measured at different places,
+> so the temperature is not the one at the ozone monitor.
+> R's help page lists no wrong or doubtful values,
+> and it does not say which instruments took the readings.
+> @tbl-data-dictionary-meanings describes the columns `Ozone` and `Temp`.
+>
+> ::: {#tbl-data-dictionary-meanings}
+>
+> | Name | Meaning | Values | Missing values |
+> |:---|:---|:---|:---|
+> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | Parts per billion, 1 to 168 in the data | `NA` on 37 days, reason not given on R's help page |
+> | `Temp` | Highest temperature of the day at LaGuardia Airport | Degrees Fahrenheit, 56 to 97 in the data | None |
+>
+> Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
+>
+> :::
+
+The ❌ version repeats the column names in other words.
+The ✅ version gives the place, the time, and the units of each column,
+and it warns a reader who wants to plot ozone against temperature.
+It also says what its author could not find out.
+
+:::
+
+Before you share the dictionary,
+give it to someone who has never worked with the data.
+Ask that person to explain one row of the data in full sentences.
+Each question that they ask you
+shows a fact that the dictionary leaves out.
+
+Keep the dictionary in a file of its own beside the data.
+When you change the data,
+update the dictionary in the same commit.
+The [chapter on `data-dict.yaml`](https://morrison-lab.github.io/wai/chapters/data-dict.html) in the lab's notes on working with AI
+describes a file format for [data dictionaries](#def-data-dictionary) of Parquet files and database tables,
+and a program that checks the data against the dictionary.
