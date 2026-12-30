@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 22:05:14 (PST)
+Last modified: 2026-12-29 22:45:51 (PST)
 
 > **NOTE:**
 >
@@ -38,7 +38,7 @@ Each rule is in one of three groups:
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
@@ -61,7 +61,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **217** | **131** |
+| **All chapters** | **152** | **218** | **131** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -180,6 +180,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Datasets](chapters/manuscript-submission.llms.md#cite-datasets) | A named dataset with no citation |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Required statements](chapters/manuscript-submission.llms.md#required-statements) | A manuscript with a missing statement, such as the funding statement |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Rendering and layout in Quarto](chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto) | A rendered file with a broken cross-reference or a missing caption |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Write the cover letter for the editor](chapters/manuscript-submission.llms.md#cover-letter) | A cover letter that praises the journal, or that gives a main number without its interval |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Manuscript layout for journal submission](chapters/manuscript-submission.llms.md#sec-submission-layout) | A float before the references, or a caption apart from its float |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Check the rendered layout](chapters/manuscript-submission.llms.md#check-the-rendered-layout) | A rendered page with a split table or an overflowing line |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep formulas inside sentences](chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences) | A displayed formula with no sentence around it |

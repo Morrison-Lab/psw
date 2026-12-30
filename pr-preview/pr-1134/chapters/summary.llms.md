@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 22:05:14 (PST)
+Last modified: 2026-12-29 22:45:51 (PST)
 
 > **NOTE:**
 >
@@ -578,6 +578,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Render the manuscript from its source every time](../chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto), and never edit the output file by hand.
 - In a manuscript that you submit to a journal, [put the main text’s figures and tables after the references](../chapters/manuscript-submission.llms.md#sec-submission-layout) and before the supplement, unless the journal says otherwise. Start the supplement on a new page, and keep each caption on the same page as its figure or table.
 - [Page through the rendered manuscript](../chapters/manuscript-submission.llms.md#check-the-rendered-layout) before you call it reviewed, and check its captions, page breaks, and figure placement.
+- [Write the cover letter for the editor](../chapters/manuscript-submission.llms.md#cover-letter), on one page, and follow the journal’s instructions for it. Put in the manuscript too every fact that a reader needs to judge the study.
+  - Name the manuscript, the type of article, the journal, and the editor. If the journal has several editors, name the one who handles your topic. If another journal rejected the manuscript, remove any text from the old letter that names that journal or its editor.
+  - State the question and the main finding in new sentences. If the finding has a main number, give it with its interval. Make the same claim as the manuscript, with its limits.
+  - Give a reason for choosing this journal that would not be true of another one.
+  - Tell the editor about overlapping work and conflicts of interest. Cite the overlapping work in the manuscript, and send the editor a copy.
+  - Tell the editor about any concern that an institution or a regulator has raised about how you did the study, and about any correction that one of them recommended.
+  - Say how you used AI tools, in the letter and in the manuscript, as the journal’s policy asks. If the journal has no policy, follow this guide’s [rule on AI tools](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted).
+  - Say that every author approved the manuscript and that no other journal is considering it.
+  - Leave out of the letter a disclosure that the journal’s form already asks for, unless the journal asks you to repeat it in the letter.
+  - Leave out praise, and any claim about the study that the manuscript does not make.
+  - If the journal lets you suggest reviewers, name people who know the topic or the methods, and say what each one works on. Do not suggest a colleague, a collaborator, a friend, or anyone else who has a conflict of interest. If you ask the editor not to use someone, give a factual reason, and do not criticize the person.
 - [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report each regression model](../chapters/manuscript-submission.llms.md#regression-models) for its purpose: to describe, to predict, or to estimate a causal effect.
   - For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.

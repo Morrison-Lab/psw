@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 22:05:14 (PST)
+Last modified: 2026-12-29 22:45:51 (PST)
 
 > **NOTE:**
 >
@@ -475,7 +475,7 @@ A copy of a dataset often comes with a package or a website. Name the copy that 
 
 # 6 Finish the submission
 
-Add the [statements that most journals ask for](#required-statements), set the layout, and check every part.
+Add the [statements that most journals ask for](#required-statements), set the layout, write the [cover letter](#cover-letter), and check every part.
 
 ## 6.1 Required statements
 
@@ -515,7 +515,67 @@ Captions, page breaks, and figure placement are properties of the rendered docum
 - Does each caption sit on the same page as its figure or table?
 - For a journal submission, do the main-text figures and tables come after the references and before the supplement, and does the supplementary material start on a new page?
 
-## 6.5 Submission checklist
+## 6.5 Write the cover letter for the editor
+
+Many journals ask for a cover letter to the editor with each manuscript. The editor decides whether the manuscript goes to reviewers. Some editors read every cover letter closely, and others ignore cover letters ([Nicholas 2019](#ref-nicholas2019journal)). So write for an editor who reads the letter, and also put in the manuscript every fact that a reader needs to judge the study.
+
+Follow the journal’s instructions for the letter. Where they are silent, give it four parts, in this order:
+
+1.  **The submission:** the title, the type of article, and the name of the journal. Address the editor by name. If the journal has several editors, name the one who handles your topic. If another journal rejected the manuscript, check that no text from the old letter still names that journal or its editor.
+2.  **The question and the main finding:** write a few new sentences instead of pasting the abstract ([Bahadoran et al. 2021](#ref-bahadoran2021cover)). If the finding has a main number, give it with its interval. Make the [same claim as the manuscript](../chapters/supporting-claims.llms.md#check-summaries), with the limits that a reader needs to interpret it.
+3.  **The reason for choosing this journal:** say what its readers could decide or do with the finding, or name an article in the journal that the finding extends or disputes. Then put another journal’s name in the sentence. If the sentence is still true, it does not say why you chose this journal.
+4.  **The disclosures:** what the editor must know about the manuscript, its authors, and the study.
+
+The disclosures are the facts in this list that apply to your manuscript:
+
+- **Overlapping work:** every submission, preprint, or publication that reports the same work or very similar work. Cite it in the manuscript, and send the editor a copy ([International Committee of Medical Journal Editors 2026, sec. IV.B](#ref-icmje2026recommendations)).
+- **Other journals:** that no other journal is considering the manuscript. If another journal reviewed it, you can send those reviews with your answers. Sending them may speed up the decision ([International Committee of Medical Journal Editors 2026, sec. IV.B](#ref-icmje2026recommendations)).
+- **The authors:** that every author has approved the manuscript, and any conflict of interest.
+- **Concerns about the study:** any that an institution or a regulator has raised about how you did the study, and any correction that one of them recommended ([International Committee of Medical Journal Editors 2026, sec. IV.B](#ref-icmje2026recommendations)).
+- **AI tools:** how you used them, as the journal’s policy asks, or, when the journal has no policy, as the [Say when an AI tool drafted the text](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted) section asks. Say so in the manuscript too ([International Committee of Medical Journal Editors 2026, sec. V](#ref-icmje2026recommendations)).
+
+Some of these facts also belong among the [required statements](#required-statements). If the journal’s form asks for a fact, give it there, and repeat it in the letter only if the journal asks you to.
+
+Keep the letter to one page. John ([2011](#ref-john2011cover)) sets a limit of 200 words, and Nicholas ([2019](#ref-nicholas2019journal)) suggests half a page. This guide allows a full page, because a disclosure can need the room. Leave out two kinds of text:
+
+- **Praise:** do not praise the journal, the editor, or your own work. In place of “novel” or “important”, say what is new or who needs it.
+- **New claims:** do not say anything about the study or its findings that the manuscript does not say.
+
+If the journal lets you suggest reviewers, add them after the four parts. Name people who know the topic or the methods, and say what each one works on. Do not suggest a colleague, a collaborator, a friend, or anyone else who has a conflict of interest ([Nicholas 2019](#ref-nicholas2019journal)). In a study of 329 manuscripts at 10 biomedical journals, the reviewers whom the authors named were more likely to recommend acceptance than the reviewers whom the editors chose ([Schroter et al. 2006](#ref-schroter2006reviewers)). So an editor has a reason to choose other reviewers too. If you ask the editor not to use someone as a reviewer, give the reason as a fact, such as a dispute over the same data, and do not criticize the person.
+
+> **NOTE:**
+>
+> **Example 8 (Two cover letters for one manuscript)**  
+>
+> The manuscript is about R’s [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html). The [Outlining a Results section](../chapters/paper-organization.llms.md#exm-one-contribution) example gives the manuscript’s outline. The help page for the data does not name the unit of length, so the letter says “units”. In a real letter, name the unit. The letter’s sentence about cell length as a measure of vitamin C rests on Crampton ([1947](#ref-crampton1947odontoblasts)). The journal, the people, and the earlier article are made up.
+>
+> > ❌ Dear Editor,
+> >
+> > Please find enclosed our manuscript, “Vitamin C and tooth growth in guinea pigs”, for your esteemed journal. This novel study proves that orange juice is better for teeth than vitamin C supplements. We believe that it will be of great interest to your readers.
+> >
+> > Sincerely,\
+> > Ana Ruiz
+>
+> > ✅ Dear Dr. Okafor,
+> >
+> > We submit “At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid” to *Nutrient Assays* as an original article.
+> >
+> > The length of these cells has served as a measure of how much vitamin C an animal received. We asked whether the length also depends on the source of the vitamin when the dose is the same. We studied 60 guinea pigs, 10 at each combination of three doses and two sources. We estimated that the mean length was greater with orange juice than with ascorbic acid by 5.25 units at 0.5 mg per day (95% CI, 1.72 to 8.78) and by 5.93 units at 1 mg per day (95% CI, 2.80 to 9.06). At 2 mg per day, our data do not show which source gives longer cells (orange juice minus ascorbic acid, −0.08 units; 95% CI, −3.80 to 3.64).
+> >
+> > In 2025, your journal published a comparison of the same two sources by Lindqvist, who used only 2 mg per day and did not find a difference. Our results suggest that readers who plan such a comparison should include a lower dose.
+> >
+> > The manuscript cites a conference abstract that reported our results at 0.5 mg per day, and we enclose a copy. No other journal is considering the manuscript. All the authors have approved it, and none of us has a conflict of interest.
+> >
+> > We suggest two reviewers: Dr. Mei Tanaka of Northfield University, who measures vitamin C in fruit, and Dr. Paul Silva of Eastlake University, who studies tooth growth in rodents. No author has worked with either of them, and we know of no conflict of interest.
+> >
+> > Sincerely,\
+> > Ana Ruiz, for all the authors
+>
+> The ❌ letter would fit any journal. It praises the journal and the study, and it gives no number. It also claims more than the manuscript does: the study compared the lengths of cells in guinea pigs, not the health of teeth, and it cannot prove a claim about supplements. The ✅ letter gives the finding with its limit at 2 mg per day, names the article that the finding bears on, and tells the editor about the overlapping abstract.
+
+When you send a revised manuscript, also send a [response to the reviewers](../chapters/answering-reviewers.llms.md). That response is a separate document from a cover letter to the editor.
+
+## 6.6 Submission checklist
 
 A document that renders without errors is not ready to submit. The first item is a hard gate: no one should call a manuscript ready, or merge a change to it, until someone has looked at every page of the current render. Before calling a manuscript ready:
 
@@ -536,7 +596,7 @@ A document that renders without errors is not ready to submit. The first item is
 15. The required statements are present.
 16. The word, table, figure, and reference counts are within the journal’s limits.
 17. The prose has been checked for [AI tells](../chapters/avoid-cliches.llms.md#def-ai-tell), and the claims and numbers have been fact-checked.
-18. The cover letter is drafted. It states the question, the main finding, why this journal, that the work is not under consideration elsewhere, and any suggested or excluded reviewers.
+18. The [cover letter](#cover-letter) is written. It names the editor of the journal that you are submitting to, makes the same claim as the manuscript, and tells the editor about any overlapping work.
 
 The [Answering reviewers](../chapters/answering-reviewers.llms.md) chapter covers the response that you write when the reviews arrive.
 
@@ -546,11 +606,15 @@ Back to top
 
 Australian Bureau of Statistics. 2018. *Self-Reported Height and Weight*. <https://www.abs.gov.au/articles/self-reported-height-and-weight>.
 
+Bahadoran, Zahra, Parvin Mirmiran, Khosrow Kashfi, and Asghar Ghasemi. 2021. “Scientific Publishing in Biomedicine: How to Write a Cover Letter?” *International Journal of Endocrinology and Metabolism* 19 (3): e115242. <https://doi.org/10.5812/ijem.115242>.
+
 Buljan, Ivan, Ružica Tokalić, Marija Roguljić, et al. 2020. “Framing the Numerical Findings of Cochrane Plain Language Summaries: Two Randomized Controlled Trials.” *BMC Medical Research Methodology* 20: 101. <https://doi.org/10.1186/s12874-020-00990-4>.
 
 Carlin, John B., and Margarita Moreno-Betancur. 2025. “On the Uses and Abuses of Regression Models: A Call for Reform of Statistical Practice and Teaching.” *Statistics in Medicine* 44 (13-14): e10244. <https://doi.org/10.1002/sim.10244>.
 
 Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. *Graphical Methods for Data Analysis*. Wadsworth & Brooks/Cole.
+
+Crampton, E. W. 1947. “The Growth of the Odontoblasts of the Incisor Tooth as a Criterion of the Vitamin C Intake of the Guinea Pig.” *The Journal of Nutrition* 33 (5): 491–504. <https://doi.org/10.1093/jn/33.5.491>.
 
 Dahabreh, Issa J., and Roger J. Lewis. 2026. “Causal Language for Studies Using Difference-in-Differences Analyses.” *JAMA* 336 (6): 462–63. <https://doi.org/10.1001/jama.2026.12553>.
 
@@ -572,6 +636,10 @@ Hernán, Miguel A. 2018. “The C-Word: Scientific Euphemisms Do Not Improve Cau
 
 Horst, Allison Marie, Alison Presmanes Hill, and Kristen B. Gorman. 2020. *palmerpenguins: Palmer Archipelago (Antarctica) Penguin Data*. <https://doi.org/10.5281/zenodo.3960218>.
 
+International Committee of Medical Journal Editors. 2026. *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Updated January 2026. <https://www.icmje.org/recommendations/>.
+
+John, M. 2011. “I Really Think You Should Publish This Paper: The Cover Letter to the Editor.” *HSR Proceedings in Intensive Care & Cardiovascular Anesthesia* 3 (2): 137–39. <https://pmc.ncbi.nlm.nih.gov/articles/PMC3484622/>.
+
 Jones, Lee, Adrian Barnett, and Dimitrios Vagenas. 2025. “Linear Regression Reporting Practices for Health Researchers, a Cross-Sectional Meta-Research Study.” *PLOS ONE* 20 (3): e0305150. <https://doi.org/10.1371/journal.pone.0305150>.
 
 Lang, Iain A., Angela King, Kate Boddy, et al. 2025. “Jargon and Readability in Plain Language Summaries of Health Research: Cross-Sectional Observational Study.” *Journal of Medical Internet Research* 27: e50862. <https://doi.org/10.2196/50862>.
@@ -580,11 +648,15 @@ Lee, Katherine J., Kate M. Tilling, Rosie P. Cornish, et al. 2021. “Framework 
 
 Mensh, Brett, and Konrad Kording. 2017. “Ten Simple Rules for Structuring Papers.” *PLOS Computational Biology* 13 (9): e1005619. <https://doi.org/10.1371/journal.pcbi.1005619>.
 
+Nicholas, Duncan. 2019. “How to Choose a Journal and Write a Cover Letter.” *Saudi Journal of Anaesthesia* 13 (Suppl 1): S35–41. <https://doi.org/10.4103/sja.SJA_691_18>.
+
 Pinheiro, José C., and Douglas M. Bates. 2000. *Mixed-Effects Models in S and S-PLUS*. Springer. <https://doi.org/10.1007/b98882>.
 
 Pinheiro, José, Douglas Bates, and R Core Team. 2023. *nlme: Linear and Nonlinear Mixed Effects Models*. <https://CRAN.R-project.org/package=nlme>.
 
 R Core Team. 2024. *R: A Language and Environment for Statistical Computing*. R Foundation for Statistical Computing. <https://www.R-project.org/>.
+
+Schroter, Sara, Leanne Tite, Andrew Hutchings, and Nick Black. 2006. “Differences in Review Quality and Recommendations for Publication Between Peer Reviewers Suggested by Authors or by Editors.” *JAMA* 295 (3): 314–17. <https://doi.org/10.1001/jama.295.3.314>.
 
 Simera, Iveta, David Moher, John Hoey, Kenneth F. Schulz, and Douglas G. Altman. 2010. “A Catalogue of Reporting Guidelines for Health Research.” *European Journal of Clinical Investigation* 40 (1): 35–53. <https://doi.org/10.1111/j.1365-2362.2009.02234.x>.
 
