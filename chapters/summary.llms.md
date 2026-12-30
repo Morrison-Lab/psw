@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 10:10:21 (PST)
+Last modified: 2026-12-30 10:29:41 (PST)
 
 > **NOTE:**
 >
@@ -472,6 +472,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 ## 3.4 Organizing a document
 
 - [Use descriptive subsection headings](../chapters/organizing-a-document.llms.md#subsection-headings): [write a verb phrase or a statement of the result](../chapters/organizing-a-document.llms.md#write-a-descriptive-heading). Never write a question or a bare prepositional phrase, in a heading or in a div title.
+- [Leave the word “example” out of an example’s title](../chapters/organizing-a-document.llms.md#no-type-prefix-in-example-titles): the page already prints it before the title.
 - [Keep hyperlinks out of div titles](../chapters/organizing-a-document.llms.md#no-links-in-div-titles): link the title’s words where the body uses them.
 - [Give each heading one topic](../chapters/organizing-a-document.llms.md#and-in-headings): an “and” in a heading or div title that joins unlike parts means two topics, so split the section or name the concept that covers both. Keep an “and” that joins one unit, such as “Claims and evidence”.
 - [Give each page one topic](../chapters/organizing-a-document.llms.md#one-topic-per-page): split a page whose title joins two unrelated nouns, names no subject, or holds sections that do not build on each other. Split it even when it is not too long, but keep a definition together with its examples and exercises. When two pages cover the same topic, keep it on one of them and link to it from the other.
@@ -578,6 +579,17 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Render the manuscript from its source every time](../chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto), and never edit the output file by hand.
 - In a manuscript that you submit to a journal, [put the main text’s figures and tables after the references](../chapters/manuscript-submission.llms.md#sec-submission-layout) and before the supplement, unless the journal says otherwise. Start the supplement on a new page, and keep each caption on the same page as its figure or table.
 - [Page through the rendered manuscript](../chapters/manuscript-submission.llms.md#check-the-rendered-layout) before you call it reviewed, and check its captions, page breaks, and figure placement.
+- [Write the cover letter for the editor](../chapters/manuscript-submission.llms.md#cover-letter), on one page, and follow the journal’s instructions for it. Put in the manuscript too every fact that a reader needs to judge the study.
+  - Name the manuscript, the type of article, the journal, and the editor. If the journal has several editors, name the one who handles your topic. If another journal rejected the manuscript, remove any text from the old letter that names that journal or its editor.
+  - State the question and the main finding in new sentences. If the finding has a main number, give it with its interval. Make the same claim as the manuscript, with its limits.
+  - Give a reason for choosing this journal that would not be true of another one.
+  - Tell the editor about overlapping work and conflicts of interest. Cite the overlapping work in the manuscript, and send the editor a copy.
+  - Tell the editor about any concern that an institution or a regulator has raised about how you did the study, and about any correction that one of them recommended.
+  - Say how you used AI tools, in the letter and in the manuscript, as the journal’s policy asks. If the journal has no policy, follow this guide’s [rule on AI tools](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted).
+  - Say that every author approved the manuscript and that no other journal is considering it.
+  - Leave out of the letter a disclosure that the journal’s form already asks for, unless the journal asks you to repeat it in the letter.
+  - Leave out praise, and any claim about the study that the manuscript does not make.
+  - If the journal lets you suggest reviewers, name people who know the topic or the methods, and say what each one works on. Do not suggest a colleague, a collaborator, a friend, or anyone else who has a conflict of interest. If you ask the editor not to use someone, give a factual reason, and do not criticize the person.
 - [Write a plain-language summary](../chapters/manuscript-submission.llms.md#plain-language-summary) as a new text. Keep to the length that the journal sets, say why the question matters before what you found, give the main number with its meaning, make the same claim as the paper with the same certainty, and ask someone from outside the field to read it.
 - [Report each regression model](../chapters/manuscript-submission.llms.md#regression-models) for its purpose: to describe, to predict, or to estimate a causal effect.
   - For a comparison, give the estimate for the variable of interest with its interval, and name the other variables and how each was coded.
@@ -618,11 +630,41 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say what you would conclude from each possible answer](../chapters/research-proposals.llms.md#each-possible-answer). Choose aims for which every clear answer would teach the reader something. If an aim estimates a difference or a percentage, say which estimates would not settle the question. Name the problem most likely to stop each aim, how you would notice it, and what you would do instead.
 - [Describe the same plan in every document of an application](../chapters/research-proposals.llms.md#same-plan-everywhere): the same aims, the same numbers, and a budget that pays for each promise. When you apply again, say at the start what you changed, answer each criticism with facts, and do not argue that the earlier review was wrong.
 
-## 4.7 Talks and posters
+## 4.7 Other audiences
+
+### 4.7.1 Talks and posters
 
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
+
+### 4.7.2 Public writing
+
+- [Open with the finding](../chapters/public-writing.llms.md#open-with-the-finding): what you found, then whom you studied and how, then what the finding does not show, and last why you asked. A plain-language summary opens with the question instead.
+
+- [Keep the headline within what the study shows](../chapters/public-writing.llms.md#headline-within-the-study). Use a verb such as “lowers” in the headline only if the study randomized and the paper makes the same causal claim. Do not give advice that the paper does not give. When the study used animals, cells, or a simulation, name them in the headline. Do not rely on a softer verb such as “might”. If the study cannot show a cause, say so in a sentence of its own.
+
+- [Give a risk as a count of people](../chapters/public-writing.llms.md#risk-as-a-count) out of the same round number for every group and every outcome, over a stated time. Choose a number large enough that the rarest outcome is at least 1. Include the count without the treatment or the exposure. Describe benefits and harms in the same form, and put any relative change after the counts.
+
+- [Say what you do not know in the main text](../chapters/public-writing.llms.md#say-what-you-do-not-know), beside the finding: how far off the number could be, which question the study could not answer, and whom it did not cover. Do not write “more research is needed” in place of these limits, and leave out technical words such as “statistically significant”.
+
+- [Say who checked the study, who paid for it, and how it compares with earlier ones](../chapters/public-writing.llms.md#where-the-study-stands). Name the kind of study and whom or what it studied. Link the paper, and warn the reader about any charge. Do not rely on the word “preprint”. Include the earlier studies that disagree with yours. If the study is the first of its question, say that one study does not settle it. A plain-language summary printed beside its paper can leave these facts out.
+
+- [Put the facts that a journalist needs in the press release](../chapters/public-writing.llms.md#press-release-contents):
+
+  - a headline that stays within the study;
+  - the finding with its main number, and with counts for a risk;
+  - who or what was studied, how many, and for how long;
+  - the harms of a treatment;
+  - the limits;
+  - who checked the study, who paid for it, and how it compares with earlier ones;
+  - the paper;
+  - an author who will answer questions;
+  - the time when journalists may publish.
+
+  Hold a quotation to the same standard as the text. Ask the journal before you send anything.
+
+- [Compare every edited version with the paper](../chapters/public-writing.llms.md#check-edited-versions) before you approve it, starting with the headline. Fix each difference that changes a claim or drops a limit. In a written answer to a journalist, make each sentence true on its own, and repeat the limit beside the finding. If an error appears, send the journalist the correct sentence and its source, and correct your own text openly.
 
 # 5 The writing process
 

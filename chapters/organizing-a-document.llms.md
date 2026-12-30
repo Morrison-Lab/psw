@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 10:10:21 (PST)
+Last modified: 2026-12-30 10:29:41 (PST)
 
 > **NOTE:**
 >
@@ -36,6 +36,8 @@ Write each heading as a verb phrase that names what the section does, such as �
 
 These rules hold for the title of an example, exercise, or remark div too. A definition’s title names the [term](../chapters/defining-terms.llms.md#def-term) it defines, and a result’s title is a sentence (see the [Title a result with the sentence it states](../chapters/theorems.llms.md#title-a-result-with-the-sentence-it-states) section).
 
+In an example’s title, name what the example shows, and leave out the word “example” and what kind of example it is. The page already prints “Example 2” before the title, so “Numerical example: order statistics” says it twice (Ezra, 2026-12-30).
+
 **Poor headings**:
 
 - “What the coefficients mean”
@@ -44,6 +46,7 @@ These rules hold for the title of an example, exercise, or remark div too. A def
 - “Regularization of the model”
 - “From a data table to the design matrix”
 - “In code”
+- “Numerical example: order statistics”, for an example div
 
 **Better headings**:
 
@@ -53,6 +56,7 @@ These rules hold for the title of an example, exercise, or remark div too. A def
 - “Regularizing the model”
 - “Building the design matrix from a data table”
 - “Fitting the model in R”
+- “Finding the order statistics of five ages”, for an example div
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd) fails a pull request that adds a heading or div title breaking these rules.
 

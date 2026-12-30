@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 10:10:21 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 10:29:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -382,6 +382,7 @@
 <p><strong>Best heading</strong>: “Treatment reduced mortality by 30%” (when appropriate and not overstating findings)</p>
 <p>Write each heading as a verb phrase that names what the section does, such as “Interpreting the coefficients”, or as a plain statement of the result, as in the best heading above. Prefer the verb to a noun made from it: “Interpreting the coefficients” rather than “Interpretation of the coefficients”. A heading is not a question and does not tease the answer. Do not begin a heading, or a phrase after its colon, with who, what, when, where, why, how or which. A heading is not only a prepositional phrase either, such as “From a data table to the design matrix” or “In code”. <!-- check-term-links: allow: quoted title, not a use of the term --> A prepositional phrase with nothing after it names a direction or a place, not what the section does. A heading may open with a prepositional phrase when a clause follows it, as a result’s title often does: “Without an intercept, the residuals need not add up to zero”. <!-- check-term-links: allow: quoted title, not a use of the term --></p>
 <p>These rules hold for the title of an example, exercise, or remark div too. A definition’s title names the <a href="../chapters/defining-terms.html#def-term">term</a> it defines, and a result’s title is a sentence (see the <a href="../chapters/theorems.html#title-a-result-with-the-sentence-it-states">Title a result with the sentence it states</a> section).</p>
+<p><span id="no-type-prefix-in-example-titles"></span>In an example’s title, name what the example shows, and leave out the word “example” and what kind of example it is. The page already prints “Example 2” before the title, so “Numerical example: order statistics” says it twice <!-- check-term-links: allow: quoted title, not a use of the term --> (Ezra, 2026-12-30).</p>
 <p><strong>Poor headings</strong>:</p>
 <ul>
 <li>“What the coefficients mean”</li>
@@ -390,6 +391,7 @@
 <li>“Regularization of the model”</li>
 <li>“From a data table to the design matrix” <!-- check-term-links: allow: quoted title, not a use of the term --></li>
 <li>“In code”</li>
+<li>“Numerical example: order statistics”, for an example div <!-- check-term-links: allow: quoted title, not a use of the term --></li>
 </ul>
 <p><strong>Better headings</strong>:</p>
 <ul>
@@ -399,6 +401,7 @@
 <li>“Regularizing the model”</li>
 <li>“Building the design matrix from a data table” <!-- check-term-links: allow: quoted title, not a use of the term --></li>
 <li>“Fitting the model in R”</li>
+<li>“Finding the order statistics of five ages”, for an example div <!-- check-term-links: allow: quoted title, not a use of the term --></li>
 </ul>
 <p>The check <a href="https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd"><code>check-heading-titles</code></a> fails a pull request that adds a heading or div title breaking these rules.</p>
 <p><span id="no-links-in-div-titles"></span>Do not put a hyperlink in the title of a div, such as a definition, a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a>, an example, an exercise, a remark, or a callout (Ezra, 2026-12-23). The title names what the div holds, and the body explains it, so leave the title’s words plain and link them where the body uses them. This covers a Markdown link, a bare URL, a cross-reference such as <code>@thm-x</code>, and a link that Quarto or an extension adds to code when the page renders.</p>

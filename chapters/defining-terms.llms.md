@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 10:10:21 (PST)
+Last modified: 2026-12-30 10:29:41 (PST)
 
 > **NOTE:**
 >
@@ -432,13 +432,19 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 16 (Pythagorean theorem example)** For a triangle with sides 3, 4, and 5:
+> **Example 16 (Checking the Pythagorean theorem on a 3-4-5 triangle)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
 >   &= 25 \\
 >   &= 5^2.
 > \end{aligned}$$
+>
+> [Figure 1](#fig-pythagoras) draws each square on its side of the triangle.
+>
+> [![Right triangle with sides 3, 4 and 5, and a square drawn outward on each side. The squares are labeled 9, 16 and 25.](defining-terms_files/figure-html/fig-pythagoras-1.png)](defining-terms_files/figure-html/fig-pythagoras-1.png "Figure 1: The squares on the two shorter sides have areas 9 and 16, which add up to 25, the area of the square on the hypotenuse.")
+>
+> Figure 1: The squares on the two shorter sides have areas 9 and 16, which add up to 25, the area of the square on the hypotenuse.
 
 # 3 Define quantities and activities exactly
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 10:10:21 (PST)
+Last modified: 2026-12-30 10:29:41 (PST)
 
 > **NOTE:**
 >
@@ -38,18 +38,19 @@ Each rule is in one of three groups:
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
-| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 20 | 3 |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
-| [Organizing a document](chapters/organizing-a-document.llms.md) | 11 | 7 | 3 |
+| [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
+| [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 8 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
@@ -61,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **152** | **217** | **131** |
+| **All chapters** | **153** | **222** | **134** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -180,6 +181,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Datasets](chapters/manuscript-submission.llms.md#cite-datasets) | A named dataset with no citation |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Required statements](chapters/manuscript-submission.llms.md#required-statements) | A manuscript with a missing statement, such as the funding statement |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Rendering and layout in Quarto](chapters/manuscript-submission.llms.md#rendering-and-layout-in-quarto) | A rendered file with a broken cross-reference or a missing caption |
+| [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Write the cover letter for the editor](chapters/manuscript-submission.llms.md#cover-letter) | A cover letter that praises the journal, or that gives a main number without its interval |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Manuscript layout for journal submission](chapters/manuscript-submission.llms.md#sec-submission-layout) | A float before the references, or a caption apart from its float |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Check the rendered layout](chapters/manuscript-submission.llms.md#check-the-rendered-layout) | A rendered page with a split table or an overflowing line |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep formulas inside sentences](chapters/mathematical-writing.llms.md#keep-formulas-inside-sentences) | A displayed formula with no sentence around it |
@@ -238,6 +240,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
+| [Writing for the public](chapters/public-writing.llms.md) | [Open with the finding](chapters/public-writing.llms.md#open-with-the-finding) | A first sentence that says only that a study was published |
+| [Writing for the public](chapters/public-writing.llms.md) | [Give a risk as a count of people](chapters/public-writing.llms.md#risk-as-a-count) | A percentage reduction with no count in the same paragraph |
+| [Writing for the public](chapters/public-writing.llms.md) | [Say what you do not know in the main text](chapters/public-writing.llms.md#say-what-you-do-not-know) | “More research is needed” |
+| [Writing for the public](chapters/public-writing.llms.md) | [Put the facts that a journalist needs in the press release](chapters/public-writing.llms.md#press-release-contents) | A press release with no link to the paper, or no contact |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Settle each question you raise](chapters/software-text.llms.md#settle-each-question-you-raise) | “whether” with “is not settled”, “remains open”, or a similar phrase |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Comment code sparingly](chapters/software-text.llms.md#comment-code-sparingly) | A comment that repeats the words of the line under it |
@@ -390,6 +396,9 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Let each aim succeed without the others](chapters/research-proposals.llms.md#independent-aims) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what you would conclude from each possible answer](chapters/research-proposals.llms.md#each-possible-answer) |
+| [Writing for the public](chapters/public-writing.llms.md) | [Keep the headline within what the study shows](chapters/public-writing.llms.md#headline-within-the-study) |
+| [Writing for the public](chapters/public-writing.llms.md) | [Say who checked the study, who paid for it, and how it compares with earlier ones](chapters/public-writing.llms.md#where-the-study-stands) |
+| [Writing for the public](chapters/public-writing.llms.md) | [Compare every edited version with the paper](chapters/public-writing.llms.md#check-edited-versions) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |
