@@ -40,7 +40,7 @@ and the harm as an opinion.
 The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men.
 Ulcers were not the only harm:
 more men given aspirin also needed a blood transfusion.
-The abstract gives no counts of the transfusions,
+The paper's abstract gives no counts of the transfusions,
 so the example leaves them out.
 The authors, who have those counts, should add them for both groups.
 The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
