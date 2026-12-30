@@ -1206,20 +1206,33 @@ Follow its link for the reasons and the exceptions.
 - [Write the cover letter for the editor](manuscript-submission.qmd#cover-letter), <!-- check-title-references: allow: the entry states the rule itself -->
   on one page,
   and follow the journal's instructions for it.
+  Put in the manuscript too every fact that its readers need to judge the study.
   - Name the manuscript, the type of article, the journal, and the editor.
+    Remove the name of any journal that rejected the manuscript, and the name of that journal's editor.
   - State the question and the main finding in new sentences,
-    with the main number and its interval,
-    and make the same claim as the manuscript, with its limits.
+    with the main number, if there is one, and its interval.
+    Make the same claim as the manuscript, with its limits.
   - Give a reason for choosing this journal that would not be true of another one.
-  - Tell the editor about overlapping work, conflicts of interest, concerns raised about the study, and any use of AI tools.
-    Say that every author approved the manuscript and that no other journal is considering it.
-    Leave out a fact that the journal's form already asks for,
+  - Tell the editor about overlapping work and conflicts of interest,
+    and about any concern or correction from an institution or a regulator.
+    Cite the overlapping work in the manuscript,
+    and send a copy.
+  - Say how you used AI tools, in the letter and in the manuscript,
+    as the journal's policy asks.
+    If the journal has no policy,
+    follow this guide's [rule on AI tools](quoting-and-crediting.qmd#say-when-ai-drafted). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  - Say that every author approved the manuscript and that no other journal is considering it.
+  - Leave out a fact that the journal's form already asks for,
     unless the journal wants it in both places.
   - Leave out praise,
-    and any claim that the manuscript does not make.
-  - Suggest reviewers only from outside your colleagues, collaborators, and friends.
+    and any claim about the study that the manuscript does not make.
+  - If the journal lets you suggest reviewers,
+    say what each one works on.
+    Do not suggest a colleague, a collaborator, a friend,
+    or anyone else who has a conflict of interest.
     If you ask the editor not to use someone,
-    give a factual reason.
+    give a factual reason,
+    and do not criticize the person.
 - [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
   Keep to the length that the journal sets,
   say why the question matters before what you found,

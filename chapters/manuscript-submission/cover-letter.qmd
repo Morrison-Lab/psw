@@ -4,7 +4,7 @@ The editor decides whether the manuscript goes to reviewers.
 Some editors read every cover letter closely,
 and others ignore them [@nicholas2019journal].
 So write for an editor who reads the letter,
-and also put every fact about the study in the manuscript itself.
+and also put in the manuscript every fact that its readers need to judge the study.
 
 Follow the journal's instructions for the letter.
 Where they are silent, give it four parts, in this order:
@@ -12,11 +12,14 @@ Where they are silent, give it four parts, in this order:
 1. **The submission:**
    the title, the type of article, and the name of the journal.
    Address the editor by name.
+   If the journal has several editors,
+   name the one who handles your topic.
    If another journal rejected the manuscript,
-   check that its name and its editor's name are gone from the letter.
+   check that the letter no longer names that journal or its editor.
 2. **The question and the main finding:**
    write a few new sentences instead of pasting the abstract [@bahadoran2021cover].
-   Give the main number with its interval.
+   If the finding has a main number,
+   give it with its interval.
    Make the [same claim as the manuscript](supporting-claims.qmd#check-summaries),
    with the limits that a reader needs to interpret it.
 3. **The reason for choosing this journal:**
@@ -43,10 +46,12 @@ The disclosures are the facts in this list that apply to your manuscript:
   that every author has approved the manuscript,
   and any conflict of interest.
 - **Concerns about the study:**
-  any that an institution or a regulator has raised about how you did it [@icmje2026recommendations, section IV.B].
+  any that an institution or a regulator has raised about how you did it,
+  and any correction that one of them recommended [@icmje2026recommendations, section IV.B].
 - **AI tools:**
-  how you used them,
-  if you did.
+  how you used them, as the journal's policy asks,
+  or, when the journal has no policy, as the
+  [Say when an AI tool drafted the text](quoting-and-crediting.qmd#say-when-ai-drafted) section asks.
   Say so in the manuscript too [@icmje2026recommendations, section V].
 
 Some of these facts also belong among the [required statements](#required-statements).
@@ -64,16 +69,18 @@ Leave out:
 - praise for the journal, the editor, or your own work.
   In place of "novel" or "important",
   say what is new or who needs it;
-- any claim that the manuscript does not make.
+- any claim about the study or its findings that the manuscript does not make.
 
 If the journal lets you suggest reviewers,
 add them after the four parts.
 Name people who know the topic or the methods,
-and say which of the two each one knows.
-Do not suggest a colleague, a collaborator, or a friend [@nicholas2019journal].
+and say what each one works on.
+Do not suggest a colleague, a collaborator, a friend,
+or anyone else who has a conflict of interest [@nicholas2019journal].
 In a study of 329 manuscripts at 10 biomedical journals,
-the reviewers whom authors had suggested recommended acceptance more often than the reviewers whom editors had chosen [@schroter2006reviewers].
-So expect the editor to choose other reviewers too.
+the reviewers whom the authors named were more likely to recommend acceptance
+than the reviewers whom the editors chose [@schroter2006reviewers].
+So an editor has a reason to choose other reviewers too.
 If you ask the editor not to use someone as a reviewer,
 give the reason as a fact, such as a dispute over the same data,
 and do not criticize the person.
@@ -119,9 +126,9 @@ The journal, the people, and the earlier article are made up.
 > and by 5.93 units at 1 mg per day (95% CI, 2.80 to 9.06).
 > At 2 mg per day,
 > our data do not show which source gives longer cells
-> (difference, −0.08 units; 95% CI, −3.80 to 3.64).
+> (orange juice minus ascorbic acid, −0.08 units; 95% CI, −3.80 to 3.64).
 >
-> Last year, your journal published a comparison of the same two sources by Lindqvist,
+> In 2025, your journal published a comparison of the same two sources by Lindqvist,
 > who used only 2 mg per day and did not find a difference.
 > Our results suggest that readers who plan such a comparison should include a lower dose. <!-- check-term-links: allow: what a study found, not a mathematical result -->
 >
@@ -134,12 +141,15 @@ The journal, the people, and the earlier article are made up.
 > We suggest two reviewers:
 > Dr. Mei Tanaka of Northfield University, who measures vitamin C in fruit,
 > and Dr. Paul Silva of Eastlake University, who studies tooth growth in rodents.
-> No author has worked with either of them.
+> No author has worked with either of them,
+> and we know of no conflict of interest.
 >
 > Sincerely,\
 > Ana Ruiz, for all the authors
 
 The ❌ letter would fit any journal.
+It praises the journal and the study,
+and it gives no number.
 It also claims more than the manuscript does:
 the study compared the lengths of cells in guinea pigs,
 not the health of teeth,

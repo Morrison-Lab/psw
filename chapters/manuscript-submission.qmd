@@ -584,7 +584,7 @@ Before calling a manuscript ready:
 17. The prose has been checked for [AI tells](avoid-cliches.qmd#def-ai-tell),
     and the claims and numbers have been fact-checked.
 18. The [cover letter](#cover-letter) is written.
-    It names this journal and its editor, <!-- removed-content-ok: the list of contents moved to the cover letter section, reworded -->
+    It names the editor of the journal that you are submitting to, <!-- removed-content-ok: the list of contents moved to the cover letter section, reworded -->
     makes the same claim as the manuscript,
     and tells the editor about any overlapping work.
 
