@@ -1,5 +1,6 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
-Column names are short, so they rarely say what the columns hold.
+Column names are short,
+so they rarely say what the columns hold.
 When you share a dataset,
 share a data dictionary with it. <!-- check-term-links: allow: the next block defines the term --> <!-- check-forward-crossrefs: allow: the next block defines the term -->
 
@@ -18,9 +19,27 @@ and which [values the variable can take](@mds:def-range-of-variable)
 
 :::
 
-A [data dictionary](#def-data-dictionary) is often called a codebook too [@buchanan2021getting].
+::: {.callout-note}
+
+# The word "codebook"
+
+"Codebook" often means the same as "[data dictionary](#def-data-dictionary)" [@buchanan2021getting].
 In a narrower sense,
-a codebook lists the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
+a codebook lists only the codes that stand for a dataset's variables and their values [@wikipedia_codebook].
+
+:::
+
+::: {#exm-not-a-data-dictionary}
+
+# A listing that is not a data dictionary
+
+<!-- no-figure: the example describes the text that a command prints -->
+
+R's [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame.
+Its output is not a [data dictionary](#def-data-dictionary),
+because it does not say what any column means.
+
+:::
 
 Start the dictionary with the facts that apply to the whole table:
 
@@ -42,14 +61,17 @@ Then give each column of the data a row of its own in the dictionary:
 - **Values.**
   For a measurement, give the units.
   Also give the smallest and the largest value that you expect,
-  or the ones in the data if the data are final.
+  or the ones in the data if the data are final,
+  and say which of the two you give.
   For a category, give the meaning of each code.
 - **Missing values.**
   Give each code for a missing value, and its reason.
-  If you do not know the reason, say so.
 - **Source.**
   For a column that you computed,
   give the formula and the columns that it uses.
+
+If you do not know one of these facts,
+say so.
 
 A code that the dictionary leaves out can pass for a measurement.
 In the 2017--2018 data of the [National Health and Nutrition Examination Survey](https://www.cdc.gov/nchs/nhanes/index.html),
@@ -59,8 +81,8 @@ The survey's [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafi
 that 777 means "refused" and 999 means "don't know".
 One person has the code 777,
 and five have the code 999.
-Someone who took those 6 codes for numbers of drinks
-would raise the mean of the 3,495 entries by about 1.6 drinks.
+Someone who took those six entries for numbers of drinks
+would raise the mean of the 3,495 entries that are not blank by about 1.6 drinks.
 
 ::: {#exm-data-dictionary}
 
@@ -89,23 +111,26 @@ Two versions of a dictionary describe the columns `Ozone` and `Temp`.
 >
 > ✅ Each row is one day in New York, from May 1 to September 30, 1973.
 > The columns `Month` and `Day` identify the row.
+> The ozone and the temperature were measured at different places,
+> so the temperature is not the one at the ozone monitor.
+> R's help page does not say which instruments took the readings.
 > @tbl-data-dictionary-meanings describes two of the other columns.
 >
 > ::: {#tbl-data-dictionary-meanings}
 >
 > | Name | Meaning | Values | Missing values |
 > |:---|:---|:---|:---|
-> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | 1 to 168 parts per billion | `NA` on 37 days, reason not recorded |
-> | `Temp` | Highest temperature of the day at LaGuardia Airport | 56 to 97 degrees Fahrenheit | None |
+> | `Ozone` | Mean ozone from 1 to 3 p.m. at Roosevelt Island | Parts per billion, 1 to 168 in the data | `NA` on 37 days, reason not recorded |
+> | `Temp` | Highest temperature of the day at LaGuardia Airport | Degrees Fahrenheit, 56 to 97 in the data | None |
 >
 > Two columns of the air quality data, with the place, the time, the units, and the missing values of each.
 >
 > :::
 
 The ❌ version repeats the column names in other words.
-The ✅ version shows that the two columns come from different places,
-so a reader who plots ozone against temperature knows
-that the temperature is not the one at the ozone monitor.
+The ✅ version gives the place, the time, and the units of each column,
+and it warns a reader who wants to plot ozone against temperature.
+It also says what its author could not find out.
 
 :::
 
@@ -113,7 +138,7 @@ Before you share the dictionary,
 give it to someone who has never worked with the data.
 Ask that person to explain one row of the data in full sentences.
 Each question that they ask you
-is a gap in the dictionary.
+shows a fact that the dictionary leaves out.
 
 Keep the dictionary in a file of its own beside the data.
 When you change the data,
