@@ -1,9 +1,9 @@
 When a formula is built on a count,
 define the count first, with its own symbol,
 and then write the formula with that symbol (Ezra, 2026-12-30).
-A rate, a [proportion](@mds:def-proportion), and a mean over a group are all built on counts.
+An error rate, a [proportion](@mds:def-proportion), and a mean over a group are all built on counts.
 The formula then reads the way its name does:
-a rate is one count divided by another.
+an error rate is the number of errors divided by the number of examples.
 
 ::: {#exm-count-symbol}
 
@@ -13,6 +13,7 @@ a rate is one count divided by another.
 
 A [classifier](@sds:def-classification-rule) predicts the class of each example in a [data set](@sds:def-data-set).
 Let $\nobs$ be the number of examples.
+Let $\iobs$ be the position of one example in the data set, from $1$ to $\nobs$.
 Let $\outvari$ be the true class of example $\iobs$.
 Let $\predval_{\iobs}$ be the classifier's [prediction](@lds:def-predicted-value) of that class.
 The error rate is the fraction of the examples that the classifier gets wrong.
