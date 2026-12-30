@@ -1,4 +1,5 @@
-Give each new symbol a sentence of its own that begins with "let",
+Give each new symbol a sentence of its own with its own verb,
+usually "let",
 and use the symbol in the next sentence.
 Do not introduce a symbol in an opening phrase that has no verb,
 such as "With $\covmat$ its [covariance matrix](@pds:def-cov-vec-x)" (Ezra, 2026-12-30).

@@ -57,9 +57,7 @@ and says what the classifier predicts on each side of it.
 #| echo: false
 
 # the days with an ozone measurement
-measured <- airquality |>
-  tibble::as_tibble() |>
-  dplyr::filter(!is.na(Ozone))
+measured <- subset(airquality, !is.na(Ozone))
 temperature_boundary <- median(measured$Temp)
 ozone_median <- median(measured$Ozone)
 
