@@ -80,14 +80,18 @@ role_days <- tibble::tibble(
 # the layers that both panels share, with a horizontal axis title,
 # which is easier to read than a rotated one
 horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+title_theme <- ggplot2::theme(axis.title.y = horizontal_title)
+plain_theme <- ggplot2::theme_bw(base_size = 12)
+# let overlapping points show through each other
+day_points <- ggplot2::geom_point(alpha = 0.4, size = 1)
+ozone_line <- ggplot2::geom_hline(
+  yintercept = ozone_median, linetype = "dashed"
+)
+# the same limits in both panels, with room for the labels in panel (b)
+ozone_limits <- c(0, 185)
+same_limits <- ggplot2::coord_cartesian(ylim = ozone_limits)
 shared_layers <- list(
-  # let overlapping points show through each other
-  ggplot2::geom_point(alpha = 0.4, size = 1),
-  ggplot2::geom_hline(yintercept = ozone_median, linetype = "dashed"),
-  # the same limits in both panels, with room for the labels in panel (b)
-  ggplot2::coord_cartesian(ylim = c(0, 185)),
-  ggplot2::theme_bw(base_size = 12),
-  ggplot2::theme(axis.title.y = horizontal_title)
+  day_points, ozone_line, same_limits, plain_theme, title_theme
 )
 
 # panel (a): both medians in one style, and no roles
