@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:39:41 (PST)
+Last modified: 2026-12-30 15:14:20 (PST)
 
 > **NOTE:**
 >
@@ -140,7 +140,7 @@ The [`check-avoided-words` workflow](https://morrison-lab.github.io/gha/referenc
 
 ## 1.3 Introducing a symbol in its own sentence
 
-Give each new symbol a sentence of its own with its own verb, usually “let”, and use the symbol in the next sentence. Do not introduce a symbol in an opening phrase that has no verb, such as “With $\covmat$ the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of the [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) $\vX$” (Ezra, 2026-12-30).
+Give each new symbol a sentence of its own with its own verb, usually “let”, and use the symbol only in later sentences. When a formula needs several new symbols, introduce them all first, one sentence each. Do not introduce a symbol in an opening phrase that has no verb, such as “With $\covmat$ the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of the [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) $\vX$” (Ezra, 2026-12-30).
 
 In that phrase, “with” can mean “having”, “using”, or “given that”, and nothing says that the words after the symbol define it. The reader has to supply the missing verb before the main [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) makes sense, and that statement is often a displayed equation. In “Let $\covmat$ be the covariance matrix of the random vector $\vX$”, the verb states the relation.
 
@@ -148,7 +148,7 @@ In that phrase, “with” can mean “having”, “using”, or “given that�
 >
 > **Example 7 (Introducing a matrix before a formula)**  
 >
-> Let $\vX$ be a [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector), and let $\va$ be a [vector](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-column-vector) of constants with the same length.
+> Let $\vX$ be a [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector). Let $\va$ be a [vector](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-column-vector) of constants with as many entries as $\vX$.
 >
 > > ❌ With $\covmat$ the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of $\vX$, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
 > >

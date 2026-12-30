@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:39:41 (PST)
+Last modified: 2026-12-30 15:14:20 (PST)
 
 > **NOTE:**
 >
@@ -264,7 +264,7 @@ When a formula is built on a count, define the count first, with its own symbol,
 >
 > **Example 8 (Defining an error rate)**  
 >
-> A [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts the class of each of $n$ examples. Let $y_{i}$ be the true class of example $i$, and let $\hat{y}_{i}$ be the classifier’s [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) of that class. The error rate is the fraction of the examples that the classifier gets wrong.
+> A [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts the class of each example in a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set). Let $n$ be the number of examples. Let $y_{i}$ be the true class of example $i$. Let $\hat{y}_{i}$ be the classifier’s [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) of that class. The error rate is the fraction of the examples that the classifier gets wrong.
 >
 > > ❌ The error rate is $$\frac{n- \sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} = y_{i}\right)\mathclose{}}}{n}. \tag{3}$$
 > >
