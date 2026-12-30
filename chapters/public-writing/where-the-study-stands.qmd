@@ -46,5 +46,6 @@ because the paper gives them.
 > The journal may charge you to read the paper [@steering1989final].
 
 The ❌ version hides the earlier trial and says "proves" about one study.
+On a web page, each citation in the ✅ version would be a link to the paper.
 
 :::
