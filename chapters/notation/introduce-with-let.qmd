@@ -18,8 +18,8 @@ In "Let $\covmat$ be the covariance matrix of the random vector $\vX$", the verb
 <!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
 <!-- no-figure: the example is about how to word the introduction of a symbol, so there is nothing to plot -->
 
-Let $\vX$ be a [random vector](@pds:def-random-vector),
-and let $\va$ be a [vector](@lads:def-column-vector) of constants with the same length.
+Let $\vX$ be a [random vector](@pds:def-random-vector).
+Let $\va$ be a [vector](@lads:def-column-vector) of constants with as many entries as $\vX$.
 
 > ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of $\vX$,
 > the [variance](@pds:def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.

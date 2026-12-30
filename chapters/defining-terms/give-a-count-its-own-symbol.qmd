@@ -11,9 +11,10 @@ a rate is one count divided by another.
 
 <!-- no-figure: the example compares two ways to write one definition, so there is nothing to plot -->
 
-A [classifier](@sds:def-classification-rule) predicts the class of each of $\nobs$ examples.
-Let $\outvari$ be the true class of example $\iobs$,
-and let $\predval_{\iobs}$ be the classifier's [prediction](@lds:def-predicted-value) of that class.
+A [classifier](@sds:def-classification-rule) predicts the class of each example in a [data set](@sds:def-data-set).
+Let $\nobs$ be the number of examples.
+Let $\outvari$ be the true class of example $\iobs$.
+Let $\predval_{\iobs}$ be the classifier's [prediction](@lds:def-predicted-value) of that class.
 The error rate is the fraction of the examples that the classifier gets wrong.
 
 > ❌ The error rate is
