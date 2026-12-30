@@ -1431,8 +1431,9 @@ Follow its link for the reasons and the exceptions.
   A plain-language summary printed beside its paper can leave these facts out. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 
+  - a headline that stays within the study;
   - the finding with its main number, and with counts for a risk;
-  - who or what was studied;
+  - who or what was studied, how many, and for how long;
   - the harms of a treatment;
   - the limits;
   - who checked the study, who paid for it, and how it compares with earlier ones;

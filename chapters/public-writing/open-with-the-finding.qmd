@@ -48,6 +48,7 @@ Make the first sentence state the finding itself.
 A reader who stops after the first sentence of the ❌ version learns nothing about the study.
 A reader who stops after the first sentence of the ✅ version knows the finding and whom it is about.
 The ✅ version is only the opening of the news item:
-the rest gives the other limits, the source of the money, and a link to the paper.
+the rest gives the other limits, who checked the study, who paid for it,
+how it compares with earlier ones, and a link to the paper.
 
 :::

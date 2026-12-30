@@ -38,7 +38,7 @@ An abstract with a few words swapped still has the abstract's order, detail, and
   and rewrite each part that the reader explains differently from what you meant.
 
 The rules of the [Writing for the public](public-writing.qmd) chapter apply to this summary too,
-except the ones about [work with journalists](public-writing.qmd#work-with-journalists) and these two:
+except its [list of facts for journalists](public-writing.qmd#press-release-contents) and these two rules:
 
 - Open the summary with the question.
   Other texts for the public [open with the finding](public-writing.qmd#open-with-the-finding).
