@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-29 20:37:13 (PST)
+Last modified: 2026-12-29 21:00:32 (PST)
 
 > **NOTE:**
 >
@@ -113,6 +113,11 @@ Write it as a new text. An abstract with a few words swapped still has the abstr
 - **Make the same claim as the paper**: [Compare the summary with the paper](../chapters/supporting-claims.llms.md#check-summaries), as you would an abstract. Everyday words can drop a limit that the technical words carried: “is associated with” often turns into “raises”.
 - **Give the main number, and say what it counts**: Leave the test statistics and the model’s name in the paper. The [Say what numbers and symbols mean](../chapters/inclusive-writing.llms.md#say-what-numbers-and-symbols-mean) section shows how to explain a number.
 - **Ask someone from outside the field to read it**: Use the [paraphrase test](../chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader), and rewrite each part that the reader explains differently from what you meant.
+
+The rules of the [Writing for the public](../chapters/public-writing.llms.md) chapter apply to this summary too, except its [list of facts for journalists](../chapters/public-writing.llms.md#press-release-contents) and these two rules:
+
+- Open the summary with the question. Other texts for the public [open with the finding](../chapters/public-writing.llms.md#open-with-the-finding).
+- Beside the paper, you may leave out [who checked the study, who paid for it, and how it compares with earlier ones](../chapters/public-writing.llms.md#where-the-study-stands), because the paper gives those facts.
 
 > **NOTE:**
 >
