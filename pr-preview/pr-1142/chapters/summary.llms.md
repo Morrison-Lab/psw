@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:20:53 (PST)
+Last modified: 2026-12-30 14:39:41 (PST)
 
 > **NOTE:**
 >
@@ -174,7 +174,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Use each verb for its own job](../chapters/derivations.llms.md#choosing-the-verb-for-each-step-let-suppose-by-and-denote): “let” introduces an object, “suppose” states a condition, “by” names the source of a consequence, and “denote” names notation.
 
-- [Introduce each symbol in its own sentence](../chapters/derivations.llms.md#introducing-a-symbol-in-its-own-sentence): “Let $\covmat$ be its [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x)”, not “With $\covmat$ its covariance matrix”.
+- [Introduce each symbol in its own sentence](../chapters/derivations.llms.md#introducing-a-symbol-in-its-own-sentence): “Let $\covmat$ be the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of the [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) $\vX$”, not “With $\covmat$ the covariance matrix of the random vector $\vX$”.
 
 - [Give the definitions and the data one paragraph, and the conclusions the next](../chapters/derivations.llms.md#separating-the-framing-from-the-conclusions).
 

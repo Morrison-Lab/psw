@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 14:20:53 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 14:39:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -398,15 +398,16 @@ f(x) - f(2)
 </section>
 <section class="slide level2">
 
-<p>Give each new symbol a sentence of its own with its own verb, usually “let”, and use the symbol in the next sentence. Do not introduce a symbol in an opening phrase that has no verb, such as “With <span class="math inline">\(\covmat\)</span> its <a href="https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x" class="cross-site-xref">covariance matrix</a>” (Ezra, 2026-12-30).</p>
-<p>In that phrase, “with” can mean “having”, “using”, or “given that”, and nothing says that the words after the symbol define it. The reader has to supply the missing verb before the main <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> makes sense, and that statement is often a displayed equation. In “Let <span class="math inline">\(\covmat\)</span> be its covariance matrix”, the verb states the relation.</p>
+<p>Give each new symbol a sentence of its own with its own verb, usually “let”, and use the symbol in the next sentence. Do not introduce a symbol in an opening phrase that has no verb, such as “With <span class="math inline">\(\covmat\)</span> the <a href="https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x" class="cross-site-xref">covariance matrix</a> of the <a href="https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector" class="cross-site-xref">random vector</a> <span class="math inline">\(\vX\)</span>” (Ezra, 2026-12-30).</p>
+<p>In that phrase, “with” can mean “having”, “using”, or “given that”, and nothing says that the words after the symbol define it. The reader has to supply the missing verb before the main <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a> makes sense, and that statement is often a displayed equation. In “Let <span class="math inline">\(\covmat\)</span> be the covariance matrix of the random vector <span class="math inline">\(\vX\)</span>”, the verb states the relation.</p>
 <div id="exm-introduce-with-let" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (Introducing a matrix before a formula)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
 <!-- no-figure: the example is about how to word the introduction of a symbol, so there is nothing to plot -->
+<p>Let <span class="math inline">\(\vX\)</span> be a <a href="https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector" class="cross-site-xref">random vector</a>, and let <span class="math inline">\(\va\)</span> be a <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-column-vector" class="cross-site-xref">vector</a> of constants with the same length.</p>
 <blockquote>
-<p>❌ With <span class="math inline">\(\covmat\)</span> the <a href="https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x" class="cross-site-xref">covariance matrix</a> of the <a href="https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector" class="cross-site-xref">random vector</a> <span class="math inline">\(\vX\)</span>, the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> of the linear combination <span class="math inline">\(\tprod{\va}{\vX}\)</span> is <span class="math inline">\(\qform{\covmat}{\va}\)</span>.</p>
-<p>✅ Let <span class="math inline">\(\covmat\)</span> be the covariance matrix of the random vector <span class="math inline">\(\vX\)</span>. Then the variance of the linear combination <span class="math inline">\(\tprod{\va}{\vX}\)</span> is <span class="math inline">\(\qform{\covmat}{\va}\)</span>.</p>
+<p>❌ With <span class="math inline">\(\covmat\)</span> the <a href="https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x" class="cross-site-xref">covariance matrix</a> of <span class="math inline">\(\vX\)</span>, the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> of the linear combination <span class="math inline">\(\tprod{\va}{\vX}\)</span> is <span class="math inline">\(\qform{\covmat}{\va}\)</span>.</p>
+<p>✅ Let <span class="math inline">\(\covmat\)</span> be the covariance matrix of <span class="math inline">\(\vX\)</span>. Then the variance of the linear combination <span class="math inline">\(\tprod{\va}{\vX}\)</span> is <span class="math inline">\(\qform{\covmat}{\va}\)</span>.</p>
 </blockquote>
 <p>The ❌ version defines <span class="math inline">\(\covmat\)</span> and uses it in one sentence, and the definition has no verb. The ✅ version defines <span class="math inline">\(\covmat\)</span> in one sentence and uses it in the next.</p>
 </div>
