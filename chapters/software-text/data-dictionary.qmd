@@ -38,7 +38,7 @@ a codebook lists the codes that stand for a dataset's variables and their values
 <!-- no-figure: the example describes the text that a command prints -->
 
 R's [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame.
-For the `airquality` data in the next example,
+For R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html),
 that output is not a [data dictionary](#def-data-dictionary),
 because it does not say what any column means.
 
