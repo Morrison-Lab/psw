@@ -57,7 +57,8 @@ the column `ALQ130` holds the average number of alcoholic drinks that a person h
 on the days when that person drank.
 The survey's [codebook](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/datafiles/ALQ_J.htm) says
 that 777 means "refused" and 999 means "don't know".
-One person has the code 777, and five have the code 999.
+One person has the code 777,
+and five have the code 999.
 Someone who took those 6 codes for numbers of drinks
 would raise the mean of the 3,495 entries by about 1.6 drinks.
 

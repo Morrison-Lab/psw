@@ -118,7 +118,7 @@ A name that CRAN has used is usually unavailable for a new package and confuses 
 
 # Write for the people who use the project <!-- not-a-rule: the heading only groups the sections under it -->
 
-A README, a data dictionary, and release notes are for people who did not do the work behind the project. <!-- check-term-links: allow: the definition comes later on this page --> <!-- removed-content-ok: reworded to cover data dictionaries -->
+A README, a data dictionary, and release notes are for people who did not do the work behind the project. <!-- check-forward-crossrefs: allow: this sentence introduces the section that defines the term --> <!-- check-term-links: allow: the definition comes later on this page --> <!-- removed-content-ok: reworded to cover data dictionaries -->
 Many of them never read its code.
 
 ## Answer a newcomer's questions in the README {#readme}

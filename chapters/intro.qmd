@@ -51,7 +51,7 @@ Each of the other chapters covers one kind of document:
 - [Designing assessments](assessment.qmd) <!-- check-title-references: allow -->
   covers exam questions, including multiple-choice questions.
 - [Writing for code review and software](software-text.qmd)
-  covers pull requests, issues, commit messages, READMEs, data dictionaries, code comments, and release notes. <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
+  covers pull requests, issues, commit messages, READMEs, data dictionaries, code comments, and release notes. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
 
 # Who the book is for
 
