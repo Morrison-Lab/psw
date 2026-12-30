@@ -164,5 +164,6 @@ and tells the editor about the overlapping abstract.
 
 :::
 
-The letter that goes with a revised manuscript has another purpose:
-it [answers the reviewers](answering-reviewers.qmd).
+When you send a revised manuscript,
+also send a [response to the reviewers](answering-reviewers.qmd).
+That response is a separate document from a cover letter to the editor.
