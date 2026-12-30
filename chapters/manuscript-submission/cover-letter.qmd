@@ -100,7 +100,7 @@ The journal, the people, and the earlier article are made up.
 > This novel study proves that orange juice is better for teeth than vitamin C supplements.
 > We believe that it will be of great interest to your readers.
 >
-> Sincerely,
+> Sincerely,\
 > Ana Ruiz
 
 <!-- separate the two letters -->
@@ -136,7 +136,7 @@ The journal, the people, and the earlier article are made up.
 > and Dr. Paul Silva of Eastlake University, who studies tooth growth in rodents.
 > No author has worked with either of them.
 >
-> Sincerely,
+> Sincerely,\
 > Ana Ruiz, for all the authors
 
 The ❌ letter would fit any journal.
