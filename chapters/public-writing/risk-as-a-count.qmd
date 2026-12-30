@@ -34,13 +34,15 @@ The [Plain-language summary](manuscript-submission.qmd#plain-language-summary) s
 > Ulcers were a little more common with aspirin:
 > about 15 of every 1,000 men had one within five years,
 > compared with about 13 of every 1,000 given a placebo.
-> More men given aspirin also needed a blood transfusion.
 
 The ❌ version gives the benefit as a relative change
 and the harm as an opinion.
 The ✅ version lets the reader compare 9 fewer heart attacks with 2 or 3 more ulcers in every 1,000 men.
-The paper's abstract gives no count of the transfusions,
-so the authors would add that count from their data.
+Ulcers were not the only harm:
+more men given aspirin also needed a blood transfusion.
+The abstract gives no counts of the transfusions,
+so the example leaves them out.
+The authors, who have those counts, should add them for both groups.
 The heart attack counts are the published yearly rates multiplied by the average follow-up of five years.
 
 :::

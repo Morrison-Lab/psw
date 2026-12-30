@@ -8,7 +8,7 @@ as the [Check each summary against the text it summarizes](supporting-claims.qmd
 Look at these parts first:
 
 - the headline, the picture, and its caption;
-- every verb that links a cause to an effect, such as "causes" or "is linked to";
+- every verb that relates a treatment or an exposure to an outcome, such as "prevents", "causes", or "is linked to";
 - every number, with its group and its period;
 - the words for who was studied;
 - each limit that the first version stated.
