@@ -1210,7 +1210,8 @@ Follow its link for the reasons and the exceptions.
   - Name the manuscript, the type of article, the journal, and the editor.
     If the journal has several editors,
     name the one who handles your topic.
-    Remove the name of any journal that rejected the manuscript, and the name of that journal's editor.
+    If another journal rejected the manuscript,
+    remove any text from the old letter that names that journal or its editor.
   - State the question and the main finding in new sentences.
     If the finding has a main number,
     give it with its interval.

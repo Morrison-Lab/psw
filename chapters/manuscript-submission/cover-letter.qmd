@@ -15,7 +15,7 @@ Where they are silent, give it four parts, in this order:
    If the journal has several editors,
    name the one who handles your topic.
    If another journal rejected the manuscript,
-   check that the letter no longer names that journal or its editor.
+   check that no text from the old letter still names that journal or its editor.
 2. **The question and the main finding:**
    write a few new sentences instead of pasting the abstract [@bahadoran2021cover].
    If the finding has a main number,
