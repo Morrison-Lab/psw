@@ -18,10 +18,10 @@ In "Let $\covmat$ be its covariance matrix", the verb states the relation.
 <!-- no-figure: the example is about how to word the introduction of a symbol, so there is nothing to plot -->
 
 > ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$,
-> the [variance](@pds:def-variance) of the linear combination $\tp{\va} \vX$ is $\tp{\va} \covmat \va$.
+> the [variance](@pds:def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
 >
 > ✅ Let $\covmat$ be the covariance matrix of the random vector $\vX$.
-> Then the variance of the linear combination $\tp{\va} \vX$ is $\tp{\va} \covmat \va$.
+> Then the variance of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
 
 The ❌ version defines $\covmat$ and uses it in one sentence,
 and the definition has no verb.
