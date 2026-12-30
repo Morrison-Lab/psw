@@ -67,11 +67,11 @@ Run it before the first push:
 python3 tools/check_rules.py --base origin/main
 ```
 
-## Data for a figure
+## Data for a table and a figure
 
 [`bcg-trials.csv`](bcg-trials.csv) has one row for each of 13 trials of the BCG vaccine against tuberculosis.
-The [Writing a literature review](../chapters/literature-reviews.qmd) chapter draws its figure from this file.
+The [Writing a literature review](../chapters/literature-reviews.qmd) chapter builds its table and its figure from this file.
 The counts come from the `dat.bcg` data in the R package [`metadat`](https://cran.r-project.org/package=metadat),
-which took them from [a 1994 meta-analysis](https://doi.org/10.1001/jama.1994.03510330076038).
+which took them from a 1994 meta-analysis (`colditz1994bcg` in [`references.bib`](../references.bib)).
 `latitude` is the distance from the equator in degrees.
 Each `_total` column counts everyone in the group, with and without tuberculosis.

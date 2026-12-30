@@ -2,7 +2,7 @@
 #| label: bcg-estimates
 #| include: false
 
-# base R, because one small file does not justify a new package here
+# base R, because one small file does not justify adding the readr package
 data_file <- "../data/bcg-trials.csv"
 trials <- utils::read.csv(data_file) # nolint: undesirable_function_linter.
 
@@ -16,20 +16,34 @@ interval_factor <- exp(1.96 * sqrt(log_variance))
 lower_limit <- risk_ratio / interval_factor
 upper_limit <- risk_ratio * interval_factor
 
-# stop the build if a number that this chapter types is wrong
+# stop the build if a number that this chapter takes from these data is wrong
 is_aronson <- trials$trial == "Aronson"
 is_comstock <- trials$trial == "Comstock et al." & trials$year == 1974
 is_madras <- trials$trial == "Madras trial"
+is_frimodt <- trials$trial == "Frimodt-Moller et al."
+is_ferguson <- trials$trial == "Ferguson & Simes"
+is_vandiviere <- trials$trial == "Vandiviere et al."
 is_nearest <- trials$latitude == 13
 is_far <- trials$latitude >= 40
 is_highest <- risk_ratio == max(risk_ratio)
 total_people <- trials$vaccinated_total + trials$control_total
 total_cases <- trials$vaccinated_cases + trials$control_cases
 percent_change <- round(100 * (risk_ratio - 1))
-madras_limit <- round(100 * (lower_limit[is_madras] - 1))
 aronson_numbers <- c(
   risk_ratio[is_aronson], lower_limit[is_aronson], upper_limit[is_aronson]
 )
+percent_lower <- round(100 * (lower_limit - 1))
+percent_upper <- round(100 * (upper_limit - 1))
+control_percent <- round(100 * risk_control, digits = 1)
+smallest_interval_cases <- total_cases[which.max(interval_factor)]
+
+# Cochran's test: do the trials differ by more than chance would explain?
+weight <- 1 / log_variance
+log_ratio <- log(risk_ratio)
+combined_log_ratio <- sum(weight * log_ratio) / sum(weight)
+heterogeneity <- sum(weight * (log_ratio - combined_log_ratio)^2)
+heterogeneity_cutoff <- stats::qchisq(0.999, df = nrow(trials) - 1)
+
 stopifnot(
   nrow(trials) == 13,
   sum(trials$allocation == "random") == 7,
@@ -41,7 +55,26 @@ stopifnot(
   min(trials$latitude) == 13,
   percent_change[is_nearest] == c(-20, 1),
   range(percent_change[is_far]) == c(-80, -54),
-  madras_limit == -11,
+  percent_lower[is_madras] == -11,
+  percent_upper[is_madras] == 14,
+  percent_lower[is_frimodt] == -48,
+  percent_upper[is_frimodt] == 25,
+  percent_change[is_vandiviere] == -80,
+  trials$latitude[is_vandiviere] - trials$latitude[is_madras] == 6,
+  range(control_percent) == c(0.1, 25.6),
+  smallest_interval_cases == min(total_cases),
+  heterogeneity > heterogeneity_cutoff,
+  stats::cor(trials$latitude, trials$year) < 0,
+  trials$vaccinated_cases[is_aronson] == 4,
+  trials$vaccinated_total[is_aronson] == 123,
+  trials$control_cases[is_aronson] == 11,
+  trials$control_total[is_aronson] == 139,
+  trials$vaccinated_total[is_ferguson] == 306,
+  trials$control_total[is_ferguson] == 303,
+  trials$vaccinated_cases[is_madras] == 505,
+  trials$control_cases[is_madras] == 499,
+  trials$vaccinated_total[is_madras] == 88391,
+  trials$control_total[is_madras] == 88391,
   round(aronson_numbers, digits = 2) == c(0.41, 0.13, 1.26),
   round(risk_ratio[is_comstock], digits = 2) == 0.71,
   round(total_people[is_comstock], digits = -3) == 78000
@@ -126,6 +159,9 @@ The [risk ratio](@sds:def-risk-ratio) compares the [risk](@rme:def-risk-epi) amo
 CI: [confidence interval](defining-terms.qmd#def-confidence-interval).
 
 :::
+
+The counts come from an R package, not from the trial reports,
+so a real review would check them against the reports.
 
 The first three trials agree closely, and the fourth does not.
 The table shows where the fourth trial differs:

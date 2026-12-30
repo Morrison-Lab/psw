@@ -23,23 +23,25 @@ format:
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 <!-- def-prose-ok: a kind of text, which has no mathematical form -->
 A **literature review** is an account of what published work says about a question,
-drawn from many sources [@wikipedia_literature_review].
+drawn from many sources [@wiktionary_literature_review].
 
 :::
 
-Most scientific writers write one.
-It can be the background of a paper or a proposal,
-a chapter of a thesis,
-or an article of its own.
-Its readers want to know what the studies say together,
-and they do not have time to read every study.
-A list of summaries, one for each study, leaves that work to them.
+You may need to write one as:
+
+- the background of a paper or a proposal;
+- a chapter of a thesis;
+- an article of its own.
+
+Its readers want one answer from all the studies.
+A list of summaries, one for each study, does not give them that answer.
 
 The examples in this chapter use one real body of work:
-trials that gave some people the BCG vaccine against tuberculosis
+trials that gave some people the BCG (bacille Calmette-Guérin) vaccine against tuberculosis
 and compared them with people who did not get it.
 A review from 1994 combined them [@colditz1994bcg].
-The numbers for 13 of its trials come from the `dat.bcg` data in the R package [`metadat`](https://cran.r-project.org/package=metadat) [@metadat2026].
+The numbers for 13 of its trials come from the `dat.bcg` data in the R package [`metadat`](https://cran.r-project.org/package=metadat) [@metadat2026],
+which names each trial by its authors and year.
 The quoted sentences are ours.
 
 # Plan the review

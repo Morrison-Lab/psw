@@ -10,11 +10,12 @@ Say which kind of gap it is:
   Claim only what your [search](#report-the-search) supports.
   Write "we found no study of ...", with where you searched and when,
   because a study that you did not find may still exist.
-- **The studies looked elsewhere.**
-  Name the people, places, or conditions that they left out,
+- **The studies covered other people, places, or conditions.**
+  Name the ones that they left out,
   and say why the answer might differ there.
-- **The answer is not precise enough.**
-  Give the interval, and say which decision it leaves open.
+- **The estimate has too much uncertainty.**
+  Give the interval,
+  and say which decision it leaves open.
 - **The studies disagree.**
   Name the difference between them that you suspect.
 
@@ -40,10 +41,13 @@ which is about 1 degree from the equator.
 >
 > ✅ None of the 13 trials took place less than 13 degrees from the equator.
 > The two trials at 13 degrees estimated a [risk](@rme:def-risk-epi) of tuberculosis
-> that was 20% lower and 1% higher among vaccinated people.
-> Trials at 40 degrees or more estimated reductions of 54% to 80%.
-> So the vaccine may do little in Nairobi,
-> and the city's clinics need to know
+> that was 20% lower (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 48% lower to 25% higher)
+> and 1% higher (95% interval, 11% lower to 14% higher) among vaccinated people.
+> Trials at 40 degrees or more estimated reductions of 54% to 80%,
+> but one trial at 19 degrees also estimated a reduction of 80%.
+> So distance from the equator is only a possible reason for the differences,
+> and the trials do not show how well the vaccine would work in Nairobi.
+> The city's clinics need to know
 > before they choose between vaccinating more children and finding cases sooner.
 
 The ❌ version could introduce any study of the vaccine.

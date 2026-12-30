@@ -6,17 +6,22 @@ The *Cochrane Handbook* calls this way of combining studies unacceptable [@mcken
 For a single study,
 the [same mistake](reporting-statistics.qmd#significance) turns a wide interval into a finding of no effect.
 
+You can say how many estimates point in each direction,
+because that count does not depend on significance.
+Give the size of the estimates beside it.
+
 Compare what the studies estimated:
 
 - **Put the estimates on one scale.**
   Convert them to the same measure and the same units
   if the studies report enough to do so.
 - **Give the lowest and the highest estimate.**
-  Say which studies are the most precise.
+  Say which estimates have the least uncertainty.
   A graph with one row for each study shows all of them at once.
-- **Combine the estimates.**
-  Do so only if the studies measured the same quantity in ways that make one number meaningful.
-  Use a published [meta-analysis](#def-meta-analysis), or do your own.
+- **Combine the estimates only when one number is meaningful.**
+  The studies must have measured the same quantity in similar ways.
+  Use a published [meta-analysis](#def-meta-analysis),
+  or do your own.
 - **Look for a reason when the estimates differ** by more than their intervals can explain.
   Compare the people, the methods, and the measurements in your [table](#study-table).
 - **Call that reason a possible one.**
@@ -24,7 +29,8 @@ Compare what the studies estimated:
   so a comparison between studies seldom shows which difference matters.
 
 When the studies reach opposite conclusions, <!-- check-term-links: allow: what a study concludes, not the conclusion of an argument -->
-[show each side](citations-evidence.qmd#weigh-conflicting-sources), and say which one you accept.
+[show each side](citations-evidence.qmd#weigh-conflicting-sources),
+and say which one you accept.
 
 ::: {#exm-compare-estimates}
 
@@ -96,18 +102,23 @@ The bars are widest for the trials with the fewest cases.
 > ✅ In 11 of the 13 trials,
 > the estimated [risk](@rme:def-risk-epi) of tuberculosis was lower among vaccinated people.
 > The estimates ran from 80% lower to 56% higher,
-> and the highest one rests on eight cases.
+> and the highest one comes from a trial with only eight cases.
+> The figure gives the interval for each trial.
 > A [meta-analysis](#def-meta-analysis) of 14 trials estimated that the vaccine lowered the risk by 51%
 > (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 30% to 66%) [@colditz1994bcg].
+> Among people who did not get the vaccine,
+> the risk ran from 0.1% to 25.6%, <!-- check-hardcoded-values: allow: the code chunk that reads the data stops the build if a number here is wrong -->
+> so the same relative reduction would prevent many more cases in some places than in others.
 > The trials differed by more than chance would explain.
-> The vaccine tended to do better farther from the equator,
-> but those farther from the equator also tended to be earlier,
-> so the trials alone do not show which difference matters.
+> The estimated reduction tended to be larger farther from the equator,
+> but the trials farther from the equator also tended to be earlier,
+> so the trials alone do not show whether distance or date matters.
 
 The ❌ version counts the trial of Aronson (1948) as one that found no effect.
 That trial had 4 cases among 123 vaccinated people and 11 among 139 others.
 Its [risk ratio](@sds:def-risk-ratio) is 0.41, with a 95% interval from 0.13 to 1.26. <!-- check-hardcoded-values: allow: the code chunk that reads the data stops the build if a number here is wrong -->
-The interval is wide because the trial was small.
+The interval is wide
+because only 15 people in the trial got tuberculosis.
 The ❌ version counts the trial of Comstock et al. (1974) as a success,
 with a risk ratio of 0.71 among about 78,000 people.
 So the trial that estimated the larger benefit counts against the vaccine.

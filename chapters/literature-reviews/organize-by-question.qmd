@@ -1,8 +1,8 @@
 Give each section of the review one question that the reader has,
 and use the studies as evidence for the answer.
-Many first drafts give each study a paragraph instead,
-in the order in which the writer read them.
-Then no sentence tells the reader what the studies add up to.
+Do not give each study a paragraph of its own,
+in the order in which you read them.
+That order does not give the reader one answer from all of them.
 
 To organize a review by question:
 
@@ -10,7 +10,8 @@ To organize a review by question:
 2. For each question, use your [table](#study-table) to find every study that bears on it.
    One study can appear under several questions.
 3. Begin each paragraph with [a sentence that states the answer](organizing-a-document.qmd#begin-a-paragraph-with-its-topic-sentence).
-4. Give the evidence for the answer, and cite the studies there.
+4. Give the evidence for the answer,
+   and cite the studies there.
 5. End with what is still in doubt.
 
 To test a draft,
@@ -46,15 +47,18 @@ The passages describe the trials in @tbl-bcg-trials.
 > In three of the four trials,
 > the [risk](@rme:def-risk-epi) of tuberculosis was 76% to 80% lower among vaccinated people
 > (Ferguson and Simes, 1949; Hart and Sutherland, 1977; Vandiviere et al., 1973).
-> In the fourth, near Madras in India, it was 1% higher,
-> and the 95% [confidence interval](defining-terms.qmd#def-confidence-interval) leaves room for a reduction of at most 11% (Madras trial, 1980).
+> In the fourth, near Madras in India, it was 1% higher
+> (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 11% lower to 14% higher).
+> That trial had 505 cases among 88,391 vaccinated people and 499 among 88,391 others (Madras trial, 1980).
+> The table gives the cases and the interval for the other three.
+>
 > The Madras trial was the nearest to the equator.
 > Distance from the equator cannot be the whole explanation,
 > because the trial of Vandiviere et al. was only 6 degrees farther away
 > and found one of the largest reductions.
 
 The ❌ version leaves the reader to notice that one trial disagrees with the others.
-The ✅ version opens with what the trials add up to,
+The ✅ version opens with what the trials show together,
 cites them as evidence,
 and ends with what they do not explain.
 
