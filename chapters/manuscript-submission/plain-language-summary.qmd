@@ -37,6 +37,14 @@ An abstract with a few words swapped still has the abstract's order, detail, and
   Use the [paraphrase test](inclusive-writing.qmd#test-your-writing-with-a-reader),
   and rewrite each part that the reader explains differently from what you meant.
 
+The rules of the [Writing for the public](public-writing.qmd) chapter apply to this summary too,
+except its [list of facts for journalists](public-writing.qmd#press-release-contents) and these two rules:
+
+- Open the summary with the question.
+  Other texts for the public [open with the finding](public-writing.qmd#open-with-the-finding).
+- Beside the paper, you may leave out [who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands),
+  because the paper gives those facts.
+
 ::: {#exm-plain-language-summary}
 
 ### Summarizing a comparison of two means

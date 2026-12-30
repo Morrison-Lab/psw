@@ -1,0 +1,54 @@
+A reader of a paper expects the background first.
+A reader of a web page or a news story may stop after any sentence.
+So give the facts in this order:
+
+1. what you found;
+2. who or what you studied, and how;
+3. what the finding does not show;
+4. why you asked the question.
+
+[Press release](#def-press-release)s and news stories already follow this pattern:
+nearly all of them state their main claim first [@sumner2014exaggeration].
+
+A [plain-language summary](manuscript-submission.qmd#def-plain-language-summary) is an exception.
+Its readers have already chosen the paper,
+so open it with the question.
+
+Make the first sentence state the finding itself.
+"We have published a study of aspirin" tells the reader only that a study exists.
+
+::: {#exm-open-with-the-finding}
+
+# Opening a news item about a trial
+
+<!-- no-figure: the example compares two opening paragraphs -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- Abstract of steering1989final: relative risk of heart attack 0.56 (0.45 to 0.70); of death from all cardiovascular causes 0.96 (0.60 to 1.54). -->
+
+> ❌ Heart disease is a serious problem in the United States.
+> Scientists have been interested in aspirin for many years.
+> Now the final report of a large study of aspirin has been published.
+>
+> ✅ Taking an aspirin every other day lowered the number of heart attacks among male doctors.
+> Of every 1,000 men who took aspirin,
+> about 13 had a heart attack within five years,
+> compared with about 22 of every 1,000 who took a placebo, a pill with no drug in it.
+> These counts are estimates:
+> the data fit well with anything from about 7 to about 12 fewer heart attacks
+> in every 1,000 men given aspirin.
+> About 15 of every 1,000 men given aspirin had an ulcer within five years,
+> compared with about 13 of every 1,000 given a placebo.
+> The study followed 22,071 doctors in the United States,
+> and chance decided which of them got aspirin.
+> The study did not show whether aspirin prevents deaths from heart disease and stroke.
+> The researchers tested aspirin
+> because it slows blood clotting,
+> and a clot in an artery of the heart can cause a heart attack.
+
+A reader who stops after the first sentence of the ❌ version learns nothing about the study.
+A reader who stops after the first sentence of the ✅ version knows the finding and whom it is about.
+The ✅ version is only the opening of the news item:
+the rest gives the other limits, who checked the study, who paid for it,
+how it compares with earlier ones, and a link to the paper.
+
+:::

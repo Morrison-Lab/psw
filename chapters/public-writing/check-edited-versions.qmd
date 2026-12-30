@@ -1,0 +1,68 @@
+A press officer, an editor, or a coauthor may change your text to make it shorter or livelier.
+Each change can drop a limit.
+The authors know the study best,
+so checking the final version is their job.
+
+Compare each version with the paper, one claim at a time,
+as the [Check each summary against the text it summarizes](supporting-claims.qmd#check-summaries) section shows.
+Look at these parts first:
+
+- the headline, the picture, and its caption;
+- every verb that relates a treatment or an exposure to an outcome, such as "prevents", "causes", or "is linked to";
+- every number, with its group and its period;
+- the words for who was studied;
+- each limit that the first version stated.
+
+Fix each difference that changes a claim or drops a limit,
+and only then approve the text.
+
+A journalist's story is different,
+because the journalist decides what it says:
+
+- **Before the interview:**
+  write down your main finding and its most important limit in two or three short sentences.
+  Ask whether you may check your quotations and the facts,
+  because the rules differ between news organizations.
+- **In a written answer:**
+  make each sentence true on its own,
+  because the story may use only one.
+  Repeat the limit in the sentence that gives the finding.
+- **After an error appears:**
+  write to the journalist, not only to your followers.
+  Quote the wrong sentence,
+  give the correct one,
+  and link the page of the paper that supports it.
+  If the error was in your own text,
+  correct it there,
+  and say on the page what you changed and when.
+
+::: {#exm-check-edited-versions}
+
+# Answering a journalist in writing
+
+<!-- no-figure: the example compares two answers -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+A journalist asks, "Should everyone take aspirin?"
+
+> ❌ Aspirin clearly prevents heart attacks.
+> Of course, we studied only male doctors, and there were some side effects.
+>
+> ✅ Our study cannot say whether everyone should take aspirin,
+> because we studied only male doctors.
+> Of every 1,000 male doctors who took aspirin in our study,
+> about 13 had a heart attack within five years,
+> compared with about 22 of every 1,000 who took a placebo.
+> Of every 1,000 male doctors who took aspirin in our study,
+> about 15 had an ulcer within five years,
+> compared with about 13 of every 1,000 who took a placebo.
+> Too few of the male doctors in our study died of heart disease or stroke
+> to show whether aspirin prevents those deaths.
+
+A story could quote the first sentence of the ❌ answer alone,
+and the limits would be lost.
+Each sentence of the ✅ answer says who was studied,
+so it stays true
+when it is quoted alone.
+
+:::

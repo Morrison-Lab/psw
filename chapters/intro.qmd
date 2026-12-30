@@ -36,6 +36,8 @@ Each of the other chapters covers one kind of document:
   covers proposals to a funder, a fellowship committee, or a thesis committee.
 - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   covers research talks and posters.
+- [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
+  covers press releases, web pages about research, and answers to journalists. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
 - [Writing for teaching](teaching.qmd)
   covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](note-units.qmd) <!-- check-title-references: allow -->
@@ -161,6 +163,7 @@ followed by one chapter that is in no group:
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
   - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
 - The writing process:
   - [Writing to clarify your thinking](writing-to-think.qmd)
   - [Choosing writing tools](writing-tools.qmd) <!-- check-title-references: allow -->
