@@ -95,7 +95,7 @@ and do not criticize the person.
 <!-- ToothGrowth in R, t.test(len ~ supp) at each dose, OJ minus VC: 5.25 (1.72 to 8.78) at 0.5 mg, 5.93 (2.80 to 9.06) at 1 mg, -0.08 (-3.80 to 3.64) at 2 mg. Crampton (1947), a source of the data, proposed the cell length as a measure of vitamin C intake: doi 10.1093/jn/33.5.491. -->
 
 The manuscript is about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html).
-The [Outlining a Results section](paper-organization.qmd#exm-one-contribution) example gives the manuscript's outline. <!-- check-term-links: allow: the title of an example, not a mathematical result -->
+The [Outlining a Results section](paper-organization.qmd#exm-one-contribution) example gives the manuscript's outline.
 The help page for the data does not name the unit of length,
 so the letter says "units".
 In a real letter, name the unit.
@@ -131,9 +131,9 @@ The journal, the people, and the earlier article are made up.
 >
 > In 2025, your journal published a comparison of the same two sources by Lindqvist,
 > who used only 2 mg per day and did not find a difference.
-> Our results suggest that readers who plan such a comparison should include a lower dose. <!-- check-term-links: allow: what a study found, not a mathematical result -->
+> Our results suggest that readers who plan such a comparison should include a lower dose.
 >
-> The manuscript cites a conference abstract that reported our results at 0.5 mg per day, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+> The manuscript cites a conference abstract that reported our results at 0.5 mg per day,
 > and we enclose a copy.
 > No other journal is considering the manuscript.
 > All the authors have approved it,
