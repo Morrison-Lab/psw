@@ -1419,7 +1419,7 @@ Follow its link for the reasons and the exceptions.
   beside the finding:
   how far off the number could be, which question the study could not answer, and whom it did not cover.
   Do not write "more research is needed" in place of these limits,
-  and leave out the words "confidence interval" and "statistically significant".
+  and leave out technical words such as "statistically significant".
 - [Say who checked the study, who paid for it, and how it compares with earlier ones](public-writing.qmd#where-the-study-stands). <!-- check-title-references: allow: the entry states the rule itself -->
   Name the kind of study and whom or what it studied.
   Link the paper,
@@ -1430,14 +1430,16 @@ Follow its link for the reasons and the exceptions.
   say that one study does not settle it.
   A plain-language summary printed beside its paper can leave these facts out. <!-- check-term-links: allow: the linked section defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
 - [Put the facts that a journalist needs in the press release](public-writing.qmd#press-release-contents): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist names terms that its linked section defines -->
-  the finding with its main number, and with counts for a risk;
-  who or what was studied;
-  the harms of a treatment;
-  the limits;
-  who checked the study, who paid for it, and how it compares with earlier ones;
-  the paper;
-  an author who will answer questions;
-  and the time when journalists may publish.
+
+  - the finding with its main number, and with counts for a risk;
+  - who or what was studied;
+  - the harms of a treatment;
+  - the limits;
+  - who checked the study, who paid for it, and how it compares with earlier ones;
+  - the paper;
+  - an author who will answer questions;
+  - the time when journalists may publish.
+
   Hold a quotation to the same standard as the text.
   Ask the journal
   before you send anything.
