@@ -26,7 +26,8 @@ and follows explicit methods to find and select the studies and to summarize the
 <!-- def-prose-ok: a kind of text, which has no mathematical form -->
 A **narrative review** is a [literature review](#def-literature-review)
 whose authors choose the studies by their own judgment,
-without a systematic search [@baethge2019sanra, Background].
+without a systematic search [@baethge2019sanra, Background;
+@wikipedia_narrative_review].
 
 :::
 

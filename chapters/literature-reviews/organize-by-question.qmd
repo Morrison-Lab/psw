@@ -52,7 +52,7 @@ The passages describe the trials in @tbl-bcg-trials.
 > That trial had 505 cases among 88,391 vaccinated people and 499 among 88,391 others (Madras trial, 1980).
 > The table gives the cases and the interval for the other three.
 >
-> The Madras trial was the nearest to the equator.
+> The Madras trial was the nearest of the four to the equator.
 > Distance from the equator cannot be the whole explanation,
 > because the trial of Vandiviere et al. was only 6 degrees farther away
 > and found one of the largest reductions.

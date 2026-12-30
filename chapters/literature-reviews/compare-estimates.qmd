@@ -48,8 +48,9 @@ The passages describe the 13 trials in @fig-bcg-trials.
 #|   A graph with one row for each of 13 trials, from 55 degrees from the
 #|   equator at the top to 13 degrees at the bottom. In the top six rows, every
 #|   point is far to the left of a dashed line at a risk ratio of 1. In the
-#|   lower seven rows, the points are closer to the line, except for one, and
-#|   two of them are on its right.
+#|   lower seven rows, only the point for Vandiviere et al., at 19 degrees, is
+#|   as far to the left. The other six are closer to the line, and two of them
+#|   are on its right.
 #| fig-width: 6.5
 #| fig-height: 4.5
 #| echo: false
