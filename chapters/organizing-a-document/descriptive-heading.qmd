@@ -30,6 +30,12 @@ A definition's title names the [term](defining-terms.qmd#def-term) it defines,
 and a result's title is a sentence
 (see the [Title a result with the sentence it states](theorems.qmd#title-a-result-with-the-sentence-it-states) section).
 
+[]{#no-type-prefix-in-example-titles}In an example's title, name what the example shows,
+and leave out the word "example" and what kind of example it is.
+The page already prints "Example 2" before the title,
+so "Numerical example: order statistics" says it twice <!-- check-term-links: allow: quoted title, not a use of the term -->
+(Ezra, 2026-12-30).
+
 **Poor headings**:
 
 - "What the coefficients mean"
@@ -38,6 +44,7 @@ and a result's title is a sentence
 - "Regularization of the model"
 - "From a data table to the design matrix" <!-- check-term-links: allow: quoted title, not a use of the term -->
 - "In code"
+- "Numerical example: order statistics", for an example div <!-- check-term-links: allow: quoted title, not a use of the term -->
 
 **Better headings**:
 
@@ -47,6 +54,7 @@ and a result's title is a sentence
 - "Regularizing the model"
 - "Building the design matrix from a data table" <!-- check-term-links: allow: quoted title, not a use of the term -->
 - "Fitting the model in R"
+- "Finding the order statistics of five ages", for an example div <!-- check-term-links: allow: quoted title, not a use of the term -->
 
 The check [`check-heading-titles`](https://github.com/Morrison-Lab/gha/blob/main/website/reference/check-heading-titles.qmd)
 fails a pull request that adds a heading or div title breaking these rules.

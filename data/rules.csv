@@ -304,6 +304,7 @@ reuse-one-written-version-of-each-result,Reuse one written version of each resul
 finish-each-unit-completely,Finish each unit completely,note-units.qmd,finish-each-unit-completely,2026-10-29,psw#423,,,,"""TODO"", an empty block, or a sentence that ends in ""..."""
 judge-whether-each-block-does-its-job,Judge whether each block does its job,note-units.qmd,judge-whether-each-block-does-its-job,2026-12-28,psw#1097,,,,no
 write-a-descriptive-heading,Write a descriptive heading,organizing-a-document.qmd,write-a-descriptive-heading,2026-12-10,psw#802,,,check-heading-titles,
+no-type-prefix-in-example-titles,"Leave the word ""example"" out of an example's title",organizing-a-document.qmd,no-type-prefix-in-example-titles,2026-12-30,psw#1135,,,check-heading-titles,
 no-links-in-div-titles,Keep hyperlinks out of div titles,organizing-a-document.qmd,no-links-in-div-titles,2026-12-23,psw#916,,shared/writing/hyperlink-liberally.md,check-heading-titles,
 and-in-headings,Give each heading one topic,organizing-a-document.qmd,and-in-headings,2026-12-10,psw#802,,,check-heading-titles,
 one-topic-per-page,Give each page one topic,organizing-a-document.qmd,one-topic-per-page,2026-12-22,psw#881,,shared/writing/grouping-levels.md,,"A page title that joins two nouns with ""and"""

@@ -824,6 +824,8 @@ Follow its link for the reasons and the exceptions.
   [write a verb phrase or a statement of the result](organizing-a-document.qmd#write-a-descriptive-heading).
   Never write a question or a bare prepositional phrase,
   in a heading or in a div title.
+- [Leave the word "example" out of an example's title](organizing-a-document.qmd#no-type-prefix-in-example-titles):
+  the page already prints it before the title.
 - [Keep hyperlinks out of div titles](organizing-a-document.qmd#no-links-in-div-titles):
   link the title's words where the body uses them.
 - [Give each heading one topic](organizing-a-document.qmd#and-in-headings): <!-- check-title-references: allow -->
