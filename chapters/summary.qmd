@@ -1203,6 +1203,23 @@ Follow its link for the reasons and the exceptions.
 - [Page through the rendered manuscript](manuscript-submission.qmd#check-the-rendered-layout)
   before you call it reviewed,
   and check its captions, page breaks, and figure placement.
+- [Write the cover letter for the editor](manuscript-submission.qmd#cover-letter), <!-- check-title-references: allow: the entry states the rule itself -->
+  on one page,
+  and follow the journal's instructions for it.
+  - Name the manuscript, the type of article, the journal, and the editor.
+  - State the question and the main finding in new sentences,
+    with the main number and its interval,
+    and make the same claim as the manuscript, with its limits.
+  - Give a reason for choosing this journal that would not be true of another one.
+  - Tell the editor about overlapping work, conflicts of interest, concerns raised about the study, and any use of AI tools.
+    Say that every author approved the manuscript and that no other journal is considering it.
+    Leave out a fact that the journal's form already asks for,
+    unless the journal wants it in both places.
+  - Leave out praise,
+    and any claim that the manuscript does not make.
+  - Suggest reviewers only from outside your colleagues, collaborators, and friends.
+    If you ask the editor not to use someone,
+    give a factual reason.
 - [Write a plain-language summary](manuscript-submission.qmd#plain-language-summary) as a new text.
   Keep to the length that the journal sets,
   say why the question matters before what you found,

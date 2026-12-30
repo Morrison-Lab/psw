@@ -472,6 +472,7 @@ Read the whole manuscript once for its words, from its abbreviations to its verb
 
 Add the [statements that most journals ask for](#required-statements),
 set the layout,
+write the [cover letter](#cover-letter),
 and check every part.
 
 {{< slidebreak >}}
@@ -518,6 +519,12 @@ either in the text or in the submission forms:
 ## Check the rendered layout
 
 {{< include manuscript-submission/rendered-layout.qmd >}}
+
+{{< slidebreak >}}
+
+## Write the cover letter for the editor {#cover-letter}
+
+{{< include manuscript-submission/cover-letter.qmd >}}
 
 {{< slidebreak >}}
 
@@ -576,10 +583,10 @@ Before calling a manuscript ready:
     journal's limits.
 17. The prose has been checked for [AI tells](avoid-cliches.qmd#def-ai-tell),
     and the claims and numbers have been fact-checked.
-18. The cover letter is drafted.
-    It states the question, the main finding, why this journal,
-    that the work is not under consideration elsewhere,
-    and any suggested or excluded reviewers.
+18. The [cover letter](#cover-letter) is written.
+    It names this journal and its editor,
+    makes the same claim as the manuscript,
+    and tells the editor about any overlapping work.
 
 The [Answering reviewers](answering-reviewers.qmd) chapter covers the response
 that you write when the reviews arrive.
