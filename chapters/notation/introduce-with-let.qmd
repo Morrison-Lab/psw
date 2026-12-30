@@ -2,14 +2,14 @@ Give each new symbol a sentence of its own with its own verb,
 usually "let",
 and use the symbol in the next sentence.
 Do not introduce a symbol in an opening phrase that has no verb,
-such as "With $\covmat$ its [covariance matrix](@pds:def-cov-vec-x)" (Ezra, 2026-12-30).
+such as "With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$" (Ezra, 2026-12-30).
 
 In that phrase, "with" can mean "having", "using", or "given that",
 and nothing says that the words after the symbol define it.
 The reader has to supply the missing verb
 before the main [statement](@mcs:def-proposition) makes sense,
 and that statement is often a displayed equation.
-In "Let $\covmat$ be its covariance matrix", the verb states the relation.
+In "Let $\covmat$ be the covariance matrix of the random vector $\vX$", the verb states the relation.
 
 ::: {#exm-introduce-with-let}
 
@@ -18,10 +18,13 @@ In "Let $\covmat$ be its covariance matrix", the verb states the relation.
 <!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
 <!-- no-figure: the example is about how to word the introduction of a symbol, so there is nothing to plot -->
 
-> ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of the [random vector](@pds:def-random-vector) $\vX$,
+Let $\vX$ be a [random vector](@pds:def-random-vector),
+and let $\va$ be a [vector](@lads:def-column-vector) of constants with the same length.
+
+> ❌ With $\covmat$ the [covariance matrix](@pds:def-cov-vec-x) of $\vX$,
 > the [variance](@pds:def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
 >
-> ✅ Let $\covmat$ be the covariance matrix of the random vector $\vX$.
+> ✅ Let $\covmat$ be the covariance matrix of $\vX$.
 > Then the variance of the linear combination $\tprod{\va}{\vX}$ is $\qform{\covmat}{\va}$.
 
 The ❌ version defines $\covmat$ and uses it in one sentence,
