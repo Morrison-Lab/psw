@@ -1,0 +1,54 @@
+A review that leads into new work ends with a gap:
+what the studies do not tell the reader.
+Name the gap exactly.
+"Little is known about this topic" does not say what to study next,
+and a reader who knows one good study will doubt the sentence.
+
+Say which kind of gap it is:
+
+- **Nobody has asked the question.**
+  Claim only what your [search](#report-the-search) supports.
+  Write "we found no study of ...", with where you searched and when,
+  because a study that you did not find may still exist.
+- **The studies looked elsewhere.**
+  Name the people, places, or conditions that they left out,
+  and say why the answer might differ there.
+- **The answer is not precise enough.**
+  Give the interval, and say which decision it leaves open.
+- **The studies disagree.**
+  Name the difference between them that you suspect.
+
+Then say why the answer matters.
+A gap alone is not a reason to fill it.
+Say who would act differently, or which later question depends on the answer.
+In a paper, the next sentence is [the aim](manuscript-submission.qmd#introduction),
+and the aim should fill the gap that you named, not a wider one.
+
+::: {#exm-state-the-gap}
+
+# Naming what 13 trials leave open
+
+<!-- no-figure: the example compares passages, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- metadat::dat.bcg: absolute latitudes run from 13 to 55. The two trials at 13 degrees: Frimodt-Moller et al. 1973, RR 0.80; Madras 1980, RR 1.01. Nairobi is at about 1.3 degrees south. -->
+
+Suppose that a team in 1994 wants to test the BCG vaccine in Nairobi, Kenya,
+which is about 1 degree from the equator.
+
+> ❌ Little is known about the BCG vaccine near the equator,
+> and more research is needed.
+>
+> ✅ None of the 13 trials took place less than 13 degrees from the equator.
+> The two trials at 13 degrees estimated a [risk](@rme:def-risk-epi) of tuberculosis
+> that was 20% lower and 1% higher among vaccinated people.
+> Trials at 40 degrees or more estimated reductions of 54% to 80%.
+> So the vaccine may do little in Nairobi,
+> and the city's clinics need to know
+> before they choose between vaccinating more children and finding cases sooner.
+
+The ❌ version could introduce any study of the vaccine.
+The ✅ version says where the trials stop,
+why the answer might differ beyond that point,
+and who would use it.
+
+:::

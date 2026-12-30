@@ -1,0 +1,135 @@
+```{r}
+#| label: bcg-estimates
+#| include: false
+
+# base R, because one small file does not justify a new package here
+data_file <- "../data/bcg-trials.csv"
+trials <- utils::read.csv(data_file) # nolint: undesirable_function_linter.
+
+# the risk ratio of each trial, with a 95% interval from its standard error
+risk_vaccinated <- trials$vaccinated_cases / trials$vaccinated_total
+risk_control <- trials$control_cases / trials$control_total
+risk_ratio <- risk_vaccinated / risk_control
+log_variance <- 1 / trials$vaccinated_cases - 1 / trials$vaccinated_total +
+  1 / trials$control_cases - 1 / trials$control_total
+interval_factor <- exp(1.96 * sqrt(log_variance))
+lower_limit <- risk_ratio / interval_factor
+upper_limit <- risk_ratio * interval_factor
+
+# stop the build if a number that this chapter types is wrong
+is_aronson <- trials$trial == "Aronson"
+is_comstock <- trials$trial == "Comstock et al." & trials$year == 1974
+is_madras <- trials$trial == "Madras trial"
+is_nearest <- trials$latitude == 13
+is_far <- trials$latitude >= 40
+is_highest <- risk_ratio == max(risk_ratio)
+total_people <- trials$vaccinated_total + trials$control_total
+total_cases <- trials$vaccinated_cases + trials$control_cases
+percent_change <- round(100 * (risk_ratio - 1))
+madras_limit <- round(100 * (lower_limit[is_madras] - 1))
+aronson_numbers <- c(
+  risk_ratio[is_aronson], lower_limit[is_aronson], upper_limit[is_aronson]
+)
+stopifnot(
+  nrow(trials) == 13,
+  sum(trials$allocation == "random") == 7,
+  sum(risk_ratio < 1) == 11,
+  sum(upper_limit < 1) == 8,
+  sum(lower_limit > 1) == 0,
+  range(percent_change) == c(-80, 56),
+  total_cases[is_highest] == 8,
+  min(trials$latitude) == 13,
+  percent_change[is_nearest] == c(-20, 1),
+  range(percent_change[is_far]) == c(-80, -54),
+  madras_limit == -11,
+  round(aronson_numbers, digits = 2) == c(0.41, 0.13, 1.26),
+  round(risk_ratio[is_comstock], digits = 2) == 0.71,
+  round(total_people[is_comstock], digits = -3) == 78000
+)
+```
+
+Before you write any sentences about the studies,
+make a table with one row for each study.
+Fill in the same columns for every row,
+so that you ask every study the same questions.
+Useful columns are:
+
+- the design, the place, and the years;
+- who or what was studied, and how many;
+- what was measured, and how;
+- the [estimate](@sds:def-estimate) that answers your question, with its [confidence interval](defining-terms.qmd#def-confidence-interval);
+- any feature that might explain why the studies differ;
+- the main weakness.
+
+Take each entry from the study itself,
+not from another paper's [summary of it](supporting-claims.qmd#check-summaries).
+Write "not reported" in a cell that the study does not fill.
+Enter your own earlier studies in the same way,
+and list their weaknesses too.
+
+Then sort the rows by one column at a time,
+and look for a pattern.
+A pattern that you find gives you a paragraph to write.
+If the readers need the table to follow the review,
+publish it.
+
+::: {#exm-study-table}
+
+# Tabulating four trials of one vaccine
+
+<!-- no-figure: the example shows a table, which is the subject of the rule -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+@tbl-bcg-trials holds four of the seven trials in the data that assigned people to the vaccine at random.
+They are the two farthest from the equator and the two nearest to it.
+
+::: {#tbl-bcg-trials}
+
+```{r}
+#| label: bcg-table
+#| echo: false
+
+# the random trials, from the farthest from the equator to the nearest
+by_latitude <- order(trials$latitude, decreasing = TRUE)
+is_random <- trials$allocation[by_latitude] == "random"
+random_rows <- by_latitude[is_random]
+farthest_two <- head(random_rows, 2)
+nearest_two <- tail(random_rows, 2)
+shown <- c(farthest_two, nearest_two)
+
+shown_ratios <- round(risk_ratio[shown], digits = 2)
+stopifnot(shown_ratios == c(0.20, 0.24, 0.20, 1.01))
+
+ratio_text <- sprintf(
+  "%.2f (%.2f to %.2f)", risk_ratio, lower_limit, upper_limit
+)
+vaccinated_totals <- format(
+  trials$vaccinated_total, big.mark = ",", trim = TRUE
+)
+control_totals <- format(trials$control_total, big.mark = ",", trim = TRUE)
+vaccinated_text <- paste(trials$vaccinated_cases, "of", vaccinated_totals)
+control_text <- paste(trials$control_cases, "of", control_totals)
+trial_names <- paste0(trials$trial, ", ", trials$year)
+trial_table <- tibble::tibble(
+  Trial = trial_names[shown],
+  `Degrees from the equator` = trials$latitude[shown],
+  `Cases, vaccinated` = vaccinated_text[shown],
+  `Cases, not vaccinated` = control_text[shown],
+  `Risk ratio (95% CI)` = ratio_text[shown]
+)
+column_sides <- c("l", "r", "r", "r", "r")
+knitr::kable(trial_table, align = column_sides)
+```
+
+Cases of tuberculosis in four randomized trials of the BCG vaccine, from the farthest from the equator to the nearest.
+The [risk ratio](@sds:def-risk-ratio) compares the [risk](@rme:def-risk-epi) among vaccinated people with the risk among the others.
+CI: [confidence interval](defining-terms.qmd#def-confidence-interval).
+
+:::
+
+The first three trials agree closely, and the fourth does not.
+The table shows where the fourth trial differs:
+it was the nearest to the equator, and by far the largest.
+Either fact could start a paragraph of the review.
+
+:::

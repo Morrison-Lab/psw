@@ -27,6 +27,7 @@ project:
     - "!chapters/defining-terms/"
     - "!chapters/figures-and-tables/"
     - "!chapters/grammar/"
+    - "!chapters/literature-reviews/"
     - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/theorems/"
@@ -132,6 +133,7 @@ website:
           - chapters/paper-organization.qmd
           - chapters/figures-and-tables.qmd
           - chapters/reporting-statistics.qmd
+          - chapters/literature-reviews.qmd
           - chapters/manuscript-submission.qmd
           - chapters/peer-reviews.qmd
           - chapters/answering-reviewers.qmd
