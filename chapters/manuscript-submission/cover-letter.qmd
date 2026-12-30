@@ -65,12 +65,14 @@ Keep the letter to one page.
 and @nicholas2019journal suggests half a page.
 This guide allows a full page,
 because a disclosure can need the room.
-Leave out:
+Leave out two kinds of text:
 
-- praise for the journal, the editor, or your own work.
+- **Praise:**
+  do not praise the journal, the editor, or your own work.
   In place of "novel" or "important",
-  say what is new or who needs it;
-- any claim about the study or its findings that the manuscript does not make.
+  say what is new or who needs it.
+- **New claims:**
+  do not say anything about the study or its findings that the manuscript does not say.
 
 If the journal lets you suggest reviewers,
 add them after the four parts.
@@ -92,13 +94,14 @@ and do not criticize the person.
 
 <!-- no-figure: the example compares two letters -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
-<!-- ToothGrowth in R, t.test(len ~ supp) at each dose, OJ minus VC: 5.25 (1.72 to 8.78) at 0.5 mg, 5.93 (2.80 to 9.06) at 1 mg, -0.08 (-3.80 to 3.64) at 2 mg. Crampton (1947), a source of the data, proposed the cell length as a measure of vitamin C intake: doi 10.1093/jn/33.5.491. -->
+<!-- ToothGrowth in R, t.test(len ~ supp) at each dose, OJ minus VC: 5.25 (1.72 to 8.78) at 0.5 mg, 5.93 (2.80 to 9.06) at 1 mg, -0.08 (-3.80 to 3.64) at 2 mg. -->
 
 The manuscript is about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html).
 The [Outlining a Results section](paper-organization.qmd#exm-one-contribution) example gives the manuscript's outline.
 The help page for the data does not name the unit of length,
 so the letter says "units".
 In a real letter, name the unit.
+The letter's sentence about cell length as a measure of vitamin C rests on @crampton1947odontoblasts.
 The journal, the people, and the earlier article are made up.
 
 > ❌ Dear Editor,
