@@ -1,0 +1,54 @@
+<!-- check-sources-record: allow: an include partial with one writing rule, not a new page of course content -->
+A generic noun, such as "estimate", "probability", or "model", names a kind of thing.
+It does not say which thing of that kind the sentence is about.
+Write the full name of a quantity, a model, or another object
+the first time that a div or a passage mentions it,
+as in "the estimated balanced accuracy".
+
+After that first mention, count the things of the same kind that the div or the passage mentions:
+
+- **Only one:** the generic noun is enough.
+  "The estimate" can then stand for the estimated balanced accuracy.
+- **Two or more:** write the full name every time.
+  If an object has a symbol but no name of its own,
+  write the symbol after the noun, as in "the classifier $\classrule$".
+
+A link does not replace the name.
+The word "estimate" can link to the right definition,
+but a reader should not have to follow a link to learn what a sentence is about,
+and a reader of a printed copy cannot follow it.
+Make the full name the text of the link.
+
+A generic noun that refers back to a full name is not a [clipped term](inclusive-writing.qmd#do-not-clip-a-term).
+A clipped term drops words from a name, as "objective" does for "objective function". <!-- check-term-links: allow: the clipped word is quoted as a word to avoid -->
+Some nouns have a stricter rule:
+[never write "the error" alone](statistical-terms.qmd#say-which-error).
+
+::: {#exm-say-which-one}
+
+### Two estimates in one passage
+
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
+
+Suppose that a passage explains how to estimate the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule):
+the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
+
+> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of correct answers is an estimate of the probability of a correct answer.
+> The [estimate](@sds:def-estimate) is the average of these sample proportions.
+>
+> ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of correct answers is an [estimate](@sds:def-estimate) of the probability of a correct answer.
+> The estimated balanced accuracy is the average of these sample proportions.
+
+The passage discusses two kinds of estimate:
+one for each class's probability, and one for the balanced accuracy.
+In the ❌ version, "the estimate" seems to mean the estimate in the sentence before it,
+which is one class's sample proportion, not an average of several.
+The ✅ version says which estimate is the average.
+
+A passage that mentions only one estimate can use the short form:
+
+> ✅ The estimated balanced accuracy of the classifier is 0.63.
+> The estimate comes from 90 test examples.
+
+:::

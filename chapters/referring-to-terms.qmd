@@ -61,6 +61,10 @@ These rules cover wording that can carry a claim the text never states, such as 
 
 {{< include referring-to-terms/introduce-with-a.qmd >}}
 
+## Say which estimate, probability, or model you mean {#say-which-one}
+
+{{< include referring-to-terms/say-which-one.qmd >}}
+
 ## Write "the" in mathematics only for an object shown to be unique {#the-claims-uniqueness}
 
 {{< include referring-to-terms/the-claims-uniqueness.qmd >}}
