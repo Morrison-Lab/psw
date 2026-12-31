@@ -1,11 +1,11 @@
-After [defining the estimand](#distinguish-estimands-from-estimators),
+After you [define](#distinguish-estimands-from-estimators) the [estimand](@sds:def-estimand),
 introduce its [estimator](@sds:def-estimator) in this order:
 
 1. **Formula**: [name the estimand](#name-the-estimand-in-the-estimator),
    then define the estimator by its own [expression](@mcs:def-expression) in the data.
    Where you can, give that expression the same structure as the estimand's definition,
    so that the reader sees which part of the data stands in for each part of the estimand.
-   Do not define the estimator as another named estimator.
+   Do not define the estimator, or an estimate that it gives, as another named estimator or estimate.
    If the two are equal, state and prove that as a [result](@mcs:def-result) after the definition.
 2. **Rationale**: name the principle that gives this estimator, and link it.
 3. **Assumptions**: say what the rationale needs,
@@ -23,7 +23,7 @@ The rationale is usually one of these principles:
 - **[Maximum likelihood](@sds:def-mle)**: choose the parameter values that maximize the [likelihood](@sds:def-lik) of the data.
 - **[Least squares](@sds:def-ols)**: choose the [coefficients](@lds:def-parameter) that minimize the [sum of squared residuals](@sds:def-rss).
 - **[Bayesian](@sds:def-bayesian-paradigm)**: summarize the [posterior distribution](@sds:def-posterior), for example by its mean.
-- **Estimating equations**: solve equations in the data and the parameter whose [expected values](@pds:def-expectation) are zero at the true parameter value.
+- **Estimating equations**: choose the parameter value at which a sum of [functions](@mcs:def-function) of the data and the parameter is zero, where each function has [expected value](@pds:def-expectation) zero at the true value.
 - **Weighting**: weight each observation to undo unequal chances of being sampled.
 - **A property**: choose the estimator because it has that property, such as being [unbiased](@sds:def-unbiased).
 
@@ -39,21 +39,22 @@ The other divides it by one less than that number, which gives [an unbiased esti
 The next pair defines an estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule).
 Balanced accuracy is the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
 
-> ❌ The estimated balanced accuracy of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
+> ❌ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
 >
-> ✅ The estimated balanced accuracy of a classifier is an [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy).
+> ✅ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy) $\mathrm{BAcc}$.
 > This estimate is the average, over the classes, of the [fraction](@mds:def-fraction) of each class's test examples that the classifier classifies correctly.
 
 The ❌ version sends the reader to two more definitions to find the formula,
 and it does not show how the estimate relates to the balanced accuracy.
-The estimate does equal the macro-averaged recall,
+The estimate does equal the macro average of the classes' estimated recalls,
 but that equality is a result to prove after the definition.
 
-A remark after the ✅ definition then gives the rationale, its assumptions, and a property:
+A remark after the ✅ definition then gives the rationale, its assumptions, and the bias:
 
 > ✅ The estimate replaces each class's probability with a [sample proportion](@sds:def-sample-proportion).
 > Suppose that the test examples are [independent and identically distributed](@pds:def-iid) draws from the [population](@sds:def-population) that the classifier will be applied to,
-> and that the classifier was not trained on them.
+> that the classifier was not trained, tuned, or selected on them,
+> and that every class has at least one test example.
 > Then each sample proportion is both the plug-in estimate and the [maximum likelihood estimate](@sds:thm-bernoulli-mle) of its probability.
-> When every class has a test example, each sample proportion is also [unbiased](@sds:exm-bias-sample-mean),
+> Each sample proportion is also [unbiased](@sds:exm-bias-sample-mean),
 > so their average is unbiased for the balanced accuracy.

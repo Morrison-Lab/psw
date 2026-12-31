@@ -106,7 +106,7 @@ Follow its link for the reasons and the exceptions.
 - [Write the defining expression with the highest-level macros available](defining-terms.qmd#use-the-highest-level-macros). <!-- check-title-references: allow: the entry states the rule itself -->
   Among equivalent expressions that the name does not choose between,
   use the one that shows the most important property.
-  An [estimator](@sds:def-estimator)'s definition gives a formula in the data, not only the symbol of another estimator.
+  Do not make the right side only the name or symbol of another defined quantity, unless the two terms are synonyms.
 - [Give a term a symbol or a macro when it appears in two or more formulas](defining-terms.qmd#give-a-recurring-object-a-symbol).
   A term that appears only in words needs none.
 - [Define a new symbol directly from the objects it summarizes](defining-terms.qmd#define-a-symbol-by-its-literal-meaning),
@@ -181,8 +181,8 @@ Follow its link for the reasons and the exceptions.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
-- [Define an estimator by its own formula in the data](statistical-terms.qmd#introduce-an-estimator),
-  not as another named estimator.
+- [Define an estimator or an estimate by its own formula in the data](statistical-terms.qmd#introduce-an-estimator),
+  not as another named one.
   After the definition, name the principle that gives the estimator, such as [maximum likelihood](@sds:def-mle),
   state what that principle assumes,
   and give what is known about the estimator's [bias](@sds:def-bias), [consistency](@sds:def-consistent), and [standard error](@sds:def-SE).
