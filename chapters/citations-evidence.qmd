@@ -72,8 +72,8 @@ That entry gives the title and the journal.
 In a text that cites by author and year,
 "Jergas and Baethge reviewed 28 studies of medical journals" credits the authors,
 but the sentence has no [citation](#def-citation).
-It leaves out the year,
-so it does not say which of the authors' publications to look up.
+The sentence leaves out the year,
+so the reader cannot tell which of the authors' publications to look up.
 
 :::
 
@@ -81,7 +81,7 @@ so it does not say which of the authors' publications to look up.
 
 A [citation](#def-citation) can also be a number in brackets.
 This book calls the entry in the list of references a "bibliography entry" or a "reference".
-Some writers call the entry a citation too [@wiktionary_citation].
+@wiktionary_citation also list the entry as a meaning of "citation".
 
 {{< slidebreak >}}
 
@@ -106,7 +106,7 @@ that give a reason to believe that the claim is true
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-Take the claim "references in medical journals often do not fully support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
+Take the claim "some references in medical journals do not fully support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
 A review of 28 studies that checked such references estimated
 that about one in four did not fully support its statement [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
 This finding is [evidence](#def-evidence) for the claim.
@@ -120,17 +120,17 @@ This finding is [evidence](#def-evidence) for the claim.
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
 "Readers use references to check what a paper says" is true,
-and it shows why the claim about references in medical journals matters.
-This fact is not [evidence](#def-evidence) for that claim,
-because it gives no reason to believe that the references often fall short.
+and this fact shows why the claim about references in medical journals matters.
+The fact is not [evidence](#def-evidence) for that claim,
+because the fact gives no reason to believe that any of the references fall short.
 
 :::
 
 {{< slidebreak >}}
 
 A [citation](#def-citation) is not itself [evidence](#def-evidence).
-It tells the reader where to look,
-and the evidence, if there is any, is in the source.
+The citation tells the reader where to look.
+If there is evidence, the source holds it.
 
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.

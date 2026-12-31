@@ -57,8 +57,8 @@ which combines with other words in the same way.
 
 {{< slidebreak >}}
 
-Linguists usually leave punctuation out of [grammar](#def-grammar),
-as they do spelling [@wikipedia_grammar].
+According to @wikipedia_grammar [introduction],
+linguists usually leave spelling and punctuation out of [grammar](#def-grammar).
 Punctuation still belongs beside grammar in a style guide,
 because it shows a reader how the words of a sentence combine.
 Good style also goes further than grammar:
