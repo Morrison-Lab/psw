@@ -28,11 +28,11 @@ Say in its place that it is missing, and why.
 Two kinds of file keep their wrong values:
 
 - **Raw data, which are the data as first recorded.**
-  Keep that file unchanged [@wilson2017good, Data management].
+  Keep the raw data file unchanged [@wilson2017good, Data management].
   Write code that replaces each wrong value in a prepared copy,
   or marks it as missing when you do not know the right one.
   Tell readers to use the prepared copy,
-  and list the wrong values in the [data dictionary](software-text.qmd#data-dictionary). <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter --> <!-- check-term-links: allow: the link goes to the section that defines the term -->
+  and list the wrong values in the [data dictionary](software-text.qmd#data-dictionary). <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
 - **An old version of data or code that you shared.**
   Publish a corrected version,
   and name it in a warning on the old one.
@@ -49,10 +49,10 @@ which the [Correcting a published paper](published-corrections.qmd) chapter give
 <!-- no-figure: the example compares two versions of a table -->
 <!-- The wrong rows are rows 35 and 38 of iris.data, read on 2026-12-31. The right rows are iris[c(35, 38), ] in R. -->
 
-The UCI Machine Learning Repository shares a well-known dataset of measurements of iris flowers.
-Its [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say
-that rows 35 and 38 of the [data file](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data) have errors,
-and they give the right values.
+A [data file](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data) in the UCI Machine Learning Repository holds measurements of iris flowers.
+The repository's [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say
+that rows 35 and 38 have errors.
+The notes also give the right values.
 Suppose that an author copies the two rows from the file into a report,
 and then reads the notes.
 
@@ -65,7 +65,7 @@ and then reads the notes.
 > | 35 | 4.9 | 3.1 | 1.5 | 0.1 |
 > | 38 | 4.9 | 3.1 | 1.5 | 0.1 |
 >
-> Measurements of two iris flowers, in centimeters, as first copied.
+> Measurements of two iris flowers, in centimeters.
 >
 > :::
 >
@@ -81,7 +81,7 @@ and then reads the notes.
 > | 35 | 4.9 | 3.1 | 1.5 | 0.2 |
 > | 38 | 4.9 | 3.6 | 1.4 | 0.1 |
 >
-> Measurements of two iris flowers, in centimeters, with the three errors corrected.
+> Measurements of two iris flowers, in centimeters.
 >
 > :::
 
