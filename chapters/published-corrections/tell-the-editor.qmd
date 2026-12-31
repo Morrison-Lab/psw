@@ -1,0 +1,166 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+<!-- check-page-figures: allow: the definitions and examples are kinds of text, which no figure draws -->
+When you suspect an error,
+tell your coauthors,
+and confirm that the [statement](@mcs:def-proposition) is wrong.
+When a reader reports the error,
+thank the reader,
+and check the report against your data and code.
+If the paper is right,
+send the reader the evidence.
+If you cannot check the report
+because the data or the code is gone,
+tell the editor what is missing.
+The editor then has to decide how far readers can trust the paper.
+
+When you have confirmed the error,
+write to the editor.
+Do not wait until you have found everything that the error changes.
+Someone may be using the wrong finding now, for example to choose a treatment.
+A coding error once swapped the two groups of a randomized trial,
+and the authors told the journal
+before they repeated the whole analysis [@aboumatar2019notice].
+
+In the message to the editor, give:
+
+- **The paper:**
+  its title and its DOI.
+- **The error:**
+  what is wrong, where it is, and how you found it.
+- **The effect so far:**
+  which findings change,
+  and which ones you have not checked yet.
+- **The remedy:**
+  what you ask the journal to publish,
+  if you know enough to choose.
+- **The authors:**
+  whether all of them agree.
+  If one of them disagrees or has not answered,
+  say so,
+  and send the message anyway.
+
+The editor decides on the remedy,
+but your message can ask for one.
+Journals have two main remedies:
+
+::: {#def-correction-notice}
+
+# Correction notice
+
+<!-- no-figure: a kind of text, which no figure draws -->
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+A **correction notice** is a text in which a journal says
+what was wrong in an article that it published
+and what the article should have said
+[@wikipedia_erratum; @icmje2026recommendations, section III.A].
+
+:::
+
+::: {#exm-not-a-correction-notice}
+
+# A silent change is not a correction notice
+
+<!-- no-figure: the example describes a change to a file -->
+
+A journal publishes this text on a page of its own:
+"Table 1 gave the median age as 45 years.
+The median age was 54 years."
+The text is a [correction notice](#def-correction-notice).
+
+Another journal finds the same error
+and replaces the article's file on its website.
+Nothing on the page says that the file changed.
+The article is now right,
+but the journal has not published a correction notice.
+A reader who used the old number cannot learn that it was wrong.
+
+:::
+
+::: {.callout-note}
+
+# The words "erratum" and "corrigendum"
+
+Some journals call a [correction notice](#def-correction-notice) an "erratum"
+for an error that the publisher made,
+and a "corrigendum" for an error that the authors made [@wiktionary_corrigendum].
+Use the word that your journal uses.
+
+:::
+
+::: {#def-retraction}
+
+# Retraction
+
+<!-- no-figure: a kind of notice, which no figure draws -->
+<!-- def-prose-ok: a kind of notice, which has no mathematical form -->
+A **retraction** is a notice in which a journal says
+that readers should no longer rely on the [statement](@mcs:def-proposition)s of an article that it published
+[@wiktionary_retraction;
+@wikipedia_retraction_publishing; @cope2025retraction].
+
+:::
+
+::: {#exm-retraction}
+
+# Retracting a trial after its groups were swapped
+
+<!-- no-figure: the example describes the history of one article -->
+
+In 2018, *JAMA* published a trial of a care program for patients with a chronic lung disease.
+The article said that patients in the program had fewer hospital and emergency visits than other patients.
+The groups had been swapped in the analysis,
+and the corrected analysis found that patients in the program had more visits.
+In 2019, *JAMA* published a [retraction](#def-retraction) of the first article
+and, in the same issue, a new article with the corrected findings [@aboumatar2019effect].
+
+*JAMA* also corrected a letter about the trial [@bauchner2019ensuring].
+That correction was not a retraction,
+because *JAMA* did not withdraw the letter.
+
+:::
+
+A journal usually keeps a retracted article available,
+with a mark that says it was retracted.
+
+Choose the remedy by what the error changes.
+These cases follow the recommendations of the International Committee of Medical Journal Editors [@icmje2026recommendations, section III.A],
+so check whether your journal uses others:
+
+- **The main findings keep their direction, and what they imply stands:**
+  ask for a [correction notice](#def-correction-notice),
+  even when many numbers change.
+  The notice can still change a smaller finding.
+- **An honest error makes a major change to a main finding or a conclusion, but the study's methods are still sound:** <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+  ask the journal to retract the paper and publish a corrected version in its place.
+  The editor may send the corrected version to reviewers first.
+  Journals call this remedy "[retraction](#def-retraction) with republication" or "retraction with replacement".
+  *JAMA* used it for the [trial with the swapped groups](#exm-retraction).
+- **The study can no longer support its findings:**
+  ask for a retraction.
+- **Nothing was wrong when you published, but new data or a better method changed your answer:**
+  do not ask for a correction.
+  Report the new answer in a letter or in a new paper.
+
+If you cannot tell which case fits,
+describe the change to the editor,
+and ask which remedy fits.
+
+A retraction does not by itself mean that the authors behaved badly.
+The Committee on Publication Ethics says that the purpose of a retraction is to correct the literature
+and not to punish anyone [@cope2025retraction].
+
+Fear for your reputation is not a reason to delay the message.
+Two studies looked at authors whose papers were retracted:
+
+- Fourteen authors whose papers were retracted for an honest error agreed to be interviewed.
+  All of them had worried about their careers,
+  and all of them said that the retraction did their reputation no harm [@hosseini2018doing, Abstract].
+- After a retraction that the authors had not reported themselves,
+  their earlier papers lost citations,
+  compared with similar papers by other authors.
+  After a retraction that the authors had reported,
+  the study did not detect a loss [@lu2013retraction].
+
+Neither study shows that reporting an error protects a reputation.
+Authors with a bad experience may have declined the interview,
+and the errors that authors report may be easier to forgive.

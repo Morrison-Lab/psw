@@ -1,0 +1,33 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+One error can change many parts of a paper.
+To find them all:
+
+1. Keep a copy of the data, the code, and the output
+   as they were
+   when the paper was published.
+2. If the error is in the data or the code,
+   correct it in a new copy,
+   and run the whole analysis again,
+   not only the step that was wrong.
+3. Compare every number, table, and figure in the paper with the correct output.
+   The correct output is the new one,
+   or the output that you kept
+   if you did not run the analysis again.
+   Include the abstract and the supplement.
+4. Reread each sentence that rests on a number that changed,
+   and [decide whether the sentence is still true](supporting-claims.qmd#check-summaries).
+5. Look for other errors,
+   in this paper and in any other work that used the same data or code.
+   Ask someone who did not write the code to repeat the main analysis.
+
+The [trial with the swapped groups](#exm-retraction) shows why the last step matters.
+Two biostatisticians repeated the analysis,
+and the authors then reported three more errors:
+one in how they had filled in missing scores,
+one in a table,
+and two hospital stays that they had not counted [@aboumatar2019notice].
+One notice covered all four errors.
+
+If part of the data or the code is missing,
+do the steps that you still can.
+Tell the editor which numbers you could not check.

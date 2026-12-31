@@ -1,0 +1,73 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Many readers of the [correction notice](#def-correction-notice) will not have the paper open,
+and some will read the paper only in an old copy.
+So write a notice that makes sense by itself.
+If the publisher made the error,
+the journal writes the notice.
+Ask to check the notice before it appears.
+If the journal has a form for notices,
+use it,
+and add whatever this list has that the form leaves out:
+
+1. **The paper:**
+   cite it in full.
+2. **The error and its cause:**
+   say in a sentence or two what went wrong.
+3. **Each change:**
+   say where it is,
+   what the paper said,
+   and what it should have said.
+   If the paper gave an estimate with an interval,
+   correct the estimate and the interval.
+4. **The conclusions:** <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+   say which ones change and which ones stand,
+   and give the reason.
+5. **The check:**
+   say what else you checked,
+   and where a reader can find the corrected data and code.
+6. **The person who found the error:**
+   if it was not one of the authors,
+   thank that person by name, with permission.
+   Without permission, thank "a reader" or "a colleague".
+
+When the error is a [copied passage](quoting-and-crediting.qmd#check-bulk-drafted-text),
+the third item names the passage and its source
+and gives the new wording.
+
+If the journal asks you to write or check a [retraction](#def-retraction),
+say that readers should no longer rely on the paper,
+and give the same items as far as they apply.
+If the study has no right value to give,
+say which findings it cannot support, and why.
+If the journal publishes a corrected version of the paper,
+cite that version.
+
+Authors often leave out the fourth item.
+A study read 214 [correction notice](#def-correction-notice)s from the three psychology journals with the most corrections in 2010 to 2018.
+In 65 of them, some of the paper's numbers or tests changed,
+and 29 of those 65 did not say explicitly what happened to the conclusions [@heyman2020correction]. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+
+Before you write that a conclusion stands, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+read it again beside the corrected numbers.
+If the corrected estimate for a main finding is much smaller,
+or if its interval now includes zero,
+[choose the remedy](#tell-the-editor) again.
+If a correction notice is still the right remedy,
+say in the notice that the evidence for the conclusion is weaker. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+
+Leave out three kinds of text:
+
+- **Words that shrink the error:**
+  do not call it "minor" or "technical".
+  Give the old and new values,
+  and let the reader judge.
+- **Blame:**
+  do not write that an assistant or a former colleague made the error.
+  Name the step that failed, not the person.
+- **A long apology:**
+  one sentence is enough.
+
+Then check the notice itself.
+The same study found notices that contained new errors [@heyman2020correction].
+Compare every corrected number with the correct output,
+and compare every quotation from the paper with the published page.

@@ -26,6 +26,7 @@ The rules in this chapter come from William Noble's
 "Ten simple rules for writing a response to reviewers" [@noble2017ten],
 and the example is ours.
 The [Writing a peer review](peer-reviews.qmd) chapter covers the reviewer's side.
+The [Correcting a published paper](published-corrections.qmd) chapter covers an error that you find after publication.
 
 # Lay out the response
 

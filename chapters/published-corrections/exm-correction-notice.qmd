@@ -1,0 +1,97 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+{{< slidebreak >}}
+
+::: {#exm-correction-notice}
+
+# Two notices for one typing error
+
+<!-- no-figure: the example compares two texts -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+```{r}
+#| label: correction-notice-numbers
+#| include: false
+low_dose <- subset(ToothGrowth, dose == 0.5)
+juice <- subset(low_dose, supp == "OJ")
+acid <- subset(low_dose, supp == "VC")
+right_length <- 21.5
+typed_length <- 12.5
+
+# Only one animal in this group has the length that was mistyped.
+stopifnot(sum(juice$len == right_length) == 1)
+
+typed_juice <- replace(juice$len, juice$len == right_length, typed_length)
+right_test <- t.test(juice$len, acid$len)
+typed_test <- t.test(typed_juice, acid$len)
+right_difference <- right_test$estimate[[1]] - right_test$estimate[[2]]
+typed_difference <- typed_test$estimate[[1]] - typed_test$estimate[[2]]
+
+# The notice says that the difference is larger than the article reported,
+# and that the interval is still above zero.
+stopifnot(right_difference > typed_difference)
+stopifnot(typed_test$conf.int[[1]] > 0)
+stopifnot(right_test$conf.int[[1]] > 0)
+```
+
+The [Two cover letters for one manuscript](manuscript-submission.qmd#exm-cover-letter) example submits an article about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) to a made-up journal.
+Suppose instead that the authors had typed one length wrong before they analyzed the data.
+The letter and the published article would then give a wrong estimate at 0.5 mg per day.
+The typing error, the article's layout, the people, the DOI, and the web address are made up.
+The numbers come from the data, with and without the error.
+
+> ❌ *Correction*
+>
+> Table 2 of our recent article contained a minor typographical error,
+> which has now been corrected.
+> The conclusions are not affected. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+> We apologize for any inconvenience.
+
+<!-- separate the two notices -->
+
+> ✅ *Correction to:* Ruiz A, Moreno L, Haddad S.
+> At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid.
+> *Nutrient Assays* 2026;12(3):45--52.
+> DOI: 10.0000/example. <!-- check-hardcoded-values: allow: a made-up DOI, not a result -->
+>
+> When we copied the lengths from the laboratory notebook,
+> we typed one of them as `r typed_length` units instead of `r right_length`.
+> The animal received orange juice at 0.5 mg per day.
+> The error changed these parts of the article:
+>
+> - **Abstract, and Results, paragraph 2:** <!-- check-term-links: allow: the name of a section of the article -->
+>   the article estimated that the mean length at 0.5 mg per day was greater with orange juice than with ascorbic acid
+>   by `r sprintf("%.2f", typed_difference)` units
+>   (95% CI, `r sprintf("%.2f", typed_test$conf.int[[1]])` to `r sprintf("%.2f", typed_test$conf.int[[2]])`).
+>   The correct estimate is `r sprintf("%.2f", right_difference)` units
+>   (95% CI, `r sprintf("%.2f", right_test$conf.int[[1]])` to `r sprintf("%.2f", right_test$conf.int[[2]])`).
+> - **Table 2, row 1:**
+>   the mean length with orange juice was given as `r sprintf("%.2f", mean(typed_juice))` units (SD, `r sprintf("%.2f", sd(typed_juice))`).
+>   It is `r sprintf("%.2f", mean(juice$len))` units (SD, `r sprintf("%.2f", sd(juice$len))`).
+> - **Figure 1:**
+>   the point for this animal was too low.
+>   The new figure shows it at `r right_length` units.
+>
+> The article's conclusion stands: <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+> at 0.5 mg per day, the interval for the difference is still above zero,
+> and the difference is larger than we reported.
+> The estimates at 1 and 2 mg per day do not use this animal,
+> so they do not change.
+>
+> We compared all `r nrow(ToothGrowth)` lengths with the notebook and found no other error.
+> The corrected data and code are at example.org/tooth-growth, version 1.1.
+> We thank Priya Nair, our laboratory manager, who found the error.
+> We apologize to readers.
+
+A reader of the ❌ notice cannot tell which number was wrong,
+what the right number is,
+or why the authors think that nothing else changes.
+The error is also in the abstract,
+which the ❌ notice does not mention.
+The ✅ notice gives the old and new value in each place,
+the cause,
+and a reason for each statement about the conclusion. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+Priya Nair agreed to be named.
+The authors also gave the estimate at 0.5 mg per day in a conference abstract,
+so they must report the error to the conference too.
+
+:::
