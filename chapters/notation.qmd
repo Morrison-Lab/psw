@@ -20,11 +20,12 @@ format:
 <!-- no-figure: the examples are symbols and words, so there is nothing to plot -->
 <!-- def-prose-ok: a term about symbols in general, with no formula of its own -->
 **Mathematical notation** is a system of symbols for mathematical objects,
-such as numbers, [operation](@mcs:def-operation)s, and [relation](@mcs:def-relation)s,
 together with the rules for arranging the symbols into [expression](@mcs:def-expression)s and formulas
 [@wikipedia_mathematical_notation].
 
 :::
+
+The objects include numbers, [operation](@mcs:def-operation)s, and [relation](@mcs:def-relation)s.
 
 {{< slidebreak >}}
 
@@ -34,7 +35,7 @@ together with the rules for arranging the symbols into [expression](@mcs:def-exp
 
 <!-- no-figure: the example compares two arrangements of symbols, so there is nothing to plot -->
 
-$\predvar^2$ and $\predvar_2$ are both [mathematical notation](#def-mathematical-notation).
+$\predvar^2$ and $\predvar_2$ are both written in [mathematical notation](#def-mathematical-notation).
 They use the same two symbols,
 but the rules give each arrangement its own meaning.
 The raised 2 says to [square](@mds:def-square) the number $\predvar$.
@@ -50,14 +51,15 @@ that tells the second of several numbers apart from the others.
 <!-- no-figure: the example is a phrase, so there is nothing to plot -->
 
 "The square of the number" can mean the same as $\predvar^2$,
-but the phrase is not [mathematical notation](#def-mathematical-notation).
+but the phrase is not written in [mathematical notation](#def-mathematical-notation).
 It uses English words in place of symbols.
 
 :::
 
 {{< slidebreak >}}
 
-In this book, "notation" by itself means [mathematical notation](#def-mathematical-notation).
+In this chapter, "notation" by itself means [mathematical notation](#def-mathematical-notation),
+and the notation for a quantity is the symbol, or the arrangement of symbols, that stands for it.
 
 Notation is part of your prose,
 and readers parse it the same way they parse a sentence.

@@ -41,10 +41,9 @@ The author reviews each change to the chapter before it is published.
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 <!-- def-prose-ok: a term about wording, with no mathematical form -->
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
-A **citation** is a short label in the body of a text,
-such as a number in brackets or an author's name and a year,
+A **citation** is a short label in a text
 that points the reader to the details of a source, <!-- check-term-links: allow: the verb, not a point in a space -->
-which the text gives in a list of references or in a note
+given in a note or in a list of references
 [@wiktionary_citation; @wikipedia_citation].
 
 :::
@@ -59,8 +58,8 @@ which the text gives in a list of references or in a note
 
 In "Jergas and Baethge (2015) reviewed 28 studies of medical journals",
 the names and the year are a [citation](#def-citation).
-They lead to one entry in the list of references,
-which gives the title and the journal.
+They lead to one entry in the list of references.
+That entry gives the title and the journal.
 
 :::
 
@@ -70,16 +69,18 @@ which gives the title and the journal.
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
+In a text that cites by author and year,
 "Jergas and Baethge reviewed 28 studies of medical journals" credits the authors,
 but the sentence has no [citation](#def-citation).
-Nothing in it tells the reader which of their publications to look up.
+It leaves out the year,
+so it does not say which of the authors' publications to look up.
 
 :::
 
 {{< slidebreak >}}
 
-This book uses [citation](#def-citation) for the label in the body of the text,
-and "bibliography entry" for the entry in the list of references.
+A [citation](#def-citation) can also be a number in brackets.
+This book calls the entry in the list of references a "bibliography entry" or a "reference".
 Some writers call the entry a citation too [@wiktionary_citation].
 
 {{< slidebreak >}}
@@ -101,13 +102,13 @@ that give a reason to believe that the claim is true
 
 ::: {#exm-evidence}
 
-# Counts that support a claim
+# A finding that supports a claim
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-Take the claim "references in medical journals often fail to support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
-In 28 studies that checked such references,
-about one in four did not fully support its statement [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
+Take the claim "references in medical journals often do not fully support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
+A review of 28 studies that checked such references estimated
+that about one in four did not fully support its statement [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
 This finding is [evidence](#def-evidence) for the claim.
 
 :::
@@ -119,9 +120,9 @@ This finding is [evidence](#def-evidence) for the claim.
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
 "Readers use references to check what a paper says" is true,
-and it shows why the same claim matters.
-It is not [evidence](#def-evidence) for the claim,
-because it gives no reason to believe that the references often fail.
+and it shows why the claim about references in medical journals matters.
+The sentence is not [evidence](#def-evidence) for that claim,
+because it gives no reason to believe that the references often fall short.
 
 :::
 
@@ -975,7 +976,7 @@ so the reader knows to look at CRAN before following the advice.
 
 > Machine learning models often perform poorly on small datasets [@vapnik1998;@hawkins2004].
 
-**Improvement**: Citations provide evidence for the claim.
+**Improvement**: The citations point the reader to sources that give [evidence](#def-evidence) for the claim.
 
 ## Best (citation with context)
 

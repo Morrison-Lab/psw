@@ -47,9 +47,9 @@ The rule says which form of the verb combines with a plural subject.
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-American journals print "color", and British journals print "colour".
+The usual American spelling is "color", and the usual British spelling is "colour".
 The rule that chooses between them is not part of the [grammar](#def-grammar) of English.
-Both spellings write the same word,
+Both are spellings of one word,
 which combines with other words in the same way.
 
 :::
