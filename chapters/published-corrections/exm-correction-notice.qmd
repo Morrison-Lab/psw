@@ -36,7 +36,7 @@ stopifnot(right_test$conf.int[[1]] > 0)
 The [Two cover letters for one manuscript](manuscript-submission.qmd#exm-cover-letter) example submits an article about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) to a made-up journal.
 Suppose instead that the authors had typed one length wrong before they analyzed the data.
 The letter and the published article would then give a wrong estimate at 0.5 mg per day.
-The typing error, the article's layout, and the web address are made up.
+The typing error, the article's layout, the people, the DOI, and the web address are made up.
 The numbers come from the data, with and without the error.
 
 > ❌ *Correction*
@@ -48,9 +48,10 @@ The numbers come from the data, with and without the error.
 
 <!-- separate the two notices -->
 
-> ✅ *Correction to:* Ruiz A, et al.
+> ✅ *Correction to:* Ruiz A, Moreno L, Haddad S.
 > At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid.
 > *Nutrient Assays* 2026;12(3):45--52.
+> DOI: 10.0000/example.
 >
 > When we copied the lengths from the laboratory notebook,
 > we typed one of them as `r typed_length` units instead of `r right_length`.
@@ -89,6 +90,7 @@ which the ❌ notice does not mention.
 The ✅ notice gives the old and new value in each place,
 the cause,
 and a reason for each statement about the conclusion. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+Priya Nair agreed to be named.
 The authors also gave the estimate at 0.5 mg per day in a conference abstract,
 so they must report the error to the conference too.
 

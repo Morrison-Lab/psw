@@ -4,7 +4,8 @@ To find them all:
 
 1. Keep a copy of the data, the code, and the output
    as they were when the paper was published.
-2. Correct the error in a new copy,
+2. If the error is in the data or the code,
+   correct it in a new copy,
    and run the whole analysis again,
    not only the step that was wrong.
 3. Compare every number, table, and figure in the paper with the new output.
@@ -15,7 +16,7 @@ To find them all:
    in this paper and in any other work that used the same data or code.
    Ask someone who did not write the code to repeat the main analysis.
 
-The authors of the [trial with the swapped groups](#exm-retraction) needed the last step.
+The [trial with the swapped groups](#exm-retraction) shows why the last step matters.
 Two biostatisticians repeated the analysis,
 and the authors then reported three more errors:
 one in how they had filled in missing scores,

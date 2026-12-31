@@ -18,7 +18,7 @@ and add whatever this list has that the form leaves out:
    what the paper said,
    and what it should have said.
    If the paper gave an estimate with an interval,
-   correct both.
+   correct the estimate and the interval.
 4. **The conclusions:** <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
    say which ones change and which ones stand,
    and give the reason.
@@ -33,6 +33,10 @@ and add whatever this list has that the form leaves out:
 When the error is a [copied passage](quoting-and-crediting.qmd#check-bulk-drafted-text),
 the third item names the passage and its source
 and gives the new wording.
+
+If the journal asks you to write or check a [retraction](#def-retraction),
+give the same six items,
+and say that readers should no longer rely on the paper.
 
 Authors often leave out the fourth item.
 A study read 214 [correction notice](#def-correction-notice)s from the three psychology journals with the most corrections in 2010 to 2018.

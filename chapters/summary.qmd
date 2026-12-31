@@ -1412,13 +1412,14 @@ wherever it differs from them.
   before you have found everything that it changes.
   If you cannot check it
   because the data or the code is gone,
-  tell the editor that instead.
-  Tell your coauthors first,
-  but do not wait for one who disagrees or does not answer.
+  tell the editor what is missing.
+  Tell your coauthors before the editor,
+  but do not wait for a coauthor who disagrees or does not answer.
   Give the paper, the error, its effect so far, the remedy that you ask for,
   and whether all the authors agree.
   - If the main findings keep their direction and what they imply stands,
-    ask for a [correction notice](published-corrections.qmd#def-correction-notice). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+    ask for a [correction notice](published-corrections.qmd#def-correction-notice), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to the term's definition -->
+    even when many numbers change.
   - If an honest error makes a major change to a main finding or a conclusion, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
     but the study's methods are still sound,
     ask the journal to retract the paper and publish a corrected version.
@@ -1427,10 +1428,13 @@ wherever it differs from them.
   - If nothing was wrong when you published
     but new data or a better method changed your answer,
     report the new answer in a letter or a new paper instead.
+  - If you cannot tell whether a change is major,
+    ask the editor which remedy fits.
 - [Find everything that an error in your published paper changes](published-corrections.qmd#find-what-the-error-changes).
   Keep a copy of the published data, code, and output.
-  Run the whole analysis again,
-  and compare every number, table, figure, and sentence.
+  If the error is in the data or the code,
+  run the whole analysis again.
+  Compare every number, table, figure, and sentence with the new output.
   Include the abstract and the supplement.
   Look for other errors,
   also in other work that used the same data or code,
@@ -1440,11 +1444,13 @@ wherever it differs from them.
 - [Word a correction notice so that a reader can replace the error](published-corrections.qmd#word-the-notice).
   If the publisher made the error,
   ask to check the notice that the journal writes.
-  Use the journal's form if it has one.
+  If the journal has a form,
+  use it,
+  and add whatever this entry asks for that the form leaves out.
   Cite the paper, name the cause,
   and give the place, the old text, and the right text of each change.
   If the paper gave an estimate with an interval,
-  correct both.
+  correct the estimate and the interval.
   Say which conclusions change, which ones stand, and why. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
   If a main estimate is now much smaller or its interval now includes zero,
   choose the remedy again,
@@ -1458,6 +1464,8 @@ wherever it differs from them.
   blame a person,
   or apologize in more than one sentence.
   Check every number and quotation in the notice.
+  In a retraction, give the same items, <!-- check-term-links: allow: the entry above links the term -->
+  and say that readers should no longer rely on the paper.
 - [Correct every copy that you control](published-corrections.qmd#correct-every-copy). <!-- check-title-references: allow: the entry states the rule itself -->
   Examples are a preprint, a shared dataset, a web page, and another of your papers.
   Mark each copy as wrong at once,
@@ -1466,9 +1474,11 @@ wherever it differs from them.
   Leave the old data and code in place, with a warning,
   unless they must not be public.
   Date the change on a web page.
-  Send the notice to the people who you know have used the finding.
+  Send the notice to the people who you know have used the finding,
+  and say which of their statements it affects.
   Cite the corrected version from then on,
-  and cite a retracted paper only to discuss its retraction.
+  and cite a retracted paper only to discuss its retraction,
+  in a sentence that says it was retracted.
 
 {{< slidebreak >}}
 

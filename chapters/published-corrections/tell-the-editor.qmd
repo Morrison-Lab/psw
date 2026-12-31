@@ -1,6 +1,8 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 <!-- check-page-figures: allow: the definitions and examples are kinds of text, which no figure draws -->
-First confirm that the [statement](@mcs:def-proposition) is wrong.
+When you suspect an error,
+tell your coauthors,
+and confirm that the [statement](@mcs:def-proposition) is wrong.
 When a reader reports the error,
 thank the reader,
 and check the report against your data and code.
@@ -12,8 +14,7 @@ tell the editor what is missing.
 The editor then has to decide how far readers can trust the paper.
 
 When you have confirmed the error,
-tell your coauthors,
-and then write to the editor.
+write to the editor.
 Do not wait until you have found everything that the error changes.
 Someone may be using the wrong finding now, for example to choose a treatment.
 A coding error once swapped the two groups of a randomized trial,
@@ -51,7 +52,7 @@ Journals have two main remedies:
 A **correction notice** is a text in which a journal says
 what was wrong in an article that it published
 and what the article should have said
-[@wikipedia_erratum].
+[@wikipedia_erratum; @icmje2026recommendations, section III.A].
 
 :::
 
@@ -94,7 +95,7 @@ Use the word that your journal uses.
 <!-- def-prose-ok: a kind of notice, which has no mathematical form -->
 A **retraction** is a notice in which a journal says
 that readers should no longer rely on the [statement](@mcs:def-proposition)s of an article that it published
-[@wikipedia_retraction_publishing].
+[@wikipedia_retraction_publishing; @cope2025retraction].
 
 :::
 
@@ -139,8 +140,12 @@ so check whether your journal uses others:
   do not ask for a correction.
   Report the new answer in a letter or in a new paper.
 
+If you cannot tell whether a change is major,
+describe the change to the editor,
+and ask which remedy fits.
+
 A retraction does not by itself mean that the authors behaved badly.
-The Committee on Publication Ethics says that its purpose is to correct the literature
+The Committee on Publication Ethics says that the purpose of a retraction is to correct the literature
 and not to punish anyone [@cope2025retraction].
 
 Fear for your reputation is not a reason to delay the message.
