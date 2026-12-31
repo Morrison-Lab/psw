@@ -3,6 +3,8 @@ so before you define a [term](defining-terms.qmd#def-term) or state a result,
 search for it on the same site and on each site earlier in the sequence.
 When one defines it, link that definition,
 and define the term locally only to name a difference.
+A page named after the concept is the exception:
+it also [shows the definition](#define-the-concept-in-the-title).
 Two definitions of one term on two sites drift apart in notation and scope,
 and a reader who meets both cannot tell which one the notes mean.
 Search by meaning as well as by name:

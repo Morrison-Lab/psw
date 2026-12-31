@@ -63,3 +63,7 @@ These rules cover a concept that another page or site already defines.
 ## Put a definition restated in local notation in a recall div {#restate-a-definition-in-a-recall-div}
 
 {{< include naming-terms/recall-divs.qmd >}}
+
+## Show a concept's definition on the page named after it {#define-the-concept-in-the-title}
+
+{{< include naming-terms/define-the-concept-in-the-title.qmd >}}
