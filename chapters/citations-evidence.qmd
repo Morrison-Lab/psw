@@ -32,6 +32,8 @@ The author reviews each change to the chapter before it is published.
 
 <!-- check-page-figures: allow: this page gives rules for citing sources, and no figure shows an idea of it -->
 
+{{< slidebreak >}}
+
 ::: {#def-citation}
 
 # Citation
@@ -46,6 +48,8 @@ which the text gives in a list of references or in a note
 [@wiktionary_citation; @wikipedia_citation].
 
 :::
+
+{{< slidebreak >}}
 
 ::: {#exm-citation}
 
@@ -93,6 +97,8 @@ that give a reason to believe that the claim is true
 
 :::
 
+{{< slidebreak >}}
+
 ::: {#exm-evidence}
 
 # Counts that support a claim
@@ -101,7 +107,7 @@ that give a reason to believe that the claim is true
 
 Take the claim "references in medical journals often fail to support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
 In 28 studies that checked such references,
-about one in four did not fully support its statement [@jergas2015quotation].
+about one in four did not fully support its statement [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
 This finding is [evidence](#def-evidence) for the claim.
 
 :::

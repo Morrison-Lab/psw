@@ -26,6 +26,8 @@ together with the rules for arranging the symbols into [expression](@mcs:def-exp
 
 :::
 
+{{< slidebreak >}}
+
 ::: {#exm-mathematical-notation}
 
 # The place of a symbol carries meaning
