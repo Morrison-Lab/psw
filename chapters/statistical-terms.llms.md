@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:20:33 (PST)
+Last modified: 2026-12-31 10:36:28 (PST)
 
 > **NOTE:**
 >
@@ -30,11 +30,15 @@ Table 1: The estimand and the estimator of three measures of a binary [classifi
 
 The precision of a classifier is a property of the classifier and the population it is used on. The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
 
-With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
+With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”. Do not name the estimand in an aside between the subject and the verb, because the aside would [interrupt the clause](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
 
 > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
 >
-> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+> ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+>
+> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$. This estimate is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that the classifier classifies correctly.
+
+The first ❌ version explains the hat and never names the estimand in its first sentence. The second ❌ version names the estimand in an aside, so the reader waits for the verb.
 
 Three places still explain the hat:
 
@@ -44,8 +48,8 @@ Three places still explain the hat:
 
 Writers and reviewers apply the rule in these steps:
 
-- **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example, unless it is one of the three places above.
-- **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
+- **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, or names it in an aside between the subject and the verb, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the first ❌ example, unless it is one of the three places above.
+- **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link, or that names it in an aside between the subject and the verb. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
 
 ## 1.2 Name the target of every estimator and predictor
 

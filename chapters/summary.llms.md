@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:20:33 (PST)
+Last modified: 2026-12-31 10:36:28 (PST)
 
 > **NOTE:**
 >
@@ -98,6 +98,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Put a definition restated in local notation in a recall div](../chapters/naming-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
+- When a page’s whole title names a concept, or two concepts joined by “and”, [show each concept’s definition on the page](../chapters/naming-terms.llms.md#define-the-concept-in-the-title) before anything that relies on it. When the page is the earliest one whose readers need the concept, put its one `#def-` div there, moving it if another page has it, and link to it from each other page that uses the term. Otherwise, restate the definition in a recall div that links to the original, even in the same notation. When the title only uses a term, as “Choosing a model” does, a link to its definition is enough. Read the page’s title before you replace a definition with a link. When you edit a definition or a result on any page, check that the page shows, or links to, the definition of each term that the edited line is built from.
+
 - [State a defined quantity’s expression, and then read it aloud in a sentence](../chapters/defining-terms.llms.md#give-a-defined-quantity-its-expression-and-its-prose-reading) that says the same as the expression. A term with no mathematical form needs only the prose.
 
 - [Give an activity and the quality of doing it separate definitions](../chapters/defining-terms.llms.md#define-an-activity-separately-from-doing-it-well): define “fitting” on its own, and define “a good fit” with the quantity that measures it and the threshold or ordering to apply.
@@ -110,7 +112,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
 
-- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), as in “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”, not in an aside between the subject and the verb. Add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
 
 - [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
 
@@ -466,7 +468,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Let the subject of a sentence be the person or object that acts](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause), not a whole clause: “This review does not check whether …”, not “Whether … is not settled by this review”.
 - [Use the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) unless the actor is unknown, does not matter, or would be a vague “someone”. The passive is also fine when the paragraph is about the receiver of the action and the sentence is easier to follow with that receiver as its subject.
 - [Mention yourself only where a sentence needs an actor](../chapters/conciseness.llms.md#keep-the-writer-out-of-the-way), such as for a request or a decision that you made.
-- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
+- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Such an aside can be a phrase that renames the subject and stands between the subject and its verb. Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
 - [Give items with the same role the same grammatical form](../chapters/conciseness.llms.md#express-coordinate-ideas-in-parallel-form): “fast, accurate, and validated”, not “fast, accurate, and has been validated”.
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information. [Put the claim to remember last](../chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end), after any qualification.
 - [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/supporting-claims.llms.md#avoid-non-sequiturs), so link it or move it.

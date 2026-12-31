@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:20:33 (PST)
+Last modified: 2026-12-31 10:36:28 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Each rule is in one of three groups:
 | [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
-| [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
+| [Naming terms](chapters/naming-terms.llms.md) | 4 | 1 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **155** | **229** | **138** |
+| **All chapters** | **155** | **230** | **138** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -204,6 +204,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep subscripts under control](chapters/mathematical-writing.llms.md#keep-subscripts-under-control) | A subscript on a subscript |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Choose the voice and the person](chapters/mathematical-writing.llms.md#choose-the-voice-and-the-person) | “I” in a mathematical argument |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Use the present tense](chapters/mathematical-writing.llms.md#use-the-present-tense) | “we will show” and similar phrases |
+| [Naming terms](chapters/naming-terms.llms.md) | [Show a concept’s definition on the page named after it](chapters/naming-terms.llms.md#define-the-concept-in-the-title) | A page whose title is the title of a `#def-` div on another page, with no `#def-` or `.recall` div for it |
 | [Mathematical notation](chapters/notation.llms.md) | [Constraining a complicated middle term](chapters/notation.llms.md#constraining-a-complicated-middle-term) | A chain of inequalities with a long middle term |
 | [Mathematical notation](chapters/notation.llms.md) | [Writing a minimizer with arg min](chapters/notation.llms.md#writing-a-minimizer-with-arg-min) | “=” before an arg min, for a reader to judge |
 | [Mathematical notation](chapters/notation.llms.md) | [Naming covariate groups and outcome classes](chapters/notation.llms.md#naming-covariate-groups-and-outcome-classes) | “class” beside a covariate, or “group” beside an outcome |
