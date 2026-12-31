@@ -718,7 +718,7 @@ Follow its link for the reasons and the exceptions.
 - [Write positive statements](inclusive-writing.qmd#write-positive-statements),
   and [avoid double negatives](conciseness.qmd#avoid-double-negatives).
 - [State a two-way outcome as two cases](conciseness.qmd#two-way-outcomes): <!-- check-title-references: allow: the entry states the rule itself -->
-  "is "high" if ..., and "low" otherwise", not "is "high" or "low" by whether ...".
+  "is 'high' if ..., and 'low' otherwise", not "is 'high' or 'low' by whether ...".
 - [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs), <!-- check-title-references: allow -->
   including "the standardization of X" → "standardizing X".
 - [Put one idea in each sentence](inclusive-writing.qmd#put-one-idea-in-each-sentence).
