@@ -41,9 +41,9 @@ The author reviews each change to the chapter before it is published.
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 <!-- def-prose-ok: a term about wording, with no mathematical form -->
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
-A **citation** is a short label in a text
-that points the reader to the details of a source, <!-- check-term-links: allow: the verb, not a point in a space -->
-given in a note or in a list of references
+In a text, a **citation** is a short label
+that points the reader to a source's details <!-- check-term-links: allow: the verb, not a point in a space -->
+in a note or in a list of references
 [@wiktionary_citation; @wikipedia_citation].
 
 :::
@@ -58,7 +58,7 @@ given in a note or in a list of references
 
 In "Jergas and Baethge (2015) reviewed 28 studies of medical journals",
 the names and the year are a [citation](#def-citation).
-They lead to one entry in the list of references.
+This citation leads to one entry in the list of references.
 That entry gives the title and the journal.
 
 :::
@@ -106,9 +106,10 @@ that give a reason to believe that the claim is true
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-Take the claim "some references in medical journals do not fully support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
+Take the claim "some references in medical journals are cited for statements that the references do not fully support". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
 A review of 28 studies that checked such references estimated
-that about one in four references did not fully support the statement that cited it [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
+that about one in four references was cited for a statement
+that the reference did not fully support [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
 This finding is [evidence](#def-evidence) for the claim.
 
 :::
