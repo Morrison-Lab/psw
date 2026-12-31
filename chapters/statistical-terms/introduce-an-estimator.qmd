@@ -15,7 +15,7 @@ introduce its [estimator](@sds:def-estimator) in this order:
 A definition block holds [only the defining statement](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
 so put the last three in a remark or a result after it.
 
-The rationale is usually one of these:
+The rationale is usually one of these principles:
 
 - **Plug-in**: apply the estimand's formula to the [empirical distribution](@sds:def-empirical-distribution) of the sample.
 - **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](@lds:def-parameter) values that make the model's [moments](@pds:def-moment) equal the sample's.
@@ -25,13 +25,13 @@ The rationale is usually one of these:
 - **Weighting**: weight each observation to undo unequal chances of being sampled.
 - **A property**: choose the estimator because it has that property, such as being [unbiased](@sds:def-unbiased).
 
-When several of these give the same estimator, say so.
-When you know of none, and the estimator is only a convention, say that instead.
+When several of these principles give the same estimator, say so.
+When you know of no principle that gives it, and the estimator is only a convention, say that instead.
 
 The rationale matters because one estimand can have several estimators.
 For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared deviations from the [sample mean](@sds:def-sample-mean).
 One divides that sum by the number of observations, which gives the plug-in estimate. <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
-The other divides it by one less than that number, which gives [an unbiased estimator](@sds:exm-biased-variance-mle) when the observations are independent.
+The other divides it by one less than that number, which gives [an unbiased estimator](@sds:exm-biased-variance-mle) when the observations are [independent and identically distributed](@pds:def-iid). <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
 
 The next pair defines an estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule).
 Balanced accuracy is the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
