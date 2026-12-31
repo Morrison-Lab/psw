@@ -1,7 +1,7 @@
 In all reader-facing code in teaching materials,
 in every course and every teaching repository, in every language,
 treat code notation as the notes treat a [technical term](defining-terms.qmd#def-term).
-The [Define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule for terms.
+The [Define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule for [terms](defining-terms.qmd#def-term).
 A reader learns what each piece of code does before relying on it.
 
 - The first time a set of notes shows a piece of code notation,
