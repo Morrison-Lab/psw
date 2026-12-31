@@ -32,6 +32,99 @@ The author reviews each change to the chapter before it is published.
 
 <!-- check-page-figures: allow: this page gives rules for citing sources, and no figure shows an idea of it -->
 
+::: {#def-citation}
+
+# Citation
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+A **citation** is a short label in the body of a text,
+such as a number in brackets or an author's name and a year,
+that points the reader to the details of a source, <!-- check-term-links: allow: the verb, not a point in a space -->
+which the text gives in a list of references or in a note
+[@wiktionary_citation; @wikipedia_citation].
+
+:::
+
+::: {#exm-citation}
+
+# A name and a year
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In "Jergas and Baethge (2015) reviewed 28 studies of medical journals",
+the names and the year are a [citation](#def-citation).
+They lead to one entry in the list of references,
+which gives the title and the journal.
+
+:::
+
+::: {#exm-not-citation}
+
+# A name alone
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"Jergas and Baethge reviewed 28 studies of medical journals" credits the authors,
+but the sentence has no [citation](#def-citation).
+Nothing in it tells the reader which of their publications to look up.
+
+:::
+
+{{< slidebreak >}}
+
+This book uses [citation](#def-citation) for the label in the body of the text,
+and "bibliography entry" for the entry in the list of references.
+Some writers call the entry a citation too [@wiktionary_citation].
+
+{{< slidebreak >}}
+
+::: {#def-evidence}
+
+# Evidence
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+**Evidence** for a claim is one or more facts or observations <!-- check-term-links: allow: the everyday word, not the units of a data set -->
+that give a reason to believe that the claim is true
+[@wiktionary_evidence; @wikipedia_evidence].
+
+:::
+
+::: {#exm-evidence}
+
+# Counts that support a claim
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+Take the claim "references in medical journals often fail to support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
+In 28 studies that checked such references,
+about one in four did not fully support its statement [@jergas2015quotation].
+This finding is [evidence](#def-evidence) for the claim.
+
+:::
+
+::: {#exm-not-evidence}
+
+# A fact that shows only why a claim matters
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"Readers use references to check what a paper says" is true,
+and it shows why the same claim matters.
+It is not [evidence](#def-evidence) for the claim,
+because it gives no reason to believe that the references often fail.
+
+:::
+
+{{< slidebreak >}}
+
+A [citation](#def-citation) is not itself [evidence](#def-evidence).
+It tells the reader where to look,
+and the evidence, if there is any, is in the source.
+
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
 The [Quoting and crediting sources](quoting-and-crediting.qmd) chapter says how to use a source's words

@@ -23,7 +23,8 @@ The author reviews each change to the chapter before it is published.
 
 Support every claim in scientific writing with a citation to a relevant source,
 with data, or with an argument that the reader can check.
-The [Citations and evidence](citations-evidence.qmd) chapter says how to choose, cite, and link the sources.
+The next chapter, [Citations and evidence](citations-evidence.qmd), defines those two terms
+and says how to choose, cite, and link the sources.
 
 # Why claims need support
 
