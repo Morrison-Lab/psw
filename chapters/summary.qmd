@@ -183,6 +183,9 @@ Follow its link for the reasons and the exceptions.
   or a note on a clash with another use of the mark explains it.
 - [Define an estimator or an estimate by its own formula in the data](statistical-terms.qmd#introduce-an-estimator),
   not as another named one.
+  When a principle defines the estimator, as in "the [maximum likelihood estimate](@sds:def-mle)",
+  define it by that principle,
+  and state its closed form as a result with a proof.
   After the definition, name the principle that gives the estimator, such as [maximum likelihood](@sds:def-mle),
   state what that principle assumes,
   and give what is known about the estimator's [bias](@sds:def-bias), [consistency](@sds:def-consistent), and [standard error](@sds:def-SE).

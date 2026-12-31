@@ -35,9 +35,30 @@ When you know of no principle that gives it,
 and the estimator is only a convention,
 say that instead.
 
+Sometimes a principle also defines the estimator,
+as in "the [maximum likelihood estimate](@sds:def-mle) of a [probability](@pds:def-probability)".
+Then the defining expression is the principle itself, applied to the model and the data.
+A closed form that follows from the principle is a [result](@mcs:def-result), not the definition.
+State it after the definition with the conditions that it needs,
+and prove it.
+The definition then still holds for a model whose estimate has no closed form,
+and the reader sees which claim needs a proof.
+
+> ❌ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the [sample mean](@sds:def-sample-mean) of the observations.
+>
+> ✅ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the value of $\prob$ that maximizes the likelihood of the observations.
+>
+> ✅ **[Theorem](@sds:thm-bernoulli-mle)**: If the observations are independent [Bernoulli](@pds:def-bernoulli) variables with probability $\prob$,
+> and their sample mean $\outbar$ is strictly between 0 and 1,
+> then the maximum likelihood estimate of $\prob$ is $\outbar$.
+
+When the definition gives the formula directly, as the definition of a sample mean does,
+the result goes the other way:
+it says that a principle gives that formula, and under which assumptions.
+
 The rationale matters
 because one estimand can have several estimators.
-For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared deviations from the [sample mean](@sds:def-sample-mean).
+For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared [deviations](@pds:def-deviation) from the [sample mean](@sds:def-sample-mean).
 One divides that sum by the number of observations, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
 which gives the plug-in estimator.
 It is also the maximum likelihood estimator
