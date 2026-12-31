@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
 Before the talk,
 list the questions that you expect.
-Ask the people who hear your practice run for theirs.
+After a practice run, ask the listeners what else they would ask.
 Make a backup slide for each one that needs a figure or a table to answer it.
 
 When someone asks a question:
@@ -26,10 +26,10 @@ When someone asks a question:
   and write the question down.
 - **Move a long discussion to later:**
   offer to talk after the session
-  when one person's questions would use up everyone's time.
+  when one person's questions would use up everyone's time [@leek2016talks].
 
 After the talk, write down the questions that people asked.
-A question that several people asked shows what the paper must explain better.
+A question that several people asked shows what your next talk, or your paper, must explain better.
 If you promised to check something, check it,
 and send the answer to the person who asked.
 If the slides were wrong, correct the copy that you posted,
@@ -39,27 +39,29 @@ and say on it what changed.
 
 ::: {#exm-audience-question}
 
-# Two answers to a question about equal averages
+# Two answers to a question about nearly equal averages
 
 <!-- no-figure: the example compares two spoken answers -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 
 After the talk in @exm-plan-a-talk,
-a listener asks: "So at the highest dose, does the source make no difference?"
+a listener asks: "Why does the source make no difference at the highest dose?"
 
-> ❌ Correct.
-> The *P* value there was `r sprintf("%.2f", high_test$p.value)`, so the two sources are equivalent.
+> ❌ The *P* value there was `r sprintf("%.2f", high_test$p.value)`, so the two sources are equivalent.
+> The animals already had all the vitamin C that they could use.
 >
-> ✅ We don't know.
-> We had `r nrow(high_dose) / 2` animals in each group at that dose,
-> and the 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the difference runs from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
-> My guess is that at that dose the animals already get as much vitamin C as they can use,
+> ✅ We don't know that it makes no difference.
+> The average with orange juice minus the average with ascorbic acid
+> has a 95% [confidence interval](defining-terms.qmd#def-confidence-interval) from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
+> If the difference is in fact small,
+> my guess is that the animals already had as much vitamin C as they could use,
 > but we did not test that idea.
 
 The ❌ answer reads a large *P* value as proof that the sources are equivalent,
-which [a *P* value cannot show](reporting-statistics.qmd#significance).
-The ✅ answer opens with what the team knows,
+which [a *P* value cannot show](reporting-statistics.qmd#significance),
+and it states a guess as a fact.
+The ✅ answer says first what the team does not know,
 gives the evidence,
-and marks the guess as a guess.
+and calls the guess a guess.
 
 :::

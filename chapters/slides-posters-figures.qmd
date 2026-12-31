@@ -64,6 +64,8 @@ follow these guidelines:
   and "Results" does not. <!-- check-term-links: allow: a slide title, not a mathematical result -->
   Make each such sentence true to the numbers on the slide,
   as you would a [summary](supporting-claims.qmd#check-summaries).
+  The title of a [backup slide](#plan-a-talk) can name its content instead,
+  because you must find that slide quickly during the questions.
 - **Prefer visual evidence**:
   Audiences cannot read dense paragraphs while listening to a speaker.
   Use clean charts, diagrams, and annotated figures instead of text-heavy bullet lists.
@@ -96,7 +98,7 @@ follow these guidelines:
 - **Post the slides online**:
   Listeners will not write down the links in your slides [@leek2016talks, Where you should put your talk],
   so put the slides at one short address that listeners can remember,
-  and show that address on the last slide.
+  and show that address on the closing slide.
 
 # Answer the audience's questions {#audience-questions}
 
