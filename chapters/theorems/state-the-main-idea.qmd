@@ -12,8 +12,10 @@ the sketch "serves as a 'road map' to the proof, helping the reader understand i
   not "The idea of this proof is to simplify the [expression](@mcs:def-expression)".
 - **Build the shortest complete proof from the idea.**
   Ask whether that sentence and one display already prove the result.
-  Add another step only when you can name the reader's question that the step answers.
-  Knuth gave his students a similar goal when he asked them to simplify a proof:
+  Add another step
+  only when you can name the reader's question that the step answers.
+  Knuth gave his students a similar goal
+  when he asked them to simplify a proof:
   "Try to recast the proof so that the idea of the proof remains the same, but the proof gets shorter"
   [@knuth1987mathematical, p. 42].
   A short proof still shows each operation that it does,
@@ -32,7 +34,7 @@ the sketch "serves as a 'road map' to the proof, helping the reader understand i
   and tell your coauthors what you left out, such as the name of a [theorem](@mcs:def-theorem).
 
 A proof that only cites a solution or another result needs no such sentence.
-When it cites the solution of its own exercise,
+When a proof cites the solution of its own exercise,
 open that solution with the main idea instead.
 
 ::: {#exm-proof-main-idea}
@@ -61,7 +63,7 @@ equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 > &\quad + \sum_{\rvar' > \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
 > && \text{(separate a term)}\\
 > &= \Prf{\Rvar = \rvar, \Rvar = \rvar} + 0
-> && \text{(} \Rvar \text{ has only one value)}\\
+> && \text{(disjoint events)}\\
 > &= \Prf{\Rvar = \rvar, \Rvar = \rvar}
 > && \text{(adding zero)}\\
 > &= \Prf{\Rvar = \rvar}.
@@ -99,16 +101,16 @@ and one display finishes it.
 
 Let $\Rvar$ now be a [continuous random variable](@pds:def-continuous-rv),
 and let its [density](@pds:def-pdf) be [continuous](@mds:def-continuous) at $\rvar$.
-Let $\Prf{\Rvar \ge \rvar}$ be positive.
+Let the [probability](@pds:def-probability) $\Prf{\Rvar \ge \rvar}$ be positive.
 The [result](@mcs:def-result) to prove is that the [hazard](@pds:def-hazard) of $\Rvar$ at $\rvar$
 equals the density at $\rvar$ divided by $\Prf{\Rvar \ge \rvar}$.
 The hazard is defined with a [limit](@mds:def-limit):
-take the [probability](@pds:def-probability) that $\Rvar$ falls in a short [interval](@mcs:def-interval) that starts at $\rvar$, given $\Rvar \ge \rvar$,
-divide it by the length of the interval,
+take the probability that $\Rvar$ falls in a short [interval](@mcs:def-interval) that starts at $\rvar$, given $\Rvar \ge \rvar$,
+divide that probability by the length of the interval,
 and let that length shrink to zero.
 
 A draft copies the ✅ proof of @exm-proof-main-idea.
-The display fails here,
+The display does not give the hazard here,
 because the [event](@pds:def-event) "$\Rvar = \rvar$" has probability zero for a continuous random variable.
 
 > ❌ Find the [conditional probability](@pds:def-conditional-prob) that $\Rvar$ lies beyond the interval,
@@ -118,9 +120,10 @@ because the [event](@pds:def-event) "$\Rvar = \rvar$" has probability zero for a
 > Minus that derivative is the density.
 >
 > ✅ If $\Rvar$ falls in an interval that starts at $\rvar$, then $\Rvar$ is also at least $\rvar$,
-> so the condition $\Rvar \ge \rvar$ drops out of the numerator.
+> so the condition $\Rvar \ge \rvar$ drops out of the numerator of the [conditional probability](@pds:def-conditional-prob).
 > Divide by the length of the interval, and take the limit.
 > The probability of the interval, divided by its length, tends to the density.
+> The denominator $\Prf{\Rvar \ge \rvar}$ does not change.
 
 Both revisions prove the result.
 The ❌ revision no longer says why the numerator is simple,
@@ -131,4 +134,4 @@ It adds only the division and the limit that the definition of the hazard requir
 :::
 
 No check can tell what the main idea of a proof is,
-so this stays a writing rule that review enforces.
+so this rule stays a writing rule that review enforces.
