@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 20:07:33 (PST)
+Last modified: 2026-12-30 20:28:07 (PST)
 
 > **NOTE:**
 >
@@ -429,7 +429,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
 - [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
 - [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
-- [State a two-way outcome as two cases](../chapters/conciseness.llms.md#two-way-outcomes): “is”high” if …, and “low” otherwise”, not “is”high” or “low” by whether …“.
+- [State a two-way outcome as two cases](../chapters/conciseness.llms.md#two-way-outcomes): “is ‘high’ if …, and ‘low’ otherwise”, not “is ‘high’ or ‘low’ by whether …”.
 - [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.
 - [Put one idea in each sentence](../chapters/inclusive-writing.llms.md#put-one-idea-in-each-sentence).
 - [State every step and every point](../chapters/inclusive-writing.llms.md#state-every-step-and-every-point).
