@@ -422,6 +422,16 @@ Follow its link for the reasons and the exceptions.
   and then say what differs.
 - [Write a direct proof](theorems.qmd#choose-the-proof-that-fits-the-claim) rather than a proof by contradiction,
   where a direct proof will do.
+- [Open a proof with its main idea](theorems.qmd#state-a-proofs-main-idea-first), in one sentence:
+  the fact from which the rest follows by standard steps.
+  State the fact itself, not "the idea of this proof is ...".
+  Build the shortest complete proof from that sentence,
+  and still show each operation.
+  When a proof needs two ideas, open each part with its own.
+  When a step fails, change that step and keep the idea.
+  If you replace the idea, tell your coauthors which one, why, and what the new proof leaves out.
+  A proof that only cites a solution or another result needs no such sentence,
+  but the solution of its own exercise opens with the idea.
 - [State a step that a reader could reuse as a result of its own](theorems.qmd#cite-each-reusable-step-as-its-own-result),
   and cite it instead of deriving it inside a proof or a solution.
 - [State a case of a standard result in that result's words and symbols](theorems.qmd#frame-a-result-as-a-case-of-a-standard-result-and-cite-it),

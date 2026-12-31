@@ -484,6 +484,7 @@ state-every-hypothesis-that-the-result-needs,State every hypothesis that the res
 use-no-symbol-that-the-statement-does-not-need,Use no symbol that the statement does not need,theorems.qmd,use-no-symbol-that-the-statement-does-not-need,2026-10-29,psw#432,,,,"A symbol that appears only once in a theorem, for a reader to judge"
 repeat-the-wording-of-parallel-results-then-point-out-the-difference,"Repeat the wording of parallel results, then point out the difference",theorems.qmd,repeat-the-wording-of-parallel-results-then-point-out-the-difference,2026-10-29,psw#432,,,,no
 choose-the-proof-that-fits-the-claim,Choose the proof that fits the claim,theorems.qmd,choose-the-proof-that-fits-the-claim,2026-10-16,psw#204,,,,no
+state-a-proofs-main-idea-first,State a proof's main idea first,theorems.qmd,state-a-proofs-main-idea-first,2026-12-31,psw#1169,,shared/writing/math-derivation-steps.md,,no
 cite-results-not-solutions,"Cite results, not solutions",theorems.qmd,cite-results-not-solutions,2026-10-26,psw#351,,shared/writing/lecture-conventions.md,check-solution-citations,
 cite-each-reusable-step-as-its-own-result,Cite each reusable step as its own result,theorems.qmd,cite-each-reusable-step-as-its-own-result,2026-12-02,psw#729,,,check-solution-citations check-extracted-lemmas,
 frame-a-result-as-a-case-of-a-standard-result-and-cite-it,"Frame a result as a case of a standard result, and cite it",theorems.qmd,frame-a-result-as-a-case-of-a-standard-result-and-cite-it,2026-12-02,psw#729,,,,no
