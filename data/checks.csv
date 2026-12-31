@@ -33,6 +33,7 @@ check-double-transposes,diff,fails,yes
 check-duplicate-definitions,diff,fails,yes
 check-equation-labels,diff,fails,yes
 check-equation-runs,diff,fails,yes
+check-estimand-definitions,diff,warns,yes
 check-example-placement,diff,warns,yes
 check-exercise-background,diff,fails,yes
 check-exercise-before-result,diff,fails,yes
