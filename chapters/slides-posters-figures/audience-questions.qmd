@@ -1,0 +1,65 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+Before the talk,
+list the questions that you expect.
+Ask the people who hear your practice run for theirs.
+Make a backup slide for each one that needs a figure or a table to answer it.
+
+When someone asks a question:
+
+- **Repeat a question that the room may not have heard:**
+  say it in your own words before you answer.
+  The person who asked can then correct you
+  if you misunderstood.
+- **Answer first, and then explain:**
+  give the answer in your first sentence,
+  add the one reason that matters most,
+  and stop,
+  so that other people have time to ask.
+- **Say how you know:**
+  tell the audience whether you checked the answer or are guessing.
+  If you do not know, say "I don't know".
+  You may then give your best guess,
+  if you call it a guess [@leek2016talks, Answering hard questions].
+- **Thank a person who finds a possible mistake:**
+  do not defend the work before you have checked it.
+  Say that you will check,
+  and write the question down.
+- **Move a long discussion to later:**
+  offer to talk after the session
+  when one person's questions would use up everyone's time.
+
+After the talk, write down the questions that people asked.
+A question that several people asked shows what the paper must explain better.
+If you promised to check something, check it,
+and send the answer to the person who asked.
+If the slides were wrong, correct the copy that you posted,
+and say on it what changed.
+
+{{< slidebreak >}}
+
+::: {#exm-audience-question}
+
+# Two answers to a question about equal averages
+
+<!-- no-figure: the example compares two spoken answers -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+After the talk in @exm-plan-a-talk,
+a listener asks: "So at the highest dose, does the source make no difference?"
+
+> ❌ Correct.
+> The *P* value there was `r sprintf("%.2f", high_test$p.value)`, so the two sources are equivalent.
+>
+> ✅ We don't know.
+> We had `r nrow(high_dose) / 2` animals in each group at that dose,
+> and the 95% confidence interval for the difference runs from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
+> My guess is that at that dose the animals already get as much vitamin C as they can use,
+> but we did not test that.
+
+The ❌ answer reads a large *P* value as proof that the sources are equivalent,
+which [a *P* value cannot show](reporting-statistics.qmd#significance).
+The ✅ answer opens with what the team knows,
+gives the evidence,
+and marks the guess as a guess.
+
+:::

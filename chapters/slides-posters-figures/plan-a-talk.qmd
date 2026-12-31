@@ -1,0 +1,127 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+A talk ends when its time runs out,
+and a listener cannot go back to a slide that went by too fast.
+So a talk has room for less than the paper has.
+Decide what to leave out before you make any slides:
+
+1. **Write the message:**
+   in one sentence, write what you want each listener to remember.
+   Its content depends on the work:
+   - For a finished study, give the main finding,
+     which is usually the paper's [one contribution](paper-organization.qmd#one-contribution).
+   - For a method or a piece of software,
+     say what a listener can now do with it.
+   - For work that is not finished,
+     give the question,
+     and say how far the work has come.
+     For early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+     follow the rules for a [conference abstract](#conference-abstract).
+2. **Count the minutes:**
+   find out whether your time includes the questions.
+   If it does, subtract the minutes that you will leave for them.
+   Plan at most one slide for each minute that remains [@bourne2007talks, Rule 8; @naegle2021slides, Rule 2].
+   A practice run then shows whether you must cut more.
+3. **Outline the talk:**
+   write one sentence for each slide,
+   as you would for each paragraph of a paper.
+   The sentence says what the slide will tell the listener.
+4. **Cut what the message does not need:**
+   take out each slide
+   whose sentence does not help a listener understand the message or judge it.
+   Keep what a listener needs to judge a finding:
+   the design,
+   the number of [observation](@sds:def-observation)s,
+   the uncertainty,
+   any limitation that could change the finding,
+   and any planned analysis that disagrees with it.
+5. **Move details to backup slides:**
+   put a slide that you cut, but that a question could need, after the last slide of the talk.
+   [Naegle](https://doi.org/10.1371/journal.pcbi.1009554) suggests this place for the details of an experiment [@naegle2021slides, Rule 8].
+6. **End on the message:**
+   the last slide often stays on the screen during the questions,
+   so repeat the message there,
+   beside the address of your slides.
+   A slide that says only "Questions?" wastes that time.
+   Thank a person who helped
+   at the start of the talk,
+   or on the slide that shows that person's work [@bourne2007talks, Rule 10].
+
+{{< slidebreak >}}
+
+::: {#exm-plan-a-talk}
+
+# Two plans for a ten-minute talk
+
+<!-- no-figure: the example compares two outlines, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+```{r}
+#| label: plan-a-talk-numbers
+#| include: false
+low_dose <- subset(ToothGrowth, dose == 0.5)
+middle_dose <- subset(ToothGrowth, dose == 1)
+high_dose <- subset(ToothGrowth, dose == 2)
+low_test <- t.test(len ~ supp, data = low_dose)
+middle_test <- t.test(len ~ supp, data = middle_dose)
+high_test <- t.test(len ~ supp, data = high_dose)
+low_difference <- low_test$estimate[[1]] - low_test$estimate[[2]]
+middle_difference <- middle_test$estimate[[1]] - middle_test$estimate[[2]]
+
+# The outline says that the first two intervals lie above zero,
+# and that a difference of 3 units in either direction fits the third.
+stopifnot(low_test$conf.int[[1]] > 0)
+stopifnot(middle_test$conf.int[[1]] > 0)
+stopifnot(high_test$conf.int[[1]] < -3)
+stopifnot(high_test$conf.int[[2]] > 3)
+```
+
+A team presents the guinea pig study
+that the [Outlining a Results section](paper-organization.qmd#exm-one-contribution) example describes.
+Each animal received vitamin C at one of three doses,
+from orange juice or from ascorbic acid.
+The conference gives each talk 10 minutes,
+and the team leaves 2 of them for questions,
+so the talk has at most 8 slides.
+
+> ❌ Slides that follow the paper:
+>
+> 1. Title
+> 2. Outline
+> 3. Background: the history of vitamin C
+> 4. Background: how teeth grow
+> 5. Methods
+> 6. Descriptive statistics for the six groups
+> 7. Analysis of variance table
+> 8. Effect of dose
+> 9. Effect of source
+> 10. Residual plots
+> 11. Conclusions <!-- check-term-links: allow: a slide title, not the end of an argument -->
+> 12. Questions?
+
+<!-- separate the two plans -->
+
+> ✅ Message: at the two lower doses, tooth-growth cells were longer on average with orange juice than with ascorbic acid,
+> and at the highest dose the two averages were nearly equal.
+>
+> 1. This study compares orange juice with ascorbic acid as a source of vitamin C.
+> 2. The source of the vitamin may matter as well as the dose.
+> 3. The study had `r nrow(ToothGrowth)` guinea pigs, `r nrow(low_dose) / 2` at each combination of dose and source.
+> 4. The average cell length was greater at each higher dose, whichever source the animals received.
+> 5. At the two lower doses, the average was `r sprintf("%.1f", low_difference)` and `r sprintf("%.1f", middle_difference)` units greater with orange juice
+>    (95% CI, `r sprintf("%.1f", low_test$conf.int[[1]])` to `r sprintf("%.1f", low_test$conf.int[[2]])`
+>    and `r sprintf("%.1f", middle_test$conf.int[[1]])` to `r sprintf("%.1f", middle_test$conf.int[[2]])`).
+> 6. At the highest dose, the averages were nearly equal,
+>    but the data fit a difference of 3 units in either direction.
+> 7. The study tested no dose between 1 and 2 mg per day,
+>    so it cannot show at which dose the averages become nearly equal.
+> 8. The message again, with the address of the slides.
+>
+> Backup slides: the average and standard deviation in each group; the analysis of variance table; the residual plots.
+
+The ❌ plan has 12 slides for 8 minutes.
+Its titles name the parts of a paper,
+so a listener who looks up at slide 8 learns only the topic.
+The ✅ plan gives the finding, its uncertainty, and a limitation in 8 slides,
+and it keeps the tables and the residual plots ready for a question.
+
+:::

@@ -1485,6 +1485,26 @@ Follow its link for the reasons and the exceptions.
     give the old number, the new number, and the reason for the change.
   - Cite the abstract in the paper,
     and tell the editor about it.
+- [Plan a talk around one message](slides-posters-figures.qmd#plan-a-talk): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  the one sentence that you want each listener to remember.
+  - Plan at most one slide for each minute of the talk,
+    after you subtract the time for questions.
+  - Write one sentence for each slide before you make any.
+    Cut the slides that do not help a listener understand the message or judge it.
+  - Keep the design, the number of [observation](@sds:def-observation)s, the uncertainty,
+    any limitation that could change the finding,
+    and any planned analysis that disagrees with it.
+  - Put the details that a question could need on backup slides, after the last slide.
+  - Repeat the message on the last slide, beside the address of your slides.
+- [State each slide's point in its title](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  as a sentence that is true to the numbers on the slide.
+- [Answer a question first, and then explain](slides-posters-figures.qmd#audience-questions). <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Repeat the question if the room may not have heard it.
+  Say whether you checked the answer or are guessing,
+  and say "I don't know" when you do not know.
+  If someone finds a possible mistake,
+  say that you will check it, and then check it.
+  Correct the posted slides if they were wrong.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.
