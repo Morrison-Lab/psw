@@ -9,7 +9,8 @@ A reader learns what each piece of code does before relying on it.
   Code notation covers syntax (such as Racket's `define`, `if`, and `for`),
   [functions](@mcs:def-function), [operators](@mcs:def-operator), and macros.
   It also covers library imports (`library(dplyr)`, `(require racket/list)`),
-  literal notation (`'(1 2 3)`, `#t`),
+  quote notation (`'(1 2 3)`),
+  literals (`#t`, `#\a`),
   marks inside names (the `!` of `set!`, the `?` of `null?`),
   and the way a page shows output (a `; 8` comment, R's `#>` lines).
 - In each later div that uses the piece, link its first use in that div
@@ -26,7 +27,9 @@ A reader learns what each piece of code does before relying on it.
   A reviewer reads the code chunks of the diff,
   and flags each name that a student meets there first with neither an explanation nor a link.
 
-❌ A first example that uses `set!` and says nothing about it:
+In these two versions of an example, an earlier example on the page has already explained `define` and `+`.
+
+❌ A first example of `set!` that says nothing about it:
 
 ```racket
 (define total 0)
