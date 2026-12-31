@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 A notice in the journal does not reach everyone who uses the paper.
 In a sample of more than 3,000 retracted papers,
-a paper received on average about five citations per year before the retraction
+a paper received on average about five citations per year before the [retraction](#def-retraction)
 and still received about two per year after it [@kuhberger2022self, Abstract].
 
 The journal corrects or marks its own copy.
@@ -16,7 +16,7 @@ and link the notice from each one:
   Leave the old version in place, with a warning,
   so that a reader can still see how the published numbers arose.
 - **Your own web pages, slides, and handouts:**
-  replace the wrong statement,
+  replace the wrong [statement](@mcs:def-proposition),
   and [date the change](citations-evidence.qmd#date-volatile-claims).
 - **Your other papers:**
   if one of them repeats the wrong number or rests on it,

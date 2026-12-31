@@ -1,4 +1,5 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+<!-- check-page-figures: allow: the definitions and examples are kinds of text, which no figure draws -->
 Tell your coauthors first,
 and then write to the editor.
 Do not wait until you have found everything that the error changes.
@@ -39,6 +40,21 @@ and what the article should have said
 
 :::
 
+::: {#exm-not-a-correction-notice}
+
+# A silent change is not a correction notice
+
+<!-- no-figure: the example describes a change to a file -->
+
+A journal finds a wrong number in an article
+and replaces the file on its website.
+Nothing on the page says that the file changed.
+The article is now right,
+but the journal has not published a [correction notice](#def-correction-notice).
+A reader who used the old number cannot learn that it was wrong.
+
+:::
+
 ::: {.callout-note}
 
 # The words "erratum" and "corrigendum"
@@ -54,12 +70,28 @@ Use the word that your journal uses.
 
 # Retraction
 
-<!-- no-figure: a kind of statement, which no figure draws -->
-<!-- def-prose-ok: a kind of statement, which has no mathematical form -->
-A **retraction** is a statement by a journal
+<!-- no-figure: a kind of notice, which no figure draws -->
+<!-- def-prose-ok: a kind of notice, which has no mathematical form -->
+A **retraction** is a notice in which a journal says
 that readers should no longer rely on an article that it published
 [@wikipedia_retraction_publishing].
 The article usually stays available, with a mark that says it was retracted.
+A [correction notice](#def-correction-notice), by contrast, leaves the rest of the article in use.
+
+:::
+
+::: {#exm-retraction}
+
+# Retracting a trial after its groups were swapped
+
+<!-- no-figure: the example describes the history of one article -->
+
+In 2018, *JAMA* published a trial of a care program for patients with a chronic lung disease.
+The article said that patients in the program had fewer hospital and emergency visits than other patients.
+The groups had been swapped in the analysis,
+and the corrected analysis found that patients in the program had more visits.
+In 2019, *JAMA* published a [retraction](#def-retraction) of the first article
+and, in the same issue, a new article with the corrected findings [@aboumatar2019effect].
 
 :::
 
@@ -72,17 +104,15 @@ so check whether your journal uses others:
   even when many numbers change.
 - **An honest error changes a main finding or a conclusion, but the study can still answer its question:** <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
   ask the journal to retract the paper and publish a corrected version in its place.
-  Journals call this remedy "retraction with republication" or "retraction with replacement".
-  The trial with the swapped groups got it.
-  The first version said that patients in a new care program had fewer hospital and emergency visits than other patients,
-  and the corrected version says that they had more [@aboumatar2019effect].
+  Journals call this remedy "[retraction](#def-retraction) with republication" or "retraction with replacement".
+  The [trial with the swapped groups](#exm-retraction) got it.
 - **The study can no longer support its findings:**
-  ask for a [retraction](#def-retraction).
+  ask for a retraction.
 - **Nothing was wrong when you published, but new data or a better method changed your answer:**
   do not ask for a correction.
   Report the new answer in a letter or in a new paper.
 
-A [retraction](#def-retraction) is not a verdict on the authors.
+A retraction is not a verdict on the authors. <!-- check-term-links: allow: linked above in this passage -->
 The Committee on Publication Ethics says that its purpose is to correct the literature
 and not to punish anyone [@cope2025retraction].
 
@@ -92,7 +122,7 @@ Two studies looked at authors who reported their own errors:
 - Fourteen authors whose papers were retracted for an honest error agreed to be interviewed.
   All of them had worried about their careers,
   and all of them said that the retraction did their reputation no harm [@hosseini2018doing, Abstract].
-- After a retraction that the authors had not reported themselves,
+- After a retraction that the authors had not reported themselves, <!-- check-term-links: allow: linked above in this passage -->
   their earlier papers lost citations,
   compared with similar papers by other authors.
   After a retraction that the authors had reported,

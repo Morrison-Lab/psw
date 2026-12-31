@@ -38,7 +38,7 @@ Suppose that the journal published the article with one length typed wrong.
 The typing error, the article's layout, and the web address are made up.
 The numbers come from the data, with and without the error.
 
-> ❌ **Correction**
+> ❌ *Correction*
 >
 > Table 2 of our recent article contained a minor typographical error,
 > which has now been corrected.
@@ -47,16 +47,16 @@ The numbers come from the data, with and without the error.
 
 <!-- separate the two notices -->
 
-> ✅ **Correction to:** Ruiz A, et al.
+> ✅ *Correction to:* Ruiz A, et al.
 > At 0.5 and 1 mg of vitamin C per day, guinea pigs given orange juice had longer tooth-growth cells than those given ascorbic acid.
-> *Nutrient Assays*. 2026;12(3):45--52.
+> *Nutrient Assays* 2026;12(3):45--52.
 >
 > When we copied the lengths from the laboratory notebook,
 > we typed one of them as `r typed_length` units instead of `r right_length`.
 > The animal received orange juice at 0.5 mg per day.
 > The error changed three parts of the article:
 >
-> - **Abstract, and Results, paragraph 2:**
+> - **Abstract, and Results, paragraph 2:** <!-- check-term-links: allow: the name of a section of the article -->
 >   the article estimated that the mean length at 0.5 mg per day was greater with orange juice than with ascorbic acid
 >   by `r sprintf("%.2f", typed_difference)` units
 >   (95% CI, `r sprintf("%.2f", typed_test$conf.int[[1]])` to `r sprintf("%.2f", typed_test$conf.int[[2]])`).
