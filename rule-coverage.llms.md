@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 22:39:19 (PST)
+Last modified: 2026-12-30 23:03:11 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 8 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
-| [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 7 | 0 |
+| [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **226** | **136** |
+| **All chapters** | **153** | **227** | **136** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -275,6 +275,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Include code from files instead of copying it](chapters/teaching-code.llms.md#include-code-from-files-instead-of-copying-it) | The same code in two chunks |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Comment every code chunk to say what and why](chapters/teaching-code.llms.md#comment-every-code-chunk-to-say-what-and-why) | A chunk with no comment |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Introduce every function in a programming primer](chapters/teaching-code.llms.md#introduce-every-function-in-a-programming-primer) | A function that the primer does not list |
+| [Writing code for teaching](chapters/teaching-code.llms.md) | [Explain or link each piece of code notation at its first use](chapters/teaching-code.llms.md#explain-or-link-each-piece-of-code-notation-at-its-first-use) | A piece of code notation in a code chunk that neither its page nor an earlier page explains or links |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Hide a chunk that checks the page](chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page) | A visible chunk that holds only [`stopifnot()`](https://rdrr.io/r/base/stopifnot.html) or `assert` |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Put a full command in a code block, not in inline code](chapters/teaching-code.llms.md#put-a-full-command-in-a-code-block-not-in-inline-code) | Inline code that starts with a command name and has arguments |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | [Invent numbers only when real data cannot make the point](chapters/teaching-illustrations.llms.md#invent-numbers-only-when-real-data-cannot-make-the-point) | “suppose” followed by typed round numbers in an example on a page that loads a dataset, for a reader to judge |

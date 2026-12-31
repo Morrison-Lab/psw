@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:39:19 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 23:03:11 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -496,6 +496,37 @@
 <li>Add the missing functions in separate pull requests, one per package. A pull request that adds a function to a chapter adds it to the primer too, or links the primer entry that already introduces it.</li>
 <li>Functions that a chapter defines for itself are not package functions. A chapter introduces those where it defines them.</li>
 </ul>
+<h3 data-number="2.7" id="explain-or-link-each-piece-of-code-notation-at-its-first-use"><span class="header-section-number">2.7</span> Explain or link each piece of code notation at its first use</h3>
+</section>
+<section class="slide level2">
+
+<p>In all reader-facing code in teaching materials, in every course and every teaching repository, in every language, treat code notation as the notes treat a <a href="../chapters/defining-terms.html#def-term">technical term</a>. The <a href="../chapters/referring-to-terms.html#define-and-link-every-technical-term-at-its-first-use-in-each-div">Define and link every technical term at its first use in each div</a> section states that rule. A reader learns what each piece of code does before relying on it.</p>
+<ul>
+<li><p>The first time a set of notes shows a piece of code notation, say in a sentence beside the code what that piece does. Code notation covers each of these kinds:</p>
+<ul>
+<li>syntax, such as Racket’s <code>define</code>, <code>if</code>, and <code>for</code></li>
+<li><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">functions</a></li>
+<li><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator" class="cross-site-xref">operators</a></li>
+<li>macros</li>
+<li>library imports, such as <code>library(dplyr)</code> and <code>(require racket/list)</code></li>
+<li>quote notation, such as <code>'(1 2 3)</code></li>
+<li>literals, such as <code>#t</code> and <code>#\a</code></li>
+<li>marks inside names, such as the <code>!</code> of <code>set!</code> and the <code>?</code> of <code>null?</code></li>
+<li>the way a page shows output, such as a <code>; 8</code> comment or R’s <code>#&gt;</code> lines</li>
+</ul></li>
+<li><p>In each later div or prose passage that uses the piece, link its first use there to the notes’ own definition of it, as for a defined math term. <!-- check-term-links: allow: the first sentence of this passage links the definition of a term --> Link to the language’s documentation only for notation the notes do not define. A link that a format option or an extension adds, such as Quarto’s <code>code-link</code> option for R or the <code>racket-doc-links</code> extension for Racket, counts as that documentation link.</p></li>
+<li><p>When an early example previews notation that a later page teaches, say how to read the code, and link to the page that teaches it.</p></li>
+<li><p>A writer adding code checks each piece of code notation in it: the piece is explained or linked on this page or an earlier one, or this edit explains it. A reviewer reads the code chunks of the diff, and flags each piece of code notation that a student meets there first with neither an explanation nor a link.</p></li>
+</ul>
+<p>Suppose an earlier example has already explained <code>define</code> and <code>+</code>.</p>
+<p>❌ A first example of <code>set!</code> that says nothing about it:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> total </span><span class="dv">0</span><span class="op">)</span></span>
+<span id="cb1-2"><a aria-label="2"></a><span class="op">(</span><span class="kw">set!</span> total <span class="op">(+</span> total <span class="dv">3</span><span class="op">))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>✅ The same example with a sentence beside it:</p>
+<p><code>set!</code> changes the value of a name that <code>define</code> already made.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="co">; Start a running total at 0, then add 3 to it in place.</span></span>
+<span id="cb2-2"><a aria-label="2"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> total </span><span class="dv">0</span><span class="op">)</span></span>
+<span id="cb2-3"><a aria-label="3"></a><span class="op">(</span><span class="kw">set!</span> total <span class="op">(+</span> total <span class="dv">3</span><span class="op">))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="displaying-the-code" class="slide level2" data-number="3">
 <h2><span class="header-section-number">3</span> Displaying the code</h2>
@@ -522,12 +553,12 @@
 <p><span class="theorem-title"><strong>Example 1 (Showing the data that a chunk loads)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb1-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
+<span id="cb3-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
-<span id="cb2-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span>
-<span id="cb2-3"><a aria-label="3"></a>hers <span class="sc">|&gt;</span> <span class="fu">head</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a aria-label="1"></a><span class="co"># load the HERS trial data, with labeled values as factors</span></span>
+<span id="cb4-2"><a aria-label="2"></a>hers <span class="ot">&lt;-</span> rmb<span class="sc">::</span>hers <span class="sc">|&gt;</span> haven<span class="sc">::</span><span class="fu">as_factor</span>()</span>
+<span id="cb4-3"><a aria-label="3"></a>hers <span class="sc">|&gt;</span> <span class="fu">head</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk renders as code alone. The second also prints the first six rows, so the reader sees the variables and their types before any later chunk uses them.</p>
 </div>
@@ -546,12 +577,12 @@
 <!-- no-figure: the example contrasts two code chunks, and there is no data to plot -->
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a aria-label="1"></a><span class="co"># check that the prose quotes the right mean</span></span>
-<span id="cb3-2"><a aria-label="2"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a aria-label="1"></a><span class="co"># check that the prose quotes the right mean</span></span>
+<span id="cb5-2"><a aria-label="2"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a aria-label="1"></a><span class="co">#| include: false</span></span>
-<span id="cb4-2"><a aria-label="2"></a><span class="co"># check that the prose quotes the right mean</span></span>
-<span id="cb4-3"><a aria-label="3"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a aria-label="1"></a><span class="co">#| include: false</span></span>
+<span id="cb6-2"><a aria-label="2"></a><span class="co"># check that the prose quotes the right mean</span></span>
+<span id="cb6-3"><a aria-label="3"></a><span class="fu">stopifnot</span>(<span class="fu">abs</span>(<span class="fu">mean</span>(hers<span class="sc">$</span>age) <span class="sc">-</span> <span class="fl">66.6</span>) <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk shows the reader an assertion that guards the page against its own numbers. The second still stops the build when the quoted mean drifts, and the reader sees only the analysis.</p>
 </div>
@@ -576,15 +607,15 @@
 <p><span class="theorem-title"><strong>Example 3 (Removing the message under a fitted line)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb5-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb5-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb5-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb7-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb7-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb7-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>✅</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
-<span id="cb6-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
-<span id="cb6-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb6-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a aria-label="1"></a><span class="co"># draw the data with its least-squares line</span></span>
+<span id="cb8-2"><a aria-label="2"></a><span class="fu">ggplot</span>(hers, <span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> glucose)) <span class="sc">+</span></span>
+<span id="cb8-3"><a aria-label="3"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb8-4"><a aria-label="4"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The first chunk prints “<code>geom_smooth()</code> using formula = ‘y ~ x’” above its figure. The second names the formula, so the chunk shows the figure alone.</p>
 </div>
@@ -621,7 +652,7 @@
 <blockquote>
 <p>❌ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>: <code>install.packages(c("readr", "dplyr", "ggplot2", "purrr"))</code>.</p>
 <p>✅ The R tabs need <code>readr</code>, <code>dplyr</code>, <code>ggplot2</code> and <code>purrr</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a aria-label="1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"readr"</span>, <span class="st">"dplyr"</span>, <span class="st">"ggplot2"</span>, <span class="st">"purrr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </blockquote>
 <p>The package names stay inline because they sit in the sentence. The install command moves to a block, so the reader copies it with one click.</p>
 </div>
