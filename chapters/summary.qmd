@@ -1464,7 +1464,7 @@ wherever it differs from them.
   blame a person,
   or apologize in more than one sentence.
   Check every number and quotation in the notice.
-  In a retraction, give the same items, <!-- check-term-links: allow: the entry above links the term -->
+  In a retraction, give the same items,
   and say that readers should no longer rely on the paper.
 - [Correct every copy that you control](published-corrections.qmd#correct-every-copy). <!-- check-title-references: allow: the entry states the rule itself -->
   Examples are a preprint, a shared dataset, a web page, and another of your papers.
@@ -1475,7 +1475,7 @@ wherever it differs from them.
   unless they must not be public.
   Date the change on a web page.
   Send the notice to the people who you know have used the finding,
-  and say which of their statements it affects.
+  and say which of their sentences it affects.
   Cite the corrected version from then on,
   and cite a retracted paper only to discuss its retraction,
   in a sentence that says it was retracted.
