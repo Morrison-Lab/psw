@@ -86,7 +86,8 @@ and then reads the notes.
 >
 > :::
 >
-> We corrected three values in the repository's file, as its notes direct.
+> The table corrects three values from the repository's data file,
+> as the repository's notes say to do.
 
 A reader who copies the ❌ table gets three wrong numbers,
 even though the author knew the right ones.
