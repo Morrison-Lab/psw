@@ -176,7 +176,9 @@ Follow its link for the reasons and the exceptions.
 - [Define the estimand before its estimator](statistical-terms.qmd#distinguish-estimands-from-estimators):
   give the two separate notation, and keep that order across the document.
 - [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](statistical-terms.qmd#name-the-estimand-in-the-estimator),
-  and add no sentence there, or in a remark right after it, that explains the hat.
+  as in "is an estimate of its [accuracy](@lds:def-accuracy-probability)",
+  not in an aside between the subject and the verb.
+  Add no sentence there, or in a remark right after it, that explains the hat.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
@@ -812,6 +814,7 @@ Follow its link for the reasons and the exceptions.
 - [Mention yourself only where a sentence needs an actor](conciseness.qmd#keep-the-writer-out-of-the-way),
   such as for a request or a decision that you made.
 - [Do not interrupt a clause with an aside](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside). <!-- check-title-references: allow: the entry states the rule itself -->
+  Such an aside can be a phrase that renames the subject and stands between the subject and its verb.
   Give the aside a sentence of its own,
   or move it after the clause that it explains.
   A short pointer to a source, such as "(Figure 2)", can stay where it is.
