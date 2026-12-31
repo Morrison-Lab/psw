@@ -156,6 +156,21 @@ Follow its link for the reasons and the exceptions.
   [write its definition in the earliest document that needs it](referring-to-terms.qmd#define-in-the-earliest-document).
 - [Put a definition restated in local notation in a recall div](naming-terms.qmd#restate-a-definition-in-a-recall-div):
   a `.recall` div titled "Recall: " and the term, which links the original `#def-` div.
+- When a page's whole title names a concept, or two concepts joined by "and",
+  [show each concept's definition on the page](naming-terms.qmd#define-the-concept-in-the-title)
+  before anything that relies on it.
+  When the page is the earliest one whose readers need the concept,
+  put its one `#def-` div there,
+  moving it if another page has it,
+  and link to it from each other page that uses the term.
+  Otherwise, restate the definition in a recall div that links to the original,
+  even in the same notation.
+  When the title only uses a term, as "Choosing a model" does,
+  a link to its definition is enough.
+  Read the page's title
+  before you replace a definition with a link.
+  When you edit a definition or a result on any page,
+  check that the page shows, or links to, the definition of each term that the edited line is built from.
 - [State a defined quantity's expression, and then read it aloud in a sentence](defining-terms.qmd#give-a-defined-quantity-its-expression-and-its-prose-reading)
   that says the same as the expression.
   A term with no mathematical form needs only the prose.
