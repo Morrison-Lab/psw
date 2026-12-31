@@ -147,7 +147,7 @@ and it accepts early results. <!-- check-term-links: allow: the findings of a st
 >
 > *Methods:* We compare ozone from 1 to 3 p.m. at Roosevelt Island on the two kinds of days.
 > The temperature is the day's maximum at LaGuardia Airport.
-> The study will cover `r n_days` days.
+> The study will cover `r n_days` days, May 1 to September 30.
 >
 > *Results:* These results cover the first `r nrow(early_days)` days, May 1 to July 31. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 > Ozone was measured on `r nrow(early_measured)` of them,
