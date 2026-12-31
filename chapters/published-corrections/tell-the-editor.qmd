@@ -95,7 +95,8 @@ Use the word that your journal uses.
 <!-- def-prose-ok: a kind of notice, which has no mathematical form -->
 A **retraction** is a notice in which a journal says
 that readers should no longer rely on the [statement](@mcs:def-proposition)s of an article that it published
-[@wiktionary_retraction; @wikipedia_retraction_publishing; @cope2025retraction].
+[@wiktionary_retraction;
+@wikipedia_retraction_publishing; @cope2025retraction].
 
 :::
 
