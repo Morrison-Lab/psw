@@ -74,9 +74,8 @@ as well as the ones where it did better.
 
 A study compares two 95% [confidence interval](defining-terms.qmd#def-confidence-interval)s for the [probability](@pds:def-probability) of a "yes" answer:
 the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable].
-This code runs the simulation and prints its results in @tbl-simulation-coverage: <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-
-::: {#tbl-simulation-coverage}
+This code runs the simulation and prints the estimated coverage of each interval,
+which @tbl-simulation-coverage repeats as percentages:
 
 ```{r}
 #| label: simulation-coverage
@@ -110,10 +109,20 @@ wilson_margin <- z * wilson_root / wilson_scale
 wald_covers <- abs(estimate - true_probability) <= wald_margin
 wilson_covers <- abs(wilson_center - true_probability) <= wilson_margin
 
-# one column for each probability: first the Wald interval, then Wilson's
+# one column for each probability,
+# first for the Wald interval, then for Wilson's
 all_covers <- c(wald_covers, wilson_covers)
 covers <- matrix(all_covers, nrow = n_replications)
 coverage <- colMeans(covers)
+coverage
+```
+
+::: {#tbl-simulation-coverage}
+
+```{r}
+#| label: simulation-table
+#| echo: false
+
 standard_error <- sqrt(coverage * (1 - coverage) / n_replications)
 cells <- sprintf("%.1f%% (%.2f)", 100 * coverage, 100 * standard_error)
 
