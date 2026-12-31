@@ -1,17 +1,16 @@
 <!-- check-sources-record: allow: an include partial with one writing rule, not a new page of course content -->
-A generic noun, such as "estimate", "probability", or "model", names a kind of thing.
-It does not say which thing of that kind the sentence is about.
-Write the full name of a quantity, a model, or another object
-the first time that a div or a passage mentions it,
-as in "the estimated balanced accuracy".
+A generic noun, such as "estimate", "probability", or "model", names a kind of object. <!-- check-term-links: allow: the quoted words stand for any generic noun -->
+It does not say which object of that kind the sentence is about.
+Use the object's full name the first time that a div or a passage mentions the object,
+as in "the estimated [balanced accuracy](@lds:def-balanced-accuracy)".
 
-After that first mention, count the things of the same kind that the div or the passage mentions:
+After that first mention, the number of objects of the same kind in the div or the passage decides the name:
 
 - **Only one:** the generic noun is enough.
   "The estimate" can then stand for the estimated balanced accuracy.
-- **Two or more:** write the full name every time.
+- **Two or more:** use the full name every time.
   If an object has a symbol but no name of its own,
-  write the symbol after the noun, as in "the classifier $\classrule$".
+  put the symbol after the noun, as in "the [classifier](@sds:def-classification-rule) $\classrule$".
 
 A link does not replace the name.
 The word "estimate" can link to the right definition,
@@ -20,7 +19,7 @@ and a reader of a printed copy cannot follow it.
 Make the full name the text of the link.
 
 A generic noun that refers back to a full name is not a [clipped term](inclusive-writing.qmd#do-not-clip-a-term).
-A clipped term drops words from a name, as "objective" does for "objective function". <!-- check-term-links: allow: the clipped word is quoted as a word to avoid -->
+A clipped term drops words from a name, as "objective" does for "objective function".
 Some nouns have a stricter rule:
 [never write "the error" alone](statistical-terms.qmd#say-which-error).
 

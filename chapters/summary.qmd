@@ -255,10 +255,10 @@ Follow its link for the reasons and the exceptions.
   In a div, name a referent that sits outside the div instead of writing "it" or "they" for the referent.
 - [Introduce an object with "a" before you call it "the"](referring-to-terms.qmd#introduce-an-object-with-a): <!-- check-title-references: allow: the entry states the rule itself -->
   "Let $\classrule$ be a [classifier](@sds:def-classification-rule) with ...", and then "the classifier".
-- [Say which estimate, probability, or model you mean](referring-to-terms.qmd#say-which-one): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-term-links: allow: the words stand for any generic noun -->
+- [Say which estimate, probability, or model you mean](referring-to-terms.qmd#say-which-one): <!-- check-title-references: allow: the entry states the rule itself -->
   write the full name at the first mention in each div and each passage, and as the text of a link.
   Shorten it to a generic noun, as in "the estimate",
-  only when the div or the passage mentions one thing of that kind.
+  only when the div or the passage mentions only one object of that kind.
   Otherwise, write the full name every time,
   or the noun and its symbol when the object has no name of its own.
 - [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
