@@ -84,18 +84,18 @@
     {
       "path": "_extensions/equation-anchors/_extension.yml",
       "source_path": "_extensions/equation-anchors/_extension.yml",
-      "commit": "2965b72dd95b0d4329334efd5231e396369aeed6",
-      "sha256": "b3659e5a91096b0037147c4466e544233790746f4b8eed265bb5f876746811a5",
-      "source_url": "https://github.com/d-morrison/equation-anchors/blob/2965b72dd95b0d4329334efd5231e396369aeed6/_extensions/equation-anchors/_extension.yml",
+      "commit": "e99acc880c043ef74230db602ff5fe1a09e1c26d",
+      "sha256": "1c995657187b3e57d3c38ef60682c1cd7ed3bf0f03dfc473cd01beb2bab6b21d",
+      "source_url": "https://github.com/d-morrison/equation-anchors/blob/e99acc880c043ef74230db602ff5fe1a09e1c26d/_extensions/equation-anchors/_extension.yml",
       "source_repo": "d-morrison/equation-anchors",
       "source_ref": "main"
     },
     {
       "path": "_extensions/equation-anchors/equation-anchors.lua",
       "source_path": "_extensions/equation-anchors/equation-anchors.lua",
-      "commit": "2965b72dd95b0d4329334efd5231e396369aeed6",
-      "sha256": "f2e07e4e7ee5f5567f12e0c6284a117f3f3d50128ca12bc304f6a4bb703fe96d",
-      "source_url": "https://github.com/d-morrison/equation-anchors/blob/2965b72dd95b0d4329334efd5231e396369aeed6/_extensions/equation-anchors/equation-anchors.lua",
+      "commit": "e99acc880c043ef74230db602ff5fe1a09e1c26d",
+      "sha256": "d9ea633f1be3219a25aba3711eb50f3dbaf5d1c75b28bafee032a7a2c36bcf61",
+      "source_url": "https://github.com/d-morrison/equation-anchors/blob/e99acc880c043ef74230db602ff5fe1a09e1c26d/_extensions/equation-anchors/equation-anchors.lua",
       "source_repo": "d-morrison/equation-anchors",
       "source_ref": "main"
     }
