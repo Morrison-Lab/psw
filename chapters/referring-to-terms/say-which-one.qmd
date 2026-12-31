@@ -18,8 +18,8 @@ but a reader should not have to follow a link to learn what a sentence is about,
 and a reader of a printed copy cannot follow the link.
 Make the full name the text of the link.
 
-The short form is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
-The exception holds only while the div or the passage mentions one object of that kind.
+A generic noun used this way is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
+The exception holds only while the div or the passage mentions only one object of that kind.
 Some nouns have a stricter rule:
 [never write "the error" alone](statistical-terms.qmd#say-which-error).
 
@@ -33,14 +33,15 @@ Some nouns have a stricter rule:
 Suppose that a passage explains how to estimate the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule):
 the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
 
-> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of test examples that the classifier classifies correctly is an estimate of that class's probability.
+> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an estimate of the probability that the classifier classifies a new example of that class correctly.
 > The [estimate](@sds:def-estimate) is the average of these sample proportions.
 >
-> ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of that class's probability.
+> ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of the probability that the classifier classifies a new example of that class correctly.
 > The [estimated balanced accuracy](@lds:def-balanced-accuracy) is the average of these sample proportions.
 
 The passage discusses several estimates:
-one of each class's probability, and one of the balanced accuracy.
+for each class, one of the probability that the classifier classifies a new example of that class correctly,
+and one of the balanced accuracy.
 In the ❌ version, the first sentence calls one class's sample proportion an estimate.
 A reader can take "the estimate" in the second sentence to mean that sample proportion,
 which is not an average.
@@ -56,7 +57,7 @@ The ✅ version says which estimate is the average.
 <!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
 
 > ✅ We trained a [classifier](@sds:def-classification-rule) to detect heart disease.
-> Its [estimated balanced accuracy](@lds:def-balanced-accuracy) is 0.63.
+> The classifier's [estimated balanced accuracy](@lds:def-balanced-accuracy) is 0.63.
 > The [estimate](@sds:def-estimate) comes from 90 test examples.
 
 The passage gives the full name first and mentions no other estimate,

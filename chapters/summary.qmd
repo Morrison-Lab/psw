@@ -779,7 +779,7 @@ Follow its link for the reasons and the exceptions.
 - [Spell out abbreviations](inclusive-writing.qmd#spell-out-abbreviations),
   and [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term),
   such as "cost" for "cost function". <!-- check-term-links: allow -->
-  The one exception is a generic noun, such as "the estimate",
+  The rule allows a generic noun, such as "the estimate",
   that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 - [Write positive statements](inclusive-writing.qmd#write-positive-statements),
   and [avoid double negatives](conciseness.qmd#avoid-double-negatives).
