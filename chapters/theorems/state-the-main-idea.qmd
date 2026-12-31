@@ -56,15 +56,16 @@ equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 > \begin{aligned}
 > &\Prf{\Rvar = \rvar, \Rvar \ge \rvar}\\
 > &= \sum_{\rvar' \ge \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
-> && \text{(add over the values of } \Rvar \text{)}\\
-> &= \Prf{\Rvar = \rvar, \Rvar = \rvar} + \sum_{\rvar' > \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
-> && \text{(separate the term for } \rvar' = \rvar \text{)}\\
+> && \text{(add over the values)}\\
+> &= \Prf{\Rvar = \rvar, \Rvar = \rvar}\\
+> &\quad + \sum_{\rvar' > \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+> && \text{(split the sum)}\\
 > &= \Prf{\Rvar = \rvar, \Rvar = \rvar} + 0
 > && \text{(} \Rvar \text{ has only one value)}\\
 > &= \Prf{\Rvar = \rvar, \Rvar = \rvar}
 > && \text{(drop the zero)}\\
 > &= \Prf{\Rvar = \rvar}
-> && \text{(remove the repeated condition)}
+> && \text{(remove the repeat)}
 > \end{aligned}
 > $$ {#eq-proof-idea-missing}
 >
