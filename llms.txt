@@ -39,7 +39,7 @@
 - [Writing a peer review](https://morrison-lab.github.io/psw/chapters/peer-reviews.llms.md)
 - [Quoting and crediting sources](https://morrison-lab.github.io/psw/chapters/quoting-and-crediting.llms.md)
 - [Reporting statistics](https://morrison-lab.github.io/psw/chapters/reporting-statistics.llms.md)
-- [Slides and posters](https://morrison-lab.github.io/psw/chapters/slides-posters-figures.llms.md)
+- [Talks and posters](https://morrison-lab.github.io/psw/chapters/slides-posters-figures.llms.md)
 - [Naming statistical quantities](https://morrison-lab.github.io/psw/chapters/statistical-terms.llms.md)
 - [Supporting claims](https://morrison-lab.github.io/psw/chapters/supporting-claims.llms.md)
 - [Illustrating teaching materials](https://morrison-lab.github.io/psw/chapters/teaching-illustrations.llms.md)

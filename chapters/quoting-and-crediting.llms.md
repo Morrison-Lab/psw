@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
@@ -89,7 +89,7 @@ When you cannot trace a passage, do one of these:
 >
 > The authors cannot find where the sentence came from, so they test the claim with a simulation:
 >
-> > ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential), chosen because it is strongly skewed, like our waiting times. The 95% t interval for the mean contained the true mean in 93% of the samples (simulation standard error 0.3 percentage points), so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage. The code and its random seed are in Supplement S1.
+> > ✅ We simulated 10,000 samples of size 30 from an [exponential distribution](https://morrison-lab.github.io/pds/random-variables.html#def-exponential), chosen because it is strongly skewed, like our waiting times. With 10,000 samples, the [Monte Carlo standard error](https://morrison-lab.github.io/sds/simulation-studies.html#def-monte-carlo-standard-error) of an estimated coverage is at most 0.5 percentage points. The 95% t interval for the mean contained the true mean in 93% of the samples (Monte Carlo standard error 0.3 percentage points), so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage. The R code, the version of R, and the random [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed) are in Supplement S1.
 >
 > The ❌ sentence sounds familiar, but familiarity is not a source. The ✅ sentences report what the authors did, and the shared code lets a reader repeat the simulation.
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
@@ -47,9 +47,9 @@ Each rule is in one of three groups:
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 3 | 1 |
-| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
-| [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 3 | 0 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **228** | **136** |
+| **All chapters** | **153** | **230** | **136** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -239,11 +239,13 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say whether a change is in percentage points or in percent](chapters/reporting-statistics.llms.md#percentage-points) | A change between two percentages that is given with “%” and no “percentage points” |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe a confidence interval without misreading it](chapters/reporting-statistics.llms.md#interval-misreadings) | “95% probability” beside a confidence interval |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Report a Bayesian analysis in full](chapters/reporting-statistics.llms.md#bayesian-analysis) | “confidence interval” in a Bayesian analysis, or an analysis with no stated priors |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Report a simulation study in full](chapters/reporting-statistics.llms.md#simulation-study) | A page that reports a simulation and never names a Monte Carlo standard error |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Name what each aim will produce](chapters/research-proposals.llms.md#aim-products) | An aim that starts with “explore” or “investigate” |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what your earlier data imply for the plan](chapters/research-proposals.llms.md#preliminary-data) | A study size with no interval width or power beside it |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
-| [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
-| [Slides and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | [Write a conference abstract that stands alone](chapters/slides-posters-figures.llms.md#conference-abstract) | A conference abstract that says “results will be discussed” or leaves out the main number that the study has |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for the public](chapters/public-writing.llms.md) | [Open with the finding](chapters/public-writing.llms.md#open-with-the-finding) | A first sentence that says only that a study was published |
 | [Writing for the public](chapters/public-writing.llms.md) | [Give a risk as a count of people](chapters/public-writing.llms.md#risk-as-a-count) | A percentage reduction with no count in the same paragraph |
 | [Writing for the public](chapters/public-writing.llms.md) | [Say what you do not know in the main text](chapters/public-writing.llms.md#say-what-you-do-not-know) | “More research is needed” |

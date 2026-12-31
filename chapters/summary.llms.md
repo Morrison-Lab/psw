@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
@@ -556,6 +556,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give the rate or risk in each group](../chapters/reporting-statistics.llms.md#absolute-and-relative) beside a ratio, and [say whether a change is in percentage points or in percent](../chapters/reporting-statistics.llms.md#percentage-points).
 - [Describe a confidence interval by its method](../chapters/reporting-statistics.llms.md#interval-misreadings), not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](../chapters/reporting-statistics.llms.md#bayesian-analysis) of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.
+- [Report the aims, the data-generating processes, the estimands, the methods, and the performance measures](../chapters/reporting-statistics.llms.md#simulation-study) of a [simulation study](https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study). Say why you chose each [parameter](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population-parameter) value, sample size, and method, and which value of each performance measure would be ideal. Give the number of [replications](https://morrison-lab.github.io/sds/simulation-studies.html#def-replication) and the reason for it. Give a [Monte Carlo standard error](https://morrison-lab.github.io/sds/simulation-studies.html#def-monte-carlo-standard-error) for each performance estimate, or the largest one in the caption if they would crowd a table. For each method and each process, say how many replications gave no usable answer, and what you did with those replications. Share the code and the [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed), and name the software and its version. Limit each conclusion to the processes that you simulated, and report the ones where the method that you recommend did worse as well as the ones where it did better.
 
 ## 4.3 Literature reviews
 
@@ -644,6 +645,16 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 ### 4.7.1 Talks and posters
 
+- [Write a conference abstract that stands alone](../chapters/slides-posters-figures.llms.md#conference-abstract): a reader can judge it without the talk, the poster, or a paper. Read the conference’s instructions first, and follow them. Then follow the rules for a structured abstract, and for a randomized trial, the CONSORT for Abstracts checklist.
+  - State the main finding, and if it has a main number, give that number with its interval. Never write “results will be discussed”.
+  - If the results are not final, say how much of the data they cover, how much you plan to have, and what could change.
+  - If a randomized trial has not reached its planned primary analysis, leave out its results unless its data monitoring committee has agreed to release them. Give the design and the number of people enrolled instead.
+  - If you have no results, say so and describe the plan, provided that the conference accepts such work. Otherwise submit a part that is finished, or wait for a later conference.
+  - State the finding in the title only if the results are final and the conference allows it. Otherwise name the question and the design, and say if the results are early.
+  - If the abstract is too long, cut the background first, and never the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s, the interval, or a limitation that could change the main finding.
+  - Get every author’s approval before you submit.
+  - If the main number has changed in the talk, the poster, or the paper, or another number that affects the finding, give the old number, the new number, and the reason for the change.
+  - Cite the abstract in the paper, and tell the editor about it.
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ Most chapters give rules for every kind of technical writing, such as a paper or
 - [Writing a peer review](../chapters/peer-reviews.llms.md) covers the report that a reviewer writes about someone else’s manuscript.
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
 - [Writing a research proposal](../chapters/research-proposals.llms.md) covers proposals to a funder, a fellowship committee, or a thesis committee.
-- [Slides and posters](../chapters/slides-posters-figures.llms.md) covers research talks and posters.
+- [Talks and posters](../chapters/slides-posters-figures.llms.md) covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](../chapters/public-writing.llms.md) covers press releases, web pages about research, and answers to journalists.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
@@ -98,7 +98,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Writing a peer review](../chapters/peer-reviews.llms.md)
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)
   - [Writing a research proposal](../chapters/research-proposals.llms.md)
-  - [Slides and posters](../chapters/slides-posters-figures.llms.md)
+  - [Talks and posters](../chapters/slides-posters-figures.llms.md)
   - [Writing for the public](../chapters/public-writing.llms.md)
 - The writing process:
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)

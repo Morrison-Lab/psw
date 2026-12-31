@@ -2,9 +2,19 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
@@ -13,7 +23,7 @@ Last modified: 2026-12-31 01:38:58 (PST)
 This chapter gives the rules for reporting a statistical analysis in any document, such as a paper, a report, or a talk. They cover two subjects:
 
 - how to write a number, how to describe the analysis behind it, and how to word the text around it;
-- how to report [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value)s, ratios, [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, and [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analyses.
+- how to report [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value)s, ratios, [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analyses, and [simulation studies](https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study).
 
 The number formats follow the *AMA Manual of Style*, which most clinical and health-services journals use. When you write for a journal, its instructions override the rules in this chapter. The [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) chapter adds rules for [regression model](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-regression-model)s, missing data, and causal aims.
 
@@ -89,7 +99,7 @@ A number that code writes changes with the data. The words that you type around 
 
 The build gives no warning, because a false sentence renders as well as a true one. So protect each such word in one of two ways:
 
-- **Stop the build if the word is false.** Use a check such as R’s `stopifnot()` or Python’s `assert`, in a [hidden chunk](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page). Choose this way for a word that the document argues from, such as a word in the title, the abstract, or the conclusions. If that word becomes false, the argument needs a new look, and a different word is not enough.
+- **Stop the build if the word is false.** Use a check such as R’s [`stopifnot()`](https://rdrr.io/r/base/stopifnot.html) or Python’s `assert`, in a [hidden chunk](../chapters/teaching-code.llms.md#hide-a-chunk-that-checks-the-page). Choose this way for a word that the document argues from, such as a word in the title, the abstract, or the conclusions. If that word becomes false, the argument needs a new look, and a different word is not enough.
 - **Let code choose the word.** Choose this way for a routine report that states the number and argues nothing from it. Give the code a word for every case, including no change.
 
 If you paste the numbers by hand, reread the whole sentence each time you replace a number.
@@ -196,6 +206,105 @@ A [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-baye
 
 Call the interval a credible interval, not a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). A credible interval gives a probability for the parameter, given the model and the prior, and a confidence interval describes how a method performs over repeated samples.
 
+## 2.5 Report a simulation study in full
+
+A [simulation study](https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study) is an experiment that you run on a computer ([Morris et al. 2019](#ref-morris2019using), Abstract). The simplest one repeats one method on many datasets from one process. A larger one compares several methods on several processes. Report it as you would report any other experiment: say what you did, what you found, and how uncertain the numbers are.
+
+Describe the design in five parts, in the order that Morris et al. ([2019, sec. 6.1](#ref-morris2019using)) propose:
+
+- **Aims.** Say what question the simulation answers.
+- **Data.** Give each [data-generating process](https://morrison-lab.github.io/sds/simulation-studies.html#def-data-generating-process), with its [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution)s, its [parameter](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population-parameter) values, and its sample sizes. Say why you chose those values.
+- **[Estimands](https://morrison-lab.github.io/sds/estimation.html#def-estimand).** Name the estimand, which is the quantity that the methods estimate. If the methods do something else, such as test a hypothesis, name that target instead.
+- **Methods.** Name every method that you compared, and say why you chose it.
+- **Performance measures.** Define each measure of how well a method works, such as its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) or its [coverage probability](https://morrison-lab.github.io/sds/inference.html#def-coverage-probability), and say which value would be ideal.
+
+Then give the facts that show how far a reader can trust the numbers:
+
+- **Number of [replications](https://morrison-lab.github.io/sds/simulation-studies.html#def-replication).** Give the number, and the reason for it. Choose a number that makes the [Monte Carlo standard error](https://morrison-lab.github.io/sds/simulation-studies.html#def-monte-carlo-standard-error) small beside the smallest difference that would matter to you. When the coverage is near 95%, its Monte Carlo standard error is about 0.7 percentage points with 1,000 replications and about 0.2 percentage points with 10,000.
+- **Monte Carlo standard errors.** Give one for each performance estimate. If they would crowd a table, give the largest one in the caption ([Morris et al. 2019, sec. 6.2](#ref-morris2019using)).
+- **Failures.** For each method and each data-generating process, say in how many replications the method gave no usable answer, and what you did with those replications. A method can fail on the datasets that are hardest for it ([Siepe et al. 2024](#ref-siepe2024simulation)). If you leave out those datasets, the method can look better than it is.
+- **Code.** Share the code and the [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed), and name the software and its version.
+
+Many published studies leave these facts out. Siepe et al. ([2024](#ref-siepe2024simulation)) reviewed 100 articles with at least one simulation study, from three psychology methods journals in 2021 and 2022. Of these articles:
+
+- 8% gave a reason for the number of replications;
+- 23% showed how uncertain their performance estimates were;
+- 19% reported whether the methods gave usable answers;
+- 36% had code that the reviewers could open.
+
+Limit each conclusion to the data-generating processes that you simulated. Report the ones where the method that you recommend did worse, as well as the ones where it did better.
+
+> **NOTE:**
+>
+> **Example 6 (Reporting a simulation of two confidence intervals)**  
+>
+> A study compares two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of a “yes” answer: the [Wald interval](https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci) and Wilson’s interval ([Wilson 1927](#ref-wilson1927probable)). This code runs the simulation and prints the estimated coverage of each interval, which [Table 1](#tbl-simulation-coverage) repeats as percentages:
+>
+> Show R code
+>
+> ``` downlit
+> n_replications <- 10000
+> n_answers <- 20
+> probabilities <- c(0.1, 0.3, 0.5)
+> true_probability <- rep(probabilities, each = n_replications)
+> n_datasets <- length(true_probability)
+>
+> # the number of "yes" answers in each simulated dataset
+> set.seed(2026)
+> n_yes <- rbinom(
+>   n_datasets,
+>   size = n_answers,
+>   prob = true_probability
+> )
+> estimate <- n_yes / n_answers
+> variance <- estimate * (1 - estimate) / n_answers
+> z <- qnorm(0.975)
+>
+> # each interval is a center, plus or minus a margin
+> wald_margin <- z * sqrt(variance)
+> wilson_scale <- 1 + z^2 / n_answers
+> wilson_center <- (estimate + z^2 / (2 * n_answers)) / wilson_scale
+> wilson_root <- sqrt(variance + z^2 / (4 * n_answers^2))
+> wilson_margin <- z * wilson_root / wilson_scale
+>
+> # does the interval contain the true probability?
+> wald_covers <- abs(estimate - true_probability) <= wald_margin
+> wilson_covers <- abs(wilson_center - true_probability) <= wilson_margin
+>
+> # one column for each probability,
+> # first for the Wald interval, then for Wilson's
+> all_covers <- c(wald_covers, wilson_covers)
+> covers <- matrix(all_covers, nrow = n_replications)
+> coverage <- colMeans(covers)
+> coverage
+> #> [1] 0.8743 0.9436 0.9595 0.9572 0.9739 0.9595
+> ```
+>
+> | Probability of a “yes” | Wald interval | Wilson’s interval |
+> |-----------------------:|--------------:|------------------:|
+> |                    10% |  87.4% (0.33) |      95.7% (0.20) |
+> |                    30% |  94.4% (0.23) |      97.4% (0.16) |
+> |                    50% |  96.0% (0.20) |      96.0% (0.20) |
+>
+> Table 1: Estimated coverage of two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability). Each estimate comes from 10,000 simulated datasets of 20 answers, and its Monte Carlo standard error, in percentage points, is in parentheses.
+>
+> > ❌ We simulated data and computed both intervals. Wilson’s interval had better coverage than the Wald interval (95.7% against 87.4%), so it should always be used.
+> >
+> > ✅
+> >
+> > - **Aim:** We asked how often each 95% interval contains the true probability when the sample is small.
+> > - **Data:** Each simulated dataset held 20 [independent](https://morrison-lab.github.io/pds/independence.html#def-indpt) yes-or-no answers, so the number of “yes” answers had a [binomial distribution](https://morrison-lab.github.io/pds/distributions.html#def-binomial). We chose 20 because the two intervals are almost the same in a large sample. The probability of a “yes” was 10%, 30%, or 50%, to go from a rare answer to an even split.
+> > - **[Estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand):** the probability of a “yes”.
+> > - **Methods:** We chose the Wald interval because it is the simplest. We chose Wilson’s interval because it keeps a positive width even when no answer is a “yes”.
+> > - **Performance measure:** the [coverage probability](https://morrison-lab.github.io/sds/inference.html#def-coverage-probability), which is the probability that the interval contains the true probability of a “yes”. The ideal value is 95%. We judged each interval by the distance of its coverage from 95%, above or below.
+> > - **[Replications](https://morrison-lab.github.io/sds/simulation-studies.html#def-replication):** We simulated 10,000 datasets for each probability, and used the same datasets for both methods. A difference in coverage of less than 2 percentage points would not change our choice of interval. So we wanted every Monte Carlo standard error to be at most 0.5 percentage points, and 10,000 replications guarantee that for any coverage.
+> > - **Failures:** Both methods gave an interval for every dataset. The Wald interval has a width of zero when no answer is a “yes”. There were 1,238 such datasets with a probability of 10%, 4 with a probability of 30%, and none with a probability of 50%. We kept these datasets, and counted each interval of zero width as one that misses the true probability.
+> > - **Code:** The supplement has the code, for R 4.6.2, and the [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed).
+> >
+> > [Table 1](#tbl-simulation-coverage) gives the results. When the probability was 10%, the estimated coverage of the Wald interval was 7.6 percentage points below 95%, and the estimated coverage of Wilson’s interval was 0.7 percentage points above 95%. When the probability was 30%, the Wald interval was the closer of the two: its estimated coverage was 0.6 percentage points below 95%, and the estimated coverage of Wilson’s interval was 2.4 percentage points above 95%. When the probability was 50%, the two intervals had the same estimated coverage. We simulated one sample size and three probabilities, so these results do not show how the intervals compare for any others.
+>
+> The ❌ version gives only the setting where Wilson’s interval did best against the Wald interval. It does not say what that setting was, and it draws a conclusion about every setting. A reader of the ✅ version can repeat the simulation, and can see that neither interval was the closer one to 95% at every probability.
+
 Back to top
 
 ## References
@@ -216,6 +325,10 @@ Lang, Thomas A., and Douglas G. Altman. 2015. “Basic Statistical Reporting for
 
 Mastrandrea, Michael D., Christopher B. Field, Thomas F. Stocker, et al. 2010. *Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties*. Intergovernmental Panel on Climate Change. <https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf>.
 
+Morris, Tim P., Ian R. White, and Michael J. Crowther. 2019. “Using Simulation Studies to Evaluate Statistical Methods.” *Statistics in Medicine* 38 (11): 2074–102. <https://doi.org/10.1002/sim.8086>.
+
+Siepe, Björn S., František Bartoš, Tim P. Morris, Anne-Laure Boulesteix, Daniel W. Heck, and Samuel Pawel. 2024. “Simulation Studies for Methodological Research in Psychology: A Standardized Template for Planning, Preregistration, and Reporting.” *Psychological Methods*, ahead of print. <https://doi.org/10.1037/met0000695>.
+
 Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
 
 van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
@@ -223,3 +336,5 @@ van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and D
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
 
 Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. “Variability in the Interpretation of Probability Phrases Used in Dutch News Articles: A Risk for Miscommunication.” *JCOM: Journal of Science Communication* 19 (2): A03. <https://doi.org/10.22323/2.19020203>.
+
+Wilson, Edwin B. 1927. “Probable Inference, the Law of Succession, and Statistical Inference.” *Journal of the American Statistical Association* 22 (158): 209–12. <https://doi.org/10.1080/01621459.1927.10502953>.

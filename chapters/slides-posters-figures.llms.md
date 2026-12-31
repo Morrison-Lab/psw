@@ -1,18 +1,81 @@
-# Slides and posters
+# Talks and posters
 
 Code
 
 Published
 
-Last modified: 2026-12-31 01:38:58 (PST)
+Last modified: 2026-12-31 01:54:51 (PST)
 
 > **NOTE:**
 >
 > Claude, an AI model made by Anthropic, drafted this chapter. The author reviews each change to the chapter before it is published.
 
-Talks and posters carry the same research as a paper, but the audience has less time for them than a reader has for a paper. This chapter gives practical rules for each. The [Figures and tables](../chapters/figures-and-tables.llms.md) chapter gives the rules for the figures in them.
+Talks and posters carry the same research as a paper, but the audience has less time for them than a reader has for a paper. This chapter gives practical rules for talks, for posters, and for the abstract that you submit when you ask a conference to accept either. The [Figures and tables](../chapters/figures-and-tables.llms.md) chapter gives the rules for the figures in them.
 
-# 1 Guidelines for slide decks
+# 1 Write a conference abstract that stands alone
+
+To give a talk or a poster at a conference, you usually submit an abstract first. The reviewers see only the abstract, and a common reason for rejection is failing to follow the conference’s instructions ([Miller 2023](#ref-miller2023abstract)). For much research, nothing longer than the abstract ever appears: a review of studies that followed biomedical abstracts estimated that only 46.4% of the abstracts were published in full within 10 years ([Scherer et al. 2018](#ref-scherer2018abstracts)). So write an abstract that a reader can judge without the talk, the poster, or a paper.
+
+If the conference asks for a full paper instead, follow the [structure of a paper](../chapters/paper-organization.llms.md#standard-paper-structure).
+
+Before you write, read the conference’s instructions, and look for these facts:
+
+- the limit on length, and whether it counts words or characters;
+- the headings;
+- the criteria that the reviewers will use;
+- whether the conference accepts work without results;
+- whether it accepts work that you have already presented or published;
+- the last day on which you can edit the abstract, in case the results change before then.
+
+As you write, follow the rules for a [structured abstract](../chapters/manuscript-submission.llms.md#structured-abstract), with the conference’s headings and limit in place of the journal’s. A conference abstract needs these rules too:
+
+- **Give the results that you have:** state the main finding, and if it has a main number, give that number with its interval. Do not write “results will be discussed”, because a reviewer cannot judge a result that the abstract does not give.
+- **Say when the results are not final:** give the dates or the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s that they cover, the number that you plan to have, and what could still change.
+- **Keep a running trial’s results confidential:** if a randomized trial has not reached its planned primary analysis, leave out its results unless its data monitoring committee has agreed to release them. Early results are unreliable, and knowing them can change who joins the trial and how they are treated ([Fleming et al. 2008](#ref-fleming2008interim)). Describe the design and the number of people enrolled instead.
+- **Say so when you have no results:** if the conference accepts such work, give the question, the design, and the analysis that you plan, and do not write as if you had the finding. You may state your hypothesis. If the conference requires results, submit a part of the work that is finished, or wait for a later conference.
+- **Match the title to the results:** state the finding in the title when the results are final. Otherwise, name the question and the design. If the abstract gives early results, say in the title that they are early.
+- **Cut the background first:** when the abstract is too long, shorten the background, and then the details of the methods that do not affect how a reader interprets the result. Keep the number of observations, the interval, and any limitation that could change the main finding.
+
+For a randomized trial, also use the checklist called CONSORT for Abstracts ([Hopewell et al. 2008](#ref-hopewell2008abstracts)). It covers conference abstracts as well as journal abstracts, and it asks for the status of the trial and for an author’s contact details.
+
+Advice about the title differs. Miller ([2023](#ref-miller2023abstract)) says that the title should not include results. This guide states a final finding there, as it does in the [title of a paper](../chapters/paper-organization.llms.md#one-contribution), because a reader who scans the conference program then learns the finding. If the conference’s instructions rule out results in the title, follow the instructions.
+
+Before you submit, get the approval of every author.
+
+After the conference accepts the abstract, compare it with each later version of the work:
+
+- If the main number has changed, or another number that affects the finding, give the old number, the new number, and the reason for the change.
+- When you submit the paper, cite the abstract, and [tell the editor about it](../chapters/manuscript-submission.llms.md#cover-letter).
+
+Such changes are common. Toma et al. ([2006](#ref-toma2006transition)) followed 186 randomized trials that were presented at meetings of the American College of Cardiology from 1999 to 2002. Of the 148 trials that were later published, 60 (41%) gave a different estimate for the primary outcome in the article than in the abstract.
+
+> **NOTE:**
+>
+> **Example 1 (Two abstracts for a study that has not finished)**  
+>
+> Suppose that a team measures ozone in New York from May 1 to September 30, 1973, as in R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). The abstract is due at the beginning of August. The conference is in the next year, and it accepts early results.
+>
+> > ❌ **Hot weather raises ozone in New York**
+> >
+> > Ozone is a serious problem in many cities around the world, and it has received much attention in recent years. We measured ozone and temperature in New York. Preliminary analyses are promising. Results will be presented, and their implications will be discussed.
+>
+> > ✅ **Comparison of ozone on warm and cooler days in New York, May to July 1973: early results**
+> >
+> > *Question:* Is ozone higher on days that reach 80 °F than on cooler days, and by how much?
+> >
+> > *Methods:* We compare ozone from 1 to 3 p.m. at Roosevelt Island on the two kinds of days. The temperature is the day’s maximum at LaGuardia Airport. The study will cover 153 days, May 1 to September 30.
+> >
+> > *Results:* These results cover the first 92 days, May 1 to July 31. Ozone was measured on 61 of them, and 21 of the 31 days without a measurement were in June. Ozone averaged 59.2 parts per billion on the 29 warm days and 21.8 on the 32 cooler days. We estimated a difference of 37.4 parts per billion (95% CI, 24.4 to 50.4).
+> >
+> > *Conclusions:* On the days measured so far, ozone averaged higher on warm days. The estimate may change when we add August and September. We did not test why the two kinds of days differ, so we cannot say that the heat raised the ozone.
+>
+> The ❌ abstract gives no number, and its title claims a cause that the study cannot show. Nearly half of its text is background. The ✅ abstract gives the main number with its interval, says how much of the study the number covers, and names the question and the design in its title instead of a finding that could change.
+>
+> By the time of the conference, all 153 days of the study have passed. The poster gives the final estimate, and beside it a note about the abstract:
+>
+> > Our abstract estimated that ozone averaged 37.4 parts per billion higher on warm days than on cooler days (95% CI, 24.4 to 50.4), from the 61 days measured through July 31. We now have 116 measured days, through September 30, and the estimate is 39.8 (95% CI, 30.0 to 49.7).
+
+# 2 Guidelines for slide decks
 
 When preparing slides for a lab meeting, conference, qualifying exam, or thesis defense, follow these guidelines:
 
@@ -29,7 +92,7 @@ When preparing slides for a lab meeting, conference, qualifying exam, or thesis 
 - **Finish on time**: If you speak last and the speakers before you ran over, shorten your talk ([Leek 2016](#ref-leek2016talks), Finishing on time).
 - **Post the slides online**: Listeners will not write down the links in your slides ([Leek 2016](#ref-leek2016talks), Where you should put your talk), so put the slides at one short address that listeners can remember, and show that address on the last slide.
 
-# 2 Guidelines for posters
+# 3 Guidelines for posters
 
 A visitor decides from a few steps away whether to stop at a poster, and often reads it while you stand beside it. Write it for that visitor:
 
@@ -43,7 +106,7 @@ A visitor decides from a few steps away whether to stop at a poster, and often r
 
 > **NOTE:**
 >
-> **Example 1 (Stating a poster’s main finding)**  
+> **Example 2 (Stating a poster’s main finding)**  
 >
 > A poster reports how ozone rises with temperature, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)).
 >
@@ -60,7 +123,7 @@ People disagree about how much of a poster the main finding should fill. [Mike M
 
 Neither study settles the question, so this guide keeps both parts: a large main finding, with the methods and the limitations beside it.
 
-# 3 Presentation and poster resources
+# 4 Presentation and poster resources
 
 - [The Leek group guide to giving talks](https://github.com/jtleek/talkguide) - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.
 - How to tell a compelling story in scientific presentations ([Kirchoff 2021](#ref-kirchoff2021))
@@ -82,12 +145,22 @@ Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. 
 
 Erren, Thomas C., and Philip E. Bourne. 2007. “Ten Simple Rules for a Good Poster Presentation.” *PLoS Computational Biology* 3 (5): e102. <https://doi.org/10.1371/journal.pcbi.0030102>.
 
+Fleming, Thomas R., Katrina Sharples, John McCall, Andrew Moore, Anthony Rodgers, and Ralph Stewart. 2008. “Maintaining Confidentiality of Interim Data to Enhance Trial Integrity and Credibility.” *Clinical Trials* 5 (2): 157–67. <https://doi.org/10.1177/1740774508089459>.
+
+Hopewell, Sally, Mike Clarke, David Moher, et al. 2008. “CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.” *PLoS Medicine* 5 (1): e20. <https://doi.org/10.1371/journal.pmed.0050020>.
+
 Kirchoff, Bruce. 2021. “How to Tell a Compelling Story in Scientific Presentations.” *Nature* 600 (7890): S88–89. <https://doi.org/10.1038/d41586-021-03603-2>.
 
 Leek, Jeff. 2016. *The Leek Group Guide to Giving Talks*. GitHub repository. <https://github.com/jtleek/talkguide>.
 
 Lewis, Meghan N., Nolan Feola, Kayla Watson, Wade Kvatum, and Sabrina L. Silver. 2025. “BetterPoster: Knowledge Transfer by Poster Design: A Randomized Controlled Trial.” *PRiMER* 9: 52. <https://doi.org/10.22454/PRiMER.2025.182427>.
 
+Miller, Andrew G. 2023. “How to Write an Abstract for Presentation at a Scientific Meeting.” *Respiratory Care* 68 (11): 1569–75. <https://doi.org/10.4187/respcare.11101>.
+
 Oronje, Benard, Mike Morrison, Chris Suharlim, Kimberly Folkman, Angela Glaude-Hosh, and Victoria Jeisy-Scott. 2024. *Billboard-Style Posters Preferred Overall at Two Conferences, but Should Include More Methods and Limitations*. Qeios preprint. <https://doi.org/10.32388/P7N5BO.2>.
 
 Ratcliff, William C. 2023. “The Science of Storytelling: The David Attenborough Style of Scientific Presentation.” *Trends in Molecular Medicine* 29 (9): 675–77. <https://doi.org/10.1016/j.molmed.2023.05.002>.
+
+Scherer, Roberta W., Joerg J. Meerpohl, Nadine Pfeifer, Christine Schmucker, Guido Schwarzer, and Erik von Elm. 2018. “Full Publication of Results Initially Presented in Abstracts.” *Cochrane Database of Systematic Reviews*, no. 11: MR000005. <https://doi.org/10.1002/14651858.MR000005.pub4>.
+
+Toma, Mustafa, Finlay A. McAlister, Liza Bialy, Denise Adams, Ben Vandermeer, and Paul W. Armstrong. 2006. “Transition from Meeting Abstract to Full-Length Journal Article for Randomized Controlled Trials.” *JAMA* 295 (11): 1281–87. <https://doi.org/10.1001/jama.295.11.1281>.
