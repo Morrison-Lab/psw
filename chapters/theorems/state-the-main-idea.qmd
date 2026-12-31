@@ -29,7 +29,7 @@ the sketch "serves as a 'road map' to the proof, helping the reader understand i
   If the idea itself fails, or you find a better one,
   tell your coauthors which idea you replaced, and why.
   Then compare the whole old proof with the new one,
-  and tell them what you left out, such as the name of a theorem.
+  and tell them what you left out, such as the name of a [theorem](@mcs:def-theorem).
 
 A proof that only cites a solution or another result needs no such sentence.
 When it cites the solution of its own exercise,
@@ -44,7 +44,7 @@ open that solution with the main idea instead.
 Let $\Rvar$ be a [discrete random variable](@pds:def-discrete-rv),
 such as the number of the visit at which a patient leaves a study.
 Let $\rvar$ be a value for which $\Prf{\Rvar \ge \rvar}$ is positive.
-The result to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$, $\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
+The [result](@mcs:def-result) to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$, $\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
 equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 
 > ❌ **Proof.**
@@ -96,8 +96,8 @@ and one display finishes it.
 <!-- no-figure: the example compares two revisions of a proof in words, so there is no data, model, or result to plot -->
 
 A draft uses the ✅ proof of @exm-proof-main-idea for a [continuous random variable](@pds:def-continuous-rv) $\Rvar$ too.
-A coauthor points out that the [hazard](@pds:def-hazard) of a continuous variable is defined with a limit:
-the probability that $\Rvar$ falls in a short interval that starts at $\rvar$, given $\Rvar \ge \rvar$,
+A coauthor notes that the [hazard](@pds:def-hazard) of a continuous random variable is defined with a limit:
+the [probability](@pds:def-probability) that $\Rvar$ falls in a short interval that starts at $\rvar$, given $\Rvar \ge \rvar$,
 divided by the length of the interval,
 as that length shrinks to zero.
 The display in the draft does not cover that case.
@@ -113,7 +113,7 @@ The display in the draft does not cover that case.
 Both revisions can be completed.
 The ❌ revision makes a reader of the first draft learn a new argument,
 although the old idea still works.
-The ✅ revision changes only the event.
+The ✅ revision changes only the [event](@pds:def-event).
 
 :::
 
