@@ -34,8 +34,8 @@ Each of the other chapters covers one kind of document:
   covers the response that goes with a revised paper.
 - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
   covers proposals to a funder, a fellowship committee, or a thesis committee.
-- [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
-  covers research talks and posters.
+- [Talks and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
   covers press releases, web pages about research, and answers to journalists. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
 - [Writing for teaching](teaching.qmd)
@@ -162,7 +162,7 @@ followed by one chapter that is in no group:
   - [Writing a peer review](peer-reviews.qmd) <!-- check-title-references: allow -->
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
-  - [Slides and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
+  - [Talks and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
 - The writing process:
   - [Writing to clarify your thinking](writing-to-think.qmd)
