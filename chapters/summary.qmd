@@ -1458,7 +1458,7 @@ wherever it differs from them.
   Say which conclusions change, which ones stand, and why. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
   If a main estimate is now much smaller or its interval now includes zero,
   choose the remedy again,
-  and if a correction notice still fits,
+  and if a correction notice still fits, <!-- check-forward-crossrefs: allow: an entry above links the term to its definition -->
   say in the notice that the evidence for the conclusion is weaker. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
   Say what else you checked,
   and where the corrected data and code are.
