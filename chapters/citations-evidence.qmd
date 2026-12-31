@@ -113,6 +113,8 @@ This finding is [evidence](#def-evidence) for the claim.
 
 :::
 
+{{< slidebreak >}}
+
 ::: {#exm-not-evidence}
 
 # A fact that shows only why a claim matters
