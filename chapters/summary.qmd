@@ -1110,6 +1110,14 @@ Follow its link for the reasons and the exceptions.
 - [Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors](reporting-statistics.qmd#bayesian-analysis) of a Bayesian analysis,
   and share the code and the data.
   Call its interval a credible interval.
+- [Report the aims, the data-generating processes, the estimands, the methods, and the performance measures](reporting-statistics.qmd#simulation-study) of a [simulation study](@sds:def-simulation-study).
+  Say why you chose the number of replications,
+  give a Monte Carlo standard error for each performance estimate,
+  or the largest one if they would crowd a table,
+  and count the replications where a method gave no usable answer.
+  Share the code and the seed.
+  Limit each conclusion to the processes that you simulated,
+  and report the ones where the method that you recommend did worse.
 
 {{< slidebreak >}}
 

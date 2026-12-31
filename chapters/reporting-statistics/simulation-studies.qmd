@@ -1,0 +1,146 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+A [simulation study](@sds:def-simulation-study) is an experiment that you run on a computer [@morris2019using].
+Report it as you would report any other experiment:
+say what you did, what you found, and how uncertain the numbers are.
+
+Describe the design in five parts,
+in the order that @morris2019using propose:
+
+- **Aims.**
+  Say what question the simulation answers.
+- **Data.**
+  Give each [data-generating process](@sds:def-data-generating-process),
+  with its distributions, its parameter values, and its sample sizes.
+  Say why you chose those values.
+- **Estimands.**
+  Name the [estimand](@sds:def-estimand),
+  which is the quantity that the methods estimate.
+  If the methods do something else, such as test a hypothesis,
+  name that target instead.
+- **Methods.**
+  Name every method that you compared,
+  and say why you chose it.
+- **Performance measures.**
+  Define each measure of how well a method works,
+  such as its [bias](@sds:def-bias) or its [coverage probability](@sds:def-coverage-probability),
+  and say which value would be ideal.
+
+Then give the facts that show how far a reader can trust the numbers:
+
+- **Number of [replications](@sds:def-replication).**
+  Give the number, and the reason for it.
+  Choose a number that makes the [Monte Carlo standard error](@sds:def-monte-carlo-standard-error) small
+  beside the smallest difference that would matter to you.
+  When the coverage is near 95%,
+  its Monte Carlo standard error is about 0.7 percentage points with 1,000 replications <!-- check-term-links: allow: percentage points are units, not points in a space -->
+  and about 0.2 percentage points with 10,000. <!-- check-term-links: allow: percentage points are units, not points in a space -->
+- **Monte Carlo standard errors.**
+  Give one for each performance estimate.
+  If they would crowd a table,
+  give the largest one in the caption.
+- **Failures.**
+  For each method and each data-generating process,
+  say in how many replications the method gave no usable answer,
+  and what you did with those replications.
+  A method often fails on the hardest datasets,
+  so leaving them out can make it look better than it is.
+- **Code.**
+  Share the code and the [seed](@sds:def-seed),
+  and name the software and its version.
+
+Many published studies leave these facts out.
+@siepe2024simulation reviewed 100 simulation studies
+from three psychology methods journals, published in 2021 and 2022:
+
+- 8% gave a reason for the number of replications;
+- 23% showed how uncertain their performance estimates were;
+- 19% reported whether the methods gave usable answers;
+- 36% had code that the reviewers could open.
+
+Limit each conclusion to the data-generating processes that you simulated.
+Report the ones where the method that you recommend did worse,
+as well as the ones where it did better.
+
+::: {#exm-simulation-report}
+
+### Reporting a simulation of two confidence intervals
+
+<!-- no-figure: the example compares two versions of a report, and its table holds six numbers -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!--
+The numbers are from R 4.6.2.
+For each p in 0.1, 0.3, 0.5, in that order, after one set.seed(2026):
+  x <- rbinom(10000, 20, p)
+  z <- qnorm(0.975); ph <- x / 20
+  Wald: ph -/+ z * sqrt(ph * (1 - ph) / 20)
+  Wilson: (ph + z^2 / 40 -/+ z * sqrt(ph * (1 - ph) / 20 + z^2 / 1600)) / (1 + z^2 / 20)
+Exact coverage, from dbinom(0:20, 20, p): Wald 87.6, 94.7, 95.9; Wilson 95.7, 97.5, 95.9.
+-->
+
+A study compares two 95% [confidence interval](defining-terms.qmd#def-confidence-interval)s for a proportion:
+the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable].
+
+> ❌ We simulated data and computed both intervals.
+> Wilson's interval had better coverage than the Wald interval (95.7% against 87.4%),
+> so it should always be used.
+>
+> ✅
+>
+> - **Aim:** We asked how often each 95% interval contains the true proportion
+>   when the sample is small.
+> - **Data:** Each simulated dataset held 20 independent yes-or-no answers,
+>   a small sample for a proportion.
+>   The probability of a "yes" was 10%, 30%, or 50%,
+>   to go from a rare answer to an even split.
+> - **Estimand:** the probability of a "yes".
+> - **Methods:** the Wald interval, because it is the simplest,
+>   and Wilson's interval,
+>   because it keeps a positive width even when no answer is a "yes".
+> - **Performance measure:** the [coverage probability](@sds:def-coverage-probability),
+>   which is the probability that the interval contains the true proportion.
+>   The ideal value is 95%.
+> - **Replications:** We simulated 10,000 datasets for each probability,
+>   and used the same datasets for both methods.
+>   We wanted every Monte Carlo standard error to be at most 0.5 percentage points, <!-- check-term-links: allow: percentage points are units, not points in a space -->
+>   and 10,000 replications guarantee that for any coverage.
+> - **Failures:** Both methods gave an interval for every dataset.
+>   When no answer is a "yes", though, the Wald interval has a width of zero.
+>   This happened in 1,238 datasets with a probability of 10%,
+>   in 4 with a probability of 30%,
+>   and in none with a probability of 50%.
+>   We kept these datasets,
+>   and counted each of those intervals as one that misses the true proportion.
+> - **Code:** The supplement has the R code (version 4.6.2) and the seed.
+>
+> @tbl-simulation-coverage gives the results.
+> When the probability was 10%,
+> the coverage of the Wald interval was far below 95%,
+> and the coverage of Wilson's interval was close to it.
+> When the probability was 30%,
+> the Wald interval was the closer of the two,
+> and Wilson's interval covered more often than 95%.
+> When the probability was 50%,
+> the two had the same coverage.
+> We simulated one sample size and three probabilities,
+> so these results do not show how the intervals compare for any others.
+>
+> ::: {#tbl-simulation-coverage}
+>
+> | Probability of a "yes" | Wald interval | Wilson's interval |
+> |---:|---:|---:|
+> | 10% | 87.4% | 95.7% |
+> | 30% | 94.4% | 97.4% |
+> | 50% | 96.0% | 96.0% |
+>
+> Estimated coverage of two 95% confidence intervals for a proportion, from 10,000 simulated samples of 20 answers for each probability.
+> The largest Monte Carlo standard error is 0.3 percentage points. <!-- check-term-links: allow: percentage points are units, not points in a space -->
+>
+> :::
+
+The ❌ version gives only the setting where Wilson's interval did best.
+It does not say what that setting was,
+and it draws a conclusion about every setting.
+A reader of the ✅ version can repeat the simulation,
+and can see that neither interval was the better one at every probability.
+
+:::

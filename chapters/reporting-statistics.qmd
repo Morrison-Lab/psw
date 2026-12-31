@@ -22,7 +22,7 @@ such as a paper, a report, or a talk.
 They cover two subjects:
 
 - how to write a number, how to describe the analysis behind it, and how to word the text around it;
-- how to report [*P* value](@sds:def-p-value)s, ratios, [confidence interval](defining-terms.qmd#def-confidence-interval)s, and [Bayesian](@sds:def-bayesian-paradigm) analyses.
+- how to report [*P* value](@sds:def-p-value)s, ratios, [confidence interval](defining-terms.qmd#def-confidence-interval)s, [Bayesian](@sds:def-bayesian-paradigm) analyses, and [simulation studies](@sds:def-simulation-study).
 
 The number formats follow the *AMA Manual of Style*,
 which most clinical and health-services journals use.
@@ -60,3 +60,7 @@ The [Preparing a manuscript for submission](manuscript-submission.qmd) chapter a
 ## Report a Bayesian analysis in full {#bayesian-analysis}
 
 {{< include reporting-statistics/bayesian-analysis.qmd >}}
+
+## Report a simulation study in full {#simulation-study}
+
+{{< include reporting-statistics/simulation-studies.qmd >}}
