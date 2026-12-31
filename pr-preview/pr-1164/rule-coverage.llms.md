@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 03:15:28 (PST)
+Last modified: 2026-12-31 03:55:59 (PST)
 
 > **NOTE:**
 >
@@ -25,6 +25,7 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | 0 | 1 | 3 |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
@@ -62,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **230** | **136** |
+| **All chapters** | **153** | **231** | **139** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -74,6 +75,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 |:---|:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Lay out the response](chapters/answering-reviewers.llms.md#lay-out-the-response) | An answer in the same style as the reviewer’s comment above it |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Word the notice so that a reader can replace the error](chapters/published-corrections.llms.md#word-the-notice) | A correction notice that gives no old value or no new value, or that says nothing about the conclusions |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Open with a summary of the manuscript](chapters/peer-reviews.llms.md#summarize-the-manuscript) | A review whose first paragraph names nothing from the manuscript |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Put the most important comments first](chapters/peer-reviews.llms.md#important-comments-first) | A review with no numbered comments |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Give the authors what they need to answer each comment](chapters/peer-reviews.llms.md#answerable-comments) | A comment that names no page, line, table, or figure |
@@ -312,6 +314,9 @@ Only a reader can judge whether a passage follows these rules.
 | Chapter | Rule |
 |:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Decide what to change](chapters/answering-reviewers.llms.md#decide-what-to-change) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Tell the editor as soon as you confirm the error](chapters/published-corrections.llms.md#tell-the-editor) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Find everything that the error changes](chapters/published-corrections.llms.md#find-what-the-error-changes) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Correct every copy that you control](chapters/published-corrections.llms.md#correct-every-copy) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Accept only a review that you can do well](chapters/peer-reviews.llms.md#accept-only-if-able) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Read the whole manuscript before you comment](chapters/peer-reviews.llms.md#read-the-whole-manuscript) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Ask only for work that the manuscript’s claims need](chapters/peer-reviews.llms.md#needed-work-only) |

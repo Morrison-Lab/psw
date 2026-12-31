@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 03:15:28 (PST)
+Last modified: 2026-12-31 03:55:59 (PST)
 
 > **NOTE:**
 >
@@ -610,7 +610,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.5 Peer review of a manuscript
+## 4.5 Review and correction of a paper
 
 ### 4.5.1 Peer reviews
 
@@ -630,6 +630,20 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Revise a sentence that a reviewer misread](../chapters/answering-reviewers.llms.md#decide-what-to-change), even when you believe that it was clear.
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
+
+### 4.5.3 Corrections to a published paper
+
+These rules cover honest errors in a paper that you wrote. Follow the journal’s own policy wherever it differs from them.
+
+- [Tell the editor as soon as you confirm the error](../chapters/published-corrections.llms.md#tell-the-editor), before you have found everything that it changes. If you cannot check it because the data or the code is gone, tell the editor what is missing. Tell your coauthors before the editor, but do not wait for a coauthor who disagrees or does not answer. Give the paper, the error, its effect so far, and whether all the authors agree. Ask for a remedy if you know enough to choose one:
+  - If the main findings keep their direction and what they imply stands, ask for a [correction notice](../chapters/published-corrections.llms.md#def-correction-notice), even when many numbers change.
+  - If an honest error makes a major change to a main finding or a conclusion, but the study’s methods are still sound, ask the journal to retract the paper and publish a corrected version.
+  - If the study can no longer support its findings, ask for a [retraction](../chapters/published-corrections.llms.md#def-retraction).
+  - If nothing was wrong when you published, but new data or a better method changed your answer, report the new answer in a letter or a new paper instead.
+  - If you cannot tell which case fits, describe the change to the editor, and ask which remedy fits.
+- [Find everything that an error in your published paper changes](../chapters/published-corrections.llms.md#find-what-the-error-changes). Keep a copy of the published data, code, and output. If the error is in the data or the code, run the whole analysis again. Compare every number, table, and figure with the correct output, and reread each sentence that rests on a number that changed. Include the abstract and the supplement. Look for other errors, also in other work that used the same data or code, and ask someone who did not write the code to repeat the main analysis. If part of the data or the code is missing, tell the editor which numbers you could not check.
+- [Word a correction notice so that a reader can replace the error](../chapters/published-corrections.llms.md#word-the-notice). If the publisher made the error, ask to check the notice that the journal writes. If the journal has a form, use it, and add whatever this entry asks for that the form leaves out. Cite the paper, name the cause, and give the place, the old text, and the right text of each change. If the paper gave an estimate with an interval, correct the estimate and the interval. Say which conclusions change, which ones stand, and why. If a main estimate is now much smaller or its interval now includes zero, choose the remedy again, and if a correction notice still fits, say in the notice that the evidence for the conclusion is weaker. Say what else you checked, and where the corrected data and code are. Thank the person who found the error, if that person is not an author, and give the name only with permission. Do not call the error minor, blame a person, or apologize in more than one sentence. Check every number and quotation in the notice. If the journal asks you to write or check a retraction, say that readers should no longer rely on the paper, give the same items as far as they apply, say which findings the study cannot support, and why, and cite the corrected version if there is one.
+- [Correct every copy that you control](../chapters/published-corrections.llms.md#correct-every-copy). Examples are a preprint, a shared dataset, a web page, and another of your papers. Mark each copy as wrong at once, and add a link to the notice when the journal publishes it. Leave the old data and code in place, with a warning, unless they must not be public. Date the change on a web page. Send the notice to the people who you know have used the finding, and say which of their sentences it affects. Cite the corrected version from then on, and cite a retracted paper only to discuss its retraction, in a sentence that says it was retracted.
 
 ## 4.6 Research proposals
 
