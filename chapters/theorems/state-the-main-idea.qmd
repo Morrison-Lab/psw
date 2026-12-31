@@ -9,7 +9,7 @@ the sketch "serves as a 'road map' to the proof, helping the reader understand i
 
 - **State the fact itself.**
   Write "If a variable equals a number, then the variable is also at least that number",
-  not "The idea of this proof is to simplify the expression".
+  not "The idea of this proof is to simplify the [expression](@mcs:def-expression)".
 - **Build the shortest complete proof from the idea.**
   Ask whether that sentence and one display already prove the result.
   Add another step only when you can name the reader's question that the step answers.
@@ -43,7 +43,7 @@ open that solution with the main idea instead.
 
 Let $\Rvar$ be a [discrete random variable](@pds:def-discrete-rv),
 such as the number of the visit at which a patient leaves a study.
-Let $\rvar$ be a value that $\Rvar$ takes with positive probability.
+Let $\rvar$ be a value that $\Rvar$ takes with positive [probability](@pds:def-probability).
 The [result](@mcs:def-result) to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$, $\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
 equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 
@@ -98,9 +98,9 @@ and one display finishes it.
 <!-- no-figure: the example compares two revisions of a proof in words, so there is no data, model, or result to plot -->
 
 Let $\Rvar$ now be a [continuous random variable](@pds:def-continuous-rv),
-and let its [density](@pds:def-pdf) be continuous at $\rvar$.
+and let its [density](@pds:def-pdf) be [continuous](@mds:def-continuous) at $\rvar$.
 Let $\Prf{\Rvar \ge \rvar}$ be positive.
-The result to prove is that the [hazard](@pds:def-hazard) of $\Rvar$ at $\rvar$
+The [result](@mcs:def-result) to prove is that the [hazard](@pds:def-hazard) of $\Rvar$ at $\rvar$
 equals the density at $\rvar$ divided by $\Prf{\Rvar \ge \rvar}$.
 The hazard is defined with a [limit](@mds:def-limit):
 take the [probability](@pds:def-probability) that $\Rvar$ falls in a short [interval](@mcs:def-interval) that starts at $\rvar$, given $\Rvar \ge \rvar$,
@@ -109,7 +109,7 @@ and let that length shrink to zero.
 
 A draft copies the ✅ proof of @exm-proof-main-idea.
 The display fails here,
-because the event "$\Rvar = \rvar$" has probability zero for a continuous random variable.
+because the [event](@pds:def-event) "$\Rvar = \rvar$" has probability zero for a continuous random variable.
 
 > ❌ Find the [conditional probability](@pds:def-conditional-prob) that $\Rvar$ lies beyond the interval,
 > and subtract it from 1.
@@ -125,7 +125,7 @@ because the event "$\Rvar = \rvar$" has probability zero for a continuous random
 Both revisions prove the result.
 The ❌ revision no longer says why the numerator is simple,
 and it adds a subtraction and a derivative that the proof does not need.
-The ✅ revision keeps the idea and applies it to a new [event](@pds:def-event).
+The ✅ revision keeps the idea and applies it to a new event.
 It adds only the division and the limit that the definition of the hazard requires.
 
 :::
