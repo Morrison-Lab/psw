@@ -18,7 +18,7 @@ but a reader should not have to follow a link to learn what a sentence is about,
 and a reader of a printed copy cannot follow the link.
 When a link leads to one object's definition, make the object's full name the text of the link.
 A link from the generic noun to the definition of the kind,
-as in "an [estimate](@sds:def-estimate) of the balanced accuracy", is fine,
+as in "an [estimate](@sds:def-estimate) of the [balanced accuracy](@lds:def-balanced-accuracy)", is fine,
 because that link explains the word "estimate" and does not stand in for a name.
 
 A generic noun that stands for the only object of its kind is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
@@ -47,7 +47,7 @@ and one of the balanced accuracy.
 In the ❌ version, the first sentence calls one class's sample proportion an estimate.
 A reader can take "the estimate" in the second sentence to mean that sample proportion,
 which is only one of the values that the sentence averages.
-The link on "estimate" leads to the right definition,
+The link on the second "estimate" leads to the definition of balanced accuracy,
 but only a reader who follows the link learns which estimate is the average.
 The ✅ version says so in the text.
 
