@@ -9,7 +9,7 @@ In a survey of the developers and users of three software projects,
 most of the developers found three items helpful:
 
 - the steps that reproduce the problem
-- the list of function calls that were running when the program failed
+- the stack trace, which lists the function calls that were running when the program failed
 - a test case
 
 The same three items were the hardest ones for users to provide [@zimmermann2010bug, Abstract].
@@ -44,20 +44,22 @@ which runs the code and formats it with its output.
 
 <!-- no-figure: the example describes pieces of code -->
 
-The whole script of an analysis is not a [minimal reproducible example](#def-minimal-reproducible-example),
-because most of its lines have nothing to do with the problem.
-The one line that failed is not one either
+The whole script of a long analysis is not a [minimal reproducible example](#def-minimal-reproducible-example) of an error in one of its steps,
+because most of its lines have nothing to do with the error.
+The line that failed is not a minimal reproducible example either
 if it uses an object that the reader does not have.
 
 :::
 
-Put the parts of the report in this order,
-and leave out only what the reader already has:
+The [Send a written question](writing-to-think.qmd#send-a-written-question) section lists four parts of any written question.
+A report of a problem needs more parts.
+Put them in this order,
+and leave out only what does not apply or what the reader already has:
 
 1. **Title.**
-   Name the command that failed,
+   Name the command or the feature that went wrong,
    and say what it did.
-   In a list of reports, the title is all that a reader sees.
+   Readers decide from the title whether to open a report.
 2. **Goal.**
    Say in one sentence what you are trying to do.
    The reader may know a better way to do it.
@@ -69,16 +71,19 @@ and leave out only what the reader already has:
    number the steps that cause it, such as each menu item that you chose.
 4. **What happened.**
    Copy the whole output as text, with any error message.
-   A reader can search for text and copy it,
-   but not a picture of it.
+   A reader can search the words of a text and paste them into a program,
+   but cannot do so with a picture of the words.
+   If the error message does not say which function failed,
+   add the stack trace,
+   which R prints with [`traceback()`](https://stat.ethz.ch/R-manual/R-devel/library/base/html/traceback.html).
    Add a picture only if the problem is how something looks,
    and say in words what is wrong in it.
 5. **What you expected.**
    Say what you expected instead, and why.
-   Without that,
+   Without your expectation,
    the reader may look at the output and find nothing wrong.
 6. **Versions.**
-   Give the version of each program and package that the example uses,
+   Give the version of each program and package that the example or the steps use,
    and the operating system.
 7. **What you tried.**
    Name any documentation and earlier reports that you read,
@@ -94,23 +99,31 @@ Check the report before you send it:
   A wrong guess that is stated as a fact sends the reader to the wrong place.
 - **Report one problem.**
   Two problems can have different causes,
-  and a report of both stays open until someone has solved both.
+  and a report of two problems stays open
+  until someone has solved the second one.
 - **Remove private information.**
   Replace data about real people with invented data or with a public dataset.
-  Take passwords and personal names out of the code and the output,
+  Rewrite the code so that it needs no password and names no personal folder.
+  If it cannot run without one of them,
+  put a placeholder there,
+  and say what the reader must fill in.
+  Take passwords and personal names out of the output too,
   the names of folders included,
   and mark each place where you took something out.
 - **Run the example again.**
   Copy it from the report into a new session of the program,
+  fill in any placeholder,
   and confirm that it causes the problem that you describe.
+  If you gave numbered steps instead,
+  follow them again as you wrote them.
   If the problem comes and goes,
-  say how many times you ran the example
-  and how many of those runs failed.
+  say how many times you ran the example or followed the steps
+  and how many of those times the problem appeared.
 
 If you solve the problem yourself later,
-add the solution to the report.
-The next person who has the problem will find your report,
-and "Solved, thanks" does not help that person.
+add the solution where you reported the problem.
+Another person with the same problem may find your report,
+and a reply that says only "Solved, thanks" does not help that person.
 
 A request for a new feature has no failure to reproduce.
 Describe the task that you cannot do now,
@@ -144,7 +157,7 @@ They use R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/d
 >
 > ✅ Title: `anova()` stops with an error for two linear models of the same data frame
 >
-> I want to test whether solar radiation adds anything to a linear model of ozone
+> I want to test whether solar radiation improves a [linear model](@sds:def-linear-regression) of ozone
 > that already has temperature.
 >
 > ```{r}
@@ -156,7 +169,7 @@ They use R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/d
 > anova(fit_small, fit_large)
 > ```
 >
-> I expected a table with an F test,
+> I expected a table with a [partial F test](@sds:def-partial-f-test),
 > because both models use the same data frame.
 > I ran the code in a new session of `r R.version.string` on `r utils::osVersion`,
 > with no packages loaded beyond the ones that R loads itself.
@@ -167,11 +180,15 @@ They use R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/d
 >
 > How do I fit both models to the same days?
 
-The ❌ version leaves out the code and the text of the error,
-and it states a guess about R as a fact.
-Its reader can only write back to ask for more.
+The title of the ❌ version does not say what `anova()` did.
+The report gives no code,
+and any error message is in a picture,
+so its reader can neither run the code nor search for the message.
+The report also states a guess about R as a fact.
 
-The reader of the ✅ version can run the code and see the same error.
+The three lines of code in the ✅ version are a [minimal reproducible example](#def-minimal-reproducible-example):
+the data come with R,
+and the error needs every line.
 The guess is labeled as a guess, and it is right.
 One reply can answer the question:
 fit both models to the days on which `Solar.R` is not missing.
