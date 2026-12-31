@@ -52,6 +52,10 @@ and the [Preparing a manuscript for submission](manuscript-submission.qmd) chapt
 
 {{< include figures-and-tables/label-variables.qmd >}}
 
+## Show each variable's role in a figure of a model {#sec-variable-roles}
+
+{{< include figures-and-tables/show-variable-roles.qmd >}}
+
 ## Captions are captions, not headings
 
 {{< include figures-and-tables/captions.qmd >}}
