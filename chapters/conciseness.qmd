@@ -23,7 +23,9 @@ format:
 <!-- def-prose-ok: a term about wording, with no mathematical form -->
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 **Conciseness**, or **concision**, is the quality of a text
-that uses the fewest words that can clearly and precisely tell its reader what they need to know
+that tells its reader what they need to know,
+and that cannot be shortened
+without losing part of that information or making it harder to understand
 [@wiktionary_conciseness; @wiktionary_concision; @wikipedia_concision].
 
 :::
@@ -34,10 +36,10 @@ that uses the fewest words that can clearly and precisely tell its reader what t
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-"We tested whether smoking is associated with lung cancer" shows [conciseness](#def-conciseness):
-each word tells the reader something that they need.
-Without "with lung cancer", for example,
-the sentence would not say which disease the study was about.
+"We tested whether smoking is associated with lung cancer" shows [conciseness](#def-conciseness).
+Cutting "with lung cancer" would lose the name of the disease.
+Changing the clause to "We ran a smoking lung cancer association test" would save a word,
+but a [noun string](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) is harder to understand.
 
 :::
 
@@ -47,9 +49,21 @@ the sentence would not say which disease the study was about.
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-"We tested for an association" is shorter,
-but it lacks [conciseness](#def-conciseness):
-the reader needs to know which two things might be associated, and it does not name them.
+"We tested for an association" is short,
+but the sentence lacks [conciseness](#def-conciseness).
+The reader needs to know which two things might be associated,
+and the sentence does not name them.
+
+:::
+
+::: {#rem-conciseness}
+
+# How this definition differs from Wikipedia's
+
+This guide uses the name "conciseness".
+Wikipedia's article describes [concision](#def-conciseness) as using few words while keeping a text's meaning.
+The definition here keeps only what the reader needs,
+so cutting an aside that the reader does not need makes a text more concise.
 
 :::
 
@@ -81,7 +95,7 @@ do so.
   - "the standardization of each feature" → "standardizing each feature"
     (see the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) section)
 
-Remember: concise writing is not about making every sentence as short as possible,
+Remember: [concise](#def-conciseness) writing is not about making every sentence as short as possible,
 but about removing words that do not contribute to meaning or clarity.
 Keep a clause or a technical [term](defining-terms.qmd#def-term) when removing it would lose meaning or precision,
 and never replace an honest [hedge](citations-evidence.qmd#def-hedge) with false confidence.
