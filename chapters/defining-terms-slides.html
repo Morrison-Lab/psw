@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 14:58:08 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 19:53:48 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -412,7 +412,7 @@
 </section><section class="slide level2"><h4 id="open-with-the-term">Open a definition with the bold term as its subject</h4>
 <p>Start the sentence with the term, then state what it is, and put the defining expression after that sentence. For example, write “The <strong><a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a></strong> of a random variable <span class="math inline">\(X\)</span> is the <a href="#/def-population">population</a> mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean,” followed by the equation <span class="math inline">\({\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>. Do not open with the expression and name the term afterward, as in “<span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span> is the variance of <span class="math inline">\(X\)</span>.” A reader who looks up a term should find the term first, and the definition then reads as one statement about that term.</p>
 </section><section class="slide level2"><h4 id="define-by-what-it-is">Define a term by what it is, not by what it does</h4>
-<p>After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on <a href="https://github.com/Morrison-Lab/mcs/issues/458">mcs#458</a>). For example, define a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “<em>Estimation</em> is the computation of a value for a parameter from a sample” (<a href="#/exm-activity-quality-estimation" class="quarto-xref">Example&nbsp;18</a>).</p>
+<p>After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on <a href="https://github.com/Morrison-Lab/mcs/issues/458">mcs#458</a>). For example, define a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “<em>Estimation</em> is the computation of a value for a parameter from a sample” (<a href="#/exm-activity-quality-estimation" class="quarto-xref">Example&nbsp;19</a>).</p>
 <p>Writers often leave out the category when the term names something with parts or steps:</p>
 <ul>
 <li>❌ “A truth table has one row for each combination of truth values.”</li>
@@ -522,6 +522,20 @@
 <p>Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations <span class="math inline">\(\delta_i := y_i - \mu\)</span> from the <a href="#/def-population">population</a> mean <span class="math inline">\(\mu\)</span>, define the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean" class="cross-site-xref">sample mean</a> of the deviations as</p>
 <p><span id="eqn-7c0089e1" class="equation-anchor-auto"><span class="math display">\[\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,\]</span></span></p>
 <p>then show that <span class="math inline">\(\bar{\delta} = \bar{y} - \mu\)</span>. Defining <span class="math inline">\(\bar{\delta}\)</span> as <span class="math inline">\(\bar{y} - \mu\)</span> states a result in place of the meaning, and hides that the symbol is a mean of the deviations.</p>
+</section><section class="slide level2"><h4 id="give-a-count-its-own-symbol">Give a count its own symbol</h4>
+<p>When a formula is built on a count, define the count first, with its own symbol, and then write the formula with that symbol (Ezra, 2026-12-30). An error rate, a <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion" class="cross-site-xref">proportion</a>, and a mean over a group are all built on counts. The formula then reads the way its name does: an error rate is the number of errors divided by the number of examples.</p>
+<div id="exm-count-symbol" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Defining an error rate)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two ways to write one definition, so there is nothing to plot -->
+<p>A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> predicts the class of each example in a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set" class="cross-site-xref">data set</a>. Let <span class="math inline">\(n\)</span> be the number of examples. Let <span class="math inline">\(i\)</span> be the position of one example in the data set, from <span class="math inline">\(1\)</span> to <span class="math inline">\(n\)</span>. Let <span class="math inline">\(y_{i}\)</span> be the true class of example <span class="math inline">\(i\)</span>. Let <span class="math inline">\(\hat{y}_{i}\)</span> be the classifier’s <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a> of that class. The error rate is the fraction of the examples that the classifier gets wrong.</p>
+<blockquote>
+<p>❌ The error rate is <span id="eq-count-hidden"><span class="math display">\[\frac{n- \sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} = y_{i}\right)\mathclose{}}}{n}. \tag{3}\]</span></span></p>
+<p>✅ Let <span class="math inline">\(n_{\text{err}}\)</span> be the number of examples that the classifier gets wrong: <span id="eq-count-symbol"><span class="math display">\[n_{\text{err}} \stackrel{\text{def}}{=}\sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} \neq y_{i}\right)\mathclose{}}. \tag{4}\]</span></span></p>
+<p>The error rate is <span id="eq-count-rate"><span class="math display">\[\frac{n_{\text{err}}}{n}. \tag{5}\]</span></span></p>
+</blockquote>
+<p>The ❌ version hides the count inside the numerator, as the total minus the examples that the classifier gets right. The reader has to simplify the numerator to see that it counts the errors. The ✅ version counts the errors directly, and its fraction says what the words say: errors divided by examples.</p>
+</div>
+<p>Define the count by <a href="#/define-a-symbol-by-its-literal-meaning">its most literal meaning</a>, and state an equivalent form, such as the total minus the correct ones, as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>. Define the symbol even when only one formula uses it, because the formula is easier to read with the symbol than without it. When the count already has a symbol, use that one, such as <span class="math inline">\(n\)</span> for the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observations</a>.</p>
 </section><section class="slide level2"><h4 id="pair-each-term-with-its-symbol">Pair each technical term with its mathematical symbol</h4>
 <p>Whenever prose names a quantity in words, write its symbol beside the name. The rule covers every div and passage: a definition, a result such as a theorem, an example, a list, and a div title. For example, write “the slope <span class="math inline">\(\beta_x\)</span>” and “the residual sum of squares <span class="math inline">\(\text{RSS}\)</span>”, not “the slope” and “the residual sum of squares” alone. The words tell the reader what the quantity means, and the symbol tells the reader which letters stand for it in the equations that follow. Pair each quantity in a chain of “of” phrases, because an argument such as “at <span class="math inline">\(x\)</span>” names the input, not the quantity (Ezra, 2026-12-02).</p>
 <blockquote>
@@ -561,19 +575,19 @@
 <p><span id="eqn-b91a8289" class="equation-anchor-auto"><span class="math display">\[\Pr(\theta \in [L, U]) = 1 - \alpha.\]</span></span></p>
 </div>
 <div id="exm-confidence-interval" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (A confidence interval for mean height)</strong></span> If we calculate a 95% confidence interval (<a href="#/def-confidence-interval" class="quarto-xref">Definition&nbsp;4</a>) for mean height as [165 cm, 175 cm], we are 95% confident that the true population mean height falls within this range.</p>
+<p><span class="theorem-title"><strong>Example 9 (A confidence interval for mean height)</strong></span> If we calculate a 95% confidence interval (<a href="#/def-confidence-interval" class="quarto-xref">Definition&nbsp;4</a>) for mean height as [165 cm, 175 cm], we are 95% confident that the true population mean height falls within this range.</p>
 </div>
 <div id="exm-not-confidence-interval" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (A range that is not a confidence interval for the mean)</strong></span> The interval from the 2.5th to the 97.5th percentile of the observed heights, [150 cm, 190 cm], is not a 95% confidence interval (<a href="#/def-confidence-interval" class="quarto-xref">Definition&nbsp;4</a>) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.</p>
+<p><span class="theorem-title"><strong>Example 10 (A range that is not a confidence interval for the mean)</strong></span> The interval from the 2.5th to the 97.5th percentile of the observed heights, [150 cm, 190 cm], is not a 95% confidence interval (<a href="#/def-confidence-interval" class="quarto-xref">Definition&nbsp;4</a>) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.</p>
 </div>
 <div id="def-active-voice" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 5 (Active voice)</strong></span> <strong>Active voice</strong> is a sentence structure where the subject performs the action expressed by the verb.</p>
 </div>
 <div id="exm-active-voice" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (A sentence in active voice)</strong></span> “The researcher conducted the experiment” is in active voice (<a href="#/def-active-voice" class="quarto-xref">Definition&nbsp;5</a>): the subject, “the researcher”, performs the action, “conducted”.</p>
+<p><span class="theorem-title"><strong>Example 11 (A sentence in active voice)</strong></span> “The researcher conducted the experiment” is in active voice (<a href="#/def-active-voice" class="quarto-xref">Definition&nbsp;5</a>): the subject, “the researcher”, performs the action, “conducted”.</p>
 </div>
 <div id="exm-passive-voice" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (A sentence that is not in active voice)</strong></span> “The experiment was conducted by the researcher” is not in active voice (<a href="#/def-active-voice" class="quarto-xref">Definition&nbsp;5</a>). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.</p>
+<p><span class="theorem-title"><strong>Example 12 (A sentence that is not in active voice)</strong></span> “The experiment was conducted by the researcher” is not in active voice (<a href="#/def-active-voice" class="quarto-xref">Definition&nbsp;5</a>). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.</p>
 </div>
 </section><section class="slide level2"><h3 data-number="2.5" id="examples-from-general-to-specific">
 <span class="header-section-number">2.5</span> Follow the definition with examples, from general to specific</h3>
@@ -586,20 +600,20 @@
 <p><span id="eqn-e1e93a3c" class="equation-anchor-auto"><span class="math display">\[\text{RSS} = \sum_{i=1}^n r_i^2.\]</span></span></p>
 </div>
 <div id="exm-rss-line" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Residual sum of squares of a straight line)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Residual sum of squares of a straight line)</strong></span> &nbsp;</p>
 <!-- no-figure: these blocks show the order of a definition and its examples, and a plot would not show that order -->
 <p>For a straight line with <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term">intercept term</a> <span class="math inline">\(\beta_{0}\)</span> and slope <span class="math inline">\(\beta_{x}\)</span>, the <a href="../chapters/functions-variables.html#def-fitted-value">fitted value</a> of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a> <span class="math inline">\(i\)</span> is <span class="math inline">\(\beta_{0}+ \beta_{x} x_{i}\)</span>, <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link gives the definition --> so the <a href="#/def-rss">residual sum of squares</a> is a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> of the two coefficients:</p>
 <p><span id="eq-rss-line"><span class="math display">\[
 \operatorname{RSS}\mathopen{}\left(\beta_{0}, \beta_{x}\right)\mathclose{} = \sum_{i=1}^{n} \mathopen{}\left(y_{i} - \beta_{0}- \beta_{x} x_{i}\right)\mathclose{}^2.
-\tag{3}\]</span></span></p>
+\tag{6}\]</span></span></p>
 </div>
 <div id="exm-rss-three-points" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Residual sum of squares of a line through three points)</strong></span> Take the line with <span class="math inline">\(\beta_{0}= 1\)</span> and <span class="math inline">\(\beta_{x} = 0.5\)</span> (<a href="#/exm-rss-line" class="quarto-xref">Example&nbsp;12</a>) and the points <span class="math inline">\((0, 1)\)</span>, <span class="math inline">\((1, 2)\)</span>, and <span class="math inline">\((2, 2)\)</span>. The residuals are <span class="math inline">\(0\)</span>, <span class="math inline">\(0.5\)</span>, and <span class="math inline">\(0\)</span>, so <span class="math inline">\(\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 14 (Residual sum of squares of a line through three points)</strong></span> Take the line with <span class="math inline">\(\beta_{0}= 1\)</span> and <span class="math inline">\(\beta_{x} = 0.5\)</span> (<a href="#/exm-rss-line" class="quarto-xref">Example&nbsp;13</a>) and the points <span class="math inline">\((0, 1)\)</span>, <span class="math inline">\((1, 2)\)</span>, and <span class="math inline">\((2, 2)\)</span>. The residuals are <span class="math inline">\(0\)</span>, <span class="math inline">\(0.5\)</span>, and <span class="math inline">\(0\)</span>, so <span class="math inline">\(\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25\)</span>.</p>
 </div>
 <div id="exm-not-rss" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (A sum of squares that is not a residual sum of squares)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 15 (A sum of squares that is not a residual sum of squares)</strong></span> &nbsp;</p>
 <!-- no-figure: these blocks show the order of a definition and its examples, and a plot would not show that order -->
-<p>For the same three points, the sum of squared deviations of <span class="math inline">\(y_i\)</span> from their mean, <span class="math inline">\(5/3\)</span>, is <span class="math inline">\(2/3\)</span>. That quantity is the total sum of squares, not the residual sum of squares (<a href="#/def-rss" class="quarto-xref">Definition&nbsp;6</a>) of the line in <a href="#/exm-rss-three-points" class="quarto-xref">Example&nbsp;13</a>, because it measures spread around the mean rather than around the line’s <a href="../chapters/functions-variables.html#def-fitted-value">fitted value</a>s. <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link gives the definition --></p>
+<p>For the same three points, the sum of squared deviations of <span class="math inline">\(y_i\)</span> from their mean, <span class="math inline">\(5/3\)</span>, is <span class="math inline">\(2/3\)</span>. That quantity is the total sum of squares, not the residual sum of squares (<a href="#/def-rss" class="quarto-xref">Definition&nbsp;6</a>) of the line in <a href="#/exm-rss-three-points" class="quarto-xref">Example&nbsp;14</a>, because it measures spread around the mean rather than around the line’s <a href="../chapters/functions-variables.html#def-fitted-value">fitted value</a>s. <!-- check-forward-crossrefs: allow: the notation chapters follow this one, and the link gives the definition --></p>
 </div>
 <p>The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.</p>
 </section><section class="slide level2"><h3 data-number="2.7" id="mathematical-statements-require-examples">
@@ -609,7 +623,7 @@
 <p><span class="theorem-title"><strong>Definition 7 (Postulate (axiom))</strong></span> A <strong>postulate</strong> (or <strong>axiom</strong>) is a statement accepted as true without proof, serving as a starting point for further reasoning.</p>
 </div>
 <div id="exm-parallel-postulate" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Euclid’s parallel postulate)</strong></span> Through a point not on a line, exactly one line can be drawn parallel to the given line.</p>
+<p><span class="theorem-title"><strong>Example 16 (Euclid’s parallel postulate)</strong></span> Through a point not on a line, exactly one line can be drawn parallel to the given line.</p>
 <p>If we have line <span class="math inline">\(L\)</span> and point <span class="math inline">\(P\)</span> not on <span class="math inline">\(L\)</span>, only one line through <span class="math inline">\(P\)</span> will never intersect <span class="math inline">\(L\)</span>.</p>
 </div>
 <p>Mathematical theorems, lemmas, corollaries, and <a href="#/def-postulate">postulate</a>s should always include examples that demonstrate their application. Abstract mathematical statements become more accessible when readers can see concrete instances.</p>
@@ -669,7 +683,7 @@
 <p><span id="eqn-07d8e467" class="equation-anchor-auto"><span class="math display">\[a^2 + b^2 = c^2.\]</span></span></p>
 </div>
 <div id="exm-pythagoras" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Checking the Pythagorean theorem on a 3-4-5 triangle)</strong></span> For a triangle with sides 3, 4, and 5:</p>
+<p><span class="theorem-title"><strong>Example 17 (Checking the Pythagorean theorem on a 3-4-5 triangle)</strong></span> For a triangle with sides 3, 4, and 5:</p>
 <p><span id="eqn-b2f897d0" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
   3^2 + 4^2 &amp;= 9 + 16 \\
@@ -702,7 +716,7 @@ Figure&nbsp;1: The squares on the two shorter sides have areas 9 and 16, which a
 <p><span class="theorem-title"><strong>Definition 8 (Variance, with its expression and its prose reading)</strong></span> The <strong>variance</strong> of a random variable <span class="math inline">\(X\)</span> is <span id="eqn-6cb1d669" class="equation-anchor-auto"><span class="math display">\[{\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}.\]</span></span> In words, it is the population mean of the squared deviation of <span class="math inline">\(X\)</span> from its population mean.</p>
 </div>
 <div id="exm-not-expression-and-prose" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (A definition that gives only one of the two)</strong></span> “The variance is how spread out <span class="math inline">\(X\)</span> is” gives no expression, so a reader cannot compute it. “The variance is <span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>” gives no reading, so a reader cannot check their understanding. <a href="#/def-variance-expression-and-prose" class="quarto-xref">Definition&nbsp;8</a> gives both.</p>
+<p><span class="theorem-title"><strong>Example 18 (A definition that gives only one of the two)</strong></span> “The variance is how spread out <span class="math inline">\(X\)</span> is” gives no expression, so a reader cannot compute it. “The variance is <span class="math inline">\({\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}\)</span>” gives no reading, so a reader cannot check their understanding. <a href="#/def-variance-expression-and-prose" class="quarto-xref">Definition&nbsp;8</a> gives both.</p>
 </div>
 </section><section class="slide level2"><h3 data-number="3.2" id="define-an-activity-separately-from-doing-it-well">
 <span class="header-section-number">3.2</span> Define an activity separately from doing it well</h3>
@@ -716,13 +730,13 @@ Figure&nbsp;1: The squares on the two shorter sides have areas 9 and 16, which a
 <strong>Sources use the name both ways.</strong> Name the sense that a document uses, so that a reader who knows the other sense is not misled.</li>
 </ul>
 <div id="exm-activity-quality-estimation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 18 (Estimation and a consistent estimator)</strong></span> <em>Estimation</em> is the computation of a value for a parameter from a sample. An estimator is <em>consistent</em> when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.</p>
+<p><span class="theorem-title"><strong>Example 19 (Estimation and a consistent estimator)</strong></span> <em>Estimation</em> is the computation of a value for a parameter from a sample. An estimator is <em>consistent</em> when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.</p>
 </div>
 <div id="exm-activity-quality-generalization" class="theorem example">
-<p><span class="theorem-title"><strong>Example 19 (Generalization and generalizing well)</strong></span> <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization"><em>Generalization</em></a> is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model <em>generalizes well</em> when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.</p>
+<p><span class="theorem-title"><strong>Example 20 (Generalization and generalizing well)</strong></span> <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization"><em>Generalization</em></a> is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model <em>generalizes well</em> when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.</p>
 </div>
 <div id="exm-activity-quality-fit" class="theorem example">
-<p><span class="theorem-title"><strong>Example 20 (Fitting and a good fit)</strong></span> <em>Fitting</em> is choosing the parameter values of a model from data, for example by minimizing the <a href="#/def-rss">residual sum of squares</a>. A <em>good fit</em> is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.</p>
+<p><span class="theorem-title"><strong>Example 21 (Fitting and a good fit)</strong></span> <em>Fitting</em> is choosing the parameter values of a model from data, for example by minimizing the <a href="#/def-rss">residual sum of squares</a>. A <em>good fit</em> is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.</p>
 </div>
 </section><section id="common-pitfalls-to-avoid" class="slide level2" data-number="4"><h2>
 <span class="header-section-number">4</span> Common pitfalls to avoid</h2>
@@ -799,7 +813,7 @@ Figure&nbsp;1: The squares on the two shorter sides have areas 9 and 16, which a
 <p><span class="proof-title"><em>Proof</em>. </span><a href="#/sol-sum-deviations" class="quarto-xref">Solution&nbsp;1</a> derives this <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a>.</p>
 </div>
 <div id="exm-derivation-direction" class="theorem example">
-<p><span class="theorem-title"><strong>Example 21 (Deriving an equality from the side that simplifies)</strong></span> Suppose an outcome <span class="math inline">\(Y_i\)</span> has mean <span class="math inline">\(\mu_i\)</span> and deviation <span class="math inline">\(\varepsilon_i := Y_i - \mu_i\)</span>, and a derivation needs <span class="math inline">\(Y_i = \mu_i + \varepsilon_i\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 22 (Deriving an equality from the side that simplifies)</strong></span> Suppose an outcome <span class="math inline">\(Y_i\)</span> has mean <span class="math inline">\(\mu_i\)</span> and deviation <span class="math inline">\(\varepsilon_i := Y_i - \mu_i\)</span>, and a derivation needs <span class="math inline">\(Y_i = \mu_i + \varepsilon_i\)</span>.</p>
 <blockquote>
 <p>❌ <span id="eqn-5b79fb59" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
@@ -833,7 +847,7 @@ Y_i
 <p>The ❌ version’s first line adds a term the reader has no reason to expect. <!-- check-term-links: allow --> The ✅ version starts from <span class="math inline">\(\mu_i + \varepsilon_i\)</span>, which a definition expands, and every line after that rewrites or simplifies what is already there. The ✅ version is longer because it gives a line to each step that a single “cancel” justification would hide (see <a href="../chapters/derivations.html#one-operation-per-step">One operation per step</a>).</p>
 </div>
 <div id="exm-one-result-per-theorem" class="theorem example">
-<p><span class="theorem-title"><strong>Example 22 (Splitting a theorem that states two results)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 23 (Splitting a theorem that states two results)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ <strong>Theorem.</strong> Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: <span id="eqn-8b2b3e71" class="equation-anchor-auto"><span class="math display">\[Y_i = \mu_i + \varepsilon_i,
 \qquad

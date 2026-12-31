@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:58:08 (PST)
+Last modified: 2026-12-30 19:53:48 (PST)
 
 > **NOTE:**
 >
@@ -94,7 +94,7 @@ Start the sentence with the term, then state what it is, and put the defining ex
 
 ### 1.2.2 Define a term by what it is, not by what it does
 
-After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 18](#exm-activity-quality-estimation)).
+After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 19](#exm-activity-quality-estimation)).
 
 Writers often leave out the category when the term names something with parts or steps:
 
@@ -256,7 +256,27 @@ $$\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,$$
 
 then show that $\bar{\delta} = \bar{y} - \mu$. Defining $\bar{\delta}$ as $\bar{y} - \mu$ states a result in place of the meaning, and hides that the symbol is a mean of the deviations.
 
-### 1.5.3 Pair each technical term with its mathematical symbol
+### 1.5.3 Give a count its own symbol
+
+When a formula is built on a count, define the count first, with its own symbol, and then write the formula with that symbol (Ezra, 2026-12-30). An error rate, a [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion), and a mean over a group are all built on counts. The formula then reads the way its name does: an error rate is the number of errors divided by the number of examples.
+
+> **NOTE:**
+>
+> **Example 8 (Defining an error rate)**  
+>
+> A [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts the class of each example in a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set). Let $n$ be the number of examples. Let $i$ be the position of one example in the data set, from $1$ to $n$. Let $y_{i}$ be the true class of example $i$. Let $\hat{y}_{i}$ be the classifier’s [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) of that class. The error rate is the fraction of the examples that the classifier gets wrong.
+>
+> > ❌ The error rate is $$\frac{n- \sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} = y_{i}\right)\mathclose{}}}{n}. \tag{3}$$
+> >
+> > ✅ Let $n_{\text{err}}$ be the number of examples that the classifier gets wrong: $$n_{\text{err}} \stackrel{\text{def}}{=}\sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} \neq y_{i}\right)\mathclose{}}. \tag{4}$$
+> >
+> > The error rate is $$\frac{n_{\text{err}}}{n}. \tag{5}$$
+>
+> The ❌ version hides the count inside the numerator, as the total minus the examples that the classifier gets right. The reader has to simplify the numerator to see that it counts the errors. The ✅ version counts the errors directly, and its fraction says what the words say: errors divided by examples.
+
+Define the count by [its most literal meaning](#define-a-symbol-by-its-literal-meaning), and state an equivalent form, such as the total minus the correct ones, as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). Define the symbol even when only one formula uses it, because the formula is easier to read with the symbol than without it. When the count already has a symbol, use that one, such as $n$ for the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
+
+### 1.5.4 Pair each technical term with its mathematical symbol
 
 Whenever prose names a quantity in words, write its symbol beside the name. The rule covers every div and passage: a definition, a result such as a theorem, an example, a list, and a div title. For example, write “the slope $\beta_x$” and “the residual sum of squares $\text{RSS}$”, not “the slope” and “the residual sum of squares” alone. The words tell the reader what the quantity means, and the symbol tells the reader which letters stand for it in the equations that follow. Pair each quantity in a chain of “of” phrases, because an argument such as “at $x$” names the input, not the quantity (Ezra, 2026-12-02).
 
@@ -266,7 +286,7 @@ Whenever prose names a quantity in words, write its symbol beside the name. The 
 
 In the ❌ version, the only symbol is the input $x$, so the reader cannot tell which expression in the display is “the prediction”. Pair the name and the symbol once in each div or passage; a later “that prediction” in the same div then refers back to ${\hat{y}\mathopen{}\left(x\right)\mathclose{}}$. The [Label every inline symbol](../chapters/functions-variables.llms.md#label-every-inline-symbol) section states the converse: a symbol in prose carries its name. The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
 
-### 1.5.4 Reuse the notation and the concept names of the result that introduces an object
+### 1.5.5 Reuse the notation and the concept names of the result that introduces an object
 
 When an earlier theorem names an object, every later definition about it uses the same symbols and the same concept. Do not coin an alias symbol or a synonym [term](#def-term) for it. For example, a theorem that decomposes the squared-error risk and names the minimizing [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\mu$ fixes the residual risk as the risk ${R\mathopen{}\left(\mu\right)\mathclose{}}$ of that function. A definition that names the residual risk through a second symbol for the same function leaves the reader to check that the two symbols denote one object.
 
@@ -308,11 +328,11 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Example 8 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
+> **Example 9 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
 
 > **NOTE:**
 >
-> **Example 9 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
+> **Example 10 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
 
 > **NOTE:**
 >
@@ -320,11 +340,11 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Example 10 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 5](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
+> **Example 11 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 5](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
 
 > **NOTE:**
 >
-> **Example 11 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 5](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
+> **Example 12 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 5](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
 ## 2.5 Follow the definition with examples, from general to specific
 
@@ -342,22 +362,22 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Example 12 (Residual sum of squares of a straight line)**  
+> **Example 13 (Residual sum of squares of a straight line)**  
 >
 > For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 >
 > $$\operatorname{RSS}\mathopen{}\left(\beta_{0}, \beta_{x}\right)\mathclose{} = \sum_{i=1}^{n} \mathopen{}\left(y_{i} - \beta_{0}- \beta_{x} x_{i}\right)\mathclose{}^2.
-> \tag{3}$$
+> \tag{6}$$
 
 > **NOTE:**
 >
-> **Example 13 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 12](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
+> **Example 14 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 13](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
 
 > **NOTE:**
 >
-> **Example 14 (A sum of squares that is not a residual sum of squares)**  
+> **Example 15 (A sum of squares that is not a residual sum of squares)**  
 >
-> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 6](#def-rss)) of the line in [Example 13](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
+> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 6](#def-rss)) of the line in [Example 14](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
@@ -371,7 +391,7 @@ Mathematics accepts some [statement](https://morrison-lab.github.io/mcs/chapters
 
 > **NOTE:**
 >
-> **Example 15 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+> **Example 16 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
 >
 > If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
@@ -432,7 +452,7 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 16 (Checking the Pythagorean theorem on a 3-4-5 triangle)** For a triangle with sides 3, 4, and 5:
+> **Example 17 (Checking the Pythagorean theorem on a 3-4-5 triangle)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
@@ -460,7 +480,7 @@ When a [term](#def-term) names a quantity with a mathematical form, the definiti
 
 > **NOTE:**
 >
-> **Example 17 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
+> **Example 18 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
 
 ## 3.2 Define an activity separately from doing it well
 
@@ -472,15 +492,15 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
 > **NOTE:**
 >
-> **Example 18 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+> **Example 19 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
 
 > **NOTE:**
 >
-> **Example 19 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+> **Example 20 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
 
 > **NOTE:**
 >
-> **Example 20 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+> **Example 21 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
 
 # 4 Common pitfalls to avoid
 
@@ -560,7 +580,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 21 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
+> **Example 22 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
 >
 > > ❌ $$\begin{aligned}
 > > Y_i
@@ -592,7 +612,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 22 (Splitting a theorem that states two results)**  
+> **Example 23 (Splitting a theorem that states two results)**  
 >
 > > ❌ **Theorem.** Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: $$Y_i = \mu_i + \varepsilon_i,
 > > \qquad

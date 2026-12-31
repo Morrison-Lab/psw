@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:58:08 (PST)
+Last modified: 2026-12-30 19:53:48 (PST)
 
 > **NOTE:**
 >
@@ -138,7 +138,27 @@ Use “denote”, not “write”, to name notation. “Write” names the physi
 
 The [`check-avoided-words` workflow](https://morrison-lab.github.io/gha/reference/check-avoided-words.html) in Morrison-Lab/gha flags “write $X$ for”, “writing $X$ for”, and “is written $X$” on the lines that a pull request adds. No check can tell a consequence from an assumption, because the answer depends on what the text has already defined, so a reviewer reads for the “let” and “suppose” rules.
 
-## 1.3 Separating the framing from the conclusions
+## 1.3 Introducing a symbol in its own sentence
+
+Give each new symbol a sentence of its own with its own verb, usually “let”, and use the symbol only in later sentences. When a formula needs several new symbols, introduce them all first, one sentence each. Do not introduce a symbol in an opening phrase that has no verb, such as “With $\matr{\covmat}$ the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of the [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) $\vX$” (Ezra, 2026-12-30).
+
+In that phrase, “with” can mean “having”, “using”, or “given that”, and nothing says that the words after the symbol define it. The reader has to supply the missing verb before the main [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) makes sense, and that statement is often a displayed equation. In “Let $\matr{\covmat}$ be the covariance matrix of the random vector $\vX$”, the verb states the relation.
+
+> **NOTE:**
+>
+> **Example 7 (Introducing a matrix before a formula)**  
+>
+> Let $\vX$ be a [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector). Let $\va$ be a [vector](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-column-vector) of constants with as many entries as $\vX$.
+>
+> > ❌ With $\matr{\covmat}$ the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of $\vX$, the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of the linear combination $\tprod{\va}{\vX}$ is $\qform{\matr{\covmat}}{\va}$.
+> >
+> > ✅ Let $\matr{\covmat}$ be the covariance matrix of $\vX$. Then the variance of the linear combination $\tprod{\va}{\vX}$ is $\qform{\matr{\covmat}}{\va}$.
+>
+> The ❌ version defines $\matr{\covmat}$ and uses it in one sentence, and the definition has no verb. The ✅ version defines $\matr{\covmat}$ in one sentence and uses it in the next.
+
+The rule covers “with” only where it introduces a symbol without a verb. “With” keeps its ordinary uses, such as “a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) with $\nobs$ rows” and “with [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\prob$”.
+
+## 1.4 Separating the framing from the conclusions
 
 Put the framing in one paragraph and the conclusions drawn from it in the next. The framing is the setup that the conclusions rest on:
 
@@ -153,7 +173,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 
 > **NOTE:**
 >
-> **Example 7 (Separating the function and its gradient from the stationary point)**  
+> **Example 8 (Separating the function and its gradient from the stationary point)**  
 >
 > > ❌ Let $f(\vx) = x_1^2 - x_2^2$. Its gradient is $\gradf{f}(\vx) = \tp{(2 x_1,\ -2 x_2)}$, which is $\vzero_{2 \times 1}$ only at $\vx = \vzero_{2 \times 1}$, so $\vzero_{2 \times 1}$ is a stationary point.
 > >
@@ -165,7 +185,7 @@ A reader who meets a conclusion in the middle of the setup cannot tell which sen
 >
 > In the ❌ version, one sentence defines $f$, computes its gradient, locates its zero, and concludes. In the ✅ version, the first paragraph holds the framing, which is $f$ and its gradient, and the second holds the conclusion.
 
-## 1.4 Writing a quantity’s symbol on the left
+## 1.5 Writing a quantity’s symbol on the left
 
 When you state the value of a quantity, write the quantity’s symbol as the left-hand side of the expression. A sentence such as “its value is” followed by an expression gives the expression a name in words only, so the reader has no symbol to cite in the steps that follow. Writing the symbol, an equals sign, and the expression names the quantity and gives its value together. Give the equation its own display when later steps refer to it.
 
@@ -178,7 +198,7 @@ The rule holds for any quantity that later steps use:
 
 > **NOTE:**
 >
-> **Example 8 (Writing the gradient with its symbol)**  
+> **Example 9 (Writing the gradient with its symbol)**  
 >
 > > ❌ The gradient of $f(\vx) = x_1^2 - x_2^2$ is $\tp{(2 x_1,\ -2 x_2)}$.
 > >
@@ -201,7 +221,7 @@ Combining steps saves the writer a line and costs every reader a calculation. A 
 
 > **NOTE:**
 >
-> **Example 9 (Splitting a combined step)**  
+> **Example 10 (Splitting a combined step)**  
 >
 > Suppose a derivation has reached $-2 \sumin \paren{\outvari - \intcoef - \coef{\predvar} \predvari}$.
 >
@@ -254,7 +274,7 @@ Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a 
 
 > **NOTE:**
 >
-> **Example 10 (Naming the definition that a step applies)**  
+> **Example 11 (Naming the definition that a step applies)**  
 >
 > A page of calculus notes gave the value of an [accumulation function](https://morrison-lab.github.io/mds/calculus-ftc.html#def-accumulation-function) at $0$.
 >
@@ -266,7 +286,7 @@ Say which definition the step applies (Ezra, 2026-12-25). A reason that cites a 
 
 > **NOTE:**
 >
-> **Example 11 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
+> **Example 12 (Applying the definition of a vector before differentiating it)** Suppose the prediction error vector is defined as $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, and a derivation needs its derivative with respect to $\tilde{\beta}$.
 >
 > > ❌ $$\begin{aligned}
 > > \frac{\partial}{\partial \tilde{\beta}} \tilde{e}
@@ -292,7 +312,7 @@ When a step’s justification in the display names a definition or a [result](ht
 
 > **NOTE:**
 >
-> **Example 12 (Linking a step’s reason in the display)**  
+> **Example 13 (Linking a step’s reason in the display)**  
 >
 > Suppose a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation) needs $\E{aX + b}$ for a constant $a$ and a constant $b$.
 >
@@ -354,7 +374,7 @@ State the color key in words at the start of the derivation, so the derivation i
 
 > **NOTE:**
 >
-> **Example 13 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
+> **Example 14 (Coloring the two factors of a chain rule)** Writing the mean squared error as $\frac{1}{n} \tilde{e} \cdot \tilde{e}$, with $\tilde{e} = \Phi \tilde{\beta} - \tilde{y}$, the chain rule gives
 >
 > $$\frac{\partial}{\partial \tilde{\beta}} \text{MSE}(\tilde{\beta})
 > = \textcolor{blue}{\left(\frac{\partial}{\partial \tilde{\beta}} \tilde{e}\right)}
@@ -370,7 +390,7 @@ A chain such as $a = b = c$ on one line asks the reader to find where each step 
 
 > **NOTE:**
 >
-> **Example 14 (Splitting a chain into rows)**  
+> **Example 15 (Splitting a chain into rows)**  
 >
 > Consider a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of $\noutvars$ outcomes, with a [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\moutvar$ of outcomes, a matrix $\mcoef$ of coefficients, and a [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$ of [full column rank](https://morrison-lab.github.io/lads/linear-algebra-subspaces.html#def-full-column-rank), so that the [least squares solution](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) for each outcome is [unique](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#thm-qr-least-squares):
 >
@@ -396,7 +416,7 @@ Separate equations set side by side, such as $x = 1, \quad y = 2$, each have one
 
 > **NOTE:**
 >
-> **Example 15 (Setting a run of equations as a display)**  
+> **Example 16 (Setting a run of equations as a display)**  
 >
 > > ❌ The calls are $\operatorname{p}(3, 4) = 3 \cdot \operatorname{p}(3, 3)$, $\operatorname{p}(3, 3) = 3 \cdot \operatorname{p}(3, 2)$, $\operatorname{p}(3, 2) = 3 \cdot \operatorname{p}(3, 1)$, $\operatorname{p}(3, 1) = 3 \cdot \operatorname{p}(3, 0)$, and $\operatorname{p}(3, 0) = 1$. So $\operatorname{p}(3, 4) = 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 > >

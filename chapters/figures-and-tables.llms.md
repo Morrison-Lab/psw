@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:58:08 (PST)
+Last modified: 2026-12-30 19:53:48 (PST)
 
 > **NOTE:**
 >
@@ -236,7 +236,35 @@ Use the same label for a variable in every figure, table and paragraph, so a rea
 >
 > In R with `ggplot2`, set the axis and legend titles with `labs()`, and recode the category levels before plotting, for example with `forcats::fct_recode()`.
 
-## 4.2 Captions are captions, not headings
+## 4.2 Show each variable’s role in a figure of a model
+
+A model uses some variables to predict another. A reader who sees only a figure of the model cannot tell from the names which variable is which (Ezra, 2026-12-30). So show what each variable and each line does:
+
+- State each variable’s role in its axis title, or in a label on the figure: “Input: weight (pounds)”, not “Weight (pounds)”.
+- Draw a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule)’s decision boundary, the line where its [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) changes from one class to another, in a style that no other line in the figure uses.
+- Label the boundary with the class that the model predicts on each side.
+
+A line at a boundary and a line that marks a value of the outcome do different jobs. When both have the same style, the reader has to work out from the text which one is the boundary.
+
+> **NOTE:**
+>
+> **Example 7 (Predicting a day with high ozone)**  
+>
+> [Figure 6](#fig-variable-roles) uses R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). A day has high ozone when its ozone is above the median of the measured days. The [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts high ozone when the day’s highest temperature is above the median temperature. Panel (a) gives the two medians the same dashed line and does not say which variable predicts the other. Panel (b) labels the input and the output, draws the decision boundary as a solid line, and says what the classifier predicts on each side of it.
+>
+> [![Scatterplot of ozone against temperature, with ozone rising as temperature rises. A vertical and a horizontal dashed line look the same. The axis titles give only the names and the units.](figures-and-tables_files/figure-html/fig-variable-roles-1.png)](figures-and-tables_files/figure-html/fig-variable-roles-1.png "Figure 6 (a): ❌ Two dashed lines and no roles.")
+>
+> \(a\) ❌ Two dashed lines and no roles.
+>
+> [![The same scatterplot. A solid vertical line at 79 degrees has "predicts low" on its left and "predicts high" on its right. A dashed horizontal line is labeled as the median ozone. The axis titles say that temperature is the input and that ozone sets the output.](figures-and-tables_files/figure-html/fig-variable-roles-2.png)](figures-and-tables_files/figure-html/fig-variable-roles-2.png "Figure 6 (b): ✅ Roles and a labeled boundary.")
+>
+> \(b\) ✅ Roles and a labeled boundary.
+>
+> Figure 6: Only panel (b) says which variable is the input, which line is the classifier’s decision boundary, and what the classifier predicts on each side. Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York.
+
+A figure of a [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) with a numeric outcome has no decision boundary, and the first rule still applies to its axes. No check can tell which variable a model predicts from the code of a figure, so a reviewer reads the rendered figure for the roles and for the label on each side of the boundary.
+
+## 4.3 Captions are captions, not headings
 
 Give every figure and table a numbered caption, including those in the supplementary material. A table without a caption is incomplete, even when its contents are correct.
 
@@ -248,7 +276,7 @@ Attach each caption to its figure or table with your writing tool’s caption fe
 
 A heading posing as a caption usually appears in the table of contents, takes on heading styling, and is not attached to its figure. Its number is typed by hand, so it falls out of step with the real numbering when figures are added, removed, or reordered.
 
-## 4.3 Describe what the reader sees in a caption
+## 4.4 Describe what the reader sees in a caption
 
 The first sentence of a caption [says what the figure or table shows](#sec-scientific-figures). Word that sentence by what the reader can see:
 
@@ -269,17 +297,17 @@ When a figure has several panels, describe them in parallel:
 
 > **NOTE:**
 >
-> **Example 7 (Three captions for one figure)**  
+> **Example 8 (Three captions for one figure)**  
 >
-> [Figure 6](#fig-describe-what-is-visible) draws two [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model)s through the same ozone measurements, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Each caption is true:
+> [Figure 7](#fig-describe-what-is-visible) draws two [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model)s through the same ozone measurements, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Each caption is true:
 >
 > - ❌ “The model in panel (a) is [affine](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-affine-function) in temperature, and the model in panel (b) has a squared [term](https://morrison-lab.github.io/mds/algebra-sums.html#def-term).” The sentence says how the models are written, and the reader has to find what the squared term changes in the picture.
 > - ❌ “Panel (a) shows a straight line, and in panel (b) the points on cool days scatter around the curve.” The sentence describes the line in one panel and the points in the other, so the reader cannot compare the panels.
 > - ✅ “On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b).” The reader can find those points in both panels, and sees where the straight line fits badly.
 >
-> [![Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png)](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png "Figure 6: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term.")
+> [![Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png)](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png "Figure 7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term.")
 >
-> Figure 6: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares), and the model in panel (b) has a squared term.
+> Figure 7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares), and the model in panel (b) has a squared term.
 
 # 5 Combine panels with Quarto layout or in code
 
@@ -459,7 +487,7 @@ Ranking the rows emphasizes the relative positions of the entries, even when ran
 
 > **NOTE:**
 >
-> **Example 8 (The populations of the Pacific states)**  
+> **Example 9 (The populations of the Pacific states)**  
 >
 > R’s `state.x77` data give the estimated population of each US state in 1975.
 >

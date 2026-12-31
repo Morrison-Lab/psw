@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:58:08 (PST)
+Last modified: 2026-12-30 19:53:48 (PST)
 
 > **NOTE:**
 >
@@ -67,6 +67,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Give a term a symbol or a macro when it appears in two or more formulas](../chapters/defining-terms.llms.md#give-a-recurring-object-a-symbol). A term that appears only in words needs none.
 
 - [Define a new symbol directly from the objects it summarizes](../chapters/defining-terms.llms.md#define-a-symbol-by-its-literal-meaning), and prove each equivalent form as a result.
+
+- [Give a count its own symbol](../chapters/defining-terms.llms.md#give-a-count-its-own-symbol) before a rate or another formula that is built on the count.
 
 - [Pair each quantity named in prose with its symbol](../chapters/defining-terms.llms.md#pair-each-term-with-its-symbol), once in each div or passage, including each quantity in a chain of “of” phrases.
 
@@ -171,6 +173,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [State each assumption before the step that uses it](../chapters/derivations.llms.md#stating-assumptions-before-using-them), and list the assumptions apart from the names that you introduce.
 
 - [Use each verb for its own job](../chapters/derivations.llms.md#choosing-the-verb-for-each-step-let-suppose-by-and-denote): “let” introduces an object, “suppose” states a condition, “by” names the source of a consequence, and “denote” names notation.
+
+- [Introduce each symbol in its own sentence](../chapters/derivations.llms.md#introducing-a-symbol-in-its-own-sentence): “Let $\matr{\covmat}$ be the [covariance matrix](https://morrison-lab.github.io/pds/covariance-matrix.html#def-cov-vec-x) of the [random vector](https://morrison-lab.github.io/pds/random-vectors.html#def-random-vector) $\vX$”, not “With $\matr{\covmat}$ the covariance matrix of the random vector $\vX$”.
 
 - [Give the definitions and the data one paragraph, and the conclusions the next](../chapters/derivations.llms.md#separating-the-framing-from-the-conclusions).
 
@@ -520,6 +524,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Match the lengths, areas, and positions in a figure to the numbers](../chapters/figures-and-tables.llms.md#sec-misleading-scales): include zero on the axis of every ratio variable, plot a small difference itself, give compared panels the same limits, scale a circle’s area, not its radius, by the value, and use bars or dots, not a pie chart, to compare parts.
 - [Pick the kind of color map by the kind of data](../chapters/figures-and-tables.llms.md#sec-color-maps): sequential for low to high, diverging around a midpoint, and qualitative for unordered categories. Avoid the classic rainbow map for values that run from low to high.
 - [Label variables in plain words](../chapters/figures-and-tables.llms.md#label-variables-in-plain-words) in figures and tables.
+- [Show each variable’s role in a figure of a model](../chapters/figures-and-tables.llms.md#sec-variable-roles): say in the axis titles which variable is the input and which is the output, draw a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule)’s decision boundary in its own style, and label what the classifier predicts on each side.
 - [Attach a numbered caption to every figure and table](../chapters/figures-and-tables.llms.md#captions-are-captions-not-headings) with your writing tool’s caption feature, never as a heading.
 - [Describe what the reader sees](../chapters/figures-and-tables.llms.md#sec-describe-what-is-visible) in a caption’s first sentence, not only a property of the model or the method:
   - In a graph, describe the points, lines, bars, or panels. In a diagram, describe the boxes and arrows. In a table, describe the rows and columns.

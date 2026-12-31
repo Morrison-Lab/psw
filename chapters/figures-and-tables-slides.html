@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 14:58:08 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 19:53:48 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -626,15 +626,59 @@ Figure&nbsp;5: A qualitative color map tells the four diets apart without rankin
 </blockquote>
 <p>In R with <code>ggplot2</code>, set the axis and legend titles with <code>labs()</code>, and recode the category levels before plotting, for example with <code>forcats::fct_recode()</code>.</p>
 </div>
-<h3 data-number="4.2" id="captions-are-captions-not-headings">
-<span class="header-section-number">4.2</span> Captions are captions, not headings</h3>
+<h3 data-number="4.2" id="sec-variable-roles">
+<span class="header-section-number">4.2</span> Show each variable’s role in a figure of a model</h3>
+</section><section class="slide level2"><!-- check-sources-record: allow: a section of an existing chapter, not a new page --><p>A model uses some variables to predict another. A reader who sees only a figure of the model cannot tell from the names which variable is which (Ezra, 2026-12-30). So show what each variable and each line does:</p>
+<ul>
+<li>State each variable’s role in its axis title, or in a label on the figure: “Input: weight (pounds)”, not “Weight (pounds)”.</li>
+<li>Draw a <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a>’s decision boundary, the line where its <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a> changes from one class to another, in a style that no other line in the figure uses.</li>
+<li>Label the boundary with the class that the model predicts on each side.</li>
+</ul>
+<p>A line at a boundary and a line that marks a value of the outcome do different jobs. When both have the same style, the reader has to work out from the text which one is the boundary.</p>
+<div id="exm-variable-roles" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Predicting a day with high ozone)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+<p><a href="#/fig-variable-roles" class="quarto-xref">Figure&nbsp;6</a> uses R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. A day has high ozone when its ozone is above the median of the measured days. The <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> predicts high ozone when the day’s highest temperature is above the median temperature. Panel (a) gives the two medians the same dashed line and does not say which variable predicts the other. Panel (b) labels the input and the output, draws the decision boundary as a solid line, and says what the classifier predicts on each side of it.</p>
+<div id="fig-variable-roles" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-variable-roles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Only panel (b) says which variable is the input, which line is the classifier’s decision boundary, and what the classifier predicts on each side. Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York.
+</figcaption><div aria-describedby="fig-variable-roles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-variable-roles" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-variable-roles-1" class="quarto-float quarto-figure quarto-figure-center" alt="Scatterplot of ozone against temperature, with ozone rising as temperature rises. A vertical and a horizontal dashed line look the same. The axis titles give only the names and the units.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-variable-roles-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) ❌ Two dashed lines and no roles.
+</figcaption><div aria-describedby="fig-variable-roles-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="figures-and-tables_files/figure-html/fig-variable-roles-1.png" class="lightbox" data-gallery="fig-variable-roles" title="Figure&nbsp;6&nbsp;(a): ❌ Two dashed lines and no roles."><img data-src="figures-and-tables_files/figure-html/fig-variable-roles-1.png" data-ref-parent="fig-variable-roles" alt="Scatterplot of ozone against temperature, with ozone rising as temperature rises. A vertical and a horizontal dashed line look the same. The axis titles give only the names and the units." width="432"></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-variable-roles" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-variable-roles-2" class="quarto-float quarto-figure quarto-figure-center" alt="The same scatterplot. A solid vertical line at 79 degrees has &quot;predicts low&quot; on its left and &quot;predicts high&quot; on its right. A dashed horizontal line is labeled as the median ozone. The axis titles say that temperature is the input and that ozone sets the output.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-variable-roles-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) ✅ Roles and a labeled boundary.
+</figcaption><div aria-describedby="fig-variable-roles-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="figures-and-tables_files/figure-html/fig-variable-roles-2.png" class="lightbox" data-gallery="fig-variable-roles" title="Figure&nbsp;6&nbsp;(b): ✅ Roles and a labeled boundary."><img data-src="figures-and-tables_files/figure-html/fig-variable-roles-2.png" data-ref-parent="fig-variable-roles" alt="The same scatterplot. A solid vertical line at 79 degrees has &quot;predicts low&quot; on its left and &quot;predicts high&quot; on its right. A dashed horizontal line is labeled as the median ozone. The axis titles say that temperature is the input and that ozone sets the output." width="432"></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<p>A figure of a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a> with a numeric outcome has no decision boundary, and the first rule still applies to its axes. No check can tell which variable a model predicts from the code of a figure, so a reviewer reads the rendered figure for the roles and for the label on each side of the boundary. <!-- no-figure: the figure of the boundary is @fig-variable-roles, earlier in this section --></p>
+<h3 data-number="4.3" id="captions-are-captions-not-headings">
+<span class="header-section-number">4.3</span> Captions are captions, not headings</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content --><p>Give every figure and table a numbered caption, including those in the supplementary material. A table without a caption is incomplete, even when its contents are correct.</p>
 <p>Attach each caption to its figure or table with your writing tool’s caption feature (in Quarto, the last line of a <code>#fig-</code> or <code>#tbl-</code> div), not as a section heading.</p>
 <p><strong>Poor caption</strong>: a section heading that reads “Supplementary Figure S43: Distribution of follow-up time”, placed above the figure</p>
 <p><strong>Better caption</strong>: “Distribution of follow-up time”, written as a caption attached to the figure, with its label and number generated by your writing tool rather than typed by hand (a supplementary “S” prefix may need extra setup in the tool)</p>
 <p>A heading posing as a caption usually appears in the table of contents, takes on heading styling, and is not attached to its figure. Its number is typed by hand, so it falls out of step with the real numbering when figures are added, removed, or reordered.</p>
-<h3 data-number="4.3" id="sec-describe-what-is-visible">
-<span class="header-section-number">4.3</span> Describe what the reader sees in a caption</h3>
+<h3 data-number="4.4" id="sec-describe-what-is-visible">
+<span class="header-section-number">4.4</span> Describe what the reader sees in a caption</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: a section of an existing chapter, not a new page --><p>The first sentence of a caption <a href="#/sec-scientific-figures">says what the figure or table shows</a>. Word that sentence by what the reader can see:</p>
 <ul>
 <li>in a graph, the points, lines, bars, and panels; <!-- check-term-links: allow: marks on a graph, not points in a space -->
@@ -652,9 +696,9 @@ Figure&nbsp;5: A qualitative color map tells the four diets apart without rankin
 <li>When one caption covers all the panels, <a href="#/sec-combine-panels">name each panel by its tag</a>, as in “panel (a)”.</li>
 </ul>
 <div id="exm-describe-what-is-visible" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Three captions for one figure)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Three captions for one figure)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
-<p><a href="#/fig-describe-what-is-visible" class="quarto-xref">Figure&nbsp;6</a> draws two <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a>s through the same ozone measurements, from R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. Each caption is true:</p>
+<p><a href="#/fig-describe-what-is-visible" class="quarto-xref">Figure&nbsp;7</a> draws two <a href="https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model" class="cross-site-xref">fitted model</a>s through the same ozone measurements, from R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> <span class="citation" data-cites="chambers1983graphical">(<a href="#/references" role="doc-biblioref" onclick="">Chambers et al. 1983</a>)</span>. Each caption is true:</p>
 <ul>
 <li>❌ “The model in panel (a) is <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-affine-function" class="cross-site-xref">affine</a> in temperature, and the model in panel (b) has a squared <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-term" class="cross-site-xref">term</a>.” The sentence says how the models are written, and the reader has to find what the squared term changes in the picture.</li>
 <li>❌ “Panel (a) shows a straight line, and in panel (b) the points on cool days scatter around the curve.” <!-- check-term-links: allow: marks on a graph, not points in a space --> The sentence describes the line in one panel and the points in the other, <!-- check-term-links: allow: marks on a graph, not points in a space --> so the reader cannot compare the panels.</li>
@@ -664,9 +708,9 @@ Figure&nbsp;5: A qualitative color map tells the four diets apart without rankin
 <div class="cell-output-display">
 <div id="fig-describe-what-is-visible" class="quarto-float quarto-figure quarto-figure-center" alt="Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-describe-what-is-visible-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>, and the model in panel (b) has a squared term.
+Figure&nbsp;7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by <a href="https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares" class="cross-site-xref">least squares</a>, and the model in panel (b) has a squared term.
 </figcaption><div aria-describedby="fig-describe-what-is-visible-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;6: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term."><img data-src="figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png" alt="Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply." width="624"></a>
+<a href="figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="Figure&nbsp;7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term."><img data-src="figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png" alt="Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply." width="624"></a>
 </div>
 </figure>
 </div>
@@ -880,7 +924,7 @@ Table&nbsp;2: Mean bill length and depth of the penguins with bill measurements,
 <p>Guidelines for tables in ecology ask for the first three rules <span class="citation" data-cites="remshard2023design">(<a href="#/references" role="doc-biblioref" onclick="">Remshard and Queenborough 2023</a>)</span>. The same paper checked the tables in published articles: “only 24% (n = 256) tables met the recommended right-flush alignment of numeric columns”. The guidance for British official statistics asks for alignment to the right, equal decimal places, and commas between thousands <span class="citation" data-cites="gaf2022tables">(<a href="#/references" role="doc-biblioref" onclick="">Government Analysis Function 2022</a>)</span>.</p>
 <p>Ranking the rows emphasizes the relative positions of the entries, even when random variation largely determines those positions <span class="citation" data-cites="gss2018tables">(<a href="#/references" role="doc-biblioref" onclick="">Government Statistical Service 2018, 10</a>)</span>. So when the differences between neighboring rows could be due to chance, keep a standard order instead, such as the one that earlier papers on the topic use.</p>
 <div id="exm-comparable-numbers" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (The populations of the Pacific states)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (The populations of the Pacific states)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
 <!-- no-figure: the example is about setting numbers in a table, so the reader compares two tables -->
 <p>R’s <code>state.x77</code> data give the estimated population of each US state in 1975. <!-- check-term-links: allow: the number of people in a state, not a statistical population --></p>

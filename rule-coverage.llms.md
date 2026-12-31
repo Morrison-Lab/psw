@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 14:58:08 (PST)
+Last modified: 2026-12-30 19:53:48 (PST)
 
 > **NOTE:**
 >
@@ -30,10 +30,10 @@ Each rule is in one of three groups:
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
 | [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 7 | 12 |
-| [Writing derivations](chapters/derivations.llms.md) | 6 | 4 | 3 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 8 | 12 |
+| [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
-| [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 3 |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **222** | **134** |
+| **All chapters** | **153** | **224** | **135** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -118,8 +118,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term directly, not as a modification of another term](chapters/defining-terms.llms.md#define-a-term-directly) | “with … replaced by” in a `#def-` div |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a count its own symbol](chapters/defining-terms.llms.md#give-a-count-its-own-symbol) | A fraction whose numerator is a sum with no symbol of its own |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Common pitfalls to avoid](chapters/defining-terms.llms.md#common-pitfalls-to-avoid) | A definition that uses its bold term again after “is” |
 | [Writing derivations](chapters/derivations.llms.md) | [Stating assumptions before using them](chapters/derivations.llms.md#stating-assumptions-before-using-them) | A step whose reason names an assumption that the text above it does not state |
+| [Writing derivations](chapters/derivations.llms.md) | [Introducing a symbol in its own sentence](chapters/derivations.llms.md#introducing-a-symbol-in-its-own-sentence) | A sentence that opens with “With” and a formula followed by “the” or “its” |
 | [Writing derivations](chapters/derivations.llms.md) | [Name a step by its standard rule](chapters/derivations.llms.md#name-a-step-by-its-standard-rule) | “split the sum”, “pull out the constant”, and similar informal reasons |
 | [Writing derivations](chapters/derivations.llms.md) | [Link each reason inside the math](chapters/derivations.llms.md#link-each-reason-inside-the-math) | A reason in a derivation that names a theorem or a definition and has no link |
 | [Writing derivations](chapters/derivations.llms.md) | [Color where a result is used](chapters/derivations.llms.md#color-where-a-result-is-used) | A colored result that loses its color in a later step |
@@ -344,6 +346,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing exercises](chapters/exercises.llms.md) | [Fade worked examples into exercises](chapters/exercises.llms.md#fade-worked-examples-into-exercises) |
 | [Writing exercises](chapters/exercises.llms.md) | [Revisit earlier units in later exercises](chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/figures-and-tables.llms.md#plot-against-the-input) |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Show each variable’s role in a figure of a model](chapters/figures-and-tables.llms.md#sec-variable-roles) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Describe what the reader sees in a caption](chapters/figures-and-tables.llms.md#sec-describe-what-is-visible) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Combine several figures with patchwork](chapters/figures-and-tables.llms.md#combine-several-figures-with-patchwork) |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | [Writing a quantity’s argument as what it depends on](chapters/functions-variables.llms.md#writing-a-quantitys-argument-as-what-it-depends-on) |
