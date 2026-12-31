@@ -1,0 +1,79 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+When you find a wrong value in your own work,
+correct the value itself.
+The same rule holds for a wrong table row, formula, or command.
+A warning beside the value is not a correction.
+A reader may copy the value and never see the warning.
+A coauthor who does see the warning may assume that the error has been dealt with.
+
+To decide what an error needs, ask one question:
+would a reader go wrong by using the value and skipping the text around it?
+If so, change the value.
+
+Keep a warning for a value that is right but needs a condition:
+
+- **The value is incomplete.**
+  For example, a count of this year's cases does not yet include December.
+- **The value holds only in some situations.**
+  For example, a command works only on Windows.
+  Name the situation in the warning.
+
+If you know that a value is wrong but not what the right one is,
+delete the value.
+Say in its place that it is missing, and why.
+
+Two kinds of file keep their wrong values:
+
+- **Raw data.**
+  Keep the file as it was recorded [@wilson2017good, Data management].
+  Correct the value in the code that prepares the data for analysis,
+  and tell readers to use the prepared file.
+- **A version that you already published.**
+  Publish a corrected version,
+  and name it in a warning on the old one.
+  The [Correct every copy that you control](published-corrections.qmd#correct-every-copy) section gives the steps. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-correct-the-value}
+
+# Correcting two flowers in a data file
+
+<!-- no-figure: the example compares lines of a data file; it has no data to plot -->
+
+The iris data give four measurements, in centimeters, of each of 150 flowers.
+The UCI Machine Learning Repository shares them in a file named [`iris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data).
+The repository's [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say that two of its rows differ from the paper by R. A. Fisher that published the data.
+The notes give the right values,
+but the file still had the wrong ones on December 31, 2026:
+
+> ❌ Rows 35 and 38 of the data file:
+>
+> ```
+> 4.9,3.1,1.5,0.1,Iris-setosa
+> 4.9,3.1,1.5,0.1,Iris-setosa
+> ```
+>
+> The notes, in a separate file:
+>
+> ```
+> The 35th sample should be: 4.9,3.1,1.5,0.2,"Iris-setosa"
+> where the error is in the fourth feature.
+> The 38th sample: 4.9,3.6,1.4,0.1,"Iris-setosa"
+> where the errors are in the second and third features.
+> ```
+>
+> ✅ Rows 35 and 38 of a corrected data file:
+>
+> ```
+> 4.9,3.1,1.5,0.2,Iris-setosa
+> 4.9,3.6,1.4,0.1,Iris-setosa
+> ```
+
+A program that reads `iris.data` gets the three wrong numbers and no warning.
+The Python package scikit-learn once shipped wrong values for two flowers.
+Its authors [corrected the values](https://scikit-learn.org/1.5/modules/generated/sklearn.datasets.load_iris.html) in version 0.20.
+The repository also holds a corrected file, [`bezdekIris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/bezdekIris.data),
+but the notes do not name it.
+
+:::
