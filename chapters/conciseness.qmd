@@ -49,7 +49,7 @@ the sentence would not say which disease the study was about.
 
 "We tested for an association" is shorter,
 but it lacks [conciseness](#def-conciseness):
-it does not tell the reader what was tested for an association with what.
+the reader needs to know which two things might be associated, and it does not name them.
 
 :::
 
