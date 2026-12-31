@@ -1,8 +1,8 @@
 <!-- check-sources-record: allow: an include partial with one writing rule, not a new page of course content -->
 A generic noun, such as "estimate", "probability", or "model", names a kind of object. <!-- check-term-links: allow: the quoted words stand for any generic noun -->
-It does not say which object of that kind the sentence is about.
+The noun does not say which object of that kind the sentence is about.
 Use the object's full name the first time that a div or a passage mentions the object,
-as in "the estimated [balanced accuracy](@lds:def-balanced-accuracy)".
+as in "the [estimated balanced accuracy](@lds:def-balanced-accuracy)".
 
 After that first mention, the number of objects of the same kind in the div or the passage decides the name:
 
@@ -15,17 +15,17 @@ After that first mention, the number of objects of the same kind in the div or t
 A link does not replace the name.
 The word "estimate" can link to the right definition,
 but a reader should not have to follow a link to learn what a sentence is about,
-and a reader of a printed copy cannot follow it.
+and a reader of a printed copy cannot follow the link.
 Make the full name the text of the link.
 
-A generic noun that refers back to a full name is not a [clipped term](inclusive-writing.qmd#do-not-clip-a-term).
-A clipped term drops words from a name, as "objective" does for "objective function".
+The short form is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
+The exception holds only while the div or the passage mentions one object of that kind.
 Some nouns have a stricter rule:
 [never write "the error" alone](statistical-terms.qmd#say-which-error).
 
 ::: {#exm-say-which-one}
 
-### Two estimates in one passage
+### Several estimates in one passage
 
 <!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
 <!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
@@ -33,21 +33,33 @@ Some nouns have a stricter rule:
 Suppose that a passage explains how to estimate the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule):
 the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
 
-> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of correct answers is an estimate of the probability of a correct answer.
+> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of test examples that the classifier classifies correctly is an estimate of that class's probability.
 > The [estimate](@sds:def-estimate) is the average of these sample proportions.
 >
-> ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of correct answers is an [estimate](@sds:def-estimate) of the probability of a correct answer.
+> ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of that class's probability.
 > The estimated balanced accuracy is the average of these sample proportions.
 
-The passage discusses two kinds of estimate:
-one for each class's probability, and one for the balanced accuracy.
-In the ❌ version, "the estimate" seems to mean the estimate in the sentence before it,
-which is one class's sample proportion, not an average of several.
+The passage discusses several estimates:
+one of each class's probability, and one of the balanced accuracy.
+In the ❌ version, the first sentence calls one class's sample proportion an estimate.
+A reader can take "the estimate" in the second sentence to mean that sample proportion,
+which is not an average of several proportions.
 The ✅ version says which estimate is the average.
 
-A passage that mentions only one estimate can use the short form:
+:::
 
-> ✅ The estimated balanced accuracy of the classifier is 0.63.
-> The estimate comes from 90 test examples.
+::: {#exm-one-estimate}
+
+### One estimate in a passage
+
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
+
+> ✅ We trained a [classifier](@sds:def-classification-rule) to detect heart disease.
+> Its [estimated balanced accuracy](@lds:def-balanced-accuracy) is 0.63.
+> The [estimate](@sds:def-estimate) comes from 90 test examples.
+
+The passage gives the full name first and mentions no other estimate,
+so "the estimate" can mean only the estimated balanced accuracy.
 
 :::

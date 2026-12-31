@@ -283,8 +283,8 @@ Do not leave out words that the reader must supply either,
 as in "the cost is convex", which leaves out "function" and what it is a function of.
 A leftover gap of this kind is a semantic ellipsis.
 An acronym or initialism, such as "MSE" for "mean squared error", is neither clipped nor elliptical, and this rule allows it.
-The rule also allows a generic noun, such as "the estimate",
-that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the passage.
+The one exception is a generic noun, such as "the estimate",
+that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 [Write the full phrase](word-choice.qmd#write-the-full-phrase) says when a clipped name is correct:
 only for the value of a function at a specific input.
 
