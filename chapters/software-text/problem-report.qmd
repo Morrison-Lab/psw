@@ -80,7 +80,7 @@ and leave out only what does not apply or what the reader already has:
    and say in words what is wrong in it.
 5. **What you expected.**
    Say what you expected instead, and why.
-   Without your expectation,
+   Without that statement,
    the reader may look at the output and find nothing wrong.
 6. **Versions.**
    Give the version of each program and package that the example or the steps use,
@@ -155,9 +155,9 @@ They use R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/d
 > Can anybody help?
 > A picture of my screen is attached.
 >
-> ✅ Title: `anova()` stops with an error for two linear models of the same data frame
+> ✅ Title: `anova()` stops with an error for two [linear model](@sds:def-linear-regression)s of the same data frame
 >
-> I want to test whether solar radiation improves a [linear model](@sds:def-linear-regression) of ozone
+> I want to test whether solar radiation improves a linear model of ozone
 > that already has temperature.
 >
 > ```{r}
