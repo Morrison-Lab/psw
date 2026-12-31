@@ -1,4 +1,4 @@
-Some definitions never show what the term's name refers to.
+Some definitions never show what the [term](defining-terms.qmd#def-term)'s name refers to.
 Say what it refers to in a remark right after the definition, and cite a source for it.
 A reader who cannot connect a name to its meaning has to memorize the pair.
 The remark is also the place to say that a name is misleading.
@@ -21,11 +21,12 @@ A remark after it can:
 > The name now covers models of any outcome, whether or not anything returns to an average.
 
 The remark tells the reader what the word once described,
-and it warns against looking for a return to an average in every regression model.
+and it warns against looking for a return to an average in every [regression model](@rme:def-regression-model).
 
 :::
 
-If the name is a person's name, say who the person is, with a link.
+If the name is a person's name,
+say who the person is, with a link.
 When several equivalent definitions are available,
 first [choose the one that the name means](#choose-the-definition-the-name-means).
 That choice can make the remark unnecessary.

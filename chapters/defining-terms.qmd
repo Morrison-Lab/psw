@@ -161,6 +161,12 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
+### Say what a name refers to when the definition does not show it {#explain-the-name}
+
+{{< include defining-terms/explain-the-name.qmd >}}
+
+{{< slidebreak >}}
+
 ## Wording the definition {#wording-the-definition}
 
 ### Open a definition with the bold term as its subject {#open-with-the-term}
@@ -204,12 +210,6 @@ Follow these principles when introducing new terms.
 ### Among equivalent definitions, choose the one that the name means {#choose-the-definition-the-name-means}
 
 {{< include defining-terms/choose-the-definition-the-name-means.qmd >}}
-
-{{< slidebreak >}}
-
-### Say what a name refers to when the definition does not show it {#explain-the-name}
-
-{{< include defining-terms/explain-the-name.qmd >}}
 
 {{< slidebreak >}}
 

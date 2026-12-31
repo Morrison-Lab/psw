@@ -1,6 +1,8 @@
-The first sentence that mentions a particular object should introduce that object with "a" or "an" (Ezra, 2026-12-30).
+A particular object needs an introduction (Ezra, 2026-12-30).
+Introduce it, in the first sentence that mentions it, with "a" or "an".
 Later sentences can then call it "the ...".
-Follow this order even when the rest of the first sentence says exactly which object it is.
+Follow this order
+even when the rest of the first sentence says exactly which object it is.
 Give the object its symbol in the first sentence too, usually with ["let"](derivations.qmd#introducing-a-symbol-in-its-own-sentence).
 
 A link to a definition does not introduce an object.

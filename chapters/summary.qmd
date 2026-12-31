@@ -222,7 +222,7 @@ Follow its link for the reasons and the exceptions.
   and link the phrase to it when the two are in different divs or passages.
   In a div, name a referent that sits outside the div instead of writing "it" or "they" for the referent.
 - [Introduce an object with "a" before you call it "the"](referring-to-terms.qmd#introduce-an-object-with-a): <!-- check-title-references: allow: the entry states the rule itself -->
-  "Let $\classrule$ be a classifier that ...", and then "the classifier".
+  "Let $\classrule$ be a [classifier](@sds:def-classification-rule) with ...", and then "the classifier".
 - [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
   "a minimizer" until there is exactly one, "the minimizer" after.
 - [Write "so" or "therefore" only before an entailment](referring-to-terms.qmd#use-a-deductive-connective-only-before-an-entailment)
