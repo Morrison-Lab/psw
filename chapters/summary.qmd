@@ -1492,7 +1492,7 @@ Follow its link for the reasons and the exceptions.
     For unfinished work, it is the question and how far the work has come.
     If you show early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
     say what they cover and what could change,
-    and keep a running trial's results confidential. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    and follow the rule above on a randomized trial that has not reached its planned primary analysis. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   - Find out whether your time includes the questions.
     If it does, subtract the minutes for them.
     Plan at most one slide for each minute that remains.
@@ -1509,6 +1509,7 @@ Follow its link for the reasons and the exceptions.
   A backup slide's title can name its content instead.
 - [Answer the audience's questions](slides-posters-figures.qmd#audience-questions) <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   with the answer first, then the one reason that matters most.
+  Then stop.
   - Before the talk, list the questions that you expect,
     and make a backup slide for each one that needs a figure or a table.
   - Repeat a question that the room may not have heard.

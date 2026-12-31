@@ -17,7 +17,7 @@ Decide what to leave out before you make any slides:
      If you show early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
      follow the rules for them in the section on the [conference abstract](#conference-abstract):
      say what they cover and what could still change,
-     and keep a running trial's results confidential. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+     and keep a running trial's results confidential unless that section allows you to show them. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 2. **Count the minutes:**
    find out whether your time includes the questions.
    If it does, subtract the minutes that you will leave for them.
@@ -88,6 +88,8 @@ Each animal received vitamin C at one of three doses,
 from orange juice or from ascorbic acid.
 The outcome is the length of the cells that grow teeth,
 in a unit that the data's help page does not name.
+Suppose that the team planned to compare the two sources at each dose,
+and later added an analysis of variance as a check.
 The conference gives each talk 10 minutes,
 and the team leaves 2 of them for questions,
 so the talk has at most 8 slides.

@@ -379,7 +379,7 @@ preliminary-data,Say what your earlier data imply for the plan,research-proposal
 each-possible-answer,Say what you would conclude from each possible answer,research-proposals.qmd,each-possible-answer,2026-12-28,psw#1101,,,,no
 same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
 conference-abstract,Write a conference abstract that stands alone,slides-posters-figures.qmd,conference-abstract,2026-12-31,psw#1155,,,,"A conference abstract that says ""results will be discussed"" or leaves out the main number that the study has"
-plan-a-talk,Plan a talk around one message,slides-posters-figures.qmd,plan-a-talk,2026-12-31,psw#1168,,,,"A deck with more slides than minutes, or a last slide that says only ""Questions?"""
+plan-a-talk,Plan a talk around one message,slides-posters-figures.qmd,plan-a-talk,2026-12-31,psw#1168,,,,"A deck with more slides than minutes, or a closing slide that says only ""Questions?"""
 audience-questions,Answer the audience's questions,slides-posters-figures.qmd,audience-questions,2026-12-31,psw#1168,,,,no
 sec-slide-deck-guidelines,Guidelines for slide decks,slides-posters-figures.qmd,sec-slide-deck-guidelines,2026-10-12,psw#167,,,,"A slide that holds too many words, or a deck with no slide numbers"
 sec-poster-guidelines,Guidelines for posters,slides-posters-figures.qmd,sec-poster-guidelines,2026-12-25,psw#954,,,,A poster with too many words or with small text
