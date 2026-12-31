@@ -30,8 +30,6 @@ without losing part of that information or making it harder to understand
 
 :::
 
-This book usually calls the quality [conciseness](#def-conciseness), not "concision". <!-- check-term-links: allow: the quoted name, and the same line links the term -->
-
 {{< slidebreak >}}
 
 ::: {#exm-conciseness}
@@ -61,6 +59,8 @@ and the sentence does not name them.
 :::
 
 {{< slidebreak >}}
+
+This book usually calls the quality [conciseness](#def-conciseness), not "concision". <!-- check-term-links: allow: the quoted name, and the same line links the term -->
 
 Every word should serve a purpose.
 Eliminate redundancy and verbosity.
