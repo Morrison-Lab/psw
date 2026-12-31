@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 08:05:31 (PST)
+Last modified: 2026-12-31 08:25:58 (PST)
 
 > **NOTE:**
 >
@@ -58,11 +58,11 @@ Each rule is in one of three groups:
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
-| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 5 |
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **230** | **136** |
+| **All chapters** | **153** | **230** | **137** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -434,6 +434,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [State every hypothesis that the result needs](chapters/theorems.llms.md#state-every-hypothesis-that-the-result-needs) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Repeat the wording of parallel results, then point out the difference](chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Choose the proof that fits the claim](chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | [State a proof’s main idea first](chapters/theorems.llms.md#state-a-proofs-main-idea-first) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Frame a result as a case of a standard result, and cite it](chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it) |
 | [Word choice](chapters/word-choice.llms.md) | [Check a sentence again after you make it more precise](chapters/word-choice.llms.md#recheck-precise-sentences) |
 | [Word choice](chapters/word-choice.llms.md) | [Choose each preposition on purpose](chapters/word-choice.llms.md#choose-each-preposition-on-purpose) |

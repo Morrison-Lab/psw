@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 08:05:31 (PST)
+Last modified: 2026-12-31 08:25:58 (PST)
 
 > **NOTE:**
 >
@@ -299,6 +299,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Word parallel results the same way](../chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference), and then say what differs.
 
 - [Write a direct proof](../chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) rather than a proof by contradiction, where a direct proof will do.
+
+- [Open a proof with its main idea](../chapters/theorems.llms.md#state-a-proofs-main-idea-first), in one sentence: the fact from which the rest follows by standard steps. State the fact itself, not “the idea of this proof is …”. Build the shortest complete proof from that sentence: add a step only when it answers a question that the reader would ask, and still show each operation. When a proof needs two ideas, open each part with its own. Before you repair a proof, write down the idea of the old version, and change only the step that fails. If the idea itself fails, tell your coauthors why before you replace it, and then tell them what the new proof leaves out. A proof that only cites a solution or another result needs no such sentence, but the solution of its own exercise opens with the idea.
 
 - [State a step that a reader could reuse as a result of its own](../chapters/theorems.llms.md#cite-each-reusable-step-as-its-own-result), and cite it instead of deriving it inside a proof or a solution.
 

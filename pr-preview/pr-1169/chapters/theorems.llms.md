@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 08:05:31 (PST)
+Last modified: 2026-12-31 08:25:58 (PST)
 
 > **NOTE:**
 >
@@ -182,19 +182,81 @@ No check can decide that two results are parallel, so this stays a writing rule 
 
 # 2 Proving and citing results
 
-These rules cover the choice of a proof and what the proof may cite.
+These rules cover how to choose, open, and repair a proof, and what the proof may cite.
 
 ## 2.1 Choose the proof that fits the claim
 
 Do not use proof by contradiction where a direct proof will do. A worked example in the notes of a Stanford course on mathematical writing proves a lemma both ways ([Knuth et al. 1987](#ref-knuth1987mathematical)). The direct proof is shorter, and it does not assume that the entries are integers or restate their ordering.
 
-## 2.2 Cite results, not solutions
+## 2.2 State a proof’s main idea first
+
+Before you write a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), write its main idea in one sentence: the fact from which the rest of the proof follows by standard steps. Then open the proof with that sentence, so that the reader learns why the [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) is true as well as that it is true. Lamport puts a sketch of the steps before his example proof for a similar reason: the sketch “serves as a ‘road map’ to the proof, helping the reader understand intuitively why the proof works” ([Lamport 1993, 3](#ref-lamport1993proof)).
+
+- **State the fact itself.** Write “If a variable equals a number, then the variable is also at least that number”, not “The idea of this proof is to simplify the [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression)”.
+- **Build the shortest complete proof from the idea.** Ask whether that sentence and one display already prove the result. Add another step only when you can name the reader’s question that the step answers. Knuth gave his students a similar goal when he asked them to simplify a proof: “Try to recast the proof so that the idea of the proof remains the same, but the proof gets shorter” ([Knuth et al. 1987, 42](#ref-knuth1987mathematical)). A short proof still shows each operation that it does, as the [One operation per step](../chapters/derivations.llms.md#one-operation-per-step) section asks.
+- **Give each idea its own place.** When a proof needs two ideas, open each part of the proof with the idea that the part uses. If another argument could use one of the parts, [state that part as a result of its own](#cite-each-reusable-step-as-its-own-result).
+- **Keep the idea when you repair the proof.** Before you repair a proof, write the main idea of the old version in one sentence. Then change only the step that fails. If the idea itself fails, tell your coauthors why before you replace it. After you replace it, compare the whole old proof with the new one, and tell your coauthors what you left out, such as the name of a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem).
+
+A proof that only cites a solution or another result needs no such sentence. When a proof cites the solution of its own exercise, open that solution with the main idea instead.
+
+> **NOTE:**
+>
+> **Example 10 (Opening a proof with the fact that makes it work)**  
+>
+> Let $\Rvar$ be a [discrete random variable](https://morrison-lab.github.io/pds/random-variables.html#def-discrete-rv), such as the number of the visit at which a patient leaves a study. Let $\rvar$ be a value that $\Rvar$ takes with positive [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability). The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) to prove is that the [discrete-time hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-discrete-hazard) of $\Rvar$ at $\rvar$, $\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$, equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
+>
+> > ❌ **Proof.** By the definition of [conditional probability](https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob), the discrete-time hazard is $\Prf{\Rvar = \rvar, \Rvar \ge \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$. The numerator is a sum over the values $\rvar'$ of $\Rvar$ that are at least $\rvar$:
+> >
+> > $$\begin{aligned}
+> > &\Prf{\Rvar = \rvar, \Rvar \ge \rvar}\\
+> > &= \sum_{\rvar' \ge \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+> > && \text{(additivity)}\\
+> > &= \Prf{\Rvar = \rvar, \Rvar = \rvar}\\
+> > &\quad + \sum_{\rvar' > \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+> > && \text{(separate a term)}\\
+> > &= \Prf{\Rvar = \rvar, \Rvar = \rvar} + 0
+> > && \text{(disjoint events)}\\
+> > &= \Prf{\Rvar = \rvar, \Rvar = \rvar}
+> > && \text{(adding zero)}\\
+> > &= \Prf{\Rvar = \rvar}.
+> > && \text{(repeated event)}
+> > \end{aligned}
+> > \tag{3}$$
+> >
+> > ✅ **Proof.** If $\Rvar$ equals $\rvar$, then $\Rvar$ is also at least $\rvar$, so the [event](https://morrison-lab.github.io/pds/probability-basics.html#def-event) “$\Rvar = \rvar$ and $\Rvar \ge \rvar$” is the event “$\Rvar = \rvar$”. Apply the definition of [conditional probability](https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob), and then replace the joint event with the single one:
+> >
+> > $$\begin{aligned}
+> > \condPr{\Rvar = \rvar}{\Rvar \ge \rvar}
+> > &= \frac{\Prf{\Rvar = \rvar, \Rvar \ge \rvar}}{\Prf{\Rvar \ge \rvar}}\\
+> > &= \frac{\Prf{\Rvar = \rvar}}{\Prf{\Rvar \ge \rvar}}.
+> > \end{aligned}
+> > \tag{4}$$
+>
+> Both proofs are correct. The ❌ proof takes five steps to simplify the numerator, and it never says why the numerator is so simple. The ✅ proof says why in its first sentence, and one display finishes it.
+
+> **NOTE:**
+>
+> **Example 11 (Repairing a proof without replacing its idea)**  
+>
+> Let $\Rvar$ now be a [continuous random variable](https://morrison-lab.github.io/pds/random-variables.html#def-continuous-rv). Suppose that its [density](https://morrison-lab.github.io/pds/random-variables.html#def-pdf) is [continuous](https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous) at $\rvar$, and that the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\Prf{\Rvar \ge \rvar}$ is positive. The [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) to prove is that the [hazard](https://morrison-lab.github.io/pds/survival-hazard.html#def-hazard) of $\Rvar$ at $\rvar$ equals the density at $\rvar$ divided by $\Prf{\Rvar \ge \rvar}$. The hazard is defined with a [limit](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-limit): take the probability that $\Rvar$ falls in a short [interval](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-interval) that starts at $\rvar$, given $\Rvar \ge \rvar$, divide that probability by the length of the interval, and let that length shrink to zero.
+>
+> A draft copies the ✅ proof of [Example 10](#exm-proof-main-idea). The display does not give the hazard here, because the [event](https://morrison-lab.github.io/pds/probability-basics.html#def-event) “$\Rvar = \rvar$” has probability zero for a continuous random variable.
+>
+> > ❌ Find the [conditional probability](https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob) that $\Rvar$ lies beyond the interval, and subtract it from 1. Divide by the length of the interval, and take the limit. The limit is minus the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) of the [survival function](https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn), divided by $\Prf{\Rvar \ge \rvar}$. Minus that derivative is the density.
+> >
+> > ✅ If $\Rvar$ falls in an interval that starts at $\rvar$, then $\Rvar$ is also at least $\rvar$, so the condition $\Rvar \ge \rvar$ drops out of the numerator of the [conditional probability](https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob). Divide by the length of the interval, and take the limit. The probability of the interval, divided by its length, tends to the density. The denominator $\Prf{\Rvar \ge \rvar}$ does not change.
+>
+> Both revisions prove the result. The ❌ revision no longer says why the numerator is simple, and it adds a subtraction and a derivative that the proof does not need. The ✅ revision keeps the idea and applies it to a new event. It adds only the division and the limit that the definition of the hazard requires.
+
+No check can tell what the main idea of a proof is, so this rule stays a writing rule that review enforces.
+
+## 2.3 Cite results, not solutions
 
 A proof, or any derivation that supports a result, never cites a solution to an exercise. A solution answers an exercise for the reader who attempted the exercise, so the solution is not a result that other arguments can build on. Follow each solution that contains a reusable result with a result div (a theorem, lemma, corollary or proposition) that states the claim. The test is whether the solution contains a result that other arguments could use, not whether any later argument currently relies on it. Cite that result div in every argument that uses the claim.
 
 > **NOTE:**
 >
-> **Example 10 (Citing a result div)**  
+> **Example 12 (Citing a result div)**  
 >
 > > ❌ **Proof.** By Solution 9 and Solution 10, the claim holds.
 > >
@@ -208,13 +270,13 @@ The one exception to the citation rule follows from that pairing: the proof of t
 
 The `check-solution-citations` workflow in [`Morrison-Lab/gha`](https://github.com/Morrison-Lab/gha) flags a `@sol-` cross-reference inside a proof or result div. It lets a one-line proof with one citation pass. For a one-line proof that cites several parts of the paired solution, the HTML comment `<!-- check-solution-citations: allow -->` on that line tells the workflow to skip that line. Quarto removes the comment from the rendered page. The workflow does not check prose outside proof and result divs, but the rule still applies there.
 
-## 2.3 Cite each reusable step as its own result
+## 2.4 Cite each reusable step as its own result
 
 Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.
 
 > **NOTE:**
 >
-> **Example 11 (Citing a step instead of deriving it)**  
+> **Example 13 (Citing a step instead of deriving it)**  
 >
 > > ❌ **Proof.** By the chain rule, $\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)$, where $\resid_i$ is the residual and $\vfeatmap(\vx_i)$ the design vector, and summing over $i$ gives the claim.
 > >
@@ -226,13 +288,13 @@ No div repeats reasoning that it could cite instead. Two arguments that share a 
 
 No check can decide whether a step is reusable, so this rule stays a writing rule that review enforces. The `check-solution-citations` workflow covers only the citation of solutions.
 
-## 2.4 Frame a result as a case of a standard result, and cite it
+## 2.5 Frame a result as a case of a standard result, and cite it
 
 When a new [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about [estimators](https://morrison-lab.github.io/sds/estimation.html#def-estimator).
 
 > **NOTE:**
 >
-> **Example 12 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
+> **Example 14 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)**  
 >
 > > ❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero.
 > >
@@ -249,3 +311,5 @@ Back to top
 Halmos, Paul R. 1970. “How to Write Mathematics.” *L’Enseignement Mathématique* 16. <https://doi.org/10.5169/seals-43857>.
 
 Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. *Mathematical Writing*. <https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf>.
+
+Lamport, Leslie. 1993. *How to Write a Proof*. Research Report No. 94. Digital Equipment Corporation, Systems Research Center. <https://www.microsoft.com/en-us/research/publication/how-to-write-a-proof/>.

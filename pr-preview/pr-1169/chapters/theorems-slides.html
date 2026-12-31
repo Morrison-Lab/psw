@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 08:05:31 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 08:25:58 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -471,7 +471,7 @@
 </section>
 <section class="slide level2">
 
-<p>These rules cover the choice of a proof and what the proof may cite.</p>
+<p>These rules cover how to choose, open, and repair a proof, and what the proof may cite.</p>
 </section>
 <section class="slide level2">
 
@@ -483,13 +483,73 @@
 </section>
 <section class="slide level2">
 
-<h3 data-number="2.2" id="cite-results-not-solutions"><span class="header-section-number">2.2</span> Cite results, not solutions</h3>
+<h3 data-number="2.2" id="state-a-proofs-main-idea-first"><span class="header-section-number">2.2</span> State a proof’s main idea first</h3>
+</section>
+<section class="slide level2">
+
+<p>Before you write a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof" class="cross-site-xref">proof</a>, write its main idea in one sentence: the fact from which the rest of the proof follows by standard steps. Then open the proof with that sentence, so that the reader learns why the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> is true as well as that it is true. Lamport puts a sketch of the steps before his example proof for a similar reason: the sketch “serves as a ‘road map’ to the proof, helping the reader understand intuitively why the proof works” <span class="citation" data-cites="lamport1993proof">(<a href="#/references" role="doc-biblioref" onclick="">Lamport 1993, 3</a>)</span>.</p>
+<ul>
+<li><strong>State the fact itself.</strong> Write “If a variable equals a number, then the variable is also at least that number”, not “The idea of this proof is to simplify the <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression" class="cross-site-xref">expression</a>”.</li>
+<li><strong>Build the shortest complete proof from the idea.</strong> Ask whether that sentence and one display already prove the result. Add another step only when you can name the reader’s question that the step answers. Knuth gave his students a similar goal when he asked them to simplify a proof: “Try to recast the proof so that the idea of the proof remains the same, but the proof gets shorter” <span class="citation" data-cites="knuth1987mathematical">(<a href="#/references" role="doc-biblioref" onclick="">Knuth et al. 1987, 42</a>)</span>. A short proof still shows each operation that it does, as the <a href="../chapters/derivations.html#one-operation-per-step">One operation per step</a> section asks.</li>
+<li><strong>Give each idea its own place.</strong> When a proof needs two ideas, open each part of the proof with the idea that the part uses. If another argument could use one of the parts, <a href="#/cite-each-reusable-step-as-its-own-result">state that part as a result of its own</a>.</li>
+<li><strong>Keep the idea when you repair the proof.</strong> Before you repair a proof, write the main idea of the old version in one sentence. Then change only the step that fails. If the idea itself fails, tell your coauthors why before you replace it. After you replace it, compare the whole old proof with the new one, and tell your coauthors what you left out, such as the name of a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem" class="cross-site-xref">theorem</a>.</li>
+</ul>
+<p>A proof that only cites a solution or another result needs no such sentence. When a proof cites the solution of its own exercise, open that solution with the main idea instead.</p>
+<div id="exm-proof-main-idea" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Opening a proof with the fact that makes it work)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two proofs, so there is no data, model, or result to plot -->
+<p>Let <span class="math inline">\(\Rvar\)</span> be a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-discrete-rv" class="cross-site-xref">discrete random variable</a>, such as the number of the visit at which a patient leaves a study. Let <span class="math inline">\(\rvar\)</span> be a value that <span class="math inline">\(\Rvar\)</span> takes with positive <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a>. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> to prove is that the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-discrete-hazard" class="cross-site-xref">discrete-time hazard</a> of <span class="math inline">\(\Rvar\)</span> at <span class="math inline">\(\rvar\)</span>, <span class="math inline">\(\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}\)</span>, equals <span class="math inline">\(\Prf{\Rvar = \rvar}\)</span> divided by <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span>.</p>
+<blockquote>
+<p>❌ <strong>Proof.</strong> By the definition of <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob" class="cross-site-xref">conditional probability</a>, the discrete-time hazard is <span class="math inline">\(\Prf{\Rvar = \rvar, \Rvar \ge \rvar}\)</span> divided by <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span>. The numerator is a sum over the values <span class="math inline">\(\rvar'\)</span> of <span class="math inline">\(\Rvar\)</span> that are at least <span class="math inline">\(\rvar\)</span>:</p>
+<p><span id="eq-proof-idea-missing"><span class="math display">\[
+\begin{aligned}
+&amp;\Prf{\Rvar = \rvar, \Rvar \ge \rvar}\\
+&amp;= \sum_{\rvar' \ge \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+&amp;&amp; \text{(additivity)}\\
+&amp;= \Prf{\Rvar = \rvar, \Rvar = \rvar}\\
+&amp;\quad + \sum_{\rvar' &gt; \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+&amp;&amp; \text{(separate a term)}\\
+&amp;= \Prf{\Rvar = \rvar, \Rvar = \rvar} + 0
+&amp;&amp; \text{(disjoint events)}\\
+&amp;= \Prf{\Rvar = \rvar, \Rvar = \rvar}
+&amp;&amp; \text{(adding zero)}\\
+&amp;= \Prf{\Rvar = \rvar}.
+&amp;&amp; \text{(repeated event)}
+\end{aligned}
+\tag{3}\]</span></span></p>
+<p>✅ <strong>Proof.</strong> If <span class="math inline">\(\Rvar\)</span> equals <span class="math inline">\(\rvar\)</span>, then <span class="math inline">\(\Rvar\)</span> is also at least <span class="math inline">\(\rvar\)</span>, so the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-event" class="cross-site-xref">event</a> “<span class="math inline">\(\Rvar = \rvar\)</span> and <span class="math inline">\(\Rvar \ge \rvar\)</span>” is the event “<span class="math inline">\(\Rvar = \rvar\)</span>”. Apply the definition of <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob" class="cross-site-xref">conditional probability</a>, and then replace the joint event with the single one:</p>
+<p><span id="eq-proof-idea-first"><span class="math display">\[
+\begin{aligned}
+\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}
+&amp;= \frac{\Prf{\Rvar = \rvar, \Rvar \ge \rvar}}{\Prf{\Rvar \ge \rvar}}\\
+&amp;= \frac{\Prf{\Rvar = \rvar}}{\Prf{\Rvar \ge \rvar}}.
+\end{aligned}
+\tag{4}\]</span></span></p>
+</blockquote>
+<p>Both proofs are correct. The ❌ proof takes five steps to simplify the numerator, and it never says why the numerator is so simple. The ✅ proof says why in its first sentence, and one display finishes it.</p>
+</div>
+<div id="exm-proof-repair" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Repairing a proof without replacing its idea)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two revisions of a proof in words, so there is no data, model, or result to plot -->
+<p>Let <span class="math inline">\(\Rvar\)</span> now be a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-continuous-rv" class="cross-site-xref">continuous random variable</a>. Suppose that its <a href="https://morrison-lab.github.io/pds/random-variables.html#def-pdf" class="cross-site-xref">density</a> is <a href="https://morrison-lab.github.io/mds/calculus-integration.html#def-continuous" class="cross-site-xref">continuous</a> at <span class="math inline">\(\rvar\)</span>, and that the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span> is positive. The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> to prove is that the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-hazard" class="cross-site-xref">hazard</a> of <span class="math inline">\(\Rvar\)</span> at <span class="math inline">\(\rvar\)</span> equals the density at <span class="math inline">\(\rvar\)</span> divided by <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span>. The hazard is defined with a <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-limit" class="cross-site-xref">limit</a>: take the probability that <span class="math inline">\(\Rvar\)</span> falls in a short <a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-interval" class="cross-site-xref">interval</a> that starts at <span class="math inline">\(\rvar\)</span>, given <span class="math inline">\(\Rvar \ge \rvar\)</span>, divide that probability by the length of the interval, and let that length shrink to zero.</p>
+<p>A draft copies the ✅ proof of <a href="#/exm-proof-main-idea" class="quarto-xref">Example&nbsp;10</a>. The display does not give the hazard here, because the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-event" class="cross-site-xref">event</a> “<span class="math inline">\(\Rvar = \rvar\)</span>” has probability zero for a continuous random variable.</p>
+<blockquote>
+<p>❌ Find the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob" class="cross-site-xref">conditional probability</a> that <span class="math inline">\(\Rvar\)</span> lies beyond the interval, and subtract it from 1. Divide by the length of the interval, and take the limit. The limit is minus the <a href="https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative" class="cross-site-xref">derivative</a> of the <a href="https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn" class="cross-site-xref">survival function</a>, divided by <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span>. Minus that derivative is the density.</p>
+<p>✅ If <span class="math inline">\(\Rvar\)</span> falls in an interval that starts at <span class="math inline">\(\rvar\)</span>, then <span class="math inline">\(\Rvar\)</span> is also at least <span class="math inline">\(\rvar\)</span>, so the condition <span class="math inline">\(\Rvar \ge \rvar\)</span> drops out of the numerator of the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-conditional-prob" class="cross-site-xref">conditional probability</a>. Divide by the length of the interval, and take the limit. The probability of the interval, divided by its length, tends to the density. The denominator <span class="math inline">\(\Prf{\Rvar \ge \rvar}\)</span> does not change.</p>
+</blockquote>
+<p>Both revisions prove the result. The ❌ revision no longer says why the numerator is simple, and it adds a subtraction and a derivative that the proof does not need. The ✅ revision keeps the idea and applies it to a new event. It adds only the division and the limit that the definition of the hazard requires.</p>
+</div>
+<p>No check can tell what the main idea of a proof is, so this rule stays a writing rule that review enforces.</p>
+</section>
+<section class="slide level2">
+
+<h3 data-number="2.3" id="cite-results-not-solutions"><span class="header-section-number">2.3</span> Cite results, not solutions</h3>
 </section>
 <section class="slide level2">
 
 <p>A proof, or any derivation that supports a result, never cites a solution to an exercise. A solution answers an exercise for the reader who attempted the exercise, so the solution is not a result that other arguments can build on. Follow each solution that contains a reusable result with a result div (a theorem, lemma, corollary or proposition) that states the claim. The test is whether the solution contains a result that other arguments could use, not whether any later argument currently relies on it. Cite that result div in every argument that uses the claim.</p>
 <div id="exm-cite-results" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Citing a result div)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Citing a result div)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two proofs in words, so there is no data, model, or result to plot -->
 <blockquote>
 <p>❌ <strong>Proof.</strong> By Solution 9 and Solution 10, the claim holds.</p>
@@ -503,14 +563,14 @@
 </section>
 <section class="slide level2">
 
-<h3 data-number="2.3" id="cite-each-reusable-step-as-its-own-result"><span class="header-section-number">2.3</span> Cite each reusable step as its own result</h3>
+<h3 data-number="2.4" id="cite-each-reusable-step-as-its-own-result"><span class="header-section-number">2.4</span> Cite each reusable step as its own result</h3>
 </section>
 <section class="slide level2">
 
 <p><span id="keep-each-div-minimal-cite-never-inline"></span></p>
 <p>Every result div states one result and every solution div answers one exercise, and each does no more. When a proof or a solution needs a step that a reader could use elsewhere, state that step as its own result div, preceded by its exercise and solution, and cite that result div. Never derive the step inline. A solution decomposes the same way: each solution is the smallest argument that answers its exercise, and it cites result divs for the steps that other arguments also use.</p>
 <div id="exm-never-inline" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 13 (Citing a step instead of deriving it)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two proofs in words, so there is no data, model, or result to plot -->
 <blockquote>
 <p>❌ <strong>Proof.</strong> By the chain rule, <span class="math inline">\(\gradwrt{\vcoef}{\resid_i^2} = 2 \resid_i \vfeatmap(\vx_i)\)</span>, where <span class="math inline">\(\resid_i\)</span> is the residual and <span class="math inline">\(\vfeatmap(\vx_i)\)</span> the design vector, and summing over <span class="math inline">\(i\)</span> gives the claim.</p>
@@ -523,13 +583,13 @@
 </section>
 <section class="slide level2">
 
-<h3 data-number="2.4" id="frame-a-result-as-a-case-of-a-standard-result-and-cite-it"><span class="header-section-number">2.4</span> Frame a result as a case of a standard result, and cite it <!-- check-and-in-titles: allow: the citation is the purpose of the framing --></h3>
+<h3 data-number="2.5" id="frame-a-result-as-a-case-of-a-standard-result-and-cite-it"><span class="header-section-number">2.5</span> Frame a result as a case of a standard result, and cite it <!-- check-and-in-titles: allow: the citation is the purpose of the framing --></h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
 <p>When a new <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result">result</a> is a case of a standard one, state it in the standard result’s own words and symbols, and cite that result instead of deriving it again. Name the object that the standard result is about, show that the new object is one, and cite. A reader who knows the standard result recognizes the new one at once, and a step that cites a checked result does not need checking again. The cited result may live on a prerequisite site: a course on prediction can cite the statistics notes for a fact about <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimators</a>.</p>
 <div id="exm-frame-as-standard-result" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 14 (Splitting a prediction’s expected squared estimation error through an estimator’s mean squared error)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ The proof adds and subtracts the average fit inside the square, expands it, and shows that each cross term has expected value zero. <!-- check-term-links: allow: a cross term is a summand of an expanded square, not a defined term --></p>
 <p>✅ The prediction <span class="math inline">\(\predvalf{\predvar}\)</span> is a one-dimensional <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator">estimator</a> of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population">population</a> mean <span class="math inline">\(\truemeanf{\predvar}\)</span>, and its expected squared estimation error <span class="math inline">\(\ESEE{\predvalf{\predvar}}\)</span> is its <a href="https://morrison-lab.github.io/sds/estimation.html#def-mse">mean squared error</a> as that estimator. So the <a href="https://morrison-lab.github.io/sds/estimation.html#thm-mse-bias-variance">mean squared error decomposition</a> splits that estimation error into the squared <a href="https://morrison-lab.github.io/sds/estimation.html#def-bias">bias</a> plus the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> of the prediction.</p>
@@ -961,6 +1021,9 @@ Halmos, Paul R. 1970. <span>“How to Write Mathematics.”</span> <em>L’Ensei
 </div>
 <div id="ref-knuth1987mathematical" class="csl-entry" role="listitem">
 Knuth, Donald E., Tracy Larrabee, and Paul M. Roberts. 1987. <em>Mathematical Writing</em>. <a href="https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf">https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf</a>.
+</div>
+<div id="ref-lamport1993proof" class="csl-entry" role="listitem">
+Lamport, Leslie. 1993. <em>How to Write a Proof</em>. Research Report No. 94. Digital Equipment Corporation, Systems Research Center. <a href="https://www.microsoft.com/en-us/research/publication/how-to-write-a-proof/">https://www.microsoft.com/en-us/research/publication/how-to-write-a-proof/</a>.
 </div>
 </div>
 </section>
