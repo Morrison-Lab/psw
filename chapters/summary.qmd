@@ -1861,6 +1861,31 @@ Follow its link for the reasons and the exceptions.
 - [Answer each question that a review, a reply, or a status note raises](software-text.qmd#settle-each-question-you-raise).
   When you cannot check the answer,
   say what you did not check, why, and who will check it.
+- [Report a problem with what a reader needs to reproduce it](software-text.qmd#report-a-problem), <!-- check-title-references: allow: the entry states the rule itself -->
+  in this order, and leave out only what the reader already has:
+  - a title that names the command that failed and says what it did
+  - what you are trying to do, in one sentence
+  - a minimal reproducible example, <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
+    or numbered steps if the problem involves no code
+  - the whole output as text, with a picture only if the problem is how something looks
+  - what you expected instead, and why
+  - the versions of the programs and packages, and the operating system
+  - what you read and what you tried, with the outcomes
+  - your question, unless you only report a fault
+
+  Call a guess about the cause a guess,
+  and report one problem at a time.
+  Replace data about real people,
+  take out passwords and personal names, including those in folder names,
+  and mark what you took out.
+  Before you send the report,
+  run its example again in a new session.
+  If the problem comes and goes,
+  say how many runs failed out of how many.
+  If you solve the problem later,
+  add the solution to the report.
+  In a request for a new feature,
+  describe the task that you cannot do now before the change that you propose.
 - [Comment why, not what](software-text.qmd#comment-code-sparingly).
 - [Answer a newcomer's questions in the README](software-text.qmd#readme), in this order: <!-- check-title-references: allow: the entry states the rule itself -->
   - what kind of project it is and what it does, in one sentence,
