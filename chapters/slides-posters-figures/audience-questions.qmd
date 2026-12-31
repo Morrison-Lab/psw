@@ -31,7 +31,7 @@ When someone asks a question:
   when one person's questions would use up everyone's time [@leek2016talks].
 
 After the talk, write down the questions that people asked.
-A question that several people asked shows what your next talk, or your paper, must explain better.
+A question that several people asked shows what your next talk or paper must explain better.
 If you promised to check something, check it,
 and send the answer to the person who asked.
 If the slides were wrong, correct the copy that you posted,
