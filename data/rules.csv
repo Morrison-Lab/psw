@@ -93,7 +93,7 @@ definition-arguments-and-choices,"Name a function's inputs as arguments, and mak
 define-a-term-directly,"Define a term directly, not as a modification of another term",defining-terms.qmd,define-a-term-directly,2026-12-29,psw#1108,Manner,,,"""with ... replaced by"" in a `#def-` div"
 make-a-definition-concise,Make a definition as concise as possible,defining-terms.qmd,make-a-definition-concise,2026-12-29,psw#1108,Quantity,,,no
 say-whether-is-defines-or-asserts,"Say in prose whether ""is"" defines or asserts",defining-terms.qmd,say-whether-is-defines-or-asserts,2026-12-29,psw#1108,Manner,,,no
-tell-a-definition-from-a-computation,Tell a definition apart from a way to compute it,defining-terms.qmd,tell-a-definition-from-a-computation,2026-12-31,psw#1171,Manner,,,"The words ""definition of"" just before a code block"
+tell-a-definition-from-a-computation,Tell a definition apart from a way to compute it,defining-terms.qmd,tell-a-definition-from-a-computation,2026-12-31,psw#1173,Manner,,,"The words ""definition of"" just before a code block"
 choose-the-definition-the-name-means,"Among equivalent definitions, choose the one that the name means",defining-terms.qmd,choose-the-definition-the-name-means,2026-12-10,psw#795,Quantity,shared/writing/informal-definitions.md,,no
 explain-the-name,Say what a name refers to when the definition does not show it,defining-terms.qmd,explain-the-name,2026-12-30,psw#1146,Quantity,,,no
 implicit-or-generative-definition,Define a set by one of the two kinds of description,defining-terms.qmd,implicit-or-generative-definition,2026-12-16,psw#828,Quantity,,,no
