@@ -388,7 +388,7 @@ press-release-contents,Put the facts that a journalist needs in the press releas
 check-edited-versions,Compare every edited version with the paper,public-writing.qmd,check-edited-versions,2026-12-29,psw#1132,,,,no
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
 settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
-report-a-problem,Report a problem with what a reader needs to reproduce it,software-text.qmd,report-a-problem,2026-12-31,psw#PRNUM,,,,An issue about a failure with no code block and no numbered steps
+report-a-problem,Report a problem with what a reader needs to reproduce it,software-text.qmd,report-a-problem,2026-12-31,psw#1157,,,,An issue about a failure with no code block and no numbered steps
 decide-writing-style-here-not-by-imitation,"Decide writing style here, not by imitation",software-text.qmd,decide-writing-style-here-not-by-imitation,2026-11-10,psw#562,,shared/workflow/ad-hoc-choices-are-not-conventions.md,,no
 comment-code-sparingly,Comment code sparingly,software-text.qmd,comment-code-sparingly,2026-10-15,psw#210,,,,A comment that repeats the words of the line under it
 check-cran-before-you-name-an-r-package,Check CRAN before you name an R package,software-text.qmd,check-cran-before-you-name-an-r-package,2026-10-16,psw#231,,,,A new package whose name is already on CRAN
