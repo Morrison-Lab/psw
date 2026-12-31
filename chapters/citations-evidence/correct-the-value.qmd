@@ -7,17 +7,18 @@ A warning beside the value is not a correction.
 A reader may copy the value and never see the warning.
 A coauthor who does see the warning may assume that the error has been dealt with.
 
-To decide what an error needs, ask one question:
-would a reader go wrong by using the value and skipping the text around it?
-If so, change the value.
-
-Keep a warning for a value that is right but needs a condition:
+To choose between a correction and a warning,
+ask whether the value is right under a condition that you can name.
+If it is not, correct the value.
+If it is, keep the value,
+and state the condition where a reader who copies the value will see it:
 
 - **The value is incomplete.**
-  For example, a count of this year's cases does not yet include December.
+  Suppose that a table counts this year's cases, and December is still missing.
+  Head the column "January to November", not "This year".
 - **The value holds only in some situations.**
-  For example, a command works only on Windows.
-  Name the situation in the warning.
+  Suppose that a command works only on Windows.
+  Write "On Windows:" on the line above it.
 
 If you know that a value is wrong but not what the right one is,
 delete the value.
@@ -29,10 +30,13 @@ Two kinds of file keep their wrong values:
   Keep the file as it was recorded [@wilson2017good, Data management].
   Correct the value in the code that prepares the data for analysis,
   and tell readers to use the prepared file.
-- **A version that you already published.**
+- **An old version of data or code that you shared.**
   Publish a corrected version,
   and name it in a warning on the old one.
-  The [Correct every copy that you control](published-corrections.qmd#correct-every-copy) section gives the steps. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
+  The [Correct every copy that you control](published-corrections.qmd#correct-every-copy) section gives the reason. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
+
+An error in a paper that a journal has published needs more steps,
+which the [Correcting a published paper](published-corrections.qmd) chapter gives.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-correct-the-value}
