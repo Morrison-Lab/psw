@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 19:53:48 (PST)
+Last modified: 2026-12-30 21:26:15 (PST)
 
 > **NOTE:**
 >
@@ -86,6 +86,22 @@ A definition whose statement names a further [term](#def-term), such as a label 
 
 Definitions should be brief and focused, using only the words necessary to convey the meaning. A definition block holds the defining statement, with no examples, special cases, motivation, or caveats. It may carry an optional schematic that shows the general idea (see the [Follow every definition with an example that has a figure](#follow-a-definition-with-a-figured-example) section, later in this chapter), and the HTML comments that exempt it from checks, listed in that section. The reader never sees these comments.
 
+### 1.1.7 Say what a name refers to when the definition does not show it
+
+Some definitions never show what the [term](../chapters/defining-terms.llms.md#def-term)’s name refers to. Say what it refers to in a remark right after the definition, and cite a source for it. A reader who cannot connect a name to its meaning has to memorize the pair. The remark is also the place to say that a name is misleading.
+
+> **NOTE:**
+>
+> **Example 6 (The name “regression”)**  
+>
+> A definition of a [linear regression model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) says how the mean of an outcome depends on the inputs. The definition does not say what regresses. A remark after it can:
+>
+> > ✅ “[Regression](https://en.wiktionary.org/wiki/regression)” means a return to an earlier state. Galton ([1886](#ref-galton1886regression)) used the word for a pattern in human heights: the children of very tall parents were tall too, but on average they were closer to the average height than their parents were. The name now covers models of any outcome, whether or not anything returns to an average.
+>
+> The remark tells the reader what the word once described, and it warns against looking for a return to an average in every [regression model](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-regression-model).
+
+If the name is a person’s name, say who the person is, with a link. When several equivalent definitions are available, first [choose the one that the name means](#choose-the-definition-the-name-means). That choice can make the remark unnecessary.
+
 ## 1.2 Wording the definition
 
 ### 1.2.1 Open a definition with the bold term as its subject
@@ -94,7 +110,7 @@ Start the sentence with the term, then state what it is, and put the defining ex
 
 ### 1.2.2 Define a term by what it is, not by what it does
 
-After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 19](#exm-activity-quality-estimation)).
+After the term, the defining sentence names the category of what the term refers to, such as a set, a number, or a process, then says which members of that category the term covers (Ezra, 2026-12-21, on [mcs#458](https://github.com/Morrison-Lab/mcs/issues/458)). For example, define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) from a first set to a second set as a subset of the Cartesian product of the first set with the second that holds, for each element of the first set, exactly one ordered pair whose first entry is that element. Do not define it as something that “assigns to each element of the first set exactly one element of the second”: that sentence says what a function does, and leaves the reader to guess what kind of object a function is. Put what the term does, such as “a function maps each input to one output,” in a remark after the definition. The definition of a term for an activity says which activity it is, as in “*Estimation* is the computation of a value for a parameter from a sample” ([Example 20](#exm-activity-quality-estimation)).
 
 Writers often leave out the category when the term names something with parts or steps:
 
@@ -130,13 +146,13 @@ In mathematics, $\stackrel{\text{def}}{=}$ marks a definition and $=$ marks a re
 
 > **NOTE:**
 >
-> **Example 6 (“Is” as a copula)**  
+> **Example 7 (“Is” as a copula)**  
 >
 > In “the estimate is biased”, “is” is a [copula](#def-copula): it links “the estimate” to its description, “biased”.
 
 > **NOTE:**
 >
-> **Example 7 (“Is” as a helping verb)**  
+> **Example 8 (“Is” as a helping verb)**  
 >
 > In “the estimate is shrinking”, “is” is not a [copula](#def-copula): it helps another verb, “shrink”, to form “is shrinking”.
 
@@ -262,7 +278,7 @@ When a formula is built on a count, define the count first, with its own symbol,
 
 > **NOTE:**
 >
-> **Example 8 (Defining an error rate)**  
+> **Example 9 (Defining an error rate)**  
 >
 > A [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts the class of each example in a [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set). Let $n$ be the number of examples. Let $i$ be the position of one example in the data set, from $1$ to $n$. Let $y_{i}$ be the true class of example $i$. Let $\hat{y}_{i}$ be the classifier’s [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) of that class. The error rate is the fraction of the examples that the classifier gets wrong.
 >
@@ -328,11 +344,11 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Example 9 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
+> **Example 10 (A confidence interval for mean height)** If we calculate a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height as \[165 cm, 175 cm\], we are 95% confident that the true population mean height falls within this range.
 
 > **NOTE:**
 >
-> **Example 10 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
+> **Example 11 (A range that is not a confidence interval for the mean)** The interval from the 2.5th to the 97.5th percentile of the observed heights, \[150 cm, 190 cm\], is not a 95% confidence interval ([Definition 4](#def-confidence-interval)) for mean height. The percentile interval describes where individual heights fall, not where the population mean is likely to be, and it does not shrink as the sample grows.
 
 > **NOTE:**
 >
@@ -340,11 +356,11 @@ Here are examples of well-defined [term](#def-term)s:
 
 > **NOTE:**
 >
-> **Example 11 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 5](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
+> **Example 12 (A sentence in active voice)** “The researcher conducted the experiment” is in active voice ([Definition 5](#def-active-voice)): the subject, “the researcher”, performs the action, “conducted”.
 
 > **NOTE:**
 >
-> **Example 12 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 5](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
+> **Example 13 (A sentence that is not in active voice)** “The experiment was conducted by the researcher” is not in active voice ([Definition 5](#def-active-voice)). Its subject, “the experiment”, receives the action instead of performing it, so the sentence is in passive voice.
 
 ## 2.5 Follow the definition with examples, from general to specific
 
@@ -362,7 +378,7 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Example 13 (Residual sum of squares of a straight line)**  
+> **Example 14 (Residual sum of squares of a straight line)**  
 >
 > For a straight line with [intercept term](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-intercept-term) $\beta_{0}$ and slope $\beta_{x}$, the [fitted value](../chapters/functions-variables.llms.md#def-fitted-value) of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) $i$ is $\beta_{0}+ \beta_{x} x_{i}$, so the [residual sum of squares](#def-rss) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the two coefficients:
 >
@@ -371,13 +387,13 @@ When a concept has special cases, write the general definition first and compact
 
 > **NOTE:**
 >
-> **Example 14 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 13](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
+> **Example 15 (Residual sum of squares of a line through three points)** Take the line with $\beta_{0}= 1$ and $\beta_{x} = 0.5$ ([Example 14](#exm-rss-line)) and the points $(0, 1)$, $(1, 2)$, and $(2, 2)$. The residuals are $0$, $0.5$, and $0$, so $\operatorname{RSS}\mathopen{}\left(1, 0.5\right)\mathclose{} = 0.25$.
 
 > **NOTE:**
 >
-> **Example 15 (A sum of squares that is not a residual sum of squares)**  
+> **Example 16 (A sum of squares that is not a residual sum of squares)**  
 >
-> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 6](#def-rss)) of the line in [Example 14](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
+> For the same three points, the sum of squared deviations of $y_i$ from their mean, $5/3$, is $2/3$. That quantity is the total sum of squares, not the residual sum of squares ([Definition 6](#def-rss)) of the line in [Example 15](#exm-rss-three-points), because it measures spread around the mean rather than around the line’s [fitted value](../chapters/functions-variables.llms.md#def-fitted-value)s.
 
 The definition stays one sentence and one equation, so it still applies when the document later fits a model that is not a line. The line is a special case, so it is an example, and the numerical case is a special case of the line, so it follows the line. The counterexample comes after the examples, once the reader knows what the definition covers.
 
@@ -391,7 +407,7 @@ Mathematics accepts some [statement](https://morrison-lab.github.io/mcs/chapters
 
 > **NOTE:**
 >
-> **Example 16 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
+> **Example 17 (Euclid’s parallel postulate)** Through a point not on a line, exactly one line can be drawn parallel to the given line.
 >
 > If we have line $L$ and point $P$ not on $L$, only one line through $P$ will never intersect $L$.
 
@@ -452,7 +468,7 @@ This produces automatically numbered output like “Theorem 2.1 (Pythagorean the
 
 > **NOTE:**
 >
-> **Example 17 (Checking the Pythagorean theorem on a 3-4-5 triangle)** For a triangle with sides 3, 4, and 5:
+> **Example 18 (Checking the Pythagorean theorem on a 3-4-5 triangle)** For a triangle with sides 3, 4, and 5:
 >
 > $$\begin{aligned}
 >   3^2 + 4^2 &= 9 + 16 \\
@@ -480,7 +496,7 @@ When a [term](#def-term) names a quantity with a mathematical form, the definiti
 
 > **NOTE:**
 >
-> **Example 18 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
+> **Example 19 (A definition that gives only one of the two)** “The variance is how spread out $X$ is” gives no expression, so a reader cannot compute it. “The variance is ${\mathbb{E}\mathopen{}\left[\mathopen{}\left(X - {\mathbb{E}\mathopen{}\left[X\right]\mathclose{}}\right)\mathclose{}^2\right]\mathclose{}}$” gives no reading, so a reader cannot check their understanding. [Definition 8](#def-variance-expression-and-prose) gives both.
 
 ## 3.2 Define an activity separately from doing it well
 
@@ -492,15 +508,15 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
 > **NOTE:**
 >
-> **Example 19 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
+> **Example 20 (Estimation and a consistent estimator)** *Estimation* is the computation of a value for a parameter from a sample. An estimator is *consistent* when its estimates converge in probability to the parameter as the sample size grows. An estimator can be used to estimate, and still be inconsistent.
 
 > **NOTE:**
 >
-> **Example 20 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
+> **Example 21 (Generalization and generalizing well)** [*Generalization*](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-generalization) is the use of a model fitted to a training set to predict the outputs of inputs outside it. A model *generalizes well* when its average prediction error on new inputs and their outputs, from the target population, is at most a stated tolerance. A model can generalize, in the first sense, and generalize poorly, in the second.
 
 > **NOTE:**
 >
-> **Example 21 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
+> **Example 22 (Fitting and a good fit)** *Fitting* is choosing the parameter values of a model from data, for example by minimizing the [residual sum of squares](#def-rss). A *good fit* is a fitted model whose residual sum of squares is at most a stated tolerance. A line can be fitted to any data, including data that it fits badly.
 
 # 4 Common pitfalls to avoid
 
@@ -580,7 +596,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 22 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
+> **Example 23 (Deriving an equality from the side that simplifies)** Suppose an outcome $Y_i$ has mean $\mu_i$ and deviation $\varepsilon_i := Y_i - \mu_i$, and a derivation needs $Y_i = \mu_i + \varepsilon_i$.
 >
 > > ❌ $$\begin{aligned}
 > > Y_i
@@ -612,7 +628,7 @@ Follow these principles:
 
 > **NOTE:**
 >
-> **Example 23 (Splitting a theorem that states two results)**  
+> **Example 24 (Splitting a theorem that states two results)**  
 >
 > > ❌ **Theorem.** Each outcome is its mean plus its deviation; given the covariates, each deviation is Gaussian with mean 0: $$Y_i = \mu_i + \varepsilon_i,
 > > \qquad
@@ -629,6 +645,8 @@ Back to top
 ## References
 
 Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000. “Learning from Examples: Instructional Principles from the Worked Examples Research.” *Review of Educational Research* 70 (2): 181–214. <https://doi.org/10.3102/00346543070002181>.
+
+Galton, Francis. 1886. “Regression Towards Mediocrity in Hereditary Stature.” *The Journal of the Anthropological Institute of Great Britain and Ireland* 15: 246–63. <https://doi.org/10.2307/2841583>.
 
 Wikipedia contributors. 2026a. *Copula (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Copula_(linguistics)>.
 

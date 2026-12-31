@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 19:53:48 (PST)
+Last modified: 2026-12-30 21:26:15 (PST)
 
 > **NOTE:**
 >
@@ -383,13 +383,27 @@ A single negative is fine. “We did not reject the null hypothesis” denies on
 >
 > Writers usually choose “not inconsistent with” to [hedge](../chapters/citations-evidence.llms.md#def-hedge) “consistent with”. The first rewrite drops the hedge; the second says what the hedge was for. Choose the one you mean.
 
-## 5.2 Put lists in bullet points
+## 5.2 State a two-way outcome as two cases
+
+When something has two possible outcomes, state each outcome with its condition (Ezra, 2026-12-30). “Otherwise” can stand for the second condition. Do not name the two outcomes together and then name a test that decides between them. The reader then has to work out which answer to the test gives which outcome.
+
+> **NOTE:**
+>
+> **Example 11 (Defining a label with two values)**  
+>
+> > ❌ A car’s label is “high” or “low” by whether its mileage is above the median.
+> >
+> > ✅ A car’s label is “high” if its mileage is above the median, and “low” otherwise.
+>
+> The ❌ version never says which cars are “high”. The ✅ version says so, and it also says that a car whose mileage equals the median is “low”.
+
+## 5.3 Put lists in bullet points
 
 A list of three or more phrases, written inline and separated by commas, makes the reader count commas to find where each item ends. Write it as a bullet list instead, introduced by a sentence ending in a colon. Use a numbered list when the items are steps done in order.
 
 A run of parallel sentences is a list too, even with only two items. The common case is a set of resources, such as videos or readings, where each sentence names one resource and links to it. Put each sentence in its own bullet, so the reader sees how many resources there are and where each one starts.
 
-A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 16](#exm-colon-series)).
+A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 17](#exm-colon-series)).
 
 A case analysis is a parallel run too. Write one bullet per case, and begin each with a bold label that names the case.
 
@@ -397,11 +411,11 @@ Say whether a list is exhaustive or exemplary. Ezra Morrison stated the rule on 
 
 > always specify whether a list is exhaustive (with a lead-in like “X consists of the following categories:”) versus exemplary (lead in with “for example:”, “including:”, end with “etc”, or similar).
 
-Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 17](#exm-exhaustive-exemplary)).
+Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 18](#exm-exhaustive-exemplary)).
 
 Bullet lists matter most on slides, where a reader scans a list rather than reading it as a sentence. The rule is one case of a broader preference for more structure: when content has a shape, show that shape in the markup.
 
-Put a step that must come first above the list, not below it. A reader works down a list in the order it is written, so a prerequisite placed after the last item is read after the steps it gates are done (see [Example 14](#exm-prerequisite-before-list)). The same holds when you relay someone else’s steps: their order follows how they learned the facts, so reorder the steps for the reader who will use them.
+Put a step that must come first above the list, not below it. A reader works down a list in the order it is written, so a prerequisite placed after the last item is read after the steps it gates are done (see [Example 15](#exm-prerequisite-before-list)). The same holds when you relay someone else’s steps: their order follows how they learned the facts, so reorder the steps for the reader who will use them.
 
 A few mechanics to keep in mind when writing a bullet list:
 
@@ -411,7 +425,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 11 (Turning an inline list into bullet points)**  
+> **Example 12 (Turning an inline list into bullet points)**  
 >
 > > ❌ Machine learning combines data to learn from, statistics to say what a finite sample of data supports, and optimization to find the model that fits the data best.
 > >
@@ -425,7 +439,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 12 (Turning a run of resource sentences into bullet points)**  
+> **Example 13 (Turning a run of resource sentences into bullet points)**  
 >
 > > ❌ Hastie and Tibshirani [extend least squares to several predictors](https://www.youtube.com/watch?v=o9hoLdylWKo). Starmer explains [multiple regression](https://www.youtube.com/watch?v=zITIFTsivN8).
 > >
@@ -438,7 +452,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 13 (Turning inline steps into a numbered list)**  
+> **Example 14 (Turning inline steps into a numbered list)**  
 >
 > > ❌ k-means starts with $k$ group centers, assigns each point to its nearest center, moves each center to the mean of its points, and repeats until the assignments stop changing.
 > >
@@ -451,7 +465,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 14 (Putting a prerequisite above the steps it gates)**  
+> **Example 15 (Putting a prerequisite above the steps it gates)**  
 >
 > > ❌ To reproduce the analysis:
 > >
@@ -471,7 +485,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 15 (Turning a paragraph of cases into bullet points)**  
+> **Example 16 (Turning a paragraph of cases into bullet points)**  
 >
 > > ❌ At $z = 0$ the slope is $\dexpitf{0} = 1/4$. At $z = 2$ it is $\dexpitf{2} \approx 0.105$. At $z = -2$ it is $\dexpitf{-2} \approx 0.105$.
 > >
@@ -485,7 +499,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 16 (Turning a colon series with math into bullet points)**  
+> **Example 17 (Turning a colon series with math into bullet points)**  
 >
 > > ❌ Derive the other two formulations: minimizing the negative log-likelihood $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$, and empirical risk minimization $\argmin_{\vcoef}\empriskf{\vcoef}$ with $\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}$.
 > >
@@ -498,7 +512,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 17 (Marking a list as exhaustive or exemplary)**  
+> **Example 18 (Marking a list as exhaustive or exemplary)**  
 >
 > > ❌ The metrics computed from a confusion matrix are:
 > >
@@ -522,7 +536,7 @@ A few mechanics to keep in mind when writing a bullet list:
 >
 > The first lead-in reads as exhaustive, yet a confusion matrix yields more metrics than the three listed. The second lead-in says that the four cells are the whole set, and the third says that its list is a sample.
 
-## 5.3 Write to communicate, not to impress
+## 5.4 Write to communicate, not to impress
 
 Many rules in this chapter serve one aim: the reader should reach your meaning without extra work. A long word, a nested sentence or a crowded paragraph can make a text sound more formal, but it can add work for the reader without adding to the meaning. So at each level of the text, choose the plainest form that still carries the full meaning:
 
@@ -533,7 +547,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 
 > **NOTE:**
 >
-> **Example 18 (Rewriting a sentence written to sound formal)**  
+> **Example 19 (Rewriting a sentence written to sound formal)**  
 >
 > > ❌ It is imperative to acknowledge that, notwithstanding the methodological constraints that were encountered in the course of the study, the findings that were obtained are indicative of a substantial association between the exposure and the outcome.
 > >
@@ -541,7 +555,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 >
 > The ✅ version drops “It is imperative to acknowledge that”, which only says that the next claim matters. It replaces “notwithstanding” with “despite” and “are indicative of” with “suggest”, as [Replacing unnecessary jargon](../chapters/word-choice.llms.md#exm-jargon) does for single words. It puts the noun phrases in plainer words too: “methodological constraints” becomes “the limits of the study’s methods”, and “findings” becomes “results”. It also removes the relative clauses “that were encountered in the course of the study” and “that were obtained”, because a study’s constraints are ones it faced, and its findings are ones it obtained.
 
-## 5.4 Examples of concise writing
+## 5.5 Examples of concise writing
 
 Many effective writers throughout history have exemplified the principle of conciseness.
 

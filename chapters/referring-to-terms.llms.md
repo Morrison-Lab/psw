@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 19:53:48 (PST)
+Last modified: 2026-12-30 21:26:15 (PST)
 
 > **NOTE:**
 >
@@ -102,17 +102,35 @@ To tell the two apart, negate the sentence: an [entailment](#def-entailment) doe
 
 A definite noun phrase, one that starts with “the”, [presupposes](#def-presupposition) that the reader already knows what it refers to. “Fit a line to the synthetic data” is unjustified if no earlier sentence has said what the data are, or where the data came from. Check each “the …” phrase for a referent the reader has already seen. If there is none, introduce the referent first, or write “a” or “some” in place of “the”. Then link each definite noun phrase to what it refers to, with a cross-reference such as `[the synthetic data](#exm-synthetic-data)`, so that a reader who has forgotten or skipped the referent can find it. Skip the link when the referent is introduced in the same div, or in the same prose passage, as the phrase. Inside a div, the antecedent has to be in that div: an earlier div does not count, because readers jump into the middle of a page. For example, an exercise that says “Explain the labels” with no labels named in it has no antecedent, even if an earlier exercise names some. Name the labels in the exercise, or link them to where they are introduced. A personal pronoun (“it”, “its”, “they”, “them”, or “their”) follows the same rule, and a link cannot repair it, so name the referent in the div. For example, a solution that opens “It fails.” or that says “the relationship between them” sends the reader back through earlier divs. Write “The step fails.” or “the relationship between the email and its label” instead. The `check-definite-antecedents` check in [gha](https://github.com/Morrison-Lab/gha/pull/1956) flags a div that opens with one of these pronouns.
 
-## 2.3 Write “the” in mathematics only for an object shown to be unique
+## 2.3 Introduce an object with “a” before you call it “the”
+
+A particular object needs an introduction (Ezra, 2026-12-30). Introduce it, in the first sentence that mentions it, with “a” or “an”. Later sentences can then call it “the …”. Follow this order even when the rest of the first sentence says exactly which object it is. Give the object its symbol in the first sentence too, usually with [“let”](../chapters/derivations.llms.md#introducing-a-symbol-in-its-own-sentence).
+
+A link to a definition does not introduce an object. The definition says what the word means in general, but it does not say which object this passage is about.
+
+> **NOTE:**
+>
+> **Example 5 (Introducing a classifier)**  
+>
+> The first mention of a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) in a passage could be written in two ways.
+>
+> > ❌ The classifier $\classrule$ predicts “high” mileage for each car that weighs less than 2800 pounds. The classifier uses no other information about the car.
+> >
+> > ✅ Let $\classrule$ be a classifier that predicts “high” mileage for each car that weighs less than 2800 pounds. The classifier uses no other information about the car.
+>
+> The ❌ version starts with “The classifier”, so the reader looks back for a classifier that no sentence has introduced. The ✅ version introduces the classifier first, and its second sentence can then say “the classifier”.
+
+## 2.4 Write “the” in mathematics only for an object shown to be unique
 
 In a mathematical statement, “the” also claims that exactly one such object exists, as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic. Write “a minimizer of the loss function $\loss$” until the text has shown that $\loss$ has exactly one minimizer, and “the minimizer of $\loss$” only after the proof of uniqueness. A loss function with two minimizers has no “the minimizer”, so a sentence about “the minimizer” claims a fact that is false for that loss.
 
-## 2.4 Use a deductive connective only before an entailment
+## 2.5 Use a deductive connective only before an entailment
 
 Write “so”, “thus”, “therefore”, “hence”, or “it follows that” before a claim only when the claim is an [entailment](#def-entailment) of the claims before it. A deductive connective tells the reader that the new claim must be true whenever the earlier claims are. When the new claim adds a choice, a convention, or a further assumption, state it as a claim of its own, joined by “and”, “with”, or a new sentence.
 
 > **NOTE:**
 >
-> **Example 5 (Coding a binary outcome)**  
+> **Example 6 (Coding a binary outcome)**  
 >
 > > ❌ Suppose the outcome is a binary variable, so its two classes are 0 and 1.
 > >

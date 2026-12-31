@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 19:53:48 (PST)
+Last modified: 2026-12-30 21:26:15 (PST)
 
 > **NOTE:**
 >
@@ -29,8 +29,8 @@ Each rule is in one of three groups:
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
-| [Conciseness](chapters/conciseness.llms.md) | 2 | 13 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 8 | 12 |
+| [Conciseness](chapters/conciseness.llms.md) | 2 | 14 | 5 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 8 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
@@ -46,7 +46,7 @@ Each rule is in one of three groups:
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
-| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 2 | 1 |
+| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 11 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **224** | **135** |
+| **All chapters** | **153** | **226** | **136** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -110,6 +110,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Conciseness](chapters/conciseness.llms.md) | [Say something in every block](chapters/conciseness.llms.md#say-something-in-every-block) | A block whose only text is a link or a cross-reference |
 | [Conciseness](chapters/conciseness.llms.md) | [Keep the writer out of the way](chapters/conciseness.llms.md#keep-the-writer-out-of-the-way) | “I think”, “we believe”, and similar phrases |
 | [Conciseness](chapters/conciseness.llms.md) | [Avoid double negatives](chapters/conciseness.llms.md#avoid-double-negatives) | Two negative words in one clause |
+| [Conciseness](chapters/conciseness.llms.md) | [State a two-way outcome as two cases](chapters/conciseness.llms.md#two-way-outcomes) | “by whether” after two quoted labels |
 | [Conciseness](chapters/conciseness.llms.md) | [Put lists in bullet points](chapters/conciseness.llms.md#put-lists-in-bullet-points) | A sentence that lists three or more long phrases |
 | [Conciseness](chapters/conciseness.llms.md) | [Write to communicate, not to impress](chapters/conciseness.llms.md#write-to-communicate-not-to-impress) | A listed word that has a plainer synonym |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Open a definition with the bold term as its subject](chapters/defining-terms.llms.md#open-with-the-term) | A `#def-` div whose first sentence does not open with its bold term |
@@ -224,6 +225,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Quote the original](chapters/quoting-and-crediting.llms.md#quote-the-original) | “quoted in” or “as cited in” |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Put the content first](chapters/quoting-and-crediting.llms.md#put-the-content-first) | A heading or sentence that starts with an author’s name |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Cite the original for named results](chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results) | A named theorem or method with no citation |
+| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Introduce an object with “a” before you call it “the”](chapters/referring-to-terms.llms.md#introduce-an-object-with-a) | “The” plus a noun plus a symbol that no earlier sentence of the passage introduces |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
@@ -331,6 +333,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Make a definition as concise as possible](chapters/defining-terms.llms.md#make-a-definition-concise) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Say in prose whether “is” defines or asserts](chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Among equivalent definitions, choose the one that the name means](chapters/defining-terms.llms.md#choose-the-definition-the-name-means) |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Say what a name refers to when the definition does not show it](chapters/defining-terms.llms.md#explain-the-name) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a set by one of the two kinds of description](chapters/defining-terms.llms.md#implicit-or-generative-definition) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define in the most general form the document needs](chapters/defining-terms.llms.md#define-in-the-most-general-form) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [State only the conditions a definition uses](chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses) |

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 19:53:48 (PST)
+Last modified: 2026-12-30 21:26:15 (PST)
 
 > **NOTE:**
 >
@@ -39,6 +39,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say in prose whether “is” defines or asserts](../chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts). Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
+
+- [Say what a name refers to](../chapters/defining-terms.llms.md#explain-the-name) in a remark after the definition, with a source, when the definition does not show it.
 
 - [Define a set by one of the two kinds of description, and state the other as a result](../chapters/defining-terms.llms.md#implicit-or-generative-definition): choose the description the name means, or else the one the text’s later results use most, and prove that the other description gives the same set.
 
@@ -149,6 +151,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Turn a presupposition into an explicit entailment](../chapters/referring-to-terms.llms.md#turn-a-presupposition-into-an-explicit-entailment): state a presupposed fact as a claim of its own, before the sentence that relies on it.
 
 - [Presuppose only what the reader has encountered](../chapters/referring-to-terms.llms.md#do-not-presuppose-what-the-reader-has-not-encountered): introduce what a “the …” phrase refers to before the phrase, and link the phrase to it when the two are in different divs or passages. In a div, name a referent that sits outside the div instead of writing “it” or “they” for the referent.
+
+- [Introduce an object with “a” before you call it “the”](../chapters/referring-to-terms.llms.md#introduce-an-object-with-a): “Let $\classrule$ be a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) with …”, and then “the classifier”.
 
 - [Write “the” in mathematics only for an object shown to be unique](../chapters/referring-to-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
 
@@ -425,6 +429,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
 - [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
 - [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
+- [State a two-way outcome as two cases](../chapters/conciseness.llms.md#two-way-outcomes): “is ‘high’ if …, and ‘low’ otherwise”, not “is ‘high’ or ‘low’ by whether …”.
 - [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.
 - [Put one idea in each sentence](../chapters/inclusive-writing.llms.md#put-one-idea-in-each-sentence).
 - [State every step and every point](../chapters/inclusive-writing.llms.md#state-every-step-and-every-point).
