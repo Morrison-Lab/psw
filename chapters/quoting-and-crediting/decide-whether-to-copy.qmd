@@ -18,5 +18,5 @@ A few guidelines:
 A related case is repetition *within* your own document.
 When a passage you are tempted to copy already appears elsewhere,
 cross-reference it instead of repeating it:
-this keeps a single source of truth and improves [concision](conciseness.qmd#def-conciseness). <!-- check-forward-crossrefs: allow: the chapter on conciseness comes later, and the link gives the definition -->
-A later chapter defines concision.
+this keeps a single source of truth and improves [conciseness](conciseness.qmd#def-conciseness), <!-- check-forward-crossrefs: allow: the chapter on conciseness comes later, and the link gives the definition -->
+which a later chapter defines.
