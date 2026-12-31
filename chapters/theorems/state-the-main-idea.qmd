@@ -1,0 +1,146 @@
+Before you write a [proof](@mcs:def-proof),
+write its main idea in one sentence:
+the fact from which the rest of the proof follows by standard steps.
+Then open the proof with that sentence,
+so that the reader learns why the [result](@mcs:def-result) is true
+as well as that it is true.
+Lamport puts a sketch of the steps before his example proof for a similar reason:
+the sketch "serves as a 'road map' to the proof, helping the reader understand intuitively why the proof works"
+[@lamport1993proof, p. 3].
+
+- **State the fact itself.**
+  Write "If a variable equals a number, then the variable is also at least that number",
+  not "The idea of this proof is to simplify the [expression](@mcs:def-expression)".
+- **Build the shortest complete proof from the idea.**
+  Ask whether that sentence and one display already prove the result.
+  Add another step
+  only when you can name the reader's question that the step answers.
+  Knuth gave his students a similar goal
+  when he asked them to simplify a proof:
+  "Try to recast the proof so that the idea of the proof remains the same, but the proof gets shorter"
+  [@knuth1987mathematical, p. 42].
+  A short proof still shows each operation that it does,
+  as the [One operation per step](derivations.qmd#one-operation-per-step) section asks.
+- **Give each idea its own place.**
+  When a proof needs two ideas,
+  open each part of the proof with the idea that the part uses.
+  If another argument could use one of the parts,
+  [state that part as a result of its own](#cite-each-reusable-step-as-its-own-result).
+- **Keep the idea when you repair the proof.**
+  Before you repair a proof,
+  write the main idea of the old version in one sentence.
+  Then change only the step that fails.
+  If the idea itself fails,
+  tell your coauthors why
+  before you replace it.
+  After you replace it,
+  compare the whole old proof with the new one,
+  and tell your coauthors what you left out, such as the name of a [theorem](@mcs:def-theorem).
+
+A proof that only cites a solution or another result needs no such sentence.
+When a proof cites the solution of its own exercise,
+open that solution with the main idea instead.
+
+::: {#exm-proof-main-idea}
+
+### Opening a proof with the fact that makes it work
+
+<!-- no-figure: the example compares two proofs, so there is no data, model, or result to plot -->
+
+Let $\Rvar$ be a [discrete random variable](@pds:def-discrete-rv),
+such as the number of the visit at which a patient leaves a study.
+Let $\rvar$ be a value that $\Rvar$ takes with positive [probability](@pds:def-probability).
+The [result](@mcs:def-result) to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$,
+$\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
+equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
+
+> ❌ **Proof.**
+> By the definition of [conditional probability](@pds:def-conditional-prob),
+> the discrete-time hazard is $\Prf{\Rvar = \rvar, \Rvar \ge \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
+> The numerator is a sum over the values $\rvar'$ of $\Rvar$ that are at least $\rvar$:
+>
+> $$
+> \begin{aligned}
+> &\Prf{\Rvar = \rvar, \Rvar \ge \rvar}\\
+> &= \sum_{\rvar' \ge \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+> && \text{(additivity)}\\
+> &= \Prf{\Rvar = \rvar, \Rvar = \rvar}\\
+> &\quad + \sum_{\rvar' > \rvar} \Prf{\Rvar = \rvar, \Rvar = \rvar'}
+> && \text{(separate a term)}\\
+> &= \Prf{\Rvar = \rvar, \Rvar = \rvar} + 0
+> && \text{(disjoint events)}\\
+> &= \Prf{\Rvar = \rvar, \Rvar = \rvar}
+> && \text{(adding zero)}\\
+> &= \Prf{\Rvar = \rvar}.
+> && \text{(repeated event)}
+> \end{aligned}
+> $$ {#eq-proof-idea-missing}
+>
+> ✅ **Proof.**
+> If $\Rvar$ equals $\rvar$,
+> then $\Rvar$ is also at least $\rvar$,
+> so the [event](@pds:def-event) "$\Rvar = \rvar$ and $\Rvar \ge \rvar$" is the event "$\Rvar = \rvar$".
+> Apply the definition of [conditional probability](@pds:def-conditional-prob),
+> and then replace the joint event with the single one:
+>
+> $$
+> \begin{aligned}
+> \condPr{\Rvar = \rvar}{\Rvar \ge \rvar}
+> &= \frac{\Prf{\Rvar = \rvar, \Rvar \ge \rvar}}{\Prf{\Rvar \ge \rvar}}\\
+> &= \frac{\Prf{\Rvar = \rvar}}{\Prf{\Rvar \ge \rvar}}.
+> \end{aligned}
+> $$ {#eq-proof-idea-first}
+
+Both proofs are correct.
+The ❌ proof takes five steps to simplify the numerator,
+and it never says why the numerator is so simple.
+The ✅ proof says why in its first sentence,
+and one display finishes it.
+
+:::
+
+::: {#exm-proof-repair}
+
+### Repairing a proof without replacing its idea
+
+<!-- no-figure: the example compares two revisions of a proof in words, so there is no data, model, or result to plot -->
+
+Let $\Rvar$ now be a [continuous random variable](@pds:def-continuous-rv).
+Suppose that its [density](@pds:def-pdf) is [continuous](@mds:def-continuous) at $\rvar$,
+and that the [probability](@pds:def-probability) $\Prf{\Rvar \ge \rvar}$ is positive.
+The [result](@mcs:def-result) to prove is that the [hazard](@pds:def-hazard) of $\Rvar$ at $\rvar$
+equals the density at $\rvar$ divided by $\Prf{\Rvar \ge \rvar}$.
+The hazard is defined with a [limit](@mds:def-limit):
+take the probability that $\Rvar$ falls in a short [interval](@mcs:def-interval) that starts at $\rvar$, given $\Rvar \ge \rvar$,
+divide that probability by the length of the interval,
+and let that length shrink to zero.
+
+A draft copies the ✅ proof of @exm-proof-main-idea.
+The display does not give the hazard here,
+because the [event](@pds:def-event) "$\Rvar = \rvar$" has probability zero for a continuous random variable.
+
+> ❌ Find the [conditional probability](@pds:def-conditional-prob) that $\Rvar$ lies beyond the interval,
+> and subtract it from 1.
+> Divide by the length of the interval,
+> and take the limit.
+> The limit is minus the [derivative](@mds:def-derivative) of the [survival function](@pds:def-surv-fn), divided by $\Prf{\Rvar \ge \rvar}$.
+> Minus that derivative is the density.
+>
+> ✅ If $\Rvar$ falls in an interval that starts at $\rvar$,
+> then $\Rvar$ is also at least $\rvar$,
+> so the condition $\Rvar \ge \rvar$ drops out of the numerator of the [conditional probability](@pds:def-conditional-prob).
+> Divide by the length of the interval,
+> and take the limit.
+> The probability of the interval, divided by its length, tends to the density.
+> The denominator $\Prf{\Rvar \ge \rvar}$ does not change.
+
+Both revisions prove the result.
+The ❌ revision no longer says why the numerator is simple,
+and it adds a subtraction and a derivative that the proof does not need.
+The ✅ revision keeps the idea and applies it to a new event.
+It adds only the division and the limit that the definition of the hazard requires.
+
+:::
+
+No check can tell what the main idea of a proof is,
+so this rule stays a writing rule that review enforces.

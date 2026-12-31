@@ -74,13 +74,19 @@ These rules cover the title and the statement of a [result](@mcs:def-result).
 
 # Proving and citing results <!-- check-and-in-titles: allow: a proof is where one result cites another --> {#proving-and-citing-results}
 
-These rules cover the choice of a proof and what the proof may cite.
+These rules cover how to choose, open, and repair a proof, and what the proof may cite.
 
 {{< slidebreak >}}
 
 ## Choose the proof that fits the claim
 
 {{< include theorems/choose-the-proof.qmd >}}
+
+{{< slidebreak >}}
+
+## State a proof's main idea first
+
+{{< include theorems/state-the-main-idea.qmd >}}
 
 {{< slidebreak >}}
 
