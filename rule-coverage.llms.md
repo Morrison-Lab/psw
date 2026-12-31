@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 13:33:13 (PST)
+Last modified: 2026-12-31 13:58:59 (PST)
 
 > **NOTE:**
 >
@@ -264,7 +264,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for code review and software](chapters/software-text.llms.md) | [Describe each variable in a data dictionary](chapters/software-text.llms.md#data-dictionary) | A data dictionary row whose description only repeats the column name |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Write release notes for the user](chapters/software-text.llms.md#write-release-notes-for-the-user) | A release note that names an internal function or file |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Nest document source files by heading level](chapters/software-text.llms.md#nest-document-source-files-by-heading-level) | An include file whose folder does not match its heading |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Introduce an estimator by its formula, then its rationale](chapters/statistical-terms.llms.md#introduce-an-estimator) | An estimator’s definition that gives only the name or symbol of another estimator |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Define an estimator by its strategy, then derive its formula](chapters/statistical-terms.llms.md#introduce-an-estimator) | An estimator’s definition that gives its closed form, or only the name or symbol of another estimator |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name the target of every estimator and predictor](chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor) | “estimator” or “predictor” with no “of” after it |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which error](chapters/statistical-terms.llms.md#say-which-error) | “error” with no word before it that says which one |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Qualify “mean” and “average” as population or sample](chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) | “mean” or “average” with no “population” or “sample” beside it |
