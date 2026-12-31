@@ -1448,7 +1448,7 @@ wherever it differs from them.
   Say which conclusions change, which ones stand, and why. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
   If a main estimate is now much smaller or its interval now includes zero,
   choose the remedy again,
-  and in a correction notice, say that the evidence is weaker.
+  and in any notice, say that the evidence is weaker.
   Say what else you checked,
   and where the corrected data and code are.
   Thank the person who found the error,

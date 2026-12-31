@@ -23,8 +23,8 @@ unless the journal says so.
 So tell the journal,
 and write a text that lets a reader replace the wrong statement with the right one.
 
-These rules are for honest errors in a paper that you wrote,
-whether you or the publisher made the error.
+These rules are for honest errors in a paper that you wrote.
+They also cover an error that the publisher made.
 Follow the journal's own policy on corrections
 wherever it differs from them.
 
