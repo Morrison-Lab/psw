@@ -444,6 +444,14 @@ or move it after the clause it explains.
 >
 > ✅ The estimator is biased for these data, because it assumes the errors are independent.
 
+The rule also covers an [appositive](grammar.qmd#appositive-fronting),
+a phrase that renames the subject.
+
+> ❌ The control group, the 52 patients who received the placebo, reported more headaches than the treatment group.
+>
+> ✅ The control group consisted of the 52 patients who received the placebo.
+> This group reported more headaches than the treatment group.
+
 A long aside widens the gap further.
 
 > ❌ The model has no minimizer (its second derivative is negative, so it decreases without limit as the step grows) and the theorem does not apply.
