@@ -3,22 +3,23 @@
 When you find a wrong value in your own work,
 correct the value itself.
 The same rule holds for a wrong table row, formula, or command.
-A warning beside the value is not a correction.
+A warning near the value, or elsewhere in the document, is not a correction.
 A reader may copy the value and never see the warning.
-A coauthor who does see the warning may assume that the error has been dealt with.
+A coauthor who does see the warning may assume that someone has fixed the error.
 
-To choose between a correction and a warning,
-ask whether the value is right under a condition that you can name.
-If it is not, correct the value.
-If it is, keep the value,
-and state the condition where a reader who copies the value will see it:
+If you only suspect that a value is wrong,
+check it against its source first.
+Then ask whether the value is right under a condition that you can name.
+If no such condition exists, correct the value.
+If one does, keep the value,
+and state the condition where a reader who copies the value will copy it too:
 
 - **The value is incomplete.**
-  Suppose that a table counts this year's cases, and December is still missing.
-  Head the column "January to November", not "This year".
+  Suppose that a table counts the cases in 2026, and December is still missing.
+  Head the column "January to November 2026", not "2026".
 - **The value holds only in some situations.**
   Suppose that a command works only on Windows.
-  Write "On Windows:" right before it.
+  Begin the command with a comment that says "Windows only".
 
 If you know that a value is wrong but not what the right one is,
 delete the value.
@@ -26,10 +27,12 @@ Say in its place that it is missing, and why.
 
 Two kinds of file keep their wrong values:
 
-- **Raw data.**
-  Keep the file as it was recorded [@wilson2017good, Data management].
-  Correct the value in the code that prepares the data for analysis,
-  and tell readers to use the prepared file.
+- **Raw data, which are the data as first recorded.**
+  Keep that file unchanged [@wilson2017good, Data management].
+  Write code that replaces each wrong value in a prepared copy,
+  or marks it as missing when you do not know the right one.
+  Tell readers to use the prepared copy,
+  and list the wrong values in the [data dictionary](software-text.qmd#data-dictionary). <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter --> <!-- check-term-links: allow: the link goes to the section that defines the term -->
 - **An old version of data or code that you shared.**
   Publish a corrected version,
   and name it in a warning on the old one.
@@ -41,44 +44,49 @@ which the [Correcting a published paper](published-corrections.qmd) chapter give
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-correct-the-value}
 
-# Correcting two flowers in a data file
+# Correcting two rows of a table
 
-<!-- no-figure: the example compares lines of a data file; it has no data to plot -->
+<!-- no-figure: the example compares two versions of a table -->
+<!-- The wrong rows are rows 35 and 38 of iris.data, read on 2026-12-31. The right rows are iris[c(35, 38), ] in R. -->
 
-R's [`iris` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/iris.html) give four measurements, in centimeters, of each of 150 flowers.
-The UCI Machine Learning Repository shares the same data in a file named [`iris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data).
-The repository's [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say
-that two rows of the file differ from the paper that first published the data.
-The notes give the right values,
-but the file still had the wrong ones on December 31, 2026:
+The UCI Machine Learning Repository shares a well-known dataset of measurements of iris flowers.
+Its [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say
+that rows 35 and 38 of the [data file](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data) have errors,
+and they give the right values.
+Suppose that an author copies the two rows from the file into a report,
+and then reads the notes.
 
-> ❌ Rows 35 and 38 of the data file:
+> ❌ @tbl-iris-wrong gives the measurements of two flowers.
 >
-> ```
-> 4.9,3.1,1.5,0.1,Iris-setosa
-> 4.9,3.1,1.5,0.1,Iris-setosa
-> ```
+> ::: {#tbl-iris-wrong}
 >
-> The notes, in a separate file:
+> | Row | Sepal length | Sepal width | Petal length | Petal width |
+> |---:|---:|---:|---:|---:|
+> | 35 | 4.9 | 3.1 | 1.5 | 0.1 |
+> | 38 | 4.9 | 3.1 | 1.5 | 0.1 |
 >
-> ```
-> The 35th sample should be: 4.9,3.1,1.5,0.2,"Iris-setosa"
-> where the error is in the fourth feature.
-> The 38th sample: 4.9,3.6,1.4,0.1,"Iris-setosa"
-> where the errors are in the second and third features.
-> ```
+> Measurements of two iris flowers, in centimeters, as first copied.
 >
-> ✅ Rows 35 and 38 of a corrected data file:
+> :::
 >
-> ```
-> 4.9,3.1,1.5,0.2,Iris-setosa
-> 4.9,3.6,1.4,0.1,Iris-setosa
-> ```
+> The petal width in row 35 should be 0.2.
+> In row 38, the sepal width should be 3.6, and the petal length should be 1.4.
+>
+> ✅ @tbl-iris-right gives the measurements of two flowers.
+>
+> ::: {#tbl-iris-right}
+>
+> | Row | Sepal length | Sepal width | Petal length | Petal width |
+> |---:|---:|---:|---:|---:|
+> | 35 | 4.9 | 3.1 | 1.5 | 0.2 |
+> | 38 | 4.9 | 3.6 | 1.4 | 0.1 |
+>
+> Measurements of two iris flowers, in centimeters, with the three errors corrected.
+>
+> :::
 
-A program that reads `iris.data` gets the three wrong numbers and no warning.
-The Python package scikit-learn once shipped wrong values for two flowers.
-Its authors [corrected the values](https://scikit-learn.org/1.5/modules/generated/sklearn.datasets.load_iris.html) in version 0.20.
-The repository also holds a corrected file, [`bezdekIris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/bezdekIris.data),
-but the notes do not name it.
+A reader who copies the ❌ table gets three wrong numbers,
+even though the author knew the right ones.
+The ✅ table needs no warning.
 
 :::

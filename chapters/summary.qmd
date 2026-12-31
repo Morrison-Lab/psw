@@ -527,17 +527,23 @@ Follow its link for the reasons and the exceptions.
 - [Explain each arbitrary choice in an analysis](supporting-claims.qmd#explain-analysis-choices),
   such as a bin width or a cutoff.
   State in detail what you chose, what the alternatives were, and why you chose this one.
-- [Correct a wrong value itself](supporting-claims.qmd#correct-the-value)
-  instead of putting a warning beside it.
+- [Correct a wrong value itself](supporting-claims.qmd#correct-the-value),
+  or a wrong table row, formula, or command,
+  instead of putting a warning near it.
+  If you only suspect an error, check the value against its source first.
   If the value is right only under a condition,
-  keep it and state the condition where a reader who copies the value will see it.
+  keep it and state the condition where a reader who copies the value will copy it too.
   Delete a wrong value that you cannot correct,
-  and say in its place that it is missing.
-  Leave raw data as recorded,
-  and correct the value in the code that prepares the data.
+  and say in its place that it is missing, and why.
+  Leave raw data unchanged,
+  and replace each wrong value in a prepared copy, or mark it as missing there.
+  Tell readers to use the prepared copy,
+  and list the wrong values in the data dictionary. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   For data or code that you already shared,
   publish a corrected version,
   and name it in a warning on the old one.
+  For a paper that a journal has published,
+  follow the steps in the [Correcting a published paper](published-corrections.qmd) chapter. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
 - [Do not substitute flippancy for support](supporting-claims.qmd#do-not-substitute-flippancy-for-support),
   such as calling a step "trivial".
 - [Replace a claim that a step is obvious](supporting-claims.qmd#replace-appeals-to-obviousness)
