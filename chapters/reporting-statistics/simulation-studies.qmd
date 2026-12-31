@@ -122,7 +122,7 @@ the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable
 > When the probability was 50%,
 > the two had the same coverage.
 > We simulated one sample size and three probabilities,
-> so these results do not show how the intervals compare for any others.
+> so these results do not show how the intervals compare for any others. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 >
 > ::: {#tbl-simulation-coverage}
 >
