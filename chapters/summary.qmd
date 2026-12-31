@@ -1433,6 +1433,44 @@ Follow its link for the reasons and the exceptions.
 
 ### Talks and posters
 
+- [Write a conference abstract that stands alone](slides-posters-figures.qmd#conference-abstract): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  a reader can judge it without the talk, the poster, or a paper.
+  Read the conference's instructions first, and follow them.
+  Then follow the rules for a structured abstract,
+  and for a randomized trial, the CONSORT for Abstracts checklist.
+  - State the main finding,
+    and if it has a main number,
+    give that number with its interval.
+    Never write "results will be discussed". <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  - If the results are not final, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    say how much of the data they cover,
+    how much you plan to have,
+    and what could change.
+  - If a randomized trial has not reached its planned primary analysis,
+    leave out its results <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    unless its data monitoring committee has agreed to release them.
+    Give the design and the number of people enrolled instead.
+  - If you have no results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    say so and describe the plan,
+    provided that the conference accepts such work.
+    Otherwise submit a part that is finished,
+    or wait for a later conference.
+  - State the finding in the title
+    only if the results are final <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    and the conference allows it.
+    Otherwise name the question and the design,
+    and say if the results are early. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  - If the abstract is too long,
+    cut the background first,
+    and never the number of [observation](@sds:def-observation)s, the interval,
+    or a limitation that could change the main finding.
+  - Get every author's approval
+    before you submit.
+  - If the main number has changed in the talk, the poster, or the paper,
+    or another number that affects the finding,
+    give the old number, the new number, and the reason for the change.
+  - Cite the abstract in the paper,
+    and tell the editor about it.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
   Say what each figure is meant to show, then what its axes show, and then what pattern to look for.

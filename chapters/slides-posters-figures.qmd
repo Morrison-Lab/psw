@@ -1,5 +1,5 @@
 ---
-title: "Slides and posters"
+title: "Talks and posters"
 format:
   html: default
   revealjs:
@@ -17,8 +17,13 @@ format:
 
 Talks and posters carry the same research as a paper,
 but the audience has less time for them than a reader has for a paper.
-This chapter gives practical rules for each.
+This chapter gives practical rules for talks, for posters,
+and for the abstract that you submit when you ask a conference to accept either.
 The [Figures and tables](figures-and-tables.qmd) chapter gives the rules for the figures in them.
+
+# Write a conference abstract that stands alone {#conference-abstract}
+
+{{< include slides-posters-figures/conference-abstract.qmd >}}
 
 # Guidelines for slide decks {#sec-slide-deck-guidelines}
 
