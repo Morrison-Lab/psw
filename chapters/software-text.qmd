@@ -86,6 +86,10 @@ the [Write in the active voice](conciseness.qmd#write-in-the-active-voice) secti
 and the rule to [make the actor the subject, not a clause](conciseness.qmd#make-the-actor-the-subject-not-a-clause)
 in the [Lead with the subject](conciseness.qmd#lead-with-the-subject) section.
 
+## Report a problem with what a reader needs to reproduce it {#report-a-problem}
+
+{{< include software-text/problem-report.qmd >}}
+
 # Decide writing style here, not by imitation
 
 The repo maintainers make each writing-style decision explicitly and record it in this book.

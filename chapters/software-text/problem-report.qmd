@@ -1,0 +1,197 @@
+<!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
+<!-- check-page-figures: allow: the definition and the examples are about the wording of a report, which no figure shows -->
+You may report a problem as an issue in a repository, as a question on a forum, or in a message to a colleague.
+The reader cannot see your screen.
+So give that reader what is needed to cause the same problem on another computer.
+
+Some of those facts are hard to give.
+In a survey of the developers and users of three software projects,
+most of the developers found three items helpful:
+
+- the steps that reproduce the problem
+- the stack trace, which lists the function calls that were running when the program failed
+- a test case
+
+The same three items were the hardest ones for users to provide [@zimmermann2010bug, Abstract].
+
+<!-- check-example-placement: allow: the example of a full report follows the rules that it illustrates, at the end of the section -->
+::: {#def-minimal-reproducible-example}
+
+# Minimal reproducible example
+
+<!-- no-figure: a kind of example code, which no figure draws -->
+<!-- def-prose-ok: a kind of example code, which has no mathematical form -->
+A **minimal reproducible example** of a problem is code, with the data that it needs,
+that causes the problem on another person's computer
+and contains nothing that the problem does not need
+[@wikipedia_minimal_reproducible_example].
+
+:::
+
+::: {.callout-note}
+
+# The word "reprex"
+
+R users often call a [minimal reproducible example](#def-minimal-reproducible-example) a "reprex",
+after the [reprex package](https://reprex.tidyverse.org/),
+which runs the code and formats it with its output.
+
+:::
+
+::: {#exm-not-a-minimal-reproducible-example}
+
+# Code that is not a minimal reproducible example
+
+<!-- no-figure: the example describes pieces of code -->
+
+The whole script of a long analysis is not a [minimal reproducible example](#def-minimal-reproducible-example) of an error in one of its steps,
+because most of its lines have nothing to do with the error.
+The line that failed is not a minimal reproducible example either
+if it uses an object that the reader does not have.
+
+:::
+
+The [Send a written question](writing-to-think.qmd#send-a-written-question) section lists four parts of any written question.
+A report of a problem needs more parts.
+Put all the parts of the report in this order,
+and leave out only what does not apply or what the reader already has:
+
+1. **Title.**
+   Name the command or the feature that went wrong,
+   and say what it did.
+   Readers decide from the title whether to open a report.
+2. **Goal.**
+   Say in one sentence what you are trying to do.
+   The reader may know a better way to do it.
+3. **Example.**
+   Give a [minimal reproducible example](#def-minimal-reproducible-example).
+   The [Getting Help with Code](@psc:sec-getting-help-with-code) section of the lab's guide to coding
+   says how to make one in R.
+   If the problem involves no code,
+   number the steps that cause it, such as each menu item that you chose.
+4. **What happened.**
+   Copy the whole output as text, with any error message.
+   A reader can search the words of a text and paste them into a program,
+   but cannot do so with a picture of the words.
+   If the error message does not say which function failed,
+   add the stack trace,
+   which R prints with [`traceback()`](https://stat.ethz.ch/R-manual/R-devel/library/base/html/traceback.html).
+   Add a picture only if the problem is how something looks,
+   and say in words what is wrong in it.
+5. **What you expected.**
+   Say what you expected instead, and why.
+   If you leave out what you expected,
+   the reader may look at the output and find nothing wrong.
+6. **Versions.**
+   Give the version of each program and package that the example or the steps use,
+   and the operating system.
+7. **What you tried.**
+   Name any documentation and earlier reports that you read,
+   and give the outcome of each change that you made.
+8. **Question.**
+   Ask your question last,
+   unless you only want to tell the maintainers about a fault.
+
+Check the report before you send it:
+
+- **Separate what you saw from what you guess.**
+  Call a guess about the cause a guess.
+  A wrong guess that is stated as a fact sends the reader to the wrong place.
+- **Report one problem.**
+  Two problems can have different causes,
+  and a report of two problems stays open
+  until someone has solved both problems.
+- **Remove private information.**
+  Replace data about real people with invented data or with a public dataset.
+  Rewrite the code so that it needs no password and contains no personal name,
+  not even in the name of a folder.
+  If it cannot run without one of them,
+  put a placeholder there,
+  and say what the reader must fill in.
+  Take passwords and personal names out of the output too,
+  the names of folders included,
+  and mark each place where you took something out.
+- **Run the example again.**
+  Copy it from the report into a new session of the program,
+  fill in any placeholder,
+  and confirm that it causes the problem that you describe.
+  If you gave numbered steps instead,
+  follow them again as you wrote them.
+  If the problem comes and goes,
+  say how many times you ran the example or followed the steps
+  and how many of those times the problem appeared.
+
+If you solve the problem yourself later,
+add the solution where you reported the problem.
+Another person with the same problem may find your report,
+and a reply that says only "Solved, thanks" does not help that person.
+
+A request for a new feature has no failure to reproduce.
+Describe the task that you cannot do now,
+and then the change that you propose.
+The maintainers may know another way to do the task.
+
+::: {#exm-problem-report}
+
+# Asking about an error from `anova()`
+
+<!-- check-example-placement: allow: the example follows the rules that it illustrates -->
+<!-- no-figure: the example compares two versions of a report -->
+
+```{r}
+#| label: problem-report-facts
+#| include: false
+missing_solar <- is.na(airquality$Solar.R)
+days_missing_solar <- sum(missing_solar)
+days_total <- nrow(airquality)
+```
+
+Two versions of a report ask about the same error.
+They use R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical].
+
+> ❌ Title: `anova()` not working
+>
+> I get an error when I compare my models.
+> There is a bug in R.
+> Can anybody help?
+> A picture of my screen is attached.
+>
+> ✅ Title: `anova()` stops with an error for two [linear model](@sds:def-linear-regression)s of the same data frame
+>
+> I want to test whether solar radiation improves a linear model of ozone
+> that already has temperature.
+>
+> ```{r}
+> #| label: problem-report-example
+> #| error: true
+> #| code-fold: false
+> fit_small <- lm(Ozone ~ Temp, data = airquality)
+> fit_large <- lm(Ozone ~ Temp + Solar.R, data = airquality)
+> anova(fit_small, fit_large)
+> ```
+>
+> I expected a table with a [partial F test](@sds:def-partial-f-test),
+> because both models use the same data frame.
+> I ran the code in a new session of `r R.version.string` on `r utils::osVersion`,
+> with no packages loaded beyond the ones that R loads itself.
+>
+> The [help page of `anova.lm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/anova.lm.html) says that missing values can cause this error.
+> `Solar.R` is missing on `r days_missing_solar` of the `r days_total` days.
+> My guess is that the two models leave out different days.
+>
+> How do I fit both models to the same days?
+
+The title of the ❌ version does not say what `anova()` did.
+The report gives no code,
+and any error message is in a picture,
+so its reader can neither run the code nor search for the message.
+The report also states a guess about R as a fact.
+
+The three lines of code in the ✅ version are a [minimal reproducible example](#def-minimal-reproducible-example):
+the data come with R,
+and the error needs every line.
+The guess is labeled as a guess, and it is right.
+One reply can answer the question:
+fit both models to the days on which `Solar.R` is not missing.
+
+:::
