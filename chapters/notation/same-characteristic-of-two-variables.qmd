@@ -38,9 +38,11 @@ Let $\noise = \Outvar - \truemeanf{\Predvar}$ be the [noise](@sds:def-noise).
 The variances of $\Outvar$ and $\noise$ can differ,
 because $\Var{\Outvar}$ also counts how much $\truemeanf{\Predvar}$ varies:
 
-> ❌ Let $\varpar = \Var{\noise}$, and let $v = \Var{\Outvar}$.
+> ❌ Let $\varpar = \Var{\noise}$,
+> and let $v = \Var{\Outvar}$.
 >
-> ✅ Let $\varpar_{\noise} = \Var{\noise}$, and let $\varpar_{\Outvar} = \Var{\Outvar}$.
+> ✅ Let $\varpar_{\noise} = \Var{\noise}$,
+> and let $\varpar_{\Outvar} = \Var{\Outvar}$.
 
 The ❌ version uses two letters for one characteristic,
 and neither symbol names its variable.
@@ -50,7 +52,8 @@ The [conditional variance](@pds:def-cond-variance)s of $\Outvar$ and $\noise$ gi
 > ❌ Let $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.
 > The outcome has the conditional variance $\condVar{\Outvar}{\Predvar = \predvar}$.
 >
-> ✅ Given $\Predvar = \predvar$, the noise is $\Outvar - \truemeanf{\predvar}$, and $\truemeanf{\predvar}$ is a constant.
+> ✅ Given $\Predvar = \predvar$, the noise is $\Outvar - \truemeanf{\predvar}$,
+> and $\truemeanf{\predvar}$ is a constant.
 > [Adding a constant does not change a variance](@pds:thm-variance-shift), so
 > $$
 > \condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}.
