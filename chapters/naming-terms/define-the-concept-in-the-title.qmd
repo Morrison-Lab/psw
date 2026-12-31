@@ -5,7 +5,7 @@ A reader who opens a page titled "Noise" expects to learn what [noise](@sds:def-
 A title names a concept
 when the whole title is a [term](defining-terms.qmd#def-term),
 whether or not any page defines it yet.
-A title such as "Deviations and variance" joins two such terms, <!-- check-term-links: allow: a quoted page title, not a use of the terms -->
+A title such as "Variance and covariance" joins two such terms, <!-- check-term-links: allow: a quoted page title, not a use of the terms -->
 so the page shows both definitions.
 A title such as "Choosing a model" uses a term
 but names a task,
