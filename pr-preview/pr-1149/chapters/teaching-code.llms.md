@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 22:22:22 (PST)
+Last modified: 2026-12-30 22:40:57 (PST)
 
 > **NOTE:**
 >
@@ -131,9 +131,22 @@ This rule applies to all teaching materials that run code, in every course and e
 
 In all reader-facing code in teaching materials, in every course and every teaching repository, in every language, treat code notation as the notes treat a [technical term](../chapters/defining-terms.llms.md#def-term). The [Define and link every technical term at its first use in each div](../chapters/referring-to-terms.llms.md#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule. A reader learns what each piece of code does before relying on it.
 
-- The first time a set of notes shows a piece of code notation, say in a sentence beside the code what that piece does. Code notation covers syntax (such as Racket’s `define`, `if`, and `for`), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator), and macros. It also covers library imports (`library(dplyr)`, `(require racket/list)`), quote notation (`'(1 2 3)`), literals (`#t`, `#\a`), marks inside names (the `!` of `set!`, the `?` of `null?`), and the way a page shows output (a `; 8` comment, R’s `#>` lines).
-- In each later div or prose passage that uses the piece, link its first use there to the notes’ own definition of it, as for a defined math term. Link to the language’s documentation only for notation the notes do not define. A link that an extension adds, such as `code-link` for R or `racket-doc-links` for Racket, counts as that documentation link.
+- The first time a set of notes shows a piece of code notation, say in a sentence beside the code what that piece does. Code notation covers each of these kinds:
+
+  - syntax, such as Racket’s `define`, `if`, and `for`
+  - [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
+  - [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator)
+  - macros
+  - library imports, such as `library(dplyr)` and `(require racket/list)`
+  - quote notation, such as `'(1 2 3)`
+  - literals, such as `#t` and `#\a`
+  - marks inside names, such as the `!` of `set!` and the `?` of `null?`
+  - the way a page shows output, such as a `; 8` comment or R’s `#>` lines
+
+- In each later div or prose passage that uses the piece, link its first use there to the notes’ own definition of it, as for a defined math term. Link to the language’s documentation only for notation the notes do not define. A link that a format option or an extension adds, such as Quarto’s `code-link` option for R or the `racket-doc-links` extension for Racket, counts as that documentation link.
+
 - When an early example previews notation that a later page teaches, say how to read the code, and link to the page that teaches it.
+
 - A writer adding code checks each piece of code notation in it: the piece is explained or linked on this page or an earlier one, or this edit explains it. A reviewer reads the code chunks of the diff, and flags each piece of code notation that a student meets there first with neither an explanation nor a link.
 
 Suppose an earlier example has already explained `define` and `+`.

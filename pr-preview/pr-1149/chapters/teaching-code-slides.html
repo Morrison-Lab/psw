@@ -338,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:22:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 22:40:57 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -502,10 +502,21 @@
 
 <p>In all reader-facing code in teaching materials, in every course and every teaching repository, in every language, treat code notation as the notes treat a <a href="../chapters/defining-terms.html#def-term">technical term</a>. The <a href="../chapters/referring-to-terms.html#define-and-link-every-technical-term-at-its-first-use-in-each-div">Define and link every technical term at its first use in each div</a> section states that rule. A reader learns what each piece of code does before relying on it.</p>
 <ul>
-<li>The first time a set of notes shows a piece of code notation, say in a sentence beside the code what that piece does. Code notation covers syntax (such as Racket’s <code>define</code>, <code>if</code>, and <code>for</code>), <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">functions</a>, <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator" class="cross-site-xref">operators</a>, and macros. It also covers library imports (<code>library(dplyr)</code>, <code>(require racket/list)</code>), quote notation (<code>'(1 2 3)</code>), literals (<code>#t</code>, <code>#\a</code>), marks inside names (the <code>!</code> of <code>set!</code>, the <code>?</code> of <code>null?</code>), and the way a page shows output (a <code>; 8</code> comment, R’s <code>#&gt;</code> lines).</li>
-<li>In each later div or prose passage that uses the piece, link its first use there to the notes’ own definition of it, as for a defined math term. <!-- check-term-links: allow: the first sentence of this passage links the definition of a term --> Link to the language’s documentation only for notation the notes do not define. A link that an extension adds, such as <code>code-link</code> for R or <code>racket-doc-links</code> for Racket, counts as that documentation link.</li>
-<li>When an early example previews notation that a later page teaches, say how to read the code, and link to the page that teaches it.</li>
-<li>A writer adding code checks each piece of code notation in it: the piece is explained or linked on this page or an earlier one, or this edit explains it. A reviewer reads the code chunks of the diff, and flags each piece of code notation that a student meets there first with neither an explanation nor a link.</li>
+<li><p>The first time a set of notes shows a piece of code notation, say in a sentence beside the code what that piece does. Code notation covers each of these kinds:</p>
+<ul>
+<li>syntax, such as Racket’s <code>define</code>, <code>if</code>, and <code>for</code></li>
+<li><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">functions</a></li>
+<li><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator" class="cross-site-xref">operators</a></li>
+<li>macros</li>
+<li>library imports, such as <code>library(dplyr)</code> and <code>(require racket/list)</code></li>
+<li>quote notation, such as <code>'(1 2 3)</code></li>
+<li>literals, such as <code>#t</code> and <code>#\a</code></li>
+<li>marks inside names, such as the <code>!</code> of <code>set!</code> and the <code>?</code> of <code>null?</code></li>
+<li>the way a page shows output, such as a <code>; 8</code> comment or R’s <code>#&gt;</code> lines</li>
+</ul></li>
+<li><p>In each later div or prose passage that uses the piece, link its first use there to the notes’ own definition of it, as for a defined math term. <!-- check-term-links: allow: the first sentence of this passage links the definition of a term --> Link to the language’s documentation only for notation the notes do not define. A link that a format option or an extension adds, such as Quarto’s <code>code-link</code> option for R or the <code>racket-doc-links</code> extension for Racket, counts as that documentation link.</p></li>
+<li><p>When an early example previews notation that a later page teaches, say how to read the code, and link to the page that teaches it.</p></li>
+<li><p>A writer adding code checks each piece of code notation in it: the piece is explained or linked on this page or an earlier one, or this edit explains it. A reviewer reads the code chunks of the diff, and flags each piece of code notation that a student meets there first with neither an explanation nor a link.</p></li>
 </ul>
 <p>Suppose an earlier example has already explained <code>define</code> and <code>+</code>.</p>
 <p>❌ A first example of <code>set!</code> that says nothing about it:</p>
@@ -853,6 +864,9 @@ function ensureEquationAnchorStyles() {
     .equation-anchor {
       position: absolute;
       left: calc(-1 * var(--equation-anchor-offset));
+      /* An older site stylesheet may set the right offset too,
+         which would stretch the link over the equation. */
+      right: auto;
       top: 50%;
       transform: translateY(-50%);
       text-decoration: none;
@@ -866,6 +880,28 @@ function ensureEquationAnchorStyles() {
       width: 0.9em;
       height: 0.9em;
       vertical-align: -0.125em;
+    }
+    /* In a default or minimal callout, the text starts too close to the
+       colored border for the icon.
+       So in every callout the icon is smaller,
+       and the equation is indented 0.45em to make room for it.
+       The !important rules override the inline style copied from Quarto's
+       heading anchors, and the longer selector overrides the position that
+       slide themes give every link. */
+    .callout .equation-anchor-target {
+      padding-left: 0.45em;
+    }
+    .callout .equation-anchor-target .equation-anchor {
+      position: absolute;
+      left: 0.3em;
+      right: auto;
+      transform: translate(-100%, -50%);
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .callout .equation-anchor-icon {
+      width: 0.7em;
+      height: 0.7em;
     }
   `;
   document.head.appendChild(style);
