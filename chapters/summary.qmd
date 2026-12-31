@@ -1884,7 +1884,7 @@ Follow its link for the reasons and the exceptions.
   In the code, put a placeholder where it cannot run without the private part,
   and say what the reader must fill in.
   Before you send the report,
-  copy its example into a new session,
+  copy its example into a new session and fill in any placeholder,
   or follow its steps again,
   and confirm that the problem appears.
   If the problem comes and goes,

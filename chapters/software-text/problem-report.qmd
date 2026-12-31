@@ -53,7 +53,7 @@ if it uses an object that the reader does not have.
 
 The [Send a written question](writing-to-think.qmd#send-a-written-question) section lists four parts of any written question.
 A report of a problem needs more parts.
-Put them in this order,
+Put all the parts of the report in this order,
 and leave out only what does not apply or what the reader already has:
 
 1. **Title.**
@@ -100,7 +100,7 @@ Check the report before you send it:
 - **Report one problem.**
   Two problems can have different causes,
   and a report of two problems stays open
-  until someone has solved the second one.
+  until someone has solved both problems.
 - **Remove private information.**
   Replace data about real people with invented data or with a public dataset.
   Rewrite the code so that it needs no password and contains no personal name,
