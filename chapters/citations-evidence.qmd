@@ -108,7 +108,7 @@ that give a reason to believe that the claim is true
 
 Take the claim "some references in medical journals do not fully support the statements that cite them". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
 A review of 28 studies that checked such references estimated
-that about one in four did not fully support its statement [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
+that about one in four references did not fully support the statement that cited it [@jergas2015quotation]. <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
 This finding is [evidence](#def-evidence) for the claim.
 
 :::
