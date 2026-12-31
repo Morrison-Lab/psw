@@ -5,7 +5,8 @@ and it does not display an equivalent form.
 It does not state that the defined concept is the same as, or equivalent to, another concept either.
 State each equality between expressions, and each equivalence between concepts,
 in its own result (a theorem, lemma, corollary or proposition) after the definition.
-An equality between the same characteristic of two variables goes before the definition of the symbol that the two share,
+The one exception is an equality between the same characteristic of two variables.
+State that equality before the definition of the symbol that the two share,
 as the [Writing the same characteristic of two variables](notation.qmd#writing-the-same-characteristic-of-two-variables) section says.
 For example, first state the result $\condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}$.
 Then define the [residual variance](@lds:def-residual-variance) at $\predvar$ with the one equation $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.

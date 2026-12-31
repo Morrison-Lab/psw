@@ -91,6 +91,8 @@ Follow its link for the reasons and the exceptions.
   and build the equation from terms already defined.
 - [Display only the defining equation in a definition](defining-terms.qmd#put-only-the-defining-equation-in-a-definition),
   and state each equality or equivalence that follows from it as a [result](@mcs:def-result) of its own.
+  State the result after the definition,
+  unless the two sides are [the same characteristic of two variables](notation.qmd#writing-the-same-characteristic-of-two-variables).
 - [Give every equation in a definition a left-hand side](defining-terms.qmd#definition-equations-have-a-left-hand-side):
   the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$,
   never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression).
