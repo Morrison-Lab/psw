@@ -350,7 +350,9 @@ Follow its link for the reasons and the exceptions.
 - [Show how the same characteristic of two variables compares](notation.qmd#writing-the-same-characteristic-of-two-variables),
   such as two means or two [variance](@pds:def-variance)s, conditional or not:
   - If the two can differ, write both with the same letter,
-    and subscript each symbol with its variable, as in $\truemean_{\Predvar}$ and $\truemean_{\Outvar}$.
+    and subscript each symbol with its variable.
+    <!-- check-literal-math-letters: allow: the letters name two example outcomes -->
+    For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\truemean_S$ and $\truemean_D$.
   - If the two are always equal, first state the equality with the operator on both sides.
     Then define one symbol for the shared value,
     with neither variable as its subscript.
