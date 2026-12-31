@@ -4,13 +4,33 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
 > This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
 
-Concise writing conveys ideas efficiently, using only the words necessary to communicate meaning clearly. Every word should serve a purpose. Eliminate redundancy and verbosity. When you can express an idea in fewer words without losing meaning, do so.
+> **NOTE:**
+>
+> **Definition 1 (Conciseness, concision)**  
+>
+> **Conciseness**, or **concision**, is the quality of a text that tells its reader what they need to know, and that cannot be shortened without losing part of that information or making it harder to understand ([Wiktionary contributors 2026a](#ref-wiktionary_conciseness), [2026b](#ref-wiktionary_concision); [Wikipedia contributors 2026a](#ref-wikipedia_concision)).
+
+> **NOTE:**
+>
+> **Example 1 (A concise sentence)**  
+>
+> “We tested whether smoking is associated with lung cancer” shows [conciseness](#def-conciseness). Cutting “with lung cancer” would lose the name of the disease. Rewriting the sentence as “We ran a smoking lung cancer association test” would save a word, but a [noun string](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) is harder to understand.
+
+> **NOTE:**
+>
+> **Example 2 (A short sentence that is not concise)**  
+>
+> “We tested for an association” is short, but the sentence lacks [conciseness](#def-conciseness). The reader needs to know which two variables might be associated, and the sentence does not name them.
+
+This book usually calls the quality [conciseness](#def-conciseness), not “concision”.
+
+Every word should serve a purpose. Eliminate redundancy and verbosity. When you can express an idea in fewer words without losing meaning, do so.
 
 # 1 Common ways to improve conciseness
 
@@ -29,7 +49,7 @@ Concise writing conveys ideas efficiently, using only the words necessary to com
   - “is able to” → “can”
   - “the standardization of each feature” → “standardizing each feature” (see the [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs) section)
 
-Remember: concise writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/citations-evidence.llms.md#def-hedge) with false confidence.
+Remember: [concise](#def-conciseness) writing is not about making every sentence as short as possible, but about removing words that do not contribute to meaning or clarity. Keep a clause or a technical [term](../chapters/defining-terms.llms.md#def-term) when removing it would lose meaning or precision, and never replace an honest [hedge](../chapters/citations-evidence.llms.md#def-hedge) with false confidence.
 
 # 2 Cut what adds nothing
 
@@ -58,7 +78,7 @@ A definition says what a [term](../chapters/defining-terms.llms.md#def-term) mea
 
 > **NOTE:**
 >
-> **Example 1 (Dropping a needless disclaimer)**  
+> **Example 3 (Dropping a needless disclaimer)**  
 >
 > > ❌ In this manuscript, TTE means target trial emulation. It does not mean effect of treatment on the treated.
 > >
@@ -72,7 +92,7 @@ A contrast you keep must not be a straw man. Say who holds the confusing reading
 
 > **NOTE:**
 >
-> **Example 2 (Explaining the contrast, or dropping it)**  
+> **Example 4 (Explaining the contrast, or dropping it)**  
 >
 > > ❌ Statistics uses “predictor” for a feature, not for a model.
 > >
@@ -88,7 +108,7 @@ Say what the reader needs, and stop. Cut a qualifier, a restatement or a reason 
 
 > **NOTE:**
 >
-> **Example 3 (Cutting a clause the term already implies)**  
+> **Example 5 (Cutting a clause the term already implies)**  
 >
 > > ❌ Estimated mean: the estimated value of the mean, whether or not it is a mean of an outcome.
 > >
@@ -100,7 +120,7 @@ A sentence that announces what a page covers is overexplaining too, when the pag
 
 > **NOTE:**
 >
-> **Example 4 (Cutting a sentence that announces a page’s scope)**  
+> **Example 6 (Cutting a sentence that announces a page’s scope)**  
 >
 > > ❌ This page treats one input; the additive models page treats several. The examples on this page fit the wages of workers against their ages.
 > >
@@ -114,7 +134,7 @@ A URL often shows the name of what it points to and where that thing lives. When
 
 > **NOTE:**
 >
-> **Example 5 (Dropping prose that repeats a URL)**  
+> **Example 7 (Dropping prose that repeats a URL)**  
 >
 > > ❌ For an example, see my public notes site Morrison-Lab/sds on GitHub (<https://github.com/Morrison-Lab/sds>).
 > >
@@ -219,7 +239,7 @@ When a sentence becomes hard to follow, split it into shorter sentences, each ca
 
 > **NOTE:**
 >
-> **Example 6 (Splitting an over-nested sentence)**  
+> **Example 8 (Splitting an over-nested sentence)**  
 >
 > > ❌ Because the assay, which we had validated the previous year using samples that were collected before the outbreak began, produced results that, although noisy, were consistent with prior reports, we proceeded with the analysis.
 > >
@@ -280,7 +300,7 @@ Each one makes the reader read a sentence before reaching the content it promise
 
 > **NOTE:**
 >
-> **Example 7 (Replacing a sentence about the text)**  
+> **Example 9 (Replacing a sentence about the text)**  
 >
 > > ❌ One trap worth naming: the sample excludes people who moved.
 > >
@@ -325,7 +345,7 @@ A caption has a stricter rule, in the [Scientific figures](../chapters/figures-a
 
 > **NOTE:**
 >
-> **Example 8 (Replacing blocks that only point elsewhere)**  
+> **Example 10 (Replacing blocks that only point elsewhere)**  
 >
 > [A figure in the pds notes](https://morrison-lab.github.io/pds/distributions.html#fig-pois-pmf) graphs the probabilities of several [Poisson distribution](https://morrison-lab.github.io/pds/distributions.html#def-poisson)s, with one panel for each mean. Compare two versions of a remark beside that figure:
 >
@@ -349,7 +369,7 @@ Mention yourself only where a sentence needs an actor, such as a request, an off
 
 > **NOTE:**
 >
-> **Example 9 (Moving the focus from the writer to the subject)**  
+> **Example 11 (Moving the focus from the writer to the subject)**  
 >
 > > ❌ I tested this in a small private project, and I found that CI works well.
 > >
@@ -379,7 +399,7 @@ A single negative is fine. “We did not reject the null hypothesis” denies on
 
 > **NOTE:**
 >
-> **Example 10 (Stating a claim directly)**  
+> **Example 12 (Stating a claim directly)**  
 >
 > > ❌ The association was not inconsistent with a dose-response relationship.
 > >
@@ -395,7 +415,7 @@ When something has two possible outcomes, state each outcome with its condition 
 
 > **NOTE:**
 >
-> **Example 11 (Defining a label with two values)**  
+> **Example 13 (Defining a label with two values)**  
 >
 > > ❌ A car’s label is “high” or “low” by whether its mileage is above the median.
 > >
@@ -409,7 +429,7 @@ A list of three or more phrases, written inline and separated by commas, makes t
 
 A run of parallel sentences is a list too, even with only two items. The common case is a set of resources, such as videos or readings, where each sentence names one resource and links to it. Put each sentence in its own bullet, so the reader sees how many resources there are and where each one starts.
 
-A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 17](#exm-colon-series)).
+A series introduced by a colon is a list too, even with only two items, when the items hold math or links. Write each item as a bullet, and display any equation the reader must remember (see [Example 19](#exm-colon-series)).
 
 A case analysis is a parallel run too. Write one bullet per case, and begin each with a bold label that names the case.
 
@@ -417,11 +437,11 @@ Say whether a list is exhaustive or exemplary. Ezra Morrison stated the rule on 
 
 > always specify whether a list is exhaustive (with a lead-in like “X consists of the following categories:”) versus exemplary (lead in with “for example:”, “including:”, end with “etc”, or similar).
 
-Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 18](#exm-exhaustive-exemplary)).
+Without a marker, the reader cannot tell whether an item left off the list is missing from the topic or only from the list (see [Example 20](#exm-exhaustive-exemplary)).
 
 Bullet lists matter most on slides, where a reader scans a list rather than reading it as a sentence. The rule is one case of a broader preference for more structure: when content has a shape, show that shape in the markup.
 
-Put a step that must come first above the list, not below it. A reader works down a list in the order it is written, so a prerequisite placed after the last item is read after the steps it gates are done (see [Example 15](#exm-prerequisite-before-list)). The same holds when you relay someone else’s steps: their order follows how they learned the facts, so reorder the steps for the reader who will use them.
+Put a step that must come first above the list, not below it. A reader works down a list in the order it is written, so a prerequisite placed after the last item is read after the steps it gates are done (see [Example 17](#exm-prerequisite-before-list)). The same holds when you relay someone else’s steps: their order follows how they learned the facts, so reorder the steps for the reader who will use them.
 
 A few mechanics to keep in mind when writing a bullet list:
 
@@ -431,7 +451,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 12 (Turning an inline list into bullet points)**  
+> **Example 14 (Turning an inline list into bullet points)**  
 >
 > > ❌ Machine learning combines data to learn from, statistics to say what a finite sample of data supports, and optimization to find the model that fits the data best.
 > >
@@ -445,7 +465,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 13 (Turning a run of resource sentences into bullet points)**  
+> **Example 15 (Turning a run of resource sentences into bullet points)**  
 >
 > > ❌ Hastie and Tibshirani [extend least squares to several predictors](https://www.youtube.com/watch?v=o9hoLdylWKo). Starmer explains [multiple regression](https://www.youtube.com/watch?v=zITIFTsivN8).
 > >
@@ -458,7 +478,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 14 (Turning inline steps into a numbered list)**  
+> **Example 16 (Turning inline steps into a numbered list)**  
 >
 > > ❌ k-means starts with $k$ group centers, assigns each point to its nearest center, moves each center to the mean of its points, and repeats until the assignments stop changing.
 > >
@@ -471,7 +491,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 15 (Putting a prerequisite above the steps it gates)**  
+> **Example 17 (Putting a prerequisite above the steps it gates)**  
 >
 > > ❌ To reproduce the analysis:
 > >
@@ -491,7 +511,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 16 (Turning a paragraph of cases into bullet points)**  
+> **Example 18 (Turning a paragraph of cases into bullet points)**  
 >
 > > ❌ At $z = 0$ the slope is $\dexpitf{0} = 1/4$. At $z = 2$ it is $\dexpitf{2} \approx 0.105$. At $z = -2$ it is $\dexpitf{-2} \approx 0.105$.
 > >
@@ -505,7 +525,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 17 (Turning a colon series with math into bullet points)**  
+> **Example 19 (Turning a colon series with math into bullet points)**  
 >
 > > ❌ Derive the other two formulations: minimizing the negative log-likelihood $\argmin_{\vcoef}\ \sb{-\llik(\vcoef)}$, and empirical risk minimization $\argmin_{\vcoef}\empriskf{\vcoef}$ with $\emprisk = \tfrac1\nobs\sum_i \lossf{\outvar_i, \prob_i}$.
 > >
@@ -518,7 +538,7 @@ A few mechanics to keep in mind when writing a bullet list:
 
 > **NOTE:**
 >
-> **Example 18 (Marking a list as exhaustive or exemplary)**  
+> **Example 20 (Marking a list as exhaustive or exemplary)**  
 >
 > > ❌ The metrics computed from a confusion matrix are:
 > >
@@ -553,7 +573,7 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 
 > **NOTE:**
 >
-> **Example 19 (Rewriting a sentence written to sound formal)**  
+> **Example 21 (Rewriting a sentence written to sound formal)**  
 >
 > > ❌ It is imperative to acknowledge that, notwithstanding the methodological constraints that were encountered in the course of the study, the findings that were obtained are indicative of a substantial association between the exposure and the outcome.
 > >
@@ -563,11 +583,11 @@ Many rules in this chapter serve one aim: the reader should reach your meaning w
 
 ## 5.5 Examples of concise writing
 
-Many effective writers throughout history have exemplified the principle of conciseness.
+Many effective writers throughout history have exemplified the principle of [conciseness](#def-conciseness).
 
-Julius Caesar’s *Commentarii* and phrases like “Veni, vidi, vici” demonstrate the power of brevity ([Wikipedia contributors 2026b](#ref-caesar_gallic)).
+Julius Caesar’s *Commentarii* and phrases like “Veni, vidi, vici” demonstrate the power of brevity ([Wikipedia contributors 2026c](#ref-caesar_gallic)).
 
-Ernest Hemingway was known for his spare, direct prose style. His short sentences and simple words conveyed complex ideas and emotions without unnecessary embellishment ([Wikipedia contributors 2026a](#ref-hemingway_style)).
+Ernest Hemingway was known for his spare, direct prose style. His short sentences and simple words conveyed complex ideas and emotions without unnecessary embellishment ([Wikipedia contributors 2026b](#ref-hemingway_style)).
 
 Back to top
 
@@ -583,6 +603,12 @@ Haviland, Susan E., and Herbert H. Clark. 1974. “What’s New? Acquiring New I
 
 Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
 
-Wikipedia contributors. 2026a. *Ernest Hemingway — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Ernest_Hemingway#Writing_style>.
+Wikipedia contributors. 2026a. *Concision — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Concision>.
 
-Wikipedia contributors. 2026b. *Julius Caesar — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Julius_Caesar#Literary_works>.
+Wikipedia contributors. 2026b. *Ernest Hemingway — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Ernest_Hemingway#Writing_style>.
+
+Wikipedia contributors. 2026c. *Julius Caesar — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Julius_Caesar#Literary_works>.
+
+Wiktionary contributors. 2026a. *Conciseness — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/conciseness>.
+
+Wiktionary contributors. 2026b. *Concision — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/concision>.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
@@ -251,7 +251,7 @@ not the two sums that RSS and TSS stand for.
 
 ### 1.4.2 Put only the defining equation in a definition
 
-A definition div displays one equation, the one that links the symbol of the defined [term](#def-term) to its definitional expression. It does not display a chain of equal expressions, and it does not display an equivalent form. It does not state that the defined concept is the same as, or equivalent to, another concept either. State each equality between expressions, and each equivalence between concepts, in its own result (a theorem, lemma, corollary or proposition) after the definition. For example, define the residual [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) at $x$ as $\sigma^2\stackrel{\text{def}}{=}{{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}}$, then state $\sigma^2= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$ as a result. A definition that also shows $= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$ asserts a result without a statement or a proof, and the reader cannot tell which equality is the definition. The same holds for a sentence: a definition that adds “equivalently, the variance of the outcome given the covariates” states a result, so it belongs in one.
+A definition div displays one equation, the one that links the symbol of the defined [term](#def-term) to its definitional expression. It does not display a chain of equal expressions, and it does not display an equivalent form. It does not state that the defined concept is the same as, or equivalent to, another concept either. State each equality between expressions, and each equivalence between concepts, in its own result (a theorem, lemma, corollary or proposition) after the definition. The one exception is an equality between the same characteristic of two variables. State that equality before the definition of the symbol that the two share, as the [Writing the same characteristic of two variables](../chapters/notation.llms.md#writing-the-same-characteristic-of-two-variables) section says. For example, first state the result ${{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}} = {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$. Then define the [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) at $x$ with the one equation ${{\sigma^2\mathopen{}\left(x\right)\mathclose{}}} = {{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}}$. A definition that also shows $= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$ asserts a result without a statement or a proof, and the reader cannot tell which equality is the definition. The same holds for a sentence: a definition that adds “equivalently, the variance of the outcome given the covariates” states a result, so it belongs in one.
 
 ### 1.4.3 Give every equation in a definition a left-hand side
 
@@ -547,7 +547,7 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
   **Incorrect:** “Conciseness is the quality of being concise.”
 
-  **Correct:** “Conciseness is the quality of expressing ideas using only the words necessary to communicate meaning clearly.”
+  **Correct:** “Conciseness is the quality of a text that tells its reader what they need to know, and that cannot be shortened without losing part of that information or making it harder to understand.” A later chapter gives this [definition of conciseness](../chapters/conciseness.llms.md#def-conciseness).
 
   Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same [population](#def-population) as the training observations and independent of them.”
 

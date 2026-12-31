@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 11:19:38 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 11:37:28 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -602,7 +602,7 @@
 
 <p>Replace each sub-expression that you are not manipulating with a symbol that stands for it. Keep a sub-expression written out only on the line where you are about to apply its definition, a rule or a theorem to it. Every other line shows the symbol.</p>
 <p>This is one case of <a href="#/making-expressions-concise">making each expression as concise as possible</a>. It also asks for the habit behind that advice: split a long expression into short named pieces, and give each piece the symbol or <a href="#/using-shared-macros">shared macro</a> that names its concept.</p>
-<p>Choose the symbol to match the thing it names. Denote the <a href="../chapters/defining-terms.html#def-population">population</a> mean <span class="math inline">\(\E{X}\)</span> by <span class="math inline">\(\mu\)</span>. Add a subscript, such as <span class="math inline">\(\mu_X\)</span>, only when the context holds a second mean and the reader could confuse the two. State the abstraction once, in a sentence such as “Let <span class="math inline">\(\mu = \E{X}\)</span>”, before the first line that uses the symbol.</p>
+<p>Choose the symbol to match the thing it names. Denote the <a href="../chapters/defining-terms.html#def-population">population</a> mean <span class="math inline">\(\E{X}\)</span> by <span class="math inline">\(\mu\)</span>. Add a subscript, such as <span class="math inline">\(\mu_X\)</span>, only when the context holds a second mean and the reader could confuse the two. When the second mean belongs to another variable, follow the <a href="#/writing-the-same-characteristic-of-two-variables">Writing the same characteristic of two variables</a> section. State the abstraction once, in a sentence such as “Let <span class="math inline">\(\mu = \E{X}\)</span>”, before the first line that uses the symbol.</p>
 <div id="exm-abstract-unused-subexpressions" class="theorem example">
 <p><span class="theorem-title"><strong>Example 18 (Abstracting the population mean)</strong></span> Suppose a derivation expands the <a href="../chapters/defining-terms.html#def-variance-expression-and-prose">variance</a> of a random variable <span class="math inline">\(X\)</span>.</p>
 <blockquote>
@@ -932,7 +932,7 @@ Table&nbsp;1: Symbols for the analysis of chick growth, with the column of the d
 </div>
 <h3 data-number="5.3" id="choosing-delimiters-and-scripts"><span class="header-section-number">5.3</span> Choosing delimiters and scripts</h3>
 </section>
-<section class="slide level2 smaller scrollable" id="references">
+<section class="slide level2">
 
 <p>Choose each delimiter and each script by what it says, so a reader can tell the argument of a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> from a group of <a href="../chapters/defining-terms.html#def-term">term</a>s, and an index from a power.</p>
 <p>Delimiters:</p>
@@ -945,7 +945,7 @@ Table&nbsp;1: Symbols for the analysis of chick growth, with the column of the d
 <p>The international standard for mathematical notation, ISO 80000-2:2019 <span class="citation" data-cites="iso80000_2_2019">(<a href="#/references" role="doc-biblioref" onclick="">International Organization for Standardization 2019</a>)</span>, agrees on these delimiters. It writes the argument of a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> in parentheses (clause 4), the members of a set in curly braces (Table 2), and an interval with a square bracket at a closed end and a parenthesis at an open end (Table 3). Its clauses on variables, functions, sets, and intervals say nothing about square brackets for an <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation">expectation</a> or about subscripts and superscripts, so the rules for those rest on the lab’s convention.</p>
 <p>Scripts:</p>
 <ul>
-<li>A subscript says which one. It is an index, as in <span class="math inline">\(x_i\)</span>, or it names the random variable or variable that a quantity belongs to, as in <span class="math inline">\(\mu_X\)</span> and <span class="math inline">\(\precision_X\)</span>. Drop it when only one is in play.</li>
+<li>A subscript says which one. It is an index, as in <span class="math inline">\(x_i\)</span>, or it names the random variable or variable that a quantity belongs to, as in <span class="math inline">\(\mu_X\)</span> and <span class="math inline">\(\precision_X\)</span>. Drop it when only one is in play, or when one symbol stands for <a href="#/writing-the-same-characteristic-of-two-variables">a value that two variables share</a>.</li>
 <li>When a quantity belongs to one observation and is a function of a model, the observation’s index is the subscript and the model is the argument: the error of observation <span class="math inline">\(i\)</span> under a fitted model <span class="math inline">\(h\)</span> is <span class="math inline">\(e_i(h)\)</span>, not <span class="math inline">\(e_h(i)\)</span>, <!-- check-index-parens: allow: the counterexample of this rule --> just as the loss of observation <span class="math inline">\(i\)</span> at a parameter <span class="math inline">\(\theta\)</span> is <span class="math inline">\(\obsloss{i}\paren{\theta}\)</span>.</li>
 <li>Write an observation index bare in its subscript, as in <span class="math inline">\(\outvari\)</span>. Parentheses there change the symbol: <code>y_{(i)}</code> prints the <span class="math inline">\(i\)</span>th <a href="https://morrison-lab.github.io/sds/nonparametric-models.html#def-order-statistics">order statistic</a>, and <code>y(i)</code> reads as <span class="math inline">\(y\)</span> applied to the number <span class="math inline">\(i\)</span>. gha’s <a href="https://morrison-lab.github.io/gha/reference/check-index-parens.html"><code>check-index-parens</code> workflow</a> fails a pull request that adds either form.</li>
 <li>A superscript is a power, as in <span class="math inline">\(x^2\)</span>. Wrap an iteration or sample index in parentheses, as in <span class="math inline">\(\vx^{(t)}\)</span>, so that it is not mistaken for an exponent.</li>
@@ -960,6 +960,40 @@ Table&nbsp;1: Symbols for the analysis of chick growth, with the column of the d
 <p>✅ The precision of <span class="math inline">\(X\)</span> is <span class="math inline">\(\precision_X = 1 / \Var{X}\)</span>.</p>
 </blockquote>
 <p>The ✅ version writes the precision as a number with the random variable as a subscript, and writes the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance">variance</a> with its parenthesized argument.</p>
+</div>
+<h3 data-number="5.4" id="writing-the-same-characteristic-of-two-variables"><span class="header-section-number">5.4</span> Writing the same characteristic of two variables</h3>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
+
+<!-- check-sources-record: allow: the page is a partial of notation.qmd, and it adapts no outside source -->
+<!-- check-page-figures: allow: the rule is about symbols, which a figure cannot show -->
+<p>A page can hold the same characteristic of two <a href="https://morrison-lab.github.io/pds/random-variables.html#def-random-variable" class="cross-site-xref">random variable</a>s, such as the <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation" class="cross-site-xref">mean</a> of each one or the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> of each one. How to write the two depends on whether they can differ:</p>
+<ul>
+<li><strong>The two can differ:</strong> Write both with the same letter, and subscript each symbol with its variable. <!-- check-literal-math-letters: allow: the letters name two example outcomes --> For example, the means of systolic blood pressure <span class="math inline">\(S\)</span> and diastolic blood pressure <span class="math inline">\(D\)</span> are <span class="math inline">\(\mean_S\)</span> and <span class="math inline">\(\mean_D\)</span>. Subscript a conditional characteristic too. <!-- check-literal-math-letters: allow: the letters name two example outcomes --> For example, the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-cond-variance" class="cross-site-xref">conditional variance</a>s of the two pressures at age <span class="math inline">\(\predvar\)</span> are <span class="math inline">\(\varpar_S\paren{\predvar}\)</span> and <span class="math inline">\(\varpar_D\paren{\predvar}\)</span>.</li>
+<li><strong>The two are always equal:</strong> Give neither one a symbol of its own. First state the equality with the operator, such as <span class="math inline">\(\Vart\)</span>, on both sides. Then define one symbol for the value that the two share, with neither variable as its subscript.</li>
+</ul>
+<p>With the subscripts, a reader can tell which variable each symbol describes. With one symbol for two equal characteristics, a reader does not look for a difference that is not there.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+<div id="exm-same-characteristic-of-two-variables" class="theorem example">
+<p><span class="theorem-title"><strong>Example 32 (The variances of an outcome and its noise)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares ways of writing symbols, and a figure would add nothing -->
+<div class="notation">
+<p>Let <span class="math inline">\(\Outvar\)</span> be an outcome with a finite <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a>, and let <span class="math inline">\(\truemean\)</span> be its <a href="https://morrison-lab.github.io/sds/model-validation.html#def-mean-function" class="cross-site-xref">mean function</a> given a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate" class="cross-site-xref">covariate</a> <span class="math inline">\(\Predvar\)</span>. Let <span class="math inline">\(\noise = \Outvar - \truemeanf{\Predvar}\)</span> be the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-noise" class="cross-site-xref">noise</a>.</p>
+<p>The variances of <span class="math inline">\(\Outvar\)</span> and <span class="math inline">\(\noise\)</span> can differ, because <span class="math inline">\(\Var{\Outvar}\)</span> also counts how much <span class="math inline">\(\truemeanf{\Predvar}\)</span> varies:</p>
+<blockquote>
+<p>❌ Let <span class="math inline">\(\varpar = \Var{\noise}\)</span>, and let <span class="math inline">\(v = \Var{\Outvar}\)</span>.</p>
+<p>✅ Let <span class="math inline">\(\varpar_{\noise} = \Var{\noise}\)</span>, and let <span class="math inline">\(\varpar_{\Outvar} = \Var{\Outvar}\)</span>.</p>
+</blockquote>
+<p>The ❌ version uses two letters for one characteristic, and neither symbol names its variable.</p>
+<p>The <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-cond-variance" class="cross-site-xref">conditional variance</a>s of <span class="math inline">\(\Outvar\)</span> and <span class="math inline">\(\noise\)</span> given <span class="math inline">\(\Predvar = \predvar\)</span> are always equal:</p>
+<blockquote>
+<p>❌ Let <span class="math inline">\(\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}\)</span>. The outcome has the conditional variance <span class="math inline">\(\condVar{\Outvar}{\Predvar = \predvar}\)</span>.</p>
+<p>✅ Given <span class="math inline">\(\Predvar = \predvar\)</span>, the noise is <span class="math inline">\(\Outvar - \truemeanf{\predvar}\)</span>, and <span class="math inline">\(\truemeanf{\predvar}\)</span> is a constant. <a href="https://morrison-lab.github.io/pds/variance-covariance.html#thm-variance-shift" class="cross-site-xref">Adding a constant does not change a variance</a>, so <span id="eq-same-characteristic-of-two-variables"><span class="math display">\[
+\condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}.
+\tag{6}\]</span></span> Let <span class="math inline">\(\resvarf{\predvar}\)</span> denote this shared value.</p>
+</blockquote>
+<p>The ❌ version writes the two conditional variances in two ways, so a reader may think that they differ. The ✅ version states that they are equal before it introduces the symbol, so <span class="math inline">\(\resvarf{\predvar}\)</span> needs no subscript.</p>
+</div>
 </div>
 <!-- check-page-figures: allow: the page is about notation, and its examples are paired rewordings that a figure cannot show -->
 

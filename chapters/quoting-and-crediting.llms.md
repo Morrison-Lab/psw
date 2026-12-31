@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ A few guidelines:
 - **Prefer paraphrasing over quoting.** Restating an idea in your own words, with a citation, usually reads better than a block quotation, and it shows that you understand the idea.
 - **Do not recycle your own published text without thought.** Reusing passages from your earlier papers (self-plagiarism) can violate journal policies; cite the earlier work instead of repeating it.
 
-A related case is repetition *within* your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves concision.
+A related case is repetition *within* your own document. When a passage you are tempted to copy already appears elsewhere, cross-reference it instead of repeating it: this keeps a single source of truth and improves [conciseness](../chapters/conciseness.llms.md#def-conciseness), which a later chapter defines.
 
 ### 1.1.2 Paraphrase in your own sentence structure
 

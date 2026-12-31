@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
@@ -42,7 +42,7 @@ Each rule is in one of three groups:
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 1 | 3 |
-| [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
+| [Mathematical notation](chapters/notation.llms.md) | 11 | 8 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **156** | **231** | **141** |
+| **All chapters** | **156** | **232** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -214,6 +214,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Mathematical notation](chapters/notation.llms.md) | [Writing dot products](chapters/notation.llms.md#writing-dot-products) | A dot product written with a transpose |
 | [Mathematical notation](chapters/notation.llms.md) | [Developing the notation for one analysis](chapters/notation.llms.md#developing-the-notation-for-one-analysis) | A symbol that the notation table does not list |
 | [Mathematical notation](chapters/notation.llms.md) | [Writing out notational shorthands](chapters/notation.llms.md#writing-out-notational-shorthands) | A sum, product, or integral with no limits, or with only an index under it, such as $\sum_x$ |
+| [Mathematical notation](chapters/notation.llms.md) | [Writing the same characteristic of two variables](chapters/notation.llms.md#writing-the-same-characteristic-of-two-variables) | Two different letters, or a symbol with no subscript, for the variances of two variables that can differ, for a reader to judge |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Choose a remark or a callout by what the block is about](chapters/note-units.llms.md#choose-a-remark-or-a-callout-by-what-the-block-is-about) | A remark with no math in it, for a reader to judge |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Reuse one written version of each result](chapters/note-units.llms.md#reuse-one-written-version-of-each-result) | Two results with nearly the same statement |
 | [Dividing notes into units](chapters/note-units.llms.md) | [Finish each unit completely](chapters/note-units.llms.md#finish-each-unit-completely) | “TODO”, an empty block, or a sentence that ends in “…” |

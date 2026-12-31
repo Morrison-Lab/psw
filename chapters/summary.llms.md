@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
@@ -58,7 +58,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [State a quantitative term or a result in a sentence and in a display equation](../chapters/defining-terms.llms.md#state-definitions-in-prose-and-an-equation), both in the same block, and build the equation from terms already defined.
 
-- [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own.
+- [Display only the defining equation in a definition](../chapters/defining-terms.llms.md#put-only-the-defining-equation-in-a-definition), and state each equality or equivalence that follows from it as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) of its own. State the result after the definition, unless the two sides are [the same characteristic of two variables](../chapters/notation.llms.md#writing-the-same-characteristic-of-two-variables).
 
 - [Give every equation in a definition a left-hand side](../chapters/defining-terms.llms.md#definition-equations-have-a-left-hand-side): the defined symbol on the left, as in $\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}$, never a bare [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression). A formula in a table’s “Definition” column follows the same rule, unless another column shows the symbol.
 
@@ -241,6 +241,11 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - Parentheses hold the argument of a function, square brackets hold the argument of an [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation), and curly braces hold the members of a set.
   - A subscript says which one, and a superscript is a power.
   - An [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)’s index stays bare in its subscript, and an iteration’s index goes in parentheses in the superscript.
+
+- [Show how the same characteristic of two variables compares](../chapters/notation.llms.md#writing-the-same-characteristic-of-two-variables), such as two means or two [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance)s, conditional or not:
+
+  - If the two can differ, write both with the same letter, and subscript each symbol with its variable. For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\mean_S$ and $\mean_D$.
+  - If the two are always equal, first state the equality with the operator on both sides. Then define one symbol for the shared value, with neither variable as its subscript.
 
 - [State each formula on a reference sheet in its general form](../chapters/notation.llms.md#stating-formulas-in-their-general-form), and add a specific case only as a labeled example beside it.
 

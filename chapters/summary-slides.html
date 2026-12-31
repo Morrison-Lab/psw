@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 11:19:38 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 11:37:28 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -300,7 +300,7 @@
 <li><p><a href="../chapters/defining-terms.html#define-in-the-most-general-form">Define a concept in the most general form that the document needs</a>, not only for the first case that the reader meets.</p></li>
 <li><p><a href="../chapters/defining-terms.html#state-only-the-conditions-a-definition-uses">Keep a condition in a definition only when the definition breaks without it</a>. An assumption that a later result needs goes in that result.</p></li>
 <li><p><a href="../chapters/defining-terms.html#state-definitions-in-prose-and-an-equation">State a quantitative term or a result in a sentence and in a display equation</a>, both in the same block, and build the equation from terms already defined.</p></li>
-<li><p><a href="../chapters/defining-terms.html#put-only-the-defining-equation-in-a-definition">Display only the defining equation in a definition</a>, and state each equality or equivalence that follows from it as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> of its own.</p></li>
+<li><p><a href="../chapters/defining-terms.html#put-only-the-defining-equation-in-a-definition">Display only the defining equation in a definition</a>, and state each equality or equivalence that follows from it as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result" class="cross-site-xref">result</a> of its own. State the result after the definition, unless the two sides are <a href="../chapters/notation.html#writing-the-same-characteristic-of-two-variables">the same characteristic of two variables</a>.</p></li>
 <li><p><a href="../chapters/defining-terms.html#definition-equations-have-a-left-hand-side">Give every equation in a definition a left-hand side</a>: the defined symbol on the left, as in <span class="math inline">\(\obsloss{\iobs} = \crossentropyf{\vp_{\iobs}}{\vq_{\iobs}}\)</span>, never a bare <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression">expression</a>. A formula in a table’s “Definition” column follows the same rule, unless another column shows the symbol.</p></li>
 <li><p><a href="../chapters/defining-terms.html#same-notation-on-both-sides">Write both sides of a definition in the same notation</a>: <!-- check-title-references: allow: the entry states the rule itself --> the right side expands the definition of the object that the left side names, and does not describe that object in another way.</p></li>
 <li><p><a href="../chapters/defining-terms.html#write-a-definition-with-an-expectation">Write a definition with an expectation operator</a> when the quantity is a probability-weighted sum or integral of a function of a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-random-variable" class="cross-site-xref">random variable</a>. Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one of expectation itself.</p></li>
@@ -394,6 +394,11 @@
 <li>Parentheses hold the argument of a function, square brackets hold the argument of an <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation" class="cross-site-xref">expectation</a>, and curly braces hold the members of a set.</li>
 <li>A subscript says which one, and a superscript is a power.</li>
 <li>An <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>’s index stays bare in its subscript, and an iteration’s index goes in parentheses in the superscript.</li>
+</ul></li>
+<li><p><a href="../chapters/notation.html#writing-the-same-characteristic-of-two-variables">Show how the same characteristic of two variables compares</a>, such as two means or two <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a>s, conditional or not:</p>
+<ul>
+<li>If the two can differ, write both with the same letter, and subscript each symbol with its variable. <!-- check-literal-math-letters: allow: the letters name two example outcomes --> For example, the means of systolic blood pressure <span class="math inline">\(S\)</span> and diastolic blood pressure <span class="math inline">\(D\)</span> are <span class="math inline">\(\mean_S\)</span> and <span class="math inline">\(\mean_D\)</span>.</li>
+<li>If the two are always equal, first state the equality with the operator on both sides. Then define one symbol for the shared value, with neither variable as its subscript.</li>
 </ul></li>
 <li><p><a href="../chapters/notation.html#stating-formulas-in-their-general-form">State each formula on a reference sheet in its general form</a>, and add a specific case only as a labeled example beside it.</p></li>
 <li><p><a href="../chapters/functions-variables.html#give-each-quantity-its-own-symbol">Give each quantity</a> its own symbol: never write two different quantities with one glyph, nor one quantity with two notations. Label an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimation-error" class="cross-site-xref">estimation error</a> with the hatted symbol of its <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimand" class="cross-site-xref">estimand</a>, as in <span class="math inline">\(\erf{\emean}\)</span>.</p></li>

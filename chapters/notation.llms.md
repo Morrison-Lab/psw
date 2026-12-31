@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:19:38 (PST)
+Last modified: 2026-12-31 11:37:28 (PST)
 
 > **NOTE:**
 >
@@ -352,7 +352,7 @@ Replace each sub-expression that you are not manipulating with a symbol that sta
 
 This is one case of [making each expression as concise as possible](#making-expressions-concise). It also asks for the habit behind that advice: split a long expression into short named pieces, and give each piece the symbol or [shared macro](#using-shared-macros) that names its concept.
 
-Choose the symbol to match the thing it names. Denote the [population](../chapters/defining-terms.llms.md#def-population) mean $\E{X}$ by $\mu$. Add a subscript, such as $\mu_X$, only when the context holds a second mean and the reader could confuse the two. State the abstraction once, in a sentence such as “Let $\mu = \E{X}$”, before the first line that uses the symbol.
+Choose the symbol to match the thing it names. Denote the [population](../chapters/defining-terms.llms.md#def-population) mean $\E{X}$ by $\mu$. Add a subscript, such as $\mu_X$, only when the context holds a second mean and the reader could confuse the two. When the second mean belongs to another variable, follow the [Writing the same characteristic of two variables](#writing-the-same-characteristic-of-two-variables) section. State the abstraction once, in a sentence such as “Let $\mu = \E{X}$”, before the first line that uses the symbol.
 
 > **NOTE:**
 >
@@ -671,7 +671,7 @@ The international standard for mathematical notation, ISO 80000-2:2019 ([Interna
 
 Scripts:
 
-- A subscript says which one. It is an index, as in $x_i$, or it names the random variable or variable that a quantity belongs to, as in $\mu_X$ and $\precision_X$. Drop it when only one is in play.
+- A subscript says which one. It is an index, as in $x_i$, or it names the random variable or variable that a quantity belongs to, as in $\mu_X$ and $\precision_X$. Drop it when only one is in play, or when one symbol stands for [a value that two variables share](#writing-the-same-characteristic-of-two-variables).
 - When a quantity belongs to one observation and is a function of a model, the observation’s index is the subscript and the model is the argument: the error of observation $i$ under a fitted model $h$ is $e_i(h)$, not $e_h(i)$, just as the loss of observation $i$ at a parameter $\theta$ is $\obsloss{i}\paren{\theta}$.
 - Write an observation index bare in its subscript, as in $\outvari$. Parentheses there change the symbol: `y_{(i)}` prints the $i$th [order statistic](https://morrison-lab.github.io/sds/nonparametric-models.html#def-order-statistics), and `y(i)` reads as $y$ applied to the number $i$. gha’s [`check-index-parens` workflow](https://morrison-lab.github.io/gha/reference/check-index-parens.html) fails a pull request that adds either form.
 - A superscript is a power, as in $x^2$. Wrap an iteration or sample index in parentheses, as in $\vx^{(t)}$, so that it is not mistaken for an exponent.
@@ -689,6 +689,38 @@ Give the characteristic of a random variable a subscript when it has its own sym
 > > ✅ The precision of $X$ is $\precision_X = 1 / \Var{X}$.
 >
 > The ✅ version writes the precision as a number with the random variable as a subscript, and writes the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) with its parenthesized argument.
+
+## 5.4 Writing the same characteristic of two variables
+
+A page can hold the same characteristic of two [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable)s, such as the [mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation) of each one or the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) of each one. How to write the two depends on whether they can differ:
+
+- **The two can differ:** Write both with the same letter, and subscript each symbol with its variable. For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\mean_S$ and $\mean_D$. Subscript a conditional characteristic too. For example, the [conditional variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-cond-variance)s of the two pressures at age $\predvar$ are $\varpar_S\paren{\predvar}$ and $\varpar_D\paren{\predvar}$.
+- **The two are always equal:** Give neither one a symbol of its own. First state the equality with the operator, such as $\Vart$, on both sides. Then define one symbol for the value that the two share, with neither variable as its subscript.
+
+With the subscripts, a reader can tell which variable each symbol describes. With one symbol for two equal characteristics, a reader does not look for a difference that is not there.
+
+> **NOTE:**
+>
+> **Example 32 (The variances of an outcome and its noise)**  
+>
+> Let $\Outvar$ be an outcome with a finite [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), and let $\truemean$ be its [mean function](https://morrison-lab.github.io/sds/model-validation.html#def-mean-function) given a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $\Predvar$. Let $\noise = \Outvar - \truemeanf{\Predvar}$ be the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
+>
+> The variances of $\Outvar$ and $\noise$ can differ, because $\Var{\Outvar}$ also counts how much $\truemeanf{\Predvar}$ varies:
+>
+> > ❌ Let $\varpar = \Var{\noise}$, and let $v = \Var{\Outvar}$.
+> >
+> > ✅ Let $\varpar_{\noise} = \Var{\noise}$, and let $\varpar_{\Outvar} = \Var{\Outvar}$.
+>
+> The ❌ version uses two letters for one characteristic, and neither symbol names its variable.
+>
+> The [conditional variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-cond-variance)s of $\Outvar$ and $\noise$ given $\Predvar = \predvar$ are always equal:
+>
+> > ❌ Let $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$. The outcome has the conditional variance $\condVar{\Outvar}{\Predvar = \predvar}$.
+> >
+> > ✅ Given $\Predvar = \predvar$, the noise is $\Outvar - \truemeanf{\predvar}$, and $\truemeanf{\predvar}$ is a constant. [Adding a constant does not change a variance](https://morrison-lab.github.io/pds/variance-covariance.html#thm-variance-shift), so $$\condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}.
+> > \tag{6}$$ Let $\resvarf{\predvar}$ denote this shared value.
+>
+> The ❌ version writes the two conditional variances in two ways, so a reader may think that they differ. The ✅ version states that they are equal before it introduces the symbol, so $\resvarf{\predvar}$ needs no subscript.
 
 Back to top
 
