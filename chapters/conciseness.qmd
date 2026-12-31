@@ -40,7 +40,7 @@ without losing part of that information or making it harder to understand
 
 "We tested whether smoking is associated with lung cancer" shows [conciseness](#def-conciseness).
 Cutting "with lung cancer" would lose the name of the disease.
-Changing the clause to "We ran a smoking lung cancer association test" would save a word,
+Rewriting the sentence as "We ran a smoking lung cancer association test" would save a word,
 but a [noun string](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs) is harder to understand.
 
 :::
