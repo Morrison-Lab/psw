@@ -1,8 +1,10 @@
 <!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
-A talk ends when its time runs out,
+A talk ends
+when its time runs out,
 and a listener cannot go back to a slide that went by too fast.
 So a talk has room for less than a written report has.
-Decide what to leave out before you make any slides:
+Decide what to leave out
+before you make any slides:
 
 1. **Write the message:**
    in one sentence, write what you want each listener to remember.
@@ -17,7 +19,8 @@ Decide what to leave out before you make any slides:
      If you show early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
      follow the rules for them in the section on the [conference abstract](#conference-abstract):
      say what they cover and what could still change,
-     and keep a running trial's results confidential unless that section allows you to show them. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+     and keep a running trial's results confidential <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+     unless that section allows you to show them.
 2. **Count the minutes:**
    find out whether your time includes the questions.
    If it does, subtract the minutes that you will leave for them.
@@ -89,7 +92,7 @@ from orange juice or from ascorbic acid.
 The outcome is the length of the cells that grow teeth,
 in a unit that the data's help page does not name.
 Suppose that the team planned to compare the two sources at each dose,
-and later added an analysis of variance as a check.
+and later added an [analysis of variance](@sds:sec-anova) as a check.
 The conference gives each talk 10 minutes,
 and the team leaves 2 of them for questions,
 so the talk has at most 8 slides.
@@ -102,7 +105,7 @@ so the talk has at most 8 slides.
 > 4. Background: how teeth grow
 > 5. Methods
 > 6. Descriptive statistics for the six groups
-> 7. [Analysis of variance](@sds:sec-anova) table
+> 7. Analysis of variance table
 > 8. Effect of dose
 > 9. Effect of source
 > 10. [Residual plot](@lds:def-residual-plot)s

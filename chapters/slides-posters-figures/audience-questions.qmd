@@ -7,7 +7,8 @@ Make a backup slide for each one that needs a figure or a table to answer it.
 When someone asks a question:
 
 - **Repeat a question that the room may not have heard:**
-  say it in your own words before you answer.
+  say it in your own words
+  before you answer.
   The person who asked can then correct you
   if you misunderstood.
 - **Answer first, and then explain:**
@@ -21,7 +22,8 @@ When someone asks a question:
   You may then give your best guess,
   if you call it a guess [@leek2016talks, Answering hard questions].
 - **Thank a person who finds a possible mistake:**
-  do not defend the work before you have checked it.
+  do not defend the work
+  before you have checked it.
   Say that you will check,
   and write the question down.
 - **Move a long discussion to later:**

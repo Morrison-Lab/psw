@@ -1492,11 +1492,12 @@ Follow its link for the reasons and the exceptions.
     For unfinished work, it is the question and how far the work has come.
     If you show early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
     say what they cover and what could change,
-    and follow the rule above on a randomized trial that has not reached its planned primary analysis. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+    and follow the rule above on a randomized trial that has not reached its planned primary analysis.
   - Find out whether your time includes the questions.
     If it does, subtract the minutes for them.
     Plan at most one slide for each minute that remains.
-  - Write one sentence for each slide before you make any.
+  - Write one sentence for each slide
+    before you make any.
     Cut the slides that do not help a listener understand the message or judge it.
   - If the message is a finding, keep the design, the number of [observation](@sds:def-observation)s, the uncertainty,
     any limitation that could change the finding,
@@ -1517,7 +1518,8 @@ Follow its link for the reasons and the exceptions.
     If you do not know, say so,
     and call a guess a guess.
   - If someone finds a possible mistake,
-    do not defend the work before you check it.
+    do not defend the work
+    before you check it.
   - Move a long discussion to after the session.
   - Afterward, send each answer that you promised.
     If the posted slides were wrong, correct them,
