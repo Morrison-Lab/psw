@@ -78,6 +78,7 @@ write-about-the-subject-not-about-the-text,"Write about the subject, not about t
 say-something-in-every-block,Say something in every block,conciseness.qmd,say-something-in-every-block,2026-12-23,psw#905,Relation,,,A block whose only text is a link or a cross-reference
 keep-the-writer-out-of-the-way,Keep the writer out of the way,conciseness.qmd,keep-the-writer-out-of-the-way,2026-10-13,psw#179,Quantity Manner,,,"""I think"", ""we believe"", and similar phrases"
 avoid-double-negatives,Avoid double negatives,conciseness.qmd,avoid-double-negatives,2026-10-05,psw#99,Quantity Manner,,,Two negative words in one clause
+two-way-outcomes,State a two-way outcome as two cases,conciseness.qmd,two-way-outcomes,2026-12-30,psw#PR,Manner,,,"""by whether"" after two quoted labels"
 put-lists-in-bullet-points,Put lists in bullet points,conciseness.qmd,put-lists-in-bullet-points,2026-09-25,psw#60,Quantity Manner,,,A sentence that lists three or more long phrases
 write-to-communicate-not-to-impress,"Write to communicate, not to impress",conciseness.qmd,write-to-communicate-not-to-impress,2026-10-25,psw#349,Quantity Manner,,,A listed word that has a plainer synonym
 provide-explicit-definitions,Provide explicit definitions,defining-terms.qmd,provide-explicit-definitions,2026-12-29,psw#1108,Quantity,,,no
@@ -93,6 +94,7 @@ define-a-term-directly,"Define a term directly, not as a modification of another
 make-a-definition-concise,Make a definition as concise as possible,defining-terms.qmd,make-a-definition-concise,2026-12-29,psw#1108,Quantity,,,no
 say-whether-is-defines-or-asserts,"Say in prose whether ""is"" defines or asserts",defining-terms.qmd,say-whether-is-defines-or-asserts,2026-12-29,psw#1108,Manner,,,no
 choose-the-definition-the-name-means,"Among equivalent definitions, choose the one that the name means",defining-terms.qmd,choose-the-definition-the-name-means,2026-12-10,psw#795,Quantity,shared/writing/informal-definitions.md,,no
+explain-the-name,Say what a name refers to when the definition does not show it,defining-terms.qmd,explain-the-name,2026-12-30,psw#PR,Quantity,,,no
 implicit-or-generative-definition,Define a set by one of the two kinds of description,defining-terms.qmd,implicit-or-generative-definition,2026-12-16,psw#828,Quantity,,,no
 define-from-primary-objects,Define a concept from its primary objects,defining-terms.qmd,define-from-primary-objects,2026-12-29,psw#1108,Manner,,check-def-commentary,
 define-a-model-by-its-distribution,Define a statistical model by its distribution,defining-terms.qmd,define-a-model-by-its-distribution,2026-12-29,psw#1108,Manner,,,A `#def-` div for a regression model that shows no distribution of the outcome
@@ -354,6 +356,7 @@ link-the-term-where-the-sentence-uses-it-not-in-a-parenthetical-list,"Link the t
 name-the-content-type-when-you-refer-to-a-title,Name the content type when you refer to a title,referring-to-terms.qmd,name-the-content-type-when-you-refer-to-a-title,2026-12-25,psw#974,,,check-title-references,
 turn-a-presupposition-into-an-explicit-entailment,Turn a presupposition into an explicit entailment,referring-to-terms.qmd,turn-a-presupposition-into-an-explicit-entailment,2026-12-25,psw#974,,,,no
 do-not-presuppose-what-the-reader-has-not-encountered,Do not presuppose what the reader has not encountered,referring-to-terms.qmd,do-not-presuppose-what-the-reader-has-not-encountered,2026-12-17,psw#820,,,check-definite-antecedents,
+introduce-an-object-with-a,"Introduce an object with ""a"" before you call it ""the""",referring-to-terms.qmd,introduce-an-object-with-a,2026-12-30,psw#PR,Manner,,,"""The"" plus a noun plus a symbol that no earlier sentence of the passage introduces"
 the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to be unique",referring-to-terms.qmd,the-claims-uniqueness,2026-12-17,psw#843,,,,"""the"" before ""minimizer"" and similar words, for a reader to judge"
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
 format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"

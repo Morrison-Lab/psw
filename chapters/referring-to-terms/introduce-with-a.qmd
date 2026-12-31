@@ -1,0 +1,30 @@
+The first sentence that mentions a particular object should introduce that object with "a" or "an" (Ezra, 2026-12-30).
+Later sentences can then call it "the ...".
+Follow this order even when the rest of the first sentence says exactly which object it is.
+Give the object its symbol in the first sentence too, usually with ["let"](derivations.qmd#introducing-a-symbol-in-its-own-sentence).
+
+A link to a definition does not introduce an object.
+The definition says what the word means in general,
+but it does not say which object this passage is about.
+
+::: {#exm-introduce-with-a}
+
+### Introducing a classifier
+
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about which article to write, so there is nothing to plot -->
+
+The first mention of a [classifier](@sds:def-classification-rule) in a passage could be written in two ways.
+
+> ❌ The classifier $\classrule$ predicts "high" mileage for each car that weighs less than 2800 pounds.
+> The classifier uses no other information about the car.
+>
+> ✅ Let $\classrule$ be a classifier that predicts "high" mileage for each car that weighs less than 2800 pounds.
+> The classifier uses no other information about the car.
+
+The ❌ version starts with "The classifier",
+so the reader looks back for a classifier that no sentence has introduced.
+The ✅ version introduces the classifier first,
+and its second sentence can then say "the classifier".
+
+:::

@@ -207,6 +207,12 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
+### Say what a name refers to when the definition does not show it {#explain-the-name}
+
+{{< include defining-terms/explain-the-name.qmd >}}
+
+{{< slidebreak >}}
+
 ### Define a set by one of the two kinds of description {#implicit-or-generative-definition}
 
 {{< include defining-terms/implicit-or-generative-definition.qmd >}}

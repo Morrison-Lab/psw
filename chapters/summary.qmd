@@ -68,6 +68,9 @@ Follow its link for the reasons and the exceptions.
 - [Among equivalent definitions, define a concept by the one its name means](defining-terms.qmd#choose-the-definition-the-name-means),
   judged by the name's plain-language meaning and etymology,
   and state the others as results.
+- [Say what a name refers to](defining-terms.qmd#explain-the-name) in a remark after the definition,
+  with a source,
+  when the definition does not show it.
 - [Define a set by one of the two kinds of description, and state the other as a result](defining-terms.qmd#implicit-or-generative-definition):
   choose the description the name means, or else the one the text's later results use most,
   and prove that the other description gives the same set.
@@ -218,6 +221,8 @@ Follow its link for the reasons and the exceptions.
   introduce what a "the ..." phrase refers to before the phrase,
   and link the phrase to it when the two are in different divs or passages.
   In a div, name a referent that sits outside the div instead of writing "it" or "they" for the referent.
+- [Introduce an object with "a" before you call it "the"](referring-to-terms.qmd#introduce-an-object-with-a): <!-- check-title-references: allow: the entry states the rule itself -->
+  "Let $\classrule$ be a classifier that ...", and then "the classifier".
 - [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
   "a minimizer" until there is exactly one, "the minimizer" after.
 - [Write "so" or "therefore" only before an entailment](referring-to-terms.qmd#use-a-deductive-connective-only-before-an-entailment)
@@ -712,6 +717,8 @@ Follow its link for the reasons and the exceptions.
   such as "cost" for "cost function". <!-- check-term-links: allow -->
 - [Write positive statements](inclusive-writing.qmd#write-positive-statements),
   and [avoid double negatives](conciseness.qmd#avoid-double-negatives).
+- [State a two-way outcome as two cases](conciseness.qmd#two-way-outcomes): <!-- check-title-references: allow: the entry states the rule itself -->
+  "is "high" if ..., and "low" otherwise", not "is "high" or "low" by whether ...".
 - [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs), <!-- check-title-references: allow -->
   including "the standardization of X" → "standardizing X".
 - [Put one idea in each sentence](inclusive-writing.qmd#put-one-idea-in-each-sentence).
