@@ -21,6 +21,7 @@ format:
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 <!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 **Conciseness**, or **concision**, is the quality of a text
 that uses the fewest words that can clearly and precisely tell its reader what they need to know
 [@wiktionary_conciseness; @wiktionary_concision; @wikipedia_concision].
