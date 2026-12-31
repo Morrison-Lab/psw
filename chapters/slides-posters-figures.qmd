@@ -59,7 +59,7 @@ follow these guidelines:
   If a slide presents several findings or a complex argument,
   split it across consecutive slides so the audience can follow each point.
 - **State the point in the slide's title**:
-  Write the title as a sentence that gives the slide's main point [@naegle2021slides, Rule 3].
+  Use a sentence that gives the slide's main point [@naegle2021slides, Rule 3].
   "The average cell length was greater at each higher dose" tells a listener what to look for,
   and "Results" does not. <!-- check-term-links: allow: a slide title, not a mathematical result -->
   Make each such sentence true to the numbers on the slide,

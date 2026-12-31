@@ -52,9 +52,9 @@ a listener asks: "So at the highest dose, does the source make no difference?"
 >
 > ✅ We don't know.
 > We had `r nrow(high_dose) / 2` animals in each group at that dose,
-> and the 95% confidence interval for the difference runs from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
+> and the 95% [confidence interval](defining-terms.qmd#def-confidence-interval) for the difference runs from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
 > My guess is that at that dose the animals already get as much vitamin C as they can use,
-> but we did not test that.
+> but we did not test that idea.
 
 The ❌ answer reads a large *P* value as proof that the sources are equivalent,
 which [a *P* value cannot show](reporting-statistics.qmd#significance).

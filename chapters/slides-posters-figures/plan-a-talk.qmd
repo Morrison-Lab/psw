@@ -19,7 +19,9 @@ Decide what to leave out before you make any slides:
 2. **Count the minutes:**
    find out whether your time includes the questions.
    If it does, subtract the minutes that you will leave for them.
-   Plan at most one slide for each minute that remains [@bourne2007talks, Rule 8; @naegle2021slides, Rule 2].
+   Plan at most one slide for each minute that remains
+   [@bourne2007talks, Rule 8;
+   @naegle2021slides, Rule 2].
    A practice run then shows whether you must cut more.
 3. **Outline the talk:**
    write one sentence for each slide,
@@ -91,10 +93,10 @@ so the talk has at most 8 slides.
 > 4. Background: how teeth grow
 > 5. Methods
 > 6. Descriptive statistics for the six groups
-> 7. Analysis of variance table
+> 7. [Analysis of variance](@sds:sec-anova) table
 > 8. Effect of dose
 > 9. Effect of source
-> 10. Residual plots
+> 10. [Residual plot](@lds:def-residual-plot)s
 > 11. Conclusions <!-- check-term-links: allow: a slide title, not the end of an argument -->
 > 12. Questions?
 
@@ -116,7 +118,11 @@ so the talk has at most 8 slides.
 >    so it cannot show at which dose the averages become nearly equal.
 > 8. The message again, with the address of the slides.
 >
-> Backup slides: the average and standard deviation in each group; the analysis of variance table; the residual plots.
+> Backup slides:
+>
+> 1. The average and the [standard deviation](@pds:def-sd) in each group
+> 2. The analysis of variance table
+> 3. The residual plots
 
 The ❌ plan has 12 slides for 8 minutes.
 Its titles name the parts of a paper,
