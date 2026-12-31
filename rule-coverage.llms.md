@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:59:10 (PST)
+Last modified: 2026-12-31 11:19:38 (PST)
 
 > **NOTE:**
 >
@@ -30,8 +30,8 @@ Each rule is in one of three groups:
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
-| [Conciseness](chapters/conciseness.llms.md) | 2 | 14 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 8 | 13 |
+| [Conciseness](chapters/conciseness.llms.md) | 3 | 13 | 5 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 9 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **155** | **231** | **141** |
+| **All chapters** | **156** | **231** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -107,7 +107,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Conciseness](chapters/conciseness.llms.md) | [Make the actor the subject, not a clause](chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) | A sentence that opens with “Whether” or “That” and has no comma after the clause |
 | [Conciseness](chapters/conciseness.llms.md) | [Put the emphatic words at the end](chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end) | A sentence that ends with a weak phrase, such as “as well” |
 | [Conciseness](chapters/conciseness.llms.md) | [Limit complex sentence structures](chapters/conciseness.llms.md#limit-complex-sentence-structures) | A sentence with more than two dependent clauses, found by a grammar parser |
-| [Conciseness](chapters/conciseness.llms.md) | [Do not interrupt a clause with an aside](chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside) | A long aside between a subject and its verb |
 | [Conciseness](chapters/conciseness.llms.md) | [Write about the subject, not about the text](chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text) | “this section describes” and similar phrases |
 | [Conciseness](chapters/conciseness.llms.md) | [Say something in every block](chapters/conciseness.llms.md#say-something-in-every-block) | A block whose only text is a link or a cross-reference |
 | [Conciseness](chapters/conciseness.llms.md) | [Keep the writer out of the way](chapters/conciseness.llms.md#keep-the-writer-out-of-the-way) | “I think”, “we believe”, and similar phrases |
@@ -119,6 +118,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term by what it is, not by what it does](chapters/defining-terms.llms.md#define-by-what-it-is) | A definition that says “is used to” and names no category |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Name a function’s inputs as arguments, and make the analyst’s choice the subject](chapters/defining-terms.llms.md#definition-arguments-and-choices) | “varies” or “is fixed” in a definition |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term directly, not as a modification of another term](chapters/defining-terms.llms.md#define-a-term-directly) | “with … replaced by” in a `#def-` div |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Tell a definition apart from a way to compute it](chapters/defining-terms.llms.md#tell-a-definition-from-a-computation) | The words “definition of” just before a code block |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a count its own symbol](chapters/defining-terms.llms.md#give-a-count-its-own-symbol) | A fraction whose numerator is a sum with no symbol of its own |

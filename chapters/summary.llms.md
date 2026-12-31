@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:59:10 (PST)
+Last modified: 2026-12-31 11:19:38 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Use the fewest words and symbols that fix a term exactly](../chapters/defining-terms.llms.md#make-a-definition-concise): build on terms that are already defined, and link them, instead of spelling them out again.
 
 - [Say in prose whether “is” defines or asserts](../chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts). Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
+
+- [Tell a definition apart from a way to compute it](../chapters/defining-terms.llms.md#tell-a-definition-from-a-computation). Define what a quantity is, and write “computes” for an [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm), a formula, or code that finds its value.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
