@@ -660,8 +660,8 @@ A line can be fitted to any data, including data that it fits badly.
   "Conciseness is the quality of being concise."
   
   **Correct:**
-  "Conciseness is the quality of expressing ideas
-  using only the words necessary to communicate meaning clearly."
+  "[Conciseness](conciseness.qmd#def-conciseness) is the quality of a text <!-- check-forward-crossrefs: allow: the chapter on conciseness holds the definition that this example quotes -->
+  that uses the fewest words that can clearly and precisely tell its reader what they need to know."
 
   Qualifying the term does not make the definition less circular.
   "A new observation relative to a training set

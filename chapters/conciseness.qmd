@@ -15,8 +15,45 @@ format:
 
 <!-- check-page-figures: allow: the page is about word choice, and no figure shows it -->
 
-Concise writing conveys ideas efficiently,
-using only the words necessary to communicate meaning clearly.
+::: {#def-conciseness}
+
+# Conciseness, concision
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+**Conciseness**, or **concision**, is the quality of a text
+that uses the fewest words that can clearly and precisely tell its reader what they need to know
+[@wiktionary_conciseness; @wiktionary_concision; @wikipedia_concision].
+
+:::
+
+::: {#exm-conciseness}
+
+# A concise sentence
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"We tested whether smoking is associated with lung cancer" shows [conciseness](#def-conciseness):
+each word tells the reader something that they need.
+Without "with lung cancer", for example,
+the sentence would not say which disease the study was about.
+
+:::
+
+::: {#exm-not-conciseness}
+
+# A short sentence that is not concise
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"We tested for an association" is shorter,
+but it lacks [conciseness](#def-conciseness):
+it does not tell the reader what was tested for an association with what.
+
+:::
+
+{{< slidebreak >}}
+
 Every word should serve a purpose.
 Eliminate redundancy and verbosity.
 When you can express an idea in fewer words without losing meaning,
@@ -727,7 +764,7 @@ and its findings are ones it obtained.
 
 ## Examples of concise writing
 
-Many effective writers throughout history have exemplified the principle of conciseness.
+Many effective writers throughout history have exemplified the principle of [conciseness](#def-conciseness).
 
 Julius Caesar's *Commentarii* and phrases like "Veni, vidi, vici" 
 demonstrate the power of brevity [@caesar_gallic].
