@@ -16,7 +16,8 @@ A link does not replace the name.
 The word "estimate" can link to the right definition,
 but a reader should not have to follow a link to learn what a sentence is about,
 and a reader of a printed copy cannot follow the link.
-When a link leads to one object's definition, make the object's full name the text of the link.
+When a link leads to one object's definition,
+make the object's full name the text of the link.
 A link from the generic noun to the definition of the kind,
 as in "an [estimate](@sds:def-estimate) of the [balanced accuracy](@lds:def-balanced-accuracy)", is fine,
 because that link explains the word "estimate" and does not stand in for a name.
