@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 23:03:11 (PST)
+Last modified: 2026-12-31 01:38:58 (PST)
 
 > **NOTE:**
 >
@@ -813,6 +813,18 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Say what changed and why](../chapters/software-text.llms.md#say-what-changed-and-why) in a pull request or commit message.
 - [Answer each question that a review, a reply, or a status note raises](../chapters/software-text.llms.md#settle-each-question-you-raise). When you cannot check the answer, say what you did not check, why, and who will check it.
+- [Report a problem with what a reader needs to reproduce it](../chapters/software-text.llms.md#report-a-problem), in this order, and leave out only what does not apply or what the reader already has:
+  - a title that names the command or feature that went wrong and says what it did
+  - what you are trying to do, in one sentence
+  - a minimal reproducible example, or numbered steps if the problem involves no code
+  - the whole output as text, with the stack trace if the error message does not say which function failed
+  - a picture only if the problem is how something looks, with words that say what is wrong in the picture
+  - what you expected instead, and why
+  - the versions of the programs and packages, and the operating system
+  - what you read, and the outcome of each change that you tried
+  - your question, unless you only report a fault
+
+  Call a guess about the cause a guess, and report one problem at a time. Replace data about real people with invented data or a public dataset. Take passwords and personal names out of the code and the output, and out of folder names. In the output, mark each place where you took something out. In the code, put a placeholder where it cannot run without the private part, and say what the reader must fill in. Before you send the report, copy its example into a new session and fill in any placeholder, or follow its steps again, and confirm that the problem appears. If the problem comes and goes, say how many times you tried and how many times the problem appeared. If you solve the problem later, add the solution where you reported the problem. In a request for a new feature, describe the task that you cannot do now before the change that you propose.
 - [Comment why, not what](../chapters/software-text.llms.md#comment-code-sparingly).
 - [Answer a newcomer’s questions in the README](../chapters/software-text.llms.md#readme), in this order:
   - what kind of project it is and what it does, in one sentence, with a link to its website or paper if it has one

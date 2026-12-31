@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 23:03:11 (PST)
+Last modified: 2026-12-31 01:38:58 (PST)
 
 > **NOTE:**
 >
@@ -34,6 +34,8 @@ A good written question has four parts:
 - what you have already tried.
 
 Writing out these four parts often settles the question before you send it. When the question stays open, the reader has what they need to answer it.
+
+A question about a program that went wrong needs more than these four parts. The [Report a problem with what a reader needs to reproduce it](../chapters/software-text.llms.md#report-a-problem) section lists the other facts to give.
 
 # 3 Write while you read
 

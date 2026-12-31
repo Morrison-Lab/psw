@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 23:03:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 01:38:58 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -1048,6 +1048,19 @@
 <ul>
 <li><a href="../chapters/software-text.html#say-what-changed-and-why">Say what changed and why</a> in a pull request or commit message.</li>
 <li><a href="../chapters/software-text.html#settle-each-question-you-raise">Answer each question that a review, a reply, or a status note raises</a>. When you cannot check the answer, say what you did not check, why, and who will check it.</li>
+<li><a href="../chapters/software-text.html#report-a-problem">Report a problem with what a reader needs to reproduce it</a>, <!-- check-title-references: allow: the entry states the rule itself --> in this order, and leave out only what does not apply or what the reader already has:
+<ul>
+<li>a title that names the command or feature that went wrong and says what it did</li>
+<li>what you are trying to do, in one sentence</li>
+<li>a minimal reproducible example, <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term --> or numbered steps if the problem involves no code</li>
+<li>the whole output as text, with the stack trace if the error message does not say which function failed</li>
+<li>a picture only if the problem is how something looks, with words that say what is wrong in the picture</li>
+<li>what you expected instead, and why</li>
+<li>the versions of the programs and packages, and the operating system</li>
+<li>what you read, and the outcome of each change that you tried</li>
+<li>your question, unless you only report a fault</li>
+</ul>
+Call a guess about the cause a guess, and report one problem at a time. Replace data about real people with invented data or a public dataset. Take passwords and personal names out of the code and the output, and out of folder names. In the output, mark each place where you took something out. In the code, put a placeholder where it cannot run without the private part, and say what the reader must fill in. Before you send the report, copy its example into a new session and fill in any placeholder, or follow its steps again, and confirm that the problem appears. If the problem comes and goes, say how many times you tried and how many times the problem appeared. If you solve the problem later, add the solution where you reported the problem. In a request for a new feature, describe the task that you cannot do now before the change that you propose.</li>
 <li><a href="../chapters/software-text.html#comment-code-sparingly">Comment why, not what</a>.</li>
 <li><a href="../chapters/software-text.html#readme">Answer a newcomer’s questions in the README</a>, in this order: <!-- check-title-references: allow: the entry states the rule itself -->
 <ul>

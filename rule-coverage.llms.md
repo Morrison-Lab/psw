@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 23:03:11 (PST)
+Last modified: 2026-12-31 01:38:58 (PST)
 
 > **NOTE:**
 >
@@ -51,7 +51,7 @@ Each rule is in one of three groups:
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Slides and posters](chapters/slides-posters-figures.llms.md) | 0 | 2 | 0 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
-| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 8 | 1 |
+| [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 5 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
@@ -62,7 +62,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **153** | **227** | **136** |
+| **All chapters** | **153** | **228** | **136** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -250,6 +250,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for the public](chapters/public-writing.llms.md) | [Put the facts that a journalist needs in the press release](chapters/public-writing.llms.md#press-release-contents) | A press release with no link to the paper, or no contact |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Settle each question you raise](chapters/software-text.llms.md#settle-each-question-you-raise) | “whether” with “is not settled”, “remains open”, or a similar phrase |
+| [Writing for code review and software](chapters/software-text.llms.md) | [Report a problem with what a reader needs to reproduce it](chapters/software-text.llms.md#report-a-problem) | An issue about a failure with no code block and no numbered steps |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Comment code sparingly](chapters/software-text.llms.md#comment-code-sparingly) | A comment that repeats the words of the line under it |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Check CRAN before you name an R package](chapters/software-text.llms.md#check-cran-before-you-name-an-r-package) | A new package whose name is already on CRAN |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Answer a newcomer’s questions in the README](chapters/software-text.llms.md#readme) | A README that names no license or a software README with no install command |

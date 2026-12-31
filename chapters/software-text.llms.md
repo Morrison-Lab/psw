@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 23:03:11 (PST)
+Last modified: 2026-12-31 01:38:58 (PST)
 
 > **NOTE:**
 >
@@ -58,6 +58,88 @@ A review that follows an earlier review settles each earlier finding by name: fi
 
 “State what you checked and what you did not”, in the [Say what changed and why](#say-what-changed-and-why) section, asks for the second ✅ form only when the first is out of reach. The ❌ sentence also breaks the rules of two sections of Conciseness: the [Write in the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) section and the rule to [make the actor the subject, not a clause](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) in the [Lead with the subject](../chapters/conciseness.llms.md#lead-with-the-subject) section.
 
+## 2.3 Report a problem with what a reader needs to reproduce it
+
+You may report a problem as an issue in a repository, as a question on a forum, or in a message to a colleague. The reader cannot see your screen. So give that reader what is needed to cause the same problem on another computer.
+
+Some of those facts are hard to give. In a survey of the developers and users of three software projects, most of the developers found three items helpful:
+
+- the steps that reproduce the problem
+- the stack trace, which lists the function calls that were running when the program failed
+- a test case
+
+The same three items were the hardest ones for users to provide ([Zimmermann et al. 2010](#ref-zimmermann2010bug), Abstract).
+
+> **NOTE:**
+>
+> **Definition 1 (Minimal reproducible example)**  
+>
+> A **minimal reproducible example** of a problem is code, with the data that it needs, that causes the problem on another person’s computer and contains nothing that the problem does not need ([Wikipedia contributors 2026c](#ref-wikipedia_minimal_reproducible_example)).
+
+> **NOTE:**
+>
+> R users often call a [minimal reproducible example](#def-minimal-reproducible-example) a “reprex”, after the [reprex package](https://reprex.tidyverse.org/), which runs the code and formats it with its output.
+
+> **NOTE:**
+>
+> **Example 1 (Code that is not a minimal reproducible example)**  
+>
+> The whole script of a long analysis is not a [minimal reproducible example](#def-minimal-reproducible-example) of an error in one of its steps, because most of its lines have nothing to do with the error. The line that failed is not a minimal reproducible example either if it uses an object that the reader does not have.
+
+The [Send a written question](../chapters/writing-to-think.llms.md#send-a-written-question) section lists four parts of any written question. A report of a problem needs more parts. Put all the parts of the report in this order, and leave out only what does not apply or what the reader already has:
+
+1.  **Title.** Name the command or the feature that went wrong, and say what it did. Readers decide from the title whether to open a report.
+2.  **Goal.** Say in one sentence what you are trying to do. The reader may know a better way to do it.
+3.  **Example.** Give a [minimal reproducible example](#def-minimal-reproducible-example). The [Getting Help with Code](https://morrison-lab.github.io/psc/chapters/coding-practices.html#sec-getting-help-with-code) section of the lab’s guide to coding says how to make one in R. If the problem involves no code, number the steps that cause it, such as each menu item that you chose.
+4.  **What happened.** Copy the whole output as text, with any error message. A reader can search the words of a text and paste them into a program, but cannot do so with a picture of the words. If the error message does not say which function failed, add the stack trace, which R prints with [`traceback()`](https://stat.ethz.ch/R-manual/R-devel/library/base/html/traceback.html). Add a picture only if the problem is how something looks, and say in words what is wrong in it.
+5.  **What you expected.** Say what you expected instead, and why. If you leave out what you expected, the reader may look at the output and find nothing wrong.
+6.  **Versions.** Give the version of each program and package that the example or the steps use, and the operating system.
+7.  **What you tried.** Name any documentation and earlier reports that you read, and give the outcome of each change that you made.
+8.  **Question.** Ask your question last, unless you only want to tell the maintainers about a fault.
+
+Check the report before you send it:
+
+- **Separate what you saw from what you guess.** Call a guess about the cause a guess. A wrong guess that is stated as a fact sends the reader to the wrong place.
+- **Report one problem.** Two problems can have different causes, and a report of two problems stays open until someone has solved both problems.
+- **Remove private information.** Replace data about real people with invented data or with a public dataset. Rewrite the code so that it needs no password and contains no personal name, not even in the name of a folder. If it cannot run without one of them, put a placeholder there, and say what the reader must fill in. Take passwords and personal names out of the output too, the names of folders included, and mark each place where you took something out.
+- **Run the example again.** Copy it from the report into a new session of the program, fill in any placeholder, and confirm that it causes the problem that you describe. If you gave numbered steps instead, follow them again as you wrote them. If the problem comes and goes, say how many times you ran the example or followed the steps and how many of those times the problem appeared.
+
+If you solve the problem yourself later, add the solution where you reported the problem. Another person with the same problem may find your report, and a reply that says only “Solved, thanks” does not help that person.
+
+A request for a new feature has no failure to reproduce. Describe the task that you cannot do now, and then the change that you propose. The maintainers may know another way to do the task.
+
+> **NOTE:**
+>
+> **Example 2 (Asking about an error from [`anova()`](https://rdrr.io/r/stats/anova.html))**  
+>
+> Two versions of a report ask about the same error. They use R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)).
+>
+> > ❌ Title: [`anova()`](https://rdrr.io/r/stats/anova.html) not working
+> >
+> > I get an error when I compare my models. There is a bug in R. Can anybody help? A picture of my screen is attached.
+> >
+> > ✅ Title: [`anova()`](https://rdrr.io/r/stats/anova.html) stops with an error for two [linear model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression)s of the same data frame
+> >
+> > I want to test whether solar radiation improves a linear model of ozone that already has temperature.
+>
+> > ``` downlit
+> > fit_small <- lm(Ozone ~ Temp, data = airquality)
+> > fit_large <- lm(Ozone ~ Temp + Solar.R, data = airquality)
+> > anova(fit_small, fit_large)
+> > #> Error in `anova.lmlist()`:
+> > #> ! models were not all fitted to the same size of dataset
+> > ```
+>
+> > I expected a table with a [partial F test](https://morrison-lab.github.io/sds/r-squared-nested-models.html#def-partial-f-test), because both models use the same data frame. I ran the code in a new session of R version 4.6.2 (2026-10-29) on Ubuntu 26.04.1 LTS, with no packages loaded beyond the ones that R loads itself.
+> >
+> > The [help page of `anova.lm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/anova.lm.html) says that missing values can cause this error. `Solar.R` is missing on 7 of the 153 days. My guess is that the two models leave out different days.
+> >
+> > How do I fit both models to the same days?
+>
+> The title of the ❌ version does not say what [`anova()`](https://rdrr.io/r/stats/anova.html) did. The report gives no code, and any error message is in a picture, so its reader can neither run the code nor search for the message. The report also states a guess about R as a fact.
+>
+> The three lines of code in the ✅ version are a [minimal reproducible example](#def-minimal-reproducible-example): the data come with R, and the error needs every line. The guess is labeled as a guess, and it is right. One reply can answer the question: fit both models to the days on which `Solar.R` is not missing.
+
 # 3 Decide writing style here, not by imitation
 
 The repo maintainers make each writing-style decision explicitly and record it in this book. Take a writing-style choice from this book, not from the prose around your edit. A neighboring page shows what someone wrote once, not what the maintainers decided. When this book does not say how to write something, raise the question as an [issue on psw](https://github.com/Morrison-Lab/psw/issues), with your recommendation, instead of copying a nearby page. Code style follows the same rule in [psc](https://morrison-lab.github.io/psc/).
@@ -108,7 +190,7 @@ Two kinds of repository need more:
 
 > **NOTE:**
 >
-> **Example 1 (Opening this guide’s README)**  
+> **Example 3 (Opening this guide’s README)**  
 >
 > > ❌ This repository holds the Quarto source of psw. Run `quarto render` to build it.
 > >
@@ -124,7 +206,7 @@ Column names are short, so they rarely say what the columns hold. When you share
 
 > **NOTE:**
 >
-> **Definition 1 (Data dictionary)**  
+> **Definition 2 (Data dictionary)**  
 >
 > A **data dictionary** is a document that says what each variable in a dataset means and which [values the variable can take](https://morrison-lab.github.io/mds/algebra-sums.html#def-range-of-variable) ([Buchanan et al. 2021](#ref-buchanan2021getting); [Wikipedia contributors 2026b](#ref-wikipedia_data_dictionary); [Wiktionary contributors 2026](#ref-wiktionary_data_dictionary)).
 
@@ -134,7 +216,7 @@ Column names are short, so they rarely say what the columns hold. When you share
 
 > **NOTE:**
 >
-> **Example 2 (A listing that is not a data dictionary)**  
+> **Example 4 (A listing that is not a data dictionary)**  
 >
 > R’s [`str()` function](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/str.html) prints the name, the type, and the first few values of each column of a data frame. For R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html), that output is not a [data dictionary](#def-data-dictionary), because it does not say what any column means.
 
@@ -157,7 +239,7 @@ A code that the dictionary leaves out can pass for a measurement. In the 2017–
 
 > **NOTE:**
 >
-> **Example 3 (Describing two columns of air quality data)**  
+> **Example 5 (Describing two columns of air quality data)**  
 >
 > R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)) have six columns. Two versions of a dictionary describe the columns `Ozone` and `Temp`.
 >
@@ -215,4 +297,8 @@ Wikipedia contributors. 2026a. *Codebook — Wikipedia, the Free Encyclopedia*. 
 
 Wikipedia contributors. 2026b. *Data Dictionary — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Data_dictionary>.
 
+Wikipedia contributors. 2026c. *Minimal Reproducible Example — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Minimal_reproducible_example>.
+
 Wiktionary contributors. 2026. *Data Dictionary — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/data_dictionary>.
+
+Zimmermann, Thomas, Rahul Premraj, Nicolas Bettenburg, Sascha Just, Adrian Schröter, and Cathrin Weiss. 2010. “What Makes a Good Bug Report?” *IEEE Transactions on Software Engineering* 36 (5): 618–43. <https://doi.org/10.1109/TSE.2010.63>.
