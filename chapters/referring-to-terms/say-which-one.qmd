@@ -16,7 +16,10 @@ A link does not replace the name.
 The word "estimate" can link to the right definition,
 but a reader should not have to follow a link to learn what a sentence is about,
 and a reader of a printed copy cannot follow the link.
-Make the full name the text of the link.
+When a link leads to one object's definition, make the object's full name the text of the link.
+A link from the generic noun to the definition of the kind,
+as in "an [estimate](@sds:def-estimate) of the mean", is fine, <!-- check-term-links: allow: the quoted phrase shows a link on a generic noun, not a claim about a mean -->
+because that link explains the word "estimate" and does not stand in for a name.
 
 A generic noun that stands for the only object of its kind is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
 Some nouns have a stricter rule:
@@ -32,8 +35,8 @@ Some nouns have a stricter rule:
 Suppose that a passage explains how to estimate the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule):
 the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
 
-> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an estimate of the probability that the classifier classifies a new example of that class correctly.
-> The [estimate](@sds:def-estimate) is the average of these sample proportions.
+> ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of the probability that the classifier classifies a new example of that class correctly.
+> The [estimate](@lds:def-balanced-accuracy) is the average of these sample proportions.
 >
 > ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of the probability that the classifier classifies a new example of that class correctly.
 > The [estimated balanced accuracy](@lds:def-balanced-accuracy) is the average of these sample proportions.
@@ -44,7 +47,9 @@ and one of the balanced accuracy.
 In the ❌ version, the first sentence calls one class's sample proportion an estimate.
 A reader can take "the estimate" in the second sentence to mean that sample proportion,
 which is only one of the values that the sentence averages.
-The ✅ version says which estimate is the average.
+The link on "estimate" leads to the right definition,
+but only a reader who follows the link learns which estimate is the average.
+The ✅ version says so in the text.
 
 :::
 
