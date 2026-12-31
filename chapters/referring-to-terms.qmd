@@ -57,6 +57,10 @@ These rules cover wording that can carry a claim the text never states, such as 
 
 {{< include referring-to-terms/do-not-presuppose.qmd >}}
 
+## Introduce an object with "a" before you call it "the" {#introduce-an-object-with-a}
+
+{{< include referring-to-terms/introduce-with-a.qmd >}}
+
 ## Write "the" in mathematics only for an object shown to be unique {#the-claims-uniqueness}
 
 {{< include referring-to-terms/the-claims-uniqueness.qmd >}}

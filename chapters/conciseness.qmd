@@ -659,6 +659,12 @@ Choose the one you mean.
 
 {{< slidebreak >}}
 
+## State a two-way outcome as two cases {#two-way-outcomes}
+
+{{< include conciseness/two-cases.qmd >}}
+
+{{< slidebreak >}}
+
 ## Put lists in bullet points
 
 {{< include conciseness/bullet-lists.qmd >}}

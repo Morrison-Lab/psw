@@ -1,0 +1,22 @@
+When something has two possible outcomes,
+state each outcome with its condition (Ezra, 2026-12-30).
+"Otherwise" can stand for the second condition.
+Do not name the two outcomes together and then name a test that decides between them.
+The reader then has to work out which answer to the test gives which outcome.
+
+::: {#exm-two-cases}
+
+# Defining a label with two values
+
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example compares two ways to word one sentence, so there is nothing to plot -->
+
+> ❌ A car's label is "high" or "low" by whether its mileage is above the median.
+>
+> ✅ A car's label is "high" if its mileage is above the median, and "low" otherwise.
+
+The ❌ version never says which cars are "high".
+The ✅ version says so,
+and it also says that a car whose mileage equals the median is "low".
+
+:::
