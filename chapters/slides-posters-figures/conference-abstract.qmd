@@ -1,61 +1,61 @@
 <!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
 To give a talk or a poster at a conference,
 you usually submit an abstract first.
-The reviewers see only the abstract [@miller2023abstract],
-and for much research nothing longer ever appears:
+The reviewers see only the abstract,
+and a common reason for rejection is that it does not follow the conference's instructions [@miller2023abstract].
+For much research, nothing longer than the abstract ever appears:
 a review that combined 425 studies of biomedical abstracts
-estimated that 37.3% of the abstracts (95% CI, 35.3% to 39.3%) were later published in full [@scherer2018abstracts].
+estimated that 37.3% of the abstracts (95% CI, 35.3% to 39.3%) were later published in full [@scherer2018abstracts]. <!-- check-hardcoded-values: allow: the estimate that the cited review reports -->
 So write an abstract that a reader can judge without the talk, the poster, or a paper.
 
 If the conference asks for a full paper instead,
 follow the [structure of a paper](paper-organization.qmd#standard-paper-structure).
 
-**Before you write**, read the conference's instructions,
-because not following them is a common reason for rejection [@miller2023abstract].
-Look for these facts:
+Before you write, read the conference's instructions,
+and look for these facts:
 
 - the limit on length, and whether it counts words or characters;
 - the headings;
 - the criteria that the reviewers will use;
-- whether the conference accepts work without results;
+- whether the conference accepts work without results; <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 - whether it accepts work that you have already presented or published;
 - the last day on which you can edit the abstract,
-  in case the results change before then.
+  in case the results change before then. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 
-**As you write**, follow the rules for a [structured abstract](manuscript-submission.qmd#structured-abstract),
+As you write, follow the rules for a [structured abstract](manuscript-submission.qmd#structured-abstract),
 with the conference's headings and limit in place of the journal's.
 A conference abstract needs these rules too:
 
-- **Give the results that you have:**
+- **Give the results that you have:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   report the main number with its interval.
-  Do not write "results will be discussed",
-  because a reviewer cannot judge a result that the abstract does not give.
-- **Say when the results are not final:**
-  give the dates or the number of observations that they cover,
+  Do not write "results will be discussed", <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  because a reviewer cannot judge a result that the abstract does not give. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+- **Say when the results are not final:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  give the dates or the number of [observation](@sds:def-observation)s that they cover,
   the number that you plan to have,
   and what could still change.
-- **Keep a running trial's results confidential:**
+- **Keep a running trial's results confidential:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   if a randomized trial has not finished,
-  leave out its results unless its data monitoring committee has released them.
-  Early results are unreliable,
+  leave out its results unless its data monitoring committee has released them. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  Early results are unreliable, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   and knowing them can change who joins the trial and how they are treated [@fleming2008interim].
   Describe the design and the number of people enrolled instead.
-- **Say so when you have no results:**
+- **Say so when you have no results:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   if the conference accepts such work,
   give the question, the design, and the analysis that you plan,
   and do not predict the finding.
-  If the conference requires results,
+  If the conference requires results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   submit a part of the work that is finished,
   or wait for a later conference.
-- **Match the title to the results:**
-  state the finding in the title when the results are final.
+- **Match the title to the results:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  state the finding in the title when the results are final. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   When they are not,
   name the question and the design,
-  and say that the results are early.
+  and say that the results are early. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 - **Cut the background first:**
   when the abstract is too long,
   shorten the background,
-  and then the details of the methods that do not affect how a reader interprets the result.
+  and then the details of the methods that do not affect how a reader interprets the result. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   Keep the number of observations, the interval, and any limitation that could change the main finding.
 
 For a randomized trial,
@@ -64,20 +64,19 @@ It covers conference abstracts as well as journal abstracts,
 and it asks for the status of the trial and for an author's contact details.
 
 Advice about the title differs.
-@miller2023abstract says that the title should not include results.
+@miller2023abstract says that the title should not include results. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 This guide states a final finding there,
 as it does in the [title of a paper](paper-organization.qmd#one-contribution),
 because a reader who scans the conference program then learns the finding.
-If the conference's instructions rule out results in the title,
+If the conference's instructions rule out results in the title, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 follow the instructions.
 
-**Before you submit**, get the approval of every author.
+Before you submit, get the approval of every author.
 
-**After the conference accepts the abstract**, compare it with each later version of the work:
+After the conference accepts the abstract, compare it with each later version of the work:
 
-- If a number in the talk, the poster, or the paper
-  differs from the abstract,
-  give both numbers and the reason for the change.
+- Give both numbers and the reason for the change
+  if a number in the talk, the poster, or the paper differs from the abstract.
 - When you submit the paper,
   cite the abstract,
   and [tell the editor about it](manuscript-submission.qmd#cover-letter).
@@ -120,7 +119,7 @@ Suppose that a team measures ozone in New York from May 1 to September 30, 1973,
 as in R's [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) [@chambers1983graphical].
 The abstract is due at the beginning of August.
 The conference is in the next year,
-and it accepts early results.
+and it accepts early results. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 
 > ❌ **Hot weather raises ozone in New York**
 >
@@ -128,11 +127,11 @@ and it accepts early results.
 > and it has received much attention in recent years.
 > We measured ozone and temperature in New York.
 > Preliminary analyses are promising.
-> Results will be presented, and their implications will be discussed.
+> Results will be presented, and their implications will be discussed. <!-- check-term-links: allow: ordinary use of the word in a quoted bad abstract -->
 
 <!-- separate the two abstracts -->
 
-> ✅ **Ozone on warm and cooler days in New York, May to September 1973: early results**
+> ✅ **Ozone on warm and cooler days in New York, May to September 1973: early results** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 >
 > *Question:* Is ozone higher on days that reach 80 °F than on cooler days, and by how much?
 >
@@ -140,14 +139,14 @@ and it accepts early results.
 > The temperature is the day's maximum at LaGuardia Airport.
 > The study will cover `r n_days` days.
 >
-> *Results:* These results cover the first `r nrow(early_days)` days, May 1 to July 31.
+> *Results:* These results cover the first `r nrow(early_days)` days, May 1 to July 31. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 > Ozone was measured on `r nrow(early_measured)` of them.
 > It averaged `r sprintf("%.1f", early_test$estimate[[1]])` parts per billion on the `r nrow(early_warm)` warm days
 > and `r sprintf("%.1f", early_test$estimate[[2]])` on the `r nrow(early_cooler)` cooler days.
 > We estimated a difference of `r sprintf("%.1f", early_difference)` parts per billion
 > (95% CI, `r sprintf("%.1f", early_test$conf.int[[1]])` to `r sprintf("%.1f", early_test$conf.int[[2]])`).
 >
-> *Conclusions:* On the days measured so far, ozone averaged higher on warm days.
+> *Conclusions:* On the days measured so far, ozone averaged higher on warm days. <!-- check-term-links: allow: a heading of the abstract, not the end of an argument -->
 > The estimate may change when we add August and September.
 > We did not test why the two kinds of days differ,
 > so we cannot say that the heat raised the ozone.

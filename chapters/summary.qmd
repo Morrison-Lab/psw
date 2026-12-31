@@ -1438,24 +1438,23 @@ Follow its link for the reasons and the exceptions.
   Read the conference's instructions first, and follow them.
   - Give the main number with its interval,
     never "results will be discussed". <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-  - If the results are not final,
+  - If the results are not final, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
     say how much of the data they cover, how much you plan to have, and what could change.
   - If a randomized trial has not finished,
-    leave out its results
+    leave out its results <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
     unless its data monitoring committee has released them.
-  - If you have no results,
+  - If you have no results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
     say so and describe the plan,
     provided that the conference accepts such work.
   - State the finding in the title
-    only if the results are final and the conference allows it.
+    only if the results are final and the conference allows it. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   - If the abstract is too long,
     cut the background first,
     and never the number of [observation](@sds:def-observation)s, the interval, or a limitation that could change the main finding.
   - Get every author's approval
     before you submit.
-  - If a number in the talk, the poster, or the paper
-    differs from the abstract,
-    give both numbers and the reason.
+  - Give both numbers and the reason for the change
+    if a number in the talk, the poster, or the paper differs from the abstract.
     Cite the abstract in the paper,
     and tell the editor about it.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
