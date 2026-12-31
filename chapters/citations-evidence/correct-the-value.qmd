@@ -9,9 +9,10 @@ A coauthor who does see the warning may assume that someone has fixed the error.
 
 If you only suspect that a value is wrong,
 check it against its source first.
-Then ask whether the value is right under a condition that you can name.
-If no such condition exists, correct the value.
-If one does, keep the value,
+If the source confirms the value, keep it.
+
+Some values are neither right nor wrong until you name a condition.
+Keep such a value,
 and state the condition where a reader who copies the value will copy it too:
 
 - **The value is incomplete.**
@@ -19,7 +20,7 @@ and state the condition where a reader who copies the value will copy it too:
   Head the column "January to November 2026", not "2026".
 - **The value holds only in some situations.**
   Suppose that a command works only on Windows.
-  Begin the command with a comment that says "Windows only".
+  Put a comment that says "Windows only" on a line of its own, right before the command.
 
 If you know that a value is wrong but not what the right one is,
 delete the value.
@@ -84,9 +85,13 @@ and then reads the notes.
 > Measurements of two iris flowers, in centimeters.
 >
 > :::
+>
+> We corrected three values in the repository's file, as its notes direct.
 
 A reader who copies the ❌ table gets three wrong numbers,
 even though the author knew the right ones.
-The ✅ table needs no warning.
+A reader who copies the ✅ table gets the right numbers,
+with or without the sentence that follows it.
+That sentence tells anyone who compares the table with the file why the two differ.
 
 :::
