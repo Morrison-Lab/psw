@@ -18,22 +18,23 @@ format:
 
 You may find an error in your own paper after a journal publishes it,
 or a reader may find one and write to you.
-Someone who reads the paper cannot tell that a [statement](@mcs:def-proposition) in it is wrong
+Most readers cannot tell that a [statement](@mcs:def-proposition) in the paper is wrong
 unless the journal says so.
 So tell the journal,
 and write a text that lets a reader replace the wrong statement with the right one.
 
-These rules are for honest errors in a paper that you wrote.
+These rules are for honest errors in a paper that you wrote,
+whether you or the publisher made the error.
 Follow the journal's own policy on corrections
 wherever it differs from them.
-
-# Find everything that the error changes {#find-what-the-error-changes}
-
-{{< include published-corrections/find-what-the-error-changes.qmd >}}
 
 # Tell the editor as soon as you confirm the error {#tell-the-editor}
 
 {{< include published-corrections/tell-the-editor.qmd >}}
+
+# Find everything that the error changes {#find-what-the-error-changes}
+
+{{< include published-corrections/find-what-the-error-changes.qmd >}}
 
 # Word the notice so that a reader can replace the error {#word-the-notice}
 

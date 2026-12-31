@@ -27,14 +27,15 @@ right_difference <- right_test$estimate[[1]] - right_test$estimate[[2]]
 typed_difference <- typed_test$estimate[[1]] - typed_test$estimate[[2]]
 
 # The notice says that the difference is larger than the article reported,
-# and that both intervals are above zero.
+# and that the interval is still above zero.
 stopifnot(right_difference > typed_difference)
 stopifnot(typed_test$conf.int[[1]] > 0)
 stopifnot(right_test$conf.int[[1]] > 0)
 ```
 
 The [Two cover letters for one manuscript](manuscript-submission.qmd#exm-cover-letter) example submits an article about R's [`ToothGrowth` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ToothGrowth.html) to a made-up journal.
-Suppose that the journal published the article with one length typed wrong.
+Suppose instead that the authors had typed one length wrong before they analyzed the data.
+The letter and the published article would then give a wrong estimate at 0.5 mg per day.
 The typing error, the article's layout, and the web address are made up.
 The numbers come from the data, with and without the error.
 
@@ -54,7 +55,7 @@ The numbers come from the data, with and without the error.
 > When we copied the lengths from the laboratory notebook,
 > we typed one of them as `r typed_length` units instead of `r right_length`.
 > The animal received orange juice at 0.5 mg per day.
-> The error changed three parts of the article:
+> The error changed these parts of the article:
 >
 > - **Abstract, and Results, paragraph 2:** <!-- check-term-links: allow: the name of a section of the article -->
 >   the article estimated that the mean length at 0.5 mg per day was greater with orange juice than with ascorbic acid
@@ -70,14 +71,14 @@ The numbers come from the data, with and without the error.
 >   The new figure shows it at `r right_length` units.
 >
 > The article's conclusion stands: <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
-> at 0.5 mg per day, we still estimate that the cells were longer with orange juice,
+> at 0.5 mg per day, the interval for the difference is still above zero,
 > and the difference is larger than we reported.
 > The estimates at 1 and 2 mg per day do not use this animal,
 > so they do not change.
 >
 > We compared all `r nrow(ToothGrowth)` lengths with the notebook and found no other error.
 > The corrected data and code are at example.org/tooth-growth, version 1.1.
-> We thank Mei Tanaka, who found the error.
+> We thank Priya Nair, our laboratory manager, who found the error.
 > We apologize to readers.
 
 A reader of the ❌ notice cannot tell which number was wrong,
@@ -88,5 +89,7 @@ which the ❌ notice does not mention.
 The ✅ notice gives the old and new value in each place,
 the cause,
 and a reason for each statement about the conclusion. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+The authors also gave the estimate at 0.5 mg per day in a conference abstract,
+so they must report the error to the conference too.
 
 :::

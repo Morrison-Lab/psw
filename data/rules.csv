@@ -2,8 +2,8 @@ id,title,chapter,anchor,added,source,maxim,fragment,checks,possible_check
 lay-out-the-response,Lay out the response,answering-reviewers.qmd,lay-out-the-response,2026-12-25,psw#954,,,,An answer in the same style as the reviewer's comment above it
 answer-each-request,Answer each request,answering-reviewers.qmd,answer-each-request,2026-12-25,psw#954,,,,A reviewer's comment with no answer under it
 decide-what-to-change,Decide what to change,answering-reviewers.qmd,decide-what-to-change,2026-12-25,psw#954,,,,no
-find-what-the-error-changes,Find everything that the error changes,published-corrections.qmd,find-what-the-error-changes,2026-12-31,psw#1164,,,,no
 tell-the-editor,Tell the editor as soon as you confirm the error,published-corrections.qmd,tell-the-editor,2026-12-31,psw#1164,,,,no
+find-what-the-error-changes,Find everything that the error changes,published-corrections.qmd,find-what-the-error-changes,2026-12-31,psw#1164,,,,no
 word-the-notice,Word the notice so that a reader can replace the error,published-corrections.qmd,word-the-notice,2026-12-31,psw#1164,,,,"A correction notice that gives no old value or no new value, or that says nothing about the conclusions"
 correct-every-copy,Correct every copy that you control,published-corrections.qmd,correct-every-copy,2026-12-31,psw#1164,,,,no
 accept-only-if-able,Accept only a review that you can do well,peer-reviews.qmd,accept-only-if-able,2026-12-29,psw#1106,,,,no

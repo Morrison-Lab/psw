@@ -1,11 +1,4 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
-First confirm that the [statement](@mcs:def-proposition) is wrong.
-When a reader reports the error,
-thank the reader,
-and check the report against your data and code.
-If the paper is right,
-send the reader the evidence.
-
 One error can change many parts of a paper.
 To find them all:
 
@@ -17,13 +10,12 @@ To find them all:
 3. Compare every number, table, and figure in the paper with the new output.
    Include the abstract and the supplement.
 4. Reread each sentence that rests on a number that changed,
-   and decide whether the sentence is still true.
+   and [decide whether the sentence is still true](supporting-claims.qmd#check-summaries).
 5. Look for other errors,
    in this paper and in any other work that used the same data or code.
    Ask someone who did not write the code to repeat the main analysis.
 
-The authors of a randomized trial needed the last step.
-Their code had swapped the labels of the two groups.
+The authors of the [trial with the swapped groups](#exm-retraction) needed the last step.
 Two biostatisticians repeated the analysis,
 and the authors then reported three more errors:
 one in how they had filled in missing scores,
@@ -31,7 +23,6 @@ one in a table,
 and two hospital stays that they had not counted [@aboumatar2019notice].
 One notice covered all four errors.
 
-If you no longer have the data or the code,
-you cannot do these steps.
-Tell the editor that,
-because the editor then has to decide how far readers can trust the paper.
+If part of the data or the code is missing,
+do the steps that you still can.
+Tell the editor which numbers you could not check.

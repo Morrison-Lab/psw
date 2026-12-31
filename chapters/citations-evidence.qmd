@@ -133,7 +133,7 @@ Some sources typically lack the rigor needed for scientific writing:
 - Popular press articles about scientific findings (cite the original research instead)
 - Blogs and social media posts (unless discussing public discourse or documenting specific claims made in those venues)
 - Predatory or pay-to-publish journals without genuine peer review
-- Retracted papers
+- Papers with a [retraction](published-corrections.qmd#def-retraction) <!-- check-forward-crossrefs: allow: the list names the term once, and its definition is in a later chapter -->
 
 {{< slidebreak >}}
 

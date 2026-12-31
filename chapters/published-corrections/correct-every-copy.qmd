@@ -2,37 +2,44 @@
 A notice in the journal does not reach everyone who uses the paper.
 In a sample of more than 3,000 retracted papers,
 a paper received on average about five citations per year before the [retraction](#def-retraction)
-and still received about two per year after it [@kuhberger2022self, Abstract].
+and still received about two per year after it.
+Similar papers that were not retracted went from about four per year to about five [@kuhberger2022self, Abstract].
 
 The journal corrects or marks its own copy.
-Correct the other copies yourself,
-and link the notice from each one:
+Correct the other copies yourself.
+Mark each one as wrong at once,
+and add a link to the notice
+when the journal publishes it:
 
 - **A preprint:**
   post a new version,
   and say at the top what changed.
+  If no journal has published the paper,
+  this new version is the correction.
 - **Shared data and code:**
   publish a corrected version with a new version number.
   Leave the old version in place, with a warning,
   so that a reader can still see how the published numbers arose.
+  Remove an old version only if it must not be public,
+  for example because it identifies a participant.
 - **Your own web pages, slides, and handouts:**
   replace the wrong [statement](@mcs:def-proposition),
   and [date the change](citations-evidence.qmd#date-volatile-claims).
-- **Your other papers:**
+- **Your other papers and abstracts:**
   if one of them repeats the wrong number or rests on it,
-  report that error to its journal too.
+  report that error to its publisher too.
 
 Then write to the people who you know have used the finding,
 such as the authors of a review that includes the paper
 or the press office that announced it.
 Send them the notice,
 and say which of their statements it affects.
-In the trial with the swapped groups,
-the journal also retracted an editorial about the trial
-and corrected a letter and the authors' reply to it [@bauchner2019ensuring].
+After *JAMA* retracted the [trial with the swapped groups](#exm-retraction),
+it also retracted an editorial about the trial [@bauchner2019ensuring].
 
-When you cite the paper later,
-cite the corrected version.
-If the journal retracted the paper,
-cite it only to discuss the retraction,
+When you cite the work later,
+cite the corrected paper.
+If the journal retracted the paper and published a corrected version,
+cite that version.
+Cite a retracted paper only to discuss its retraction,
 and say in the sentence that it was retracted.
