@@ -1,0 +1,55 @@
+After [defining the estimand](#distinguish-estimands-from-estimators),
+introduce its [estimator](@sds:def-estimator) in this order:
+
+1. **Formula**: [name the estimand](#name-the-estimand-in-the-estimator),
+   then define the estimator by its own [expression](@mcs:def-expression) in the data.
+   Where you can, give that expression the same structure as the estimand's definition,
+   so that the reader sees which part of the data stands in for each part of the estimand.
+   Do not define the estimator as another named estimator.
+   If the two are equal, state and prove that as a [result](@mcs:def-result) after the definition.
+2. **Rationale**: say why this estimator is a reasonable one for the estimand.
+3. **Assumptions**: say what the rationale needs,
+   such as [independent](@pds:def-indpt) [observations](@sds:def-observation) or a correct model.
+4. **Properties**: give or link what is known about its [bias](@sds:def-bias), its [consistency](@sds:def-consistent), and its [standard error](@sds:def-SE).
+
+A definition block holds [only the defining statement](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
+so put the last three in a remark or a result after it.
+
+The rationale is usually one of these:
+
+- **Plug-in**: apply the estimand's formula to the [empirical distribution](@sds:def-empirical-distribution) of the sample.
+- **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](@lds:def-parameter) values that make the model's [moments](@pds:def-moment) equal the sample's.
+- **[Maximum likelihood](@sds:def-mle)**: choose the parameter values that maximize the [likelihood](@sds:def-lik) of the data.
+- **[Least squares](@sds:def-ols)**: choose the [coefficients](@lds:def-parameter) that minimize the [sum of squared residuals](@sds:def-rss).
+- **[Bayesian](@sds:def-bayesian-paradigm)**: summarize the [posterior distribution](@sds:def-posterior), for example by its mean.
+- **Weighting**: weight each observation to undo unequal chances of being sampled.
+- **A property**: choose the estimator because it has that property, such as being [unbiased](@sds:def-unbiased).
+
+When several of these give the same estimator, say so.
+When you know of none, and the estimator is only a convention, say that instead.
+
+The rationale matters because one estimand can have several estimators.
+For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared deviations from the [sample mean](@sds:def-sample-mean).
+One divides that sum by the number of observations, which gives the plug-in estimate. <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
+The other divides it by one less than that number, which gives [an unbiased estimator](@sds:exm-biased-variance-mle) when the observations are independent.
+
+The next pair defines an estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule).
+Balanced accuracy is the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
+
+> ❌ The estimated balanced accuracy of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
+>
+> ✅ The estimated balanced accuracy of a classifier is an [estimate](@sds:def-estimate) of its balanced accuracy.
+> This estimate is the average, over the classes, of the [fraction](@mds:def-fraction) of each class's test examples that the classifier classifies correctly.
+
+The ❌ version sends the reader to two more definitions to find the formula,
+and it does not show how the estimate relates to the balanced accuracy.
+The estimate does equal the macro-averaged recall,
+but that equality is a result to prove after the definition.
+
+A remark after the ✅ definition then gives the rationale and its assumptions:
+
+> ✅ The estimate replaces each class's probability with a [sample proportion](@sds:def-sample-proportion).
+> Each sample proportion is the plug-in estimate of its probability.
+> It is also the [maximum likelihood estimate](@sds:thm-bernoulli-mle)
+> if the test examples are [independent and identically distributed](@pds:def-iid)
+> and the classifier was not trained on them.

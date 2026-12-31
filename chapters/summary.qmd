@@ -180,6 +180,11 @@ Follow its link for the reasons and the exceptions.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
+- [Define an estimator by its own formula in the data](statistical-terms.qmd#introduce-an-estimator),
+  not as another named estimator.
+  Then say after the definition why it is a reasonable estimator, such as [maximum likelihood](@sds:def-mle),
+  what that reason assumes,
+  and what is known about its [bias](@sds:def-bias), [consistency](@sds:def-consistent), and [standard error](@sds:def-SE).
 - [Name the target of each estimator and predictor](statistical-terms.qmd#name-the-target-of-every-estimator-and-predictor):
   a [prediction](@lds:def-predicted-value) targets the new outcome, not the [population mean](@pds:def-expectation).
 - [Say which error you mean](statistical-terms.qmd#say-which-error):
