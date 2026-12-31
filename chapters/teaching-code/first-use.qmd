@@ -1,7 +1,7 @@
 In all reader-facing code in teaching materials,
 in every course and every teaching repository, in every language,
 treat code notation as the notes treat a [technical term](defining-terms.qmd#def-term).
-The [Define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule for [terms](defining-terms.qmd#def-term).
+The [Define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule.
 A reader learns what each piece of code does before relying on it.
 
 - The first time a set of notes shows a piece of code notation,
@@ -14,20 +14,20 @@ A reader learns what each piece of code does before relying on it.
   marks inside names (the `!` of `set!`, the `?` of `null?`),
   and the way a page shows output (a `; 8` comment, R's `#>` lines).
 - In each later div that uses the piece, link its first use in that div
-  to the notes' own definition of it, as for a defined math term.
+  to the notes' own definition of it, as for a defined math [term](defining-terms.qmd#def-term).
   Link to the language's documentation only for notation the notes do not define.
   A link that an extension adds, such as `code-link` for R or `racket-doc-links` for Racket,
   counts as that documentation link.
 - When an early example previews notation that a later page teaches,
   say how to read the code,
   and link to the page that teaches it.
-- A writer adding code checks each name in it:
-  the name is explained or linked on this page or an earlier one,
+- A writer adding code checks each piece of code notation in it:
+  the piece is explained or linked on this page or an earlier one,
   or this edit explains it.
   A reviewer reads the code chunks of the diff,
-  and flags each name that a student meets there first with neither an explanation nor a link.
+  and flags each piece of code notation that a student meets there first with neither an explanation nor a link.
 
-In these two versions of an example, an earlier example on the page has already explained `define` and `+`.
+Suppose an earlier example has already explained `define` and `+`.
 
 ❌ A first example of `set!` that says nothing about it:
 
