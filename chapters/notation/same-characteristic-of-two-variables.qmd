@@ -8,7 +8,7 @@ How to write the two depends on whether they can differ:
   Write both with the same letter,
   and subscript each symbol with its variable.
   <!-- check-literal-math-letters: allow: the letters name two example outcomes -->
-  For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\truemean_S$ and $\truemean_D$.
+  For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\mean_S$ and $\mean_D$.
   Subscript a conditional characteristic too.
   <!-- check-literal-math-letters: allow: the letters name two example outcomes -->
   For example, the [conditional variance](@pds:def-cond-variance)s of the two pressures at age $\predvar$ are $\varpar_S\paren{\predvar}$ and $\varpar_D\paren{\predvar}$.

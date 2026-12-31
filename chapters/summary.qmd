@@ -352,7 +352,7 @@ Follow its link for the reasons and the exceptions.
   - If the two can differ, write both with the same letter,
     and subscript each symbol with its variable.
     <!-- check-literal-math-letters: allow: the letters name two example outcomes -->
-    For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\truemean_S$ and $\truemean_D$.
+    For example, the means of systolic blood pressure $S$ and diastolic blood pressure $D$ are $\mean_S$ and $\mean_D$.
   - If the two are always equal, first state the equality with the operator on both sides.
     Then define one symbol for the shared value,
     with neither variable as its subscript.
