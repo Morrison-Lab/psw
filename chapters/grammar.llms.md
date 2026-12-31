@@ -4,11 +4,31 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:56:50 (PST)
+Last modified: 2026-12-31 13:33:13 (PST)
 
 > **NOTE:**
 >
 > This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+
+> **NOTE:**
+>
+> **Definition 1 (Grammar)**  
+>
+> The **grammar** of a language is the system of rules by which the people who use the language form its words and combine the words into sentences ([Wiktionary contributors 2026b](#ref-wiktionary_grammar); [Wikipedia contributors 2026b](#ref-wikipedia_grammar)).
+
+> **NOTE:**
+>
+> **Example 1 (Agreement is part of English grammar)**  
+>
+> “The estimates are close” follows a rule of English [grammar](#def-grammar), and “the estimates is close” breaks that rule. The rule says which form of the verb combines with a plural subject.
+
+> **NOTE:**
+>
+> **Example 2 (Spelling is not part of grammar)**  
+>
+> American writers usually spell the word “color”, and British writers usually spell it “colour”. The rule that chooses between these spellings is not part of the [grammar](#def-grammar) of English. Both are spellings of one word, which combines with other words in the same way.
+
+In linguistics, [grammar](#def-grammar) usually excludes spelling and punctuation ([Wikipedia contributors 2026b](#ref-wikipedia_grammar), introduction). Punctuation still belongs beside grammar in a style guide, because punctuation shows a reader how the words of a sentence combine. Good style also goes further than grammar: when two sentences both follow the rules, choose the one that is easier to read.
 
 Clear grammar removes friction between your ideas and your reader. This chapter collects a few grammatical habits that consistently make scientific writing easier to read.
 
@@ -32,17 +52,17 @@ Two habits make these clauses easier to read: choosing between *that* and *which
 
 > **NOTE:**
 >
-> **Definition 1 (Restrictive clause)** A **restrictive clause** is a relative clause that identifies which thing you mean, and that cannot be removed without changing the meaning of the sentence.
+> **Definition 2 (Restrictive clause)** A **restrictive clause** is a relative clause that identifies which thing you mean, and that cannot be removed without changing the meaning of the sentence.
 
 > **NOTE:**
 >
-> **Definition 2 (Non-restrictive clause)** A **non-restrictive clause** is a relative clause that adds information the reader does not need in order to know which thing you mean.
+> **Definition 3 (Non-restrictive clause)** A **non-restrictive clause** is a relative clause that adds information the reader does not need in order to know which thing you mean.
 
 Use *that* for a [restrictive clause](#def-restrictive-clause). Use *which*, set off by commas, for a [non-restrictive clause](#def-non-restrictive-clause).
 
 > **NOTE:**
 >
-> **Example 1 (Restrictive clause (*that*))**  
+> **Example 3 (Restrictive clause (*that*))**  
 >
 > > The dataset **that** we collected in 2023 contains 4,000 records.
 >
@@ -50,7 +70,7 @@ Use *that* for a [restrictive clause](#def-restrictive-clause). Use *which*, set
 
 > **NOTE:**
 >
-> **Example 2 (Non-restrictive clause (*which*))**  
+> **Example 4 (Non-restrictive clause (*which*))**  
 >
 > > Our 2023 dataset, **which** contains 4,000 records, is publicly available.
 >
@@ -64,7 +84,7 @@ A relative pronoun refers to the noun just before it. When *whose*, *which*, *th
 
 > **NOTE:**
 >
-> **Example 3 (Repeating the noun a relative pronoun should attach to)**  
+> **Example 5 (Repeating the noun a relative pronoun should attach to)**  
 >
 > > ❌ We place a Gaussian distribution on each coefficient, **whose** variance is fixed in advance.
 > >
@@ -78,7 +98,7 @@ English lets you drop a relative pronoun in some sentences, but keeping it makes
 
 > **NOTE:**
 >
-> **Example 4 (Restoring an omitted relative pronoun)**  
+> **Example 6 (Restoring an omitted relative pronoun)**  
 >
 > > ❌ This body of work laid the methodological groundwork I now apply to enteric fever.
 > >
@@ -90,7 +110,7 @@ Dropping the pronoun is especially misleading after *those*, because *those* can
 
 > **NOTE:**
 >
-> **Example 5 (Restoring *that* after *those*)**  
+> **Example 7 (Restoring *that* after *those*)**  
 >
 > > ❌ The topics listed are only those their catalog descriptions name.
 > >
@@ -115,7 +135,7 @@ A demonstrative at the end of a sentence has no room after it for a naming noun,
 
 > **NOTE:**
 >
-> **Example 6 (Naming the referent)**  
+> **Example 8 (Naming the referent)**  
 >
 > > ❌ The model overfit the training data. **This** poses a problem for deployment.
 > >
@@ -129,7 +149,7 @@ A demonstrative at the end of a sentence has no room after it for a naming noun,
 
 > **NOTE:**
 >
-> **Example 7 (Naming the place instead of saying “there”)**  
+> **Example 9 (Naming the place instead of saying “there”)**  
 >
 > > ❌ The bias of a prediction at an input is the average fit there minus the true mean function there.
 > >
@@ -157,7 +177,7 @@ You do not need a complete list of quantifiers to apply the advice. Whenever a q
 
 > **NOTE:**
 >
-> **Example 8 (Naming what a quantifier refers to)**  
+> **Example 10 (Naming what a quantifier refers to)**  
 >
 > > ❌ We fit a linear model and a spline model to the 2019 and 2020 surveys. **Both** return the same fit.
 > >
@@ -175,7 +195,7 @@ When you reread a sentence and stumble, find the point where your first reading 
 
 > **NOTE:**
 >
-> **Example 9 (Rewriting a garden-path sentence)**  
+> **Example 11 (Rewriting a garden-path sentence)**  
 >
 > > ❌ Report only SHAs a command you ran printed in full.
 > >
@@ -187,7 +207,7 @@ A phrase that opens a sentence with a verb ending in “-ing”, such as “Sett
 
 > **NOTE:**
 >
-> **Example 10 (Attaching an opening phrase to its subject)**  
+> **Example 12 (Attaching an opening phrase to its subject)**  
 >
 > > ❌ Setting the gradient to zero, the normal equations follow.
 > >
@@ -199,11 +219,11 @@ A phrase that opens a sentence with a verb ending in “-ing”, such as “Sett
 
 > **NOTE:**
 >
-> **Definition 3 (Scope ambiguity)** A phrase has **scope ambiguity** when a modifier in it can attach to more than one part of the phrase, so that the phrase has two or more grammatical readings ([Wikipedia: Syntactic ambiguity](https://en.wikipedia.org/wiki/Syntactic_ambiguity)).
+> **Definition 4 (Scope ambiguity)** A phrase has **scope ambiguity** when a modifier in it can attach to more than one part of the phrase, so that the phrase has two or more grammatical readings ([Wikipedia: Syntactic ambiguity](https://en.wikipedia.org/wiki/Syntactic_ambiguity)).
 
 > **NOTE:**
 >
-> **Example 11 (Two readings of “competing fairness criteria”)**  
+> **Example 13 (Two readings of “competing fairness criteria”)**  
 >
 > > ❌ Competing fairness criteria
 >
@@ -224,7 +244,7 @@ A limiting word such as “only” or “even” can attach to more than one par
 
 > **NOTE:**
 >
-> **Example 12 (Placing “only” before what it limits)**  
+> **Example 14 (Placing “only” before what it limits)**  
 >
 > > ❌ The lasso only sets some [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) to zero.
 > >
@@ -248,7 +268,7 @@ When one of these nouns appears without its “of” or “for” phrase, the re
 
 > **NOTE:**
 >
-> **Example 13 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
+> **Example 15 (Comparing four versions of one sentence)** Each version tries to say what usually causes garden-path sentences.
 >
 > > 1.  A common cause in technical writing is a clause that describes a noun but has lost its opening *that* or *that were*.
 > > 2.  In technical writing, a common cause is a clause that describes a noun but has lost its opening *that* or *that were*.
@@ -261,7 +281,7 @@ A noun that names a characteristic is relational too: a bias, a [variance](https
 
 > **NOTE:**
 >
-> **Example 14 (Naming what a bias describes)**  
+> **Example 16 (Naming what a bias describes)**  
 >
 > > 1.  The bias is the average fit minus the true mean function.
 > > 2.  The bias of a prediction at an input $\predvar$ is the average fit at $\predvar$ minus the true mean function at $\predvar$.
@@ -276,7 +296,7 @@ Name the purpose or the condition in the same sentence or the one before it, for
 
 > **NOTE:**
 >
-> **Example 15 (Stating what a requirement is for)**  
+> **Example 17 (Stating what a requirement is for)**  
 >
 > > 1.  ❌ The sample size should be large.
 > > 2.  ✅ For the [sample mean](../chapters/defining-terms.llms.md#def-sample-mean) to be approximately Gaussian, the sample size must be large.
@@ -295,7 +315,7 @@ A reader has to notice the gap, find the verb it stands for, and carry it over. 
 
 > **NOTE:**
 >
-> **Example 16 (Restoring a dropped verb)**  
+> **Example 18 (Restoring a dropped verb)**  
 >
 > From a definition of the [offset](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-affine-offset) of an [affine map](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-affine-map) in the lads notes, with the symbol for the offset changed to $\vcoef_{0}$:
 >
@@ -321,7 +341,7 @@ Give a singular subject a singular verb, and give a plural subject a plural verb
 
 > **NOTE:**
 >
-> **Example 17 (Matching a verb to its own subject)**  
+> **Example 19 (Matching a verb to its own subject)**  
 >
 > This sentence describes R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html), which record the weights of 50 chicks as they grew.
 >
@@ -375,7 +395,7 @@ Fronting is a stylistic choice, with costs and benefits.
 
 > **NOTE:**
 >
-> **Example 18 (Plain and fronted forms)**  
+> **Example 20 (Plain and fronted forms)**  
 >
 > > Plain: Bovine respiratory disease (BRD) is a disease complex with a multifactorial etiology and serves as a significant cause of mortality among preweaned calves and weaned cattle alike.
 > >
@@ -393,7 +413,7 @@ Write “the mean, the median, and the mode”, not “the mean, the median and 
 
 > **NOTE:**
 >
-> **Example 19 (Adding the serial comma)**  
+> **Example 21 (Adding the serial comma)**  
 >
 > > ❌ We compare the lasso, ridge regression and elastic net.
 > >
@@ -417,7 +437,7 @@ An *independent clause* has its own subject and verb, and can stand alone as a s
 
 > **NOTE:**
 >
-> **Example 20 (Repairing a comma splice)**  
+> **Example 22 (Repairing a comma splice)**  
 >
 > These sentences describe R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html), which record the weights of 50 chicks as they grew.
 >
@@ -437,11 +457,11 @@ The opposite error splits one sentence in two ([Strunk 1920](#ref-strunk1920elem
 
 > **NOTE:**
 >
-> **Definition 4 (Compound modifier)** A **compound modifier** is a group of two or more words that describes a noun as a single adjective would ([Wikipedia contributors 2026](#ref-wikipedia_compound_modifier); [Wiktionary contributors 2026](#ref-wiktionary_compound_modifier)).
+> **Definition 5 (Compound modifier)** A **compound modifier** is a group of two or more words that describes a noun as a single adjective would ([Wikipedia contributors 2026a](#ref-wikipedia_compound_modifier); [Wiktionary contributors 2026a](#ref-wiktionary_compound_modifier)).
 
 > **NOTE:**
 >
-> **Example 21 (Telling a compound modifier from separate adjectives)**  
+> **Example 23 (Telling a compound modifier from separate adjectives)**  
 >
 > - **A small-sample correction:** “small” describes the sample, not the correction, so “small-sample” is a [compound modifier](#def-compound-modifier).
 > - **A large retrospective study:** each adjective describes the study by itself, so the two adjectives are not a compound modifier and take no hyphen.
@@ -450,7 +470,7 @@ When a [compound modifier](#def-compound-modifier) comes right before its noun, 
 
 > **NOTE:**
 >
-> **Example 22 (Joining the words that belong together)**  
+> **Example 24 (Joining the words that belong together)**  
 >
 > The [Akaike information criterion](https://morrison-lab.github.io/sds/model-validation.html#def-aic) has a corrected version for small samples ([Hurvich and Tsai 1989](#ref-hurvich1989regression)).
 >
@@ -499,6 +519,10 @@ Purdue Online Writing Lab. n.d. *Subject/Verb Agreement*. Web page. <https://owl
 
 Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
 
-Wikipedia contributors. 2026. *Compound Modifier — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Compound_modifier>.
+Wikipedia contributors. 2026a. *Compound Modifier — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Compound_modifier>.
 
-Wiktionary contributors. 2026. *Compound Modifier — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/compound_modifier>.
+Wikipedia contributors. 2026b. *Grammar — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Grammar>.
+
+Wiktionary contributors. 2026a. *Compound Modifier — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/compound_modifier>.
+
+Wiktionary contributors. 2026b. *Grammar — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/grammar>.

@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:56:50 (PST)
+Last modified: 2026-12-31 13:33:13 (PST)
 
 > **NOTE:**
 >
 > Two AI tools drafted this chapter. GitHub Copilot drafted the introduction to “Why claims need support” and the kinds of claim in “What constitutes adequate support”. Claude, an AI model made by Anthropic, drafted the rest. The author reviews each change to the chapter before it is published.
 
-Support every claim in scientific writing with a citation to a relevant source, with data, or with an argument that the reader can check. The [Citations and evidence](../chapters/citations-evidence.llms.md) chapter says how to choose, cite, and link the sources.
+Support every claim in scientific writing with a citation to a relevant source, with data, or with an argument that the reader can check. The [Citations and evidence](../chapters/citations-evidence.llms.md) chapter defines [citation](../chapters/citations-evidence.llms.md#def-citation)s and [evidence](../chapters/citations-evidence.llms.md#def-evidence), and says how to choose, cite, and link the sources.
 
 # 1 Why claims need support
 

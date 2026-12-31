@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:56:50 (PST)
+Last modified: 2026-12-31 13:33:13 (PST)
 
 > **NOTE:**
 >
@@ -18,6 +18,46 @@ Last modified: 2026-12-31 11:56:50 (PST)
 > - “Conclusion”
 >
 > Claude, an AI model made by Anthropic, drafted the rest. It also revised some of the text by Copilot. The author reviews each change to the chapter before it is published.
+
+> **NOTE:**
+>
+> **Definition 1 (Citation)**  
+>
+> In a text, a **citation** is a short label that points the reader to a source’s details in a note or in a list of references ([Wiktionary contributors 2026a](#ref-wiktionary_citation); [Wikipedia contributors 2026a](#ref-wikipedia_citation)).
+
+> **NOTE:**
+>
+> **Example 1 (A name and a year)**  
+>
+> In “Jergas and Baethge (2015) reviewed 28 studies of medical journals”, the names and the year are a [citation](#def-citation). This citation leads to one entry in the list of references. That entry gives the title and the journal.
+
+> **NOTE:**
+>
+> **Example 2 (A name alone)**  
+>
+> In a text that cites by author and year, “Jergas and Baethge reviewed 28 studies of medical journals” credits the authors, but the sentence has no [citation](#def-citation). The sentence leaves out the year, so the reader cannot tell which of the authors’ publications to look up.
+
+A [citation](#def-citation) can also be a number in brackets. This book calls the entry in the list of references a “bibliography entry” or a “reference”. Wiktionary contributors ([2026a](#ref-wiktionary_citation)) also list the entry as a meaning of “citation”.
+
+> **NOTE:**
+>
+> **Definition 2 (Evidence)**  
+>
+> **Evidence** for a claim is one or more facts or observations that give a reason to believe that the claim is true ([Wiktionary contributors 2026b](#ref-wiktionary_evidence); [Wikipedia contributors 2026b](#ref-wikipedia_evidence)).
+
+> **NOTE:**
+>
+> **Example 3 (A finding that supports a claim)**  
+>
+> Take the claim “some references in medical journals are cited for statements that the references do not fully support”. A review of 28 studies that checked such references estimated that about one in four references was cited for a statement that the reference did not fully support ([Jergas and Baethge 2015](#ref-jergas2015quotation)). This finding is [evidence](#def-evidence) for the claim.
+
+> **NOTE:**
+>
+> **Example 4 (A fact that shows only why a claim matters)**  
+>
+> “Readers use references to check what a paper says” is true, and this fact shows why the claim about references in medical journals matters. The fact is not [evidence](#def-evidence) for that claim, because the fact gives no reason to believe that any of the references fall short.
+
+A [citation](#def-citation) is not itself [evidence](#def-evidence). The citation tells the reader where to look. The reader must still check whether the source gives evidence for the claim.
 
 Cite a source that a reader can find and trust for each claim that rests on someone else’s work. The [Supporting claims](../chapters/supporting-claims.llms.md) chapter says which claims need support, and what counts as support besides a citation. The [Quoting and crediting sources](../chapters/quoting-and-crediting.llms.md) chapter says how to use a source’s words and how to credit the people whose work you use.
 
@@ -58,7 +98,7 @@ The rule to [check each summary](../chapters/supporting-claims.llms.md#check-sum
 
 > **NOTE:**
 >
-> **Example 1 (Restating a result about papers)**  
+> **Example 5 (Restating a result about papers)**  
 >
 > Nuijten et al. ([2016](#ref-nuijten2016prevalence)) used a program to recalculate the [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value) in papers from eight psychology journals.
 >
@@ -138,7 +178,7 @@ For examples in this guide, see the sections on [the order of a data analysis re
 
 > **NOTE:**
 >
-> **Example 2 (Reporting a disagreement about multiple comparisons)**  
+> **Example 6 (Reporting a disagreement about multiple comparisons)**  
 >
 > Suppose a trial compares a new reading program with the usual lessons on four test scores. Before the trial, the school district decides to adopt the program if any one of the four scores improves. The authors must choose whether to [adjust the four p-values](https://morrison-lab.github.io/sds/multiple-testing.html#def-adjusted-p-value).
 >
@@ -161,11 +201,11 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 3 (Citing a definition’s Wikipedia article)**  
+> **Example 7 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)).
 >
 > A reader who wants another presentation of the Poisson distribution now has one, and the definition itself still comes from your own text and its traditional reference.
 
@@ -186,17 +226,17 @@ The search takes work, so it is tempting to use a word that weakens the claim in
 
 > **NOTE:**
 >
-> **Definition 1 (Hedge)** A **hedge** is a word or phrase that softens a claim or marks uncertainty about it ([Wiktionary contributors 2026](#ref-wiktionary_hedge); [Wikipedia contributors 2026a](#ref-wikipedia_hedge_linguistics)).
+> **Definition 3 (Hedge)** A **hedge** is a word or phrase that softens a claim or marks uncertainty about it ([Wiktionary contributors 2026c](#ref-wiktionary_hedge); [Wikipedia contributors 2026c](#ref-wikipedia_hedge_linguistics)).
 
 > **NOTE:**
 >
-> **Example 4 (“May” as a hedge)**  
+> **Example 8 (“May” as a hedge)**  
 >
 > In “the drug may reduce pain”, “may” is a [hedge](#def-hedge): it marks uncertainty about whether the drug works. “Suggests” and “possibly” often do the same job.
 
 > **NOTE:**
 >
-> **Example 5 (“May” as permission)**  
+> **Example 9 (“May” as permission)**  
 >
 > In “participants may leave the study at any time”, “may” is not a [hedge](#def-hedge): it gives permission.
 
@@ -206,7 +246,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 6 (Naming the author who uses a word)**  
+> **Example 10 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -237,7 +277,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 7 (Linking a reference back to earlier content)**  
+> **Example 11 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -251,7 +291,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 8 (Correcting a claim about a model that no page fits)**  
+> **Example 12 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -269,7 +309,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 9 (Adding links a reader would use)**  
+> **Example 13 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -279,7 +319,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 10 (Linking a prerequisite course)**  
+> **Example 14 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -291,7 +331,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 11 (Linking the name of a set of notes)**  
+> **Example 15 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -307,7 +347,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 12 (Ordering a Further reading list on additive models)**  
+> **Example 16 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -324,7 +364,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 13 (Linking a term that no notes site covers)**  
+> **Example 17 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -340,7 +380,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 14 (Linking a named theorem to its Wikipedia article)**  
+> **Example 18 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -350,7 +390,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 15 (Linking the claim instead of pointing to it)**  
+> **Example 19 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -362,7 +402,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 16 (Crediting one section of another course’s syllabus)**  
+> **Example 20 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -385,7 +425,7 @@ On the lab’s notes sites, a reference such as `@mds:thm-log-prod` links to an 
 
 > **NOTE:**
 >
-> **Example 17 (Naming a theorem in another set of notes)**  
+> **Example 21 (Naming a theorem in another set of notes)**  
 >
 > The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number) in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes as “Theorem 15”. A sentence that uses the theorem can cite it by number or by name:
 >
@@ -405,7 +445,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 18 (Citing the figure that a layout follows)**  
+> **Example 22 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -419,11 +459,11 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 19 (Placing a citation after a definition)**  
+> **Example 23 (Placing a citation after a definition)**  
 >
-> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
+> > ❌ A *Poisson random variable* ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
-> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable*, or *Poisson count*, counts events in a fixed interval ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)).
 >
 > The article presents the definition, and the definition is the claim, so the citation follows the definition rather than interrupting it after the [term](../chapters/defining-terms.llms.md#def-term).
 
@@ -435,11 +475,11 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 20 (Citing one source once in a definition)**  
+> **Example 24 (Citing one source once in a definition)**  
 >
-> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026b](#ref-wikipedia_poisson_distribution)).
+> > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026d](#ref-wikipedia_poisson_distribution)).
 >
-> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026b](#ref-wikipedia_poisson_distribution)).
+> > ✅ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)).
 >
 > Both versions credit the same article. The second one does it once, at the end of the sentence that the article supports.
 
@@ -449,11 +489,11 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 21 (Crediting the source of a definition)**  
+> **Example 25 (Crediting the source of a definition)**  
 >
-> > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026c](#ref-wikipedia_theorem)).
+> > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026e](#ref-wikipedia_theorem)).
 > >
-> > ✅ A *theorem* is a statement that has been proved ([Wikipedia contributors 2026c](#ref-wikipedia_theorem)).
+> > ✅ A *theorem* is a statement that has been proved ([Wikipedia contributors 2026e](#ref-wikipedia_theorem)).
 >
 > Both versions credit the same article. The second one is shorter, and its citation sits beside the claim that the article supports.
 
@@ -469,7 +509,7 @@ If the parts are the items of a list in the source, count the source’s items t
 
 > **NOTE:**
 >
-> **Example 22 (Splitting a sentence about grid search)**  
+> **Example 26 (Splitting a sentence about grid search)**  
 >
 > A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
 >
@@ -528,7 +568,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 23 (Dating a claim about a package)**  
+> **Example 27 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -559,7 +599,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > Machine learning models often perform poorly on small datasets ([Vapnik 1998](#ref-vapnik1998); [Hawkins 2004](#ref-hawkins2004)).
 
-**Improvement**: Citations provide evidence for the claim.
+**Improvement**: The [citation](#def-citation)s point the reader to sources that give [evidence](#def-evidence) for the claim.
 
 ## 4.3 Best (citation with context)
 
@@ -611,10 +651,18 @@ Stack Overflow. 2024. *Stack Overflow Developer Survey 2024*. <https://survey.st
 
 Vapnik, Vladimir N. 1998. *Statistical Learning Theory*. Wiley. <https://www.wiley.com/en-us/Statistical+Learning+Theory-p-9780471030034>.
 
-Wikipedia contributors. 2026a. *Hedge (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hedge_(linguistics)>.
+Wikipedia contributors. 2026a. *Citation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Citation>.
 
-Wikipedia contributors. 2026b. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+Wikipedia contributors. 2026b. *Evidence — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Evidence>.
 
-Wikipedia contributors. 2026c. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+Wikipedia contributors. 2026c. *Hedge (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hedge_(linguistics)>.
 
-Wiktionary contributors. 2026. *Hedge — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/hedge>.
+Wikipedia contributors. 2026d. *Poisson Distribution — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Poisson_distribution>.
+
+Wikipedia contributors. 2026e. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+
+Wiktionary contributors. 2026a. *Citation — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/citation>.
+
+Wiktionary contributors. 2026b. *Evidence — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/evidence>.
+
+Wiktionary contributors. 2026c. *Hedge — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/hedge>.

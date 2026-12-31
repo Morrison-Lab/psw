@@ -4,11 +4,31 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:56:50 (PST)
+Last modified: 2026-12-31 13:33:13 (PST)
 
 > **NOTE:**
 >
 > This chapter was written with the assistance of GitHub Copilot, which expanded on outlined ideas and draft notes provided by the author. Anthropic’s AI model Claude drafted later revisions and additions. The content represents the author’s perspective and has been reviewed for accuracy, but the detailed prose was generated through AI assistance.
+
+> **NOTE:**
+>
+> **Definition 1 (Mathematical notation)**  
+>
+> **Mathematical notation** is a system of symbols for mathematical objects, together with the rules for arranging the symbols into [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression)s and formulas ([Wikipedia contributors 2026](#ref-wikipedia_mathematical_notation)).
+
+> **NOTE:**
+>
+> **Example 1 (The place of a symbol carries meaning)**  
+>
+> $\predvar^2$ and $\predvar_2$ are both written in [mathematical notation](#def-mathematical-notation). They use the same two symbols, but the rules give each arrangement its own meaning. The raised 2 says to [square](https://morrison-lab.github.io/mds/algebra-basics.html#def-square) the number $\predvar$. The lowered 2 is a label that tells the second of several numbers apart from the others.
+
+> **NOTE:**
+>
+> **Example 2 (A formula put into words)**  
+>
+> “The square of the number” can mean the same as $\predvar^2$, but the phrase is not written in [mathematical notation](#def-mathematical-notation). The phrase uses English words in place of symbols.
+
+Mathematical objects include numbers, [operation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation)s, and [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)s. In this chapter, “notation” by itself means [mathematical notation](#def-mathematical-notation), and the notation for a quantity is the symbol or symbols that stand for that quantity.
 
 Notation is part of your prose, and readers parse it the same way they parse a sentence. This chapter collects notational habits that make quantitative writing easier to read. The [Notation for functions and variables](../chapters/functions-variables.llms.md) chapter gives the rules for a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) and its value, for a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable) and its value, and for matching symbols to names. The [Writing derivations](../chapters/derivations.llms.md) chapter gives the rules for stating assumptions, for introducing objects with “let” and “denote”, and for writing the steps of a derivation.
 
@@ -18,7 +38,7 @@ Notation is part of your prose, and readers parse it the same way they parse a s
 
 > **NOTE:**
 >
-> **Definition 1 (Double inequality (chained inequality))** A **double inequality** (or **chained inequality**) places one quantity between two others, as in $a < x < b$.
+> **Definition 2 (Double inequality (chained inequality))** A **double inequality** (or **chained inequality**) places one quantity between two others, as in $a < x < b$.
 
 Prefer interval notation instead: $x \in (a, b)$.
 
@@ -30,7 +50,7 @@ Interval notation is easier to read for three reasons:
 
 > **NOTE:**
 >
-> **Example 1 (Rewriting a double inequality)**  
+> **Example 3 (Rewriting a double inequality)**  
 >
 > > ❌ Suppose $0 \le \prob \le 1$ and $0 < \sdpar < \infty$.
 > >
@@ -46,7 +66,7 @@ Interval notation works best when the quantity being constrained is a single exp
 
 > **NOTE:**
 >
-> **Example 2 (Naming the middle term)**  
+> **Example 4 (Naming the middle term)**  
 >
 > > ❌ $0 < \frac{\hat{\theta} - \theta}{\text{se}(\hat{\theta})} < 1.96$
 > >
@@ -70,7 +90,7 @@ Ball notation is easier to read for three reasons:
 
 > **NOTE:**
 >
-> **Example 3 (Rewriting a neighborhood condition)**  
+> **Example 5 (Rewriting a neighborhood condition)**  
 >
 > > ❌ $f(\vx^*) \ge f(\vx)$ for every $\vx$ with $\norm{\vx - \vx^*} < \tolin$.
 > >
@@ -96,7 +116,7 @@ The arg min form helps the reader in two ways:
 
 > **NOTE:**
 >
-> **Example 4 (Writing a least squares solution)**  
+> **Example 6 (Writing a least squares solution)**  
 >
 > With [outcome vector](https://morrison-lab.github.io/sds/model-validation.html#def-outcome-vector) $\vy$, [design matrix](https://morrison-lab.github.io/sds/correlation-regression.html#def-design-matrix) $\design$, coefficient estimate $\evcoef$, and coefficient vector $\vcoef$:
 >
@@ -116,7 +136,7 @@ Keep the inequality in the definition of a minimizer, and in the definition of a
 
 > **NOTE:**
 >
-> **Definition 2 (Operator precedence)** **Operator precedence** is the convention that decides which operator in an unparenthesized expression applies first, as when $2 + 3 \cdot 4$ means $2 + (3 \cdot 4)$.
+> **Definition 3 (Operator precedence)** **Operator precedence** is the convention that decides which operator in an unparenthesized expression applies first, as when $2 + 3 \cdot 4$ means $2 + (3 \cdot 4)$.
 
 Write parentheses that make [operator precedence](#def-operator-precedence) explicit, rather than leaving the reader to recall the convention. A reader who is still learning the notation may not know whether $\lor$ binds more tightly than $\in$, and a reader who knows the convention still has to stop and apply it. Parentheses answer the question on the page.
 
@@ -127,7 +147,7 @@ Two cases come up most often:
 
 > **NOTE:**
 >
-> **Example 5 (Parenthesizing relations beside a connective)**  
+> **Example 7 (Parenthesizing relations beside a connective)**  
 >
 > > ❌ $\set{x : x \in A \lor x \in B}$
 > >
@@ -139,7 +159,7 @@ Two cases come up most often:
 
 > **NOTE:**
 >
-> **Example 6 (Parenthesizing two kinds of connective)**  
+> **Example 8 (Parenthesizing two kinds of connective)**  
 >
 > > ❌ $P \land Q \lor R$
 > >
@@ -162,7 +182,7 @@ A comparison of single attributes can hide a gap between cells. The error rate o
 
 > **NOTE:**
 >
-> **Example 7 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
+> **Example 9 (Defining the group variable in a fairness criterion)** On 2026-12-03, the definition of [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) in the DATA 571 notes opened with the ❌ line.
 >
 > > ❌ Let $A$ be the group of a randomly chosen individual, such as the individual’s race.
 > >
@@ -178,7 +198,7 @@ One attribute can supply both. In the audit of gender classifiers by Buolamwini 
 
 > **NOTE:**
 >
-> **Example 8 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
+> **Example 10 (Naming the categories in demographic parity)** A classifier satisfies [demographic parity](https://morrison-lab.github.io/lds/chapters/fairness.html#def-demographic-parity) when the probability that it predicts $\est{\Outvar} = 1$ is the same for every value of $A$.
 >
 > > ❌ The classifier predicts category $1$ for the same fraction of every category.
 > >
@@ -202,7 +222,7 @@ Before you write any symbol, search the group’s shared macro file for the conc
 
 > **NOTE:**
 >
-> **Example 9 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
+> **Example 11 (Using a shared macro)** This example compares the source you type, so both versions appear as code.
 >
 > > ❌ Source: `Let $\beta_1$ be the slope and write the sum as $\sum_{i=1}^n$.`
 > >
@@ -225,7 +245,7 @@ Name a macro for what the symbol means, not for the letter it prints. A macro su
 
 > **NOTE:**
 >
-> **Example 10 (Naming a macro for its meaning)**  
+> **Example 12 (Naming a macro for its meaning)**  
 >
 > > ❌ Source: `The error at layer $\ell$ is $\vdelta^{(\ell)}$, and the step size is $\eta$.`
 > >
@@ -239,7 +259,7 @@ The same reasoning applies to decorators. A hat, a tilde or a bar says how a sym
 
 > **NOTE:**
 >
-> **Example 11 (Naming a decorator for its meaning)**  
+> **Example 13 (Naming a decorator for its meaning)**  
 >
 > > ❌ Source: `The estimate $\hat{\mean}$ is close to $\mean$.`
 > >
@@ -251,7 +271,7 @@ Font commands follow the same rule. `\mathscr`, `\mathcal`, `\mathbb` and `\math
 
 > **NOTE:**
 >
-> **Example 12 (Naming a set for its meaning)**  
+> **Example 14 (Naming a set for its meaning)**  
 >
 > > ❌ Source: `The function maps $\mathbb{R}$ to $\mathbb{R}$.`
 > >
@@ -280,7 +300,7 @@ For an observation used to fit the model, the residual is the negative of the pr
 
 > **NOTE:**
 >
-> **Example 13 (Naming a variable for its role)**  
+> **Example 15 (Naming a variable for its role)**  
 >
 > > ❌ Source: `The residual is $e_i = y_i - \hat{y}_i$.`
 > >
@@ -292,7 +312,7 @@ Once a quantity has a name and a macro, write the macro instead of the expressio
 
 > **NOTE:**
 >
-> **Example 14 (Writing a named quantity by its name)**  
+> **Example 16 (Writing a named quantity by its name)**  
 >
 > > ❌ Source: `The gradient of the mean squared error is $\frac{2}{n} \tp{\design} \paren{\design\vcoef - \vy}$.`
 > >
@@ -304,7 +324,7 @@ Delimiters follow the same rule. Manual sizing commands, such as `\big` and `\le
 
 > **NOTE:**
 >
-> **Example 15 (Letting the macro size the bracket)**  
+> **Example 17 (Letting the macro size the bracket)**  
 >
 > > ❌ Source: `The mean is $\E{\left( X - \mu \right)^2}$.`
 > >
@@ -316,7 +336,7 @@ Macros are for the author, not the reader. Reader-facing text, such as a lecture
 
 > **NOTE:**
 >
-> **Example 16 (Describing the symbol, not the macro)**  
+> **Example 18 (Describing the symbol, not the macro)**  
 >
 > > ❌ Source: `The macro \avgfitf prints the average fit, so write $\avgfitf{x}$ for it.`
 > >
@@ -332,7 +352,7 @@ Before you finish a definition, theorem or proof, scan it for a sub-expression t
 
 > **NOTE:**
 >
-> **Example 17 (Naming a repeated chunk)**  
+> **Example 19 (Naming a repeated chunk)**  
 >
 > > ❌ Source: `The loss function is $\frac{1}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i}^2$, and its derivative is $\frac{2}{n} \sum_{i=1}^n \paren{\eoutvar_i - \outvar_i} \predvar_i$.`
 > >
@@ -356,7 +376,7 @@ Choose the symbol to match the thing it names. Denote the [population](../chapte
 
 > **NOTE:**
 >
-> **Example 18 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
+> **Example 20 (Abstracting the population mean)** Suppose a derivation expands the [variance](../chapters/defining-terms.llms.md#def-variance-expression-and-prose) of a random variable $X$.
 >
 > > ❌ $$\begin{aligned}
 > > \E{\paren{X - \E{X}}^2}
@@ -394,7 +414,7 @@ Coloring does not replace [abstracting sub-expressions you are not manipulating]
 
 > **NOTE:**
 >
-> **Example 19 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
+> **Example 21 (Coloring a matrix and two vectors that recur)** A [sum](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) of two [bilinear forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-bilinear-form) and two [quadratic forms](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-quadratic-form) repeats the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $\inv{\covmat}$ four times and each of the vectors $\vm_1$ and $\vm_0$ twice.
 >
 > > ❌ $$\bform{\inv{\covmat}}{\vx}{\vm_1} - \bform{\inv{\covmat}}{\vx}{\vm_0}
 > > - \frac12 \paren{\qform{\inv{\covmat}}{\vm_1} - \qform{\inv{\covmat}}{\vm_0}}
@@ -432,7 +452,7 @@ Write each [parameter](https://morrison-lab.github.io/lds/chapters/first-model.h
 
 > **NOTE:**
 >
-> **Example 20 (The parameters of a hyperplane)**  
+> **Example 22 (The parameters of a hyperplane)**  
 >
 > > ❌ A [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-linear-maps.html#def-hyperplane) in $\reals^p$ is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [points](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-real-coordinate-space) $\vx$ with $\dprod{\vec{w}}{\vx} + b = 0$, for some vector $\vec{w} \ne \vzero$ and number $b$.
 > >
@@ -452,7 +472,7 @@ When two vectors multiply to give a number, write the product as a dot product, 
 
 > **NOTE:**
 >
-> **Example 21 (Writing a dot product)**  
+> **Example 23 (Writing a dot product)**  
 >
 > > ❌ The model is $f(\tilde{x}) = \tilde{x}' \tilde{\beta}$.
 > >
@@ -481,7 +501,7 @@ The same split holds for one observation: the predictor vector is `\vx`, and the
 
 > **NOTE:**
 >
-> **Example 22 (Predictor matrix and design matrix)**  
+> **Example 24 (Predictor matrix and design matrix)**  
 >
 > > ❌ Let $X$ be the design matrix, and fit $\hat{\beta} = (X'X)^{-1}X'y$.
 > >
@@ -499,7 +519,7 @@ In a group that uses shared macros (see [Using shared macros](#using-shared-macr
 
 > **NOTE:**
 >
-> **Example 23 (Writing a matrix element)**  
+> **Example 25 (Writing a matrix element)**  
 >
 > > ❌ In a regression of several outcomes, $\Regcoef_{\rowidx\colidx}$ is the coefficient of predictor $\rowidx$ for outcome $\colidx$.
 > >
@@ -513,7 +533,7 @@ On a reference sheet, a formula sheet or a summary, state each formula in its ge
 
 > **NOTE:**
 >
-> **Example 24 (Stating the chain rule)**  
+> **Example 26 (Stating the chain rule)**  
 >
 > > ❌ $\frac{d(u^2)}{dw} = 2u \frac{du}{dw}$
 > >
@@ -531,7 +551,7 @@ Name the object you mean. When the text refers to the fitted prediction function
 
 > **NOTE:**
 >
-> **Example 25 (Mean function and fitted prediction function)**  
+> **Example 27 (Mean function and fitted prediction function)**  
 >
 > > ❌ The expected squared error of the fitted mean function at $x$ is $\E{(y - \hat{f}(x))^2}$.
 > >
@@ -547,7 +567,7 @@ Keep the numbered covariate $x_j$, with coefficient $\coef{x_j}$, for statements
 
 > **NOTE:**
 >
-> **Example 26 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
+> **Example 28 (Coefficients named by their covariates)** Consider the birthweight data of Dobson and Barnett ([2018](#ref-dobson4e), Example 2.2.2): the birthweight in grams and the estimated gestational age in weeks of male and female infants born in one hospital. Let $Y$ be birthweight, let the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $M$ indicate a male infant, and let the covariate $A$ be gestational age.
 >
 > > ❌ $\condE{Y}{X_1 = x_1, X_2 = x_2} = \intcoef + \coef{1} x_1 + \coef{2} x_2$, where $X_1$ is the male indicator and $X_2$ is gestational age.
 > >
@@ -559,7 +579,7 @@ The same letters label the fitted coefficients and the coefficient of an [intera
 
 > **NOTE:**
 >
-> **Example 27 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction) gives American cars their own slope in weight.
+> **Example 29 (Coefficients of an interaction model named by their covariates)** Consider the `Auto` data of James et al. ([2021, sec. 2.3.4](#ref-james2021islr2)): the fuel economy, the weight, and the region of origin of a set of cars. Let $w$ be a car’s weight, and let $a$ indicate a car built in America. A model with an [interaction term](https://morrison-lab.github.io/lds/chapters/linear-regression-interactions.html#def-interaction) gives American cars their own slope in weight.
 >
 > > ❌ $\predvalf{w, a} = \hintcoef + \hcoef{1} w + \hcoef{2} a + \hcoef{3} \, w a$.
 > >
@@ -573,7 +593,7 @@ Use $\logodds$ (the Greek letter eta) for the log-odds, not $z$ or another lette
 
 > **NOTE:**
 >
-> **Example 28 (Argument of the logistic function)**  
+> **Example 30 (Argument of the logistic function)**  
 >
 > > ❌ The logistic [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is $\sigma(z) = 1 / (1 + e^{-z})$, evaluated at the log-odds $z$.
 > >
@@ -598,7 +618,7 @@ Then list the symbols in a table, with the meaning, the units, and the data colu
 
 > **NOTE:**
 >
-> **Example 29 (Notation for the growth of chicks on four diets)**  
+> **Example 31 (Notation for the growth of chicks on four diets)**  
 >
 > R’s [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) have 578 rows. Each row is one weighing of one of 50 chicks. Each chick ate one of four diets. The weighings were at birth, every second day until day 20, and on day 21. Five chicks have fewer than the full 12 weighings. The question is whether chicks grow faster on some diets than on others.
 >
@@ -640,7 +660,7 @@ Give the limits of every sum, product, and integral, and state the set that any 
 
 > **NOTE:**
 >
-> **Example 30 (Writing out the limits of a sum and the range of an index)**  
+> **Example 32 (Writing out the limits of a sum and the range of an index)**  
 >
 > For a discrete random variable $X$:
 >
@@ -682,7 +702,7 @@ Give the characteristic of a random variable a subscript when it has its own sym
 
 > **NOTE:**
 >
-> **Example 31 (A characteristic with its own symbol)**  
+> **Example 33 (A characteristic with its own symbol)**  
 >
 > > ❌ The [precision](https://morrison-lab.github.io/pds/variance-covariance.html#def-precision) of $X$ is $\tau(X) = 1 / \operatorname{Var}[X]$.
 > >
@@ -701,7 +721,7 @@ With the subscripts, a reader can tell which variable each symbol describes. Wit
 
 > **NOTE:**
 >
-> **Example 32 (The variances of an outcome and its noise)**  
+> **Example 34 (The variances of an outcome and its noise)**  
 >
 > Let $\Outvar$ be an outcome with a finite [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), and let $\truemean$ be its [mean function](https://morrison-lab.github.io/sds/model-validation.html#def-mean-function) given a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $\Predvar$. Let $\noise = \Outvar - \truemeanf{\Predvar}$ be the [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise).
 >
@@ -733,3 +753,5 @@ Dobson, Annette J., and Adrian G. Barnett. 2018. *An Introduction to Generalized
 International Organization for Standardization. 2019. *ISO 80000-2:2019 — Quantities and Units — Part 2: Mathematics*.
 
 James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An Introduction to Statistical Learning: With Applications in r*. 2nd ed. Springer. <https://doi.org/10.1007/978-1-0716-1418-1>.
+
+Wikipedia contributors. 2026. *Mathematical Notation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Mathematical_notation>.
