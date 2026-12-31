@@ -197,21 +197,20 @@ Follow its link for the reasons and the exceptions.
 - [Define the estimand before its estimator](statistical-terms.qmd#distinguish-estimands-from-estimators):
   give the two separate notation, and keep that order across the document.
 - [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](statistical-terms.qmd#name-the-estimand-in-the-estimator),
-  as in "is an estimate of its [accuracy](@lds:def-accuracy-probability)",
+  as in "is the plug-in estimate of its [accuracy](@lds:def-accuracy-probability)",
   not in an aside between the subject and the verb.
   Add no sentence there, or in a remark right after it, that explains the hat.
   Only a page that introduces the hat convention,
   an exercise that asks what the hat means,
   or a note on a clash with another use of the mark explains it.
-- [Define an estimator or an estimate by its own formula in the data](statistical-terms.qmd#introduce-an-estimator),
-  not as another named one.
-  When a principle defines the estimator, as in "the [maximum likelihood estimate](@sds:def-mle)",
-  define it by that principle,
-  and state its closed form as a result with a proof.
-  After the definition, name the principle that gives the estimator, such as [maximum likelihood](@sds:def-mle),
-  state what that principle assumes,
-  and give what is known about the estimator's [bias](@sds:def-bias), [consistency](@sds:def-consistent), and [standard error](@sds:def-SE).
+- [Define an estimator or an estimate by the strategy that gives it](statistical-terms.qmd#introduce-an-estimator),
+  such as [maximum likelihood](@sds:def-mle), not by its closed form or as another named estimator.
+  After the definition, say what the strategy assumes,
+  and state the closed form as a result with its conditions and a proof.
+  Give what is known about the estimator's [bias](@sds:def-bias), [consistency](@sds:def-consistent), and [standard error](@sds:def-SE).
   Then compute it from real data.
+  Define by a formula only a statistic whose name means that formula, such as a [sample mean](@sds:def-sample-mean),
+  or an estimator that no strategy gives.
 - [Name the target of each estimator and predictor](statistical-terms.qmd#name-the-target-of-every-estimator-and-predictor):
   a [prediction](@lds:def-predicted-value) targets the new outcome, not the [population mean](@pds:def-expectation).
 - [Say which error you mean](statistical-terms.qmd#say-which-error):
