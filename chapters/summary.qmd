@@ -428,10 +428,13 @@ Follow its link for the reasons and the exceptions.
   Build the shortest complete proof from that sentence:
   add a step only when it answers a question that the reader would ask,
   and still show each operation.
-  When a proof needs two ideas, open each part with its own.
-  Before you repair a proof, write down the idea of the old version,
+  When a proof needs two ideas,
+  open each part with its own.
+  Before you repair a proof,
+  write down the idea of the old version,
   and change only the step that fails.
-  If the idea itself fails, tell your coauthors why before you replace it,
+  If the idea itself fails,
+  tell your coauthors why before you replace it,
   and then tell them what the new proof leaves out.
   A proof that only cites a solution or another result needs no such sentence,
   but the solution of its own exercise opens with the idea.

@@ -1,4 +1,5 @@
-Before you write a [proof](@mcs:def-proof), write its main idea in one sentence:
+Before you write a [proof](@mcs:def-proof),
+write its main idea in one sentence:
 the fact from which the rest of the proof follows by standard steps.
 Then open the proof with that sentence,
 so that the reader learns why the [result](@mcs:def-result) is true
@@ -26,11 +27,14 @@ the sketch "serves as a 'road map' to the proof, helping the reader understand i
   If another argument could use one of the parts,
   [state that part as a result of its own](#cite-each-reusable-step-as-its-own-result).
 - **Keep the idea when you repair the proof.**
-  Before you repair a proof, write the main idea of the old version in one sentence.
+  Before you repair a proof,
+  write the main idea of the old version in one sentence.
   Then change only the step that fails.
   If the idea itself fails,
-  tell your coauthors why before you replace it.
-  After you replace it, compare the whole old proof with the new one,
+  tell your coauthors why
+  before you replace it.
+  After you replace it,
+  compare the whole old proof with the new one,
   and tell your coauthors what you left out, such as the name of a [theorem](@mcs:def-theorem).
 
 A proof that only cites a solution or another result needs no such sentence.
@@ -46,7 +50,8 @@ open that solution with the main idea instead.
 Let $\Rvar$ be a [discrete random variable](@pds:def-discrete-rv),
 such as the number of the visit at which a patient leaves a study.
 Let $\rvar$ be a value that $\Rvar$ takes with positive [probability](@pds:def-probability).
-The [result](@mcs:def-result) to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$, $\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
+The [result](@mcs:def-result) to prove is that the [discrete-time hazard](@pds:def-discrete-hazard) of $\Rvar$ at $\rvar$,
+$\condPr{\Rvar = \rvar}{\Rvar \ge \rvar}$,
 equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 
 > ❌ **Proof.**
@@ -72,7 +77,8 @@ equals $\Prf{\Rvar = \rvar}$ divided by $\Prf{\Rvar \ge \rvar}$.
 > $$ {#eq-proof-idea-missing}
 >
 > ✅ **Proof.**
-> If $\Rvar$ equals $\rvar$, then $\Rvar$ is also at least $\rvar$,
+> If $\Rvar$ equals $\rvar$,
+> then $\Rvar$ is also at least $\rvar$,
 > so the [event](@pds:def-event) "$\Rvar = \rvar$ and $\Rvar \ge \rvar$" is the event "$\Rvar = \rvar$".
 > Apply the definition of [conditional probability](@pds:def-conditional-prob),
 > and then replace the joint event with the single one:
@@ -99,9 +105,9 @@ and one display finishes it.
 
 <!-- no-figure: the example compares two revisions of a proof in words, so there is no data, model, or result to plot -->
 
-Let $\Rvar$ now be a [continuous random variable](@pds:def-continuous-rv),
-and let its [density](@pds:def-pdf) be [continuous](@mds:def-continuous) at $\rvar$.
-Let the [probability](@pds:def-probability) $\Prf{\Rvar \ge \rvar}$ be positive.
+Let $\Rvar$ now be a [continuous random variable](@pds:def-continuous-rv).
+Suppose that its [density](@pds:def-pdf) is [continuous](@mds:def-continuous) at $\rvar$,
+and that the [probability](@pds:def-probability) $\Prf{\Rvar \ge \rvar}$ is positive.
 The [result](@mcs:def-result) to prove is that the [hazard](@pds:def-hazard) of $\Rvar$ at $\rvar$
 equals the density at $\rvar$ divided by $\Prf{\Rvar \ge \rvar}$.
 The hazard is defined with a [limit](@mds:def-limit):
@@ -115,13 +121,16 @@ because the [event](@pds:def-event) "$\Rvar = \rvar$" has probability zero for a
 
 > ❌ Find the [conditional probability](@pds:def-conditional-prob) that $\Rvar$ lies beyond the interval,
 > and subtract it from 1.
-> Divide by the length of the interval, and take the limit.
+> Divide by the length of the interval,
+> and take the limit.
 > The limit is minus the [derivative](@mds:def-derivative) of the [survival function](@pds:def-surv-fn), divided by $\Prf{\Rvar \ge \rvar}$.
 > Minus that derivative is the density.
 >
-> ✅ If $\Rvar$ falls in an interval that starts at $\rvar$, then $\Rvar$ is also at least $\rvar$,
+> ✅ If $\Rvar$ falls in an interval that starts at $\rvar$,
+> then $\Rvar$ is also at least $\rvar$,
 > so the condition $\Rvar \ge \rvar$ drops out of the numerator of the [conditional probability](@pds:def-conditional-prob).
-> Divide by the length of the interval, and take the limit.
+> Divide by the length of the interval,
+> and take the limit.
 > The probability of the interval, divided by its length, tends to the density.
 > The denominator $\Prf{\Rvar \ge \rvar}$ does not change.
 
