@@ -28,6 +28,10 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 {{< include statistical-terms/estimands-and-estimators.qmd >}}
 
+## Introduce an estimator by its formula, then its rationale {#introduce-an-estimator}
+
+{{< include statistical-terms/introduce-an-estimator.qmd >}}
+
 ## Name the target of every estimator and predictor <!-- check-and-in-titles: allow: one rule covers both kinds of procedure --> {#name-the-target-of-every-estimator-and-predictor}
 
 {{< include statistical-terms/name-the-target.qmd >}}
