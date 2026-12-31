@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:37:28 (PST)
+Last modified: 2026-12-31 11:56:50 (PST)
 
 > **NOTE:**
 >
@@ -280,6 +280,8 @@ Write each quantity in the defining expression with the [semantic macro](../chap
 $$I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} + {\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(X, Y\right)\mathclose{}},$$
 
 which is symmetric in $X$ and $Y$ at a glance, and not as ${\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). The other forms are results that follow from the definition.
+
+A right side that is only the name or symbol of another defined quantity makes the new [term](#def-term) a second name for that quantity. Unless the two terms are [synonyms](../chapters/naming-terms.llms.md#name-the-synonyms), define the new term by its own expression, and state the equality as a result. For example, do not define one [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) as another (see the [Introduce an estimator by its formula, then its rationale](../chapters/statistical-terms.llms.md#introduce-an-estimator) section).
 
 ## 1.5 Using symbols for defined terms
 

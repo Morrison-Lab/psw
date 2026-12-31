@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:37:28 (PST)
+Last modified: 2026-12-31 11:56:50 (PST)
 
 > **NOTE:**
 >
@@ -53,7 +53,7 @@ Each rule is in one of three groups:
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 6 | 1 |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 7 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **156** | **232** | **141** |
+| **All chapters** | **156** | **233** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -264,6 +264,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for code review and software](chapters/software-text.llms.md) | [Describe each variable in a data dictionary](chapters/software-text.llms.md#data-dictionary) | A data dictionary row whose description only repeats the column name |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Write release notes for the user](chapters/software-text.llms.md#write-release-notes-for-the-user) | A release note that names an internal function or file |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Nest document source files by heading level](chapters/software-text.llms.md#nest-document-source-files-by-heading-level) | An include file whose folder does not match its heading |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Introduce an estimator by its formula, then its rationale](chapters/statistical-terms.llms.md#introduce-an-estimator) | An estimator’s definition that gives only the name or symbol of another estimator |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name the target of every estimator and predictor](chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor) | “estimator” or “predictor” with no “of” after it |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which error](chapters/statistical-terms.llms.md#say-which-error) | “error” with no word before it that says which one |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Qualify “mean” and “average” as population or sample](chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) | “mean” or “average” with no “population” or “sample” beside it |

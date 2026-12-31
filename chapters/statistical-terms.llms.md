@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:37:28 (PST)
+Last modified: 2026-12-31 11:56:50 (PST)
 
 > **NOTE:**
 >
@@ -51,11 +51,60 @@ Writers and reviewers apply the rule in these steps:
 - **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, or names it in an aside between the subject and the verb, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the first ❌ example, unless it is one of the three places above.
 - **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link, or that names it in an aside between the subject and the verb. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
 
-## 1.2 Name the target of every estimator and predictor
+## 1.2 Introduce an estimator by its formula, then its rationale
+
+After you [define](#distinguish-estimands-from-estimators) the [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand), introduce its [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) in this order:
+
+1.  **Formula**: [name the estimand](#name-the-estimand-in-the-estimator), then define the estimator by its own [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in the data. Where you can, give that expression the same structure as the estimand’s definition, so that the reader sees which part of the data stands in for each part of the estimand. Do not define the estimator, or an estimate that it gives, as another named estimator or estimate. If the two are equal, state and prove that as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result) after the definition.
+2.  **Rationale**: name the principle that gives this estimator, and link it.
+3.  **Assumptions**: say what the rationale needs, such as [independent](https://morrison-lab.github.io/pds/independence.html#def-indpt) [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) or a correct model.
+4.  **Properties**: give or link what is known about its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), its [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and its [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE).
+5.  **Example**: compute the estimate from real data.
+
+A definition block holds [only the defining statement](../chapters/defining-terms.llms.md#put-only-the-defining-statement-in-a-definition-block), so put the rationale, the assumptions, and the properties in a remark or a result after it.
+
+The rationale is usually one of these principles:
+
+- **Plug-in**: apply the estimand’s formula to the [empirical distribution](https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution) of the sample.
+- **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) values that make the model’s [moments](https://morrison-lab.github.io/pds/moments.html#def-moment) equal the sample’s.
+- **[Maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle)**: choose the parameter values that maximize the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik) of the data.
+- **[Least squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-ols)**: choose the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) that minimize the [sum of squared residuals](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss).
+- **[Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm)**: summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior), for example by its mean.
+- **Estimating equations**: choose the parameter value at which a sum of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the data and the parameter is zero, where each function has [expected value](https://morrison-lab.github.io/pds/expectation.html#def-expectation) zero at the true value.
+- **Weighting**: weight each observation to undo unequal chances of being sampled.
+- **A property**: choose the estimator because it has that property, such as being [unbiased](https://morrison-lab.github.io/sds/estimation.html#def-unbiased).
+
+When several of these principles give the same estimator, say so. When you know of no principle that gives it, and the estimator is only a convention, say that instead.
+
+Sometimes a principle also defines the estimator, as in “the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle) of a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability)”. Then the defining expression is the principle itself, applied to the model and the data. A closed form that follows from the principle is a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), not the definition. State it after the definition with the conditions that it needs, and prove it. The definition then still holds for a model whose estimate has no closed form, and the reader sees which claim needs a proof.
+
+> ❌ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) of the observations.
+>
+> ✅ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the value of $\prob$ that maximizes the likelihood of the observations.
+>
+> ✅ **[Theorem](https://morrison-lab.github.io/sds/mle-models.html#thm-bernoulli-mle)**: If the observations are independent [Bernoulli](https://morrison-lab.github.io/pds/random-variables.html#def-bernoulli) variables with probability $\prob$, and their sample mean $\outbar$ is strictly between 0 and 1, then the maximum likelihood estimate of $\prob$ is $\outbar$.
+
+When the definition gives the formula directly, as the definition of a sample mean does, the result goes the other way: it says that a principle gives that formula, and under which assumptions.
+
+The rationale matters because one estimand can have several estimators. For example, two common estimators of a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) start from the sum of squared [deviations](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) from the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean). One divides that sum by the number of observations, which gives the plug-in estimator. It is also the maximum likelihood estimator when the observations are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) with a [Gaussian distribution](https://morrison-lab.github.io/pds/random-variables.html#def-normal). The other divides it by one less than that number, which gives [an unbiased estimator](https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle) when the observations are independent and identically distributed.
+
+The next pair defines an estimate of the [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) of a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule). Balanced accuracy is the average, over the [classes](https://morrison-lab.github.io/sds/classification.html#def-class), of the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that the classifier classifies a new example of that class correctly.
+
+> ❌ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is its [macro-averaged](https://morrison-lab.github.io/lds/chapters/metrics.html#def-macro-averaging) [recall](https://morrison-lab.github.io/lds/chapters/metrics.html#def-recall).
+>
+> ✅ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) $\mathrm{BAcc}$. This estimate is the average, over the classes, of the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of each class’s test examples that the classifier classifies correctly.
+
+The ❌ version sends the reader to two more definitions to find the formula, and it does not show how the estimate relates to the balanced accuracy. The estimate does equal the macro average of the classes’ estimated recalls, but that equality is a result to prove after the definition.
+
+A remark after the ✅ definition then gives the rationale, its assumptions, and the bias:
+
+> ✅ The estimate replaces each class’s probability with a [sample proportion](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-proportion). Suppose that the test examples are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) draws from the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population) that the classifier will be applied to, that the classifier was not trained, tuned, or selected on them, and that every class has at least one test example. Then each sample proportion is both the plug-in estimate and the [maximum likelihood estimate](https://morrison-lab.github.io/sds/mle-models.html#thm-bernoulli-mle) of its probability. Given the number of test examples in each class, each sample proportion is also [unbiased](https://morrison-lab.github.io/sds/estimation.html#exm-bias-sample-mean), so their average is unbiased for the balanced accuracy.
+
+## 1.3 Name the target of every estimator and predictor
 
 Every [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) has one target [estimand](https://morrison-lab.github.io/sds/estimation.html#def-estimand), and the definition says which. A [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) is not an estimator of a mean. Its estimand is the observed outcome value of a new data point, not the population mean of that outcome. For example, the [fitted model](https://morrison-lab.github.io/lds/chapters/first-model.html#def-fitted-model) at $\predvar$ is an estimator of the mean function value $\mean(\predvar)$, so its [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias) is measured against that mean, while the prediction at $\predvar$ has the new outcome $\newoutvar$ as its estimand, so its [prediction error](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction-error) is measured against $\newoutvar$. Write “the fitted model at $\predvar$ as an estimator of the mean function value”, or “the prediction of the new outcome”, and never leave the target implicit.
 
-## 1.3 Say which error
+## 1.4 Say which error
 
 A bare “error” does not say what is measured, on which data, or whether it is a value computed from one sample or an expectation. Every use of “error” (and of “loss”) names three items:
 
@@ -65,11 +114,11 @@ A bare “error” does not say what is measured, on which data, or whether it i
 
 For example, write “the prediction error on the validation set”, or “the expected squared prediction error”, and never “the error” or “the smallest error”. A term that already carries all three, such as the [generalization error](https://morrison-lab.github.io/sds/model-validation.html#def-generalization-error), can stand alone after its definition.
 
-## 1.4 Qualify “mean” and “average” as population or sample
+## 1.5 Qualify “mean” and “average” as population or sample
 
 A bare “mean” or “average” does not say whether it is a quantity of the population or a value computed from one sample. Write “population mean” for the expected value of a distribution, and “[sample mean](../chapters/defining-terms.llms.md#def-sample-mean)” for the average of the observed values. Write “population average” and “sample average” in the same way. Prefer “mean” with the qualifier to “average”. Keep the qualifier in each full term: “population mean squared error”, “sample root mean squared error”, “population mean absolute error” ([do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term)). A term that already says which, such as “mean function” or “running mean”, needs no extra word, and neither does expected value notation such as $\E{\Outvar}$. For example, write “the sample mean of the training outcomes estimates the population mean of the outcome”, not “the mean estimates the mean”. Drop the qualifier only when it is completely clear from context, such as inside a definition that has already said which one it concerns. When in doubt, keep it.
 
-## 1.5 Name a quantity for what it is
+## 1.6 Name a quantity for what it is
 
 A name should say what kind of thing the quantity is. Each kind of quantity has its own name:
 

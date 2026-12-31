@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 11:37:28 (PST)
+Last modified: 2026-12-31 11:56:50 (PST)
 
 > **NOTE:**
 >
@@ -66,7 +66,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Write a definition with an expectation operator](../chapters/defining-terms.llms.md#write-a-definition-with-an-expectation) when the quantity is a probability-weighted sum or integral of a function of a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable). Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one of expectation itself.
 
-- [Write the defining expression with the highest-level macros available](../chapters/defining-terms.llms.md#use-the-highest-level-macros). Among equivalent expressions that the name does not choose between, use the one that shows the most important property.
+- [Write the defining expression with the highest-level macros available](../chapters/defining-terms.llms.md#use-the-highest-level-macros). Among equivalent expressions that the name does not choose between, use the one that shows the most important property. Do not make the right side only the name or symbol of another defined quantity, unless the two terms are synonyms.
 
 - [Give a term a symbol or a macro when it appears in two or more formulas](../chapters/defining-terms.llms.md#give-a-recurring-object-a-symbol). A term that appears only in words needs none.
 
@@ -115,6 +115,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
 
 - [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), as in “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”, not in an aside between the subject and the verb. Add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+
+- [Define an estimator or an estimate by its own formula in the data](../chapters/statistical-terms.llms.md#introduce-an-estimator), not as another named one. When a principle defines the estimator, as in “the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle)”, define it by that principle, and state its closed form as a result with a proof. After the definition, name the principle that gives the estimator, such as [maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle), state what that principle assumes, and give what is known about the estimator’s [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE). Then compute it from real data.
 
 - [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
 
