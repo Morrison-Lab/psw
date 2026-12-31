@@ -14,7 +14,7 @@ a reader learns what each piece does before relying on it.
   and the way a page shows output (a `; 8` comment, R's `#>` lines).
 - After that first use, link the piece at its first use in each div,
   to the notes' own definition of it,
-  as for a defined math term.
+  as for a defined math [term](defining-terms.qmd#def-term).
   Link to the language's documentation only for notation the notes do not define.
   A link that an extension adds, such as `code-link` for R or `racket-doc-links` for Racket,
   counts as that documentation link.
