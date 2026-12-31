@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 09:58:33 (PST)
+Last modified: 2026-12-31 10:20:33 (PST)
 
 > **NOTE:**
 >
@@ -299,6 +299,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Word parallel results the same way](../chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference), and then say what differs.
 
 - [Write a direct proof](../chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) rather than a proof by contradiction, where a direct proof will do.
+
+- [Open a proof with its main idea](../chapters/theorems.llms.md#state-a-proofs-main-idea-first), in one sentence: the fact from which the rest follows by standard steps. State the fact itself, not “the idea of this proof is …”. Build the shortest complete proof from that sentence: add a step only when it answers a question that the reader would ask, and still show each operation. When a proof needs two ideas, open each part with its own. Before you repair a proof, write down the idea of the old version, and change only the step that fails. If the idea itself fails, tell your coauthors why before you replace it, and then tell them what the new proof leaves out. A proof that only cites a solution or another result needs no such sentence, but the solution of its own exercise opens with the idea.
 
 - [State a step that a reader could reuse as a result of its own](../chapters/theorems.llms.md#cite-each-reusable-step-as-its-own-result), and cite it instead of deriving it inside a proof or a solution.
 
@@ -655,8 +657,23 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - Get every author’s approval before you submit.
   - If the main number has changed in the talk, the poster, or the paper, or another number that affects the finding, give the old number, the new number, and the reason for the change.
   - Cite the abstract in the paper, and tell the editor about it.
+- [Plan a talk around one message](../chapters/slides-posters-figures.llms.md#plan-a-talk): the one sentence that you want each listener to remember.
+  - For a finished study, the message is the main finding. For a method or software, it is what a listener can now do. For unfinished work, it is the question and how far the work has come. If you show early results, say what they cover and what could change, and follow the rule above on a randomized trial that has not reached its planned primary analysis.
+  - Find out whether your time includes the questions. If it does, subtract the minutes for them. Plan at most one slide for each minute that remains.
+  - Write one sentence for each slide before you make any. Cut the slides that do not help a listener understand the message or judge it.
+  - If the message is a finding, keep the design, the number of [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s, the uncertainty, any limitation that could change the finding, and the finding of each analysis that you planned for the same question.
+  - Repeat the message on the closing slide. Put the details that a question could need on backup slides after it.
+  - Thank people at the start, or on the slide that shows their work.
+- [State each slide’s point in its title](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), as a sentence that is true to the numbers on the slide. A backup slide’s title can name its content instead.
+- [Answer the audience’s questions](../chapters/slides-posters-figures.llms.md#audience-questions) with the answer first, then the one reason that matters most. Then stop.
+  - Before the talk, list the questions that you expect, and make a backup slide for each one that needs a figure or a table.
+  - Repeat a question that the room may not have heard.
+  - Say whether you checked the answer or are guessing. If you do not know, say so, and call a guess a guess.
+  - If someone finds a possible mistake, do not defend the work before you check it.
+  - Move a long discussion to after the session.
+  - Afterward, send each answer that you promised. If the posted slides were wrong, correct them, and say on them what changed.
 - [Open a talk with the problem](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines), in words that every listener can follow. Say what each figure is meant to show, then what its axes show, and then what pattern to look for. Before each equation, explain the data. Then say what the equation is for, what its symbols mean, and how it relates them. On the slide, write words instead of symbols where you can.
-- [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the last slide shows.
+- [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the closing slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
 
 ### 4.7.2 Public writing

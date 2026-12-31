@@ -268,7 +268,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 09:58:33 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 10:20:33 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -346,8 +346,118 @@
 <p>Our abstract estimated that ozone averaged 37.4 parts per billion higher on warm days than on cooler days (95% CI, 24.4 to 50.4), from the 61 days measured through July 31. We now have 116 measured days, through September 30, and the estimate is 39.8 (95% CI, 30.0 to 49.7).</p>
 </blockquote>
 </div>
-</section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="2"><h2>
-<span class="header-section-number">2</span> Guidelines for slide decks</h2>
+</section><section id="plan-a-talk" class="slide level2" data-number="2"><h2>
+<span class="header-section-number">2</span> Plan a talk around one message</h2>
+</section><section class="slide level2 scrollable"><!-- check-sources-record: allow: a partial of an existing chapter, not a new page --><p>A talk ends when its time runs out, and a listener cannot go back to a slide that went by too fast. So a talk has room for less than a written report has. Decide what to leave out before you make any slides:</p>
+<ol type="1">
+<li>
+<strong>Write the message:</strong> in one sentence, write what you want each listener to remember. Its content depends on the work:
+<ul>
+<li>For a finished study, give the main finding, which is usually the paper’s <a href="../chapters/paper-organization.html#one-contribution">one contribution</a>.</li>
+<li>For a method or a piece of software, say what a listener can now do with it.</li>
+<li>For work that is not finished, give the question, and say how far the work has come. If you show early results, <!-- check-term-links: allow: the findings of a study, not a mathematical result --> follow the rules for them in the section on the <a href="#/conference-abstract">conference abstract</a>: say what they cover and what could still change, and keep a running trial’s results confidential <!-- check-term-links: allow: the findings of a study, not a mathematical result --> unless that section allows you to show them.</li>
+</ul>
+</li>
+<li>
+<strong>Count the minutes:</strong> find out whether your time includes the questions. If it does, subtract the minutes that you will leave for them. Plan at most one slide for each minute that remains <span class="citation" data-cites="bourne2007talks naegle2021slides">(<a href="#/references" role="doc-biblioref" onclick="">Bourne 2007</a>, Rule 8; <a href="#/references" role="doc-biblioref" onclick="">Naegle 2021</a>, Rule 2)</span>. A practice run then shows whether you must cut more.</li>
+<li>
+<strong>Outline the talk:</strong> write one sentence for each slide, as you would for each paragraph of a paper. The sentence says what the slide will tell the listener.</li>
+<li>
+<strong>Cut what the message does not need:</strong> take out each slide whose sentence does not help a listener understand the message or judge it. If the message is a finding, keep what a listener needs to judge it:
+<ul>
+<li>the design;</li>
+<li>the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>s;</li>
+<li>the uncertainty;</li>
+<li>any limitation that could change the finding;</li>
+<li>the finding of each analysis that you planned for the same question, whatever it showed.</li>
+</ul>
+</li>
+<li>
+<strong>Close on the message:</strong> the closing slide often stays on the screen during the questions, so repeat the message there. A closing slide that says only “Questions?” gives the audience nothing to ask about.</li>
+<li>
+<strong>Move details to backup slides:</strong> put a slide that you cut, but that a question could need, after the closing slide <span class="citation" data-cites="naegle2021slides">(<a href="#/references" role="doc-biblioref" onclick="">Naegle 2021</a>, Rule 8)</span>.</li>
+<li>
+<strong>Thank people early:</strong> at the start of the talk, or on the slide that shows a person’s work, name the person who helped <span class="citation" data-cites="bourne2007talks">(<a href="#/references" role="doc-biblioref" onclick="">Bourne 2007</a>, Rule 10)</span>.</li>
+</ol></section><section class="slide level2 scrollable"><div id="exm-plan-a-talk" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Two plans for a ten-minute talk)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two outlines, shown as quoted text -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<p>A team presents the guinea pig study that the <a href="../chapters/paper-organization.html#exm-one-contribution">Outlining a Results section</a> example describes. Each animal received vitamin C at one of three doses, from orange juice or from ascorbic acid. The outcome is the length of the cells that grow teeth, in a unit that the data’s help page does not name. Suppose that the team planned to compare the two sources at each dose, and later added an <a href="https://morrison-lab.github.io/sds/basic-statistical-methods.html#sec-anova" class="cross-site-xref">analysis of variance</a> as a check. The conference gives each talk 10 minutes, and the team leaves 2 of them for questions, so the talk has at most 8 slides.</p>
+<blockquote>
+<p>❌ Slides that follow the paper:</p>
+<ol type="1">
+<li>Title</li>
+<li>Outline</li>
+<li>Background: the history of vitamin C</li>
+<li>Background: how teeth grow</li>
+<li>Methods</li>
+<li>Descriptive statistics for the six groups</li>
+<li>Analysis of variance table</li>
+<li>Effect of dose</li>
+<li>Effect of source</li>
+<li>
+<a href="https://morrison-lab.github.io/lds/chapters/linear-regression-diagnostics.html#def-residual-plot" class="cross-site-xref">Residual plot</a>s</li>
+<li>Conclusions <!-- check-term-links: allow: a slide title, not the end of an argument -->
+</li>
+<li>Questions?</li>
+</ol>
+</blockquote>
+<!-- separate the two plans -->
+<blockquote>
+<p>✅ Message: at the two lower doses, tooth-growth cells were longer on average with orange juice than with ascorbic acid, and at the highest dose the two averages were nearly equal.</p>
+<ol type="1">
+<li>
+<em>Title slide:</em> “Tooth-growth cells were longer on average with orange juice than with ascorbic acid at two of three doses of vitamin C”</li>
+<li>“We do not know whether the source of vitamin C affects how teeth grow”
+<ul>
+<li>
+<em>Shows:</em> a photograph of a guinea pig’s teeth</li>
+</ul>
+</li>
+<li>“We gave 60 guinea pigs one of three doses from one of two sources”
+<ul>
+<li>
+<em>Shows:</em> a table of the six groups, with 10 animals in each, and the doses, 0.5, 1, and 2 mg per day</li>
+</ul>
+</li>
+<li>“The cells were longer on average at each higher dose”
+<ul>
+<li>
+<em>Shows:</em> a graph of cell length against dose for each source, with one dot for each animal</li>
+</ul>
+</li>
+<li>“At the two lower doses, the cells were longer on average with orange juice”
+<ul>
+<li>
+<em>Shows:</em> the same graph with the averages marked, and the differences, 5.3 units (95% CI, 1.7 to 8.8) and 5.9 units (95% CI, 2.8 to 9.1)</li>
+</ul>
+</li>
+<li>“At the highest dose, the averages were nearly equal, but we cannot rule out a difference”
+<ul>
+<li>
+<em>Shows:</em> the average with orange juice minus the average with ascorbic acid, -0.1 units (95% CI, -3.8 to 3.6)</li>
+</ul>
+</li>
+<li>“We tested only three doses”
+<ul>
+<li>
+<em>Shows:</em> the same graph, with the untested doses between 1 and 2 mg per day shaded</li>
+</ul>
+</li>
+<li>
+<em>Closing slide:</em> the message, with the address of the slides</li>
+</ol>
+<p>Backup slides:</p>
+<ul>
+<li>The average and the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-sd" class="cross-site-xref">standard deviation</a> in each group</li>
+<li>The analysis of variance table</li>
+<li>The residual plots</li>
+</ul>
+</blockquote>
+<p>The ❌ plan has 12 slides for 8 minutes. Its titles name the parts of a paper, so a listener who looks up at slide 8 learns only the topic. The ✅ plan has 8 slides. It gives the finding, its uncertainty, and a limitation, and it keeps the tables and the residual plots ready for a question.</p>
+</div>
+</section><section id="sec-slide-deck-guidelines" class="slide level2" data-number="3"><h2>
+<span class="header-section-number">3</span> Guidelines for slide decks</h2>
 </section><section class="slide level2"><p>When preparing slides for a lab meeting, conference, qualifying exam, or thesis defense, follow these guidelines:</p>
 <ul>
 <li>
@@ -358,6 +468,8 @@
 <strong>Complete, record, and review practice runs</strong>: Before any significant presentation, rehearse the complete talk out loud, record the practice run (with screen recording software, a webcam, or your phone), and watch the recording. The recording shows your pacing, timing, filler words, and transitions, and whether slide text and figures stay legible on screen.</li>
 <li>
 <strong>One main point per slide</strong>: Limit the cognitive load of each slide. If a slide presents several findings or a complex argument, split it across consecutive slides so the audience can follow each point.</li>
+<li>
+<strong>State the point in the slide’s title</strong>: Use a sentence that gives the slide’s main point <span class="citation" data-cites="naegle2021slides">(<a href="#/references" role="doc-biblioref" onclick="">Naegle 2021</a>, Rule 3)</span>. “The average cell length was greater at each higher dose” tells a listener what to look for, and “Results” does not. <!-- check-term-links: allow: a slide title, not a mathematical result --> Make each such sentence true to the numbers on the slide, as you would a <a href="../chapters/supporting-claims.html#check-summaries">summary</a>. The title of a <a href="#/plan-a-talk">backup slide</a> can name its content instead, because you must find that slide quickly during the questions.</li>
 <li>
 <strong>Prefer visual evidence</strong>: Audiences cannot read dense paragraphs while listening to a speaker. Use clean charts, diagrams, and annotated figures instead of text-heavy bullet lists.</li>
 <li>
@@ -374,9 +486,37 @@
 <li>
 <strong>Finish on time</strong>: If you speak last and the speakers before you ran over, shorten your talk <span class="citation" data-cites="leek2016talks">(<a href="#/references" role="doc-biblioref" onclick="">Leek 2016</a>, Finishing on time)</span>.</li>
 <li>
-<strong>Post the slides online</strong>: Listeners will not write down the links in your slides <span class="citation" data-cites="leek2016talks">(<a href="#/references" role="doc-biblioref" onclick="">Leek 2016</a>, Where you should put your talk)</span>, so put the slides at one short address that listeners can remember, and show that address on the last slide.</li>
-</ul></section><section id="sec-poster-guidelines" class="slide level2" data-number="3"><h2>
-<span class="header-section-number">3</span> Guidelines for posters</h2>
+<strong>Post the slides online</strong>: Listeners will not write down the links in your slides <span class="citation" data-cites="leek2016talks">(<a href="#/references" role="doc-biblioref" onclick="">Leek 2016</a>, Where you should put your talk)</span>, so put the slides at one short address that listeners can remember, and show that address on the closing slide.</li>
+</ul></section><section id="audience-questions" class="slide level2" data-number="4"><h2>
+<span class="header-section-number">4</span> Answer the audience’s questions</h2>
+</section><section class="slide level2"><!-- check-sources-record: allow: a partial of an existing chapter, not a new page --><p>Before the talk, list the questions that you expect. After a practice run, ask the listeners what else they would ask. Make a backup slide for each one that needs a figure or a table to answer it.</p>
+<p>When someone asks a question:</p>
+<ul>
+<li>
+<strong>Repeat a question that the room may not have heard:</strong> say it in your own words before you answer. The person who asked can then correct you if you misunderstood.</li>
+<li>
+<strong>Answer first, and then explain:</strong> give the answer in your first sentence, add the one reason that matters most, and stop, so that other people have time to ask.</li>
+<li>
+<strong>Say how you know:</strong> tell the audience whether you checked the answer or are guessing. If you do not know, say “I don’t know”. You may then give your best guess, if you call it a guess <span class="citation" data-cites="leek2016talks">(<a href="#/references" role="doc-biblioref" onclick="">Leek 2016</a>, Answering hard questions)</span>.</li>
+<li>
+<strong>Thank a person who finds a possible mistake:</strong> do not defend the work before you have checked it. Say that you will check, and write the question down.</li>
+<li>
+<strong>Move a long discussion to later:</strong> offer to talk after the session when one person’s questions would use up everyone’s time <span class="citation" data-cites="leek2016talks">(<a href="#/references" role="doc-biblioref" onclick="">Leek 2016</a>)</span>.</li>
+</ul>
+<p>After the talk, write down the questions that people asked. A question that several people asked shows what your next talk or paper must explain better. If you promised to check something, check it, and send the answer to the person who asked. If the slides were wrong, correct the copy that you posted, and say on it what changed.</p>
+</section><section class="slide level2"><div id="exm-audience-question" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Two answers to a question about nearly equal averages)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two spoken answers -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<p>After the talk in <a href="#/exm-plan-a-talk" class="quarto-xref">Example&nbsp;2</a>, a listener asks: “Why does the source make no difference at the highest dose?”</p>
+<blockquote>
+<p>❌ The <em>P</em> value there was 0.96, so the two sources are equivalent. The animals already had all the vitamin C that they could use.</p>
+<p>✅ We don’t know that it makes no difference. The average with orange juice minus the average with ascorbic acid has a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from -3.8 to 3.6 units. If the difference is in fact small, my guess is that the animals already had as much vitamin C as they could use, but we did not test that idea.</p>
+</blockquote>
+<p>The ❌ answer reads a large <em>P</em> value as proof that the sources are equivalent, which <a href="../chapters/reporting-statistics.html#significance">a <em>P</em> value cannot show</a>, and it states a guess as a fact. The ✅ answer says first what the team does not know, gives the evidence, and calls the guess a guess.</p>
+</div>
+</section><section id="sec-poster-guidelines" class="slide level2" data-number="5"><h2>
+<span class="header-section-number">5</span> Guidelines for posters</h2>
 </section><section class="slide level2"><p>A visitor decides from a few steps away whether to stop at a poster, and often reads it while you stand beside it. Write it for that visitor:</p>
 <ul>
 <li>
@@ -396,7 +536,7 @@
 <strong>Make yourself reachable</strong>: Print your email address and one short link to the paper or the poster file <span class="citation" data-cites="erren2007posters">(<a href="#/references" role="doc-biblioref" onclick="">Erren and Bourne 2007</a>, Rule 10)</span>.</li>
 </ul>
 <div id="exm-poster-finding" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Stating a poster’s main finding)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Stating a poster’s main finding)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <!-- The numbers are from R's airquality data: the mean of Ozone, without its missing values, by whether Temp is at least 80. -->
@@ -415,8 +555,8 @@
 <span class="citation" data-cites="oronje2024billboard">Oronje et al. (<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span> asked for opinions at two conferences, one of which had posters of both kinds. Of the 33 visitors who answered there, 82% preferred the billboard design for understanding the main message, and 67% preferred the traditional design for understanding the details and the rigor of the study. Morrison is an author of this preprint.</li>
 </ul>
 <p>Neither study settles the question, so this guide keeps both parts: a large main finding, with the methods and the limitations beside it.</p>
-</section><section id="sec-presentation-resources" class="slide level2" data-number="4"><h2>
-<span class="header-section-number">4</span> Presentation and poster resources</h2>
+</section><section id="sec-presentation-resources" class="slide level2" data-number="6"><h2>
+<span class="header-section-number">6</span> Presentation and poster resources</h2>
 </section><section class="slide level2 smaller scrollable" id="references"><ul>
 <li>
 <a href="https://github.com/jtleek/talkguide">The Leek group guide to giving talks</a> - advice for students in statistics and computational biology on planning each kind of talk, from a group meeting to a job talk, and on answering hard questions. The guide argues that a talk should interest people in the work more than teach it, because no talk can fully explain a complicated idea in an hour.</li>
@@ -858,6 +998,9 @@ window.addEventListener("hashchange", revealEquationHashTarget);
   }
 })();
 </script><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bourne2007talks" class="csl-entry" role="listitem">
+Bourne, Philip E. 2007. <span>“Ten Simple Rules for Making Good Oral Presentations.”</span> <em>PLOS Computational Biology</em> 3 (4): e77. <a href="https://doi.org/10.1371/journal.pcbi.0030077">https://doi.org/10.1371/journal.pcbi.0030077</a>.
+</div>
 <div id="ref-chambers1983graphical" class="csl-entry" role="listitem">
 Chambers, John M., William S. Cleveland, Beat Kleiner, and Paul A. Tukey. 1983. <em>Graphical Methods for Data Analysis</em>. Wadsworth &amp; Brooks/Cole.
 </div>
@@ -881,6 +1024,9 @@ Lewis, Meghan N., Nolan Feola, Kayla Watson, Wade Kvatum, and Sabrina L. Silver.
 </div>
 <div id="ref-miller2023abstract" class="csl-entry" role="listitem">
 Miller, Andrew G. 2023. <span>“How to Write an Abstract for Presentation at a Scientific Meeting.”</span> <em>Respiratory Care</em> 68 (11): 1569–75. <a href="https://doi.org/10.4187/respcare.11101">https://doi.org/10.4187/respcare.11101</a>.
+</div>
+<div id="ref-naegle2021slides" class="csl-entry" role="listitem">
+Naegle, Kristen M. 2021. <span>“Ten Simple Rules for Effective Presentation Slides.”</span> <em>PLOS Computational Biology</em> 17 (12): e1009554. <a href="https://doi.org/10.1371/journal.pcbi.1009554">https://doi.org/10.1371/journal.pcbi.1009554</a>.
 </div>
 <div id="ref-oronje2024billboard" class="csl-entry" role="listitem">
 Oronje, Benard, Mike Morrison, Chris Suharlim, Kimberly Folkman, Angela Glaude-Hosh, and Victoria Jeisy-Scott. 2024. <em>Billboard-Style Posters Preferred Overall at Two Conferences, but Should Include More Methods and Limitations</em>. Qeios preprint. <a href="https://doi.org/10.32388/P7N5BO.2">https://doi.org/10.32388/P7N5BO.2</a>.

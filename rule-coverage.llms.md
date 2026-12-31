@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 09:58:33 (PST)
+Last modified: 2026-12-31 10:20:33 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Each rule is in one of three groups:
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
-| [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 3 | 0 |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 6 | 1 |
@@ -58,11 +58,11 @@ Each rule is in one of three groups:
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
-| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 5 |
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **155** | **228** | **136** |
+| **All chapters** | **155** | **229** | **138** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -244,6 +244,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what your earlier data imply for the plan](chapters/research-proposals.llms.md#preliminary-data) | A study size with no interval width or power beside it |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Write a conference abstract that stands alone](chapters/slides-posters-figures.llms.md#conference-abstract) | A conference abstract that says “results will be discussed” or leaves out the main number that the study has |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | [Plan a talk around one message](chapters/slides-posters-figures.llms.md#plan-a-talk) | A deck with more slides than minutes, or a closing slide that says only “Questions?” |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for posters](chapters/slides-posters-figures.llms.md#sec-poster-guidelines) | A poster with too many words or with small text |
 | [Writing for the public](chapters/public-writing.llms.md) | [Open with the finding](chapters/public-writing.llms.md#open-with-the-finding) | A first sentence that says only that a study was published |
@@ -404,6 +405,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Let each aim succeed without the others](chapters/research-proposals.llms.md#independent-aims) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what you would conclude from each possible answer](chapters/research-proposals.llms.md#each-possible-answer) |
+| [Talks and posters](chapters/slides-posters-figures.llms.md) | [Answer the audience’s questions](chapters/slides-posters-figures.llms.md#audience-questions) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Keep the headline within what the study shows](chapters/public-writing.llms.md#headline-within-the-study) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Say who checked the study, who paid for it, and how it compares with earlier ones](chapters/public-writing.llms.md#where-the-study-stands) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Compare every edited version with the paper](chapters/public-writing.llms.md#check-edited-versions) |
@@ -432,6 +434,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [State every hypothesis that the result needs](chapters/theorems.llms.md#state-every-hypothesis-that-the-result-needs) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Repeat the wording of parallel results, then point out the difference](chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Choose the proof that fits the claim](chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | [State a proof’s main idea first](chapters/theorems.llms.md#state-a-proofs-main-idea-first) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Frame a result as a case of a standard result, and cite it](chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it) |
 | [Word choice](chapters/word-choice.llms.md) | [Check a sentence again after you make it more precise](chapters/word-choice.llms.md#recheck-precise-sentences) |
 | [Word choice](chapters/word-choice.llms.md) | [Choose each preposition on purpose](chapters/word-choice.llms.md#choose-each-preposition-on-purpose) |
