@@ -1,0 +1,27 @@
+This rule applies to all reader-facing code in teaching materials,
+in every course and every teaching repository, in every language.
+It treats code notation as the notes treat a technical term
+([define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)):
+a reader learns what each piece does before relying on it.
+
+- The first time a set of notes shows a piece of code notation,
+  say in a sentence beside the code what that piece does.
+  Code notation covers syntax (such as Racket's `define`, `if` and `for`),
+  functions, operators and macros.
+  It also covers library imports (`library(dplyr)`, `(require racket/list)`),
+  quote and literal notation (`'(1 2 3)`, `#t`),
+  marks inside names (the `!` of `set!`, the `?` of `null?`),
+  and the way a page shows output (a `; 8` comment, R's `#>` lines).
+- After that first use, link the piece at its first use in each div,
+  to the notes' own definition of it,
+  as for a defined math term.
+  Link to the language's documentation only for notation the notes do not define.
+  A link that an extension adds, such as `code-link` for R or `racket-doc-links` for Racket,
+  counts as that documentation link.
+- When an early example previews notation that a later page teaches,
+  say how to read the code,
+  and link to the page that teaches it.
+- A writer adding code checks each name in it against the page and the pages before it:
+  each name is explained, or linked, or explained in this edit.
+  A reviewer reads the code chunks of the diff,
+  and flags each name that a student meets there first with neither an explanation nor a link.
