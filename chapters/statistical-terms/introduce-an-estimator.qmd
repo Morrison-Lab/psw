@@ -1,25 +1,32 @@
 After you [define](#distinguish-estimands-from-estimators) the [estimand](@sds:def-estimand),
 introduce its [estimator](@sds:def-estimator) in this order:
 
-1. **Formula**: [name the estimand](#name-the-estimand-in-the-estimator),
-   then define the estimator by its own [expression](@mcs:def-expression) in the data.
-   Where you can, give that expression the same structure as the estimand's definition,
-   so that the reader sees which part of the data stands in for each part of the estimand.
+1. **Definition**: [name the estimand](#name-the-estimand-in-the-estimator),
+   then define the estimator by its *estimation strategy*,
+   the general method that gives it, such as [maximum likelihood](@sds:def-mle).
+   Write what the strategy says before anyone simplifies it,
+   as in "the value that maximizes the [likelihood](@sds:def-lik)".
    Do not define the estimator, or an estimate that it gives, as another named estimator or estimate.
-   If the two are equal,
-   state and prove that as a [result](@mcs:def-result) after the definition.
-2. **Rationale**: name the principle that gives this estimator, and link it.
-3. **Assumptions**: say what the rationale needs,
+2. **Assumptions**: say what the strategy needs,
    such as [independent](@pds:def-indpt) [observations](@sds:def-observation) or a correct model.
+3. **Formula**: derive the closed form from the definition.
+   State it as a [result](@mcs:def-result), with the conditions that it needs and a proof.
+   If there is no closed form, say how to compute the estimate.
+   If the estimator equals another named estimator, state that as a result too.
 4. **Properties**: give or link what is known about its [bias](@sds:def-bias), its [consistency](@sds:def-consistent), and its [standard error](@sds:def-SE).
 5. **Example**: compute the estimate from real data.
 
 A definition block holds [only the defining statement](defining-terms.qmd#put-only-the-defining-statement-in-a-definition-block),
-so put the rationale, the assumptions, and the properties in a remark or a result after it.
+so put the other parts in results, remarks, and examples after it.
 
-The rationale is usually one of these principles:
+A formula alone does not say why anyone would compute it.
+A definition by strategy does,
+and it still holds for a model whose estimate has no closed form.
+It also shows the reader which claim needs a proof.
 
-- **Plug-in**: apply the estimand's formula to the [empirical distribution](@sds:def-empirical-distribution) of the sample.
+Common estimation strategies are:
+
+- **Plug-in**: apply the estimand's definition to the [empirical distribution](@sds:def-empirical-distribution) of the sample, in place of the [population](@sds:def-population)'s [distribution](@pds:def-distribution).
 - **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](@lds:def-parameter) values that make the model's [moments](@pds:def-moment) equal the sample's.
 - **[Maximum likelihood](@sds:def-mle)**: choose the parameter values that maximize the [likelihood](@sds:def-lik) of the data.
 - **[Least squares](@sds:def-ols)**: choose the [coefficients](@lds:def-parameter) that minimize the [sum of squared residuals](@sds:def-rss).
@@ -29,34 +36,11 @@ The rationale is usually one of these principles:
 - **Weighting**: weight each observation to undo unequal chances of being sampled.
 - **A property**: choose the estimator because it has that property, such as being [unbiased](@sds:def-unbiased).
 
-When several of these principles give the same estimator,
-say so.
-When you know of no principle that gives it,
-and the estimator is only a convention,
-say that instead.
+When several strategies give the same estimator,
+define it by one of them,
+and state as a result that the others give it too.
 
-Sometimes a principle also defines the estimator,
-as in "the [maximum likelihood estimate](@sds:def-mle) of a [probability](@pds:def-probability)".
-Then the defining expression is the principle itself, applied to the model and the data.
-A closed form that follows from the principle is a [result](@mcs:def-result), not the definition.
-State it after the definition with the conditions that it needs,
-and prove it.
-The definition then still holds for a model whose estimate has no closed form,
-and the reader sees which claim needs a proof.
-
-> ❌ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the [sample mean](@sds:def-sample-mean) of the observations.
->
-> ✅ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the value of $\prob$ that maximizes the likelihood of the observations.
->
-> ✅ **[Theorem](@sds:thm-bernoulli-mle)**: If the observations are independent [Bernoulli](@pds:def-bernoulli) variables with probability $\prob$,
-> and their sample mean $\outbar$ is strictly between 0 and 1,
-> then the maximum likelihood estimate of $\prob$ is $\outbar$.
-
-When the definition gives the formula directly, as the definition of a sample mean does,
-the result goes the other way:
-it says that a principle gives that formula, and under which assumptions.
-
-The rationale matters
+The strategy matters
 because one estimand can have several estimators.
 For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared [deviations](@pds:def-deviation) from the [sample mean](@sds:def-sample-mean).
 One divides that sum by the number of observations, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
@@ -67,28 +51,53 @@ The other divides it by one less than that number, <!-- check-term-links: allow:
 which gives [an unbiased estimator](@sds:exm-biased-variance-mle)
 when the observations are independent and identically distributed.
 
-The next pair defines an estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule).
-Balanced accuracy is the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
+Here is the [maximum likelihood estimate](@sds:def-mle) of a [probability](@pds:def-probability):
 
-> ❌ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
+> ❌ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the sample mean of the observations.
 >
-> ✅ The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy) $\mathrm{BAcc}$.
+> ✅ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the value of $\prob$ that maximizes the likelihood of the observations.
+>
+> ✅ **[Theorem](@sds:thm-bernoulli-mle)**: If the observations are independent [Bernoulli](@pds:def-bernoulli) variables with probability $\prob$,
+> and their sample mean $\outbar$ is strictly between 0 and 1,
+> then the maximum likelihood estimate of $\prob$ is $\outbar$.
+
+The rule also holds for an estimator whose name does not mention its strategy.
+The estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule) is such an estimate.
+Balanced accuracy is the average, over the [classes](@sds:def-class), of the probability that the classifier classifies a new example of that class correctly.
+
+> ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
+>
+> ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](@sds:def-estimate) of its balanced accuracy $\mathrm{BAcc}$.
 > This estimate is the average, over the classes, of the [fraction](@mds:def-fraction) of each class's test examples that the classifier classifies correctly.
+>
+> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the plug-in estimate of its balanced accuracy $\mathrm{BAcc}$.
+> This estimate is the balanced accuracy under the empirical distribution of the test examples.
+>
+> ✅ **Theorem**: If every class has at least one test example,
+> then $\Est{\mathrm{BAcc}}$ is the average, over the classes, of the fraction of each class's test examples that the classifier classifies correctly.
 
 <!-- The examples write the balanced accuracy as a literal, as the accuracy examples in estimands-and-estimators.qmd do, because the pinned latex-macros has no macro for it. -->
 
-The ❌ version sends the reader to two more definitions to find the formula,
-and it does not show how the estimate relates to the balanced accuracy.
-The estimate does equal the macro average of the classes' estimated recalls,
-but that equality is a result to prove after the definition.
+The first ❌ version defines one estimate as another,
+so the reader must look up two more definitions to learn what to compute.
+The second ❌ version gives the formula,
+but it does not say where the formula comes from.
+That the estimate equals the macro average of the classes' estimated recalls is one more result to prove after the ✅ definition.
 
-A remark after the ✅ definition then gives the rationale, its assumptions, and the bias:
+A remark then gives the assumptions and the bias:
 
-> ✅ The estimate replaces each class's probability with a [sample proportion](@sds:def-sample-proportion).
-> Suppose that the test examples are [independent and identically distributed](@pds:def-iid) draws from the [population](@sds:def-population) that the classifier will be applied to,
+> ✅ Suppose that the test examples are [independent and identically distributed](@pds:def-iid) draws from the [population](@sds:def-population) that the classifier will be applied to,
 > that the classifier was not trained, tuned, or selected on them,
 > and that every class has at least one test example.
-> Then each sample proportion is both the plug-in estimate and the [maximum likelihood estimate](@sds:thm-bernoulli-mle) of its probability.
+> Then each class's fraction is also the [maximum likelihood estimate](@sds:thm-bernoulli-mle) of its probability.
 > Given the number of test examples in each class,
-> each sample proportion is also [unbiased](@sds:exm-bias-sample-mean),
+> each fraction is [unbiased](@sds:exm-bias-sample-mean),
 > so their average is unbiased for the balanced accuracy.
+
+Define two kinds of estimator by a formula instead:
+
+- The name can mean the formula, as "sample mean" does.
+  The result then goes the other way:
+  it says that a strategy gives that formula, and under which assumptions.
+- The estimator can be only a convention, with no strategy that gives its formula.
+  Say so in a remark after the definition.
