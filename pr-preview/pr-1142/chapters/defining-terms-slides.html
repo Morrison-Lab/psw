@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 15:14:20 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 15:47:23 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -523,11 +523,11 @@
 <p><span id="eqn-7c0089e1" class="equation-anchor-auto"><span class="math display">\[\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,\]</span></span></p>
 <p>then show that <span class="math inline">\(\bar{\delta} = \bar{y} - \mu\)</span>. Defining <span class="math inline">\(\bar{\delta}\)</span> as <span class="math inline">\(\bar{y} - \mu\)</span> states a result in place of the meaning, and hides that the symbol is a mean of the deviations.</p>
 </section><section class="slide level2"><h4 id="give-a-count-its-own-symbol">Give a count its own symbol</h4>
-<p>When a formula is built on a count, define the count first, with its own symbol, and then write the formula with that symbol (Ezra, 2026-12-30). A rate, a <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion" class="cross-site-xref">proportion</a>, and a mean over a group are all built on counts. The formula then reads the way its name does: a rate is one count divided by another.</p>
+<p>When a formula is built on a count, define the count first, with its own symbol, and then write the formula with that symbol (Ezra, 2026-12-30). An error rate, a <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion" class="cross-site-xref">proportion</a>, and a mean over a group are all built on counts. The formula then reads the way its name does: an error rate is the number of errors divided by the number of examples.</p>
 <div id="exm-count-symbol" class="theorem example">
 <p><span class="theorem-title"><strong>Example 8 (Defining an error rate)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two ways to write one definition, so there is nothing to plot -->
-<p>A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> predicts the class of each example in a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set" class="cross-site-xref">data set</a>. Let <span class="math inline">\(n\)</span> be the number of examples. Let <span class="math inline">\(y_{i}\)</span> be the true class of example <span class="math inline">\(i\)</span>. Let <span class="math inline">\(\hat{y}_{i}\)</span> be the classifier’s <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a> of that class. The error rate is the fraction of the examples that the classifier gets wrong.</p>
+<p>A <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> predicts the class of each example in a <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set" class="cross-site-xref">data set</a>. Let <span class="math inline">\(n\)</span> be the number of examples. Let <span class="math inline">\(i\)</span> be the position of one example in the data set, from <span class="math inline">\(1\)</span> to <span class="math inline">\(n\)</span>. Let <span class="math inline">\(y_{i}\)</span> be the true class of example <span class="math inline">\(i\)</span>. Let <span class="math inline">\(\hat{y}_{i}\)</span> be the classifier’s <a href="https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value" class="cross-site-xref">prediction</a> of that class. The error rate is the fraction of the examples that the classifier gets wrong.</p>
 <blockquote>
 <p>❌ The error rate is <span id="eq-count-hidden"><span class="math display">\[\frac{n- \sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} = y_{i}\right)\mathclose{}}}{n}. \tag{3}\]</span></span></p>
 <p>✅ Let <span class="math inline">\(n_{\text{err}}\)</span> be the number of examples that the classifier gets wrong: <span id="eq-count-symbol"><span class="math display">\[n_{\text{err}} \stackrel{\text{def}}{=}\sum_{i=1}^n{\mathbb{1}\mathopen{}\left(\hat{y}_{i} \neq y_{i}\right)\mathclose{}}. \tag{4}\]</span></span></p>
