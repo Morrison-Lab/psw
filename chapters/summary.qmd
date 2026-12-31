@@ -1469,7 +1469,7 @@ Follow its link for the reasons and the exceptions.
   - If the main number has changed in the talk, the poster, or the paper,
     or another number that affects the finding,
     give the old number, the new number, and the reason for the change.
-    Cite the abstract in the paper,
+  - Cite the abstract in the paper,
     and tell the editor about it.
 - [Open a talk with the problem](slides-posters-figures.qmd#sec-slide-deck-guidelines), <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   in words that every listener can follow.
