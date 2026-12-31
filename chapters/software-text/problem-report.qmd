@@ -80,7 +80,7 @@ and leave out only what does not apply or what the reader already has:
    and say in words what is wrong in it.
 5. **What you expected.**
    Say what you expected instead, and why.
-   Without that statement,
+   If you leave out what you expected,
    the reader may look at the output and find nothing wrong.
 6. **Versions.**
    Give the version of each program and package that the example or the steps use,
@@ -103,7 +103,8 @@ Check the report before you send it:
   until someone has solved the second one.
 - **Remove private information.**
   Replace data about real people with invented data or with a public dataset.
-  Rewrite the code so that it needs no password and names no personal folder.
+  Rewrite the code so that it needs no password and contains no personal name,
+  not even in the name of a folder.
   If it cannot run without one of them,
   put a placeholder there,
   and say what the reader must fill in.
