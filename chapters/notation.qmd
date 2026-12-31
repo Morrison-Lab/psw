@@ -51,7 +51,7 @@ that tells the second of several numbers apart from the others.
 
 "The square of the number" can mean the same as $\predvar^2$,
 but the phrase is not [mathematical notation](#def-mathematical-notation).
-It uses English words, arranged by the [grammar](grammar.qmd#def-grammar) of English. <!-- check-forward-crossrefs: allow: the chapter on grammar comes later, and the link gives the definition -->
+It uses English words in place of symbols.
 
 :::
 
