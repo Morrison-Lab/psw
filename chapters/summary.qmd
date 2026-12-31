@@ -1402,6 +1402,54 @@ Follow its link for the reasons and the exceptions.
 
 {{< slidebreak >}}
 
+### Corrections to a published paper {#summary-published-corrections}
+
+- [Find everything that an error in your published paper changes](published-corrections.qmd#find-what-the-error-changes).
+  Keep a copy of the published data, code, and output,
+  run the whole analysis again,
+  and compare every number, table, figure, and sentence,
+  the abstract and the supplement included.
+  Look for other errors,
+  also in other work that used the same data or code.
+  If you no longer have the data or the code,
+  tell the editor.
+- [Tell the editor as soon as you confirm the error](published-corrections.qmd#tell-the-editor), <!-- check-title-references: allow: the entry states the rule itself -->
+  before you have found everything that it changes.
+  Tell your coauthors first.
+  Give the paper, the error, its effect so far, the remedy that you ask for,
+  and whether all the authors agree.
+  - If the findings keep their direction and significance and the conclusions stand, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+    ask for a correction notice.
+  - If an honest error changes a main finding or a conclusion, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+    but the study can still answer its question,
+    ask the journal to retract the paper and publish a corrected version.
+  - If the study can no longer support its findings,
+    ask for a retraction.
+  - If nothing was wrong when you published,
+    report your new answer in a letter or a new paper instead.
+- [Word a correction notice so that a reader can replace the error](published-corrections.qmd#word-the-notice).
+  Use the journal's form if it has one.
+  Cite the paper, name the cause,
+  and give the place, the old text, and the right text of each change,
+  with an interval for each corrected estimate.
+  Say which conclusions change, which ones stand, and why, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+  and say so if the evidence for one is now weaker.
+  Say what else you checked,
+  and thank the person who found the error, with permission.
+  Do not call the error minor,
+  blame a person,
+  or apologize for more than one sentence.
+  Check every number in the notice against the new output.
+- [Correct every copy that you control](published-corrections.qmd#correct-every-copy), <!-- check-title-references: allow: the entry states the rule itself -->
+  such as a preprint, shared data and code, web pages, and your other papers,
+  and link the notice from each one.
+  Leave the old data and code in place, with a warning.
+  Send the notice to the people who you know have used the finding.
+  Cite the corrected version from then on,
+  and cite a retracted paper only to discuss its retraction.
+
+{{< slidebreak >}}
+
 ## Research proposals {#summary-research-proposals}
 
 - [Answer each review criterion of a funder's call](research-proposals.qmd#answer-the-call)

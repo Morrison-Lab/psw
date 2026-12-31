@@ -1,0 +1,55 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Many readers of the notice will not have the paper open,
+and some will read the paper only in an old copy.
+So write a notice that makes sense by itself.
+If the journal has a form for notices,
+use it,
+and add whatever this list has that the form leaves out:
+
+1. **The paper:**
+   cite it in full.
+2. **The error and its cause:**
+   say in a sentence or two what went wrong.
+3. **Each change:**
+   say where it is,
+   what the paper said,
+   and what it should have said.
+   Give each corrected estimate with its interval.
+4. **The conclusions:** <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+   say which ones change and which ones stand,
+   and give the reason.
+5. **The check:**
+   say what else you checked,
+   and where a reader can find the corrected data and code.
+6. **The person who found the error:**
+   if it was not one of the authors,
+   thank that person by name, with permission.
+
+Authors often leave out the fourth item.
+A study read 214 correction notices from three psychology journals.
+In 65 of them, some of the paper's numbers or tests changed,
+and 29 of those 65 did not say what happened to the conclusions [@heyman2020correction]. <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+
+Before you write that a conclusion stands, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+read it again beside the corrected numbers.
+If the corrected estimate is much smaller,
+or if its interval now includes zero,
+the evidence for the conclusion is weaker, <!-- check-term-links: allow: what a paper concludes, not the end of a logical argument -->
+and the notice should say so.
+
+Leave out three kinds of text:
+
+- **Words that shrink the error:**
+  do not call it "minor" or "technical".
+  Give the old and new values,
+  and let the reader judge.
+- **Blame:**
+  do not write that an assistant or a former colleague made the error.
+  Name the step that failed, not the person.
+- **A long apology:**
+  one sentence is enough.
+
+Then check the notice itself.
+The same study found notices that contained new errors [@heyman2020correction].
+Compare every corrected number with the new output,
+and compare every quotation from the paper with the published page.

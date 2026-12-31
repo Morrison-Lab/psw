@@ -1,0 +1,38 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A notice in the journal does not reach everyone who uses the paper.
+In a sample of more than 3,000 retracted papers,
+a paper received on average about five citations per year before the retraction
+and still received about two per year after it [@kuhberger2022self, Abstract].
+
+The journal corrects or marks its own copy.
+Correct the other copies yourself,
+and link the notice from each one:
+
+- **A preprint:**
+  post a new version,
+  and say at the top what changed.
+- **Shared data and code:**
+  publish a corrected version with a new version number.
+  Leave the old version in place, with a warning,
+  so that a reader can still see how the published numbers arose.
+- **Your own web pages, slides, and handouts:**
+  replace the wrong statement,
+  and [date the change](citations-evidence.qmd#date-volatile-claims).
+- **Your other papers:**
+  if one of them repeats the wrong number or rests on it,
+  report that error to its journal too.
+
+Then write to the people who you know have used the finding,
+such as the authors of a review that includes the paper
+or the press office that announced it.
+Send them the notice,
+and say which of their statements it affects.
+In the trial with the swapped groups,
+the journal also retracted an editorial about the trial
+and corrected a letter and the authors' reply to it [@bauchner2019ensuring].
+
+When you cite the paper later,
+cite the corrected version.
+If the journal retracted the paper,
+cite it only to discuss the retraction,
+and say in the sentence that it was retracted.

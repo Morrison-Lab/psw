@@ -33,6 +33,7 @@ correct the published version too,
 and say there what you corrected.
 For a journal article,
 ask the editor to publish a correction.
+The [Correcting a published paper](published-corrections.qmd) chapter says how.
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-check-bulk-drafted-text}

@@ -37,6 +37,7 @@ project:
     - "!chapters/naming-terms/"
     - "!chapters/peer-reviews/"
     - "!chapters/public-writing/"
+    - "!chapters/published-corrections/"
     - "!chapters/referring-to-terms/"
     - "!chapters/research-proposals/"
     - "!chapters/slides-posters-figures/"
@@ -138,6 +139,7 @@ website:
           - chapters/manuscript-submission.qmd
           - chapters/peer-reviews.qmd
           - chapters/answering-reviewers.qmd
+          - chapters/published-corrections.qmd
           - chapters/research-proposals.qmd
           - chapters/slides-posters-figures.qmd
           - chapters/public-writing.qmd
