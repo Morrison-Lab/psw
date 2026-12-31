@@ -25,6 +25,10 @@ The [Figures and tables](figures-and-tables.qmd) chapter gives the rules for the
 
 {{< include slides-posters-figures/conference-abstract.qmd >}}
 
+# Plan a talk around one message {#plan-a-talk}
+
+{{< include slides-posters-figures/plan-a-talk.qmd >}}
+
 # Guidelines for slide decks {#sec-slide-deck-guidelines}
 
 When preparing slides for a lab meeting,
@@ -54,6 +58,14 @@ follow these guidelines:
   Limit the cognitive load of each slide.
   If a slide presents several findings or a complex argument,
   split it across consecutive slides so the audience can follow each point.
+- **State the point in the slide's title**:
+  Use a sentence that gives the slide's main point [@naegle2021slides, Rule 3].
+  "The average cell length was greater at each higher dose" tells a listener what to look for,
+  and "Results" does not. <!-- check-term-links: allow: a slide title, not a mathematical result -->
+  Make each such sentence true to the numbers on the slide,
+  as you would a [summary](supporting-claims.qmd#check-summaries).
+  The title of a [backup slide](#plan-a-talk) can name its content instead,
+  because you must find that slide quickly during the questions.
 - **Prefer visual evidence**:
   Audiences cannot read dense paragraphs while listening to a speaker.
   Use clean charts, diagrams, and annotated figures instead of text-heavy bullet lists.
@@ -86,7 +98,11 @@ follow these guidelines:
 - **Post the slides online**:
   Listeners will not write down the links in your slides [@leek2016talks, Where you should put your talk],
   so put the slides at one short address that listeners can remember,
-  and show that address on the last slide.
+  and show that address on the closing slide.
+
+# Answer the audience's questions {#audience-questions}
+
+{{< include slides-posters-figures/audience-questions.qmd >}}
 
 # Guidelines for posters {#sec-poster-guidelines}
 

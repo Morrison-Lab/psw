@@ -1,0 +1,69 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+Before the talk,
+list the questions that you expect.
+After a practice run, ask the listeners what else they would ask.
+Make a backup slide for each one that needs a figure or a table to answer it.
+
+When someone asks a question:
+
+- **Repeat a question that the room may not have heard:**
+  say it in your own words
+  before you answer.
+  The person who asked can then correct you
+  if you misunderstood.
+- **Answer first, and then explain:**
+  give the answer in your first sentence,
+  add the one reason that matters most,
+  and stop,
+  so that other people have time to ask.
+- **Say how you know:**
+  tell the audience whether you checked the answer or are guessing.
+  If you do not know, say "I don't know".
+  You may then give your best guess,
+  if you call it a guess [@leek2016talks, Answering hard questions].
+- **Thank a person who finds a possible mistake:**
+  do not defend the work
+  before you have checked it.
+  Say that you will check,
+  and write the question down.
+- **Move a long discussion to later:**
+  offer to talk after the session
+  when one person's questions would use up everyone's time [@leek2016talks].
+
+After the talk, write down the questions that people asked.
+A question that several people asked shows what your next talk or paper must explain better.
+If you promised to check something, check it,
+and send the answer to the person who asked.
+If the slides were wrong, correct the copy that you posted,
+and say on it what changed.
+
+{{< slidebreak >}}
+
+::: {#exm-audience-question}
+
+# Two answers to a question about nearly equal averages
+
+<!-- no-figure: the example compares two spoken answers -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+After the talk in @exm-plan-a-talk,
+a listener asks: "Why does the source make no difference at the highest dose?"
+
+> ❌ The *P* value there was `r sprintf("%.2f", high_test$p.value)`, so the two sources are equivalent.
+> The animals already had all the vitamin C that they could use.
+>
+> ✅ We don't know that it makes no difference.
+> The average with orange juice minus the average with ascorbic acid
+> has a 95% [confidence interval](defining-terms.qmd#def-confidence-interval) from `r sprintf("%.1f", high_test$conf.int[[1]])` to `r sprintf("%.1f", high_test$conf.int[[2]])` units.
+> If the difference is in fact small,
+> my guess is that the animals already had as much vitamin C as they could use,
+> but we did not test that idea.
+
+The ❌ answer reads a large *P* value as proof that the sources are equivalent,
+which [a *P* value cannot show](reporting-statistics.qmd#significance),
+and it states a guess as a fact.
+The ✅ answer says first what the team does not know,
+gives the evidence,
+and calls the guess a guess.
+
+:::
