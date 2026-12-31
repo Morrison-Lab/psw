@@ -82,7 +82,8 @@ high_difference <- high_test$estimate[[1]] - high_test$estimate[[2]]
 # and that the third pair of averages is nearly equal.
 stopifnot(low_test$conf.int[[1]] > 0)
 stopifnot(middle_test$conf.int[[1]] > 0)
-stopifnot(abs(high_difference) < 0.1)
+stopifnot(high_difference > -0.1)
+stopifnot(high_difference < 0.1)
 ```
 
 A team presents the guinea pig study
