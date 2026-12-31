@@ -18,7 +18,7 @@ and state the condition where a reader who copies the value will see it:
   Head the column "January to November", not "This year".
 - **The value holds only in some situations.**
   Suppose that a command works only on Windows.
-  Write "On Windows:" on the line above it.
+  Write "On Windows:" right before it.
 
 If you know that a value is wrong but not what the right one is,
 delete the value.
