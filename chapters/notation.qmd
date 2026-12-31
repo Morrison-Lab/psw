@@ -126,4 +126,8 @@ and for writing the steps of a derivation.
 
 {{< include notation/delimiters-and-scripts.qmd >}}
 
+## Writing the same characteristic of two variables
+
+{{< include notation/same-characteristic-of-two-variables.qmd >}}
+
 <!-- check-page-figures: allow: the page is about notation, and its examples are paired rewordings that a figure cannot show -->
