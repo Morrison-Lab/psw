@@ -1,0 +1,53 @@
+In all reader-facing code in teaching materials,
+in every course and every teaching repository, in every language,
+treat code notation as the notes treat a [technical term](defining-terms.qmd#def-term).
+The [Define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div) section states that rule.
+A reader learns what each piece of code does before relying on it.
+
+- The first time a set of notes shows a piece of code notation,
+  say in a sentence beside the code what that piece does.
+  Code notation covers each of these kinds:
+
+  - syntax, such as Racket's `define`, `if`, and `for`
+  - [functions](@mcs:def-function)
+  - [operators](@mcs:def-operator)
+  - macros
+  - library imports, such as `library(dplyr)` and `(require racket/list)`
+  - quote notation, such as `'(1 2 3)`
+  - literals, such as `#t` and `#\a`
+  - marks inside names, such as the `!` of `set!` and the `?` of `null?`
+  - the way a page shows output, such as a `; 8` comment or R's `#>` lines
+
+- In each later div or prose passage that uses the piece, link its first use there
+  to the notes' own definition of it, as for a defined math term. <!-- check-term-links: allow: the first sentence of this passage links the definition of a term -->
+  Link to the language's documentation only for notation the notes do not define.
+  A link that a format option or an extension adds,
+  such as Quarto's `code-link` option for R or the `racket-doc-links` extension for Racket,
+  counts as that documentation link.
+- When an early example previews notation that a later page teaches,
+  say how to read the code,
+  and link to the page that teaches it.
+- A writer adding code checks each piece of code notation in it:
+  the piece is explained or linked on this page or an earlier one,
+  or this edit explains it.
+  A reviewer reads the code chunks of the diff,
+  and flags each piece of code notation that a student meets there first with neither an explanation nor a link.
+
+Suppose an earlier example has already explained `define` and `+`.
+
+❌ A first example of `set!` that says nothing about it:
+
+```racket
+(define total 0)
+(set! total (+ total 3))
+```
+
+✅ The same example with a sentence beside it:
+
+`set!` changes the value of a name that `define` already made.
+
+```racket
+; Start a running total at 0, then add 3 to it in place.
+(define total 0)
+(set! total (+ total 3))
+```

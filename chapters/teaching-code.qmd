@@ -70,6 +70,10 @@ how to divide it into chunks, where to keep it, which packages to use, and what 
 
 {{< include teaching-code/primer.qmd >}}
 
+## Explain or link each piece of code notation at its first use
+
+{{< include teaching-code/first-use.qmd >}}
+
 # Displaying the code
 
 These rules cover what the reader sees on the rendered page.
