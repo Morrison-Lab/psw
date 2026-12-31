@@ -51,7 +51,7 @@ if it uses an object that the reader does not have.
 
 :::
 
-Write the report in this order,
+Put the parts of the report in this order,
 and leave out only what the reader already has:
 
 1. **Title.**

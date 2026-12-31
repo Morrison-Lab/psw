@@ -1875,9 +1875,10 @@ Follow its link for the reasons and the exceptions.
 
   Call a guess about the cause a guess,
   and report one problem at a time.
-  Replace data about real people,
-  take out passwords and personal names, including those in folder names,
-  and mark what you took out.
+  Replace data about real people with invented data or a public dataset.
+  Take out passwords.
+  Take out personal names, including those in folder names.
+  Mark each place where you took something out.
   Before you send the report,
   run its example again in a new session.
   If the problem comes and goes,
