@@ -345,6 +345,13 @@ Follow its link for the reasons and the exceptions.
     and a superscript is a power.
   - An [observation](@sds:def-observation)'s index stays bare in its subscript,
     and an iteration's index goes in parentheses in the superscript.
+- [Show how the same characteristic of two variables compares](notation.qmd#writing-the-same-characteristic-of-two-variables),
+  such as two means or two [variance](@pds:def-variance)s, conditional or not:
+  - If the two can differ, write both with the same letter,
+    and subscript each symbol with its variable, as in $\truemean_{\Predvar}$ and $\truemean_{\Outvar}$.
+  - If the two are always equal, first state the equality with the operator on both sides.
+    Then define one symbol for the shared value,
+    with neither variable as its subscript.
 - [State each formula on a reference sheet in its general form](notation.qmd#stating-formulas-in-their-general-form),
   and add a specific case only as a labeled example beside it.
 - [Give each quantity](functions-variables.qmd#give-each-quantity-its-own-symbol) its own symbol:

@@ -19,7 +19,8 @@ Scripts:
 
 - A subscript says which one.
   It is an index, as in $x_i$, or it names the random variable or variable that a quantity belongs to, as in $\mu_X$ and $\precision_X$.
-  Drop it when only one is in play.
+  Drop it when only one is in play,
+  or when one symbol stands for [a value that two variables share](#writing-the-same-characteristic-of-two-variables).
 - When a quantity belongs to one observation and is a function of a model,
   the observation's index is the subscript and the model is the argument:
   the error of observation $i$ under a fitted model $h$ is $e_i(h)$, not $e_h(i)$, <!-- check-index-parens: allow: the counterexample of this rule -->

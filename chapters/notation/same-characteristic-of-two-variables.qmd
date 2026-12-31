@@ -1,0 +1,66 @@
+<!-- check-sources-record: allow: the page is a partial of notation.qmd, and it adapts no outside source -->
+<!-- check-page-figures: allow: the rule is about symbols, which a figure cannot show -->
+A page can hold the same characteristic of two [random variable](@pds:def-random-variable)s,
+such as the mean of each one or the [variance](@pds:def-variance) of each one.
+How to write the two depends on whether they can differ:
+
+- **The two can differ:**
+  Write both with the same letter,
+  and subscript each symbol with its variable.
+  For example, the means of $\Predvar$ and $\Outvar$ are $\truemean_{\Predvar}$ and $\truemean_{\Outvar}$.
+  Subscript a conditional characteristic too.
+  For example, the [conditional variance](@pds:def-cond-variance)s of systolic blood pressure $S$ and diastolic blood pressure $D$ at age $\predvar$ are $\varpar_S\paren{\predvar}$ and $\varpar_D\paren{\predvar}$.
+- **The two are always equal:**
+  Give neither one a symbol of its own.
+  First state the equality with the operator, such as $\Vart$, on both sides.
+  Then define one symbol for the value that the two share,
+  with neither variable as its subscript.
+
+With the subscripts, a reader can tell which variable each symbol describes.
+With one symbol for two equal characteristics,
+a reader does not look for a difference that is not there.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-same-characteristic-of-two-variables}
+
+### The variances of an outcome and its noise
+
+<!-- no-figure: the example compares ways of writing symbols, and a figure would add nothing -->
+
+::: {.notation}
+
+Let $\Outvar$ be an outcome with a finite variance,
+and let $\truemean$ be its [mean function](@sds:def-mean-function) given a [covariate](@sds:def-covariate) $\Predvar$.
+Let $\noise = \Outvar - \truemeanf{\Predvar}$ be the [noise](@sds:def-noise).
+
+The variances of $\Outvar$ and $\noise$ can differ,
+because $\Var{\Outvar}$ also counts how much $\truemeanf{\Predvar}$ varies:
+
+> ❌ Let $\varpar = \Var{\noise}$, and let $v = \Var{\Outvar}$.
+>
+> ✅ Let $\varpar_{\noise} = \Var{\noise}$, and let $\varpar_{\Outvar} = \Var{\Outvar}$.
+
+The ❌ version uses two letters for one characteristic,
+and neither symbol names its variable.
+
+The conditional variances of $\Outvar$ and $\noise$ given $\Predvar = \predvar$ are always equal:
+
+> ❌ Let $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.
+> The outcome has the conditional variance $\condVar{\Outvar}{\Predvar = \predvar}$.
+>
+> ✅ Given $\Predvar = \predvar$, the noise is $\Outvar - \truemeanf{\predvar}$, and $\truemeanf{\predvar}$ is a constant.
+> [Adding a constant does not change a variance](@pds:thm-variance-shift), so
+> $$
+> \condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}.
+> $$ {#eq-same-characteristic-of-two-variables}
+> Let $\resvarf{\predvar}$ denote this shared value.
+
+The ❌ version writes the two conditional variances in two ways,
+so a reader may think that they differ.
+The ✅ version states that they are equal before it introduces the symbol,
+so $\resvarf{\predvar}$ needs no subscript.
+
+:::
+
+:::
