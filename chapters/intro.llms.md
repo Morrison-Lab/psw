@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:36:28 (PST)
+Last modified: 2026-12-31 10:59:10 (PST)
 
 > **NOTE:**
 >
@@ -19,6 +19,7 @@ Most chapters give rules for every kind of technical writing, such as a paper or
 - [Paper organization](../chapters/paper-organization.llms.md) and [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) cover research papers.
 - [Writing a peer review](../chapters/peer-reviews.llms.md) covers the report that a reviewer writes about someone else’s manuscript.
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
+- [Correcting a published paper](../chapters/published-corrections.llms.md) covers the message and the notice that follow when you find an error in a paper after a journal publishes it.
 - [Writing a research proposal](../chapters/research-proposals.llms.md) covers proposals to a funder, a fellowship committee, or a thesis committee.
 - [Talks and posters](../chapters/slides-posters-figures.llms.md) covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](../chapters/public-writing.llms.md) covers press releases, web pages about research, and answers to journalists.
@@ -97,6 +98,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md)
   - [Writing a peer review](../chapters/peer-reviews.llms.md)
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)
+  - [Correcting a published paper](../chapters/published-corrections.llms.md)
   - [Writing a research proposal](../chapters/research-proposals.llms.md)
   - [Talks and posters](../chapters/slides-posters-figures.llms.md)
   - [Writing for the public](../chapters/public-writing.llms.md)
