@@ -42,8 +42,9 @@ The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set's estimate of
 []{#name-the-estimand-in-the-estimator}
 With the estimand defined first,
 name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition.
-Name the estimand after the verb, as in "is an estimate of its [accuracy](@lds:def-accuracy-probability)".
-An aside before the verb would [separate the subject from its verb](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside).
+For example, follow the subject with "is an estimate of its [accuracy](@lds:def-accuracy-probability)".
+Do not name the estimand in an aside between the subject and the verb,
+because the aside would [interrupt the clause](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside).
 Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
 A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24).
 Where the estimand is still defined later in the document, move its definition first.
@@ -59,7 +60,7 @@ Where the estimand is still defined later in the document, move its definition f
 > This estimate is the [fraction](@mds:def-fraction) of test examples that the classifier classifies correctly.
 
 The first ❌ version explains the hat and never names the estimand in its first sentence.
-The second one names the estimand in an aside,
+The second ❌ version names the estimand in an aside,
 so the reader waits for the verb.
 
 <!-- The examples write the accuracy as a literal, as the lds definition does, because latex-macros has no accuracy macro yet (Morrison-Lab/macros#583). -->

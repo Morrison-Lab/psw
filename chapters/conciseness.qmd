@@ -444,8 +444,8 @@ or move it after the clause it explains.
 >
 > ✅ The estimator is biased for these data, because it assumes the errors are independent.
 
-The rule also covers an [appositive](grammar.qmd#appositive-fronting),
-a phrase that renames the subject.
+The rule also covers an [appositive](grammar.qmd#appositive-fronting) that renames the subject
+and stands between the subject and its verb.
 
 > ❌ The control group, the 52 patients who received the placebo, reported more headaches than the treatment group.
 >
