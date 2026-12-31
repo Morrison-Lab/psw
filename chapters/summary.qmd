@@ -1766,6 +1766,8 @@ Follow its link for the reasons and the exceptions.
   with what the code does and why.
 - [Introduce each package function in a primer](teaching-code.qmd#introduce-every-function-in-a-programming-primer)
   before the course's chapters use it.
+- [Explain each piece of code notation at its first use](teaching-code.qmd#explain-or-link-each-piece-of-code-notation-at-its-first-use),
+  and later link it to the notes' definition or the language's documentation.
 - [End each visible chunk with a result](teaching-code.qmd#show-a-result-from-each-visible-chunk):
   a figure, a table, or console output.
   Show loaded data with `head()`, except in a dataset callout, where you print the dataset itself.

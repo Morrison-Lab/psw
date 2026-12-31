@@ -1,15 +1,15 @@
-This rule applies to all reader-facing code in teaching materials,
-in every course and every teaching repository, in every language.
-It treats code notation as the notes treat a [technical term](defining-terms.qmd#def-term)
+In all reader-facing code in teaching materials,
+in every course and every teaching repository, in every language,
+treat code notation as the notes treat a [technical term](defining-terms.qmd#def-term)
 ([define and link every technical term at its first use in each div](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)):
 a reader learns what each piece does before relying on it.
 
 - The first time a set of notes shows a piece of code notation,
   say in a sentence beside the code what that piece does.
-  Code notation covers syntax (such as Racket's `define`, `if` and `for`),
-  [functions](@mcs:def-function), [operators](@mcs:def-operator) and macros.
+  Code notation covers syntax (such as Racket's `define`, `if`, and `for`),
+  [functions](@mcs:def-function), [operators](@mcs:def-operator), and macros.
   It also covers library imports (`library(dplyr)`, `(require racket/list)`),
-  quote and literal notation (`'(1 2 3)`, `#t`),
+  literal notation (`'(1 2 3)`, `#t`),
   marks inside names (the `!` of `set!`, the `?` of `null?`),
   and the way a page shows output (a `; 8` comment, R's `#>` lines).
 - After that first use, link the piece at its first use in each div,
