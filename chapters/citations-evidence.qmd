@@ -121,7 +121,7 @@ This finding is [evidence](#def-evidence) for the claim.
 
 "Readers use references to check what a paper says" is true,
 and it shows why the claim about references in medical journals matters.
-The sentence is not [evidence](#def-evidence) for that claim,
+This fact is not [evidence](#def-evidence) for that claim,
 because it gives no reason to believe that the references often fall short.
 
 :::

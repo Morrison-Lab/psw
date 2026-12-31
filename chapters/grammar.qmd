@@ -47,7 +47,8 @@ The rule says which form of the verb combines with a plural subject.
 
 <!-- no-figure: a rule about wording, so there is nothing to plot -->
 
-American writers usually spell the word "color", and British writers usually spell it "colour".
+American writers usually spell the word "color",
+and British writers usually spell it "colour".
 The rule that chooses between these spellings is not part of the [grammar](#def-grammar) of English.
 Both are spellings of one word,
 which combines with other words in the same way.
@@ -56,7 +57,8 @@ which combines with other words in the same way.
 
 {{< slidebreak >}}
 
-Linguists usually leave punctuation out of [grammar](#def-grammar), as they do spelling [@wikipedia_grammar].
+Linguists usually leave punctuation out of [grammar](#def-grammar),
+as they do spelling [@wikipedia_grammar].
 Punctuation still belongs beside grammar in a style guide,
 because it shows a reader how the words of a sentence combine.
 Good style also goes further than grammar:
