@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: include partial with the lab's own guidance, not a new page of course content -->
 A [simulation study](@sds:def-simulation-study) is an experiment that you run on a computer [@morris2019using, Abstract].
 The simplest one repeats one method on many datasets from one process.
-Most published ones compare several methods on several processes.
+A larger one compares several methods on several processes.
 Report it as you would report any other experiment:
 say what you did, what you found, and how uncertain the numbers are.
 
@@ -90,7 +90,11 @@ n_datasets <- length(true_probability)
 
 # the number of "yes" answers in each simulated dataset
 set.seed(2026)
-n_yes <- rbinom(n_datasets, size = n_answers, prob = true_probability)
+n_yes <- rbinom(
+  n_datasets,
+  size = n_answers,
+  prob = true_probability
+)
 estimate <- n_yes / n_answers
 variance <- estimate * (1 - estimate) / n_answers
 z <- qnorm(0.975)
@@ -106,21 +110,23 @@ wilson_margin <- z * wilson_root / wilson_scale
 wald_covers <- abs(estimate - true_probability) <= wald_margin
 wilson_covers <- abs(wilson_center - true_probability) <= wilson_margin
 
-# one row for each probability, and one column for each interval
-covers <- cbind(wald_covers, wilson_covers)
-coverage <- rowsum(1 * covers, group = true_probability) / n_replications
+# one column for each probability: first the Wald interval, then Wilson's
+all_covers <- c(wald_covers, wilson_covers)
+covers <- matrix(all_covers, nrow = n_replications)
+coverage <- colMeans(covers)
 standard_error <- sqrt(coverage * (1 - coverage) / n_replications)
 cells <- sprintf("%.1f%% (%.2f)", 100 * coverage, 100 * standard_error)
 
+probability_text <- sprintf("%.0f%%", 100 * probabilities)
 coverage_table <- tibble::tibble(
-  `Probability of a "yes"` = sprintf("%.0f%%", 100 * probabilities),
+  `Probability of a "yes"` = probability_text,
   `Wald interval` = cells[1:3],
   `Wilson's interval` = cells[4:6]
 )
 knitr::kable(coverage_table, align = "rrr")
 ```
 
-Estimated coverage of two 95% confidence intervals for a probability.
+Estimated coverage of two 95% [confidence interval](defining-terms.qmd#def-confidence-interval)s for a [probability](@pds:def-probability).
 Each estimate comes from 10,000 simulated datasets of 20 answers,
 and its Monte Carlo standard error, in percentage points, is in parentheses. <!-- check-term-links: allow: percentage points are units, not points in a space -->
 
@@ -131,20 +137,21 @@ and its Monte Carlo standard error, in percentage points, is in parentheses. <!-
 #| include: false
 
 # stop the build if a number that the example types is wrong
-zero_width <- rowsum(1 * (wald_margin == 0), group = true_probability)
+has_zero_width <- matrix(wald_margin == 0, nrow = n_replications)
+zero_width <- colSums(has_zero_width)
 distance <- round(100 * coverage - 95, digits = 1)
 stopifnot(
   zero_width == c(1238, 4, 0),
   cells[c(1, 4)] == c("87.4% (0.33)", "95.7% (0.20)"),
-  distance[1, ] == c(-7.6, 0.7),
-  distance[2, ] == c(-0.6, 2.4),
-  coverage[3, 1] == coverage[3, 2],
+  distance[c(1, 4)] == c(-7.6, 0.7),
+  distance[c(2, 5)] == c(-0.6, 2.4),
+  coverage[3] == coverage[6],
   wilson_margin > 0
 )
 ```
 
 > ❌ We simulated data and computed both intervals.
-> Wilson's interval had better coverage than the Wald interval (95.7% against 87.4%),
+> Wilson's interval had better coverage than the Wald interval (95.7% against 87.4%), <!-- check-hardcoded-values: allow: the chunk above stops the build if these numbers are wrong -->
 > so it should always be used.
 >
 > ✅

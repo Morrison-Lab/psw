@@ -1111,7 +1111,7 @@ Follow its link for the reasons and the exceptions.
   and share the code and the data.
   Call its interval a credible interval.
 - [Report the aims, the data-generating processes, the estimands, the methods, and the performance measures](reporting-statistics.qmd#simulation-study) of a [simulation study](@sds:def-simulation-study).
-  Say why you chose each parameter value, sample size, and method,
+  Say why you chose each [parameter](@sds:def-population-parameter) value, sample size, and method,
   and which value of each performance measure would be ideal.
   Give the number of [replications](@sds:def-replication) and the reason for it.
   Give a [Monte Carlo standard error](@sds:def-monte-carlo-standard-error) for each performance estimate,

@@ -45,7 +45,7 @@ so they test the claim with a simulation:
 > The 95% t interval for the mean contained the true mean in 93% of the samples
 > (Monte Carlo standard error 0.3 percentage points), <!-- check-term-links: allow: percentage points are units, not points in a space -->
 > so for data this skewed, 30 [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) give slightly less than the stated coverage.
-> The R code, the version of R, and the random seed are in Supplement S1.
+> The R code, the version of R, and the random [seed](@sds:def-seed) are in Supplement S1.
 
 The ❌ sentence sounds familiar, but familiarity is not a source.
 The ✅ sentences report what the authors did,
