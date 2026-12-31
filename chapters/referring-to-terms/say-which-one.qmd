@@ -18,8 +18,7 @@ but a reader should not have to follow a link to learn what a sentence is about,
 and a reader of a printed copy cannot follow the link.
 Make the full name the text of the link.
 
-A generic noun used this way is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
-The exception holds only while the div or the passage mentions only one object of that kind.
+A generic noun that stands for the only object of its kind is an exception to the rule that you [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term).
 Some nouns have a stricter rule:
 [never write "the error" alone](statistical-terms.qmd#say-which-error).
 
@@ -44,7 +43,7 @@ for each class, one of the probability that the classifier classifies a new exam
 and one of the balanced accuracy.
 In the ❌ version, the first sentence calls one class's sample proportion an estimate.
 A reader can take "the estimate" in the second sentence to mean that sample proportion,
-which is not an average.
+which is only one of the values that the sentence averages.
 The ✅ version says which estimate is the average.
 
 :::
