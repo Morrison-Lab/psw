@@ -22,7 +22,7 @@ so put the other parts in results, remarks, and examples after it.
 A formula alone does not say why anyone would compute it.
 A definition by strategy does,
 and it still holds for a model whose estimate has no closed form.
-It also shows the reader which claim needs a proof.
+Such a definition also shows the reader which claim needs a proof.
 
 Common estimation strategies are:
 
@@ -61,8 +61,8 @@ Here is the [maximum likelihood estimate](@sds:def-mle) of a [probability](@pds:
 > and their sample mean $\outbar$ is strictly between 0 and 1,
 > then the maximum likelihood estimate of $\prob$ is $\outbar$.
 
-The rule also holds for an estimator whose name does not mention its strategy.
-The estimate of the [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule) is such an estimate.
+Define an estimate by its strategy even when its name does not mention one.
+The estimated [balanced accuracy](@lds:def-balanced-accuracy) of a [classifier](@sds:def-classification-rule) is an example.
 Balanced accuracy is the average, over the [classes](@sds:def-class), of the probability that the classifier classifies a new example of that class correctly.
 
 > ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is its [macro-averaged](@lds:def-macro-averaging) [recall](@lds:def-recall).
@@ -70,7 +70,7 @@ Balanced accuracy is the average, over the [classes](@sds:def-class), of the pro
 > ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](@sds:def-estimate) of its balanced accuracy $\mathrm{BAcc}$.
 > This estimate is the average, over the classes, of the [fraction](@mds:def-fraction) of each class's test examples that the classifier classifies correctly.
 >
-> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the plug-in estimate of its balanced accuracy $\mathrm{BAcc}$.
+> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the plug-in [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy) $\mathrm{BAcc}$.
 > This estimate is the balanced accuracy under the empirical distribution of the test examples.
 >
 > ✅ **Theorem**: If every class has at least one test example,
@@ -94,7 +94,7 @@ A remark then gives the assumptions and the bias:
 > each fraction is [unbiased](@sds:exm-bias-sample-mean),
 > so their average is unbiased for the balanced accuracy.
 
-Define two kinds of estimator by a formula instead:
+Define two kinds of estimator by a formula, not by a strategy:
 
 - The name can mean the formula, as "sample mean" does.
   The result then goes the other way:
