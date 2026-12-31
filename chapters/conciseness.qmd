@@ -60,19 +60,7 @@ and the sentence does not name them.
 
 {{< slidebreak >}}
 
-::: {#rem-conciseness}
-
-# Content that the reader does not need
-
-The usual name in this book is [conciseness](#def-conciseness), not "concision". <!-- check-term-links: allow: the quoted name, and the same line links the term -->
-Wikipedia's article describes the concept as using few words while keeping a text's meaning.
-The definition here keeps only what the reader needs,
-so cutting a needless aside makes a text more [concise](#def-conciseness).
-
-:::
-
-{{< slidebreak >}}
-
+This book usually calls the quality [conciseness](#def-conciseness), not "concision". <!-- check-term-links: allow: the quoted name, and the same line links the term -->
 Every word should serve a purpose.
 Eliminate redundancy and verbosity.
 When you can express an idea in fewer words without losing meaning,
