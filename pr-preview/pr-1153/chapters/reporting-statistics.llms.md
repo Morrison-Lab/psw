@@ -2,9 +2,19 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 Published
 
-Last modified: 2026-12-30 22:38:02 (PST)
+Last modified: 2026-12-30 22:56:40 (PST)
 
 > **NOTE:**
 >
@@ -228,7 +238,7 @@ Limit each conclusion to the data-generating processes that you simulated. Repor
 >
 > **Example 6 (Reporting a simulation of two confidence intervals)**  
 >
-> A study compares two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of a “yes” answer: the [Wald interval](https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci) and Wilson’s interval ([Wilson 1927](#ref-wilson1927probable)). This code runs the simulation and prints its results in [Table 1](#tbl-simulation-coverage):
+> A study compares two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of a “yes” answer: the [Wald interval](https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci) and Wilson’s interval ([Wilson 1927](#ref-wilson1927probable)). This code runs the simulation and prints the estimated coverage of each interval, which [Table 1](#tbl-simulation-coverage) repeats as percentages:
 >
 > Show R code
 >
@@ -261,20 +271,13 @@ Limit each conclusion to the data-generating processes that you simulated. Repor
 > wald_covers <- abs(estimate - true_probability) <= wald_margin
 > wilson_covers <- abs(wilson_center - true_probability) <= wilson_margin
 >
-> # one column for each probability: first the Wald interval, then Wilson's
+> # one column for each probability,
+> # first for the Wald interval, then for Wilson's
 > all_covers <- c(wald_covers, wilson_covers)
 > covers <- matrix(all_covers, nrow = n_replications)
 > coverage <- colMeans(covers)
-> standard_error <- sqrt(coverage * (1 - coverage) / n_replications)
-> cells <- sprintf("%.1f%% (%.2f)", 100 * coverage, 100 * standard_error)
->
-> probability_text <- sprintf("%.0f%%", 100 * probabilities)
-> coverage_table <- tibble::tibble(
->   `Probability of a "yes"` = probability_text,
->   `Wald interval` = cells[1:3],
->   `Wilson's interval` = cells[4:6]
-> )
-> knitr::kable(coverage_table, align = "rrr")
+> coverage
+> #> [1] 0.8743 0.9436 0.9595 0.9572 0.9739 0.9595
 > ```
 >
 > | Probability of a “yes” | Wald interval | Wilson’s interval |

@@ -334,7 +334,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:38:02 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 22:56:40 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -570,7 +570,8 @@
 <p><span class="theorem-title"><strong>Example 6 (Reporting a simulation of two confidence intervals)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two versions of a report, and its table holds six estimates -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
-<p>A study compares two 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s for the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> of a “yes” answer: the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci" class="cross-site-xref">Wald interval</a> and Wilson’s interval <span class="citation" data-cites="wilson1927probable">(<a href="#/references" role="doc-biblioref" onclick="">Wilson 1927</a>)</span>. This code runs the simulation and prints its results in <a href="#/tbl-simulation-coverage" class="quarto-xref">Table&nbsp;1</a>: <!-- check-term-links: allow: the findings of a study, not a mathematical result --></p>
+<p>A study compares two 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s for the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> of a “yes” answer: the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci" class="cross-site-xref">Wald interval</a> and Wilson’s interval <span class="citation" data-cites="wilson1927probable">(<a href="#/references" role="doc-biblioref" onclick="">Wilson 1927</a>)</span>. This code runs the simulation and prints the estimated coverage of each interval, which <a href="#/tbl-simulation-coverage" class="quarto-xref">Table&nbsp;1</a> repeats as percentages:</p>
+<div class="cell">
 <details open="" class="code-fold"><summary>[R code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a aria-label="1"></a>n_replications <span class="ot">&lt;-</span> <span class="dv">10000</span></span>
 <span id="cb1-2"><a aria-label="2"></a>n_answers <span class="ot">&lt;-</span> <span class="dv">20</span></span>
 <span id="cb1-3"><a aria-label="3"></a>probabilities <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.1</span>, <span class="fl">0.3</span>, <span class="fl">0.5</span>)</span>
@@ -599,21 +600,16 @@
 <span id="cb1-26"><a aria-label="26"></a>wald_covers <span class="ot">&lt;-</span> <span class="fu">abs</span>(estimate <span class="sc">-</span> true_probability) <span class="sc">&lt;=</span> wald_margin</span>
 <span id="cb1-27"><a aria-label="27"></a>wilson_covers <span class="ot">&lt;-</span> <span class="fu">abs</span>(wilson_center <span class="sc">-</span> true_probability) <span class="sc">&lt;=</span> wilson_margin</span>
 <span id="cb1-28"><a aria-label="28"></a></span>
-<span id="cb1-29"><a aria-label="29"></a><span class="co"># one column for each probability: first the Wald interval, then Wilson's</span></span>
-<span id="cb1-30"><a aria-label="30"></a>all_covers <span class="ot">&lt;-</span> <span class="fu">c</span>(wald_covers, wilson_covers)</span>
-<span id="cb1-31"><a aria-label="31"></a>covers <span class="ot">&lt;-</span> <span class="fu">matrix</span>(all_covers, <span class="at">nrow =</span> n_replications)</span>
-<span id="cb1-32"><a aria-label="32"></a>coverage <span class="ot">&lt;-</span> <span class="fu">colMeans</span>(covers)</span>
-<span id="cb1-33"><a aria-label="33"></a>standard_error <span class="ot">&lt;-</span> <span class="fu">sqrt</span>(coverage <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> coverage) <span class="sc">/</span> n_replications)</span>
-<span id="cb1-34"><a aria-label="34"></a>cells <span class="ot">&lt;-</span> <span class="fu">sprintf</span>(<span class="st">"%.1f%% (%.2f)"</span>, <span class="dv">100</span> <span class="sc">*</span> coverage, <span class="dv">100</span> <span class="sc">*</span> standard_error)</span>
-<span id="cb1-35"><a aria-label="35"></a></span>
-<span id="cb1-36"><a aria-label="36"></a>probability_text <span class="ot">&lt;-</span> <span class="fu">sprintf</span>(<span class="st">"%.0f%%"</span>, <span class="dv">100</span> <span class="sc">*</span> probabilities)</span>
-<span id="cb1-37"><a aria-label="37"></a>coverage_table <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tibble</span>(</span>
-<span id="cb1-38"><a aria-label="38"></a>  <span class="st">`</span><span class="at">Probability of a "yes"</span><span class="st">`</span> <span class="ot">=</span> probability_text,</span>
-<span id="cb1-39"><a aria-label="39"></a>  <span class="st">`</span><span class="at">Wald interval</span><span class="st">`</span> <span class="ot">=</span> cells[<span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>],</span>
-<span id="cb1-40"><a aria-label="40"></a>  <span class="st">`</span><span class="at">Wilson's interval</span><span class="st">`</span> <span class="ot">=</span> cells[<span class="dv">4</span><span class="sc">:</span><span class="dv">6</span>]</span>
-<span id="cb1-41"><a aria-label="41"></a>)</span>
-<span id="cb1-42"><a aria-label="42"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(coverage_table, <span class="at">align =</span> <span class="st">"rrr"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details><div id="tbl-simulation-coverage" class="quarto-float quarto-figure quarto-figure-center">
+<span id="cb1-29"><a aria-label="29"></a><span class="co"># one column for each probability,</span></span>
+<span id="cb1-30"><a aria-label="30"></a><span class="co"># first for the Wald interval, then for Wilson's</span></span>
+<span id="cb1-31"><a aria-label="31"></a>all_covers <span class="ot">&lt;-</span> <span class="fu">c</span>(wald_covers, wilson_covers)</span>
+<span id="cb1-32"><a aria-label="32"></a>covers <span class="ot">&lt;-</span> <span class="fu">matrix</span>(all_covers, <span class="at">nrow =</span> n_replications)</span>
+<span id="cb1-33"><a aria-label="33"></a>coverage <span class="ot">&lt;-</span> <span class="fu">colMeans</span>(covers)</span>
+<span id="cb1-34"><a aria-label="34"></a>coverage</span>
+<span id="cb1-35"><a aria-label="35"></a><span class="co">#&gt; [1] 0.8743 0.9436 0.9595 0.9572 0.9739 0.9595</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="tbl-simulation-coverage" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-simulation-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;1: Estimated coverage of two 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s for a <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a>. Each estimate comes from 10,000 simulated datasets of 20 answers, and its Monte Carlo standard error, in percentage points, is in parentheses. <!-- check-term-links: allow: percentage points are units, not points in a space -->
 </figcaption><div aria-describedby="tbl-simulation-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
