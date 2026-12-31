@@ -8,7 +8,7 @@ in its own result (a theorem, lemma, corollary or proposition) after the definit
 An equality between the same characteristic of two variables goes before the definition of the symbol that the two share,
 as the [Writing the same characteristic of two variables](notation.qmd#writing-the-same-characteristic-of-two-variables) section says.
 For example, first state the result $\condVar{\noise}{\Predvar = \predvar} = \condVar{\Outvar}{\Predvar = \predvar}$.
-Then define the residual [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) at $\predvar$ with the one equation $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.
+Then define the [residual variance](@lds:def-residual-variance) at $\predvar$ with the one equation $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.
 A definition that also shows $= \condVar{\Outvar}{\Predvar = \predvar}$
 asserts a result without a statement or a proof,
 and the reader cannot tell which equality is the definition.

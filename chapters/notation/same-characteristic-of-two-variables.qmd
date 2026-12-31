@@ -9,6 +9,7 @@ How to write the two depends on whether they can differ:
   and subscript each symbol with its variable.
   For example, the means of $\Predvar$ and $\Outvar$ are $\truemean_{\Predvar}$ and $\truemean_{\Outvar}$.
   Subscript a conditional characteristic too.
+  <!-- check-literal-math-letters: allow: the letters name two example outcomes -->
   For example, the [conditional variance](@pds:def-cond-variance)s of systolic blood pressure $S$ and diastolic blood pressure $D$ at age $\predvar$ are $\varpar_S\paren{\predvar}$ and $\varpar_D\paren{\predvar}$.
 - **The two are always equal:**
   Give neither one a symbol of its own.
@@ -30,7 +31,7 @@ a reader does not look for a difference that is not there.
 
 ::: {.notation}
 
-Let $\Outvar$ be an outcome with a finite variance,
+Let $\Outvar$ be an outcome with a finite [variance](@pds:def-variance),
 and let $\truemean$ be its [mean function](@sds:def-mean-function) given a [covariate](@sds:def-covariate) $\Predvar$.
 Let $\noise = \Outvar - \truemeanf{\Predvar}$ be the [noise](@sds:def-noise).
 
@@ -44,7 +45,7 @@ because $\Var{\Outvar}$ also counts how much $\truemeanf{\Predvar}$ varies:
 The ❌ version uses two letters for one characteristic,
 and neither symbol names its variable.
 
-The conditional variances of $\Outvar$ and $\noise$ given $\Predvar = \predvar$ are always equal:
+The [conditional variance](@pds:def-cond-variance)s of $\Outvar$ and $\noise$ given $\Predvar = \predvar$ are always equal:
 
 > ❌ Let $\resvarf{\predvar} = \condVar{\noise}{\Predvar = \predvar}$.
 > The outcome has the conditional variance $\condVar{\Outvar}{\Predvar = \predvar}$.
