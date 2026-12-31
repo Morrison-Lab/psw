@@ -51,19 +51,19 @@ but a [noun string](inclusive-writing.qmd#rewrite-noun-strings-and-hidden-verbs)
 
 "We tested for an association" is short,
 but the sentence lacks [conciseness](#def-conciseness).
-The reader needs to know which two things might be associated,
+The reader needs to know which two variables might be associated,
 and the sentence does not name them.
 
 :::
 
 ::: {#rem-conciseness}
 
-# How this definition differs from Wikipedia's
+# Content that the reader does not need
 
-This guide uses the name "conciseness".
-Wikipedia's article describes [concision](#def-conciseness) as using few words while keeping a text's meaning.
+The usual name in this book is [conciseness](#def-conciseness), not "concision".
+Wikipedia's article describes the concept as using few words while keeping a text's meaning.
 The definition here keeps only what the reader needs,
-so cutting an aside that the reader does not need makes a text more concise.
+so cutting a needless aside makes a text more [concise](#def-conciseness).
 
 :::
 
