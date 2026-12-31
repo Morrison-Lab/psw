@@ -37,13 +37,13 @@ the average, over the [classes](@sds:def-class), of the [probability](@pds:def-p
 > The [estimate](@sds:def-estimate) is the average of these sample proportions.
 >
 > ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of that class's probability.
-> The estimated balanced accuracy is the average of these sample proportions.
+> The [estimated balanced accuracy](@lds:def-balanced-accuracy) is the average of these sample proportions.
 
 The passage discusses several estimates:
 one of each class's probability, and one of the balanced accuracy.
 In the ❌ version, the first sentence calls one class's sample proportion an estimate.
 A reader can take "the estimate" in the second sentence to mean that sample proportion,
-which is not an average of several proportions.
+which is not an average.
 The ✅ version says which estimate is the average.
 
 :::
