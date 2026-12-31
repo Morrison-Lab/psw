@@ -65,6 +65,9 @@ Follow its link for the reasons and the exceptions.
   Write "equals" or "is the same as"
   when two separately defined concepts agree,
   and link the result that proves it.
+- [Tell a definition apart from a way to compute it](defining-terms.qmd#tell-a-definition-from-a-computation). <!-- check-title-references: allow: the entry states the rule itself -->
+  Define what a quantity is,
+  and write "computes" for an [algorithm](@mcs:def-algorithm), a formula, or code that finds its value.
 - [Among equivalent definitions, define a concept by the one its name means](defining-terms.qmd#choose-the-definition-the-name-means),
   judged by the name's plain-language meaning and etymology,
   and state the others as results.
