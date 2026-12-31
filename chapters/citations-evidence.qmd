@@ -32,6 +32,110 @@ The author reviews each change to the chapter before it is published.
 
 <!-- check-page-figures: allow: this page gives rules for citing sources, and no figure shows an idea of it -->
 
+{{< slidebreak >}}
+
+::: {#def-citation}
+
+# Citation
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+In a text, a **citation** is a short label
+that points the reader to a source's details <!-- check-term-links: allow: the verb, not a point in a space -->
+in a note or in a list of references
+[@wiktionary_citation; @wikipedia_citation].
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-citation}
+
+# A name and a year
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In "Jergas and Baethge (2015) reviewed 28 studies of medical journals",
+the names and the year are a [citation](#def-citation).
+This citation leads to one entry in the list of references.
+That entry gives the title and the journal.
+
+:::
+
+::: {#exm-not-citation}
+
+# A name alone
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+In a text that cites by author and year,
+"Jergas and Baethge reviewed 28 studies of medical journals" credits the authors,
+but the sentence has no [citation](#def-citation).
+The sentence leaves out the year,
+so the reader cannot tell which of the authors' publications to look up.
+
+:::
+
+{{< slidebreak >}}
+
+A [citation](#def-citation) can also be a number in brackets.
+This book calls the entry in the list of references a "bibliography entry" or a "reference".
+@wiktionary_citation also list the entry as a meaning of "citation".
+
+{{< slidebreak >}}
+
+::: {#def-evidence}
+
+# Evidence
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+**Evidence** for a claim is one or more facts or observations <!-- check-term-links: allow: the everyday word, not the units of a data set -->
+that give a reason to believe that the claim is true
+[@wiktionary_evidence; @wikipedia_evidence].
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-evidence}
+
+# A finding that supports a claim
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+Take the claim "some references in medical journals are cited for statements that the references do not fully support". <!-- check-term-links: allow: the sentences of a paper, not logical statements -->
+A review of 28 studies that checked such references estimated
+that about one in four references was cited for a statement <!-- check-term-links: allow: a sentence of a paper, not a logical statement -->
+that the reference did not fully support [@jergas2015quotation].
+This finding is [evidence](#def-evidence) for the claim.
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-not-evidence}
+
+# A fact that shows only why a claim matters
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"Readers use references to check what a paper says" is true,
+and this fact shows why the claim about references in medical journals matters.
+The fact is not [evidence](#def-evidence) for that claim,
+because the fact gives no reason to believe that any of the references fall short.
+
+:::
+
+{{< slidebreak >}}
+
+A [citation](#def-citation) is not itself [evidence](#def-evidence).
+The citation tells the reader where to look.
+The reader must still check
+whether the source gives evidence for the claim.
+
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
 The [Quoting and crediting sources](quoting-and-crediting.qmd) chapter says how to use a source's words
@@ -876,7 +980,7 @@ so the reader knows to look at CRAN before following the advice.
 
 > Machine learning models often perform poorly on small datasets [@vapnik1998;@hawkins2004].
 
-**Improvement**: Citations provide evidence for the claim.
+**Improvement**: The [citation](#def-citation)s point the reader to sources that give [evidence](#def-evidence) for the claim. <!-- removed-content-ok: the old line said that citations are evidence, which the new definitions correct -->
 
 ## Best (citation with context)
 

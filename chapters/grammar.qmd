@@ -13,6 +13,58 @@ format:
 
 {{< include _copilot-disclaimer.qmd >}}
 
+::: {#def-grammar}
+
+# Grammar
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+<!-- def-prose-ok: a term about wording, with no mathematical form -->
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+The **grammar** of a language is the system of rules
+by which the people who use the language form its words
+and combine the words into sentences
+[@wiktionary_grammar; @wikipedia_grammar].
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-grammar}
+
+# Agreement is part of English grammar
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+"The estimates are close" follows a rule of English [grammar](#def-grammar),
+and "the estimates is close" breaks that rule.
+The rule says which form of the verb combines with a plural subject.
+
+:::
+
+::: {#exm-not-grammar}
+
+# Spelling is not part of grammar
+
+<!-- no-figure: a rule about wording, so there is nothing to plot -->
+
+American writers usually spell the word "color",
+and British writers usually spell it "colour".
+The rule that chooses between these spellings is not part of the [grammar](#def-grammar) of English.
+Both are spellings of one word,
+which combines with other words in the same way.
+
+:::
+
+{{< slidebreak >}}
+
+In linguistics, [grammar](#def-grammar) usually excludes spelling and punctuation
+[@wikipedia_grammar, introduction]. <!-- check-serial-comma: allow: a pair, not a list of three -->
+Punctuation still belongs beside grammar in a style guide,
+because punctuation shows a reader how the words of a sentence combine.
+Good style also goes further than grammar:
+when two sentences both follow the rules,
+choose the one that is easier to read.
+
 Clear grammar removes friction between your ideas and your reader.
 This chapter collects a few grammatical habits
 that consistently make scientific writing easier to read.
