@@ -48,8 +48,9 @@ Decide what to leave out before you make any slides:
    put a slide that you cut, but that a question could need,
    after the closing slide [@naegle2021slides, Rule 8].
 7. **Thank people early:**
-   name a person who helped at the start of the talk,
-   or on the slide that shows that person's work [@bourne2007talks, Rule 10].
+   at the start of the talk,
+   or on the slide that shows a person's work,
+   name the person who helped [@bourne2007talks, Rule 10].
 
 {{< slidebreak >}}
 
@@ -111,7 +112,7 @@ so the talk has at most 8 slides.
 > ✅ Message: at the two lower doses, tooth-growth cells were longer on average with orange juice than with ascorbic acid,
 > and at the highest dose the two averages were nearly equal.
 >
-> 1. *Title slide:* "Tooth-growth cells were longer with orange juice than with ascorbic acid at two of three doses of vitamin C"
+> 1. *Title slide:* "Tooth-growth cells were longer on average with orange juice than with ascorbic acid at two of three doses of vitamin C"
 > 2. "We do not know whether the source of vitamin C affects how teeth grow"
 >    - *Shows:* a photograph of a guinea pig's teeth
 > 3. "We gave `r nrow(ToothGrowth)` guinea pigs one of three doses from one of two sources"
