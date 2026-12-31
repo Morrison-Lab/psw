@@ -130,7 +130,8 @@ because the fact gives no reason to believe that any of the references fall shor
 
 A [citation](#def-citation) is not itself [evidence](#def-evidence).
 The citation tells the reader where to look.
-If there is evidence, the source holds it.
+The reader must still check
+whether the source gives evidence for the claim.
 
 Cite a source that a reader can find and trust for each claim that rests on someone else's work.
 The [Supporting claims](supporting-claims.qmd) chapter says which claims need support, and what counts as support besides a citation.
