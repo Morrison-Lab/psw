@@ -2,11 +2,13 @@
 A page whose title names a concept shows that concept's definition in a div,
 even when an earlier site defines it.
 A reader who opens a page titled "Noise" expects to learn what [noise](@sds:def-noise) is. <!-- check-term-links: allow: the first use is a quoted title, and the same line links the term -->
-A title names a concept when the whole title is a [term](defining-terms.qmd#def-term),
+A title names a concept
+when the whole title is a [term](defining-terms.qmd#def-term),
 whether or not any page defines it yet.
 A title such as "Deviations and variance" joins two such terms, <!-- check-term-links: allow: a quoted page title, not a use of the terms -->
 so the page shows both definitions.
-A title such as "Choosing a model" uses a term but names a task,
+A title such as "Choosing a model" uses a term
+but names a task,
 so a link to the term's definition is enough.
 
 Put the definition before the first definition, [result](@mcs:def-result), or passage that relies on it.
@@ -15,14 +17,17 @@ The owner is the [earliest page whose readers need it](teaching.qmd#put-each-top
 
 - **This page owns the concept:**
   put the concept's one `#def-` div here.
-  If the div is on another page, move it,
+  If the div is on another page,
+  move it,
   and link to its new place from each page that uses the term.
 - **Another page owns the concept:**
   restate the definition here in a [recall div](#restate-a-definition-in-a-recall-div), <!-- check-self-reference: allow: the link names the kind of div to use -->
   which links to the original.
-  Restate it even when the two pages use the same notation.
+  Restate it
+  even when the two pages use the same notation.
 
-Read the page's title before you replace a definition with a link.
+Read the page's title
+before you replace a definition with a link.
 When you edit a definition or a result on any page,
 list the terms that the edited line is built from.
 The page should show the definition of each one,
@@ -37,7 +42,8 @@ and the page went on to define the residual variance as the variance of the nois
 
 The sentence says how the outcome and its noise are related,
 but a reader cannot tell whether it defines the noise or states a fact about it.
-If sds owns the concept, the lds page opens with a recall div:
+If sds owns the concept,
+the lds page opens with a recall div:
 
 ✅
 
