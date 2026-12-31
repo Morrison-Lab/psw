@@ -112,7 +112,7 @@ so check whether your journal uses others:
   do not ask for a correction.
   Report the new answer in a letter or in a new paper.
 
-A retraction is not a verdict on the authors. <!-- check-term-links: allow: linked above in this passage -->
+A retraction is not a verdict on the authors.
 The Committee on Publication Ethics says that its purpose is to correct the literature
 and not to punish anyone [@cope2025retraction].
 
@@ -122,7 +122,7 @@ Two studies looked at authors who reported their own errors:
 - Fourteen authors whose papers were retracted for an honest error agreed to be interviewed.
   All of them had worried about their careers,
   and all of them said that the retraction did their reputation no harm [@hosseini2018doing, Abstract].
-- After a retraction that the authors had not reported themselves, <!-- check-term-links: allow: linked above in this passage -->
+- After a retraction that the authors had not reported themselves,
   their earlier papers lost citations,
   compared with similar papers by other authors.
   After a retraction that the authors had reported,
