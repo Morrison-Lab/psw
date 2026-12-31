@@ -42,9 +42,9 @@ The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set's estimate of
 []{#name-the-estimand-in-the-estimator}
 With the estimand defined first,
 name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition.
-Name the estimand after the verb, as in "is an estimate of its accuracy".
+Name the estimand after the verb, as in "is an estimate of its [accuracy](@lds:def-accuracy-probability)".
 An aside before the verb would [separate the subject from its verb](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside).
-Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
+Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
 A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24).
 Where the estimand is still defined later in the document, move its definition first.
 

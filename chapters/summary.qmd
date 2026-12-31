@@ -176,7 +176,7 @@ Follow its link for the reasons and the exceptions.
 - [Define the estimand before its estimator](statistical-terms.qmd#distinguish-estimands-from-estimators):
   give the two separate notation, and keep that order across the document.
 - [Name the estimand, with a link, in the first sentence of an estimator's or an estimate's definition](statistical-terms.qmd#name-the-estimand-in-the-estimator),
-  after the verb, as in "is an estimate of its accuracy",
+  after the verb, as in "is an estimate of its [accuracy](@lds:def-accuracy-probability)",
   not in an aside between the subject and the verb.
   Add no sentence there, or in a remark right after it, that explains the hat.
   Only a page that introduces the hat convention,
