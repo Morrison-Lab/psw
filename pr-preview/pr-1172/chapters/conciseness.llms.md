@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -240,6 +240,12 @@ Give the aside a sentence of its own, or move it after the clause it explains.
 > ❌ The estimator, which assumes the errors are independent, is biased for these data.
 >
 > ✅ The estimator is biased for these data, because it assumes the errors are independent.
+
+The rule also covers an [appositive](../chapters/grammar.llms.md#appositive-fronting) that renames the subject and stands between the subject and its verb.
+
+> ❌ The control group, the 52 patients who received the placebo, reported more headaches than the treatment group.
+>
+> ✅ The control group consisted of the 52 patients who received the placebo. This group reported more headaches than the treatment group.
 
 A long aside widens the gap further.
 

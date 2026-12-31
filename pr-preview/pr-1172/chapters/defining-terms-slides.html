@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 10:15:38 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 11:17:39 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -467,6 +467,25 @@
 </blockquote>
 <p>Each loss has its own definition, so the ✅ sentence links the theorem that proves they agree.</p>
 <p>Neither “is defined as” nor “equals” is an inflated copula such as “serves as”, so the rule keeps the plain verbs that <a href="../chapters/avoid-cliches.html">Avoiding clichés</a> asks for.</p>
+</section><section class="slide level2"><h4 id="tell-a-definition-from-a-computation">Tell a definition apart from a way to compute it</h4>
+<p>A definition says what a quantity is. An <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm" class="cross-site-xref">algorithm</a>, a computing formula, or a piece of code is one way to find its value. One quantity can have many such ways, and each one can be wrong, so a reader needs to know which text fixes the meaning and which text needs a check against it.</p>
+<ul>
+<li>State what the quantity is in its definition div.</li>
+<li>Put a way to compute it in a block of its own, and write “computes” there, not “is”. When the reason that this way gives the right value is not plain, prove the claim or cite a proof.</li>
+<li>When you define a <a href="#/def-term">term</a> with a sentence and equations, make both of them say what the quantity is. A recursive definition needs this care most, because its equations look like a program.</li>
+<li>Do not introduce code as the definition of a mathematical quantity.</li>
+</ul>
+<blockquote>
+<p>❌ In R, the definition of the <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value" class="cross-site-xref">absolute value</a> of a number is <code>sqrt(x^2)</code>.</p>
+<p>✅ The R code <code>sqrt(x^2)</code> computes the absolute value of a number whose square neither overflows nor underflows.</p>
+</blockquote>
+<p>The ❌ sentence makes the code the authority, so it leaves no way to say that the code is wrong. For <code>x &lt;- 1e200</code>, the code returns <code>Inf</code>, because the square is larger than the largest number that R can store. For <code>x &lt;- 1e-200</code>, it returns 0, because the square is too close to 0 for R to store. The ✅ sentence can say where the code fails, because the definition stands apart from the code.</p>
+<blockquote>
+<p>❌ The greatest common divisor of two positive integers is the last nonzero remainder in <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-euclids-algorithm" class="cross-site-xref">Euclid’s algorithm</a>.</p>
+<p>✅ The greatest common divisor of two positive integers is the largest integer that <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides" class="cross-site-xref">divides</a> both.</p>
+</blockquote>
+<p>The ❌ sentence hides the meaning. After the ✅ definition, a remark can say that Euclid’s algorithm computes the greatest common divisor.</p>
+<p>A recursive definition is still a definition when it fixes the value at every input. The <a href="https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-factorial" class="cross-site-xref">factorial</a> is one example: the factorial of 0 is 1, and the factorial of a positive integer is that integer times the factorial of the integer before it. A function in R that calls itself in the same pattern computes the factorial while R can store its value, and so does a loop that never calls itself.</p>
 </section><section class="slide level2"><h3 data-number="1.3" id="choosing-what-the-definition-rests-on">
 <span class="header-section-number">1.3</span> Choosing what the definition rests on</h3>
 </section><section class="slide level2"><h4 id="choose-the-definition-the-name-means">Among equivalent definitions, choose the one that the name means</h4>

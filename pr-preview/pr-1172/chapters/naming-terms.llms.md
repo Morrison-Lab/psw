@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ These rules cover a concept that another page or site already defines.
 
 ## 2.1 Link an earlier site’s definition instead of defining a concept again
 
-Our lab’s notes sites form a prerequisite sequence, so before you define a [term](../chapters/defining-terms.llms.md#def-term) or state a result, search for it on the same site and on each site earlier in the sequence. When one defines it, link that definition, and define the term locally only to name a difference. Two definitions of one term on two sites drift apart in notation and scope, and a reader who meets both cannot tell which one the notes mean. Search by meaning as well as by name: the same concept under another name, such as “training set” and “training data”, is a duplicate too. A reviewer of a new definition or result asks the same question, and flags a duplicate even when its name differs. The [`check-duplicate-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-duplicate-definitions) check fails a pull request that adds a definition or result whose id or name the same site or an earlier one already holds. It compares names only, so a duplicate under another name is the reviewer’s to catch. The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
+Our lab’s notes sites form a prerequisite sequence, so before you define a [term](../chapters/defining-terms.llms.md#def-term) or state a result, search for it on the same site and on each site earlier in the sequence. When one defines it, link that definition, and define the term locally only to name a difference. A page named after the concept is the exception: it also [shows the definition](#define-the-concept-in-the-title). Two definitions of one term on two sites drift apart in notation and scope, and a reader who meets both cannot tell which one the notes mean. Search by meaning as well as by name: the same concept under another name, such as “training set” and “training data”, is a duplicate too. A reviewer of a new definition or result asks the same question, and flags a duplicate even when its name differs. The [`check-duplicate-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-duplicate-definitions) check fails a pull request that adds a definition or result whose id or name the same site or an earlier one already holds. It compares names only, so a duplicate under another name is the reviewer’s to catch. The [`check-math-definitions`](https://github.com/Morrison-Lab/gha/tree/main/check-math-definitions) check flags colliding definitions across sibling repositories.
 
 > ❌ A *function* assigns one output to each input. The mean of a regression model is a function of the predictors.
 >
@@ -67,5 +67,28 @@ Sometimes a page needs another page’s definition in front of the reader, writt
 > **NOTE:**
 >
 > In this page’s notation, a [hyperplane](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-hyperplane) is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) ${{\mathopen{}\left\{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}} : \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}} \cdot \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}} + \beta_{0} = 0\right\}\mathclose{}}}$, with a nonzero [normal vector](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#def-normal-vector) $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}$.
+
+## 2.3 Show a concept’s definition on the page named after it
+
+A page whose title names a concept shows that concept’s definition in a div, even when an earlier site defines it. A reader who opens a page titled “Noise” expects to learn what [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) is. A title names a concept when the whole title is a [term](../chapters/defining-terms.llms.md#def-term), whether or not any page defines it yet. A title such as “Variance and covariance” joins two such terms, so the page shows both definitions. A title such as “Choosing a model” uses a term but names a task, so a link to the term’s definition is enough.
+
+Put the definition before the first definition, [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), or passage that relies on it. The kind of div depends on which page owns the concept. The owner is the [earliest page whose readers need it](../chapters/teaching.llms.md#put-each-topic-where-its-readers-first-need-it):
+
+- **This page owns the concept:** put the concept’s one `#def-` div here. If the div is on another page, move it, and link to its new place from each page that uses the term.
+- **Another page owns the concept:** restate the definition here in a [recall div](#restate-a-definition-in-a-recall-div), which links to the original. Restate it even when the two pages use the same notation.
+
+Read the page’s title before you replace a definition with a link. When you edit a definition or a result on any page, list the terms that the edited line is built from. The page should show the definition of each one, or link to the page that shows it. A reviewer checks the title and the edited line’s terms in the same way.
+
+The lds site has a page titled “Noise”. An edit replaced its definition of noise with a link to sds, and the page went on to define the residual variance as the variance of the noise.
+
+> ❌ An outcome $Y$ deviates from its [true mean function](https://morrison-lab.github.io/lds/chapters/first-model.html#def-true-mean-function) value ${\mu\mathopen{}\left(x\right)\mathclose{}}$ by its [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\varepsilon$.
+
+The sentence says how the outcome and its noise are related, but a reader cannot tell whether it defines the noise or states a fact about it. If sds owns the concept, the lds page opens with a recall div:
+
+✅
+
+> **NOTE:**
+>
+> The [noise](https://morrison-lab.github.io/sds/model-validation.html#def-noise) $\varepsilon$ of an outcome $Y$ at an input $x$ is the [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation-pop-mean) of $Y$ from the [true mean function](https://morrison-lab.github.io/lds/chapters/first-model.html#def-true-mean-function) value ${\mu\mathopen{}\left(x\right)\mathclose{}}$: $\varepsilon\stackrel{\text{def}}{=}Y- {\mu\mathopen{}\left(x\right)\mathclose{}}$.
 
 Back to top

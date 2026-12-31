@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -111,7 +111,7 @@ Some sources typically lack the rigor needed for scientific writing:
 - Popular press articles about scientific findings (cite the original research instead)
 - Blogs and social media posts (unless discussing public discourse or documenting specific claims made in those venues)
 - Predatory or pay-to-publish journals without genuine peer review
-- Retracted papers
+- Papers with a [retraction](../chapters/published-corrections.llms.md#def-retraction)
 
 ## 1.3 Show each side when sources disagree
 

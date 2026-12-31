@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -30,11 +30,15 @@ Table 1: The estimand and the estimator of three measures of a binary [classifi
 
 The precision of a classifier is a property of the classifier and the population it is used on. The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
 
-With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. Then add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
+With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”. Do not name the estimand in an aside between the subject and the verb, because the aside would [interrupt the clause](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
 
 > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
 >
-> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+> ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
+>
+> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$. This estimate is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that the classifier classifies correctly.
+
+The first ❌ version explains the hat and never names the estimand in its first sentence. The second ❌ version names the estimand in an aside, so the reader waits for the verb.
 
 Three places still explain the hat:
 
@@ -44,8 +48,8 @@ Three places still explain the hat:
 
 Writers and reviewers apply the rule in these steps:
 
-- **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the ❌ example, unless it is one of the three places above.
-- **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
+- **Writer**: before pushing the definition of an estimator or an estimate, read its first sentence. If that sentence does not name the estimand with a link to its definition, or names it in an aside between the subject and the verb, rewrite it. Delete a sentence in the definition, or in a remark right after it, that explains the hat, such as the one in the first ❌ example, unless it is one of the three places above.
+- **Reviewer**: for each definition of an estimator or an estimate that a pull request adds or edits, report a first sentence that does not name the estimand with a link, or that names it in an aside between the subject and the verb. Also report a sentence in the definition, or in a remark right after it, that explains the hat, unless that sentence is in one of the three places above.
 
 ## 1.2 Introduce an estimator by its formula, then its rationale
 
@@ -72,7 +76,17 @@ The rationale is usually one of these principles:
 
 When several of these principles give the same estimator, say so. When you know of no principle that gives it, and the estimator is only a convention, say that instead.
 
-The rationale matters because one estimand can have several estimators. For example, two common estimators of a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) start from the sum of squared deviations from the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean). One divides that sum by the number of observations, which gives the plug-in estimator. It is also the maximum likelihood estimator when the observations are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) with a [Gaussian distribution](https://morrison-lab.github.io/pds/random-variables.html#def-normal). The other divides it by one less than that number, which gives [an unbiased estimator](https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle) when the observations are independent and identically distributed.
+Sometimes a principle also defines the estimator, as in “the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle) of a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability)”. Then the defining expression is the principle itself, applied to the model and the data. A closed form that follows from the principle is a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), not the definition. State it after the definition with the conditions that it needs, and prove it. The definition then still holds for a model whose estimate has no closed form, and the reader sees which claim needs a proof.
+
+> ❌ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) of the observations.
+>
+> ✅ **Definition**: The maximum likelihood estimate of a probability $\prob$ is the value of $\prob$ that maximizes the likelihood of the observations.
+>
+> ✅ **[Theorem](https://morrison-lab.github.io/sds/mle-models.html#thm-bernoulli-mle)**: If the observations are independent [Bernoulli](https://morrison-lab.github.io/pds/random-variables.html#def-bernoulli) variables with probability $\prob$, and their sample mean $\outbar$ is strictly between 0 and 1, then the maximum likelihood estimate of $\prob$ is $\outbar$.
+
+When the definition gives the formula directly, as the definition of a sample mean does, the result goes the other way: it says that a principle gives that formula, and under which assumptions.
+
+The rationale matters because one estimand can have several estimators. For example, two common estimators of a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) start from the sum of squared [deviations](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) from the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean). One divides that sum by the number of observations, which gives the plug-in estimator. It is also the maximum likelihood estimator when the observations are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) with a [Gaussian distribution](https://morrison-lab.github.io/pds/random-variables.html#def-normal). The other divides it by one less than that number, which gives [an unbiased estimator](https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle) when the observations are independent and identically distributed.
 
 The next pair defines an estimate of the [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) of a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule). Balanced accuracy is the average, over the [classes](https://morrison-lab.github.io/sds/classification.html#def-class), of the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that the classifier classifies a new example of that class correctly.
 

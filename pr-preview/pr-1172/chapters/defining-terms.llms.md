@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -165,6 +165,29 @@ A sentence whose verb is the [copula](#def-copula) “is” can state a definiti
 Each loss has its own definition, so the ✅ sentence links the theorem that proves they agree.
 
 Neither “is defined as” nor “equals” is an inflated copula such as “serves as”, so the rule keeps the plain verbs that [Avoiding clichés](../chapters/avoid-cliches.llms.md) asks for.
+
+### 1.2.7 Tell a definition apart from a way to compute it
+
+A definition says what a quantity is. An [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm), a computing formula, or a piece of code is one way to find its value. One quantity can have many such ways, and each one can be wrong, so a reader needs to know which text fixes the meaning and which text needs a check against it.
+
+- State what the quantity is in its definition div.
+- Put a way to compute it in a block of its own, and write “computes” there, not “is”. When the reason that this way gives the right value is not plain, prove the claim or cite a proof.
+- When you define a [term](#def-term) with a sentence and equations, make both of them say what the quantity is. A recursive definition needs this care most, because its equations look like a program.
+- Do not introduce code as the definition of a mathematical quantity.
+
+> ❌ In R, the definition of the [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) of a number is `sqrt(x^2)`.
+>
+> ✅ The R code `sqrt(x^2)` computes the absolute value of a number whose square neither overflows nor underflows.
+
+The ❌ sentence makes the code the authority, so it leaves no way to say that the code is wrong. For `x <- 1e200`, the code returns `Inf`, because the square is larger than the largest number that R can store. For `x <- 1e-200`, it returns 0, because the square is too close to 0 for R to store. The ✅ sentence can say where the code fails, because the definition stands apart from the code.
+
+> ❌ The greatest common divisor of two positive integers is the last nonzero remainder in [Euclid’s algorithm](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-euclids-algorithm).
+>
+> ✅ The greatest common divisor of two positive integers is the largest integer that [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) both.
+
+The ❌ sentence hides the meaning. After the ✅ definition, a remark can say that Euclid’s algorithm computes the greatest common divisor.
+
+A recursive definition is still a definition when it fixes the value at every input. The [factorial](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-factorial) is one example: the factorial of 0 is 1, and the factorial of a positive integer is that integer times the factorial of the integer before it. A function in R that calls itself in the same pattern computes the factorial while R can store its value, and so does a loop that never calls itself.
 
 ## 1.3 Choosing what the definition rests on
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Use the fewest words and symbols that fix a term exactly](../chapters/defining-terms.llms.md#make-a-definition-concise): build on terms that are already defined, and link them, instead of spelling them out again.
 
 - [Say in prose whether “is” defines or asserts](../chapters/defining-terms.llms.md#say-whether-is-defines-or-asserts). Outside a definition div, write “is defined as” to restate a definition, and link that definition. Write “equals” or “is the same as” when two separately defined concepts agree, and link the result that proves it.
+
+- [Tell a definition apart from a way to compute it](../chapters/defining-terms.llms.md#tell-a-definition-from-a-computation). Define what a quantity is, and write “computes” for an [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm), a formula, or code that finds its value.
 
 - [Among equivalent definitions, define a concept by the one its name means](../chapters/defining-terms.llms.md#choose-the-definition-the-name-means), judged by the name’s plain-language meaning and etymology, and state the others as results.
 
@@ -98,6 +100,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Put a definition restated in local notation in a recall div](../chapters/naming-terms.llms.md#restate-a-definition-in-a-recall-div): a `.recall` div titled “Recall:” and the term, which links the original `#def-` div.
 
+- When a page’s whole title names a concept, or two concepts joined by “and”, [show each concept’s definition on the page](../chapters/naming-terms.llms.md#define-the-concept-in-the-title) before anything that relies on it. When the page is the earliest one whose readers need the concept, put its one `#def-` div there, moving it if another page has it, and link to it from each other page that uses the term. Otherwise, restate the definition in a recall div that links to the original, even in the same notation. When the title only uses a term, as “Choosing a model” does, a link to its definition is enough. Read the page’s title before you replace a definition with a link. When you edit a definition or a result on any page, check that the page shows, or links to, the definition of each term that the edited line is built from.
+
 - [State a defined quantity’s expression, and then read it aloud in a sentence](../chapters/defining-terms.llms.md#give-a-defined-quantity-its-expression-and-its-prose-reading) that says the same as the expression. A term with no mathematical form needs only the prose.
 
 - [Give an activity and the quality of doing it separate definitions](../chapters/defining-terms.llms.md#define-an-activity-separately-from-doing-it-well): define “fitting” on its own, and define “a good fit” with the quantity that measures it and the threshold or ordering to apply.
@@ -110,9 +114,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
 
-- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), and add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), as in “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”, not in an aside between the subject and the verb. Add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
 
-- [Define an estimator or an estimate by its own formula in the data](../chapters/statistical-terms.llms.md#introduce-an-estimator), not as another named one. After the definition, name the principle that gives the estimator, such as [maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle), state what that principle assumes, and give what is known about the estimator’s [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE). Then compute it from real data.
+- [Define an estimator or an estimate by its own formula in the data](../chapters/statistical-terms.llms.md#introduce-an-estimator), not as another named one. When a principle defines the estimator, as in “the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle)”, define it by that principle, and state its closed form as a result with a proof. After the definition, name the principle that gives the estimator, such as [maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle), state what that principle assumes, and give what is known about the estimator’s [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE). Then compute it from real data.
 
 - [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
 
@@ -302,6 +306,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Write a direct proof](../chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) rather than a proof by contradiction, where a direct proof will do.
 
+- [Open a proof with its main idea](../chapters/theorems.llms.md#state-a-proofs-main-idea-first), in one sentence: the fact from which the rest follows by standard steps. State the fact itself, not “the idea of this proof is …”. Build the shortest complete proof from that sentence: add a step only when it answers a question that the reader would ask, and still show each operation. When a proof needs two ideas, open each part with its own. Before you repair a proof, write down the idea of the old version, and change only the step that fails. If the idea itself fails, tell your coauthors why before you replace it, and then tell them what the new proof leaves out. A proof that only cites a solution or another result needs no such sentence, but the solution of its own exercise opens with the idea.
+
 - [State a step that a reader could reuse as a result of its own](../chapters/theorems.llms.md#cite-each-reusable-step-as-its-own-result), and cite it instead of deriving it inside a proof or a solution.
 
 - [State a case of a standard result in that result’s words and symbols](../chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it), and cite the standard result instead of deriving it again.
@@ -466,7 +472,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Let the subject of a sentence be the person or object that acts](../chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause), not a whole clause: “This review does not check whether …”, not “Whether … is not settled by this review”.
 - [Use the active voice](../chapters/conciseness.llms.md#write-in-the-active-voice) unless the actor is unknown, does not matter, or would be a vague “someone”. The passive is also fine when the paragraph is about the receiver of the action and the sentence is easier to follow with that receiver as its subject.
 - [Mention yourself only where a sentence needs an actor](../chapters/conciseness.llms.md#keep-the-writer-out-of-the-way), such as for a request or a decision that you made.
-- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
+- [Do not interrupt a clause with an aside](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Such an aside can be a phrase that renames the subject and stands between the subject and its verb. Give the aside a sentence of its own, or move it after the clause that it explains. A short pointer to a source, such as “(Figure 2)”, can stay where it is.
 - [Give items with the same role the same grammatical form](../chapters/conciseness.llms.md#express-coordinate-ideas-in-parallel-form): “fast, accurate, and validated”, not “fast, accurate, and has been validated”.
 - [Start a sentence from what the reader already knows](../chapters/conciseness.llms.md#start-a-sentence-from-what-the-reader-already-knows), and end it with the new information. [Put the claim to remember last](../chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end), after any qualification.
 - [Connect each sentence to the one before it](../chapters/conciseness.llms.md#connect-each-sentence-to-the-one-before): a sentence that shares nothing with the text before it is a [non sequitur](../chapters/supporting-claims.llms.md#avoid-non-sequiturs), so link it or move it.
@@ -612,7 +618,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [For each limitation](../chapters/manuscript-submission.llms.md#limitations), say what the problem was in this study and which finding it affects. Give the likely direction and size of the error, and say what you did about it. Put the most serious limitation first, and in the abstract too if it could change the main finding. Leave out a limitation that every study shares. Then change the Conclusions to fit.
 - [Call a causal aim causal](../chapters/manuscript-submission.llms.md#causal-claims), with the assumptions that it needs, and report the association in the Results as an estimate. If the study did not randomize, use a causal verb there only in a sentence that names the assumptions.
 
-## 4.5 Peer review of a manuscript
+## 4.5 Review and correction of a paper
 
 ### 4.5.1 Peer reviews
 
@@ -632,6 +638,20 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Revise a sentence that a reviewer misread](../chapters/answering-reviewers.llms.md#decide-what-to-change), even when you believe that it was clear.
 - [Run an analysis that a reviewer asks for](../chapters/answering-reviewers.llms.md#decide-what-to-change) when it is feasible, and report it in the paper as an analysis that you did not plan. Give your reason when you disagree or decline.
 - [Stay polite to every reviewer](../chapters/answering-reviewers.llms.md#decide-what-to-change), and write to the editor separately about a reviewer who seems unfair. If a review makes you angry, write the response twice, and send only the later version.
+
+### 4.5.3 Corrections to a published paper
+
+These rules cover honest errors in a paper that you wrote. Follow the journal’s own policy wherever it differs from them.
+
+- [Tell the editor as soon as you confirm the error](../chapters/published-corrections.llms.md#tell-the-editor), before you have found everything that it changes. If you cannot check it because the data or the code is gone, tell the editor what is missing. Tell your coauthors before the editor, but do not wait for a coauthor who disagrees or does not answer. Give the paper, the error, its effect so far, and whether all the authors agree. Ask for a remedy if you know enough to choose one:
+  - If the main findings keep their direction and what they imply stands, ask for a [correction notice](../chapters/published-corrections.llms.md#def-correction-notice), even when many numbers change.
+  - If an honest error makes a major change to a main finding or a conclusion, but the study’s methods are still sound, ask the journal to retract the paper and publish a corrected version.
+  - If the study can no longer support its findings, ask for a [retraction](../chapters/published-corrections.llms.md#def-retraction).
+  - If nothing was wrong when you published, but new data or a better method changed your answer, report the new answer in a letter or a new paper instead.
+  - If you cannot tell which case fits, describe the change to the editor, and ask which remedy fits.
+- [Find everything that an error in your published paper changes](../chapters/published-corrections.llms.md#find-what-the-error-changes). Keep a copy of the published data, code, and output. If the error is in the data or the code, run the whole analysis again. Compare every number, table, and figure with the correct output, and reread each sentence that rests on a number that changed. Include the abstract and the supplement. Look for other errors, also in other work that used the same data or code, and ask someone who did not write the code to repeat the main analysis. If part of the data or the code is missing, tell the editor which numbers you could not check.
+- [Word a correction notice so that a reader can replace the error](../chapters/published-corrections.llms.md#word-the-notice). If the publisher made the error, ask to check the notice that the journal writes. If the journal has a form, use it, and add whatever this entry asks for that the form leaves out. Cite the paper, name the cause, and give the place, the old text, and the right text of each change. If the paper gave an estimate with an interval, correct the estimate and the interval. Say which conclusions change, which ones stand, and why. If a main estimate is now much smaller or its interval now includes zero, choose the remedy again, and if a correction notice still fits, say in the notice that the evidence for the conclusion is weaker. Say what else you checked, and where the corrected data and code are. Thank the person who found the error, if that person is not an author, and give the name only with permission. Do not call the error minor, blame a person, or apologize in more than one sentence. Check every number and quotation in the notice. If the journal asks you to write or check a retraction, say that readers should no longer rely on the paper, give the same items as far as they apply, say which findings the study cannot support, and why, and cite the corrected version if there is one.
+- [Correct every copy that you control](../chapters/published-corrections.llms.md#correct-every-copy). Examples are a preprint, a shared dataset, a web page, and another of your papers. Mark each copy as wrong at once, and add a link to the notice when the journal publishes it. Leave the old data and code in place, with a warning, unless they must not be public. Date the change on a web page. Send the notice to the people who you know have used the finding, and say which of their sentences it affects. Cite the corrected version from then on, and cite a retracted paper only to discuss its retraction, in a sentence that says it was retracted.
 
 ## 4.6 Research proposals
 

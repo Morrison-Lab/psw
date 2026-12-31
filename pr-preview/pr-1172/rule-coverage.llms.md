@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 10:15:38 (PST)
+Last modified: 2026-12-31 11:17:39 (PST)
 
 > **NOTE:**
 >
@@ -25,12 +25,13 @@ Each rule is in one of three groups:
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | 0 | 1 | 3 |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
-| [Conciseness](chapters/conciseness.llms.md) | 2 | 14 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 8 | 13 |
+| [Conciseness](chapters/conciseness.llms.md) | 3 | 13 | 5 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 9 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
@@ -40,7 +41,7 @@ Each rule is in one of three groups:
 | [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
-| [Naming terms](chapters/naming-terms.llms.md) | 4 | 0 | 3 |
+| [Naming terms](chapters/naming-terms.llms.md) | 4 | 1 | 3 |
 | [Mathematical notation](chapters/notation.llms.md) | 11 | 7 | 5 |
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
@@ -58,11 +59,11 @@ Each rule is in one of three groups:
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
 | [Writing for teaching](chapters/teaching.llms.md) | 2 | 5 | 10 |
-| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 4 |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | 6 | 2 | 5 |
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **155** | **230** | **137** |
+| **All chapters** | **156** | **232** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -74,6 +75,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 |:---|:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Lay out the response](chapters/answering-reviewers.llms.md#lay-out-the-response) | An answer in the same style as the reviewer’s comment above it |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Word the notice so that a reader can replace the error](chapters/published-corrections.llms.md#word-the-notice) | A correction notice that gives no old value or no new value, or that says nothing about the conclusions |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Open with a summary of the manuscript](chapters/peer-reviews.llms.md#summarize-the-manuscript) | A review whose first paragraph names nothing from the manuscript |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Put the most important comments first](chapters/peer-reviews.llms.md#important-comments-first) | A review with no numbered comments |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Give the authors what they need to answer each comment](chapters/peer-reviews.llms.md#answerable-comments) | A comment that names no page, line, table, or figure |
@@ -105,7 +107,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Conciseness](chapters/conciseness.llms.md) | [Make the actor the subject, not a clause](chapters/conciseness.llms.md#make-the-actor-the-subject-not-a-clause) | A sentence that opens with “Whether” or “That” and has no comma after the clause |
 | [Conciseness](chapters/conciseness.llms.md) | [Put the emphatic words at the end](chapters/conciseness.llms.md#put-the-emphatic-words-at-the-end) | A sentence that ends with a weak phrase, such as “as well” |
 | [Conciseness](chapters/conciseness.llms.md) | [Limit complex sentence structures](chapters/conciseness.llms.md#limit-complex-sentence-structures) | A sentence with more than two dependent clauses, found by a grammar parser |
-| [Conciseness](chapters/conciseness.llms.md) | [Do not interrupt a clause with an aside](chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside) | A long aside between a subject and its verb |
 | [Conciseness](chapters/conciseness.llms.md) | [Write about the subject, not about the text](chapters/conciseness.llms.md#write-about-the-subject-not-about-the-text) | “this section describes” and similar phrases |
 | [Conciseness](chapters/conciseness.llms.md) | [Say something in every block](chapters/conciseness.llms.md#say-something-in-every-block) | A block whose only text is a link or a cross-reference |
 | [Conciseness](chapters/conciseness.llms.md) | [Keep the writer out of the way](chapters/conciseness.llms.md#keep-the-writer-out-of-the-way) | “I think”, “we believe”, and similar phrases |
@@ -117,6 +118,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term by what it is, not by what it does](chapters/defining-terms.llms.md#define-by-what-it-is) | A definition that says “is used to” and names no category |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Name a function’s inputs as arguments, and make the analyst’s choice the subject](chapters/defining-terms.llms.md#definition-arguments-and-choices) | “varies” or “is fixed” in a definition |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a term directly, not as a modification of another term](chapters/defining-terms.llms.md#define-a-term-directly) | “with … replaced by” in a `#def-` div |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Tell a definition apart from a way to compute it](chapters/defining-terms.llms.md#tell-a-definition-from-a-computation) | The words “definition of” just before a code block |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a count its own symbol](chapters/defining-terms.llms.md#give-a-count-its-own-symbol) | A fraction whose numerator is a sum with no symbol of its own |
@@ -204,6 +206,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Keep subscripts under control](chapters/mathematical-writing.llms.md#keep-subscripts-under-control) | A subscript on a subscript |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Choose the voice and the person](chapters/mathematical-writing.llms.md#choose-the-voice-and-the-person) | “I” in a mathematical argument |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | [Use the present tense](chapters/mathematical-writing.llms.md#use-the-present-tense) | “we will show” and similar phrases |
+| [Naming terms](chapters/naming-terms.llms.md) | [Show a concept’s definition on the page named after it](chapters/naming-terms.llms.md#define-the-concept-in-the-title) | A page whose title is the title of a `#def-` div on another page, with no `#def-` or `.recall` div for it |
 | [Mathematical notation](chapters/notation.llms.md) | [Constraining a complicated middle term](chapters/notation.llms.md#constraining-a-complicated-middle-term) | A chain of inequalities with a long middle term |
 | [Mathematical notation](chapters/notation.llms.md) | [Writing a minimizer with arg min](chapters/notation.llms.md#writing-a-minimizer-with-arg-min) | “=” before an arg min, for a reader to judge |
 | [Mathematical notation](chapters/notation.llms.md) | [Naming covariate groups and outcome classes](chapters/notation.llms.md#naming-covariate-groups-and-outcome-classes) | “class” beside a covariate, or “group” beside an outcome |
@@ -312,6 +315,9 @@ Only a reader can judge whether a passage follows these rules.
 | Chapter | Rule |
 |:---|:---|
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Decide what to change](chapters/answering-reviewers.llms.md#decide-what-to-change) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Tell the editor as soon as you confirm the error](chapters/published-corrections.llms.md#tell-the-editor) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Find everything that the error changes](chapters/published-corrections.llms.md#find-what-the-error-changes) |
+| [Correcting a published paper](chapters/published-corrections.llms.md) | [Correct every copy that you control](chapters/published-corrections.llms.md#correct-every-copy) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Accept only a review that you can do well](chapters/peer-reviews.llms.md#accept-only-if-able) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Read the whole manuscript before you comment](chapters/peer-reviews.llms.md#read-the-whole-manuscript) |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | [Ask only for work that the manuscript’s claims need](chapters/peer-reviews.llms.md#needed-work-only) |
@@ -435,6 +441,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [State every hypothesis that the result needs](chapters/theorems.llms.md#state-every-hypothesis-that-the-result-needs) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Repeat the wording of parallel results, then point out the difference](chapters/theorems.llms.md#repeat-the-wording-of-parallel-results-then-point-out-the-difference) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Choose the proof that fits the claim](chapters/theorems.llms.md#choose-the-proof-that-fits-the-claim) |
+| [Writing theorems and proofs](chapters/theorems.llms.md) | [State a proof’s main idea first](chapters/theorems.llms.md#state-a-proofs-main-idea-first) |
 | [Writing theorems and proofs](chapters/theorems.llms.md) | [Frame a result as a case of a standard result, and cite it](chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it) |
 | [Word choice](chapters/word-choice.llms.md) | [Check a sentence again after you make it more precise](chapters/word-choice.llms.md#recheck-precise-sentences) |
 | [Word choice](chapters/word-choice.llms.md) | [Choose each preposition on purpose](chapters/word-choice.llms.md#choose-each-preposition-on-purpose) |
