@@ -57,8 +57,8 @@ which combines with other words in the same way.
 
 {{< slidebreak >}}
 
-According to @wikipedia_grammar [introduction],
-linguists usually leave spelling and punctuation out of [grammar](#def-grammar). <!-- check-serial-comma: allow: a pair, not a list of three -->
+In linguistics, [grammar](#def-grammar) usually excludes spelling and punctuation
+[@wikipedia_grammar, introduction]. <!-- check-serial-comma: allow: a pair, not a list of three -->
 Punctuation still belongs beside grammar in a style guide,
 because punctuation shows a reader how the words of a sentence combine.
 Good style also goes further than grammar:
