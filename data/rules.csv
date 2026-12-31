@@ -370,6 +370,7 @@ absolute-and-relative,Give absolute effects beside relative ones,reporting-stati
 percentage-points,Say whether a change is in percentage points or in percent,reporting-statistics.qmd,percentage-points,2026-12-25,psw#953,,,,"A change between two percentages that is given with ""%"" and no ""percentage points"""
 interval-misreadings,Describe a confidence interval without misreading it,reporting-statistics.qmd,interval-misreadings,2026-12-25,psw#956,,,,"""95% probability"" beside a confidence interval"
 bayesian-analysis,Report a Bayesian analysis in full,reporting-statistics.qmd,bayesian-analysis,2026-12-25,psw#956,,,,"""confidence interval"" in a Bayesian analysis, or an analysis with no stated priors"
+simulation-study,Report a simulation study in full,reporting-statistics.qmd,simulation-study,2026-12-30,psw#1153,,,,A page that reports a simulation and never names a Monte Carlo standard error
 answer-the-call,Answer the call's questions where a reviewer looks for them,research-proposals.qmd,answer-the-call,2026-12-28,psw#1101,,,,no
 summary-page,Write the one-page summary first,research-proposals.qmd,summary-page,2026-12-28,psw#1101,,,,no
 aim-products,Name what each aim will produce,research-proposals.qmd,aim-products,2026-12-28,psw#1101,,,,"An aim that starts with ""explore"" or ""investigate"""
