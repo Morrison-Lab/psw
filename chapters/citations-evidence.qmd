@@ -976,7 +976,7 @@ so the reader knows to look at CRAN before following the advice.
 
 > Machine learning models often perform poorly on small datasets [@vapnik1998;@hawkins2004].
 
-**Improvement**: The citations point the reader to sources that give [evidence](#def-evidence) for the claim.
+**Improvement**: The [citation](#def-citation)s point the reader to sources that give [evidence](#def-evidence) for the claim. <!-- removed-content-ok: the old line said that citations are evidence, which the new definitions correct -->
 
 ## Best (citation with context)
 
