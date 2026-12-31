@@ -205,6 +205,12 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
+### Tell a definition apart from a way to compute it {#tell-a-definition-from-a-computation}
+
+{{< include defining-terms/tell-a-definition-from-a-computation.qmd >}}
+
+{{< slidebreak >}}
+
 ## Choosing what the definition rests on {#choosing-what-the-definition-rests-on}
 
 ### Among equivalent definitions, choose the one that the name means {#choose-the-definition-the-name-means}

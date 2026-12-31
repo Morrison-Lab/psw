@@ -76,7 +76,7 @@ start-a-sentence-from-what-the-reader-already-knows,Start a sentence from what t
 connect-each-sentence-to-the-one-before,Connect each sentence to the one before it,conciseness.qmd,connect-each-sentence-to-the-one-before,2026-12-10,psw#804,Quantity Manner,,,no
 express-coordinate-ideas-in-parallel-form,Express coordinate ideas in parallel form,conciseness.qmd,express-coordinate-ideas-in-parallel-form,2026-10-29,psw#418,Quantity Manner,,,no
 limit-complex-sentence-structures,Limit complex sentence structures,conciseness.qmd,limit-complex-sentence-structures,2026-06-18,psw#36,Quantity Manner,,,"A sentence with more than two dependent clauses, found by a grammar parser"
-do-not-interrupt-a-clause-with-an-aside,Do not interrupt a clause with an aside,conciseness.qmd,do-not-interrupt-a-clause-with-an-aside,2026-11-11,psw#581,Quantity Manner,,,A long aside between a subject and its verb
+do-not-interrupt-a-clause-with-an-aside,Do not interrupt a clause with an aside,conciseness.qmd,do-not-interrupt-a-clause-with-an-aside,2026-11-11,psw#581,Quantity Manner,,check-def-commentary,
 write-about-the-ideas-not-the-document,"Write about the ideas, not the document",conciseness.qmd,write-about-the-ideas-not-the-document,2026-10-16,psw#231,Relation,,check-self-reference,
 write-about-the-subject-not-about-the-text,"Write about the subject, not about the text",conciseness.qmd,write-about-the-subject-not-about-the-text,2026-10-05,psw#103,Relation,,,"""this section describes"" and similar phrases"
 say-something-in-every-block,Say something in every block,conciseness.qmd,say-something-in-every-block,2026-12-23,psw#905,Relation,,,A block whose only text is a link or a cross-reference
@@ -97,6 +97,7 @@ definition-arguments-and-choices,"Name a function's inputs as arguments, and mak
 define-a-term-directly,"Define a term directly, not as a modification of another term",defining-terms.qmd,define-a-term-directly,2026-12-29,psw#1108,Manner,,,"""with ... replaced by"" in a `#def-` div"
 make-a-definition-concise,Make a definition as concise as possible,defining-terms.qmd,make-a-definition-concise,2026-12-29,psw#1108,Quantity,,,no
 say-whether-is-defines-or-asserts,"Say in prose whether ""is"" defines or asserts",defining-terms.qmd,say-whether-is-defines-or-asserts,2026-12-29,psw#1108,Manner,,,no
+tell-a-definition-from-a-computation,Tell a definition apart from a way to compute it,defining-terms.qmd,tell-a-definition-from-a-computation,2026-12-31,psw#1173,Manner,,,"The words ""definition of"" just before a code block"
 choose-the-definition-the-name-means,"Among equivalent definitions, choose the one that the name means",defining-terms.qmd,choose-the-definition-the-name-means,2026-12-10,psw#795,Quantity,shared/writing/informal-definitions.md,,no
 explain-the-name,Say what a name refers to when the definition does not show it,defining-terms.qmd,explain-the-name,2026-12-30,psw#1146,Quantity,,,no
 implicit-or-generative-definition,Define a set by one of the two kinds of description,defining-terms.qmd,implicit-or-generative-definition,2026-12-16,psw#828,Quantity,,,no
