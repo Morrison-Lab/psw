@@ -41,9 +41,10 @@ Two kinds of file keep their wrong values:
 
 <!-- no-figure: the example compares lines of a data file; it has no data to plot -->
 
-The iris data give four measurements, in centimeters, of each of 150 flowers.
-The UCI Machine Learning Repository shares them in a file named [`iris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data).
-The repository's [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say that two of its rows differ from the paper by R. A. Fisher that published the data.
+R's [`iris` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/iris.html) give four measurements, in centimeters, of each of 150 flowers.
+The UCI Machine Learning Repository shares the same data in a file named [`iris.data`](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data).
+The repository's [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say
+that two rows of the file differ from the paper that first published the data.
 The notes give the right values,
 but the file still had the wrong ones on December 31, 2026:
 
