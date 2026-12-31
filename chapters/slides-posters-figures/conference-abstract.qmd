@@ -4,8 +4,8 @@ you usually submit an abstract first.
 The reviewers see only the abstract,
 and a common reason for rejection is failing to follow the conference's instructions [@miller2023abstract].
 For much research, nothing longer than the abstract ever appears:
-a review that combined 425 studies of biomedical abstracts
-estimated that 37.3% of the abstracts (95% CI, 35.3% to 39.3%) were later published in full [@scherer2018abstracts]. <!-- check-hardcoded-values: allow: the estimate that the cited review reports -->
+a review of studies that followed biomedical abstracts
+estimated that only 46.4% of the abstracts were published in full within 10 years [@scherer2018abstracts]. <!-- check-hardcoded-values: allow: the estimate that the cited review reports -->
 So write an abstract that a reader can judge without the talk, the poster, or a paper.
 
 If the conference asks for a full paper instead,
@@ -29,7 +29,8 @@ with the conference's headings and limit in place of the journal's.
 A conference abstract needs these rules too:
 
 - **Give the results that you have:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-  report the main number with its interval.
+  state the main finding,
+  and if it has a main number, give that number with its interval.
   Do not write "results will be discussed", <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   because a reviewer cannot judge a result that the abstract does not give. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 - **Say when the results are not final:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
@@ -37,23 +38,23 @@ A conference abstract needs these rules too:
   the number that you plan to have,
   and what could still change.
 - **Keep a running trial's results confidential:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-  if a randomized trial has not finished,
-  leave out its results unless its data monitoring committee has released them. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  if a randomized trial has not reached its planned primary analysis,
+  leave out its results unless its data monitoring committee has agreed to release them. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   Early results are unreliable, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   and knowing them can change who joins the trial and how they are treated [@fleming2008interim].
   Describe the design and the number of people enrolled instead.
 - **Say so when you have no results:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   if the conference accepts such work,
   give the question, the design, and the analysis that you plan,
-  and do not predict the finding.
+  and do not write as if you had the finding.
+  You may state your hypothesis.
   If the conference requires results, <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   submit a part of the work that is finished,
   or wait for a later conference.
 - **Match the title to the results:** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   state the finding in the title when the results are final. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-  When they are not,
-  name the question and the design,
-  and say that the results are early. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+  Otherwise, name the question and the design.
+  If the abstract gives early results, say in the title that they are early. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 - **Cut the background first:**
   when the abstract is too long,
   shorten the background,
@@ -79,8 +80,9 @@ Before you submit, get the approval of every author.
 
 After the conference accepts the abstract, compare it with each later version of the work:
 
-- Give both numbers and the reason for the change
-  if a number in the talk, the poster, or the paper differs from the abstract.
+- If the main number has changed,
+  or another number that affects the finding,
+  give the old number, the new number, and the reason for the change.
 - When you submit the paper,
   cite the abstract,
   and [tell the editor about it](manuscript-submission.qmd#cover-letter).
@@ -112,6 +114,8 @@ all_difference <- all_test$estimate[[1]] - all_test$estimate[[2]]
 
 early_days <- subset(airquality, Month <= 7)
 early_measured <- subset(early_days, !is.na(Ozone))
+early_unmeasured <- subset(early_days, is.na(Ozone))
+june_unmeasured <- subset(early_unmeasured, Month == 6)
 early_warm <- subset(early_measured, Temp >= 80)
 early_cooler <- subset(early_measured, Temp < 80)
 early_test <- t.test(early_warm$Ozone, early_cooler$Ozone)
@@ -137,7 +141,7 @@ and it accepts early results. <!-- check-term-links: allow: the findings of a st
 
 <!-- separate the two abstracts -->
 
-> ✅ **Ozone on warm and cooler days in New York, May to September 1973: early results** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+> ✅ **Comparison of ozone on warm and cooler days in New York, May to July 1973: early results** <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 >
 > *Question:* Is ozone higher on days that reach 80 °F than on cooler days, and by how much?
 >
@@ -146,8 +150,9 @@ and it accepts early results. <!-- check-term-links: allow: the findings of a st
 > The study will cover `r n_days` days.
 >
 > *Results:* These results cover the first `r nrow(early_days)` days, May 1 to July 31. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
-> Ozone was measured on `r nrow(early_measured)` of them.
-> It averaged `r sprintf("%.1f", early_test$estimate[[1]])` parts per billion on the `r nrow(early_warm)` warm days
+> Ozone was measured on `r nrow(early_measured)` of them,
+> and `r nrow(june_unmeasured)` of the `r nrow(early_unmeasured)` days without a measurement were in June.
+> Ozone averaged `r sprintf("%.1f", early_test$estimate[[1]])` parts per billion on the `r nrow(early_warm)` warm days
 > and `r sprintf("%.1f", early_test$estimate[[2]])` on the `r nrow(early_cooler)` cooler days.
 > We estimated a difference of `r sprintf("%.1f", early_difference)` parts per billion
 > (95% CI, `r sprintf("%.1f", early_test$conf.int[[1]])` to `r sprintf("%.1f", early_test$conf.int[[2]])`).
@@ -162,13 +167,15 @@ and its title claims a cause that the study cannot show.
 Nearly half of its text is background.
 The ✅ abstract gives the main number with its interval,
 says how much of the study the number covers,
-and names the question in its title instead of a finding that could change.
+and names the question and the design in its title instead of a finding that could change.
 
-By the time of the conference, the team has all `r n_days` days.
+By the time of the conference, all `r n_days` days of the study have passed.
 The poster gives the final estimate, and beside it a note about the abstract:
 
-> Our abstract reported a difference of `r sprintf("%.1f", early_difference)` parts per billion, from the days through July 31.
-> With all the days through September 30,
-> the estimate is `r sprintf("%.1f", all_difference)` (95% CI, `r sprintf("%.1f", all_test$conf.int[[1]])` to `r sprintf("%.1f", all_test$conf.int[[2]])`).
+> Our abstract estimated that ozone averaged `r sprintf("%.1f", early_difference)` parts per billion higher on warm days than on cooler days
+> (95% CI, `r sprintf("%.1f", early_test$conf.int[[1]])` to `r sprintf("%.1f", early_test$conf.int[[2]])`),
+> from the `r nrow(early_measured)` days measured through July 31.
+> We now have `r nrow(all_measured)` measured days, through September 30,
+> and the estimate is `r sprintf("%.1f", all_difference)` (95% CI, `r sprintf("%.1f", all_test$conf.int[[1]])` to `r sprintf("%.1f", all_test$conf.int[[2]])`).
 
 :::
