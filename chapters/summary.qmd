@@ -1111,12 +1111,12 @@ Follow its link for the reasons and the exceptions.
   and share the code and the data.
   Call its interval a credible interval.
 - [Report the aims, the data-generating processes, the estimands, the methods, and the performance measures](reporting-statistics.qmd#simulation-study) of a [simulation study](@sds:def-simulation-study).
-  Say why you chose the number of replications,
-  give a Monte Carlo standard error for each performance estimate,
+  Say why you chose the number of [replications](@sds:def-replication),
+  give a [Monte Carlo standard error](@sds:def-monte-carlo-standard-error) for each performance estimate,
   or the largest one if they would crowd a table,
   and count the replications where a method gave no usable answer.
-  Share the code and the seed.
-  Limit each conclusion to the processes that you simulated,
+  Share the code and the [seed](@sds:def-seed).
+  Limit each conclusion to the processes that you simulated, <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
   and report the ones where the method that you recommend did worse.
 
 {{< slidebreak >}}

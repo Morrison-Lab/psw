@@ -10,10 +10,10 @@ in the order that @morris2019using propose:
   Say what question the simulation answers.
 - **Data.**
   Give each [data-generating process](@sds:def-data-generating-process),
-  with its distributions, its parameter values, and its sample sizes.
+  with its [distribution](@pds:def-distribution)s, its [parameter](@lds:def-parameter) values, and its sample sizes.
   Say why you chose those values.
-- **Estimands.**
-  Name the [estimand](@sds:def-estimand),
+- **[Estimands](@sds:def-estimand).**
+  Name the estimand,
   which is the quantity that the methods estimate.
   If the methods do something else, such as test a hypothesis,
   name that target instead.
@@ -50,14 +50,14 @@ Then give the facts that show how far a reader can trust the numbers:
 
 Many published studies leave these facts out.
 @siepe2024simulation reviewed 100 simulation studies
-from three psychology methods journals, published in 2021 and 2022:
+that three psychology methods journals published in 2021 and 2022:
 
 - 8% gave a reason for the number of replications;
 - 23% showed how uncertain their performance estimates were;
 - 19% reported whether the methods gave usable answers;
 - 36% had code that the reviewers could open.
 
-Limit each conclusion to the data-generating processes that you simulated.
+Limit each conclusion to the data-generating processes that you simulated. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
 Report the ones where the method that you recommend did worse,
 as well as the ones where it did better.
 
@@ -77,7 +77,7 @@ For each p in 0.1, 0.3, 0.5, in that order, after one set.seed(2026):
 Exact coverage, from dbinom(0:20, 20, p): Wald 87.6, 94.7, 95.9; Wilson 95.7, 97.5, 95.9.
 -->
 
-A study compares two 95% [confidence interval](defining-terms.qmd#def-confidence-interval)s for a proportion:
+A study compares two 95% [confidence interval](defining-terms.qmd#def-confidence-interval)s for a [proportion](@mds:def-proportion):
 the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable].
 
 > ❌ We simulated data and computed both intervals.
@@ -88,18 +88,18 @@ the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable
 >
 > - **Aim:** We asked how often each 95% interval contains the true proportion
 >   when the sample is small.
-> - **Data:** Each simulated dataset held 20 independent yes-or-no answers,
+> - **Data:** Each simulated dataset held 20 [independent](@pds:def-indpt) yes-or-no answers,
 >   a small sample for a proportion.
->   The probability of a "yes" was 10%, 30%, or 50%,
+>   The [probability](@pds:def-probability) of a "yes" was 10%, 30%, or 50%,
 >   to go from a rare answer to an even split.
-> - **Estimand:** the probability of a "yes".
+> - **[Estimand](@sds:def-estimand):** the probability of a "yes".
 > - **Methods:** the Wald interval, because it is the simplest,
 >   and Wilson's interval,
 >   because it keeps a positive width even when no answer is a "yes".
 > - **Performance measure:** the [coverage probability](@sds:def-coverage-probability),
 >   which is the probability that the interval contains the true proportion.
 >   The ideal value is 95%.
-> - **Replications:** We simulated 10,000 datasets for each probability,
+> - **[Replications](@sds:def-replication):** We simulated 10,000 datasets for each probability,
 >   and used the same datasets for both methods.
 >   We wanted every Monte Carlo standard error to be at most 0.5 percentage points, <!-- check-term-links: allow: percentage points are units, not points in a space -->
 >   and 10,000 replications guarantee that for any coverage.
@@ -110,9 +110,9 @@ the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable
 >   and in none with a probability of 50%.
 >   We kept these datasets,
 >   and counted each of those intervals as one that misses the true proportion.
-> - **Code:** The supplement has the R code (version 4.6.2) and the seed.
+> - **Code:** The supplement has the R code (version 4.6.2) and the [seed](@sds:def-seed).
 >
-> @tbl-simulation-coverage gives the results.
+> @tbl-simulation-coverage gives the results. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
 > When the probability was 10%,
 > the coverage of the Wald interval was far below 95%,
 > and the coverage of Wilson's interval was close to it.
@@ -139,7 +139,7 @@ the [Wald interval](@sds:def-wald-ci) and Wilson's interval [@wilson1927probable
 
 The ❌ version gives only the setting where Wilson's interval did best.
 It does not say what that setting was,
-and it draws a conclusion about every setting.
+and it draws a conclusion about every setting. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
 A reader of the ✅ version can repeat the simulation,
 and can see that neither interval was the better one at every probability.
 
