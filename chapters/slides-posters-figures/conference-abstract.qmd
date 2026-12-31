@@ -2,7 +2,7 @@
 To give a talk or a poster at a conference,
 you usually submit an abstract first.
 The reviewers see only the abstract,
-and a common reason for rejection is that it does not follow the conference's instructions [@miller2023abstract].
+and a common reason for rejection is failing to follow the conference's instructions [@miller2023abstract].
 For much research, nothing longer than the abstract ever appears:
 a review that combined 425 studies of biomedical abstracts
 estimated that 37.3% of the abstracts (95% CI, 35.3% to 39.3%) were later published in full [@scherer2018abstracts]. <!-- check-hardcoded-values: allow: the estimate that the cited review reports -->
@@ -21,6 +21,8 @@ and look for these facts:
 - whether it accepts work that you have already presented or published;
 - the last day on which you can edit the abstract,
   in case the results change before then. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
+
+{{< slidebreak >}}
 
 As you write, follow the rules for a [structured abstract](manuscript-submission.qmd#structured-abstract),
 with the conference's headings and limit in place of the journal's.
@@ -58,6 +60,8 @@ A conference abstract needs these rules too:
   and then the details of the methods that do not affect how a reader interprets the result. <!-- check-term-links: allow: the findings of a study, not a mathematical result -->
   Keep the number of observations, the interval, and any limitation that could change the main finding.
 
+{{< slidebreak >}}
+
 For a randomized trial,
 also use the checklist called CONSORT for Abstracts [@hopewell2008abstracts].
 It covers conference abstracts as well as journal abstracts,
@@ -86,6 +90,8 @@ Such changes are common.
 that were presented at meetings of the American College of Cardiology from 1999 to 2002.
 Of the 148 trials that were later published,
 60 (41%) gave a different estimate for the primary outcome in the article than in the abstract.
+
+{{< slidebreak >}}
 
 ::: {#exm-conference-abstract}
 
