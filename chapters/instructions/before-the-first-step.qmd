@@ -7,9 +7,8 @@ So put these items above the first step:
   Say also when not to use the instructions.
 - **Equipment and materials.**
   List every item, with its size or its amount.
-  If another brand or model could change the outcome,
-  or if you do not know whether it could,
-  give the maker and the model or catalog number too.
+  Give the maker and the model or catalog number too,
+  unless you know that another brand or model would work as well.
 - **People.**
   Say how many people the task needs,
   and what each of them must already know how to do.
