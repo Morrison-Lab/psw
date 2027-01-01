@@ -35,6 +35,10 @@ The [Preparing a manuscript for submission](manuscript-submission.qmd) chapter a
 
 {{< include reporting-statistics/format-each-number.qmd >}}
 
+## Say what each percentage is a percentage of {#percentage-of-what}
+
+{{< include reporting-statistics/percentage-of-what.qmd >}}
+
 ## Give the number beside a word such as "likely" {#probability-words}
 
 {{< include reporting-statistics/probability-words.qmd >}}

@@ -1243,6 +1243,24 @@ Follow its link for the reasons and the exceptions.
   how outliers were treated,
   whether each test was one-sided or two-sided,
   and, when you can state it, the smallest effect that would matter in practice.
+- [Name the group that each percentage is a percentage of](reporting-statistics.qmd#percentage-of-what).
+  If you counted the group's members yourself,
+  also give the count behind the percentage and the size of the group.
+  When several percentages in a row describe parts of the same group,
+  name the group once, before the first of them,
+  and name the new group as soon as the group changes.
+  In a table, name the group in the caption or in a heading.
+  Choose the [denominator](@mds:def-denominator) that answers your question:
+  - To say how common an outcome is in each group,
+    divide by the size of each group.
+  - To say who the people with the outcome are,
+    divide by the number of people with the outcome.
+  - To give a change or a difference,
+    divide it by the value that you compare with,
+    and say what that value is.
+
+  When some values are missing,
+  say whether the denominator includes them.
 - [Give the number](reporting-statistics.qmd#probability-words) beside a word such as "likely",
   and say what the number counts.
   If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
