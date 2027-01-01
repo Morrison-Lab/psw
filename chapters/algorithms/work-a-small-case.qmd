@@ -11,7 +11,8 @@ highs <- numeric(10)
 mids <- numeric(10)
 values <- numeric(10)
 replaced <- character(10)
-while ((high - low) / 2 > tol) {
+is_too_wide <- (high - low) / 2 > tol
+while (is_too_wide) {
   pass <- pass + 1
   mid <- (low + high) / 2
   value <- mid^2 - 2
@@ -20,23 +21,27 @@ while ((high - low) / 2 > tol) {
   mids[[pass]] <- mid
   values[[pass]] <- value
   # low^2 - 2 is always negative here, so a negative value has its sign
-  if (value < 0) {
+  has_sign_of_low <- value < 0
+  if (has_sign_of_low) {
     low <- mid
     replaced[[pass]] <- "low"
   } else {
     high <- mid
     replaced[[pass]] <- "high"
   }
+  is_too_wide <- (high - low) / 2 > tol
 }
+passes <- seq_len(pass)
 answer <- (low + high) / 2
 
 # stop the build if a number that this chapter types is wrong
 distance_from_zero <- abs(answer - sqrt(2))
-most_passes <- ceiling(log2((2 - 1) / (2 * tol)))
+halvings <- log2((2 - 1) / (2 * tol))
+most_passes <- ceiling(halvings)
 stopifnot(
   pass == 4,
-  all(values[1:4] != 0),
-  replaced[1:4] == c("high", "low", "low", "high"),
+  values[passes] != 0,
+  replaced[passes] == c("high", "low", "low", "high"),
   answer == 1.40625,
   round(distance_from_zero, digits = 3) == 0.008,
   most_passes == 4
@@ -52,6 +57,8 @@ If one input cannot do that, add a second input for the steps that the first one
 Show the value of each name in each repeat, not only the output.
 For an algorithm with random draws, show also what was drawn.
 
+{{< slidebreak >}}
+
 ::: {#exm-bisection-trace}
 
 # Four passes of the bisection method
@@ -59,7 +66,7 @@ For an algorithm with random draws, show also what was drawn.
 <!-- no-figure: the example shows a table of steps, which is the subject of the rule -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-We run the [pseudocode](#def-pseudocode) in @exm-bisection-pseudocode on the function $\genfnf{\realvar} = \sqf{\realvar} - 2$,
+We run the [pseudocode](#def-pseudocode) in @exm-bisection-pseudocode on the function $\genfnf{\realvar} = \realvar^2 - 2$,
 with `low` = 1, `high` = 2, and `tol` = 0.05.
 @tbl-bisection-trace shows each pass through lines 2 to 8.
 
@@ -69,17 +76,17 @@ with `low` = 1, `high` = 2, and `tol` = 0.05.
 #| label: bisection-table
 #| echo: false
 trace_table <- tibble::tibble(
-  Pass = seq_len(pass),
-  `low` = lows[seq_len(pass)],
-  `high` = highs[seq_len(pass)],
-  `mid` = mids[seq_len(pass)],
-  `f(mid)` = round(values[seq_len(pass)], digits = 4),
-  `Replaced by mid` = replaced[seq_len(pass)]
+  Pass = passes,
+  `low` = lows[passes],
+  `high` = highs[passes],
+  `mid` = mids[passes],
+  `g(mid)` = values[passes],
+  `Replaced by mid` = replaced[passes]
 )
-knitr::kable(trace_table, align = c("r", "r", "r", "r", "r", "l"))
+knitr::kable(trace_table, digits = 4, align = "rrrrrl")
 ```
 
-Each pass of the bisection method for a zero of $\sqf{\realvar} - 2$.
+Each pass of the bisection method for a zero of $\realvar^2 - 2$.
 The columns `low` and `high` give the two ends at the start of the pass.
 
 :::

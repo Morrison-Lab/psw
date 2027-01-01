@@ -17,9 +17,13 @@ So give these items before the first step, in this order:
 4. **Main idea.**
    Say in one or two sentences why the steps lead to the output.
 
+{{< slidebreak >}}
+
 The main idea is not a shorter list of the steps.
 Notes from Donald Knuth's course on mathematical writing ask the author of a program for more than "a play-by-play account",
 because the reader needs "an intuition of what is going on" [@knuth1987mathematical, p. 22].
+
+{{< slidebreak >}}
 
 > ❌ The bisection method computes the midpoint, checks the sign of the function there,
 > and then replaces one of the two ends.

@@ -9,6 +9,8 @@ Use the plainest form that shows the order of the steps:
 - Use [pseudocode](#def-pseudocode) for an [algorithm](@mcs:def-algorithm) in which steps repeat inside other repeated steps,
   or in which the next step depends on a condition.
 
+{{< slidebreak >}}
+
 ::: {#def-pseudocode}
 
 # Pseudocode
@@ -31,19 +33,19 @@ but that is written for people to read and not for a computer to run
 <!-- no-figure: the example shows pseudocode, which is text -->
 
 This [pseudocode](#def-pseudocode) has the input and the output that the section on [what the algorithm computes](#what-before-how) lists.
-The name `f` stands for the function, and `mid` for the midpoint between `low` and `high`.
+The name `g` stands for the function, and `mid` for the midpoint between `low` and `high`.
 The symbol `:=` gives the name on its left a new value,
 `=` tests whether two values are equal,
 and `return` gives the output and ends the method.
 When a line ends with a colon, the indented lines after it belong to it,
 and line 1 tests its condition before each repeat.
 
-```text
+```{.text code-line-numbers="false"}
 1  while (high - low) / 2 > tol:
 2      mid := (low + high) / 2
-3      if f(mid) = 0:
+3      if g(mid) = 0:
 4          return mid
-5      if f(mid) and f(low) have the same sign:
+5      if g(mid) and g(low) have the same sign:
 6          low := mid
 7      else:
 8          high := mid
@@ -74,6 +76,8 @@ Write [pseudocode](#def-pseudocode) for a reader who does not know your programm
 - Leave out details that only a computer needs, such as the type of each variable.
 - Explain any symbol that differs between languages, such as `:=`.
 - Number the lines, so that the text can refer to one.
+
+{{< slidebreak >}}
 
 Do not print code in place of the description.
 Knuth wrote the algorithms in his books in English

@@ -5,6 +5,8 @@ Share the code, and keep the description too.
 Code can contain mistakes [@pineau2021improving],
 and a reader who writes a new program from the description can find them.
 
+{{< slidebreak >}}
+
 - **Run the small case.**
   Run the code on the input that you [worked by hand](#work-a-small-case),
   and compare the two outputs.
@@ -27,11 +29,13 @@ and a reader who writes a new program from the description can find them.
   When you change the code, change the description too,
   in the same commit if one repository holds both.
 
+{{< slidebreak >}}
+
 The following sentences describe the use of R's `uniroot()` function:
 
 > ❌ We found the zero by bisection.
 >
-> ✅ We found the zero of $\sqf{\realvar} - 2$ between 1 and 2 with the `uniroot()` function in the `stats` package of R, version `r getRversion()`.
+> ✅ We found the zero of $\realvar^2 - 2$ between 1 and 2 with the `uniroot()` function in the `stats` package of R, version `r getRversion()`.
 > We set `tol`, the error that we accept, to 0.00000001,
 > and kept the default of at most 1,000 repeats.
 > The function uses a method by Richard Brent,

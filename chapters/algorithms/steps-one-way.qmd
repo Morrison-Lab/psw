@@ -22,12 +22,16 @@ Check the steps for each of these details:
   Say what is drawn, from what, how many times,
   and whether an item can be drawn again.
 
+{{< slidebreak >}}
+
 The words "until convergence" break the rule on stopping, because they give no test:
 
 > ❌ Update the [estimate](@sds:def-estimate) until convergence.
 >
 > ✅ Update the estimate until an update changes it by less than 0.000001, or until you have made 1,000 updates.
 > In the second case, return the last estimate with a warning that the updates did not settle.
+
+{{< slidebreak >}}
 
 A description with random draws often leaves out how to draw:
 
@@ -44,6 +48,8 @@ A description with random draws often leaves out how to draw:
 >    computed with the default method of R's [`quantile()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html) function.
 
 The ❌ version does not say how many patients to draw, whether a patient can be drawn twice, or how many medians to compute.
+
+{{< slidebreak >}}
 
 Then test the steps on a person.
 Give the description to someone who does not know the [algorithm](@mcs:def-algorithm),

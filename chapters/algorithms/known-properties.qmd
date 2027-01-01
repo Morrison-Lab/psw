@@ -16,9 +16,13 @@ After the steps, answer four questions:
 - **When does it fail?**
   Name the inputs for which the algorithm gives a wrong output, gives no output, or takes too long.
 
+{{< slidebreak >}}
+
 Keep what you proved apart from what you saw in tests.
 "It stopped on all 500 datasets" is a fact about those datasets,
 and it does not show that the program always stops.
+
+{{< slidebreak >}}
 
 ::: {#exm-bisection-properties}
 
