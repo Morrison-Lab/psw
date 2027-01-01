@@ -22,7 +22,7 @@ Choose the denominator that answers your question:
 - **Who are the people with the outcome?**
   Divide by the number of people with the outcome.
 - **How large is a change or a difference?**
-  Divide the change by the value that you compare with,
+  Divide the change or the difference by the value that you compare with,
   and say what that value is,
   such as last year's enrollment or the rate in the placebo group.
   If a course grew from 50 students in 2025 to 60 in 2026,
@@ -62,7 +62,7 @@ and does not say so.
 Its [percentage](@mds:def-percent)s describe who the survivors were,
 so those percentages cannot show how often each group survived.
 The two percentages are close
-because two differences nearly cancel:
+because two facts nearly offset each other:
 women and girls survived more than three times as often,
 but more than three times as many men and boys were on board.
 The ✅ version divides each count by the size of its own group, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
