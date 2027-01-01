@@ -157,16 +157,23 @@ function Pandoc(doc)
   -- Lua's garbage collector stays off while pandoc reads the batch. With it
   -- on, pandoc 3.10 and 3.15 sometimes end here with a segmentation fault
   -- ("Pandoc conversion failed (exit code 139)"): about 1 run in 10 for
-  -- figures-and-tables (Morrison-Lab/sds#832).
+  -- figures-and-tables with 3.10, and 1 in 5 with 3.15
+  -- (Morrison-Lab/sds#832). pcall turns the collector back on even when the
+  -- read fails, and the error then goes on to pandoc.
   local batch = table.concat(parts, "\n\n")
   local expanded = {}
   collectgarbage("stop")
-  pandoc.read(batch, "markdown+tex_math_single_backslash"):walk({
-    Math = function(m)
-      table.insert(expanded, m.text)
-    end,
-  })
+  local ok, err = pcall(function()
+    pandoc.read(batch, "markdown+tex_math_single_backslash"):walk({
+      Math = function(m)
+        table.insert(expanded, m.text)
+      end,
+    })
+  end)
   collectgarbage("restart")
+  if not ok then
+    error(err, 0)
+  end
   if #expanded ~= #maths then
     io.stderr:write("docx-math-macros: expanded " .. #expanded ..
       " of " .. #maths .. " math elements; Word math keeps the raw macros\n")
