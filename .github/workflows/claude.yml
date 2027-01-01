@@ -1,8 +1,8 @@
 # Thin caller for the central Morrison-Lab/gha reusable Claude Code workflow.
 # Requires the CLAUDE_CODE_OAUTH_TOKEN repository secret. The calling job grants
 # write permissions so Claude (agent mode) can push branches and open PRs;
-# `secrets: inherit` passes CLAUDE_CODE_OAUTH_TOKEN through to the reusable
-# workflow.
+# secrets are named one by one rather than `secrets: inherit`, so the called
+# workflow gets only the ones it uses.
 name: Claude Code
 
 on:
@@ -38,7 +38,16 @@ jobs:
       id-token: write
       actions: write       # dispatch the review workflow via `gh workflow run`
     uses: Morrison-Lab/gha/.github/workflows/claude.yml@v3
-    secrets: inherit
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      # Spare tokens that the called workflow tries next; an unset one is empty.
+      CLAUDE_CODE_OAUTH_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+      CLAUDE_CODE_OAUTH_TOKEN_3: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
+      CLAUDE_CODE_OAUTH_TOKEN_4: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_4 }}
+      CLAUDE_CODE_OAUTH_TOKEN_5: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_5 }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SUBMODULES_TOKEN: ${{ secrets.SUBMODULES_TOKEN }}
+      WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
     with:
       setup-r: true           # chapters draw figures with R chunks
       install-quarto: true    # so Claude can render the book to verify changes

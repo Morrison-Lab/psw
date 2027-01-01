@@ -28,7 +28,7 @@ These rules cover the quantities that a study estimates or measures from a sampl
 
 {{< include statistical-terms/estimands-and-estimators.qmd >}}
 
-## Introduce an estimator by its formula, then its rationale {#introduce-an-estimator}
+## Define an estimator by its strategy, then derive its formula {#introduce-an-estimator}
 
 {{< include statistical-terms/introduce-an-estimator.qmd >}}
 

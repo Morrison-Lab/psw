@@ -17,4 +17,4 @@ Unless the two terms are [synonyms](naming-terms.qmd#name-the-synonyms),
 define the new term by its own expression,
 and state the equality as a result.
 For example, do not define one [estimator](@sds:def-estimator) as another
-(see the [Introduce an estimator by its formula, then its rationale](statistical-terms.qmd#introduce-an-estimator) section).
+(see the [Define an estimator by its strategy, then derive its formula](statistical-terms.qmd#introduce-an-estimator) section).
