@@ -13,10 +13,14 @@ and go on with the content (Ezra, 2026-11-24).
 The citation already says who wrote the words and where.
 
 > ❌ Hastie and Tibshirani open their slides on this topic with
-> "The truth is never linear!"
-> \[3\].
+> "The truth is never linear!
+> Or almost never!
+> But often the linearity assumption is good enough."
+> \[3, slide 1\].
 >
 > ✅
 >
 > > The truth is never linear!
-> > \[3\]
+> > Or almost never!
+> > But often the linearity assumption is good enough.
+> > \[3, slide 1\]
