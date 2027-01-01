@@ -158,6 +158,10 @@ such as the number of men in each bin.
 
 :::
 
+# Correct a wrong value instead of warning about it {#correct-the-value}
+
+{{< include citations-evidence/correct-the-value.qmd >}}
+
 # Do not substitute flippancy for support
 
 Some phrases assert that a claim needs no support
