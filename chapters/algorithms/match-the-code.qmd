@@ -32,7 +32,7 @@ The following sentences describe the use of R's `uniroot()` function:
 > ❌ We found the zero by bisection.
 >
 > ✅ We found the zero of $\sqf{\realvar} - 2$ between 1 and 2 with the `uniroot()` function in the `stats` package of R, version `r getRversion()`.
-> We set `tol`, the accuracy that we asked for, to 0.00000001,
+> We set `tol`, the error that we accept, to 0.00000001,
 > and kept the default of at most 1,000 repeats.
 > The function uses a method by Richard Brent,
 > which combines bisection with interpolation [@wikipedia_brents_method].

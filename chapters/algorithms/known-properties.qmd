@@ -2,7 +2,7 @@
 Knuth once asked several people to referee the same paper about an [algorithm](@mcs:def-algorithm).
 One of them wrote that the paper should contain the complete algorithm,
 "a proof or at least a convincing explanation of correctness",
-and the limits on when the algorithm applies [@knuth1987mathematical, p. 32].
+and the conditions under which the algorithm does not apply [@knuth1987mathematical, p. 32].
 After the steps, answer four questions:
 
 - **Does it stop?**
@@ -36,7 +36,7 @@ and it does not show that the program always stops.
 >
 > The output is at most `tol` away from a zero.
 > At the start of every pass, $\genfn$ has opposite signs at `low` and at `high`,
-> so $\genfn$ has a zero between them by the intermediate value theorem [@wikipedia_intermediate_value_theorem].
+> so $\genfn$ has a zero between them by the intermediate value [theorem](@mcs:def-theorem) [@wikipedia_intermediate_value_theorem].
 > The output is the midpoint,
 > and half the distance between `low` and `high` is at most `tol`.
 >
