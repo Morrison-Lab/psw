@@ -1,0 +1,44 @@
+<!-- check-sources-record: allow: an include partial with one rule, not a new page of course content -->
+*Multivariate* says that there are several variables,
+but not which ones.
+A "multivariate regression" can have several [predictors](@pds:def-input) or several [outcomes](@pds:def-outcome).
+@hidalgo2013multivariate say that the word means several outcomes in statistics,
+but that health papers often use it for several predictors.
+They read 30 articles that said "multivariate" in one public health journal,
+and 25 of them had one outcome and several predictors.
+
+*Multivariable* is the usual word for several predictors,
+but it differs from *multivariate* only in its last few letters.
+Name the variables that are many instead:
+
+- **Several predictors, one outcome:** write *with several predictors*,
+  or list them.
+  For a one-word label, write *multi-predictor*.
+- **One predictor, several outcomes:** write *with several outcomes*,
+  or list them.
+  For a one-word label, write *multi-outcome*.
+- **Several of both:** give both counts.
+- **No predictors or outcomes:** write *the [joint distribution](@pds:def-joint-distribution) of* the variables.
+
+*Bivariate* has the same problem,
+because two variables can be a predictor and an outcome, two predictors, or two outcomes.
+So do *trivariate* and the words for larger counts.
+
+> ❌ We fit a multivariate [logistic regression](@rme:def-logistic-regression) model of coronary heart disease.
+>
+> ✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.
+
+> ❌ We fit a multivariate [linear regression model](@sds:def-linear-regression) with age as the predictor.
+>
+> ✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.
+
+> ❌ Table 2 shows the bivariate analyses.
+>
+> ✅ Table 2 shows the association of each predictor with coronary heart disease, one predictor at a time.
+
+Keep *multivariate* and *bivariate* in the name of a joint distribution,
+such as the [multivariate Gaussian distribution](@pds:def-mvn).
+Keep *multivariable* in *multivariable calculus*,
+where it means that a function has several inputs.
+Keep each word in a quoted title,
+where you report what the source says.
