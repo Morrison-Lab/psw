@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 02:36:28 (PST)
+Last modified: 2027-01-01 08:15:39 (PST)
 
 > **NOTE:**
 >
@@ -79,6 +79,7 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Writing derivations](../chapters/derivations.llms.md)
   - [Writing mathematics in sentences](../chapters/mathematical-writing.llms.md)
   - [Writing theorems and proofs](../chapters/theorems.llms.md)
+  - [Describing an algorithm](../chapters/algorithms.llms.md)
 - Claims and evidence:
   - [Supporting claims](../chapters/supporting-claims.llms.md)
   - [Citations and evidence](../chapters/citations-evidence.llms.md)
