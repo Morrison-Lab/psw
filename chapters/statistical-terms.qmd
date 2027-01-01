@@ -79,8 +79,8 @@ These rules cover the words, symbols, and LaTeX macros for a [fitted model](@lds
 
 # Words with other meanings <!-- not-a-rule: the heading only groups the sections under it -->
 
-The words "normal" and "factor" each have several meanings.
-These rules replace each word, in one of its uses, with a word that does not have those other meanings.
+The words "normal", "factor", and "multivariate" each have several meanings.
+These rules replace each word, in some of its uses, with words that do not have those other meanings.
 
 ## Call the distribution Gaussian
 
@@ -89,3 +89,7 @@ These rules replace each word, in one of its uses, with a word that does not hav
 ## Call the exponentiated coefficient an odds multiplier
 
 {{< include statistical-terms/odds-multiplier.qmd >}}
+
+## Say which variables "multivariate" counts {#say-which-variables-multivariate-counts}
+
+{{< include statistical-terms/multivariate.qmd >}}

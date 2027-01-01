@@ -240,6 +240,8 @@ Follow its link for the reasons and the exceptions.
   and for other concepts, such as the [normal equations](@sds:def-normal-equations).
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](statistical-terms.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
   not an odds factor.
+- [Say which variables "multivariate" counts](statistical-terms.qmd#say-which-variables-multivariate-counts): <!-- check-title-references: allow: the entry states the rule itself -->
+  write "with several [predictors](@pds:def-input)" or "with several [outcomes](@pds:def-outcome)" instead of the word.
 - [Keep an entrenched misnomer, and explain it at its definition](naming-terms.qmd#keep-an-entrenched-misnomer),
   in the definition div or in a remark right after it.
 - [Define and link every technical term at its first use](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)
@@ -259,6 +261,14 @@ Follow its link for the reasons and the exceptions.
   In a div, name a referent that sits outside the div instead of writing "it" or "they" for the referent.
 - [Introduce an object with "a" before you call it "the"](referring-to-terms.qmd#introduce-an-object-with-a): <!-- check-title-references: allow: the entry states the rule itself -->
   "Let $\classrule$ be a [classifier](@sds:def-classification-rule) with ...", and then "the classifier".
+- [Say which estimate, probability, or model you mean](referring-to-terms.qmd#say-which-one): <!-- check-title-references: allow: the entry states the rule itself -->
+  write the full name at the first mention in each div and each passage,
+  and as the text of a link to the object's definition.
+  Shorten it to a generic noun, as in "the estimate",
+  only when the div or the passage mentions only one object of that kind.
+  Otherwise, write the full name every time,
+  or the noun and its symbol
+  when the object has no name of its own.
 - [Write "the" in mathematics only for an object shown to be unique](referring-to-terms.qmd#the-claims-uniqueness):
   "a minimizer" until there is exactly one, "the minimizer" after.
 - [Write "so" or "therefore" only before an entailment](referring-to-terms.qmd#use-a-deductive-connective-only-before-an-entailment)
@@ -768,6 +778,7 @@ Follow its link for the reasons and the exceptions.
   name a function with the word "function",
   as in "cost function" rather than "the cost",
   unless the sentence is about its value at a specific input.
+  The section also allows a generic noun that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 - [Leave out words that judge how hard a step is](word-choice.qmd#leave-out-words-that-judge-difficulty-or-add-nothing),
   and words that you can delete without changing the meaning.
 - [Use "fewer" for items that you count](word-choice.qmd#fewer-and-less),
@@ -805,6 +816,8 @@ Follow its link for the reasons and the exceptions.
 - [Spell out abbreviations](inclusive-writing.qmd#spell-out-abbreviations),
   and [do not clip a term](inclusive-writing.qmd#do-not-clip-a-term),
   such as "cost" for "cost function". <!-- check-term-links: allow -->
+  The rule allows a generic noun, such as "the estimate",
+  that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 - [Write positive statements](inclusive-writing.qmd#write-positive-statements),
   and [avoid double negatives](conciseness.qmd#avoid-double-negatives).
 - [State a two-way outcome as two cases](conciseness.qmd#two-way-outcomes): <!-- check-title-references: allow: the entry states the rule itself -->

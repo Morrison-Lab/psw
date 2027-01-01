@@ -24,6 +24,7 @@ check-def-commentary,diff,fails,yes
 check-def-title-synonyms,diff,warns,yes
 check-def-wiktionary,diff,warns,yes
 check-definite-antecedents,diff,fails,yes
+check-definition-comparison,diff,fails,yes
 check-definition-equations,diff,fails,yes
 check-definition-expectation,diff,warns,yes
 check-derivations,whole tree,fails,no
