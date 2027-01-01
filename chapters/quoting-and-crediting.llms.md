@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 00:10:23 (PST)
+Last modified: 2027-01-01 00:26:59 (PST)
 
 > **NOTE:**
 >
@@ -205,7 +205,41 @@ Never take a quotation or a citation from a secondary quotation, such as a blog 
 
 Credit a quotation to whoever speaks it in the primary source, even when the speaker is quoting someone else. When attribution is in doubt, read the primary source (a transcript, the original page) first. Uncertainty about who said a line is not evidence about who said it.
 
-## 1.4 Put the content first
+## 1.4 Mark each cut in a quotation
+
+When you leave words out of the middle of a quotation, put an ellipsis (“…”) where the words were. A quotation tells readers that the source has these words in this order, with nothing between them. If you do not mark the cut, the quotation shows a run of words that the source does not contain.
+
+A mark does not make every cut fair. A cut may drop a part that your readers do not need, such as one item of a list. The cut must not mislead readers about what the source says, for example by dropping a harm and keeping the benefit.
+
+- **Keep each word or phrase that limits the claim**, such as “not”, “only”, “may”, or “in adults”.
+- **Read the sentences around the quotation.** When one of them limits the quoted claim, quote that sentence too, or state the limit in your own words.
+- **Mark a cut at the start or end of a quotation** when readers could take the quoted words for the whole sentence. A phrase that you quote inside your own sentence needs no mark at its start or end, because readers can see that it is only a phrase.
+- **Follow your journal’s style for the ellipsis** when that style gives a different form or says where to omit the ellipsis.
+
+To check a quotation:
+
+1.  Search the source for the quoted words. When the quotation has a marked cut, search for each piece on its own. Each piece must be in the source word for word, apart from a change that you marked with square brackets, and the pieces must be in the same order. A search can miss words that are there, because the source may break a line or hyphenate a word. Search for a shorter run of words before you decide that a piece is missing. Rereading the quotation is not enough, because a sentence with an unmarked cut can read smoothly.
+2.  Read the whole passage in the source. Then read only your quotation and your own sentences around the quotation. If this text could mislead a reader about what the passage says, put back any words that you cut, state the missing limit, or [paraphrase the passage](#paraphrase-in-your-own-structure).
+
+> **NOTE:**
+>
+> **Example 6 (Shortening a sentence about *P* values)**  
+>
+> Suppose that a writer wants to quote one principle from the American Statistical Association’s statement on [*P* values](https://morrison-lab.github.io/sds/inference.html#def-p-value):
+>
+> > Scientific conclusions and business or policy decisions should not be based only on whether a p-value passes a specific threshold. ([Wasserstein and Lazar 2016](#ref-wasserstein2016asa), Principle 3)
+>
+> The writer needs only the part about scientific conclusions. Here are three versions, without the repeated [citation](../chapters/citations-evidence.llms.md#def-citation)s:
+>
+> > ❌ “Scientific conclusions should not be based only on whether a p-value passes a specific threshold.”
+> >
+> > ❌ “Scientific conclusions … should not be based … on whether a p-value passes a specific threshold.”
+> >
+> > ✅ “Scientific conclusions … should not be based only on whether a p-value passes a specific threshold.”
+>
+> The first ❌ version keeps the meaning, but it hides the cut after “conclusions”. The second ❌ version marks both of its cuts, but one of them removes the word “only”. Without that word, the quotation tells researchers never to base a conclusion on the threshold, while the source tells them not to rely on the threshold alone. The ✅ version marks its one cut, which drops the business and policy decisions and leaves the claim about scientific conclusions as the source made it.
+
+## 1.5 Put the content first
 
 Headings and sentences should name the topic, not its author: “A formal definition of machine learning”, not “Mitchell’s definition”. Follow a quotation with its citation alone, without commentary on who said it or where it was repeated. Do not narrate the source’s materials either, such as which slides or chapter the words open: set the quotation off as a block quote, end it with the citation, and go on with the content (Ezra, 2026-11-24). The citation already says who wrote the words and where.
 
@@ -249,7 +283,7 @@ Never cite an unauthorized copy, and never fill in a title, volume, or page numb
 
 > **NOTE:**
 >
-> **Example 6 (Crediting Chebyshev’s inequality)**  
+> **Example 7 (Crediting Chebyshev’s inequality)**  
 >
 > > ❌ Chebyshev’s inequality bounds the probability that …
 > >
@@ -348,5 +382,7 @@ Hosseini, Mohammad, Bert Gordijn, Gregory E. Kaebnick, and Kristi Holmes. 2025. 
 Mitchell, Tom M. 1997. *Machine Learning*. McGraw-Hill.
 
 Tchébychef, P. L. 1867. “Des Valeurs Moyennes.” *Journal de Mathématiques Pures Et Appliquées*, 2nd series, vol. 12: 177–84. <https://www.numdam.org/item/JMPA_1867_2_12__177_0/>.
+
+Wasserstein, Ronald L., and Nicole A. Lazar. 2016. “The ASA’s Statement on p-Values: Context, Process, and Purpose.” *The American Statistician* 70 (2): 129–33. <https://doi.org/10.1080/00031305.2016.1154108>.
 
 Zwick, Melissa, Melanie L. Springer, Julia K. Guerrero, Daniella DiVentura, and Karen P. York. 2019. “An Activity to Promote Recognition of Unintentional Plagiarism in Scientific Writing in Undergraduate Biology Courses.” *Journal of Microbiology & Biology Education* 20 (2): 70. <https://doi.org/10.1128/jmbe.v20i2.1751>.

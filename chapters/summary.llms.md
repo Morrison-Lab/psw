@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 00:10:23 (PST)
+Last modified: 2027-01-01 00:26:59 (PST)
 
 > **NOTE:**
 >
@@ -409,6 +409,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Check bulk-drafted text](../chapters/quoting-and-crediting.llms.md#check-bulk-drafted-text) before the rest of a draft. Examples are a chapter from an AI writing assistant and a set of merged notes. Tell your coauthors about each copied passage that you find.
 - [State the use of an AI tool](../chapters/quoting-and-crediting.llms.md#say-when-ai-drafted) that drafted text, code, or a figure. Name the tool (and its maker, when the name does not show it), the parts that it drafted, and the check that a person made, and never list a tool as an author. In a manuscript, follow the journal’s policy, and put the notice in the acknowledgments when the journal has none. In a report or a talk, put it in the acknowledgments too. In a book, a website, or a set of notes, put it at the start of each chapter or page that holds anything a tool drafted or reworded. When no policy applies, also name a tool that reworded your sentences, and leave out one that only corrected spelling, grammar, and punctuation.
 - [Quote the original](../chapters/quoting-and-crediting.llms.md#quote-the-original) rather than a source that quotes it. Find and read the primary source before you quote or cite it, and leave the quotation out if you cannot reach it.
+- [Mark each cut](../chapters/quoting-and-crediting.llms.md#mark-each-cut) in the middle of a quotation with an ellipsis. At the start or end, mark the cut when readers could take the quoted words for the whole sentence. Do not let a cut mislead readers about what the source says: keep each word or phrase that limits the claim, such as “not” or “only”, and quote or state any limit that the sentences around the quotation give. Follow your journal’s style for the form of the ellipsis and for where to omit it. Check that each piece of the quotation is in the source word for word, apart from changes in square brackets, and that the pieces are in the same order. Read the whole passage in the source. Then read only your quotation and your own sentences around the quotation. If this text could mislead a reader about the passage, restore the words that you cut, state the missing limit, or paraphrase.
 - [Put the content first](../chapters/quoting-and-crediting.llms.md#put-the-content-first): name the topic, not its author, in headings and sentences.
 - [Cite the publication where a named result first appeared](../chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results), beside a modern textbook that teaches it. When the first source is unclear, say so and cite a history of the result.
 
