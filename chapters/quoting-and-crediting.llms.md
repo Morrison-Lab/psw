@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 00:26:59 (PST)
+Last modified: 2027-01-01 00:44:59 (PST)
 
 > **NOTE:**
 >
@@ -195,7 +195,7 @@ Quote and cite the source that said it, not a later source that quotes it. Check
 
 > ❌ Mitchell (1997), as quoted in Goodfellow et al. (2016), defines …
 >
-> ✅ “A computer program is said to learn …” ([Mitchell 1997](#ref-mitchell1997))
+> ✅ “A computer program is said to **learn** from experience *E* with respect to some class of tasks *T* and performance measure *P*, if its performance at tasks in *T*, as measured by *P*, improves with experience *E*.” ([Mitchell 1997, 2](#ref-mitchell1997))
 
 Never take a quotation or a citation from a secondary quotation, such as a blog post, a wiki, or a lecture that quotes the work, even with a note that it came from there, and never ask a reader or reviewer to check it against their own copy. Find the primary source instead: the book or paper itself, a library copy, or a preview from its publisher or Google Books, and read the passage there before you quote or cite it. If you cannot reach the primary source, leave the quotation out.
 
@@ -243,11 +243,11 @@ To check a quotation:
 
 Headings and sentences should name the topic, not its author: “A formal definition of machine learning”, not “Mitchell’s definition”. Follow a quotation with its citation alone, without commentary on who said it or where it was repeated. Do not narrate the source’s materials either, such as which slides or chapter the words open: set the quotation off as a block quote, end it with the citation, and go on with the content (Ezra, 2026-11-24). The citation already says who wrote the words and where.
 
-> ❌ Hastie and Tibshirani open their slides on this topic with “The truth is never linear!” \[3\].
+> ❌ Hastie and Tibshirani open their slides on this topic with “The truth is never linear! Or almost never! But often the linearity assumption is good enough.” \[3, slide 1\].
 >
 > ✅
 >
-> > The truth is never linear! \[3\]
+> > The truth is never linear! Or almost never! But often the linearity assumption is good enough. \[3, slide 1\]
 
 # 2 Credit the people whose work you use
 
