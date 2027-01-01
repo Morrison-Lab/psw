@@ -9,8 +9,8 @@ there should be one choice that fits it, and only one.
 <!-- no-figure: the example compares two lists of choices -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-The ❌ choices are from @choi2005catalog,
-and the ✅ choices are adapted from theirs:
+@choi2005catalog give the ❌ choices.
+We adapted the ✅ choices from theirs:
 
 > ❌ How often do you exercise?
 >
