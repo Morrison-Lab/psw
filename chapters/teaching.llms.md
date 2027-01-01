@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -85,7 +85,7 @@ Those parts alone should read as one argument. A section whose opening paragraph
 >
 > **Example 2 (Ending a section with the question that the next one answers)**  
 >
-> A page fits a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the [Western Collaborative Group Study](https://morrison-lab.github.io/lds/chapters/classification-problems.html#dat-wcgs).
+> A page fits a [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression) model of coronary heart disease on behavior pattern in the [Western Collaborative Group Study](https://morrison-lab.github.io/lds/chapters/classification-problems.html#dat-wcgs).
 >
 > > ❌ The first section ends with the [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) coefficient of behavior pattern. The next section opens: “The ratio of the [odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) of two groups is their odds ratio.”
 >

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -299,7 +299,7 @@ Check that the name covers exactly the group you mean. A [function](https://morr
 
 Do not leave out words the phrase needs to be complete. A clipped phrase such as “the true mean function” asks the reader to supply the missing words, and the reader may supply different ones than you meant. Readers who are learning English, and readers who read literally, cannot always recover them. Name what the object is a function of, and what it is conditional on.
 
-Name a function with the word “function”: write “cost function”, “loss function”, “logit function”, and “logistic function”, not “the cost”, “the loss”, “the logit”, or “the logistic”, when the sentence is about the function itself. Do not clip a technical term, even one that the text has introduced. Write the full term at every use. An acronym or initialism is neither clipped nor elliptical, and this rule allows it. The rule covers every named function. A bare name without “function” means the value of the function at a specific input, and “X function” means the function itself:
+Name a function with the word “function”: write “cost function”, “loss function”, “logit function”, and “logistic function”, not “the cost”, “the loss”, “the logit”, or “the logistic”, when the sentence is about the function itself. Do not clip a technical term, even one that the text has introduced. Write the full term at every use. The rule also allows a generic noun, such as “the estimate”, that refers back to [the only object of its kind](../chapters/referring-to-terms.llms.md#say-which-one) in the div or the passage. An acronym or initialism is neither clipped nor elliptical, and this rule allows it. The rule covers every named function. A bare name without “function” means the value of the function at a specific input, and “X function” means the function itself:
 
 - **Cost:** the cost of a particular parameter vector is the value of the cost function there.
 - **Loss:** the loss of one observation is the value of the loss function at that observation.

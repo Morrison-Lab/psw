@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -47,7 +47,7 @@ Each rule is in one of three groups:
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
-| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 3 | 1 |
+| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **156** | **235** | **141** |
+| **All chapters** | **157** | **235** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 

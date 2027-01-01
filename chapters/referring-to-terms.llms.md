@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -120,17 +120,50 @@ A link to a definition does not introduce an object. The definition says what th
 >
 > The ❌ version starts with “The classifier”, so the reader looks back for a classifier that no sentence has introduced. The ✅ version introduces the classifier first, and its second sentence can then say “the classifier”.
 
-## 2.4 Write “the” in mathematics only for an object shown to be unique
+## 2.4 Say which estimate, probability, or model you mean
+
+A generic noun, such as “estimate”, “probability”, or “model”, names a kind of object. The noun does not say which object of that kind the sentence is about. Use the object’s full name the first time that a div or a passage mentions the object, as in “the [estimated balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy)”.
+
+After that first mention, the number of objects of the same kind in the div or the passage decides the name:
+
+- **Only one:** the generic noun is enough. “The estimate” can then stand for the estimated balanced accuracy.
+- **Two or more:** use the full name every time. If an object has a symbol but no name of its own, put the symbol after the noun, as in “the [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) $\classrule$”.
+
+A link does not replace the name. The word “estimate” can link to the right definition, but a reader should not have to follow a link to learn what a sentence is about, and a reader of a printed copy cannot follow the link. When a link leads to one object’s definition, make the object’s full name the text of the link. A link from the generic noun to the definition of the kind, as in “an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of the [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy)”, is fine, because that link explains the word “estimate” and does not stand in for a name.
+
+A generic noun that stands for the only object of its kind is an exception to the rule that you [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term). Some nouns have a stricter rule: [never write “the error” alone](../chapters/statistical-terms.llms.md#say-which-error).
+
+> **NOTE:**
+>
+> **Example 6 (Several estimates in one passage)**  
+>
+> Suppose that a passage explains how to estimate the [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) of a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule): the average, over the [classes](https://morrison-lab.github.io/sds/classification.html#def-class), of the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that the classifier classifies a new example of that class correctly.
+>
+> > ❌ For each class, the [sample proportion](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-proportion) of that class’s test examples that the classifier classifies correctly is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of the probability that the classifier classifies a new example of that class correctly. The [estimate](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) is the average of these sample proportions.
+> >
+> > ✅ For each class, the [sample proportion](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-proportion) of that class’s test examples that the classifier classifies correctly is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of the probability that the classifier classifies a new example of that class correctly. The [estimated balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) is the average of these sample proportions.
+>
+> The passage discusses several estimates: for each class, one of the probability that the classifier classifies a new example of that class correctly, and one of the balanced accuracy. In the ❌ version, the first sentence calls one class’s sample proportion an estimate. A reader can take “the estimate” in the second sentence to mean that sample proportion, which is only one of the values that the sentence averages. The link on the second “estimate” leads to the definition of balanced accuracy, but only a reader who follows the link learns which estimate is the average. The ✅ version says so in the text.
+
+> **NOTE:**
+>
+> **Example 7 (One estimate in a passage)**  
+>
+> > ✅ We trained a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) to detect heart disease. The classifier’s [estimated balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) is 0.63. The [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) comes from 90 test examples.
+>
+> The passage gives the full name first and mentions no other estimate, so “the estimate” can mean only the estimated balanced accuracy.
+
+## 2.5 Write “the” in mathematics only for an object shown to be unique
 
 In a mathematical statement, “the” also claims that exactly one such object exists, as a [definite description](https://en.wikipedia.org/wiki/Definite_description) does in logic. Write “a minimizer of the loss function $\loss$” until the text has shown that $\loss$ has exactly one minimizer, and “the minimizer of $\loss$” only after the proof of uniqueness. A loss function with two minimizers has no “the minimizer”, so a sentence about “the minimizer” claims a fact that is false for that loss.
 
-## 2.5 Use a deductive connective only before an entailment
+## 2.6 Use a deductive connective only before an entailment
 
 Write “so”, “thus”, “therefore”, “hence”, or “it follows that” before a claim only when the claim is an [entailment](#def-entailment) of the claims before it. A deductive connective tells the reader that the new claim must be true whenever the earlier claims are. When the new claim adds a choice, a convention, or a further assumption, state it as a claim of its own, joined by “and”, “with”, or a new sentence.
 
 > **NOTE:**
 >
-> **Example 6 (Coding a binary outcome)**  
+> **Example 8 (Coding a binary outcome)**  
 >
 > > ❌ Suppose the outcome is a binary variable, so its two classes are 0 and 1.
 > >

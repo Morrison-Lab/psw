@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -501,7 +501,7 @@ A hyphen shows which words belong together, but it does not say how they are rel
 >
 > ✅ We report the [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion) of patients who completed two years of follow-up.
 
-Keep an established name of more than two words before its noun, and spell the name as your field does: “an intention-to-treat analysis”, “a [Markov chain Monte Carlo](https://morrison-lab.github.io/sds/mcmc.html#def-mcmc) sampler”.
+Keep an established name of more than two words before its noun, and spell the name as your field does: “an intention-to-treat analysis”, “a [Markov chain Monte Carlo](https://morrison-lab.github.io/rme/chapters/mcmc.html#def-mcmc) sampler”.
 
 Back to top
 

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -128,7 +128,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Name each quantity for the kind of quantity it is](../chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is): a [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) is a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance), not an “irreducible error”.
 
-- [Name the model and the method that fits it separately](../chapters/statistical-terms.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
+- [Name the model and the method that fits it separately](../chapters/statistical-terms.llms.md#name-the-model-and-the-fitting-method-separately): “a [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression) model [fitted](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) by [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) inference”, since only the method is Bayesian.
 
 - [Make the fitted model the subject](../chapters/statistical-terms.llms.md#make-the-fitted-model-the-subject-not-the-fitting-procedure), not the fitting procedure.
 
@@ -161,6 +161,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Presuppose only what the reader has encountered](../chapters/referring-to-terms.llms.md#do-not-presuppose-what-the-reader-has-not-encountered): introduce what a “the …” phrase refers to before the phrase, and link the phrase to it when the two are in different divs or passages. In a div, name a referent that sits outside the div instead of writing “it” or “they” for the referent.
 
 - [Introduce an object with “a” before you call it “the”](../chapters/referring-to-terms.llms.md#introduce-an-object-with-a): “Let $\classrule$ be a [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) with …”, and then “the classifier”.
+
+- [Say which estimate, probability, or model you mean](../chapters/referring-to-terms.llms.md#say-which-one): write the full name at the first mention in each div and each passage, and as the text of a link to the object’s definition. Shorten it to a generic noun, as in “the estimate”, only when the div or the passage mentions only one object of that kind. Otherwise, write the full name every time, or the noun and its symbol when the object has no name of its own.
 
 - [Write “the” in mathematics only for an object shown to be unique](../chapters/referring-to-terms.llms.md#the-claims-uniqueness): “a minimizer” until there is exactly one, “the minimizer” after.
 
@@ -426,7 +428,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
 - [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
-- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
+- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input. The section also allows a generic noun that refers back to [the only object of its kind](../chapters/referring-to-terms.llms.md#say-which-one) in the div or the passage.
 - [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
 - [Use “fewer” for items that you count](../chapters/word-choice.llms.md#fewer-and-less), and “less” for an amount that you measure: “fewer chicks”, but “less feed” and “less than 5 years”.
 - [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
@@ -443,7 +445,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Use literal language](../chapters/inclusive-writing.llms.md#use-literal-language). In place of “rule of thumb”, write “guideline”, “convention”, or “approximation”, or say what the method does.
 - [Use common words, and define technical ones](../chapters/inclusive-writing.llms.md#use-common-words-and-define-technical-ones).
 - [Say when a common word has a technical meaning](../chapters/inclusive-writing.llms.md#say-when-a-common-word-has-a-technical-meaning), such as “significant” or “bias”.
-- [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”.
+- [Spell out abbreviations](../chapters/inclusive-writing.llms.md#spell-out-abbreviations), and [do not clip a term](../chapters/inclusive-writing.llms.md#do-not-clip-a-term), such as “cost” for “cost function”. The rule allows a generic noun, such as “the estimate”, that refers back to [the only object of its kind](../chapters/referring-to-terms.llms.md#say-which-one) in the div or the passage.
 - [Write positive statements](../chapters/inclusive-writing.llms.md#write-positive-statements), and [avoid double negatives](../chapters/conciseness.llms.md#avoid-double-negatives).
 - [State a two-way outcome as two cases](../chapters/conciseness.llms.md#two-way-outcomes): “is ‘high’ if …, and ‘low’ otherwise”, not “is ‘high’ or ‘low’ by whether …”.
 - [Rewrite noun strings and hidden verbs](../chapters/inclusive-writing.llms.md#rewrite-noun-strings-and-hidden-verbs), including “the standardization of X” → “standardizing X”.

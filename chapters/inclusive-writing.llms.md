@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:25:54 (PST)
+Last modified: 2026-12-31 19:46:49 (PST)
 
 > **NOTE:**
 >
@@ -148,7 +148,7 @@ The term “symmetric bilinear form” appears only near its definition, so the 
 
 ## 1.5 Do not clip a term
 
-Do not shorten a [term](../chapters/defining-terms.llms.md#def-term) by dropping words, even after introducing the short form. This covers clipped phrases, such as “objective” for “objective function”. Write the full term at every use. Do not leave out words that the reader must supply either, as in “the cost is convex”, which leaves out “function” and what it is a function of. A leftover gap of this kind is a semantic ellipsis. An acronym or initialism, such as “MSE” for “mean squared error”, is neither clipped nor elliptical, and this rule allows it. [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) says when a clipped name is correct: only for the value of a function at a specific input.
+Do not shorten a [term](../chapters/defining-terms.llms.md#def-term) by dropping words, even after introducing the short form. This covers clipped phrases, such as “objective” for “objective function”. Write the full term at every use. Do not leave out words that the reader must supply either, as in “the cost is convex”, which leaves out “function” and what it is a function of. A leftover gap of this kind is a semantic ellipsis. An acronym or initialism, such as “MSE” for “mean squared error”, is neither clipped nor elliptical, and this rule allows it. The rule also allows a generic noun, such as “the estimate”, that refers back to [the only object of its kind](../chapters/referring-to-terms.llms.md#say-which-one) in the div or the passage. The [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section says when the name of a function can stand without the word “function”: only for the value of the function at a specific input.
 
 > ❌ An *objective function*, or *objective* for short, is the quantity we minimize. The objective as a function of the parameters is a paraboloid.
 >

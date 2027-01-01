@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 19:25:54 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 19:46:49 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -403,18 +403,51 @@
 </blockquote>
 <p>The ❌ version starts with “The classifier”, so the reader looks back for a classifier that no sentence has introduced. The ✅ version introduces the classifier first, and its second sentence can then say “the classifier”.</p>
 </div>
-<h3 data-number="2.4" id="the-claims-uniqueness"><span class="header-section-number">2.4</span> Write “the” in mathematics only for an object shown to be unique</h3>
+<h3 data-number="2.4" id="say-which-one"><span class="header-section-number">2.4</span> Say which estimate, probability, or model you mean</h3>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: an include partial with one writing rule, not a new page of course content -->
+<p>A generic noun, such as “estimate”, “probability”, or “model”, names a kind of object. <!-- check-term-links: allow: the quoted words stand for any generic noun --> The noun does not say which object of that kind the sentence is about. Use the object’s full name the first time that a div or a passage mentions the object, as in “the <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">estimated balanced accuracy</a>”.</p>
+<p>After that first mention, the number of objects of the same kind in the div or the passage decides the name:</p>
+<ul>
+<li><strong>Only one:</strong> the generic noun is enough. “The estimate” can then stand for the estimated balanced accuracy.</li>
+<li><strong>Two or more:</strong> use the full name every time. If an object has a symbol but no name of its own, put the symbol after the noun, as in “the <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> <span class="math inline">\(\classrule\)</span>”.</li>
+</ul>
+<p>A link does not replace the name. The word “estimate” can link to the right definition, but a reader should not have to follow a link to learn what a sentence is about, and a reader of a printed copy cannot follow the link. When a link leads to one object’s definition, make the object’s full name the text of the link. A link from the generic noun to the definition of the kind, as in “an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of the <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">balanced accuracy</a>”, is fine, because that link explains the word “estimate” and does not stand in for a name.</p>
+<p>A generic noun that stands for the only object of its kind is an exception to the rule that you <a href="../chapters/inclusive-writing.html#do-not-clip-a-term">do not clip a term</a>. Some nouns have a stricter rule: <a href="../chapters/statistical-terms.html#say-which-error">never write “the error” alone</a>.</p>
+<div id="exm-say-which-one" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Several estimates in one passage)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
+<p>Suppose that a passage explains how to estimate the <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">balanced accuracy</a> of a <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a>: the average, over the <a href="https://morrison-lab.github.io/sds/classification.html#def-class" class="cross-site-xref">classes</a>, of the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> that the classifier classifies a new example of that class correctly.</p>
+<blockquote>
+<p>❌ For each class, the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-proportion" class="cross-site-xref">sample proportion</a> of that class’s test examples that the classifier classifies correctly is an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of the probability that the classifier classifies a new example of that class correctly. The <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">estimate</a> is the average of these sample proportions. <!-- check-term-links: allow: the counter-example shows the link text that the rule forbids --></p>
+<p>✅ For each class, the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-proportion" class="cross-site-xref">sample proportion</a> of that class’s test examples that the classifier classifies correctly is an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of the probability that the classifier classifies a new example of that class correctly. The <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">estimated balanced accuracy</a> is the average of these sample proportions.</p>
+</blockquote>
+<p>The passage discusses several estimates: for each class, one of the probability that the classifier classifies a new example of that class correctly, and one of the balanced accuracy. In the ❌ version, the first sentence calls one class’s sample proportion an estimate. A reader can take “the estimate” in the second sentence to mean that sample proportion, which is only one of the values that the sentence averages. The link on the second “estimate” leads to the definition of balanced accuracy, but only a reader who follows the link learns which estimate is the average. The ✅ version says so in the text.</p>
+</div>
+<div id="exm-one-estimate" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (One estimate in a passage)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule above it, which is not a definition or a result -->
+<!-- no-figure: the example is about which noun to write, so there is nothing to plot -->
+<blockquote>
+<p>✅ We trained a <a href="https://morrison-lab.github.io/sds/classification.html#def-classification-rule" class="cross-site-xref">classifier</a> to detect heart disease. The classifier’s <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">estimated balanced accuracy</a> is 0.63. The <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> comes from 90 test examples.</p>
+</blockquote>
+<p>The passage gives the full name first and mentions no other estimate, so “the estimate” can mean only the estimated balanced accuracy.</p>
+</div>
+<h3 data-number="2.5" id="the-claims-uniqueness"><span class="header-section-number">2.5</span> Write “the” in mathematics only for an object shown to be unique</h3>
 </section>
 <section class="slide level2">
 
 <p>In a mathematical statement, “the” also claims that exactly one such object exists, as a <a href="https://en.wikipedia.org/wiki/Definite_description">definite description</a> does in logic. Write “a minimizer of the loss function <span class="math inline">\(\loss\)</span>” until the text has shown that <span class="math inline">\(\loss\)</span> has exactly one minimizer, and “the minimizer of <span class="math inline">\(\loss\)</span>” only after the proof of uniqueness. A loss function with two minimizers has no “the minimizer”, so a sentence about “the minimizer” claims a fact that is false for that loss.</p>
-<h3 data-number="2.5" id="use-a-deductive-connective-only-before-an-entailment"><span class="header-section-number">2.5</span> Use a deductive connective only before an entailment</h3>
+<h3 data-number="2.6" id="use-a-deductive-connective-only-before-an-entailment"><span class="header-section-number">2.6</span> Use a deductive connective only before an entailment</h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
 <p>Write “so”, “thus”, “therefore”, “hence”, or “it follows that” before a claim only when the claim is an <a href="#/def-entailment">entailment</a> of the claims before it. A deductive connective tells the reader that the new claim must be true whenever the earlier claims are. When the new claim adds a choice, a convention, or a further assumption, state it as a claim of its own, joined by “and”, “with”, or a new sentence.</p>
 <div id="exm-deductive-connective" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Coding a binary outcome)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Coding a binary outcome)</strong></span> &nbsp;</p>
 <!-- no-figure: the example is about the wording of a sentence, so there is no data to plot -->
 <!-- check-example-placement: allow: the example illustrates the rule above it -->
 <blockquote>

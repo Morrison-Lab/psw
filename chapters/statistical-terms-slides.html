@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 19:25:54 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 19:46:49 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -448,7 +448,7 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <li>the mean structure;</li>
 <li>any random effects or hierarchy.</li>
 </ul>
-<p>The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as <em>Bayesian</em> or <em>frequentist</em> describes the method, never the model (Ezra, 2026-09-28).</p>
+<p>The fitting method is how the parameters are learned from the data under that structure, such as least squares, maximum likelihood, or Bayesian inference. Either choice can be changed without the other: a <a href="https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression" class="cross-site-xref">logistic regression</a> model fitted by maximum likelihood and the same model fitted by Bayesian inference are one model fitted two ways. So a paradigm word such as <em>Bayesian</em> or <em>frequentist</em> describes the method, never the model (Ezra, 2026-09-28).</p>
 <blockquote>
 <p>❌ We fit a Bayesian logistic regression model.</p>
 <p>✅ We fit a logistic regression model by Bayesian inference.</p>
@@ -521,7 +521,7 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <section class="slide level2">
 
 <!-- check-sources-record: allow: an include partial with a rule moved from another chapter, not a new page of course content -->
-<p>In a <a href="https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression">logistic regression</a> model, a change <span class="math inline">\(\diff \vpredvar\)</span> in the predictors multiplies the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds">odds</a> by <span class="math inline">\(\e{\dprod{\vcoef}{\diff \vpredvar}}\)</span>, and a one-unit increase in predictor <span class="math inline">\(j\)</span> multiplies them by <span class="math inline">\(\e{\coef{j}}\)</span>. Call that number the <em>odds multiplier</em> of the change, not the <em>odds factor</em> (Ezra, 2026-11-12). <em>Multiplier</em> says what the number does to the odds, while <em>factor</em> already has other meanings in these notes:</p>
+<p>In a <a href="https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression" class="cross-site-xref">logistic regression</a> model, a change <span class="math inline">\(\diff \vpredvar\)</span> in the predictors multiplies the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-odds">odds</a> by <span class="math inline">\(\e{\dprod{\vcoef}{\diff \vpredvar}}\)</span>, and a one-unit increase in predictor <span class="math inline">\(j\)</span> multiplies them by <span class="math inline">\(\e{\coef{j}}\)</span>. Call that number the <em>odds multiplier</em> of the change, not the <em>odds factor</em> (Ezra, 2026-11-12). <em>Multiplier</em> says what the number does to the odds, while <em>factor</em> already has other meanings in these notes:</p>
 <ul>
 <li>a <a href="https://morrison-lab.github.io/sds/data.html#def-categorical-var">categorical variable</a> in R;</li>
 <li>a latent variable in factor analysis;</li>
