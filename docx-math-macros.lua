@@ -154,12 +154,19 @@ function Pandoc(doc)
       table.insert(parts, "\\(" .. m.text .. "\\)")
     end
   end
+  -- Lua's garbage collector stays off while pandoc reads the batch. With it
+  -- on, pandoc 3.10 and 3.15 sometimes end here with a segmentation fault
+  -- ("Pandoc conversion failed (exit code 139)"): about 1 run in 10 for
+  -- figures-and-tables (Morrison-Lab/sds#832).
+  local batch = table.concat(parts, "\n\n")
   local expanded = {}
-  pandoc.read(table.concat(parts, "\n\n"), "markdown+tex_math_single_backslash"):walk({
+  collectgarbage("stop")
+  pandoc.read(batch, "markdown+tex_math_single_backslash"):walk({
     Math = function(m)
       table.insert(expanded, m.text)
     end,
   })
+  collectgarbage("restart")
   if #expanded ~= #maths then
     io.stderr:write("docx-math-macros: expanded " .. #expanded ..
       " of " .. #maths .. " math elements; Word math keeps the raw macros\n")
