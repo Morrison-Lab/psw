@@ -37,9 +37,10 @@ To check a quotation:
    Rereading the quotation is not enough,
    because a sentence with an unmarked cut can read smoothly.
 2. Read the whole passage in the source.
-   Then read only your quotation.
-   If the quotation alone could lead a reader to a claim that the passage does not make,
-   put the missing words back or [paraphrase the passage](#paraphrase-in-your-own-structure).
+   Then read only your quotation and your own sentences around the quotation.
+   If this text could lead a reader to a claim that the passage does not make,
+   put back any words that you cut, state the missing limit, <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
+   or [paraphrase the passage](#paraphrase-in-your-own-structure).
 
 ::: {#exm-mark-each-cut}
 

@@ -725,8 +725,8 @@ Follow its link for the reasons and the exceptions.
   apart from changes in square brackets,
   and that the pieces are in the same order.
   Read the whole passage in the source.
-  Then read your quotation alone.
-  If the quotation could mislead, restore the missing words or paraphrase.
+  Then read only your quotation and your own sentences around the quotation.
+  If this text could mislead, restore the words that you cut, state the missing limit, or paraphrase. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
 - [Put the content first](quoting-and-crediting.qmd#put-the-content-first):
   name the topic, not its author, in headings and sentences.
 - [Cite the publication where a named result first appeared](quoting-and-crediting.qmd#cite-the-original-for-named-results),
