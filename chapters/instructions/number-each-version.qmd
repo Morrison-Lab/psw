@@ -10,7 +10,7 @@ nobody can tell whether a change in the readings came from the participants or f
 - **Retire the old version.**
   Mark it as out of date wherever people can still find it [@hollmann2020sop, rule 8].
 - **Record what was done.**
-  Write the version number on each data form.
+  Put the version number on each data form.
   If someone does a step differently, write down what they did and why.
 - **Credit the source.**
   If you adapted someone else's instructions,

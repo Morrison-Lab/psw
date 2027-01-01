@@ -26,13 +26,13 @@ So put the warning first, and include three parts:
 {{< slidebreak >}}
 
 Give warnings of the same kind the same label.
-One guideline for laboratory protocols uses the word "CAUTION" for a hazard to people,
+One guideline for laboratory protocols uses the word "CAUTION" for a danger to people,
 and "CRITICAL STEP" for a step that decides whether the procedure works [@giraldo2018guideline].
 Use a label only where ignoring the warning could hurt someone or spoil the work.
 If every step has one,
 the reader cannot tell which steps need the most care.
 
-If a hazard lasts for the whole task,
+If a danger lasts for the whole task,
 or if the reader needs protective equipment,
 say so above the first step,
-and repeat the warning at the step where the danger is greatest.
+and repeat the warning at the step where the risk is greatest.

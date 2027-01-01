@@ -2,7 +2,7 @@
 A reader who finds out at step 6 that the task needs a second person has to start again on another day.
 So put these items above the first step:
 
-- **Purpose and limits.**
+- **Purpose and scope.**
   Say what the task produces.
   Say also when not to use the instructions.
 - **Equipment and materials.**

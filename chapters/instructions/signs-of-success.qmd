@@ -1,8 +1,8 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 A step can fail without the reader noticing.
-After each step that can fail in that way, say two things:
+After each step that can fail in that way, tell the reader:
 
-- what the reader should see, hear, or feel if the step worked;
+- what they should see, hear, or feel if the step worked;
 - what to do if it did not.
 
 {{< slidebreak >}}
@@ -17,7 +17,8 @@ After each step that can fail in that way, say two things:
 > 4. Wrap the cuff around the bare upper arm,
 >    with its lower edge 2 to 3 cm above the crease of the elbow.
 > 5. Slide one finger under the top edge of the cuff, and then under the bottom edge.
->    One finger should fit easily at both edges, and two fingers should fit only tightly.
+>    One finger should slide in without a push at both edges,
+>    and two fingers should fit only tightly.
 >    If not, take the cuff off and go back to step 4.
 
 The ❌ version names the two mistakes,
@@ -37,5 +38,4 @@ Three more kinds of information help a reader whose work is not going as planned
 - **The end.**
   Say how the reader knows that the task is finished,
   and what to write down.
-  For example:
-  "Copy both numbers from the monitor to the form. Write the time beside them."
+  For example, "Copy both numbers from the monitor to the form, with the time of the reading."
