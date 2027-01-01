@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 00:06:14 (PST)
+Last modified: 2027-01-01 00:31:27 (PST)
 
 > **NOTE:**
 >
@@ -46,7 +46,7 @@ Each rule is in one of three groups:
 | [Dividing notes into units](chapters/note-units.llms.md) | 6 | 3 | 2 |
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
-| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 4 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **235** | **141** |
+| **All chapters** | **158** | **236** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -227,6 +227,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Organizing a document](chapters/organizing-a-document.llms.md) | [Check that the document does not contradict itself](chapters/organizing-a-document.llms.md#check-for-contradictions) | Two different values for one named number |
 | [Paper organization](chapters/paper-organization.llms.md) | [Put the sections in the usual order](chapters/paper-organization.llms.md#put-the-sections-in-the-usual-order) | Paper sections that are out of order |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Quote the original](chapters/quoting-and-crediting.llms.md#quote-the-original) | “quoted in” or “as cited in” |
+| [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Mark each cut in a quotation](chapters/quoting-and-crediting.llms.md#mark-each-cut) | A piece of a quotation, split at each “…” and each bracketed change, that is not in the cited source, when a script can read the source |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Put the content first](chapters/quoting-and-crediting.llms.md#put-the-content-first) | A heading or sentence that starts with an author’s name |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Cite the original for named results](chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results) | A named theorem or method with no citation |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Introduce an object with “a” before you call it “the”](chapters/referring-to-terms.llms.md#introduce-an-object-with-a) | “The” plus a noun plus a symbol that no earlier sentence of the passage introduces |
