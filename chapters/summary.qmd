@@ -615,7 +615,7 @@ Follow its link for the reasons and the exceptions.
 - [Read the passage that reports a finding](citations-evidence.qmd#read-the-results)
   before you cite a paper for the finding,
   not only the abstract:
-  - The passage is usually in the Results section or in a table or figure. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
+  - The passage is usually in the Results section or in a table or figure.
     In a paper with no such section,
     find the passage that supports the finding,
     such as a theorem with its conditions and its proof. <!-- check-term-links: allow: the parts of a cited paper, named only as an example -->
