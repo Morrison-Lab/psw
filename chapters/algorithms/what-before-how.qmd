@@ -1,0 +1,50 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A reader who knows what an [algorithm](@mcs:def-algorithm) is for can check each step against that purpose.
+A reader who meets the steps first has to guess the purpose.
+So give these items before the first step, in this order.
+For an algorithm of one or two steps, one sentence can hold them all.
+
+1. **Name and purpose.**
+   Say in one sentence what the algorithm computes.
+   If someone else published the algorithm, cite the source.
+2. **Input.**
+   List every object that the algorithm starts from,
+   and say what kind of object each one is.
+   State each condition that the input must satisfy,
+   and say what happens when the input breaks one.
+3. **Output.**
+   Say what the algorithm returns, and how the output is related to the input.
+   If the output is an approximation, say how close it is.
+4. **Main idea.**
+   Say in one or two sentences why the steps lead to the output.
+
+{{< slidebreak >}}
+
+The main idea is not a shorter list of the steps.
+Notes from Donald Knuth's course on mathematical writing ask the author of a program for more than "a play-by-play account",
+because the reader needs "an intuition of what is going on" [@knuth1987mathematical, p. 22].
+
+{{< slidebreak >}}
+
+> ❌ The bisection method computes the midpoint, checks the sign of the function there,
+> and then replaces one of the two ends.
+>
+> ✅ The bisection method [@wikipedia_bisection_method] approximates a zero of a [function](@mcs:def-function),
+> which is a number at which the function equals 0.
+>
+> - **Input:** a function $\genfn$, two numbers `low` and `high` with `low < high`, and a positive number `tol`,
+>   which is the largest error that you accept.
+>   The function is [continuous](@mds:def-continuous-on-interval) from `low` to `high`,
+>   and its values at `low` and at `high` have opposite signs.
+>   The method checks none of these conditions.
+>   If `tol` is not positive, the method may never stop.
+>   If another condition fails, the output may be far from every zero.
+> - **Output:** a number that is at most `tol` away from a zero of $\genfn$.
+> - **Main idea:** a continuous function whose sign changes between two numbers has a zero between them.
+>   The method halves the distance between the two numbers again and again,
+>   and always keeps a half in which the sign changes.
+
+The ❌ version describes three actions.
+It does not say what the actions are for, or when they work.
+
+The same order helps in a proof, which also [opens with its main idea](theorems.qmd#state-a-proofs-main-idea-first).

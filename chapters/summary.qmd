@@ -497,6 +497,58 @@ Follow its link for the reasons and the exceptions.
   and cite it instead of deriving it inside a proof or a solution.
 - [State a case of a standard result in that result's words and symbols](theorems.qmd#frame-a-result-as-a-case-of-a-standard-result-and-cite-it),
   and cite the standard result instead of deriving it again.
+- [Say what an algorithm computes before you say how](algorithms.qmd#what-before-how): <!-- check-title-references: allow: the entry states the rule itself -->
+  its name and purpose, its input with every condition that the input must satisfy, its output, and the main idea.
+  For an algorithm of one or two steps, one sentence can hold them all.
+  If the output is an approximation, say how close it is.
+  Say what happens when the input breaks a condition.
+  If someone else published the algorithm, cite the source.
+- [Choose the form that an algorithm's steps need](algorithms.qmd#choose-the-form):
+  a sentence for one or two steps,
+  a numbered list for steps in a fixed order with at most one group that repeats,
+  and [pseudocode](algorithms.qmd#def-pseudocode) for repeats inside repeats or for a condition that decides which step comes next. <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  In pseudocode, number the lines, <!-- check-forward-crossrefs: allow: the line above links the term to its definition -->
+  leave out details that only a computer needs,
+  and explain each symbol that differs between languages.
+  Do not print code in place of the description, unless the code is the subject.
+  Introduce a numbered list or pseudocode with a complete sentence or with a phrase that ends with a colon.
+  Give the steps a number or a title if you refer to them anywhere else.
+- [Write steps that a reader can follow in only one way](algorithms.qmd#steps-one-way): <!-- check-title-references: allow: the entry states the rule itself -->
+  - Define each name.
+    Give it a first value before a step uses it.
+  - Put one action in each step.
+    Start a step in a sentence or a numbered list with a verb.
+  - Say which steps repeat, and whether the stopping rule is checked before or after them.
+  - Give a stopping rule that a reader can check, never "until convergence".
+    If the rule might never be met,
+    give a largest number of repeats,
+    and say what to return there.
+  - Cover every case, including ties.
+  - For random draws, say what is drawn, from what, how many times,
+    and whether an item can be drawn again.
+
+  Ask someone who does not know the algorithm to carry out the steps,
+  and add each detail that the person has to ask about.
+- [Work a small case of an algorithm by hand](algorithms.qmd#work-a-small-case),
+  and show every value in each repeat, with any random draws.
+  Choose an input that uses every step,
+  or add a second input for the steps that the first one misses.
+- [Say when an algorithm works, and how long it takes](algorithms.qmd#known-properties):
+  whether it stops, whether its output is correct, its [running time](@mcs:def-running-time), and the inputs for which it fails.
+  Prove that the output is correct, cite a proof,
+  or say that you only tested the algorithm and describe the tests.
+  If the algorithm may never stop, name the inputs for which that can happen.
+  Keep what you proved apart from what you saw in tests.
+- [Match the description of an algorithm to the code that you ran](algorithms.qmd#match-the-code):
+  run the code on the small case, with any random draws that you used by hand,
+  use the same names in both,
+  report every setting, even a default,
+  and explain each difference.
+  If you called someone else's function, name the function, its package, and its version,
+  and name the algorithm that its documentation names.
+  Share the code with its [seed](@sds:def-seed), or say why you cannot
+  and put the seed in the description.
+  Change the code and the description together.
 - [Translate between a formula and a sentence by meaning](mathematical-writing.qmd#translate-by-meaning-not-symbol-by-symbol):
   name each quantity by what it measures.
   Apply the operations in the order that the meaning requires.

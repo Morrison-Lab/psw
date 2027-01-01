@@ -31,6 +31,7 @@ project:
     - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/theorems/"
+    - "!chapters/algorithms/"
     - "!chapters/notation/"
     - "!chapters/organizing-a-document/"
     - "!chapters/paper-organization/"
@@ -117,6 +118,7 @@ website:
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
           - chapters/theorems.qmd
+          - chapters/algorithms.qmd
       - section: "Claims and evidence"
         contents:
           - chapters/supporting-claims.qmd

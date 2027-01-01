@@ -1,0 +1,60 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Two readers who start from the same input should do the same actions in the same order,
+apart from the random draws themselves.
+Check the steps for each of these details:
+
+- **Names.**
+  Say what each name stands for.
+  Give it its first value before a step uses it.
+- **Actions.**
+  Put one action in each step.
+  In a sentence or a numbered list, start the step with a verb.
+- **Repetition.**
+  Say which steps repeat.
+  Say also whether the reader checks the stopping rule before those steps or after them.
+- **Stopping.**
+  Give a rule that a reader can check, with every number that it uses.
+  If the rule might never be met,
+  give a largest number of repeats,
+  and say what to return when the steps reach it.
+- **Cases.**
+  Say what to do in every case, including a tie, an empty list, and two equal values.
+- **Random draws.**
+  Say what is drawn, from what, how many times,
+  and whether an item can be drawn again.
+
+{{< slidebreak >}}
+
+The words "until convergence" break the rule on stopping, because they give no test:
+
+> ❌ Update the [estimate](@sds:def-estimate) until convergence.
+>
+> ✅ Update the estimate until an update changes it by less than 0.000001, or until you have made 1,000 updates.
+> Return the last estimate.
+> If none of the updates made a change that small,
+> also return a warning that the stopping rule was not met.
+
+{{< slidebreak >}}
+
+A description with random draws often leaves out how to draw:
+
+> ❌ Resample the patients many times, and use the middle 95% of the [median](@sds:def-sample-median)s.
+>
+> ✅ To compute a 95% [percentile bootstrap confidence interval](@sds:def-bootstrap-ci-percentile) for the median from the ages of 50 patients:
+>
+> 1. Draw 50 ages at random, with replacement:
+>    each draw is from all 50 patients, with the same [probability](@pds:def-probability) for each patient,
+>    so the same patient can be drawn more than once.
+> 2. Compute the median of the 50 ages that you drew.
+> 3. Repeat steps 1 and 2 until you have 10,000 medians.
+> 4. Return the 2.5th and the 97.5th percentiles of the 10,000 medians,
+>    computed with the default method of R's [`quantile()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html) function.
+
+The ❌ version does not say how many patients to draw, whether a patient can be drawn twice, or how many medians to compute.
+
+{{< slidebreak >}}
+
+Then test the steps on a person.
+Give the description to someone who does not know the [algorithm](@mcs:def-algorithm),
+and ask that person to carry it out on a small input.
+Add each detail that the person has to ask about.
