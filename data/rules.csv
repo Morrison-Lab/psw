@@ -365,6 +365,7 @@ name-the-content-type-when-you-refer-to-a-title,Name the content type when you r
 turn-a-presupposition-into-an-explicit-entailment,Turn a presupposition into an explicit entailment,referring-to-terms.qmd,turn-a-presupposition-into-an-explicit-entailment,2026-12-25,psw#974,,,,no
 do-not-presuppose-what-the-reader-has-not-encountered,Do not presuppose what the reader has not encountered,referring-to-terms.qmd,do-not-presuppose-what-the-reader-has-not-encountered,2026-12-17,psw#820,,,check-definite-antecedents,
 introduce-an-object-with-a,"Introduce an object with ""a"" before you call it ""the""",referring-to-terms.qmd,introduce-an-object-with-a,2026-12-30,psw#1146,Manner,,,"""The"" plus a noun plus a symbol that no earlier sentence of the passage introduces"
+say-which-one,"Say which estimate, probability, or model you mean",referring-to-terms.qmd,say-which-one,2026-12-31,psw#1180,Manner,,check-term-links,
 the-claims-uniqueness,"Write ""the"" in mathematics only for an object shown to be unique",referring-to-terms.qmd,the-claims-uniqueness,2026-12-17,psw#843,,,,"""the"" before ""minimizer"" and similar words, for a reader to judge"
 use-a-deductive-connective-only-before-an-entailment,Use a deductive connective only before an entailment,referring-to-terms.qmd,use-a-deductive-connective-only-before-an-entailment,2026-12-25,psw#974,,,,"""so"" or ""therefore"", for a reader to judge"
 format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"

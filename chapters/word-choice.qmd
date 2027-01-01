@@ -499,6 +499,8 @@ write "cost function", "loss function", "logit function", and "logistic function
 not "the cost", "the loss", "the logit", or "the logistic", when the sentence is about the function itself.
 Do not clip a technical term, even one that the text has introduced. <!-- check-term-links: allow -->
 Write the full term at every use.
+The rule also allows a generic noun, such as "the estimate",
+that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 An acronym or initialism is neither clipped nor elliptical, and this rule allows it.
 The rule covers every named function.
 A bare name without "function" means the value of the function at a specific input,
