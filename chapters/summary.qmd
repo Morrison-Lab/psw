@@ -625,8 +625,8 @@ Follow its link for the reasons and the exceptions.
     and read what was counted or measured, in which group, and how uncertain the number is.
   - For a sentence about what the paper studied, the abstract is enough.
   - If you cannot open the full paper,
-    look for a free copy, ask a library, or write to the authors.
-    If you still cannot read the paper,
+    look for a free copy, then ask a library, and then write to the authors.
+    If none of these steps gets you the paper,
     claim no more than the abstract says,
     and cite it as `[@key, Abstract]`.
 - [Keep the unit that the source counted](citations-evidence.qmd#keep-the-sources-unit) <!-- check-title-references: allow: the entry states the rule itself -->

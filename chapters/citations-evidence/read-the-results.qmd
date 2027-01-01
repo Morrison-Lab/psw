@@ -31,7 +31,8 @@ How much to read depends on what you claim:
 Then compare your sentence with what you read,
 using the [list of comparisons for a summary](supporting-claims.qmd#check-summaries).
 
-If you cannot open the full paper, try each of these:
+If you cannot open the full paper,
+try these steps until one of them gets you the paper:
 
 - look for a free copy;
 - ask a library;
