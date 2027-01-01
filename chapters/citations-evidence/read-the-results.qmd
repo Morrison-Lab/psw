@@ -3,7 +3,7 @@ Use an abstract to decide whether to read a paper.
 Before you cite the paper for a finding,
 read the passage that reports the finding.
 In most research articles, that passage is in the Results section or in a table or figure. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
-In a paper with no Results section,
+In a paper with no Results section, <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 find the passage that supports the finding,
 such as a theorem with its conditions and its proof. <!-- check-term-links: allow: the parts of a cited paper, named only as an example -->
 
@@ -62,7 +62,7 @@ The abstract is accurate,
 but its average covers all the retracted papers.
 The "Results and discussion" section also reports the early retractions separately. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 For those papers, the average rose, though by less than for the matched papers.
-The ❌ sentence gives the average for all the papers as if it described the early retractions.
+The ❌ sentence gives the average for all the retracted papers as if it described the early retractions.
 The ✅ sentence uses the numbers for the papers that the writer is describing.
 
 :::
