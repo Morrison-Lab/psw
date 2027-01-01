@@ -89,6 +89,10 @@ Follow its link for the reasons and the exceptions.
   not only for the first case that the reader meets.
 - [Keep a condition in a definition only when the definition breaks without it](defining-terms.qmd#state-only-the-conditions-a-definition-uses).
   An assumption that a later result needs goes in that result.
+- [Compare a definition with Wikipedia and a reference text before you settle it](defining-terms.qmd#compare-with-published-definitions),
+  both when you write it and when you change what it requires.
+  Look for an object that fits one version and not the other,
+  and explain in a remark any difference that you keep.
 - [State a quantitative term or a result in a sentence and in a display equation](defining-terms.qmd#state-definitions-in-prose-and-an-equation),
   both in the same block,
   and build the equation from terms already defined.

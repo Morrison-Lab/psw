@@ -255,6 +255,12 @@ Follow these principles when introducing new terms.
 
 {{< slidebreak >}}
 
+## Compare a definition with published ones before you settle it {#compare-with-published-definitions}
+
+{{< include defining-terms/compare-with-published-definitions.qmd >}}
+
+{{< slidebreak >}}
+
 ## Writing the defining equation {#writing-the-defining-equation}
 
 ### State technical definitions and results in both prose and a display equation <!-- check-and-in-titles: allow: the prose and the equation are the two halves of one statement --> {#state-definitions-in-prose-and-an-equation}
