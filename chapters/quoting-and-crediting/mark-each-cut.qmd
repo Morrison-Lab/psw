@@ -1,34 +1,39 @@
 <!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
 
-When you leave words out of a quotation,
+When you leave words out of the middle of a quotation,
 put an ellipsis ("...") where the words were. <!-- no-figure: the punctuation mark, not the conic -->
 A quotation tells readers that the source has these words in this order,
 with nothing between them.
-A cut with no mark makes that false,
-because it shows a sentence that the source does not contain.
+If you do not mark the cut,
+the quotation shows a run of words that the source does not contain.
 
 A mark does not make every cut fair.
-A cut may drop a part of what the source says, such as one item of a list.
-It must not change the meaning of the part that you keep.
+A cut may drop a part that your readers do not need, such as one item of a list.
+The cut must not mislead readers about what the source says,
+for example by dropping a harm and keeping the benefit.
 
-- **Keep each word that limits the claim**, <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
+- **Keep each word or phrase that limits the claim**, <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
   such as "not", "only", "may", or "in adults".
 - **Read the sentences around the quotation.**
   When one of them limits the quoted claim, <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
   quote that sentence too, or state the limit in your own words. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
 - **Mark a cut at the start or end of a quotation**
   when readers could take the quoted words for the whole sentence.
-  A phrase that you quote inside your own sentence needs no mark,
+  A phrase that you quote inside your own sentence needs no mark at its start or end,
   because readers can see that it is only a phrase.
 - Follow your journal's style
-  when it gives a different form for the mark or says where to leave it out.
+  when it gives a different form for the ellipsis or says where to omit the ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
 
 To check a quotation:
 
 1. Search the source for the quoted words.
    When the quotation has a marked cut, search for each piece on its own.
    Each piece must be in the source word for word,
+   apart from a change that you marked with square brackets,
    and the pieces must be in the same order.
+   A search can miss words that are there,
+   because the source may break a line or hyphenate a word.
+   Search for a shorter run of words before you decide that a piece is missing.
    Rereading the quotation is not enough,
    because a sentence with an unmarked cut can read smoothly.
 2. Read the whole passage in the source.
@@ -63,7 +68,7 @@ The first ❌ version keeps the meaning,
 but it hides the cut after "conclusions". <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 The second ❌ version marks both of its cuts,
 but one of them removes the word "only".
-It tells researchers to ignore the threshold,
+Without that word, the quotation tells researchers never to base a conclusion on the threshold, <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 while the source tells them not to rely on the threshold alone.
 The ✅ version marks its one cut,
 which drops the business and policy decisions

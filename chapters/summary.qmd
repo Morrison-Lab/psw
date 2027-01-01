@@ -715,13 +715,18 @@ Follow its link for the reasons and the exceptions.
   rather than a source that quotes it.
   Find and read the primary source before you quote or cite it,
   and leave the quotation out if you cannot reach it.
-- [Mark each cut](quoting-and-crediting.qmd#mark-each-cut) in a quotation with an ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
-  Do not let the cut change the meaning of the words that you keep:
-  keep each word that limits the claim, such as "not" or "only", <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
-  and quote or state any limit that the sentences around the quotation give. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
+- [Mark each cut](quoting-and-crediting.qmd#mark-each-cut) in the middle of a quotation with an ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
   At the start or end, mark the cut when readers could take the quoted words for the whole sentence.
+  Do not let a cut mislead readers about what the source says:
+  keep each word or phrase that limits the claim, such as "not" or "only", <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
+  and quote or state any limit that the sentences around the quotation give. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
   Follow your journal's style when it differs.
-  Search the source for each piece of the quotation, which must be there word for word.
+  Check that each piece of the quotation is in the source word for word,
+  apart from changes in square brackets,
+  and that the pieces are in the same order.
+  Read the whole passage in the source.
+  Then read your quotation alone.
+  If the quotation could mislead, restore the missing words or paraphrase.
 - [Put the content first](quoting-and-crediting.qmd#put-the-content-first):
   name the topic, not its author, in headings and sentences.
 - [Cite the publication where a named result first appeared](quoting-and-crediting.qmd#cite-the-original-for-named-results),
