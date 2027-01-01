@@ -57,7 +57,7 @@ from the American Statistical Association's statement on [*P* values](@sds:def-p
 > [@wasserstein2016asa, Principle 3]
 
 The writer needs only the part about scientific conclusions. <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
-Here are three versions, without the repeated citations:
+Here are three versions, without the repeated [citation](citations-evidence.qmd#def-citation)s:
 
 > ❌ "Scientific conclusions should not be based only on whether a p-value passes a specific threshold." <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 >
