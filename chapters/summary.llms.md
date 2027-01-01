@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 16:11:41 (PST)
+Last modified: 2026-12-31 19:07:00 (PST)
 
 > **NOTE:**
 >
@@ -55,6 +55,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Define a concept in the most general form that the document needs](../chapters/defining-terms.llms.md#define-in-the-most-general-form), not only for the first case that the reader meets.
 
 - [Keep a condition in a definition only when the definition breaks without it](../chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses). An assumption that a later result needs goes in that result.
+
+- [Compare a definition with at least two published ones before you settle it](../chapters/defining-terms.llms.md#compare-with-published-definitions), Wikipedia among them when it has an article, both when you write it and when you change what it requires. Look for an object that fits one version and not the other, and explain in a remark any difference that you keep.
 
 - [State a quantitative term or a result in a sentence and in a display equation](../chapters/defining-terms.llms.md#state-definitions-in-prose-and-an-equation), both in the same block, and build the equation from terms already defined.
 

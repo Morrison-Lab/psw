@@ -337,7 +337,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 16:11:41 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 19:07:00 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -521,8 +521,28 @@
 <p>❌ The bias is the expected value of the prediction error, where the new outcome is independent of the training set.</p>
 <p>✅ The bias is the expected value of the prediction error.</p>
 </blockquote>
-</section><section class="slide level2"><h3 data-number="1.4" id="writing-the-defining-equation">
-<span class="header-section-number">1.4</span> Writing the defining equation</h3>
+</section><section class="slide level2"><h3 data-number="1.4" id="compare-with-published-definitions">
+<span class="header-section-number">1.4</span> Compare a definition with published ones before you settle it</h3>
+</section><section class="slide level2"><p>Before you write a definition, or change what an existing one requires, read how at least two sources published outside your group define the same <a href="#/def-term">term</a>. Read the Wikipedia article, when there is one, and at least one textbook or other reference work in the field. A definition can read well on its own and still leave out a condition that other sources state, and a second source catches a gap that the first one shares.</p>
+<p>Compare your version with each source on three questions:</p>
+<ul>
+<li>
+<strong>What it requires</strong>: which conditions does one definition have that the other lacks?</li>
+<li>
+<strong>What it covers</strong>: is there an object that fits one definition and not the other? Try the smallest cases, such as an empty set, a list with one entry, or the number 0.</li>
+<li>
+<strong>What it takes as given</strong>: which assumptions and earlier terms does each definition name?</li>
+</ul>
+<p>When the definitions describe the same objects, choose among them by <a href="#/choose-the-definition-the-name-means">the rule on equivalent definitions</a>. When they describe different objects, either correct yours or keep the difference on purpose. Say in a remark after the definition what differs and why, because a reader who looks the term up will find the other version.</p>
+<blockquote>
+<p>❌ A proof of a proposition is a finite list of <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition" class="cross-site-xref">statement</a>s that ends with the proposition, in which each statement is an assumption, an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-axiom" class="cross-site-xref">axiom</a>, or a consequence of earlier statements.</p>
+<p>✅ A proof of a proposition from a set of assumptions is a finite list of statements that ends with the proposition, in which each statement is one of those assumptions, an axiom, or a consequence of earlier statements.</p>
+</blockquote>
+<p>The ❌ definition never says which assumptions a proof may use. Every proposition then has a proof: the list that holds only that proposition, labeled “assumption”. Under the ✅ definition, that list proves the proposition only from itself, and the phrase “from a set of assumptions” makes the writer say so.</p>
+<p>The sentence in which Wikipedia defines a formal proof also allows “an assumption” without saying which <span class="citation" data-cites="wikipedia_formal_proof">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span>. Only a later sentence, on proofs whose set of assumptions is empty, hints at the gap. Two textbooks show it in the definition itself. One defines a proof as a chain of deductions “from a base set of axioms” <span class="citation" data-cites="lehman2015mathematics">(<a href="#/references" role="doc-biblioref" onclick="">Lehman et al. 2015</a>)</span>. The other calls a formal proof a “derivation”, <!-- check-term-links: allow: the source uses the word for a formal proof, not in the sense this book defines --> and defines each one as starting from a named set of formulas <span class="citation" data-cites="openlogic_derivation">(<a href="#/references" role="doc-biblioref" onclick="">Open Logic Project 2026</a>)</span>.</p>
+<p>When no source defines the term, because you made up its name, search for the concept under other names first. If the concept has an established name, use that name.</p>
+</section><section class="slide level2"><h3 data-number="1.5" id="writing-the-defining-equation">
+<span class="header-section-number">1.5</span> Writing the defining equation</h3>
 </section><section class="slide level2"><h4 id="state-definitions-in-prose-and-an-equation">State technical definitions and results in both prose and a display equation <!-- check-and-in-titles: allow: the prose and the equation are the two halves of one statement -->
 </h4>
 <p>Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a> vector <span class="math inline">\(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}\)</span> as “a value of <span class="math inline">\(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}\)</span> that minimizes <!-- removed-content-ok: "the value" became "a value" because arg min is a set, not one value --> the <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-rss" class="cross-site-xref">residual sum of squares</a>” <em>and</em> as</p>
@@ -547,8 +567,8 @@
 <p><span id="eqn-f97d829c" class="equation-anchor-auto"><span class="math display">\[I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose{}} + {\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(X, Y\right)\mathclose{}},\]</span></span></p>
 <p>which is symmetric in <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> at a glance, and not as <span class="math inline">\({\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}\)</span> or as a sum over the joint mass <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a>. The other forms are results that follow from the definition.</p>
 <p>A right side that is only the name or symbol of another defined quantity makes the new <a href="#/def-term">term</a> a second name for that quantity. Unless the two terms are <a href="../chapters/naming-terms.html#name-the-synonyms">synonyms</a>, define the new term by its own expression, and state the equality as a result. For example, do not define one <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimator" class="cross-site-xref">estimator</a> as another (see the <a href="../chapters/statistical-terms.html#introduce-an-estimator">Define an estimator by its strategy, then derive its formula</a> section).</p>
-</section><section class="slide level2"><h3 data-number="1.5" id="using-symbols-for-defined-terms">
-<span class="header-section-number">1.5</span> Using symbols for defined terms</h3>
+</section><section class="slide level2"><h3 data-number="1.6" id="using-symbols-for-defined-terms">
+<span class="header-section-number">1.6</span> Using symbols for defined terms</h3>
 </section><section class="slide level2"><h4 id="give-a-recurring-object-a-symbol">Give a definition a symbol when the object recurs in formulas</h4>
 <p>Introduce a new symbol or macro for a defined term when the term appears in at least two formulas. A term that appears only in words, such as “pairwise disjoint”, needs no symbol. A term that recurs in formulas, such as a level set, needs one, so the reader sees the same object written the same way each time. Give the term its own macro even when the macro prints an expression built from other symbols (Ezra, 2026-11-12). For example, the squared prediction error gets its own macro, which prints the prediction-error symbol squared. Every use then goes through that macro, so a single glyph can replace the expression later by editing one line. Define the symbol by the term’s most literal meaning, such as the preimage of a single value for a level set. No check can decide this rule, because whether a term “recurs” depends on how the notes use it, so a reviewer judges it.</p>
 </section><section class="slide level2"><h4 id="define-a-symbol-by-its-literal-meaning">Define a new symbol by its most direct, literal meaning</h4>
@@ -685,7 +705,7 @@
 <li>
 <code>#rem-</code> for remarks</li>
 </ul>
-<p>Choose the type of a result by the role the result plays, following the standard usage of the four names <span class="citation" data-cites="wikipedia_theorem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span>:</p>
+<p>Choose the type of a result by the role the result plays, following the standard usage of the four names <span class="citation" data-cites="wikipedia_theorem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span>:</p>
 <ul>
 <li>
 <code>#thm-</code>, a theorem: a central result of the page, one that the reader should remember and that later results build on.</li>
@@ -1312,11 +1332,20 @@ Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000.
 <div id="ref-galton1886regression" class="csl-entry" role="listitem">
 Galton, Francis. 1886. <span>“Regression Towards Mediocrity in Hereditary Stature.”</span> <em>The Journal of the Anthropological Institute of Great Britain and Ireland</em> 15: 246–63. <a href="https://doi.org/10.2307/2841583">https://doi.org/10.2307/2841583</a>.
 </div>
+<div id="ref-lehman2015mathematics" class="csl-entry" role="listitem">
+Lehman, Eric, F. Tom Leighton, and Albert R. Meyer. 2015. <em>Mathematics for Computer Science</em>. MIT OpenCourseWare. <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf</a>.
+</div>
+<div id="ref-openlogic_derivation" class="csl-entry" role="listitem">
+Open Logic Project. 2026. <em>Rules and Derivations</em>. The Open Logic Text. <a href="https://github.com/OpenLogicProject/OpenLogic/blob/master/content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex">https://github.com/OpenLogicProject/OpenLogic/blob/master/content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex</a>.
+</div>
 <div id="ref-wikipedia_copula_linguistics" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026a. <em>Copula (Linguistics) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Copula_(linguistics)">https://en.wikipedia.org/wiki/Copula_(linguistics)</a>.
 </div>
+<div id="ref-wikipedia_formal_proof" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026b. <em>Formal Proof — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Formal_proof">https://en.wikipedia.org/wiki/Formal_proof</a>.
+</div>
 <div id="ref-wikipedia_theorem" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Theorem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theorem#Terminology">https://en.wikipedia.org/wiki/Theorem#Terminology</a>.
+Wikipedia contributors. 2026c. <em>Theorem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theorem#Terminology">https://en.wikipedia.org/wiki/Theorem#Terminology</a>.
 </div>
 <div id="ref-wiktionary_copula" class="csl-entry" role="listitem">
 Wiktionary contributors. 2026. <em>Copula — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/copula">https://en.wiktionary.org/wiki/copula</a>.
