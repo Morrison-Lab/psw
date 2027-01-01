@@ -272,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 19:07:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 19:25:54 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -557,8 +557,115 @@
 <p>Had the bins stayed, the prose would have needed to give their edges, the widths considered, and a reason drawn from the data, such as the number of men in each bin.</p>
 </div>
 </section>
-<section id="do-not-substitute-flippancy-for-support" class="slide level2" data-number="4">
-<h2><span class="header-section-number">4</span> Do not substitute flippancy for support</h2>
+<section id="correct-the-value" class="slide level2" data-number="4">
+<h2><span class="header-section-number">4</span> Correct a wrong value instead of warning about it</h2>
+</section>
+<section class="slide level2">
+
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+<p>When you find a wrong value in your own work, correct the value itself. The same rule holds for a wrong table row, formula, or command. A warning near the value, or elsewhere in the document, is not a correction. A reader may copy the value and never see the warning. A coauthor who does see the warning may assume that someone has fixed the error.</p>
+<p>If you only suspect that a value is wrong, check it against its source first. If the source confirms the value, keep it.</p>
+<p>Some values are neither right nor wrong until you name a condition. Keep such a value, and state the condition where a reader who copies the value will copy it too:</p>
+<ul>
+<li><strong>The value is incomplete.</strong> Suppose that a table counts the cases in 2026, and December is still missing. Head the column “January to November 2026”, not “2026”.</li>
+<li><strong>The value holds only in some situations.</strong> Suppose that a command works only on Windows. Put a comment that says “Windows only” on a line of its own, right before the command.</li>
+</ul>
+<p>If you know that a value is wrong but not what the right one is, delete the value. Say in its place that it is missing, and why.</p>
+<p>Two kinds of file keep their wrong values:</p>
+<ul>
+<li><strong>Raw data, which are the data as first recorded.</strong> Keep the raw data file unchanged <span class="citation" data-cites="wilson2017good">(<a href="#/references" role="doc-biblioref" onclick="">Wilson et al. 2017</a>, Data management)</span>. Write code that replaces each wrong value in a prepared copy, or marks it as missing when you do not know the right one. Tell readers to use the prepared copy, and list the wrong values in the <a href="../chapters/software-text.html#data-dictionary">data dictionary</a>. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter --></li>
+<li><strong>An old version of data or code that you shared.</strong> Publish a corrected version, and name it in a warning on the old one. The <a href="../chapters/published-corrections.html#correct-every-copy">Correct every copy that you control</a> section gives the reason. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter --></li>
+</ul>
+<p>An error in a paper that a journal has published needs more steps, which the <a href="../chapters/published-corrections.html">Correcting a published paper</a> chapter gives.</p>
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+<div id="exm-correct-the-value" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Correcting two rows of a table)</strong></span> &nbsp;</p>
+<!-- no-figure: the example compares two versions of a table -->
+<!-- The wrong rows are rows 35 and 38 of iris.data, read on 2026-12-31. The right rows are iris[c(35, 38), ] in R. -->
+<p>A <a href="https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data">data file</a> in the UCI Machine Learning Repository holds measurements of iris flowers. The repository’s <a href="https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names">notes on the data</a> say that rows 35 and 38 have errors. The notes also give the right values. Suppose that an author copies the two rows from the file into a report, and then reads the notes.</p>
+<blockquote>
+<p>❌ <a href="#/tbl-iris-wrong" class="quarto-xref">Table&nbsp;1</a> gives the measurements of two flowers.</p>
+<div id="tbl-iris-wrong" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iris-wrong-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Measurements of two iris flowers, in centimeters.
+</figcaption>
+<div aria-describedby="tbl-iris-wrong-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Row</th>
+<th style="text-align: right;">Sepal length</th>
+<th style="text-align: right;">Sepal width</th>
+<th style="text-align: right;">Petal length</th>
+<th style="text-align: right;">Petal width</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">3.1</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">3.1</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The petal width in row 35 should be 0.2. In row 38, the sepal width should be 3.6, and the petal length should be 1.4.</p>
+<p>✅ <a href="#/tbl-iris-right" class="quarto-xref">Table&nbsp;2</a> gives the measurements of two flowers.</p>
+<div id="tbl-iris-right" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iris-right-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Measurements of two iris flowers, in centimeters.
+</figcaption>
+<div aria-describedby="tbl-iris-right-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Row</th>
+<th style="text-align: right;">Sepal length</th>
+<th style="text-align: right;">Sepal width</th>
+<th style="text-align: right;">Petal length</th>
+<th style="text-align: right;">Petal width</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">3.1</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">0.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">3.6</td>
+<td style="text-align: right;">1.4</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The table corrects three values from the repository’s data file, as the repository’s notes say to do.</p>
+</blockquote>
+<p>A reader who copies the ❌ table gets three wrong numbers, even though the author knew the right ones. A reader who copies the ✅ table gets the right numbers, with or without the sentence that follows it. That sentence tells anyone who compares the table with the file why the two differ.</p>
+</div>
+</section>
+<section id="do-not-substitute-flippancy-for-support" class="slide level2" data-number="5">
+<h2><span class="header-section-number">5</span> Do not substitute flippancy for support</h2>
 </section>
 <section class="slide level2">
 
@@ -573,7 +680,7 @@
 </ul>
 <p>The problem is the appeal, not the individual words. “Clearly” is fine as an adverb of manner (“the methods section clearly describes the sampling frame”), and “of course” is fine when it flags an assumption you have already established. Each becomes a problem only when it stands in for an argument you have not made.</p>
 <p>These phrases do no work for the reader. A reader who already knows the result gains nothing from being told that it is familiar, and a reader who does not is told that the gap is their own fault, without being given any way to close it. They also cost the writer something. Working a step out is how you find out whether it holds; calling it obvious settles the question by assertion, and leaves any error in the step where it is. So if you cannot supply a derivation or a citation for a step, treat that as a reason to work the step out, not as a reason to call it obvious.</p>
-<h3 data-number="4.1" id="replace-appeals-to-obviousness"><span class="header-section-number">4.1</span> Replace an appeal to obviousness with support</h3>
+<h3 data-number="5.1" id="replace-appeals-to-obviousness"><span class="header-section-number">5.1</span> Replace an appeal to obviousness with support</h3>
 </section>
 <section class="slide level2">
 
@@ -585,7 +692,7 @@
 </ul>
 <p>Deleting the phrase and keeping the claim is also usually an improvement: “the log-likelihood function is a sum of three terms” <!-- check-term-links: allow: "terms" here are summands, not the defined term --> makes the same claim about the log-likelihood function as “the log-likelihood function is obviously a sum of three terms”, and it invites the reader to check the claim rather than to defer to it.</p>
 <div id="exm-flippant-derivation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Replacing an appeal to familiarity)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Replacing an appeal to familiarity)</strong></span> &nbsp;</p>
 <blockquote>
 <p>❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.</p>
 <p>✅ For an independent sample <span class="math inline">\(x_1, \ldots, x_n\)</span> from a normal distribution with mean <span class="math inline">\(\mu\)</span> and variance <span class="math inline">\(\sigma^2\)</span>, <!-- check-term-links: allow --> substituting the normal density function into the likelihood function and taking logarithms gives <span id="eqn-6496653f" class="equation-anchor-auto"><span class="math display">\[
@@ -602,7 +709,7 @@
 </blockquote>
 <p>The second version gives the reader the formula and where it came from, so they can check the algebra themselves. The first version asks them to take the writer’s word for it, and offers no help to anyone who has not seen the result before.</p>
 </div>
-<h3 data-number="4.2" id="trivial-and-trivially"><span class="header-section-number">4.2</span> “Trivial” and “trivially” <!-- check-and-in-titles: allow: the pair is one word in two forms --></h3>
+<h3 data-number="5.2" id="trivial-and-trivially"><span class="header-section-number">5.2</span> “Trivial” and “trivially” <!-- check-and-in-titles: allow: the pair is one word in two forms --></h3>
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
@@ -1051,6 +1158,9 @@ Wiktionary contributors. 2026d. <em>False Dichotomy — <span>Wiktionary</span><
 </div>
 <div id="ref-wiktionary_non_sequitur" class="csl-entry" role="listitem">
 Wiktionary contributors. 2026e. <em>Non Sequitur — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/non_sequitur">https://en.wiktionary.org/wiki/non_sequitur</a>.
+</div>
+<div id="ref-wilson2017good" class="csl-entry" role="listitem">
+Wilson, Greg, Jennifer Bryan, Karen Cranston, Justin Kitzes, Lex Nederbragt, and Tracy K. Teal. 2017. <span>“Good Enough Practices in Scientific Computing.”</span> <em>PLOS Computational Biology</em> 13 (6): e1005510. <a href="https://doi.org/10.1371/journal.pcbi.1005510">https://doi.org/10.1371/journal.pcbi.1005510</a>.
 </div>
 </div>
 </section>

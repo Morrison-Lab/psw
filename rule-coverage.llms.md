@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:07:00 (PST)
+Last modified: 2026-12-31 19:25:54 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ Each rule is in one of three groups:
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 7 | 1 |
-| [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 6 | 9 |
+| [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 7 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
 | [Laying out teaching materials](chapters/teaching-layout.llms.md) | 3 | 3 | 1 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **156** | **234** | **141** |
+| **All chapters** | **156** | **235** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -276,6 +276,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Empirical claims](chapters/supporting-claims.llms.md#empirical-claims) | A sentence with a number and no citation |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Do not force a choice between two options](chapters/supporting-claims.llms.md#avoid-false-dichotomies) | “either … or”, for a reader to judge |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Check each summary against the text it summarizes](chapters/supporting-claims.llms.md#check-summaries) | A number in the abstract that the text does not hold |
+| [Supporting claims](chapters/supporting-claims.llms.md) | [Correct a wrong value instead of warning about it](chapters/supporting-claims.llms.md#correct-the-value) | “should be” or “is wrong” in a note beside a table, for a reader to judge |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Do not substitute flippancy for support](chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support) | “trivial”, “obvious”, “clearly”, and similar words |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [“Trivial” and “trivially”](chapters/supporting-claims.llms.md#trivial-and-trivially) | “trivial” or “trivially” |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | [Keep each step’s code in one chunk, and put parallel chunks in a language tabset](chapters/teaching-code.llms.md#keep-each-steps-code-in-one-chunk-and-put-parallel-chunks-in-a-language-tabset) | An R chunk and a Python chunk for one step with no tabset around them |

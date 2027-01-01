@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:07:00 (PST)
+Last modified: 2026-12-31 19:25:54 (PST)
 
 > **NOTE:**
 >
@@ -342,6 +342,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Claim only what the argument needs](../chapters/supporting-claims.llms.md#claim-only-what-the-argument-needs). In a claim that supports later steps, delete a word such as “only” or “always” if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](../chapters/supporting-claims.llms.md#back-claims-with-examples) with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
 - [Explain each arbitrary choice in an analysis](../chapters/supporting-claims.llms.md#explain-analysis-choices), such as a bin width or a cutoff. State in detail what you chose, what the alternatives were, and why you chose this one.
+- [Correct a wrong value itself](../chapters/supporting-claims.llms.md#correct-the-value), or a wrong table row, formula, or command, instead of putting a warning near it. If you only suspect an error, check the value against its source first. If the value is right only under a condition, keep it and state the condition where a reader who copies the value will copy it too. Delete a wrong value that you cannot correct, and say in its place that it is missing, and why. Leave raw data unchanged, and replace each wrong value in a prepared copy, or mark it as missing there. Tell readers to use the prepared copy, and list the wrong values in the data dictionary. For data or code that you already shared, publish a corrected version, and name it in a warning on the old one. For a paper that a journal has published, follow the steps in the [Correcting a published paper](../chapters/published-corrections.llms.md) chapter.
 - [Do not substitute flippancy for support](../chapters/supporting-claims.llms.md#do-not-substitute-flippancy-for-support), such as calling a step “trivial”.
 - [Replace a claim that a step is obvious](../chapters/supporting-claims.llms.md#replace-appeals-to-obviousness) with a [derivation](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-derivation), a citation that names the part of the source, or a cross-reference.
 - [Check a step that you want to call trivial](../chapters/supporting-claims.llms.md#trivial-and-trivially), and write it out if it takes only a line.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:07:00 (PST)
+Last modified: 2026-12-31 19:25:54 (PST)
 
 > **NOTE:**
 >
@@ -284,7 +284,57 @@ If you cannot give a reason for a choice, remove the choice.
 >
 > Had the bins stayed, the prose would have needed to give their edges, the widths considered, and a reason drawn from the data, such as the number of men in each bin.
 
-# 4 Do not substitute flippancy for support
+# 4 Correct a wrong value instead of warning about it
+
+When you find a wrong value in your own work, correct the value itself. The same rule holds for a wrong table row, formula, or command. A warning near the value, or elsewhere in the document, is not a correction. A reader may copy the value and never see the warning. A coauthor who does see the warning may assume that someone has fixed the error.
+
+If you only suspect that a value is wrong, check it against its source first. If the source confirms the value, keep it.
+
+Some values are neither right nor wrong until you name a condition. Keep such a value, and state the condition where a reader who copies the value will copy it too:
+
+- **The value is incomplete.** Suppose that a table counts the cases in 2026, and December is still missing. Head the column “January to November 2026”, not “2026”.
+- **The value holds only in some situations.** Suppose that a command works only on Windows. Put a comment that says “Windows only” on a line of its own, right before the command.
+
+If you know that a value is wrong but not what the right one is, delete the value. Say in its place that it is missing, and why.
+
+Two kinds of file keep their wrong values:
+
+- **Raw data, which are the data as first recorded.** Keep the raw data file unchanged ([Wilson et al. 2017](#ref-wilson2017good), Data management). Write code that replaces each wrong value in a prepared copy, or marks it as missing when you do not know the right one. Tell readers to use the prepared copy, and list the wrong values in the [data dictionary](../chapters/software-text.llms.md#data-dictionary).
+- **An old version of data or code that you shared.** Publish a corrected version, and name it in a warning on the old one. The [Correct every copy that you control](../chapters/published-corrections.llms.md#correct-every-copy) section gives the reason.
+
+An error in a paper that a journal has published needs more steps, which the [Correcting a published paper](../chapters/published-corrections.llms.md) chapter gives.
+
+> **NOTE:**
+>
+> **Example 10 (Correcting two rows of a table)**  
+>
+> A [data file](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data) in the UCI Machine Learning Repository holds measurements of iris flowers. The repository’s [notes on the data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.names) say that rows 35 and 38 have errors. The notes also give the right values. Suppose that an author copies the two rows from the file into a report, and then reads the notes.
+>
+> > ❌ [Table 1](#tbl-iris-wrong) gives the measurements of two flowers.
+> >
+> > | Row | Sepal length | Sepal width | Petal length | Petal width |
+> > |----:|-------------:|------------:|-------------:|------------:|
+> > |  35 |          4.9 |         3.1 |          1.5 |         0.1 |
+> > |  38 |          4.9 |         3.1 |          1.5 |         0.1 |
+> >
+> > Table 1: Measurements of two iris flowers, in centimeters.
+> >
+> > The petal width in row 35 should be 0.2. In row 38, the sepal width should be 3.6, and the petal length should be 1.4.
+> >
+> > ✅ [Table 2](#tbl-iris-right) gives the measurements of two flowers.
+> >
+> > | Row | Sepal length | Sepal width | Petal length | Petal width |
+> > |----:|-------------:|------------:|-------------:|------------:|
+> > |  35 |          4.9 |         3.1 |          1.5 |         0.2 |
+> > |  38 |          4.9 |         3.6 |          1.4 |         0.1 |
+> >
+> > Table 2: Measurements of two iris flowers, in centimeters.
+> >
+> > The table corrects three values from the repository’s data file, as the repository’s notes say to do.
+>
+> A reader who copies the ❌ table gets three wrong numbers, even though the author knew the right ones. A reader who copies the ✅ table gets the right numbers, with or without the sentence that follows it. That sentence tells anyone who compares the table with the file why the two differ.
+
+# 5 Do not substitute flippancy for support
 
 Some phrases assert that a claim needs no support instead of supplying any:
 
@@ -299,7 +349,7 @@ The problem is the appeal, not the individual words. “Clearly” is fine as an
 
 These phrases do no work for the reader. A reader who already knows the result gains nothing from being told that it is familiar, and a reader who does not is told that the gap is their own fault, without being given any way to close it. They also cost the writer something. Working a step out is how you find out whether it holds; calling it obvious settles the question by assertion, and leaves any error in the step where it is. So if you cannot supply a derivation or a citation for a step, treat that as a reason to work the step out, not as a reason to call it obvious.
 
-## 4.1 Replace an appeal to obviousness with support
+## 5.1 Replace an appeal to obviousness with support
 
 Replace such phrases with one of the following:
 
@@ -311,7 +361,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 
 > **NOTE:**
 >
-> **Example 10 (Replacing an appeal to familiarity)**  
+> **Example 11 (Replacing an appeal to familiarity)**  
 >
 > > ❌ Substituting the normal density function into the likelihood function gives the familiar three-term formula.
 > >
@@ -326,7 +376,7 @@ Deleting the phrase and keeping the claim is also usually an improvement: “the
 >
 > The second version gives the reader the formula and where it came from, so they can check the algebra themselves. The first version asks them to take the writer’s word for it, and offers no help to anyone who has not seen the result before.
 
-## 4.2 “Trivial” and “trivially”
+## 5.2 “Trivial” and “trivially”
 
 “Trivial” and “trivially” usually work the same way: they announce that a step is too small to write down, which relieves the writer of writing it down. Treat them as a prompt to check the step, and to write it out if it takes only a line.
 
@@ -351,3 +401,5 @@ Wiktionary contributors. 2026c. *Fallacy — Wiktionary, the Free Dictionary*. <
 Wiktionary contributors. 2026d. *False Dichotomy — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/false_dichotomy>.
 
 Wiktionary contributors. 2026e. *Non Sequitur — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/non_sequitur>.
+
+Wilson, Greg, Jennifer Bryan, Karen Cranston, Justin Kitzes, Lex Nederbragt, and Tracy K. Teal. 2017. “Good Enough Practices in Scientific Computing.” *PLOS Computational Biology* 13 (6): e1005510. <https://doi.org/10.1371/journal.pcbi.1005510>.
