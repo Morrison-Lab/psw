@@ -1,0 +1,50 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Describe participants as people, not as labels:
+
+- **Use a group's name as an adjective.**
+  Write "Black patients", not "Blacks",
+  and "White students", not "Whites" [@flanagin2021race].
+  For the same reason, do not call people "females" or "males".
+  Write "female participants" if you recorded sex,
+  or "women" if you recorded gender.
+- **Write "race and ethnicity"**, not "race/ethnicity".
+  The AMA stopped recommending the slash
+  because the two words name separate characteristics,
+  and each of them covers many groups [@flanagin2021race].
+- **Write "White", not "Caucasian".**
+  The APA says that "Caucasian" has racist origins [@apa2025inclusive].
+- **Do not call people "minorities" or "a minority".**
+  Name the groups that you mean [@apa2023jarsrec; @jama2026inclusive].
+- **Use the words that participants use for themselves**,
+  if you know them [@apa2023jarsrec].
+  If they chose a category on a form,
+  keep the category's name,
+  as the [State your choice when guides disagree about a term](#disputed-terms) section says.
+  Do not swap one group's name for another.
+  The AMA warns that "Black" and "African American" are not interchangeable [@flanagin2021race]:
+  some Black people are not African American.
+
+These rules can conflict with the words in a dataset or an older paper.
+If a source uses a word that you would not,
+quote the source's word once, in the Methods,
+and say which word you use in its place.
+Change only the word, never who is in the group.
+
+::: {#exm-words-for-people}
+
+# Describing groups with adjectives
+
+<!-- no-figure: the example compares two sentences -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+Both sentences describe the mothers in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html).
+
+> ❌ The sample included 26 Blacks and 96 Caucasians.
+>
+> ✅ The sample included 26 Black mothers, 96 White mothers,
+> and 67 mothers whose race the data record as "other".
+
+The ❌ sentence uses the names of groups as nouns,
+and it leaves out 67 of the 189 mothers.
+
+:::

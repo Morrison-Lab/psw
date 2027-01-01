@@ -1,0 +1,53 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Race and ethnicity are social categories, not biological ones,
+and the ICMJE asks authors to interpret results about them in that context [-@icmje2026recommendations]. <!-- check-term-links: allow: what a study found, not a mathematical result -->
+A difference between racial groups shows that the groups differ.
+It does not show why.
+
+When you report such a difference:
+
+- **Name the causes that you could not study.**
+  Income, access to health care, and discrimination can all differ between groups.
+  Say which of them the data record and which they do not.
+- **Do not use race or ethnicity in place of another variable.**
+  For a question about income, measure income.
+  For a question about genetic ancestry, measure ancestry.
+  The Nature Portfolio journals ask authors to keep race and ethnicity separate from both [@nature2026ethics].
+  If the data hold only race or ethnicity,
+  say so as a limitation.
+- **Say why a group is the reference group.**
+  A model compares each group with one chosen group.
+  Give the reason for the choice, such as the size of the group.
+  Do not call the reference group "normal" or "the standard".
+- **Keep causal words out of the sentence**,
+  as the [State a causal aim as causal](manuscript-submission.qmd#causal-claims) section explains.
+
+For sex and gender,
+a difference can have biological causes, social causes, or both.
+Say whether your data can separate the biological causes from the social ones.
+
+::: {#exm-explain-group-differences}
+
+# Reporting a difference in birth weight
+
+<!-- no-figure: the example compares two reports of one estimate -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The estimate is from R: t.test(bwt ~ race, subset(MASS::birthwt, race != 3)): means 3102.7 (race 1) and 2719.7 (race 2), 95% CI 89.6 to 676.5. -->
+
+These sentences report one comparison in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html).
+
+> ❌ Black race reduced birth weight by 383 g.
+>
+> ✅ Babies of mothers recorded as Black weighed 383 g less on average
+> (95% [confidence interval](defining-terms.qmd#def-confidence-interval), 90 to 676)
+> than babies of mothers recorded as White,
+> the largest group in the data.
+> The data do not record the mothers' income, insurance, or experience of discrimination,
+> so we cannot say whether any of these factors explains the difference.
+
+The ❌ sentence makes race itself the cause.
+The ✅ version gives the size of the difference and its uncertainty,
+says why White mothers are the reference group,
+and names possible causes that the data do not record.
+
+:::

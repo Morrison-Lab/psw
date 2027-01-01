@@ -1170,7 +1170,9 @@ Follow its link for the reasons and the exceptions.
   align them to the right, with the same number of decimal places down a column,
   and separate thousands with a comma.
   Order the rows by the numbers,
-  unless the rows have an order of their own or their differences could be due to chance,
+  unless the rows have an order of their own,
+  their differences could be due to chance,
+  or the rows are groups by race, ethnicity, sex, or gender,
   and keep one order in every table that lists the same groups.
 
 {{< slidebreak >}}
@@ -1228,6 +1230,67 @@ Follow its link for the reasons and the exceptions.
   Limit each conclusion to the processes that you simulated, <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication -->
   and report the ones where the method that you recommend did worse
   as well as the ones where it did better.
+
+{{< slidebreak >}}
+
+### Study participants {#summary-study-participants}
+
+- [Say in the Methods why you report each characteristic](study-participants.qmd#why-each-characteristic) of the participants,
+  such as race, ethnicity, sex, or gender.
+  If you did not record race or ethnicity,
+  say so and give the reason.
+- [Write "sex" or "gender" to match what the study recorded](study-participants.qmd#sex-and-gender).
+  Quote the question and its answer choices,
+  and count every answer, missing ones included.
+  Name the groups to match:
+  "female" and "male" for sex, "man", "nonbinary", and "woman" for gender.
+  If the question mixed the two,
+  say that you cannot tell which one a person answered about.
+  If the study includes only one sex or gender,
+  say so in the title and the abstract,
+  and give the reason.
+  Give each group's results, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+  or explain your strong reason for leaving them out.
+  If the study did not plan the comparison,
+  put them in the supplement and do not present a difference as a finding.
+  Leave out results that could identify someone, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+  and say that you did.
+- [Say how each person's category was decided](study-participants.qmd#who-assigned): <!-- check-title-references: allow: the entry states the rule itself -->
+  who chose it, what the choices were, where the choices came from,
+  and which groups you combined.
+  If you do not know one of these facts, say so.
+  In a new study, ask the participants,
+  or someone who knows a participant who cannot answer.
+  Do not report a category that you worked out from a name, a photograph, or a voice
+  as the person's own.
+- [Name every group](study-participants.qmd#name-every-group): <!-- check-title-references: allow: the entry states the rule itself -->
+  - say who is in "other", and keep "unknown" separate from it;
+  - compare named groups, not "White" with "non-White",
+    unless you give a reason and list the groups that you combined;
+  - count people who chose several categories;
+  - list the groups in alphabetical order, with "other" and "unknown" last,
+    unless the categories have an order of their own;
+  - if you hide or combine a small count that could identify someone, say so.
+- [Use words that describe people](study-participants.qmd#words-for-people): <!-- check-title-references: allow: the entry states the rule itself -->
+  - "Black patients", not "Blacks";
+  - "race and ethnicity", not "race/ethnicity";
+  - "White", not "Caucasian";
+  - the groups' names, not "minorities".
+
+  If a source uses a word that you would not,
+  quote it once and say which word replaces it.
+- [When guides disagree about a term, state your choice](study-participants.qmd#disputed-terms) in the Methods.
+  Keep the name of a recorded category,
+  unless the guides agree to avoid it, as with "Caucasian".
+  For everything else, follow the journal,
+  then the participants' own word,
+  then one published guide.
+- [Explain differences between groups without assuming a biological cause](study-participants.qmd#explain-group-differences). <!-- check-title-references: allow: the entry states the rule itself -->
+  Name the causes that the data do not record,
+  do not use race or ethnicity in place of income or ancestry,
+  and say why a group is the reference group.
+  For sex and gender,
+  say whether the data can separate biological causes from social ones.
 
 {{< slidebreak >}}
 

@@ -1,0 +1,41 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Say in the Methods why the paper reports each characteristic.
+Two reasons are common:
+
+- **Description:**
+  the paper describes the participants,
+  so that readers can judge which people the findings may apply to.
+- **Analysis:**
+  the characteristic helps to answer the study's question,
+  for example in a comparison of groups
+  or in a model that adjusts for it.
+
+Published guides disagree about how much to report
+when a characteristic is not part of the study's question:
+
+- **Report it.**
+  The ICMJE says that researchers should "at a minimum provide descriptive data"
+  for variables such as age, sex, and ethnicity,
+  because the people who plan a study do not always know which variables will matter [@icmje2026recommendations].
+  The APA asks all authors to describe the racial and ethnic composition of their sample [@apa2023jarsrec].
+- **Report it only if it is relevant.**
+  The Nature Portfolio journals also recommend a full report of the study's participants.
+  However, they advise against descriptors such as race, ethnicity, sex, and gender identity
+  "unless they are directly relevant" to the study [@nature2026ethics].
+
+If your journal leaves the choice to you,
+describe the participants by the characteristics that you recorded.
+Without that description,
+a reader cannot tell whom the study left out.
+Elsewhere in the paper, name a characteristic only where the sentence depends on it.
+
+If you did not record race or ethnicity,
+say so,
+and give the reason.
+The ICMJE asks for that explanation [-@icmje2026recommendations].
+For the other characteristics,
+give the same explanation
+if a reader would expect to see them.
+
+Ask participants only for what you have a reason to use,
+because each question takes their time and adds private data that you must protect.

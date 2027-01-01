@@ -160,6 +160,7 @@ followed by one chapter that is in no group:
   - [Paper organization](paper-organization.qmd)
   - [Figures and tables](figures-and-tables.qmd) <!-- check-title-references: allow -->
   - [Reporting statistics](reporting-statistics.qmd) <!-- check-title-references: allow -->
+  - [Describing study participants](study-participants.qmd) <!-- check-title-references: allow -->
   - [Writing a literature review](literature-reviews.qmd) <!-- check-title-references: allow -->
   - [Preparing a manuscript for submission](manuscript-submission.qmd)
   - [Writing a peer review](peer-reviews.qmd) <!-- check-title-references: allow -->

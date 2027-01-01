@@ -1,0 +1,59 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+For some words, careful guides give different advice,
+and the people whom a word describes do not all prefer the same one.
+Two examples were still in dispute when this section was written, in January 2027.
+
+- **Capital letters:**
+  The AMA and the APA capitalize both "Black" and "White"
+  as names of groups [@flanagin2021race; @apa2025inclusive].
+  Both allow exceptions.
+  For example, the APA says that a lowercase "white" can suit a discussion of systemic racism [@apa2023jarsrec].
+  The Associated Press writes for news readers, not for scientists.
+  It capitalizes "Black" but not "white".
+  It says that White people generally do not share one history and culture,
+  or the experience of discrimination because of skin color.
+  It adds that white supremacists capitalize "white",
+  so a news agency that did the same could seem to support their beliefs [@ap2020white].
+- **"Latino", "Latina", "Latine", and "Latinx":**
+  "Latinx" and "Latine" avoid the masculine and feminine endings of Spanish.
+  The AMA accepts both,
+  and tells editors not to change "Latino" or "Latina" to either one automatically [@flanagin2021race].
+  The APA says that "Latine" suits Spanish better than "Latinx" [@apa2023jarsrec].
+  Few of the people described use "Latinx":
+  in a 2023 survey of 5,078 Hispanic adults in the United States,
+  4% said that they used it for themselves [@pew2024latinx].
+
+To choose a word:
+
+1. Keep the name of a recorded category,
+   unless it is a word that the guides agree to avoid, such as "Caucasian".
+   If the form offered "Hispanic or Latino",
+   do not report the answers as "Latinx".
+2. For spelling, capital letters, and words that are not recorded categories,
+   follow your journal.
+3. If the journal says nothing,
+   use the word that the participants use for themselves.
+4. If you do not know their word,
+   follow one published guide throughout the paper.
+
+Say in the Methods which choice you made and why.
+The reader can then tell a choice of words from a fact about the participants.
+
+::: {#exm-disputed-terms}
+
+# Stating a choice about capital letters
+
+<!-- no-figure: the example compares two sentences -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+The documentation of the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) writes "white" and "black" in lowercase.
+
+> ❌ We use the correct words, "Black" and "White".
+>
+> ✅ The data name the groups "black", "white", and "other".
+> We capitalize "Black" and "White", as the *AMA Manual of Style* does.
+
+The ❌ sentence hides that guides disagree,
+and it does not say what the data call the groups.
+
+:::

@@ -1,0 +1,74 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Who answers a question about race or gender, and which choices the form offers,
+can change the group that a person is counted in.
+So give these facts in the Methods for each characteristic:
+
+- **Who decided.**
+  Say whether the participant chose the category,
+  or a parent, an interviewer, a clinician, or a computer program did.
+  If the category came from a record,
+  say who filled in the record,
+  if you know.
+- **What the choices were.**
+  List them in the words of the form,
+  and say whether a person could choose more than one
+  or write in an answer.
+- **The source of the choices.**
+  Name it, such as a census, a funder's rule, or your own design.
+- **What you changed.**
+  If you combined groups,
+  say which ones you combined and why.
+
+The AMA, the ICMJE, and the Nature Portfolio journals ask authors
+how they determined race and ethnicity
+[@flanagin2021race; @icmje2026recommendations; @nature2026ethics].
+The ICMJE asks the same about sex,
+and so do the SAGER guidelines [@heidari2016sager].
+
+In a new study, ask the participants themselves.
+If a participant cannot answer, as with a young child,
+ask someone who knows that person,
+and say that you did.
+Do not work out a category from a name, a photograph, or a voice,
+and then report it as the person's own.
+A study of how employers respond to names, however, needs such a judgment.
+In that case, call it "perceived race" or "perceived gender",
+and say who judged it.
+
+The choices differ between countries and change over time.
+In March 2024, the US government replaced two separate questions about race and ethnicity
+with one question that has seven categories
+and lets a person choose more than one [@omb2024spd15].
+"Hispanic or Latino" used to be an ethnicity in that standard,
+and "Middle Eastern or North African" was not a category of its own.
+So give the country, the year, and the name of any standard that you used.
+
+With data that someone else collected, you may not know all of these facts.
+Say which ones are unknown,
+and what you cannot conclude without them.
+
+::: {#exm-who-assigned}
+
+# Reporting a category of unknown origin
+
+<!-- no-figure: the example compares two sentences about one variable -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+
+The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS
+describe 189 births at a hospital in Springfield, Massachusetts, in 1986.
+Their documentation describes one column as "mother's race (1 = white, 2 = black, 3 = other)".
+
+> ❌ Mothers self-reported their race.
+>
+> ✅ We report each mother's race to describe the sample.
+> The data put each mother in one of three groups: "black", "white", or "other".
+> The R documentation does not say who chose the group,
+> which choices the hospital's form offered,
+> or whether a mother could choose more than one.
+> So we cannot say whether a group is the mother's own answer.
+> The data have no variable for ethnicity,
+> and the documentation does not say why.
+
+The ❌ version states a fact that the documentation does not give.
+
+:::

@@ -1,0 +1,91 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Sex and gender are different characteristics.
+The SAGER guidelines describe sex as a set of biological attributes,
+such as chromosomes, hormone levels, and anatomy,
+and gender as the "socially constructed roles, behaviours and identities" of people [@heidari2016sager].
+A person's gender can differ from the sex recorded at that person's birth,
+so one of the two does not tell you the other.
+
+Use the word that matches what the study recorded:
+
+- **Quote the question.**
+  Give its exact words and its answer choices in the Methods or the supplement.
+- **Match the word to the question.**
+  If the question or the record was about sex, write "sex".
+  If it was about gender, write "gender".
+  Do not use one word as a polite form of the other.
+- **Match the names of the groups too.**
+  In English, "female" and "male" usually name a sex,
+  and "man", "nonbinary", and "woman" usually name a gender.
+  If the question mixed the two, such as "Gender: male or female",
+  quote it,
+  and say that you cannot tell which one a person answered about.
+- **Report every answer that people gave.**
+  Count the people who chose neither "male" nor "female",
+  and count the people who did not answer.
+  If a count is so small that it could identify someone,
+  follow the [Name every group](#name-every-group) section.
+
+Three more rules apply to many studies:
+
+- If a study includes only one sex or gender,
+  say so in the title and the abstract,
+  and give the reason [@heidari2016sager; @icmje2026recommendations].
+- If the study planned to compare the sexes or the genders,
+  report each group's results, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+  whether or not they differ.
+- If it did not plan that comparison,
+  give each group's results anyway, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+  for example in the supplement,
+  so that later reviews can combine them with other studies.
+  The ICMJE says that such reporting "should be routine",
+  unless the authors have a strong reason against it and explain that reason [@icmje2026recommendations].
+  Do not present a difference between the groups as a finding,
+  because the study may have too few people to estimate it well.
+  The SAGER guidelines advise against an unplanned comparison
+  that the study's design cannot support [@heidari2016sager].
+
+In each case, leave out a group's results if they could identify someone, <!-- check-term-links: allow: what a study found, not a mathematical result -->
+and say that you left them out.
+
+The guides and the rules for official forms disagree
+about which questions to ask:
+
+- A 2022 report from the US National Academies recommends
+  that a survey collect gender by default.
+  Where a survey needs both, the report recommends two questions:
+  the sex assigned at birth, and then the current gender [@nasem2022measuring].
+- A US executive order of January 2025 says
+  that federal forms that ask for a person's sex must offer only "male" and "female",
+  and must not ask for gender identity [@eo14168].
+- The SAGER guidelines make no explicit recommendation about gender-diverse people [@heidari2016sager].
+
+Before you write a question,
+check which rules apply to your study and whether they are still in force.
+Then report the question that you asked,
+so that a reader can tell which of these practices you followed.
+
+::: {#exm-sex-or-gender}
+
+# Keeping the word that the data use
+
+<!-- no-figure: the example compares two sentences about one table of counts -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The counts are from R: table(MASS::survey$Sex, useNA = "always"): 118 Female, 118 Male, 1 NA. -->
+
+The [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS
+hold the answers of 237 statistics students at the University of Adelaide.
+One column is named `Sex`, with the values "Female" and "Male".
+
+> ❌ Gender was balanced, with 118 women and 118 men.
+>
+> ✅ The data record each student's sex as "Female" or "Male".
+> The documentation does not quote the question,
+> so we do not know whether students could give another answer.
+> Of the 237 students, 118 were recorded as female and 118 as male.
+> One student has no recorded sex.
+
+The ❌ version reports a characteristic that the data do not name,
+and it leaves out one student.
+
+:::
