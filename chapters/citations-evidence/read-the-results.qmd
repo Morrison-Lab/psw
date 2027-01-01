@@ -2,7 +2,7 @@
 Use an abstract to decide whether to read a paper.
 Before you cite the paper for a finding,
 read the passage that reports the finding.
-In most research articles, that passage is in the Results section or in a table or figure.
+In most research articles, that passage is in the Results section or in a table or figure. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 In a paper with no Results section,
 find the passage that supports the finding,
 such as a theorem with its conditions and its proof. <!-- check-term-links: allow: the parts of a cited paper, named only as an example -->
@@ -35,7 +35,7 @@ If you cannot open the full paper,
 look for a free copy, ask a library, or write to the authors.
 If you still cannot read it,
 claim no more than the abstract says,
-and name the abstract in the citation, as in `[@key, Abstract]`.
+and name the abstract in the [citation](#def-citation), as in `[@key, Abstract]`.
 The reader then knows which part of the paper your claim rests on.
 
 ::: {#exm-read-the-results}
@@ -45,10 +45,10 @@ The reader then knows which part of the paper your claim rests on.
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 
-A writer wants to say what happens to a paper that is [retracted](published-corrections.qmd#def-retraction) soon after it is published. <!-- check-forward-crossrefs: allow: the example names the term once, and its definition is in a later chapter -->
+A writer wants to say how an early [retraction](published-corrections.qmd#def-retraction) changes how often a paper is cited. <!-- check-forward-crossrefs: allow: the example names the term once, and its definition is in a later chapter -->
 The writer finds a study of more than 3,000 retracted papers and a similar number of matched papers that were not retracted
 [@kuhberger2022self].
-Its abstract says that retraction lowered the average number of citations per year from about 5 to 2.
+Its abstract says that retraction lowered the average number of [citation](#def-citation)s per year from about 5 to 2.
 
 > ❌ When a paper is retracted soon after it is published,
 > its citations fall from about five per year to about two.
@@ -60,7 +60,7 @@ Its abstract says that retraction lowered the average number of citations per ye
 
 The abstract is accurate,
 but its average covers all the retracted papers.
-The "Results and discussion" section also reports the early retractions separately.
+The "Results and discussion" section also reports the early retractions separately. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 For those papers, the average rose, though by less than for the matched papers.
 The ❌ sentence gives the average for all the papers as if it described the early retractions.
 The ✅ sentence uses the numbers for the papers that the writer is describing.
