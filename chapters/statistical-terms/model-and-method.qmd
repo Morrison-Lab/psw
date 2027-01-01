@@ -10,7 +10,7 @@ The model is the structure assumed for how the outcome depends on the parameters
 The fitting method is how the parameters are learned from the data under that structure,
 such as least squares, maximum likelihood, or Bayesian inference.
 Either choice can be changed without the other:
-a [logistic regression](https://morrison-lab.github.io/sds/logistic-inference.html#def-logistic-regression) model fitted by maximum likelihood
+a [logistic regression](@rme:def-logistic-regression) model fitted by maximum likelihood
 and the same model fitted by Bayesian inference
 are one model fitted two ways.
 So a paradigm word such as *Bayesian* or *frequentist* describes the method, never the model

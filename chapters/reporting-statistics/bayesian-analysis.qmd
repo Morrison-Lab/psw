@@ -12,7 +12,7 @@ The main items in the Bayesian Analysis Reporting Guidelines [@kruschke2021bayes
   and a [prior predictive check](@sds:def-prior-predictive-check).
 - **Computation.**
   Name the software and its version.
-  For [Markov chain Monte Carlo](@sds:def-mcmc),
+  For [Markov chain Monte Carlo](@rme:def-mcmc),
   give the evidence that the chains converged,
   meaning that they agree on where the parameter lies,
   and the effective sample size for each parameter,
