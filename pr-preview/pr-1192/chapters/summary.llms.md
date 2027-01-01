@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 20:30:16 (PST)
+Last modified: 2027-01-01 00:02:40 (PST)
 
 > **NOTE:**
 >
@@ -143,6 +143,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Call the distribution Gaussian](../chapters/statistical-terms.llms.md#call-the-distribution-gaussian), not normal, and keep “normal” in a quoted title, in a name such as `rnorm`, and for other concepts, such as the [normal equations](https://morrison-lab.github.io/sds/correlation-regression.html#def-normal-equations).
 
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](../chapters/statistical-terms.llms.md#call-the-exponentiated-coefficient-an-odds-multiplier), not an odds factor.
+
+- [Say which variables “multivariate” counts](../chapters/statistical-terms.llms.md#say-which-variables-multivariate-counts): write “with several [predictors](https://morrison-lab.github.io/pds/loss-risk.html#def-input)” or “with several [outcomes](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome)” instead of the word.
 
 - [Keep an entrenched misnomer, and explain it at its definition](../chapters/naming-terms.llms.md#keep-an-entrenched-misnomer), in the definition div or in a remark right after it.
 

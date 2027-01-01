@@ -33,7 +33,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -253,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 20:30:16 (PST)</p>
+  <p class="date">Last modified: 2027-01-01 00:02:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -320,11 +339,11 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 </figure>
 </div>
 <p>The precision of a classifier is a property of the classifier and the population it is used on. The fraction <span class="math inline">\(\text{TP} / (\text{TP} + \text{FP})\)</span> is one test set’s estimate of it.</p>
-<p><span id="name-the-estimand-in-the-estimator"></span> With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is the plug-in estimate of its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability" class="cross-site-xref">accuracy</a>”. Do not name the estimand in an aside between the subject and the verb, because the aside would <a href="../chapters/conciseness.html#do-not-interrupt-a-clause-with-an-aside">interrupt the clause</a>. Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.</p>
+<p><span id="name-the-estimand-in-the-estimator"></span> With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is the <a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate" class="cross-site-xref">plug-in estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability" class="cross-site-xref">accuracy</a>”. Do not name the estimand in an aside between the subject and the verb, because the aside would <a href="../chapters/conciseness.html#do-not-interrupt-a-clause-with-an-aside">interrupt the clause</a>. Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.</p>
 <blockquote>
 <p>❌ The <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy" class="cross-site-xref">estimated accuracy</a> <span class="math inline">\(\Est{\mathrm{Acc}}\)</span> of a classifier is the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction" class="cross-site-xref">fraction</a> of test examples that it classifies correctly. The hat marks it as an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a>: the quantity it estimates is the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> <span class="math inline">\(\mathrm{Acc}\)</span> that the classifier classifies a new example correctly.</p>
 <p>❌ The <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy" class="cross-site-xref">estimated accuracy</a> <span class="math inline">\(\Est{\mathrm{Acc}}\)</span> of a classifier, an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability" class="cross-site-xref">accuracy</a> <span class="math inline">\(\mathrm{Acc}\)</span>, is the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction" class="cross-site-xref">fraction</a> of test examples that it classifies correctly.</p>
-<p>✅ The <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy" class="cross-site-xref">estimated accuracy</a> <span class="math inline">\(\Est{\mathrm{Acc}}\)</span> of a classifier is the plug-in <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability" class="cross-site-xref">accuracy</a> <span class="math inline">\(\mathrm{Acc}\)</span>. This estimate is the accuracy under the <a href="https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution" class="cross-site-xref">empirical distribution</a> of the test examples.</p>
+<p>✅ The <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy" class="cross-site-xref">estimated accuracy</a> <span class="math inline">\(\Est{\mathrm{Acc}}\)</span> of a classifier is the <a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate" class="cross-site-xref">plug-in</a> <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability" class="cross-site-xref">accuracy</a> <span class="math inline">\(\mathrm{Acc}\)</span>. This estimate is the accuracy under the <a href="https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution" class="cross-site-xref">empirical distribution</a> of the test examples.</p>
 </blockquote>
 <p>The first ❌ version explains the hat and never names the estimand in its first sentence. The second ❌ version names the estimand in an aside, so the reader waits for the verb. The ✅ version leaves out the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction" class="cross-site-xref">fraction</a> of test examples that the classifier classifies correctly, because <a href="#/introduce-an-estimator">that formula is a result</a> to state after the definition.</p>
 <!-- The examples write the accuracy as a literal, as the lds definition does, because latex-macros has no accuracy macro yet (Morrison-Lab/macros#583). -->
@@ -355,17 +374,17 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <p>A formula alone does not say why anyone would compute it. A definition by strategy does, and it still holds for a model whose estimate has no closed form. Such a definition also shows the reader which claim needs a proof.</p>
 <p>Common estimation strategies are:</p>
 <ul>
-<li><strong>Plug-in</strong>: apply the estimand’s definition to the <a href="https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution" class="cross-site-xref">empirical distribution</a> of the sample, in place of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population" class="cross-site-xref">population</a>’s <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>.</li>
-<li><strong><a href="https://en.wikipedia.org/wiki/Method_of_moments_(statistics)">Method of moments</a></strong>: choose the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a> values that make the model’s <a href="https://morrison-lab.github.io/pds/moments.html#def-moment" class="cross-site-xref">moments</a> equal the sample’s.</li>
+<li><strong><a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate" class="cross-site-xref">Plug-in</a></strong>: apply the estimand’s definition to the <a href="https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution" class="cross-site-xref">empirical distribution</a> of the sample, in place of the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population" class="cross-site-xref">population</a>’s <a href="https://morrison-lab.github.io/pds/random-variables.html#def-distribution" class="cross-site-xref">distribution</a>.</li>
+<li><strong><a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-method-of-moments" class="cross-site-xref">Method of moments</a></strong>: choose the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">parameter</a> values that make the model’s <a href="https://morrison-lab.github.io/pds/moments.html#def-moment" class="cross-site-xref">moments</a> equal the sample’s.</li>
 <li><strong><a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle" class="cross-site-xref">Maximum likelihood</a></strong>: choose the parameter values that maximize the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik" class="cross-site-xref">likelihood</a> of the data.</li>
 <li><strong><a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-ols" class="cross-site-xref">Least squares</a></strong>: choose the <a href="https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter" class="cross-site-xref">coefficients</a> that minimize the <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-rss" class="cross-site-xref">sum of squared residuals</a>.</li>
 <li><strong><a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm" class="cross-site-xref">Bayesian</a></strong>: summarize the <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior" class="cross-site-xref">posterior distribution</a>, for example by its mean.</li>
-<li><strong>Estimating equations</strong>: choose the parameter value at which a sum of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">functions</a> of the data and the parameter is zero, where each function has <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation" class="cross-site-xref">expected value</a> zero at the true value.</li>
+<li><strong><a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-estimating-equation" class="cross-site-xref">Estimating equations</a></strong>: choose the parameter value at which a sum of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">functions</a> of the data and the parameter is zero, where each function has <a href="https://morrison-lab.github.io/pds/expectation.html#def-expectation" class="cross-site-xref">expected value</a> zero at the true value.</li>
 <li><strong>Weighting</strong>: weight each observation to undo unequal chances of being sampled.</li>
 <li><strong>A property</strong>: choose the estimator because it has that property, such as being <a href="https://morrison-lab.github.io/sds/estimation.html#def-unbiased" class="cross-site-xref">unbiased</a>.</li>
 </ul>
 <p>When several strategies give the same estimator, define it by one of them, and state as a result that the others give it too.</p>
-<p>The strategy matters because one estimand can have several estimators. For example, two common estimators of a <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> start from the sum of squared <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation" class="cross-site-xref">deviations</a> from the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean" class="cross-site-xref">sample mean</a>. One divides that sum by the number of observations, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines --> which gives the plug-in estimator. It is also the maximum likelihood estimator when the observations are <a href="https://morrison-lab.github.io/pds/independence.html#def-iid" class="cross-site-xref">independent and identically distributed</a> with a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-normal" class="cross-site-xref">Gaussian distribution</a>. The other divides it by one less than that number, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines --> which gives <a href="https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle" class="cross-site-xref">an unbiased estimator</a> when the observations are independent and identically distributed.</p>
+<p>The strategy matters because one estimand can have several estimators. For example, two common estimators of a <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> start from the sum of squared <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation" class="cross-site-xref">deviations</a> from the <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean" class="cross-site-xref">sample mean</a>. One divides that sum by the number of observations, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines --> which gives the <a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate" class="cross-site-xref">plug-in</a> estimator. It is also the maximum likelihood estimator when the observations are <a href="https://morrison-lab.github.io/pds/independence.html#def-iid" class="cross-site-xref">independent and identically distributed</a> with a <a href="https://morrison-lab.github.io/pds/random-variables.html#def-normal" class="cross-site-xref">Gaussian distribution</a>. The other divides it by one less than that number, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines --> which gives <a href="https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle" class="cross-site-xref">an unbiased estimator</a> when the observations are independent and identically distributed.</p>
 <p>Here is the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle" class="cross-site-xref">maximum likelihood estimate</a> of a <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a>:</p>
 <blockquote>
 <p>❌ <strong>Definition</strong>: The maximum likelihood estimate of a probability <span class="math inline">\(\prob\)</span> is the sample mean of the observations.</p>
@@ -376,7 +395,7 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <blockquote>
 <p>❌ <strong>Definition</strong>: The estimated balanced accuracy <span class="math inline">\(\Est{\mathrm{BAcc}}\)</span> of a classifier is its <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-macro-averaging" class="cross-site-xref">macro-averaged</a> <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-recall" class="cross-site-xref">recall</a>.</p>
 <p>❌ <strong>Definition</strong>: The estimated balanced accuracy <span class="math inline">\(\Est{\mathrm{BAcc}}\)</span> of a classifier is an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its balanced accuracy <span class="math inline">\(\mathrm{BAcc}\)</span>. This estimate is the average, over the classes, of the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction" class="cross-site-xref">fraction</a> of each class’s test examples that the classifier classifies correctly.</p>
-<p>✅ <strong>Definition</strong>: The estimated balanced accuracy <span class="math inline">\(\Est{\mathrm{BAcc}}\)</span> of a classifier is the plug-in <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">balanced accuracy</a> <span class="math inline">\(\mathrm{BAcc}\)</span>. This estimate is the balanced accuracy under the empirical distribution of the test examples.</p>
+<p>✅ <strong>Definition</strong>: The estimated balanced accuracy <span class="math inline">\(\Est{\mathrm{BAcc}}\)</span> of a classifier is the <a href="https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate" class="cross-site-xref">plug-in</a> <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> of its <a href="https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy" class="cross-site-xref">balanced accuracy</a> <span class="math inline">\(\mathrm{BAcc}\)</span>. This estimate is the balanced accuracy under the empirical distribution of the test examples.</p>
 <p>✅ <strong>Theorem</strong>: If every class has at least one test example, then <span class="math inline">\(\Est{\mathrm{BAcc}}\)</span> is the average, over the classes, of the fraction of each class’s test examples that the classifier classifies correctly.</p>
 </blockquote>
 <!-- The examples write the balanced accuracy as a literal, as the accuracy examples in estimands-and-estimators.qmd do, because the pinned latex-macros has no macro for it. -->
@@ -497,7 +516,7 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 </section>
 <section class="slide level2">
 
-<p>The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.</p>
+<p>The words “normal”, “factor”, and “multivariate” each have several meanings. These rules replace each word, in some of its uses, with words that do not have those other meanings.</p>
 <h3 data-number="3.1" id="call-the-distribution-gaussian"><span class="header-section-number">3.1</span> Call the distribution Gaussian</h3>
 </section>
 <section class="slide level2">
@@ -532,307 +551,34 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <p>✅ The odds multiplier of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
 </blockquote>
 <p>The symbol stays <span class="math inline">\(\oddsfactor\)</span>, written with the shared <code>\oddsfactor</code> macro: the rule is about the word in the prose, not the macro’s name.</p>
+<h3 data-number="3.3" id="say-which-variables-multivariate-counts"><span class="header-section-number">3.3</span> Say which variables “multivariate” counts</h3>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
 
+<!-- check-sources-record: allow: an include partial with one rule, not a new page of course content -->
+<p><em>Multivariate</em> says that there are several variables, but not which ones. A “multivariate regression” can have several <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-input" class="cross-site-xref">predictors</a> or several <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-outcome" class="cross-site-xref">outcomes</a>. <span class="citation" data-cites="hidalgo2013multivariate">Hidalgo and Goodman (<a href="#/references" role="doc-biblioref" onclick="">2013</a>)</span> say that the word means several outcomes in statistics, but that health papers often use it for several predictors. They read 30 articles that said “multivariate” in one public health journal, and 25 of them had one outcome and several predictors.</p>
+<p><em>Multivariable</em> is the usual word for several predictors, but it differs from <em>multivariate</em> only in its last few letters. Name the variables that are many instead:</p>
+<ul>
+<li><strong>Several predictors, one outcome:</strong> write <em>with several predictors</em>, or list them. For a one-word label, write <em>multi-predictor</em>.</li>
+<li><strong>One predictor, several outcomes:</strong> write <em>with several outcomes</em>, or list them. For a one-word label, write <em>multi-outcome</em>.</li>
+<li><strong>Several of both:</strong> give both counts.</li>
+<li><strong>No predictors or outcomes:</strong> write <em>the <a href="https://morrison-lab.github.io/pds/joint-conditional.html#def-joint-distribution" class="cross-site-xref">joint distribution</a> of</em> the variables.</li>
+</ul>
+<p><em>Bivariate</em> has the same problem, because two variables can be a predictor and an outcome, two predictors, or two outcomes. So do <em>trivariate</em> and the words for larger counts.</p>
+<blockquote>
+<p>❌ We fit a multivariate <a href="https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression" class="cross-site-xref">logistic regression</a> model of coronary heart disease.</p>
+<p>✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.</p>
+</blockquote>
+<blockquote>
+<p>❌ We fit a multivariate <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression model</a> with age as the predictor.</p>
+<p>✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.</p>
+</blockquote>
+<blockquote>
+<p>❌ Table 2 shows the bivariate analyses.</p>
+<p>✅ Table 2 shows the association of each predictor with coronary heart disease, one predictor at a time.</p>
+</blockquote>
+<p>Keep <em>multivariate</em> and <em>bivariate</em> in the name of a joint distribution, such as the <a href="https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-mvn" class="cross-site-xref">multivariate Gaussian distribution</a>. Keep <em>multivariable</em> in <em>multivariable calculus</em>, where it means that a function has several inputs. Keep each word in a quoted title, where you report what the source says.</p>
 
-<script>
-function getQuartoHeadingAnchorIcon() {
-  const afterBodyScript = document.getElementById("quarto-html-after-body");
-  if (!afterBodyScript) {
-    return null;
-  }
-
-  const match = afterBodyScript.textContent.match(/const icon = ["']([^"']+)["']/);
-  return match ? match[1] : null;
-}
-
-// Quarto chain-link glyph from Bootstrap Icons.
-const chainLinkIconFallback = "\ue9cb";
-const headingAnchorIcon = getQuartoHeadingAnchorIcon();
-const defaultAnchorIconFallback =
-  headingAnchorIcon && headingAnchorIcon !== "#" ? headingAnchorIcon : chainLinkIconFallback;
-
-function getDefaultAnchorTemplate() {
-  // Prefer Quarto heading anchors first so the visible chain-link icon is reused.
-  const defaultAnchor =
-    document.querySelector(".anchored > a.anchorjs-link") ||
-    document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    // Detect icon value from the template anchor's attribute or text.
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon") || defaultAnchor.textContent.trim(),
-    hasDataIcon: defaultAnchor.hasAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function normalizeAnchorIcon(icon) {
-  if (!icon || icon === "#") {
-    return defaultAnchorIconFallback;
-  }
-
-  return icon;
-}
-
-function createChainLinkSvgIcon() {
-  const svgNs = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(svgNs, "svg");
-  svg.setAttribute("viewBox", "0 0 16 16");
-  svg.setAttribute("fill", "currentColor");
-  svg.setAttribute("aria-hidden", "true");
-  svg.setAttribute("focusable", "false");
-  svg.setAttribute("class", "equation-anchor-icon");
-
-  [
-    "M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-2H11a4 4 0 0 1-4 3H4a4 4 0 0 1 0-8h2.354z",
-    "M9.646 10.5H12a3 3 0 1 0 0-6H9a3 3 0 0 0-2.83 2H5a4 4 0 0 1 4-3h3a4 4 0 0 1 0 8H9.646z",
-    "M5.5 8a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1H6a.5.5 0 0 1-.5-.5"
-  ].forEach(function (pathData) {
-    const path = document.createElementNS(svgNs, "path");
-    path.setAttribute("d", pathData);
-    svg.appendChild(path);
-  });
-
-  return svg;
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-  anchor.classList.add("no-external");
-
-  const normalizedIcon = normalizeAnchorIcon(template && template.icon);
-  if (normalizedIcon === chainLinkIconFallback) {
-    anchor.removeAttribute("data-anchorjs-icon");
-    anchor.textContent = "";
-    anchor.appendChild(createChainLinkSvgIcon());
-  } else if (template && template.hasDataIcon) {
-    anchor.setAttribute("data-anchorjs-icon", normalizedIcon);
-    anchor.textContent = normalizedIcon;
-  } else {
-    anchor.removeAttribute("data-anchorjs-icon");
-    anchor.textContent = normalizedIcon;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-function markCollapseTogglesExpanded(collapseEl) {
-  const toggleTargets = [];
-  if (collapseEl.id) {
-    toggleTargets.push("#" + collapseEl.id);
-  }
-
-  const genericCollapseClasses = new Set(["collapse", "show", "collapsing", "callout-collapse", "navbar-collapse"]);
-  collapseEl.classList.forEach(function (className) {
-    if (!genericCollapseClasses.has(className)) {
-      toggleTargets.push("." + className);
-    }
-  });
-
-  document.querySelectorAll("[data-bs-target], [href]").forEach(function (toggle) {
-    if (
-      toggleTargets.includes(toggle.getAttribute("data-bs-target")) ||
-      toggleTargets.includes(toggle.getAttribute("href"))
-    ) {
-      toggle.classList.remove("collapsed");
-      toggle.setAttribute("aria-expanded", "true");
-    }
-  });
-}
-
-function expandCollapsedAncestors(target) {
-  if (!target) {
-    return;
-  }
-
-  const collapsedAncestors = [];
-  let current = target.parentElement;
-  while (current) {
-    if (current.classList && current.classList.contains("collapse") && !current.classList.contains("show")) {
-      collapsedAncestors.unshift(current);
-    }
-    current = current.parentElement;
-  }
-
-  collapsedAncestors.forEach(function (collapseEl) {
-    if (window.bootstrap && window.bootstrap.Collapse) {
-      window.bootstrap.Collapse.getOrCreateInstance(collapseEl, { toggle: false }).show();
-    } else {
-      collapseEl.classList.add("show");
-      collapseEl.style.height = "";
-    }
-
-    markCollapseTogglesExpanded(collapseEl);
-  });
-}
-
-// Version 1.0.0 numbered unlabeled equations `eq-anchor-1`, `eq-anchor-2`, ...
-// in page order. A link saved from then still lands on the Nth unlabeled
-// equation, which is the one it named if no equation was added above it.
-function legacyCounterTarget(id) {
-  const match = id.match(/^eq-anchor-(\d+)$/);
-  if (!match) {
-    return null;
-  }
-
-  const autoTargets = document.querySelectorAll(".equation-anchor-auto[id]");
-  return autoTargets[Number(match[1]) - 1] || null;
-}
-
-function revealEquationHashTarget() {
-  if (!window.location.hash) {
-    return;
-  }
-
-  const rawId = window.location.hash.slice(1);
-  let id = rawId;
-  try {
-    id = decodeURIComponent(rawId);
-  } catch (error) {
-    // A malformed percent-escape: look the hash up as written.
-  }
-  if (!id) {
-    return;
-  }
-
-  const target = document.getElementById(id) || legacyCounterTarget(id);
-  if (!target) {
-    return;
-  }
-
-  expandCollapsedAncestors(target);
-
-  window.setTimeout(function () {
-    target.scrollIntoView({ block: "center" });
-  }, 400);
-}
-
-function ensureEquationAnchorStyles() {
-  if (document.getElementById("equation-anchor-styles")) {
-    return;
-  }
-
-  const style = document.createElement("style");
-  style.id = "equation-anchor-styles";
-  style.textContent = `
-    .equation-anchor-target {
-      --equation-anchor-offset: 1.2rem;
-      position: relative;
-      display: block;
-    }
-    .equation-anchor {
-      position: absolute;
-      left: calc(-1 * var(--equation-anchor-offset));
-      /* An older site stylesheet may set the right offset too,
-         which would stretch the link over the equation. */
-      right: auto;
-      top: 50%;
-      transform: translateY(-50%);
-      text-decoration: none;
-      opacity: 0.7;
-      font-size: 0.9em;
-    }
-    .equation-anchor:hover {
-      opacity: 1;
-    }
-    .equation-anchor-icon {
-      width: 0.9em;
-      height: 0.9em;
-      vertical-align: -0.125em;
-    }
-    /* In a default or minimal callout, the text starts too close to the
-       colored border for the icon.
-       So in every callout the icon is smaller,
-       and the equation is indented 0.45em to make room for it.
-       The !important rules override the inline style copied from Quarto's
-       heading anchors, and the longer selector overrides the position that
-       slide themes give every link. */
-    .callout .equation-anchor-target {
-      padding-left: 0.45em;
-    }
-    .callout .equation-anchor-target .equation-anchor {
-      position: absolute;
-      left: 0.3em;
-      right: auto;
-      transform: translate(-100%, -50%);
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-    .callout .equation-anchor-icon {
-      width: 0.7em;
-      height: 0.7em;
-    }
-  `;
-  document.head.appendChild(style);
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  ensureEquationAnchorStyles();
-
-  let counter = 0;
-
-  document.querySelectorAll(".math.display").forEach(function (mathEl) {
-    // For labeled equations, Quarto wraps the math display span in an eq-* span.
-    // For unlabeled equations, the Lua filter wraps it in a span whose id is
-    // a hash of the equation's TeX, so the id survives reordering.
-    // Only output this filter did not process falls back to the parent element.
-    const labeledContainer =
-      mathEl.closest("[id^='eq-']") || mathEl.closest(".equation-anchor-auto[id]");
-    const target = labeledContainer || mathEl.parentElement;
-
-    if (!target) {
-      return;
-    }
-
-    // Skip if already processed.
-    if (target.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    // Use the labeled container's id, or assign an auto-generated id.
-    let id = labeledContainer ? labeledContainer.id : target.id;
-    if (!id) {
-      counter++;
-      id = "eq-anchor-" + counter;
-      target.id = id;
-    }
-
-    target.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    target.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-  revealEquationHashTarget();
-});
-
-window.addEventListener("load", function () {
-  alignEquationAnchorsWithDefault();
-  revealEquationHashTarget();
-});
-window.addEventListener("hashchange", revealEquationHashTarget);
-</script>
 
 <script>
 (function () {
@@ -950,6 +696,11 @@ window.addEventListener("hashchange", revealEquationHashTarget);
 })();
 </script>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-hidalgo2013multivariate" class="csl-entry" role="listitem">
+Hidalgo, Bertha, and Melody Goodman. 2013. <span>“Multivariate or Multivariable Regression?”</span> <em>American Journal of Public Health</em> 103 (1): 39–40. <a href="https://doi.org/10.2105/AJPH.2012.300897">https://doi.org/10.2105/AJPH.2012.300897</a>.
+</div>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

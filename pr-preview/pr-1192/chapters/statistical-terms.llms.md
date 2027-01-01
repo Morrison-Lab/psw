@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 20:30:16 (PST)
+Last modified: 2027-01-01 00:02:40 (PST)
 
 > **NOTE:**
 >
@@ -30,13 +30,13 @@ Table 1: The estimand and the estimator of three measures of a binary [classifi
 
 The precision of a classifier is a property of the classifier and the population it is used on. The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set’s estimate of it.
 
-With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is the plug-in estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”. Do not name the estimand in an aside between the subject and the verb, because the aside would [interrupt the clause](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
+With the estimand defined first, name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition. For example, follow the subject with “is the [plug-in estimate](https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”. Do not name the estimand in an aside between the subject and the verb, because the aside would [interrupt the clause](../chapters/conciseness.llms.md#do-not-interrupt-a-clause-with-an-aside). Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it. A closing note on the hat tells the reader at length what a few words of the first sentence can say (Ezra, 2026-12-24). Where the estimand is still defined later in the document, move its definition first.
 
 > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly. The hat marks it as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate): the quantity it estimates is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $\mathrm{Acc}$ that the classifier classifies a new example correctly.
 >
 > ❌ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$, is the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that it classifies correctly.
 >
-> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the plug-in [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$. This estimate is the accuracy under the [empirical distribution](https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution) of the test examples.
+> ✅ The [estimated accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [plug-in](https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate) [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability) $\mathrm{Acc}$. This estimate is the accuracy under the [empirical distribution](https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution) of the test examples.
 
 The first ❌ version explains the hat and never names the estimand in its first sentence. The second ❌ version names the estimand in an aside, so the reader waits for the verb. The ✅ version leaves out the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of test examples that the classifier classifies correctly, because [that formula is a result](#introduce-an-estimator) to state after the definition.
 
@@ -67,18 +67,18 @@ A formula alone does not say why anyone would compute it. A definition by strate
 
 Common estimation strategies are:
 
-- **Plug-in**: apply the estimand’s definition to the [empirical distribution](https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution) of the sample, in place of the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)’s [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution).
-- **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) values that make the model’s [moments](https://morrison-lab.github.io/pds/moments.html#def-moment) equal the sample’s.
+- **[Plug-in](https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate)**: apply the estimand’s definition to the [empirical distribution](https://morrison-lab.github.io/sds/nonparametric-models.html#def-empirical-distribution) of the sample, in place of the [population](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population)’s [distribution](https://morrison-lab.github.io/pds/random-variables.html#def-distribution).
+- **[Method of moments](https://morrison-lab.github.io/sds/constructing-estimators.html#def-method-of-moments)**: choose the [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) values that make the model’s [moments](https://morrison-lab.github.io/pds/moments.html#def-moment) equal the sample’s.
 - **[Maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle)**: choose the parameter values that maximize the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik) of the data.
 - **[Least squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-ols)**: choose the [coefficients](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) that minimize the [sum of squared residuals](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss).
 - **[Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm)**: summarize the [posterior distribution](https://morrison-lab.github.io/sds/bayesian-inference.html#def-posterior), for example by its mean.
-- **Estimating equations**: choose the parameter value at which a sum of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the data and the parameter is zero, where each function has [expected value](https://morrison-lab.github.io/pds/expectation.html#def-expectation) zero at the true value.
+- **[Estimating equations](https://morrison-lab.github.io/sds/constructing-estimators.html#def-estimating-equation)**: choose the parameter value at which a sum of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the data and the parameter is zero, where each function has [expected value](https://morrison-lab.github.io/pds/expectation.html#def-expectation) zero at the true value.
 - **Weighting**: weight each observation to undo unequal chances of being sampled.
 - **A property**: choose the estimator because it has that property, such as being [unbiased](https://morrison-lab.github.io/sds/estimation.html#def-unbiased).
 
 When several strategies give the same estimator, define it by one of them, and state as a result that the others give it too.
 
-The strategy matters because one estimand can have several estimators. For example, two common estimators of a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) start from the sum of squared [deviations](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) from the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean). One divides that sum by the number of observations, which gives the plug-in estimator. It is also the maximum likelihood estimator when the observations are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) with a [Gaussian distribution](https://morrison-lab.github.io/pds/random-variables.html#def-normal). The other divides it by one less than that number, which gives [an unbiased estimator](https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle) when the observations are independent and identically distributed.
+The strategy matters because one estimand can have several estimators. For example, two common estimators of a [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) start from the sum of squared [deviations](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) from the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean). One divides that sum by the number of observations, which gives the [plug-in](https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate) estimator. It is also the maximum likelihood estimator when the observations are [independent and identically distributed](https://morrison-lab.github.io/pds/independence.html#def-iid) with a [Gaussian distribution](https://morrison-lab.github.io/pds/random-variables.html#def-normal). The other divides it by one less than that number, which gives [an unbiased estimator](https://morrison-lab.github.io/sds/estimation.html#exm-biased-variance-mle) when the observations are independent and identically distributed.
 
 Here is the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle) of a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability):
 
@@ -94,7 +94,7 @@ Define an estimate by its strategy even when its name does not mention one. The 
 >
 > ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its balanced accuracy $\mathrm{BAcc}$. This estimate is the average, over the classes, of the [fraction](https://morrison-lab.github.io/mds/algebra-sums.html#def-fraction) of each class’s test examples that the classifier classifies correctly.
 >
-> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the plug-in [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) $\mathrm{BAcc}$. This estimate is the balanced accuracy under the empirical distribution of the test examples.
+> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the [plug-in](https://morrison-lab.github.io/sds/constructing-estimators.html#def-plug-in-estimate) [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of its [balanced accuracy](https://morrison-lab.github.io/lds/chapters/metrics.html#def-balanced-accuracy) $\mathrm{BAcc}$. This estimate is the balanced accuracy under the empirical distribution of the test examples.
 >
 > ✅ **Theorem**: If every class has at least one test example, then $\Est{\mathrm{BAcc}}$ is the average, over the classes, of the fraction of each class’s test examples that the classifier classifies correctly.
 
@@ -202,7 +202,7 @@ The ❌ sentence is true of the intercept term and false of the intercept of $\t
 
 # 3 Words with other meanings
 
-The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.
+The words “normal”, “factor”, and “multivariate” each have several meanings. These rules replace each word, in some of its uses, with words that do not have those other meanings.
 
 ## 3.1 Call the distribution Gaussian
 
@@ -235,4 +235,35 @@ In a [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-
 
 The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
 
+## 3.3 Say which variables “multivariate” counts
+
+*Multivariate* says that there are several variables, but not which ones. A “multivariate regression” can have several [predictors](https://morrison-lab.github.io/pds/loss-risk.html#def-input) or several [outcomes](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome). Hidalgo and Goodman ([2013](#ref-hidalgo2013multivariate)) say that the word means several outcomes in statistics, but that health papers often use it for several predictors. They read 30 articles that said “multivariate” in one public health journal, and 25 of them had one outcome and several predictors.
+
+*Multivariable* is the usual word for several predictors, but it differs from *multivariate* only in its last few letters. Name the variables that are many instead:
+
+- **Several predictors, one outcome:** write *with several predictors*, or list them. For a one-word label, write *multi-predictor*.
+- **One predictor, several outcomes:** write *with several outcomes*, or list them. For a one-word label, write *multi-outcome*.
+- **Several of both:** give both counts.
+- **No predictors or outcomes:** write *the [joint distribution](https://morrison-lab.github.io/pds/joint-conditional.html#def-joint-distribution) of* the variables.
+
+*Bivariate* has the same problem, because two variables can be a predictor and an outcome, two predictors, or two outcomes. So do *trivariate* and the words for larger counts.
+
+> ❌ We fit a multivariate [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression) model of coronary heart disease.
+>
+> ✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.
+
+> ❌ We fit a multivariate [linear regression model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) with age as the predictor.
+>
+> ✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.
+
+> ❌ Table 2 shows the bivariate analyses.
+>
+> ✅ Table 2 shows the association of each predictor with coronary heart disease, one predictor at a time.
+
+Keep *multivariate* and *bivariate* in the name of a joint distribution, such as the [multivariate Gaussian distribution](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-mvn). Keep *multivariable* in *multivariable calculus*, where it means that a function has several inputs. Keep each word in a quoted title, where you report what the source says.
+
 Back to top
+
+## References
+
+Hidalgo, Bertha, and Melody Goodman. 2013. “Multivariate or Multivariable Regression?” *American Journal of Public Health* 103 (1): 39–40. <https://doi.org/10.2105/AJPH.2012.300897>.

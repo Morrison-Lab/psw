@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 20:30:16 (PST)
+Last modified: 2027-01-01 00:02:40 (PST)
 
 > **NOTE:**
 >
@@ -31,7 +31,7 @@ Each rule is in one of three groups:
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
 | [Conciseness](chapters/conciseness.llms.md) | 3 | 13 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 10 | 13 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 22 | 9 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
@@ -53,7 +53,7 @@ Each rule is in one of three groups:
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 7 | 1 |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 7 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **157** | **235** | **141** |
+| **All chapters** | **158** | **235** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -121,7 +121,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Tell a definition apart from a way to compute it](chapters/defining-terms.llms.md#tell-a-definition-from-a-computation) | The words “definition of” just before a code block |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | [Compare a definition with published ones before you settle it](chapters/defining-terms.llms.md#compare-with-published-definitions) | A new or changed `#def-` div with no comparison named in the pull request (gha#3372) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a count its own symbol](chapters/defining-terms.llms.md#give-a-count-its-own-symbol) | A fraction whose numerator is a sum with no symbol of its own |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Common pitfalls to avoid](chapters/defining-terms.llms.md#common-pitfalls-to-avoid) | A definition that uses its bold term again after “is” |
 | [Writing derivations](chapters/derivations.llms.md) | [Stating assumptions before using them](chapters/derivations.llms.md#stating-assumptions-before-using-them) | A step whose reason names an assumption that the text above it does not state |
@@ -308,6 +307,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Word choice](chapters/word-choice.llms.md) | [Put each value beside its name instead of writing “respectively”](chapters/word-choice.llms.md#avoid-respectively) | “respectively” |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Keep references in a reference manager](chapters/writing-tools.llms.md#keep-references-in-a-manager) | A bibliography entry with a missing field |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which variables “multivariate” counts](chapters/statistical-terms.llms.md#say-which-variables-multivariate-counts) | “multivariate”, “multivariable”, or “bivariate” before “regression”, “model”, or “analysis” |
 
 Table 2: Rules with no check, and what a script could flag.
 
