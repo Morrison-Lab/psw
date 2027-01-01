@@ -742,6 +742,7 @@ Follow its link for the reasons and the exceptions.
   name a function with the word "function",
   as in "cost function" rather than "the cost",
   unless the sentence is about its value at a specific input.
+  The section also allows a generic noun that refers back to [the only object of its kind](referring-to-terms.qmd#say-which-one) in the div or the passage.
 - [Leave out words that judge how hard a step is](word-choice.qmd#leave-out-words-that-judge-difficulty-or-add-nothing),
   and words that you can delete without changing the meaning.
 - [Use "fewer" for items that you count](word-choice.qmd#fewer-and-less),
