@@ -2,8 +2,8 @@
 When a program produced the numbers in your document,
 the description should say what that program did.
 Share the code, and keep the description too.
-Code can contain mistakes,
-and a reader who writes a new program from the description can find them [@pineau2021improving].
+Code can contain mistakes [@pineau2021improving],
+and a reader who writes a new program from the description can find them.
 
 - **Run the small case.**
   Run the code on the input that you [worked by hand](#work-a-small-case),
@@ -16,22 +16,24 @@ and a reader who writes a new program from the description can find them [@pinea
   even for a setting that you left at its default.
   Put the [seed](@sds:def-seed) in the code.
 - **Report each difference.**
-  For example, a program may add logarithms where the description multiplies probabilities.
+  For example, a program may add [logarithm](@mcs:def-logarithm)s where the description multiplies [probabilities](@pds:def-probability).
   Say so, and say why.
 - **Name the software.**
   If you called a function that someone else wrote,
   give the function, its package, and the version.
   Name the [algorithm](@mcs:def-algorithm) that its documentation names,
-  not the one that you would have used.
+  not the one that you expect it to use.
 - **Change both together.**
-  When you change the code, change the description in the same commit.
+  When you change the code, change the description too,
+  in the same commit if one repository holds both.
 
 The following sentences describe the use of R's `uniroot()` function:
 
 > ❌ We found the zero by bisection.
 >
-> ✅ We found the zero with the `uniroot()` function of R, version `r getRversion()`, between 1 and 2.
-> We set `tol` to 0.00000001 and kept the default limit of 1,000 repeats.
+> ✅ We found the zero of $\sqf{\realvar} - 2$ between 1 and 2 with the `uniroot()` function in the `stats` package of R, version `r getRversion()`.
+> We set `tol`, the accuracy that we asked for, to 0.00000001,
+> and kept the default of at most 1,000 repeats.
 > The function uses a method by Richard Brent,
 > which combines bisection with interpolation [@wikipedia_brents_method].
 

@@ -16,12 +16,12 @@ format:
 <!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
 <!-- check-page-figures: allow: the examples compare the wording of descriptions, and a table shows the worked case -->
 
-A methods paper, a simulation study, and a set of lecture notes all describe [algorithm](@mcs:def-algorithm)s.
+A methods paper, a [simulation study](@sds:def-simulation-study), and a set of lecture notes all describe [algorithm](@mcs:def-algorithm)s.
 The reader wants to carry out the steps, to judge whether the steps work, or to write a program that follows them.
-A description that leaves out one detail, such as when to stop, lets two careful readers get two different answers.
+A description that leaves out one detail, such as when to stop, can lead two careful readers to two different answers.
 
-Most of this chapter's examples describe one algorithm, the bisection method [@wikipedia_bisection_method].
-The method looks for an input at which a function equals 0.
+The main example below is the bisection method [@wikipedia_bisection_method],
+which looks for a number at which a function equals 0.
 
 # Say what the algorithm computes before you say how {#what-before-how}
 

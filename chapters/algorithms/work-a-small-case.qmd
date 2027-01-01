@@ -49,7 +49,8 @@ and you may find a mistake in the description yourself.
 
 Choose an input that uses every step at least once.
 If one input cannot do that, add a second input for the steps that the first one misses.
-Show the value of each name after each repeat, not only the output.
+Show the value of each name in each repeat, not only the output.
+For an algorithm with random draws, show also what was drawn.
 
 ::: {#exm-bisection-trace}
 
@@ -89,7 +90,7 @@ So line 9 returns `r answer`.
 The zero is $\sqrt{2}$, which is about `r round(sqrt(2), digits = 5)`,
 so the output is about `r round(distance_from_zero, digits = 3)` away from it.
 
-These four passes use every line except line 4, which returns a midpoint that is exactly a zero.
+This run uses every line except line 4, which returns a midpoint that is exactly a zero.
 The function $\genfnf{\realvar} = \realvar - 1.5$ with the same `low`, `high`, and `tol` uses that line:
 its first midpoint is 1.5, and its value there is 0.
 

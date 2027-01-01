@@ -510,10 +510,11 @@ Follow its link for the reasons and the exceptions.
   leave out details that only a computer needs,
   and explain each symbol that differs between languages.
   Do not print code in place of the description, unless the code is the subject.
-  Give the description a number or a title, and refer to it in the text before it appears.
+  Give a description that stands apart from the text a number or a title,
+  and refer to it in the text before it appears.
 - [Write steps that a reader can follow in only one way](algorithms.qmd#steps-one-way): <!-- check-title-references: allow: the entry states the rule itself -->
   - Define each name, and give it a first value, before a step uses it.
-  - Put one action in each step, and start the step with a verb.
+  - Put one action in each step, and start a step in a sentence or a numbered list with a verb.
   - Say which steps repeat, and whether the stopping rule is checked before or after them.
   - Give a stopping rule that a reader can check, never "until convergence".
     If the rule might never be met,
@@ -525,11 +526,11 @@ Follow its link for the reasons and the exceptions.
   Ask someone who does not know the algorithm to carry out the steps,
   and add each detail that the person has to ask about.
 - [Work a small case of an algorithm by hand](algorithms.qmd#work-a-small-case),
-  and show every value after each repeat.
+  and show every value in each repeat, with any random draws.
   Choose an input that uses every step,
   or add a second input for the steps that the first one misses.
 - [Say when an algorithm works, and how long it takes](algorithms.qmd#known-properties):
-  whether it stops, whether its output is correct, its running time, and the inputs for which it fails.
+  whether it stops, whether its output is correct, its [running time](@mcs:def-running-time), and the inputs for which it fails.
   Prove each claim or cite a proof,
   and keep what you proved apart from what you saw in tests.
 - [Match the description of an algorithm to the code that you ran](algorithms.qmd#match-the-code):
@@ -539,7 +540,7 @@ Follow its link for the reasons and the exceptions.
   and explain each difference.
   If you called someone else's function, give its version,
   and name the algorithm that its documentation names.
-  Share the code, and change both in the same commit.
+  Share the code, and change the code and the description together.
 - [Translate between a formula and a sentence by meaning](mathematical-writing.qmd#translate-by-meaning-not-symbol-by-symbol):
   name each quantity by what it measures.
   Apply the operations in the order that the meaning requires.

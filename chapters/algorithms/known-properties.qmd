@@ -1,27 +1,28 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
-One reviewer of a paper in Knuth's course on mathematical writing wrote that such a paper should contain
-"a complete algorithm", "a proof or at least a convincing explanation of correctness",
-and "a statement of limitations on the algorithm's applicability" [@knuth1987mathematical, p. 32].
+Knuth once asked several people to referee the same paper about an [algorithm](@mcs:def-algorithm).
+One of them wrote that the paper should contain the complete algorithm,
+"a proof or at least a convincing explanation of correctness",
+and the limits on when the algorithm applies [@knuth1987mathematical, p. 32].
 After the steps, answer four questions:
 
 - **Does it stop?**
   Say why the stopping rule is always met, or name the largest number of repeats.
 - **Is the output [correct](@mcs:def-correct-algorithm)?**
   Prove that it is, or cite a proof.
-  If you have only tested the [algorithm](@mcs:def-algorithm), say so, and describe the tests.
+  If you have only tested the algorithm, say so, and describe the tests.
 - **How long does it take?**
-  Give the [running time](@mcs:def-running-time) or the number of repeats in terms of the size of the input.
-  If you timed a program, name the computer too.
+  Give the [running time](@mcs:def-running-time) or the number of repeats, and show how it grows with the size of the input.
+  If you timed a program, give the size of each input, and name the computer.
 - **When does it fail?**
   Name the inputs for which the algorithm gives a wrong output, gives no output, or takes too long.
 
 Keep what you proved apart from what you saw in tests.
 "It stopped on all 500 datasets" is a fact about those datasets,
-and it does not show that the algorithm always stops.
+and it does not show that the program always stops.
 
 ::: {#exm-bisection-properties}
 
-# What is known about the bisection method
+# Known properties of the bisection method
 
 <!-- no-figure: the example is a passage of text -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
@@ -40,10 +41,10 @@ and it does not show that the algorithm always stops.
 > and half the distance between `low` and `high` is at most `tol`.
 >
 > The method finds only one zero, even when $\genfn$ has several between `low` and `high`.
-> These statements assume exact arithmetic.
+> These claims assume exact arithmetic.
 > A computer rounds each number that it stores,
 > so a program can repeat the loop forever
-> when `tol` is smaller than the rounding error.
+> when `tol` is smaller than the gap between neighboring numbers that it can store.
 
 The ❌ sentence gives the reader nothing to check.
 For the input in @exm-bisection-trace, the formula in the ✅ version gives at most 4 passes,

@@ -6,12 +6,13 @@ Check the steps for each of these details:
   Say what each name stands for, and give it its first value
   before a step uses it.
 - **Actions.**
-  Start each step with a verb, and put one action in it.
+  Put one action in each step.
+  In a sentence or a numbered list, start the step with a verb.
 - **Repetition.**
   Say which steps repeat.
   Say also whether the reader checks the stopping rule before those steps or after them.
 - **Stopping.**
-  Give a rule that a reader can check, with its number.
+  Give a rule that a reader can check, with every number that it uses.
   If the rule might never be met,
   give a largest number of repeats,
   and say what to return when the steps reach it.
@@ -30,13 +31,14 @@ The words "until convergence" break the rule on stopping, because they give no t
 
 A description with random draws often leaves out how to draw:
 
-> ❌ Resample the patients many times, and use the middle 95% of the medians as the interval.
+> ❌ Resample the patients many times, and use the middle 95% of the medians.
 >
 > ✅ To compute a 95% [percentile bootstrap confidence interval](@sds:def-bootstrap-ci-percentile) for the median from the ages of 50 patients:
 >
-> 1. Draw 50 of the ages at random, each with the same probability.
->    The same patient can be drawn more than once.
-> 2. Compute the median of the 50 ages that you drew.
+> 1. Draw 50 ages at random from the 50 patients.
+>    Each patient has the same [probability](@pds:def-probability) in every draw,
+>    so the same patient can be drawn more than once.
+> 2. Compute the [median](@sds:def-sample-median) of the 50 ages that you drew.
 > 3. Repeat steps 1 and 2 until you have 10,000 medians.
 > 4. Return the 2.5th and the 97.5th percentiles of the 10,000 medians,
 >    computed with the default method of R's [`quantile()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html) function.
@@ -46,4 +48,4 @@ The ❌ version does not say how many patients to draw, whether a patient can be
 Then test the steps on a person.
 Give the description to someone who does not know the [algorithm](@mcs:def-algorithm),
 and ask that person to carry it out on a small input.
-Each question that the person asks marks a detail that is missing.
+Add each detail that the person has to ask about.
