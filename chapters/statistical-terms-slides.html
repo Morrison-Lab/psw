@@ -33,7 +33,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -253,7 +272,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 22:09:08 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 23:03:03 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -497,7 +516,7 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 </section>
 <section class="slide level2">
 
-<p>The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.</p>
+<p>The words “normal”, “factor”, and “multivariate” each have several meanings. These rules replace each word, in some of its uses, with words that do not have those other meanings.</p>
 <h3 data-number="3.1" id="call-the-distribution-gaussian"><span class="header-section-number">3.1</span> Call the distribution Gaussian</h3>
 </section>
 <section class="slide level2">
@@ -532,6 +551,33 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 <p>✅ The odds multiplier of a one-unit increase in age is <span class="math inline">\(\e{\coef{\text{age}}}\)</span>.</p>
 </blockquote>
 <p>The symbol stays <span class="math inline">\(\oddsfactor\)</span>, written with the shared <code>\oddsfactor</code> macro: the rule is about the word in the prose, not the macro’s name.</p>
+<h3 data-number="3.3" id="say-which-variables-multivariate-counts"><span class="header-section-number">3.3</span> Say which variables “multivariate” counts</h3>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
+
+<!-- check-sources-record: allow: an include partial with one rule, not a new page of course content -->
+<p><em>Multivariate</em> says that there are several variables, but not which ones. A “multivariate regression” can have several <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-input" class="cross-site-xref">predictors</a> or several <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-outcome" class="cross-site-xref">outcomes</a>. <span class="citation" data-cites="hidalgo2013multivariate">Hidalgo and Goodman (<a href="#/references" role="doc-biblioref" onclick="">2013</a>)</span> say that the word means several outcomes in statistics, but that health papers often use it for several predictors. They read 30 articles that said “multivariate” in one public health journal, and 25 of them had one outcome and several predictors.</p>
+<p><em>Multivariable</em> is the usual word for several predictors, but it differs from <em>multivariate</em> only in its last few letters. Name the variables that are many instead:</p>
+<ul>
+<li><strong>Several predictors, one outcome:</strong> write <em>with several predictors</em>, or list them. For a one-word label, write <em>multi-predictor</em>.</li>
+<li><strong>One predictor, several outcomes:</strong> write <em>with several outcomes</em>, or list them. For a one-word label, write <em>multi-outcome</em>.</li>
+<li><strong>Several of both:</strong> give both counts.</li>
+<li><strong>No predictors or outcomes:</strong> write <em>the <a href="https://morrison-lab.github.io/pds/joint-conditional.html#def-joint-distribution" class="cross-site-xref">joint distribution</a> of</em> the variables.</li>
+</ul>
+<p><em>Bivariate</em> has the same problem, because two variables can be a predictor and an outcome, two predictors, or two outcomes. So do <em>trivariate</em> and the words for larger counts.</p>
+<blockquote>
+<p>❌ We fit a multivariate <a href="https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression" class="cross-site-xref">logistic regression</a> model of coronary heart disease.</p>
+<p>✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.</p>
+</blockquote>
+<blockquote>
+<p>❌ We fit a multivariate <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression model</a> with age as the predictor.</p>
+<p>✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.</p>
+</blockquote>
+<blockquote>
+<p>❌ Table 2 shows the bivariate analyses.</p>
+<p>✅ Table 2 shows the association of each predictor with coronary heart disease, one predictor at a time.</p>
+</blockquote>
+<p>Keep <em>multivariate</em> and <em>bivariate</em> in the name of a joint distribution, such as the <a href="https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-mvn" class="cross-site-xref">multivariate Gaussian distribution</a>. Keep <em>multivariable</em> in <em>multivariable calculus</em>, where it means that a function has several inputs. Keep each word in a quoted title, where you report what the source says.</p>
 
 
 <script>
@@ -650,6 +696,11 @@ Table&nbsp;1: The estimand and the estimator of three measures of a binary <a hr
 })();
 </script>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-hidalgo2013multivariate" class="csl-entry" role="listitem">
+Hidalgo, Bertha, and Melody Goodman. 2013. <span>“Multivariate or Multivariable Regression?”</span> <em>American Journal of Public Health</em> 103 (1): 39–40. <a href="https://doi.org/10.2105/AJPH.2012.300897">https://doi.org/10.2105/AJPH.2012.300897</a>.
+</div>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

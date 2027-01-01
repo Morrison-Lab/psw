@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 22:09:08 (PST)
+Last modified: 2026-12-31 23:03:03 (PST)
 
 > **NOTE:**
 >
@@ -202,7 +202,7 @@ The ❌ sentence is true of the intercept term and false of the intercept of $\t
 
 # 3 Words with other meanings
 
-The words “normal” and “factor” each have several meanings. These rules replace each word, in one of its uses, with a word that does not have those other meanings.
+The words “normal”, “factor”, and “multivariate” each have several meanings. These rules replace each word, in some of its uses, with words that do not have those other meanings.
 
 ## 3.1 Call the distribution Gaussian
 
@@ -235,4 +235,35 @@ In a [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-
 
 The symbol stays $\oddsfactor$, written with the shared `\oddsfactor` macro: the rule is about the word in the prose, not the macro’s name.
 
+## 3.3 Say which variables “multivariate” counts
+
+*Multivariate* says that there are several variables, but not which ones. A “multivariate regression” can have several [predictors](https://morrison-lab.github.io/pds/loss-risk.html#def-input) or several [outcomes](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome). Hidalgo and Goodman ([2013](#ref-hidalgo2013multivariate)) say that the word means several outcomes in statistics, but that health papers often use it for several predictors. They read 30 articles that said “multivariate” in one public health journal, and 25 of them had one outcome and several predictors.
+
+*Multivariable* is the usual word for several predictors, but it differs from *multivariate* only in its last few letters. Name the variables that are many instead:
+
+- **Several predictors, one outcome:** write *with several predictors*, or list them. For a one-word label, write *multi-predictor*.
+- **One predictor, several outcomes:** write *with several outcomes*, or list them. For a one-word label, write *multi-outcome*.
+- **Several of both:** give both counts.
+- **No predictors or outcomes:** write *the [joint distribution](https://morrison-lab.github.io/pds/joint-conditional.html#def-joint-distribution) of* the variables.
+
+*Bivariate* has the same problem, because two variables can be a predictor and an outcome, two predictors, or two outcomes. So do *trivariate* and the words for larger counts.
+
+> ❌ We fit a multivariate [logistic regression](https://morrison-lab.github.io/rme/chapters/logistic-regression.html#def-logistic-regression) model of coronary heart disease.
+>
+> ✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.
+
+> ❌ We fit a multivariate [linear regression model](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) with age as the predictor.
+>
+> ✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.
+
+> ❌ Table 2 shows the bivariate analyses.
+>
+> ✅ Table 2 shows the association of each predictor with coronary heart disease, one predictor at a time.
+
+Keep *multivariate* and *bivariate* in the name of a joint distribution, such as the [multivariate Gaussian distribution](https://morrison-lab.github.io/pds/multivariate-gaussian.html#def-mvn). Keep *multivariable* in *multivariable calculus*, where it means that a function has several inputs. Keep each word in a quoted title, where you report what the source says.
+
 Back to top
+
+## References
+
+Hidalgo, Bertha, and Melody Goodman. 2013. “Multivariate or Multivariable Regression?” *American Journal of Public Health* 103 (1): 39–40. <https://doi.org/10.2105/AJPH.2012.300897>.

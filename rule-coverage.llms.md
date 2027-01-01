@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 22:09:08 (PST)
+Last modified: 2026-12-31 23:03:03 (PST)
 
 > **NOTE:**
 >
@@ -53,7 +53,7 @@ Each rule is in one of three groups:
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 7 | 1 |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 7 | 9 |
 | [Writing code for teaching](chapters/teaching-code.llms.md) | 7 | 8 | 0 |
 | [Illustrating teaching materials](chapters/teaching-illustrations.llms.md) | 4 | 3 | 0 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **157** | **235** | **141** |
+| **All chapters** | **157** | **236** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -308,6 +308,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Word choice](chapters/word-choice.llms.md) | [Put each value beside its name instead of writing “respectively”](chapters/word-choice.llms.md#avoid-respectively) | “respectively” |
 | [Word choice](chapters/word-choice.llms.md) | [Keep “this” and “also” out of consecutive sentences](chapters/word-choice.llms.md#keep-this-and-also-out-of-consecutive-sentences) | “this” or “also” in two sentences in a row |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | [Keep references in a reference manager](chapters/writing-tools.llms.md#keep-references-in-a-manager) | A bibliography entry with a missing field |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which variables “multivariate” counts](chapters/statistical-terms.llms.md#say-which-variables-multivariate-counts) | “multivariate”, “multivariable”, or “bivariate” before “regression”, “model”, or “analysis” |
 
 Table 2: Rules with no check, and what a script could flag.
 
