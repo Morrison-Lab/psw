@@ -14,7 +14,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:15:39 (PST)
+Last modified: 2027-01-01 08:36:08 (PST)
 
 > **NOTE:**
 >
@@ -68,7 +68,37 @@ The number formats follow the *AMA Manual of Style*, which most clinical and hea
 
 - Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
 
-## 1.2 Give the number beside a word such as “likely”
+## 1.2 Say what each percentage is a percentage of
+
+A [percentage](https://morrison-lab.github.io/mds/algebra-basics.html#def-percent) comes from dividing one number by another. The second number is the [denominator](https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator), and it is often the size of a group. The same count gives different percentages for groups of different sizes. So when a percentage describes part of a group, name the group in the sentence that gives the percentage. If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. The SAMPL guidelines for medical papers ask for both numbers ([Lang and Altman 2015](#ref-lang2015sampl)).
+
+When several percentages in a row describe parts of the same group, name the group once, before the first of them. Name the new group as soon as the group changes. In a table, name the group in the caption or in a heading.
+
+Choose the denominator that answers your question:
+
+- **How common is an outcome in each group?** Divide by the size of each group.
+- **Who are the people with the outcome?** Divide by the number of people with the outcome.
+- **How large is a change or a difference?** Divide the change or the difference by the value that you compare with, and say what that value is, such as last year’s enrollment or the rate in the placebo group. If a course grew from 50 students in 2025 to 60 in 2026, its enrollment rose by 20% from 2025, although the 10 added students are only 17% of the 2026 class. If the two values are themselves percentages, [say whether the change is in percentage points or in percent](#percentage-points).
+
+When some values are missing, say whether the denominator includes them. Suppose that a clinic asks 50 patients a question. Of these patients, 40 answer, and 10 of those who answer say yes. Those 10 patients are 25% of the patients who answered and 20% of the patients who were asked.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting who survived a shipwreck)**  
+>
+> The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count the people on board by sex and by whether they survived. An author wants to say whether women and girls survived more often than men and boys.
+>
+> > ❌ Survival differed little by sex: 48.4% for women and girls, and 51.6% for men and boys.
+> >
+> > ✅ Of the 470 women and girls on board, 344 (73.2%) survived. Of the 1,731 men and boys, 367 (21.2%) survived.
+>
+> The ❌ version divides both counts by the 711 survivors, and does not say so. Its [percentage](https://morrison-lab.github.io/mds/algebra-basics.html#def-percent)s describe who the survivors were, so those percentages cannot show how often each group survived. The two percentages are close because two facts nearly cancel each other out: women and girls survived more than three times as often, but more than three times as many men and boys were on board. The ✅ version divides each count by the size of its own group, and shows that women and girls survived far more often.
+>
+> The percentages in the ❌ version would suit a different question, with their [denominator](https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator) named:
+>
+> > ✅ Of the 711 survivors, 344 (48.4%) were women or girls.
+
+## 1.3 Give the number beside a word such as “likely”
 
 Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else ([Willems et al. 2020](#ref-willems2020variability)).
 
@@ -80,7 +110,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 
 > **NOTE:**
 >
-> **Example 1 (Replacing “unlikely” with a count)**  
+> **Example 2 (Replacing “unlikely” with a count)**  
 >
 > The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
 >
@@ -90,7 +120,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 >
 > In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.
 
-## 1.3 Check the words around a computed number
+## 1.4 Check the words around a computed number
 
 A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:
 
@@ -108,7 +138,7 @@ Some direction words need a number with the opposite sign: an estimate of $-3$ r
 
 > **NOTE:**
 >
-> **Example 2 (Reporting the level of a lake each year)**  
+> **Example 3 (Reporting the level of a lake each year)**  
 >
 > R’s [`LakeHuron` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html) give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:
 >
@@ -134,7 +164,7 @@ Report the estimate, its interval, and its [*P* value](https://morrison-lab.gith
 
 > **NOTE:**
 >
-> **Example 3 (Reporting an estimate with a P value above .05)**  
+> **Example 4 (Reporting an estimate with a P value above .05)**  
 >
 > The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -157,7 +187,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 > **NOTE:**
 >
-> **Example 4 (Reporting the rate of heart attack in each group)**  
+> **Example 5 (Reporting the rate of heart attack in each group)**  
 >
 > In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -182,7 +212,7 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 
 > **NOTE:**
 >
-> **Example 5 (Comparing two groups whose intervals overlap)**  
+> **Example 6 (Comparing two groups whose intervals overlap)**  
 >
 > The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
 >
@@ -236,7 +266,7 @@ Limit each conclusion to the data-generating processes that you simulated. Repor
 
 > **NOTE:**
 >
-> **Example 6 (Reporting a simulation of two confidence intervals)**  
+> **Example 7 (Reporting a simulation of two confidence intervals)**  
 >
 > A study compares two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of a “yes” answer: the [Wald interval](https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci) and Wilson’s interval ([Wilson 1927](#ref-wilson1927probable)). This code runs the simulation and prints the estimated coverage of each interval, which [Table 1](#tbl-simulation-coverage) repeats as percentages:
 >

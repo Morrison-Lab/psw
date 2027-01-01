@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:15:39 (PST)
+Last modified: 2027-01-01 08:36:08 (PST)
 
 > **NOTE:**
 >
@@ -397,6 +397,12 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - contrary evidence left out
   - work that shaped your ideas left uncited
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
+- [Read the passage that reports a finding](../chapters/citations-evidence.llms.md#read-the-results) before you cite a paper for the finding, not only the abstract:
+  - The passage is usually in the Results section or in a table or figure. In a paper with no such section, find the passage that supports the finding, such as a theorem with its conditions and its proof.
+  - Read the methods and the stated limitations too, and compare your sentence with what you read.
+  - For a number, find the sentence, table, or figure that gives it, and read what was counted or measured, in which group, and how uncertain the number is.
+  - For a sentence about what the paper studied, the abstract is enough.
+  - If you cannot open the full paper, look for a free copy, then ask a library, and then write to the authors. If none of these steps gets you the paper, claim no more than the abstract says, and cite it as `[@key, Abstract]`.
 - [Keep the unit that the source counted](../chapters/citations-evidence.llms.md#keep-the-sources-unit) when you restate a number: “half of the papers” is not “half of the p-values”.
 - [Open each DOI](../chapters/citations-evidence.llms.md#verify-each-bibliography-entry), and check that the title and the authors match your bibliography entry.
 - [Copy an organization’s name from its own page](../chapters/citations-evidence.llms.md#copy-organization-names-from-their-source) into a bibliography entry, instead of expanding its acronym from memory.
@@ -591,6 +597,12 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write each estimate in one consistent format](../chapters/reporting-statistics.llms.md#format-each-number), such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value), but write “*P* \< .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/reporting-statistics.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/reporting-statistics.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Name the group that each percentage is a percentage of](../chapters/reporting-statistics.llms.md#percentage-of-what). If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. When several percentages in a row describe parts of the same group, name the group once, before the first of them, and name the new group as soon as the group changes. In a table, name the group in the caption or in a heading. Choose the [denominator](https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator) that answers your question:
+  - To say how common an outcome is in each group, divide by the size of each group.
+  - To say who the people with the outcome are, divide by the number of people with the outcome.
+  - To give a change or a difference, divide it by the value that you compare with, and say what that value is.
+
+  When some values are missing, say whether the denominator includes them.
 - [Give the number](../chapters/reporting-statistics.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Protect each typed word that depends on a computed number](../chapters/reporting-statistics.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
 - [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/reporting-statistics.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:15:39 (PST)
+Last modified: 2027-01-01 08:36:08 (PST)
 
 > **NOTE:**
 >
@@ -149,7 +149,7 @@ Then check the notice itself. The same study found notices that contained new er
 
 # 4 Correct every copy that you control
 
-A notice in the journal does not reach everyone who uses the paper. In a sample of more than 3,000 retracted papers, a paper received on average about five citations per year before the [retraction](#def-retraction) and still received about two per year after it. Similar papers that were not retracted went from about four per year to about five ([Kühberger et al. 2022](#ref-kuhberger2022self), Abstract).
+A notice in the journal does not reach everyone who uses the paper. In a sample of more than 3,000 retracted papers, a paper received on average about five citations per year before the [retraction](#def-retraction) and still received about two per year after it. Similar papers that were not retracted went from about four per year to about five ([Kühberger et al. 2022, Results and discussion](#ref-kuhberger2022self)).
 
 The journal corrects or marks its own copy. Correct the other copies yourself. Mark each one as wrong at once, and add a link to the notice when the journal publishes it:
 

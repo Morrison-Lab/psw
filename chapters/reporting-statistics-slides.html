@@ -334,7 +334,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2027-01-01 08:15:39 (PST)</p>
+  <p class="date">Last modified: 2027-01-01 08:36:08 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -390,8 +390,38 @@
 <li><p>Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.</p></li>
 <li><p>Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.</p></li>
 </ul>
-<h3 data-number="1.2" id="probability-words">
-<span class="header-section-number">1.2</span> Give the number beside a word such as “likely”</h3>
+<h3 data-number="1.2" id="percentage-of-what">
+<span class="header-section-number">1.2</span> Say what each percentage is a percentage of</h3>
+</section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>A <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-percent" class="cross-site-xref">percentage</a> comes from dividing one number by another. The second number is the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator" class="cross-site-xref">denominator</a>, and it is often the size of a group. The same count gives different percentages for groups of different sizes. So when a percentage describes part of a group, name the group in the sentence that gives the percentage. If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. The SAMPL guidelines for medical papers ask for both numbers <span class="citation" data-cites="lang2015sampl">(<a href="#/references" role="doc-biblioref" onclick="">Lang and Altman 2015</a>)</span>.</p>
+<p>When several percentages in a row describe parts of the same group, name the group once, before the first of them. Name the new group as soon as the group changes. In a table, name the group in the caption or in a heading.</p>
+<p>Choose the denominator that answers your question:</p>
+<ul>
+<li>
+<strong>How common is an outcome in each group?</strong> Divide by the size of each group.</li>
+<li>
+<strong>Who are the people with the outcome?</strong> Divide by the number of people with the outcome.</li>
+<li>
+<strong>How large is a change or a difference?</strong> Divide the change or the difference by the value that you compare with, and say what that value is, such as last year’s enrollment or the rate in the placebo group. If a course grew from 50 students in 2025 to 60 in 2026, its enrollment rose by 20% from 2025, although the 10 added students are only 17% of the 2026 class. If the two values are themselves percentages, <a href="#/percentage-points">say whether the change is in percentage points or in percent</a>.</li>
+</ul>
+<p>When some values are missing, say whether the denominator includes them. Suppose that a clinic asks 50 patients a question. Of these patients, 40 answer, and 10 of those who answer say yes. Those 10 patients are 25% of the patients who answered and 20% of the patients who were asked.</p>
+<div id="exm-percentage-of-what" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting who survived a shipwreck)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences about the same counts -->
+<!-- From margin.table(Titanic, c(2, 4)) in R: 344 of 470 female and 367 of 1,731 male people survived, 711 in all. -->
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html"><code>Titanic</code> data</a> in R count the people on board by sex and by whether they survived. An author wants to say whether women and girls survived more often than men and boys.</p>
+<blockquote>
+<p>❌ Survival differed little by sex: 48.4% for women and girls, and 51.6% for men and boys. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives --></p>
+<p>✅ Of the 470 women and girls on board, 344 (73.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives --> Of the 1,731 men and boys, 367 (21.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives --></p>
+</blockquote>
+<p>The ❌ version divides both counts by the 711 survivors, <!-- check-term-links: allow: division of one number by another, not one integer dividing another --> and does not say so. Its <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-percent" class="cross-site-xref">percentage</a>s describe who the survivors were, so those percentages cannot show how often each group survived. The two percentages are close because two facts nearly cancel each other out: women and girls survived more than three times as often, but more than three times as many men and boys were on board. The ✅ version divides each count by the size of its own group, <!-- check-term-links: allow: division of one number by another, not one integer dividing another --> and shows that women and girls survived far more often.</p>
+<p>The percentages in the ❌ version would suit a different question, with their <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator" class="cross-site-xref">denominator</a> named:</p>
+<blockquote>
+<p>✅ Of the 711 survivors, 344 (48.4%) were women or girls. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives --></p>
+</blockquote>
+</div>
+<h3 data-number="1.3" id="probability-words">
+<span class="header-section-number">1.3</span> Give the number beside a word such as “likely”</h3>
 </section><section class="slide level2"><p>Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else <span class="citation" data-cites="willems2020variability">(<a href="#/references" role="doc-biblioref" onclick="">Willems et al. 2020</a>)</span>.</p>
 <ul>
 <li>State the number, and keep the word only beside the number. A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC). Readers took them to mean probabilities closer to 50% than the authors intended, and printing a range of numbers beside each word narrowed the gap <!-- check-term-links: allow: a span of numbers, not the range of a function --> <span class="citation" data-cites="budescu2014interpretation">(<a href="#/references" role="doc-biblioref" onclick="">Budescu et al. 2014</a>)</span>.</li>
@@ -401,7 +431,7 @@
 <li>Do not write that a hypothesis is “unlikely” because its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> is small. A <em>P</em> value <a href="https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior" class="cross-site-xref">is not the probability that the hypothesis is true</a>.</li>
 </ul>
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it --><div id="exm-probability-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Replacing “unlikely” with a count)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 2 (Replacing “unlikely” with a count)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the wording of two sentences about one count -->
 <p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html"><code>Titanic</code> data</a> in R count who survived when the ship sank.</p>
 <blockquote>
@@ -410,8 +440,8 @@
 </blockquote>
 <p>In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.</p>
 </div>
-<h3 data-number="1.3" id="words-around-numbers">
-<span class="header-section-number">1.3</span> Check the words around a computed number</h3>
+<h3 data-number="1.4" id="words-around-numbers">
+<span class="header-section-number">1.4</span> Check the words around a computed number</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:</p>
 <ul>
 <li>words for a direction, such as “increase”, “reduction”, or “fell”;</li>
@@ -427,7 +457,7 @@
 <p>If you paste the numbers by hand, reread the whole sentence each time you replace a number.</p>
 <p><span id="reverse-the-interval"></span> Some direction words need a number with the opposite sign: an estimate of <span class="math inline">\(-3\)</span> reads “a reduction of 3”. Reverse the sign of each end of the <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> too, and then swap the two ends. An estimate of <span class="math inline">\(-3\)</span> with an interval from <span class="math inline">\(-5\)</span> to <span class="math inline">\(-1\)</span> becomes a reduction of 3 with an interval from 1 to 5.</p>
 <div id="exm-words-around-numbers" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Reporting the level of a lake each year)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Reporting the level of a lake each year)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 <p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html"><code>LakeHuron</code> data</a> give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:</p>
@@ -451,7 +481,7 @@
 <span class="header-section-number">2.1</span> Do not sort results by significance</h3>
 </section><section class="slide level2"><p>Report the estimate, its interval, and its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A <em>P</em> value of .04 and a <em>P</em> value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A <em>P</em> value above .05 does not show that the effect is zero.</p>
 <div id="exm-significance" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>The <a href="https://phs.bwh.harvard.edu/phs1.htm">Physicians’ Health Study</a> randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of ulcer of 1.22, with a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from 0.98 to 1.53 and a <em>P</em> value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
@@ -473,7 +503,7 @@
 <span class="header-section-number">2.2</span> Give absolute effects beside relative ones</h3>
 </section><section class="slide level2"><p>For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both <span class="citation" data-cites="hopewell2025consort">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Hopewell et al.</span> 2025</a>, item 26)</span>. A ratio hides how common the outcome is: a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.</p>
 <div id="exm-absolute-and-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
@@ -499,7 +529,7 @@
 <strong>“This interval excludes the null value and that one includes it, so this one is more precise”</strong> (misreading 23). The width of an interval shows how much uncertainty the estimate has. Whether the interval includes the null value does not.</li>
 </ul>
 <div id="exm-interval-misreadings" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
 <!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
 <!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
 <!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
@@ -567,7 +597,7 @@
 </ul>
 <p>Limit each conclusion to the data-generating processes that you simulated. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication --> Report the ones where the method that you recommend did worse, as well as the ones where it did better.</p>
 <div id="exm-simulation-report" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Reporting a simulation of two confidence intervals)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Reporting a simulation of two confidence intervals)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two versions of a report, and its table holds six estimates -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <p>A study compares two 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s for the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> of a “yes” answer: the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci" class="cross-site-xref">Wald interval</a> and Wilson’s interval <span class="citation" data-cites="wilson1927probable">(<a href="#/references" role="doc-biblioref" onclick="">Wilson 1927</a>)</span>. This code runs the simulation and prints the estimated coverage of each interval, which <a href="#/tbl-simulation-coverage" class="quarto-xref">Table&nbsp;1</a> repeats as percentages:</p>

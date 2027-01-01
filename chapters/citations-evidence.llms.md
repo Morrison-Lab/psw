@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:15:39 (PST)
+Last modified: 2027-01-01 08:36:08 (PST)
 
 > **NOTE:**
 >
@@ -83,12 +83,48 @@ A review of 28 studies of medical journals estimated that about one in four refe
 
 To ensure relevance:
 
-- Read the papers you cite (at least the relevant sections)
+- Read the papers you cite (at least the relevant sections), and [read the passage that reports a finding](#read-the-results) before you cite the finding
 - Verify that the cited work actually supports your specific claim
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
 
-### 1.1.2 Keep the unit that the source counted
+### 1.1.2 Read the results before you cite a finding
+
+Use an abstract to decide whether to read a paper. Before you cite the paper for a finding, read the passage that reports the finding. The only exception is a paper that you cannot get.
+
+In most research articles, that passage is in the Results section or in a table or figure. In a paper with no Results section, find the passage that supports the finding, such as a theorem with its conditions and its proof.
+
+An abstract is short, so it leaves out most of what the paper reports. It may give one average and not say that some groups differed from it. An abstract can also disagree with the paper: the [Check each summary against the text it summarizes](../chapters/supporting-claims.llms.md#check-summaries) section cites a study that found such abstracts in six medical journals.
+
+How much to read depends on what you claim:
+
+- **What the paper is about:** the abstract is enough for a sentence such as “Two studies have measured sleep in night-shift nurses”.
+- **A finding:** read the passage that reports the finding, the methods that say who was studied and what was measured, and the limitations that the authors state.
+- **A number:** find the sentence, table, or figure that gives the number, and read what was counted or measured, in which group, and how uncertain the number is.
+
+Then compare your sentence with what you read, using the [list of comparisons for a summary](../chapters/supporting-claims.llms.md#check-summaries).
+
+If you cannot open the full paper, try these steps until one of them gets you the paper:
+
+- look for a free copy;
+- ask a library;
+- write to the authors.
+
+If you still cannot read the paper, claim no more than the abstract says, and name the abstract in the [citation](#def-citation), as in `[@key, Abstract]`. The reader then knows which part of the paper your claim rests on.
+
+> **NOTE:**
+>
+> **Example 5 (Citing a study of retracted papers)**  
+>
+> A writer wants to say how an early [retraction](../chapters/published-corrections.llms.md#def-retraction) changes how often a paper is cited. The writer finds a study of more than 3,000 retracted papers. The study matched them with papers from the same journals and years that were not retracted. Its abstract says that retraction lowered the average number of [citation](#def-citation)s per year from about 5 to 2.
+>
+> > ❌ When a paper is retracted soon after it is published, its citations fall from about five per year to about two ([Kühberger et al. 2022](#ref-kuhberger2022self), Abstract).
+> >
+> > ✅ Papers retracted less than two years after they were published were cited more often after the retraction than before it: 1.53 times per year on average, up from 0.62. For matched papers that were not retracted, the average rose much further, from 0.57 to 5.09 ([Kühberger et al. 2022, Results and discussion](#ref-kuhberger2022self)).
+>
+> The abstract is accurate, but its average covers all the retracted papers. The “Results and discussion” section also reports the early retractions separately. For those papers, the average rose instead of falling. The ❌ sentence gives the average for all the retracted papers as if it described the early retractions. The ✅ sentence uses the numbers for the papers that the writer is describing.
+
+### 1.1.3 Keep the unit that the source counted
 
 When you restate a number from a source, keep its unit: the kind of item that the source counted, such as papers, patients, or clinic visits. For a percentage, also keep the group that it is a percentage of. One paper can report many [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value), so “half of the papers” and “half of the p-values” are different claims, and a source that supports one may contradict the other. The unit often changes when a writer shortens the source’s sentence.
 
@@ -98,7 +134,7 @@ The rule to [check each summary](../chapters/supporting-claims.llms.md#check-sum
 
 > **NOTE:**
 >
-> **Example 5 (Restating a result about papers)**  
+> **Example 6 (Restating a result about papers)**  
 >
 > Nuijten et al. ([2016](#ref-nuijten2016prevalence)) used a program to recalculate the [p-values](https://morrison-lab.github.io/sds/inference.html#def-p-value) in papers from eight psychology journals.
 >
@@ -178,7 +214,7 @@ For examples in this guide, see the sections on [the order of a data analysis re
 
 > **NOTE:**
 >
-> **Example 6 (Reporting a disagreement about multiple comparisons)**  
+> **Example 7 (Reporting a disagreement about multiple comparisons)**  
 >
 > Suppose a trial compares a new reading program with the usual lessons on four test scores. Before the trial, the school district decides to adopt the program if any one of the four scores improves. The authors must choose whether to [adjust the four p-values](https://morrison-lab.github.io/sds/multiple-testing.html#def-adjusted-p-value).
 >
@@ -201,7 +237,7 @@ The Wikipedia citation adds to the traditional reference and never replaces it. 
 
 > **NOTE:**
 >
-> **Example 7 (Citing a definition’s Wikipedia article)**  
+> **Example 8 (Citing a definition’s Wikipedia article)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval.
 > >
@@ -230,13 +266,13 @@ The search takes work, so it is tempting to use a word that weakens the claim in
 
 > **NOTE:**
 >
-> **Example 8 (“May” as a hedge)**  
+> **Example 9 (“May” as a hedge)**  
 >
 > In “the drug may reduce pain”, “may” is a [hedge](#def-hedge): it marks uncertainty about whether the drug works. “Suggests” and “possibly” often do the same job.
 
 > **NOTE:**
 >
-> **Example 9 (“May” as permission)**  
+> **Example 10 (“May” as permission)**  
 >
 > In “participants may leave the study at any time”, “may” is not a [hedge](#def-hedge): it gives permission.
 
@@ -246,7 +282,7 @@ If, after searching, no source states the claim, write it in your own voice (“
 
 > **NOTE:**
 >
-> **Example 10 (Naming the author who uses a word)**  
+> **Example 11 (Naming the author who uses a word)**  
 >
 > > ❌ Some authors call the part of the error that no model can remove “irreducible”.
 > >
@@ -277,7 +313,7 @@ A reader who skipped the earlier section, or who opened the page from a link to 
 
 > **NOTE:**
 >
-> **Example 11 (Linking a reference back to earlier content)**  
+> **Example 12 (Linking a reference back to earlier content)**  
 >
 > > ❌ The likelihood of the logistic regression model from the previous chapter is a product of Bernoulli probabilities.
 > >
@@ -291,7 +327,7 @@ A sentence saying that the notes already did something, such as “these notes h
 
 > **NOTE:**
 >
-> **Example 12 (Correcting a claim about a model that no page fits)**  
+> **Example 13 (Correcting a claim about a model that no page fits)**  
 >
 > An [exercise on support vector machines](https://morrison-lab.github.io/lds/chapters/svms.html#exr-linear-refresher) in the [DATA 571 notes](https://morrison-lab.github.io/lds/) opened with this claim:
 >
@@ -309,7 +345,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 13 (Adding links a reader would use)**  
+> **Example 14 (Adding links a reader would use)**  
 >
 > > ❌ We fit the model with the lme4 package and report a 95% confidence interval for each fixed effect.
 > >
@@ -319,7 +355,7 @@ Leave a link out only for a reason such as one of the following:
 
 > **NOTE:**
 >
-> **Example 14 (Linking a prerequisite course)**  
+> **Example 15 (Linking a prerequisite course)**  
 >
 > > ❌ Prerequisites: MATH 341 and MATH 342, or instructor permission.
 > >
@@ -331,7 +367,7 @@ A link to one page of a site does not show readers where the whole site starts. 
 
 > **NOTE:**
 >
-> **Example 15 (Linking the name of a set of notes)**  
+> **Example 16 (Linking the name of a set of notes)**  
 >
 > > ❌ The CSCI 481 notes explain vanishing gradients in the chapter [Training Deep Networks](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html).
 > >
@@ -347,7 +383,7 @@ Order each list of resources from the most introductory item to the most advance
 
 > **NOTE:**
 >
-> **Example 16 (Ordering a Further reading list on additive models)**  
+> **Example 17 (Ordering a Further reading list on additive models)**  
 >
 > > ❌ Further reading: the original monograph on additive models, a book-length treatment with R code, an introductory textbook chapter, a graduate textbook chapter.
 > >
@@ -364,7 +400,7 @@ Leaving the phrase without a link is not a third choice. When you start a new pa
 
 > **NOTE:**
 >
-> **Example 17 (Linking a term that no notes site covers)**  
+> **Example 18 (Linking a term that no notes site covers)**  
 >
 > > ❌ Every Ubuntu download mirror publishes a file listing the SHA-256 hash of each installer file.
 > >
@@ -380,7 +416,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 18 (Linking a named theorem to its Wikipedia article)**  
+> **Example 19 (Linking a named theorem to its Wikipedia article)**  
 >
 > > ❌ `By the central limit theorem [@wikipedia_central_limit_theorem], the sample mean is approximately normal.`
 > >
@@ -390,7 +426,7 @@ Link the longest phrase that names the thing, in the sentence that uses it. Choo
 
 > **NOTE:**
 >
-> **Example 19 (Linking the claim instead of pointing to it)**  
+> **Example 20 (Linking the claim instead of pointing to it)**  
 >
 > > ❌ `Bias and variance trade off against each other. See the Wikipedia article for more.`
 > >
@@ -402,7 +438,7 @@ When a link credits or supports one part of a long web page, such as a section o
 
 > **NOTE:**
 >
-> **Example 20 (Crediting one section of another course’s syllabus)**  
+> **Example 21 (Crediting one section of another course’s syllabus)**  
 >
 > > ❌ `(Adapted from the "Grading" section of the [CS 103 syllabus](https://example.edu/cs103/syllabus).)`
 > >
@@ -425,7 +461,7 @@ On the lab’s notes sites, a reference such as `@mds:thm-log-prod` links to an 
 
 > **NOTE:**
 >
-> **Example 21 (Naming a theorem in another set of notes)**  
+> **Example 22 (Naming a theorem in another set of notes)**  
 >
 > The documentation of the [serocalculator](https://ucd-serg.github.io/serocalculator/) R package [once cited a theorem](https://github.com/Morrison-Lab/ai-config/blob/main/shared/writing/citations.md#cite-an-external-result-by-name-never-by-its-rendered-number) in the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) notes as “Theorem 15”. A sentence that uses the theorem can cite it by number or by name:
 >
@@ -445,7 +481,7 @@ Keep a citation short, and let its markup print what it can. An in-text citation
 
 > **NOTE:**
 >
-> **Example 22 (Citing the figure that a layout follows)**  
+> **Example 23 (Citing the figure that a layout follows)**  
 >
 > > ❌ `The figure follows the layout of a figure in James et al. [@james2021islr2, Figure 6.7].`
 > >
@@ -459,7 +495,7 @@ Place citations immediately after the claim or claims they support. A citation a
 
 > **NOTE:**
 >
-> **Example 23 (Placing a citation after a definition)**  
+> **Example 24 (Placing a citation after a definition)**  
 >
 > > ❌ A *Poisson random variable* ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)), or *Poisson count*, counts events in a fixed interval.
 > >
@@ -475,7 +511,7 @@ Cite a source once in each div or passage, at the claim it supports. A second ci
 
 > **NOTE:**
 >
-> **Example 24 (Citing one source once in a definition)**  
+> **Example 25 (Citing one source once in a definition)**  
 >
 > > ❌ A *Poisson random variable* counts events in a fixed interval ([Wikipedia contributors 2026d](#ref-wikipedia_poisson_distribution)). Source: Wikipedia contributors ([2026d](#ref-wikipedia_poisson_distribution)).
 >
@@ -489,7 +525,7 @@ When a citation only credits the source of a definition or a [result](https://mo
 
 > **NOTE:**
 >
-> **Example 25 (Crediting the source of a definition)**  
+> **Example 26 (Crediting the source of a definition)**  
 >
 > > ❌ A *theorem* is a statement that has been proved. Source: Wikipedia contributors ([2026e](#ref-wikipedia_theorem)).
 > >
@@ -509,7 +545,7 @@ If the parts are the items of a list in the source, count the source’s items t
 
 > **NOTE:**
 >
-> **Example 26 (Splitting a sentence about grid search)**  
+> **Example 27 (Splitting a sentence about grid search)**  
 >
 > A draft covered two points in one sentence, cited to pages 282–283 of Bergstra and Bengio ([2012](#ref-bergstra2012random)). The writer splits the sentence:
 >
@@ -568,7 +604,7 @@ A claim that cannot change needs no date. A mathematical identity, a definition,
 
 > **NOTE:**
 >
-> **Example 27 (Dating a claim about a package)**  
+> **Example 28 (Dating a claim about a package)**  
 >
 > > ❌ The package is not on CRAN, so install it from GitHub.
 > >
@@ -642,6 +678,8 @@ James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. 2021. *An I
 Jergas, Hannah, and Christopher Baethge. 2015. “Quotation Accuracy in Medical Journal Articles—a Systematic Review and Meta-Analysis.” *PeerJ* 3: e1364. <https://doi.org/10.7717/peerj.1364>.
 
 Knuth, Donald E. 1984. “Literate Programming.” *Comput. J.* (USA) 27 (2): 97–111. <https://doi.org/10.1093/comjnl/27.2.97>.
+
+Kühberger, Anton, Daniel Streit, and Thomas Scherndl. 2022. “Self-Correction in Science: The Effect of Retraction on the Frequency of Citations.” *PLOS ONE* 17 (12): e0277814. <https://doi.org/10.1371/journal.pone.0277814>.
 
 Nuijten, Michèle B., Chris H. J. Hartgerink, Marcel A. L. M. van Assen, Sacha Epskamp, and Jelte M. Wicherts. 2016. “The Prevalence of Statistical Reporting Errors in Psychology (1985–2013).” *Behavior Research Methods* 48 (4): 1205–26. <https://doi.org/10.3758/s13428-015-0664-2>.
 

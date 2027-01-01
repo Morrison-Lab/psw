@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2027-01-01 08:15:39 (PST)</p>
+  <p class="date">Last modified: 2027-01-01 08:36:08 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -514,6 +514,14 @@
 <li>work that shaped your ideas left uncited</li>
 </ul></li>
 <li><a href="../chapters/citations-evidence.html#what-makes-a-citation-relevant">Claim no more than the cited source shows</a>: weaken the claim, or find a source for the stronger one.</li>
+<li><a href="../chapters/citations-evidence.html#read-the-results">Read the passage that reports a finding</a> before you cite a paper for the finding, not only the abstract:
+<ul>
+<li>The passage is usually in the Results section or in a table or figure. In a paper with no such section, find the passage that supports the finding, such as a theorem with its conditions and its proof. <!-- check-term-links: allow: the parts of a cited paper, named only as an example --></li>
+<li>Read the methods and the stated limitations too, and compare your sentence with what you read.</li>
+<li>For a number, find the sentence, table, or figure that gives it, and read what was counted or measured, in which group, and how uncertain the number is.</li>
+<li>For a sentence about what the paper studied, the abstract is enough.</li>
+<li>If you cannot open the full paper, look for a free copy, then ask a library, and then write to the authors. If none of these steps gets you the paper, claim no more than the abstract says, and cite it as <code>[@key, Abstract]</code>.</li>
+</ul></li>
 <li><a href="../chapters/citations-evidence.html#keep-the-sources-unit">Keep the unit that the source counted</a> <!-- check-title-references: allow: the entry states the rule itself --> when you restate a number: “half of the papers” is not “half of the p-values”.</li>
 <li><a href="../chapters/citations-evidence.html#verify-each-bibliography-entry">Open each DOI</a>, and check that the title and the authors match your bibliography entry.</li>
 <li><a href="../chapters/citations-evidence.html#copy-organization-names-from-their-source">Copy an organization’s name from its own page</a> into a bibliography entry, instead of expanding its acronym from memory.</li>
@@ -752,6 +760,13 @@
 <li><a href="../chapters/reporting-statistics.html#format-each-number">Write each estimate in one consistent format</a>, such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a>, but write “<em>P</em> &lt; .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.</li>
 <li>When you summarize data with a mean, <a href="../chapters/reporting-statistics.html#sd-not-se">describe how much the data vary with the SD, not the standard error</a>, and write “mean (SD)”, not “mean ± SD”.</li>
 <li><a href="../chapters/reporting-statistics.html#planned-or-exploratory">Say which analyses were planned and which are exploratory</a>, how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.</li>
+<li><a href="../chapters/reporting-statistics.html#percentage-of-what">Name the group that each percentage is a percentage of</a>. If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. When several percentages in a row describe parts of the same group, name the group once, before the first of them, and name the new group as soon as the group changes. In a table, name the group in the caption or in a heading. Choose the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator" class="cross-site-xref">denominator</a> that answers your question:
+<ul>
+<li>To say how common an outcome is in each group, divide by the size of each group.</li>
+<li>To say who the people with the outcome are, divide by the number of people with the outcome.</li>
+<li>To give a change or a difference, divide it by the value that you compare with, and say what that value is.</li>
+</ul>
+When some values are missing, say whether the denominator includes them.</li>
 <li><a href="../chapters/reporting-statistics.html#probability-words">Give the number</a> beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range. <!-- check-term-links: allow: a span of numbers, not the range of a function --></li>
 <li><a href="../chapters/reporting-statistics.html#words-around-numbers">Protect each typed word that depends on a computed number</a>, such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.</li>
 <li><a href="../chapters/reporting-statistics.html#reverse-the-interval">Reverse the signs of a confidence interval’s ends, and swap the ends</a>, when you report a negative estimate as a reduction.</li>

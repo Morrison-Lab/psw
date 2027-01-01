@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:15:39 (PST)
+Last modified: 2027-01-01 08:36:08 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Each rule is in one of three groups:
 | [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
 | [Designing assessments](chapters/assessment.llms.md) | 3 | 6 | 3 |
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
-| [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 9 |
 | [Conciseness](chapters/conciseness.llms.md) | 3 | 13 | 5 |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 22 | 9 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
@@ -49,7 +49,7 @@ Each rule is in one of three groups:
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 4 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
-| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 13 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
@@ -64,7 +64,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **237** | **146** |
+| **All chapters** | **158** | **238** | **147** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -238,6 +238,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe how much the data vary with the SD, not the standard error](chapters/reporting-statistics.llms.md#sd-not-se) | “±”, or a standard error beside a mean of the data |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say which analyses were planned and which are exploratory](chapters/reporting-statistics.llms.md#planned-or-exploratory) | A document that never says “planned” or “exploratory” |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say what each percentage is a percentage of](chapters/reporting-statistics.llms.md#percentage-of-what) | A percentage in a sentence with no count and no group after “of” |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Give the number beside a word such as “likely”](chapters/reporting-statistics.llms.md#probability-words) | “likely” and similar words with no number beside them |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Check the words around a computed number](chapters/reporting-statistics.llms.md#words-around-numbers) | “fell”, “most”, and similar words beside a computed number |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Reverse the signs of a confidence interval’s ends, and swap the ends](chapters/reporting-statistics.llms.md#reverse-the-interval) | An interval whose first end is larger than its second |
@@ -339,6 +340,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | [Picture both images when two metaphors describe the same subject](chapters/avoid-cliches.llms.md#mixed-metaphors) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [What makes a citation relevant](chapters/citations-evidence.llms.md#what-makes-a-citation-relevant) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Match the source to the claim](chapters/citations-evidence.llms.md#match-the-source-to-the-claim) |
+| [Citations and evidence](chapters/citations-evidence.llms.md) | [Read the results before you cite a finding](chapters/citations-evidence.llms.md#read-the-results) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [Keep the unit that the source counted](chapters/citations-evidence.llms.md#keep-the-sources-unit) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [What makes a source trustworthy](chapters/citations-evidence.llms.md#what-makes-a-source-trustworthy) |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | [List related courses at your institution](chapters/citations-evidence.llms.md#list-related-courses-at-your-institution) |
