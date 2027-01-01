@@ -2,6 +2,8 @@
 Use an abstract to decide whether to read a paper.
 Before you cite the paper for a finding,
 read the passage that reports the finding.
+The only exception is a paper that you cannot get.
+
 In most research articles, that passage is in the Results section or in a table or figure. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 In a paper with no Results section, <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
 find the passage that supports the finding,
@@ -10,11 +12,9 @@ such as a theorem with its conditions and its proof. <!-- check-term-links: allo
 An abstract is short, so it leaves out most of what the paper reports.
 It may give one average
 and not say that some groups differed from it.
-An abstract can also disagree with the paper.
-A review of 17 studies that compared biomedical abstracts with full reports concluded
-that the two were often inconsistent [@li2017scoping, Conclusion].
-Eleven of those studies compared a conference abstract with an article published later,
-and the other six compared an article with its own abstract.
+An abstract can also disagree with the paper:
+the [Check each summary against the text it summarizes](supporting-claims.qmd#check-summaries) section
+cites a study that found such abstracts in six medical journals.
 
 How much to read depends on what you claim:
 
@@ -28,12 +28,16 @@ How much to read depends on what you claim:
   find the sentence, table, or figure that gives the number,
   and read what was counted or measured, in which group, and how uncertain the number is.
 
-Then compare your sentence with what you read.
-The list in the [Check each summary against the text it summarizes](supporting-claims.qmd#check-summaries) section says what to compare.
+Then compare your sentence with what you read,
+using the [list of comparisons for a summary](supporting-claims.qmd#check-summaries).
 
-If you cannot open the full paper,
-look for a free copy, ask a library, or write to the authors.
-If you still cannot read it,
+If you cannot open the full paper, try each of these:
+
+- look for a free copy;
+- ask a library;
+- write to the authors.
+
+If you still cannot read the paper,
 claim no more than the abstract says,
 and name the abstract in the [citation](#def-citation), as in `[@key, Abstract]`.
 The reader then knows which part of the paper your claim rests on.
@@ -46,22 +50,24 @@ The reader then knows which part of the paper your claim rests on.
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 
 A writer wants to say how an early [retraction](published-corrections.qmd#def-retraction) changes how often a paper is cited. <!-- check-forward-crossrefs: allow: the example names the term once, and its definition is in a later chapter -->
-The writer finds a study of more than 3,000 retracted papers and a similar number of matched papers that were not retracted
-[@kuhberger2022self].
+The writer finds a study of more than 3,000 retracted papers.
+The study matched them with papers from the same journals and years that were not retracted.
 Its abstract says that retraction lowered the average number of [citation](#def-citation)s per year from about 5 to 2.
 
 > ❌ When a paper is retracted soon after it is published,
-> its citations fall from about five per year to about two.
+> its citations fall from about five per year to about two
+> [@kuhberger2022self, Abstract].
 >
 > ✅ Papers retracted less than two years after they were published
 > were cited more often after the retraction than before it:
 > 1.53 times per year on average, up from 0.62.
-> For the matched papers, the average rose much further, from 0.57 to 5.09.
+> For matched papers that were not retracted, the average rose much further, from 0.57 to 5.09
+> [@kuhberger2022self, {Results and discussion}].
 
 The abstract is accurate,
 but its average covers all the retracted papers.
 The "Results and discussion" section also reports the early retractions separately. <!-- check-term-links: allow: the name of an article section, not a mathematical result -->
-For those papers, the average rose, though by less than for the matched papers.
+For those papers, the average rose instead of falling.
 The ❌ sentence gives the average for all the retracted papers as if it described the early retractions.
 The ✅ sentence uses the numbers for the papers that the writer is describing.
 
