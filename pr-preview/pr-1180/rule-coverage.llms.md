@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 13:57:48 (PST)
+Last modified: 2026-12-31 19:20:36 (PST)
 
 > **NOTE:**
 >
@@ -31,7 +31,7 @@ Each rule is in one of three groups:
 | [Avoiding clichés](chapters/avoid-cliches.llms.md) | 5 | 2 | 1 |
 | [Citations and evidence](chapters/citations-evidence.llms.md) | 9 | 13 | 8 |
 | [Conciseness](chapters/conciseness.llms.md) | 3 | 13 | 5 |
-| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 9 | 13 |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | 21 | 10 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
@@ -47,7 +47,7 @@ Each rule is in one of three groups:
 | [Organizing a document](chapters/organizing-a-document.llms.md) | 12 | 7 | 3 |
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 3 | 5 |
-| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 7 | 4 | 1 |
+| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 12 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
@@ -63,7 +63,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **156** | **234** | **141** |
+| **All chapters** | **157** | **234** | **141** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -121,6 +121,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Tell a definition apart from a way to compute it](chapters/defining-terms.llms.md#tell-a-definition-from-a-computation) | The words “definition of” just before a code block |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a statistical model by its distribution](chapters/defining-terms.llms.md#define-a-model-by-its-distribution) | A `#def-` div for a regression model that shows no distribution of the outcome |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Define a probability distribution by its density or mass function](chapters/defining-terms.llms.md#define-a-distribution-by-its-density) | A `#def-` div for a distribution that shows no density or mass function |
+| [Defining terms clearly](chapters/defining-terms.llms.md) | [Compare a definition with published ones before you settle it](chapters/defining-terms.llms.md#compare-with-published-definitions) | A new or changed `#def-` div with no comparison named in the pull request (gha#3372) |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Give a count its own symbol](chapters/defining-terms.llms.md#give-a-count-its-own-symbol) | A fraction whose numerator is a sum with no symbol of its own |
 | [Defining terms clearly](chapters/defining-terms.llms.md) | [Common pitfalls to avoid](chapters/defining-terms.llms.md#common-pitfalls-to-avoid) | A definition that uses its bold term again after “is” |
 | [Writing derivations](chapters/derivations.llms.md) | [Stating assumptions before using them](chapters/derivations.llms.md#stating-assumptions-before-using-them) | A step whose reason names an assumption that the text above it does not state |
@@ -230,7 +231,6 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Put the content first](chapters/quoting-and-crediting.llms.md#put-the-content-first) | A heading or sentence that starts with an author’s name |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | [Cite the original for named results](chapters/quoting-and-crediting.llms.md#cite-the-original-for-named-results) | A named theorem or method with no citation |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Introduce an object with “a” before you call it “the”](chapters/referring-to-terms.llms.md#introduce-an-object-with-a) | “The” plus a noun plus a symbol that no earlier sentence of the passage introduces |
-| [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Say which estimate, probability, or model you mean](chapters/referring-to-terms.llms.md#say-which-one) | A link to a `#def-` div whose text is only a generic noun, such as “estimate”, when the div’s title is longer |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
@@ -265,7 +265,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for code review and software](chapters/software-text.llms.md) | [Describe each variable in a data dictionary](chapters/software-text.llms.md#data-dictionary) | A data dictionary row whose description only repeats the column name |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Write release notes for the user](chapters/software-text.llms.md#write-release-notes-for-the-user) | A release note that names an internal function or file |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Nest document source files by heading level](chapters/software-text.llms.md#nest-document-source-files-by-heading-level) | An include file whose folder does not match its heading |
-| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Introduce an estimator by its formula, then its rationale](chapters/statistical-terms.llms.md#introduce-an-estimator) | An estimator’s definition that gives only the name or symbol of another estimator |
+| [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Define an estimator by its strategy, then derive its formula](chapters/statistical-terms.llms.md#introduce-an-estimator) | An estimator’s definition that gives its closed form, or only the name or symbol of another estimator |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name the target of every estimator and predictor](chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor) | “estimator” or “predictor” with no “of” after it |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Say which error](chapters/statistical-terms.llms.md#say-which-error) | “error” with no word before it that says which one |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Qualify “mean” and “average” as population or sample](chapters/statistical-terms.llms.md#qualify-mean-and-average-as-population-or-sample) | “mean” or “average” with no “population” or “sample” beside it |

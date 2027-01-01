@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 13:57:48 (PST)
+Last modified: 2026-12-31 19:20:36 (PST)
 
 > **NOTE:**
 >
@@ -235,9 +235,31 @@ An assumption that a later result needs belongs in that result’s hypotheses, n
 >
 > ✅ The bias is the expected value of the prediction error.
 
-## 1.4 Writing the defining equation
+## 1.4 Compare a definition with published ones before you settle it
 
-### 1.4.1 State technical definitions and results in both prose and a display equation
+Before you write a definition, or change what an existing one requires, read how at least two sources published outside your group define the same [term](#def-term). Read the Wikipedia article, when there is one, and at least one textbook or other reference work in the field. A definition can read well on its own and still leave out a condition that other sources state, and a second source catches a gap that the first one shares.
+
+Compare your version with each source on three questions:
+
+- **What it requires**: which conditions does one definition have that the other lacks?
+- **What it covers**: is there an object that fits one definition and not the other? Try the smallest cases, such as an empty set, a list with one entry, or the number 0.
+- **What it takes as given**: which assumptions and earlier terms does each definition name?
+
+When the definitions describe the same objects, choose among them by [the rule on equivalent definitions](#choose-the-definition-the-name-means). When they describe different objects, either correct yours or keep the difference on purpose. Say in a remark after the definition what differs and why, because a reader who looks the term up will find the other version.
+
+> ❌ A proof of a proposition is a finite list of [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition)s that ends with the proposition, in which each statement is an assumption, an [axiom](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-axiom), or a consequence of earlier statements.
+>
+> ✅ A proof of a proposition from a set of assumptions is a finite list of statements that ends with the proposition, in which each statement is one of those assumptions, an axiom, or a consequence of earlier statements.
+
+The ❌ definition never says which assumptions a proof may use. Every proposition then has a proof: the list that holds only that proposition, labeled “assumption”. Under the ✅ definition, that list proves the proposition only from itself, and the phrase “from a set of assumptions” makes the writer say so.
+
+The sentence in which Wikipedia defines a formal proof also allows “an assumption” without saying which ([Wikipedia contributors 2026b](#ref-wikipedia_formal_proof)). Only a later sentence, on proofs whose set of assumptions is empty, hints at the gap. Two textbooks show it in the definition itself. One defines a proof as a chain of deductions “from a base set of axioms” ([Lehman et al. 2015](#ref-lehman2015mathematics)). The other calls a formal proof a “derivation”, and defines each one as starting from a named set of formulas ([Open Logic Project 2026](#ref-openlogic_derivation)).
+
+When no source defines the term, because you made up its name, search for the concept under other names first. If the concept has an established name, use that name.
+
+## 1.5 Writing the defining equation
+
+### 1.5.1 State technical definitions and results in both prose and a display equation
 
 Give a quantitative term, or a theorem or corollary, a one-sentence prose statement and the formula it stands for as a display equation, in the same definition or theorem block. Together the sentence and the formula are the statement. A formula left inline in the sentence is easy to miss and hard for later derivations to point to. The prose tells the reader what the quantity means. The formula makes it exact and lets later derivations cite it. For example, define the ordinary least squares estimate of a [parameter](https://morrison-lab.github.io/lds/chapters/first-model.html#def-parameter) vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ as “a value of $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\theta}}\vphantom{\theta}}$ that minimizes the [residual sum of squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss)” *and* as
 
@@ -249,19 +271,19 @@ $$R^2 := 1 - \frac{\text{RSS}}{\text{TSS}},$$
 
 not the two sums that RSS and TSS stand for.
 
-### 1.4.2 Put only the defining equation in a definition
+### 1.5.2 Put only the defining equation in a definition
 
 A definition div displays one equation, the one that links the symbol of the defined [term](#def-term) to its definitional expression. It does not display a chain of equal expressions, and it does not display an equivalent form. It does not state that the defined concept is the same as, or equivalent to, another concept either. State each equality between expressions, and each equivalence between concepts, in its own result (a theorem, lemma, corollary or proposition) after the definition. The one exception is an equality between the same characteristic of two variables. State that equality before the definition of the symbol that the two share, as the [Writing the same characteristic of two variables](../chapters/notation.llms.md#writing-the-same-characteristic-of-two-variables) section says. For example, first state the result ${{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}} = {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$. Then define the [residual variance](https://morrison-lab.github.io/lds/chapters/noise.html#def-residual-variance) at $x$ with the one equation ${{\sigma^2\mathopen{}\left(x\right)\mathclose{}}} = {{\operatorname{Var}\mathopen{}\left(\varepsilon \mid X= x\right)\mathclose{}}}$. A definition that also shows $= {{\operatorname{Var}\mathopen{}\left(Y \mid X= x\right)\mathclose{}}}$ asserts a result without a statement or a proof, and the reader cannot tell which equality is the definition. The same holds for a sentence: a definition that adds “equivalently, the variance of the outcome given the covariates” states a result, so it belongs in one.
 
-### 1.4.3 Give every equation in a definition a left-hand side
+### 1.5.3 Give every equation in a definition a left-hand side
 
 Each display in a definition div puts the symbol of the defined [term](#def-term) on its left. For example, define the per-observation [cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) with the display $\ell_{i} = {\mathbb{H}\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{p}}\vphantom{p}}_{i}, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{q}}\vphantom{q}}_{i}\right)\mathclose{}}$, not with the bare expression ${\mathbb{H}\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{p}}\vphantom{p}}_{i}, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{q}}\vphantom{q}}_{i}\right)\mathclose{}}$. A display that holds only an expression gives the term no symbol, so later pages cannot use it, and the reader cannot tell what the expression defines. gha’s [`check-definition-equations`](https://morrison-lab.github.io/gha/reference/check-definition-equations.html) fails a definition display with no relation symbol. The same holds in a table: a formula in a “Definition” column puts the symbol of its term on the left, unless another column shows that symbol.
 
-### 1.4.4 Write both sides of a definition in the same notation
+### 1.5.4 Write both sides of a definition in the same notation
 
 The symbol on the left names an object, and the right side expands that object’s own definition. It does not describe the object in another way, because the step from one description to the other is a result. For example, with the conditional expectation [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\mu$ and its prediction error ${\mathbb{e}\mathopen{}\left(\mu\right)\mathclose{}}$, define the residual risk as ${R\mathopen{}\left(\mu\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[{\mathopen{}\left({\mathbb{e}\mathopen{}\left(\mu\right)\mathclose{}}\right)\mathclose{}}^{2}\right]\mathclose{}}$, not as ${R\mathopen{}\left(\mu\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[{\mathopen{}\left(Y- {\mathbb{E}\mathopen{}\left[Y\mid X\right]\mathclose{}}\right)\mathclose{}}^{2}\right]\mathclose{}}$. The second form spells the function $\mu$ out on the right but names it on the left, so a reader cannot tell whether the two sides describe the same object. Derive the second form from the first in a proof.
 
-### 1.4.5 Write a definition with an expectation operator where one fits
+### 1.5.5 Write a definition with an expectation operator where one fits
 
 When a quantity is a probability-weighted sum, or a probability-weighted integral, of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of a random variable, define it as the [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) of that function, not as the sum, or the integral, written out. The expectation operator already stands for the sum when the variable is discrete and for the integral when it is continuous, so one definition covers both and need not repeat the support. For example, define the entropy of a discrete random variable $X$ with mass function $p$ as
 
@@ -273,7 +295,7 @@ $${\operatorname{Var}\mathopen{}\left(X\right)\mathclose{}} \stackrel{\text{def}
 
 not as a sum for one case and an integral for the other. The expanded sum or integral belongs in a result that follows from the definition of [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation). Keep the sum or integral when no expectation expresses the quantity, or when the definition is the one that defines [expectation](https://morrison-lab.github.io/pds/expectation.html#def-expectation) itself.
 
-### 1.4.6 Write the defining expression with the highest-level macros available
+### 1.5.6 Write the defining expression with the highest-level macros available
 
 Write each quantity in the defining expression with the [semantic macro](../chapters/notation.llms.md#using-shared-macros) of the highest-level concept that names it, such as `\entropyf{X}` for an entropy, not with the lower-level expression that the macro stands for. Among equivalent defining expressions that the name’s meaning does not choose between (see [the rule on equivalent definitions](#choose-the-definition-the-name-means)), choose the one that makes the most important property visible. For example, define the [mutual information](https://morrison-lab.github.io/itds/entropy.html#def-mutual-information) of discrete random variables $X$ and $Y$ as
 
@@ -281,15 +303,15 @@ $$I(X; Y) \stackrel{\text{def}}{=}{\mathbb{H}\mathopen{}\left(X\right)\mathclose
 
 which is symmetric in $X$ and $Y$ at a glance, and not as ${\mathbb{H}\mathopen{}\left(Y\right)\mathclose{}} - {\mathbb{H}\mathopen{}\left(Y \mid X\right)\mathclose{}}$ or as a sum over the joint mass [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). The other forms are results that follow from the definition.
 
-A right side that is only the name or symbol of another defined quantity makes the new [term](#def-term) a second name for that quantity. Unless the two terms are [synonyms](../chapters/naming-terms.llms.md#name-the-synonyms), define the new term by its own expression, and state the equality as a result. For example, do not define one [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) as another (see the [Introduce an estimator by its formula, then its rationale](../chapters/statistical-terms.llms.md#introduce-an-estimator) section).
+A right side that is only the name or symbol of another defined quantity makes the new [term](#def-term) a second name for that quantity. Unless the two terms are [synonyms](../chapters/naming-terms.llms.md#name-the-synonyms), define the new term by its own expression, and state the equality as a result. For example, do not define one [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimator) as another (see the [Define an estimator by its strategy, then derive its formula](../chapters/statistical-terms.llms.md#introduce-an-estimator) section).
 
-## 1.5 Using symbols for defined terms
+## 1.6 Using symbols for defined terms
 
-### 1.5.1 Give a definition a symbol when the object recurs in formulas
+### 1.6.1 Give a definition a symbol when the object recurs in formulas
 
 Introduce a new symbol or macro for a defined term when the term appears in at least two formulas. A term that appears only in words, such as “pairwise disjoint”, needs no symbol. A term that recurs in formulas, such as a level set, needs one, so the reader sees the same object written the same way each time. Give the term its own macro even when the macro prints an expression built from other symbols (Ezra, 2026-11-12). For example, the squared prediction error gets its own macro, which prints the prediction-error symbol squared. Every use then goes through that macro, so a single glyph can replace the expression later by editing one line. Define the symbol by the term’s most literal meaning, such as the preimage of a single value for a level set. No check can decide this rule, because whether a term “recurs” depends on how the notes use it, so a reviewer judges it.
 
-### 1.5.2 Define a new symbol by its most direct, literal meaning
+### 1.6.2 Define a new symbol by its most direct, literal meaning
 
 Define a shorthand symbol directly from the objects it summarizes, then prove any equivalent form as a result. For example, with deviations $\delta_i := y_i - \mu$ from the [population](#def-population) mean $\mu$, define the [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) of the deviations as
 
@@ -297,7 +319,7 @@ $$\bar{\delta} := \frac{1}{n} \sum_{i=1}^n \delta_i,$$
 
 then show that $\bar{\delta} = \bar{y} - \mu$. Defining $\bar{\delta}$ as $\bar{y} - \mu$ states a result in place of the meaning, and hides that the symbol is a mean of the deviations.
 
-### 1.5.3 Give a count its own symbol
+### 1.6.3 Give a count its own symbol
 
 When a formula is built on a count, define the count first, with its own symbol, and then write the formula with that symbol (Ezra, 2026-12-30). An error rate, a [proportion](https://morrison-lab.github.io/mds/algebra-sums.html#def-proportion), and a mean over a group are all built on counts. The formula then reads the way its name does: an error rate is the number of errors divided by the number of examples.
 
@@ -317,7 +339,7 @@ When a formula is built on a count, define the count first, with its own symbol,
 
 Define the count by [its most literal meaning](#define-a-symbol-by-its-literal-meaning), and state an equivalent form, such as the total minus the correct ones, as a [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result). Define the symbol even when only one formula uses it, because the formula is easier to read with the symbol than without it. When the count already has a symbol, use that one, such as $n$ for the number of [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation).
 
-### 1.5.4 Pair each technical term with its mathematical symbol
+### 1.6.4 Pair each technical term with its mathematical symbol
 
 Whenever prose names a quantity in words, write its symbol beside the name. The rule covers every div and passage: a definition, a result such as a theorem, an example, a list, and a div title. For example, write “the slope $\beta_x$” and “the residual sum of squares $\text{RSS}$”, not “the slope” and “the residual sum of squares” alone. The words tell the reader what the quantity means, and the symbol tells the reader which letters stand for it in the equations that follow. Pair each quantity in a chain of “of” phrases, because an argument such as “at $x$” names the input, not the quantity (Ezra, 2026-12-02).
 
@@ -327,7 +349,7 @@ Whenever prose names a quantity in words, write its symbol beside the name. The 
 
 In the ❌ version, the only symbol is the input $x$, so the reader cannot tell which expression in the display is “the prediction”. Pair the name and the symbol once in each div or passage; a later “that prediction” in the same div then refers back to ${\hat{y}\mathopen{}\left(x\right)\mathclose{}}$. The [Label every inline symbol](../chapters/functions-variables.llms.md#label-every-inline-symbol) section states the converse: a symbol in prose carries its name. The [`check-prose-symbols`](https://morrison-lab.github.io/gha/reference/check-prose-symbols.html) check in gha flags a named quantity with no symbol in a definition or result div, on a line a pull request adds.
 
-### 1.5.5 Reuse the notation and the concept names of the result that introduces an object
+### 1.6.5 Reuse the notation and the concept names of the result that introduces an object
 
 When an earlier theorem names an object, every later definition about it uses the same symbols and the same concept. Do not coin an alias symbol or a synonym [term](#def-term) for it. For example, a theorem that decomposes the squared-error risk and names the minimizing [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\mu$ fixes the residual risk as the risk ${R\mathopen{}\left(\mu\right)\mathclose{}}$ of that function. A definition that names the residual risk through a second symbol for the same function leaves the reader to check that the two symbols denote one object.
 
@@ -455,7 +477,7 @@ Quarto provides built-in theorem environments including:
 - `#sol-` for solutions, named after their exercise (`#exr-foo` and `#sol-foo`)
 - `#rem-` for remarks
 
-Choose the type of a result by the role the result plays, following the standard usage of the four names ([Wikipedia contributors 2026b](#ref-wikipedia_theorem)):
+Choose the type of a result by the role the result plays, following the standard usage of the four names ([Wikipedia contributors 2026c](#ref-wikipedia_theorem)):
 
 - `#thm-`, a theorem: a central result of the page, one that the reader should remember and that later results build on.
 - `#prp-`, a proposition: a result worth stating for its own sake, but smaller or more elementary than a theorem.
@@ -673,8 +695,14 @@ Atkinson, Robert K., Sharon J. Derry, Alexander Renkl, and Donald Wortham. 2000.
 
 Galton, Francis. 1886. “Regression Towards Mediocrity in Hereditary Stature.” *The Journal of the Anthropological Institute of Great Britain and Ireland* 15: 246–63. <https://doi.org/10.2307/2841583>.
 
+Lehman, Eric, F. Tom Leighton, and Albert R. Meyer. 2015. *Mathematics for Computer Science*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf>.
+
+Open Logic Project. 2026. *Rules and Derivations*. The Open Logic Text. <https://github.com/OpenLogicProject/OpenLogic/blob/master/content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex>.
+
 Wikipedia contributors. 2026a. *Copula (Linguistics) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Copula_(linguistics)>.
 
-Wikipedia contributors. 2026b. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
+Wikipedia contributors. 2026b. *Formal Proof — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Formal_proof>.
+
+Wikipedia contributors. 2026c. *Theorem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Theorem#Terminology>.
 
 Wiktionary contributors. 2026. *Copula — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/copula>.

@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 13:57:48 (PST)
+Last modified: 2026-12-31 19:20:36 (PST)
 
 > **NOTE:**
 >
@@ -55,6 +55,8 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Define a concept in the most general form that the document needs](../chapters/defining-terms.llms.md#define-in-the-most-general-form), not only for the first case that the reader meets.
 
 - [Keep a condition in a definition only when the definition breaks without it](../chapters/defining-terms.llms.md#state-only-the-conditions-a-definition-uses). An assumption that a later result needs goes in that result.
+
+- [Compare a definition with at least two published ones before you settle it](../chapters/defining-terms.llms.md#compare-with-published-definitions), Wikipedia among them when it has an article, both when you write it and when you change what it requires. Look for an object that fits one version and not the other, and explain in a remark any difference that you keep.
 
 - [State a quantitative term or a result in a sentence and in a display equation](../chapters/defining-terms.llms.md#state-definitions-in-prose-and-an-equation), both in the same block, and build the equation from terms already defined.
 
@@ -114,9 +116,9 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Define the estimand before its estimator](../chapters/statistical-terms.llms.md#distinguish-estimands-from-estimators): give the two separate notation, and keep that order across the document.
 
-- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), as in “is an estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”, not in an aside between the subject and the verb. Add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
+- [Name the estimand, with a link, in the first sentence of an estimator’s or an estimate’s definition](../chapters/statistical-terms.llms.md#name-the-estimand-in-the-estimator), as in “is the plug-in estimate of its [accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy-probability)”, not in an aside between the subject and the verb. Add no sentence there, or in a remark right after it, that explains the hat. Only a page that introduces the hat convention, an exercise that asks what the hat means, or a note on a clash with another use of the mark explains it.
 
-- [Define an estimator or an estimate by its own formula in the data](../chapters/statistical-terms.llms.md#introduce-an-estimator), not as another named one. When a principle defines the estimator, as in “the [maximum likelihood estimate](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle)”, define it by that principle, and state its closed form as a result with a proof. After the definition, name the principle that gives the estimator, such as [maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle), state what that principle assumes, and give what is known about the estimator’s [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE). Then compute it from real data.
+- [Define an estimator or an estimate by the strategy that gives it](../chapters/statistical-terms.llms.md#introduce-an-estimator), such as [maximum likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-mle), not by its closed form or as another named estimator. After the definition, say what the strategy assumes, and state the closed form as a result with its conditions and a proof. Give what is known about the estimator’s [bias](https://morrison-lab.github.io/sds/estimation.html#def-bias), [consistency](https://morrison-lab.github.io/sds/estimator-properties.html#def-consistent), and [standard error](https://morrison-lab.github.io/sds/estimation.html#def-SE). Then compute it from real data. Define by a formula only a statistic whose name means that formula, such as a [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean), or an estimator that no strategy gives.
 
 - [Name the target of each estimator and predictor](../chapters/statistical-terms.llms.md#name-the-target-of-every-estimator-and-predictor): a [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) targets the new outcome, not the [population mean](https://morrison-lab.github.io/pds/expectation.html#def-expectation).
 
@@ -425,7 +427,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Replace the word “thing”](../chapters/word-choice.llms.md#say-which-thing) with the object, quantity, step, or idea that it stands for.
 - [Give a technical word one meaning](../chapters/word-choice.llms.md#give-a-technical-word-one-meaning).
 - [Minimize unnecessary jargon](../chapters/word-choice.llms.md#minimize-unnecessary-jargon).
-- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input.
+- In the [Write the full phrase](../chapters/word-choice.llms.md#write-the-full-phrase) section, name a function with the word “function”, as in “cost function” rather than “the cost”, unless the sentence is about its value at a specific input. The section also allows a generic noun that refers back to [the only object of its kind](../chapters/referring-to-terms.llms.md#say-which-one) in the div or the passage.
 - [Leave out words that judge how hard a step is](../chapters/word-choice.llms.md#leave-out-words-that-judge-difficulty-or-add-nothing), and words that you can delete without changing the meaning.
 - [Use “fewer” for items that you count](../chapters/word-choice.llms.md#fewer-and-less), and “less” for an amount that you measure: “fewer chicks”, but “less feed” and “less than 5 years”.
 - [Choose each preposition for the relationship that it states](../chapters/word-choice.llms.md#choose-each-preposition-on-purpose). When you cannot name the relationship in one phrase, write a verb that names it.
