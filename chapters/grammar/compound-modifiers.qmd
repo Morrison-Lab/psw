@@ -113,4 +113,4 @@ as the [Rewrite noun strings and hidden verbs](inclusive-writing.qmd#rewrite-nou
 
 Keep an established name of more than two words before its noun,
 and spell the name as your field does:
-"an intention-to-treat analysis", "a [Markov chain Monte Carlo](@sds:def-mcmc) sampler".
+"an intention-to-treat analysis", "a [Markov chain Monte Carlo](@rme:def-mcmc) sampler".

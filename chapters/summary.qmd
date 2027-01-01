@@ -224,7 +224,7 @@ Follow its link for the reasons and the exceptions.
 - [Name each quantity for the kind of quantity it is](statistical-terms.qmd#name-a-quantity-for-what-it-is):
   a [residual variance](@lds:def-residual-variance) is a [variance](@pds:def-variance), not an "irreducible error".
 - [Name the model and the method that fits it separately](statistical-terms.qmd#name-the-model-and-the-fitting-method-separately):
-  "a [logistic regression](@sds:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
+  "a [logistic regression](@rme:def-logistic-regression) model [fitted](@sds:def-fitted-model) by [Bayesian](@sds:def-bayesian-paradigm) inference",
   since only the method is Bayesian.
 - [Make the fitted model the subject](statistical-terms.qmd#make-the-fitted-model-the-subject-not-the-fitting-procedure),
   not the fitting procedure.
