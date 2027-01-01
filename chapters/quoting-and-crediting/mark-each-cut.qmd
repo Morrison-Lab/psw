@@ -11,16 +11,16 @@ A mark does not make every cut fair.
 A cut may drop a part of what the source says, such as one item of a list.
 It must not change the meaning of the part that you keep.
 
-- **Keep each word that limits the claim**,
+- **Keep each word that limits the claim**, <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
   such as "not", "only", "may", or "in adults".
 - **Read the sentences around the quotation.**
-  When one of them limits the quoted claim,
+  When one of them limits the quoted claim, <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
   quote that sentence too, or state the limit in your own words.
 - **Mark a cut at the start or end of a quotation**
   when readers could take the quoted words for the whole sentence.
   A phrase that you quote inside your own sentence needs no mark,
   because readers can see that it is only a phrase.
-- **Follow your journal's style**
+- Follow your journal's style
   when it gives a different form for the mark or says where to leave it out.
 
 To check a quotation:
@@ -40,31 +40,33 @@ To check a quotation:
 
 ### Shortening a sentence about *P* values
 
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
 <!-- no-figure: the example compares the wording of quotations; it has no data or results to plot -->
 
-The American Statistical Association's statement on *P* values says:
+Suppose that a writer wants to quote one principle
+from the American Statistical Association's statement on [*P* values](@sds:def-p-value): <!-- check-term-links: allow: a published policy statement, not a mathematical one -->
 
-> Scientific conclusions and business or policy decisions
+> Scientific conclusions and business or policy decisions <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 > should not be based only on whether a p-value passes a specific threshold.
 > [@wasserstein2016asa, Principle 3]
 
-A writer needs only the part about scientific conclusions
+The writer needs only the part about scientific conclusions <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 (this example leaves out the repeated citations):
 
-> ❌ "Scientific conclusions should not be based only on whether a p-value passes a specific threshold."
+> ❌ "Scientific conclusions should not be based only on whether a p-value passes a specific threshold." <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 >
-> ❌ "Scientific conclusions ... should not be based ... on whether a p-value passes a specific threshold."
+> ❌ "Scientific conclusions ... should not be based ... on whether a p-value passes a specific threshold." <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 >
-> ✅ "Scientific conclusions ... should not be based only on whether a p-value passes a specific threshold."
+> ✅ "Scientific conclusions ... should not be based only on whether a p-value passes a specific threshold." <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 
 The first ❌ version keeps the meaning,
-but it hides the cut after "conclusions".
+but it hides the cut after "conclusions". <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 The second ❌ version marks both of its cuts,
 but one of them removes the word "only".
 It tells researchers to ignore the threshold,
 while the source tells them not to rely on the threshold alone.
 The ✅ version marks its one cut,
 which drops the business and policy decisions
-and leaves the claim about scientific conclusions as the source made it.
+and leaves the claim about scientific conclusions as the source made it. <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 
 :::
