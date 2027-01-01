@@ -664,6 +664,23 @@ Follow its link for the reasons and the exceptions.
   - work that shaped your ideas left uncited
 - [Claim no more than the cited source shows](citations-evidence.qmd#what-makes-a-citation-relevant):
   weaken the claim, or find a source for the stronger one.
+- [Read the passage that reports a finding](citations-evidence.qmd#read-the-results)
+  before you cite a paper for the finding,
+  not only the abstract:
+  - The passage is usually in the Results section or in a table or figure.
+    In a paper with no such section,
+    find the passage that supports the finding,
+    such as a theorem with its conditions and its proof. <!-- check-term-links: allow: the parts of a cited paper, named only as an example -->
+  - Read the methods and the stated limitations too,
+    and compare your sentence with what you read.
+  - For a number, find the sentence, table, or figure that gives it,
+    and read what was counted or measured, in which group, and how uncertain the number is.
+  - For a sentence about what the paper studied, the abstract is enough.
+  - If you cannot open the full paper,
+    look for a free copy, then ask a library, and then write to the authors.
+    If none of these steps gets you the paper,
+    claim no more than the abstract says,
+    and cite it as `[@key, Abstract]`.
 - [Keep the unit that the source counted](citations-evidence.qmd#keep-the-sources-unit) <!-- check-title-references: allow: the entry states the rule itself -->
   when you restate a number:
   "half of the papers" is not "half of the p-values".
