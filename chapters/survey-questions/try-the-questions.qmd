@@ -1,13 +1,14 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 <!-- check-page-figures: allow: the definition names a kind of interview, which no figure shows -->
-The writer of a question knows what it means,
-so the writer cannot see where others misread it.
+You know what your question means,
+so you cannot see where others misread it.
 Ask other people to answer it aloud.
 
 ::: {#def-cognitive-interview}
 
 # Cognitive interview
 
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 <!-- no-figure: a kind of interview, which the next example shows -->
 <!-- def-prose-ok: a kind of interview, which has no mathematical form -->
 A **cognitive interview** is an interview
@@ -26,7 +27,7 @@ and tells the interviewer how they understood it and how they arrived at the ans
 Researchers tested this question about children aged two to four
 in [cognitive interview](#def-cognitive-interview)s in several languages [@cappa2021ecdi]:
 
-> Does (name) get distracted easily?
+> Does (name) get distracted easily? <!-- check-avoided-words: allow: the words of a real survey question -->
 
 The Spanish word for "distracted" has a second meaning.
 Some mothers took the question to ask
@@ -41,13 +42,14 @@ and dropped the question.
 Test the questions in this order:
 
 1. Write down what you mean each question to ask.
-2. Find people from the population that you will survey,
+2. Find people from the [population](defining-terms.qmd#def-population) that you will survey,
    including people who differ in education and in language.
    Ten to thirty is usual,
    and five or six may be enough for a small project [@artino2014questionnaires, Step 6].
 3. Ask each person to answer the question.
    Then ask "Can you restate the question in your own words?"
-   and "How did you arrive at that answer?" [@artino2014questionnaires, table 4].
+   and "How did you arrive at that answer?"
+   [@artino2014questionnaires, table 4].
 4. Compare what they say with what you wrote down in step 1.
    Change the question
    if the two differ,

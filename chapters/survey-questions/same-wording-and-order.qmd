@@ -25,7 +25,7 @@ but the random assignment makes the comparison of the two orders fair.
 <!-- no-figure: the example compares the wording of two questions -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-The US National Health Interview Survey changed a question between 1985 and 1995 [@choi2005catalog]:
+@choi2005catalog quote a question that the US National Health Interview Survey asked in two forms:
 
 > **1985:** Compared to other persons your age, would you say your health is excellent, good, fair, or poor?
 >
@@ -33,7 +33,7 @@ The US National Health Interview Survey changed a question between 1985 and 1995
 
 The plans below are ours:
 
-> ❌ Compare the percentage who answered "good" in 1985 with the percentage in 1995.
+> ❌ Compare the [percentage](@mds:def-percent) who answered "good" in 1985 with the percentage in 1995.
 >
 > ✅ In 1995, assign each person at random to one of the two questions.
 > Compare 1985 with the people who got the 1985 question.

@@ -25,8 +25,8 @@ If they understand a question differently from its writer,
 their answers measure the wrong quantity,
 and no later analysis can show what they would have said to a clearer question.
 
-This chapter covers questions that respondents answer on paper, on a screen, or to an interviewer.
-It does not cover how to choose the respondents,
+The rules below hold for questions on paper, on a screen, and from an interviewer.
+They do not say how to choose the respondents,
 or how to build a score from several questions.
 Questions about race, ethnicity, sex, and gender have rules of their own,
 which depend on the country and the purpose of the survey.
@@ -36,14 +36,14 @@ before you write such a question.
 Much of the advice comes from three reviews or guides
 and from two reports on testing draft questions with respondents:
 
-- a catalog of 48 kinds of bias in questionnaires [@choi2005catalog];
+- a catalog of 48 ways in which a questionnaire can go wrong [@choi2005catalog];
 - a guide to developing questionnaires for research on medical education [@artino2014questionnaires];
 - a review of 20 experiments on questions that ask for agreement [@dykema2022agree];
 - a report on testing questions about menstrual cycles [@mahalingaiah2020cognitive];
 - a report on testing questions about child development in six countries [@cappa2021ecdi].
 
 The quoted questions come from real surveys and from these publications.
-A citation beside each one gives its source.
+Each one has its source beside it.
 Where a question is ours, the text says so.
 
 # Decide what to ask

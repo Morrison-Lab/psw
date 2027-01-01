@@ -32,7 +32,7 @@ and so does a person who smokes 25.
 
 {{< slidebreak >}}
 
-Before you accept a list of choices, check five points:
+Before you accept a list of choices, make five checks:
 
 - **Every answer has a place.**
   Include "none" or "never" where it can be true.
@@ -57,7 +57,7 @@ Before you accept a list of choices, check five points:
   If more than one choice can be true,
   say "Choose all that apply".
 
-If respondents can easily give a number,
-ask for the number, not for a range.
+If respondents know the number,
+ask for it, and leave out the choices.
 You can group the numbers later,
-but you cannot recover a number from a range.
+but you cannot recover a number from a group such as "5-24" [@choi2005catalog].

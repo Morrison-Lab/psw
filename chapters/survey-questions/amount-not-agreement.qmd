@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
-Many surveys print a statement
+Many surveys print a sentence
 and ask how strongly people agree with it.
-Ask instead for the amount that the statement is about:
+Ask instead for the amount that the sentence is about:
 how much, how often, how important, or how satisfied.
 
 ::: {#exm-trust-in-administrators}
@@ -11,8 +11,8 @@ how much, how often, how important, or how satisfied.
 <!-- no-figure: the example compares the wording of two questions -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-The ❌ question is from the US General Social Survey,
-and the ✅ question is a rewrite by @dykema2022agree [table 3]:
+@dykema2022agree [table 3] quote the ❌ question from the US General Social Survey,
+and rewrite it as the ✅ question:
 
 > ❌ Most government administrators can be trusted to do what is best for the country.
 > Do you strongly agree, agree, neither agree nor disagree, disagree, or strongly disagree?
@@ -20,7 +20,7 @@ and the ✅ question is a rewrite by @dykema2022agree [table 3]:
 > ✅ How much can we trust government administrators to do what is best for the country:
 > not at all, a little, some, quite a bit, or a great deal?
 
-Someone who trusts no administrators would disagree with the ❌ statement,
+Someone who trusts no administrators would disagree with the ❌ sentence,
 and so would someone who trusts half of them.
 The ✅ question gives those two people different answers.
 
@@ -30,12 +30,12 @@ The ✅ question gives those two people different answers.
 
 Questions that ask for agreement have two more faults:
 
-- Some people tend to agree with a statement, whatever it says [@artino2014questionnaires, table 2].
+- Some people tend to agree with a sentence, whatever it says [@artino2014questionnaires, table 2].
 - People who have no opinion often choose "neither agree nor disagree",
   so that choice mixes them with people
   whose opinion lies in the middle [@dykema2022agree].
 
-The evidence favors asking for the amount,
+The [evidence](citations-evidence.qmd#def-evidence) favors asking for the amount,
 but it is not all on one side.
 @dykema2022agree found 20 experiments that compared the two forms.
 In three of them, answers about the amount were closer to what the question was meant to measure.
@@ -43,11 +43,11 @@ Six found no consistent difference,
 and none found that answers about agreement were closer.
 The authors recommend asking for the amount for most purposes.
 
-Write the choices in three steps:
+Build the choices in three steps:
 
-1. Name the amount in the question, and use the same word in every choice
-   where the grammar allows it,
-   such as "not at all important" to "extremely important".
+1. Name the amount in the question.
+   Match the choices to it,
+   as in "How important is it?" with choices from "not at all important" to "extremely important".
 2. Order the choices from the least to the most.
 3. Use about five choices, and label each one in words.
    Fewer than five can make the answers less consistent,
@@ -55,7 +55,7 @@ Write the choices in three steps:
 
 Ask for agreement in two cases:
 
-- You need to compare your answers with earlier answers to the same statement.
+- You need to compare your answers with earlier answers to the same sentence.
   The section on [keeping the wording the same](#same-wording-and-order) says how to weigh that need.
-- The statement says what people should do.
-  Agreement may suit such a statement [@dykema2022agree].
+- The sentence says what people should do.
+  Agreement may suit such a sentence [@dykema2022agree].

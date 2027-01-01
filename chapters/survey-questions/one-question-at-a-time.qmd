@@ -7,6 +7,7 @@ but the respondent can give only one.
 
 # Double-barreled question
 
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 <!-- no-figure: a kind of question, which the next example shows -->
 <!-- def-prose-ok: a kind of question, which has no mathematical form -->
 A **double-barreled question** is a question
@@ -22,7 +23,7 @@ but allows only one answer
 
 <!-- no-figure: the example compares the wording of questions -->
 
-The guide by @artino2014questionnaires [table 2] gives this pair:
+@artino2014questionnaires [table 2] compare these questions:
 
 > ❌ How often do you talk to your nurses and administrative staff when you have a problem?
 >

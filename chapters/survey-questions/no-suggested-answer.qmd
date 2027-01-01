@@ -7,6 +7,7 @@ so that a respondent cannot tell which answer you hope for.
 
 # Leading question
 
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 <!-- no-figure: a kind of question, which the next example shows -->
 <!-- def-prose-ok: a kind of question, which has no mathematical form -->
 A **leading question** is a question
@@ -21,8 +22,8 @@ whose wording suggests a particular answer
 
 <!-- no-figure: the example compares the wording of two questions -->
 
-The ❌ question is from @choi2005catalog,
-who note that it makes people think only of cycling.
+@choi2005catalog quote the ❌ question,
+and note that it makes people think only of cycling.
 The ✅ version is ours:
 
 > ❌ Do you do physical exercise, such as cycling?

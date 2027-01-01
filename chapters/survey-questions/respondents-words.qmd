@@ -1,5 +1,5 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
-Write for the respondent who reads least easily,
+Write for the respondent who finds reading hardest,
 not for your colleagues.
 Check five features of each question:
 
@@ -27,12 +27,13 @@ Check five features of each question:
   reword the question [@artino2014questionnaires, table 2].
   Write "In an average week, how many times do you start class on time?",
   not "In an average week, how many times are you unable to start class on time?"
-  The two questions count different classes,
-  so also ask how many classes there are
+  The two questions count different lessons,
+  so also ask how many lessons there are
   if you need the number that started late.
 - **Length.**
   Almost all the mothers in one test, including those with a college education,
   had trouble with this question [@cappa2021ecdi]:
+  <!-- check-avoided-words: allow: the words of a real survey question -->
   "Can (name) easily switch back and forth between activities such as going back to a game
   or playing with a toy after being interrupted?"
 

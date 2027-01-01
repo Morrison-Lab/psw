@@ -9,8 +9,8 @@ Give these facts in the Methods or the supplement:
 - how you tested the questions, and what you changed;
 - how many people you invited, and how many answered each question.
 
-Beside each finding, quote the question or the part of it that matters,
-and report what people said, not what you conclude about them.
+Beside each finding, quote the question.
+Report what people said, not what you conclude about them.
 
 ::: {#exm-students-who-never-smoke}
 
