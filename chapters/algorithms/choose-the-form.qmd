@@ -1,0 +1,80 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Use the plainest form that shows the order of the steps:
+
+- **A sentence** fits one or two steps that are each done once.
+- **A numbered list** fits several steps in a fixed order,
+  with at most one group of steps that repeats.
+  Every reader can follow a numbered list.
+- **Pseudocode** fits an [algorithm](@mcs:def-algorithm) in which steps repeat inside other repeated steps,
+  or in which the next step depends on a condition.
+
+::: {#def-pseudocode}
+
+# Pseudocode
+
+<!-- no-figure: a way to write an algorithm, which the next example shows -->
+<!-- def-prose-ok: a kind of text, which has no mathematical form -->
+**Pseudocode** is a description of an [algorithm](@mcs:def-algorithm)
+that shows the order, the repetition, and the choice of steps in the way that a programming language does,
+but that is written for people to read and not for a computer to run
+[@wikipedia_pseudocode; @wiktionary_pseudocode].
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-bisection-pseudocode}
+
+# The bisection method in pseudocode
+
+<!-- no-figure: the example shows pseudocode, which is text -->
+
+This [pseudocode](#def-pseudocode) has the input and the output that the section on [what the algorithm computes](#what-before-how) lists.
+The symbol `:=` gives the name on its left a new value.
+
+```text
+1  while (high - low) / 2 > tol:
+2      mid := (low + high) / 2
+3      if f(mid) = 0:
+4          return mid and stop
+5      if f(mid) and f(low) have the same sign:
+6          low := mid
+7      else:
+8          high := mid
+9  return (low + high) / 2
+```
+
+:::
+
+{{< slidebreak >}}
+
+::: {#exm-not-pseudocode}
+
+# R code is not pseudocode
+
+<!-- no-figure: the example shows one line of code -->
+
+The line `while ((high - low) / 2 > tol) {` is not [pseudocode](#def-pseudocode).
+It is R code, and R needs each of its parentheses and the brace.
+
+:::
+
+{{< slidebreak >}}
+
+Write [pseudocode](#def-pseudocode) for a reader who does not know your programming language:
+
+- Use ordinary words and mathematical notation where they are shorter than code.
+  "Have the same sign" is easier to read than a test on the product of two values.
+- Leave out details that only a computer needs, such as the type of each variable.
+- Explain any symbol that differs between languages, such as `:=`.
+- Number the lines, so that the text can refer to one.
+
+Share the code too, but do not print it in place of the description.
+Knuth wrote the algorithms in his books in English
+because he feared that a programming language would put off the readers who disliked it or could not use it
+[@knuth1987mathematical, p. 20].
+Print code when the code is the subject, as in the [Writing code for teaching](teaching-code.qmd) chapter.
+
+Whichever form you choose,
+give the description a number or a title, and refer to the description in the text before it appears.
+[Introduce it with a complete sentence](mathematical-writing.qmd#introduce-a-theorem-with-a-sentence), as you would introduce a theorem.

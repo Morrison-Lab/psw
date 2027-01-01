@@ -1,0 +1,48 @@
+---
+title: "Describing an algorithm"
+format:
+  html: default
+  revealjs:
+    output-file: algorithms-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: algorithms-handout.pdf
+  docx:
+    output-file: algorithms.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of descriptions, and a table shows the worked case -->
+
+A methods paper, a simulation study, and a set of lecture notes all describe [algorithm](@mcs:def-algorithm)s.
+The reader wants to carry out the steps, to judge whether the steps work, or to write a program that follows them.
+A description that leaves out one detail, such as when to stop, lets two careful readers get two different answers.
+
+Most of this chapter's examples describe one algorithm, the bisection method [@wikipedia_bisection_method].
+The method looks for an input at which a function equals 0.
+
+# Say what the algorithm computes before you say how {#what-before-how}
+
+{{< include algorithms/what-before-how.qmd >}}
+
+# Choose the form that the steps need {#choose-the-form}
+
+{{< include algorithms/choose-the-form.qmd >}}
+
+# Write steps that a reader can follow in only one way {#steps-one-way}
+
+{{< include algorithms/steps-one-way.qmd >}}
+
+# Work a small case by hand {#work-a-small-case}
+
+{{< include algorithms/work-a-small-case.qmd >}}
+
+# Say when the algorithm works, and how long it takes {#known-properties}
+
+{{< include algorithms/known-properties.qmd >}}
+
+# Match the description to the code that you ran {#match-the-code}
+
+{{< include algorithms/match-the-code.qmd >}}

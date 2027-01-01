@@ -1,4 +1,10 @@
 id,title,chapter,anchor,added,source,maxim,fragment,checks,possible_check
+say-what-before-how,Say what the algorithm computes before you say how,algorithms.qmd,what-before-how,2027-01-01,psw#1204,,,,no
+choose-the-form-of-an-algorithm,Choose the form that the steps need,algorithms.qmd,choose-the-form,2027-01-01,psw#1204,,,,no
+steps-one-way,Write steps that a reader can follow in only one way,algorithms.qmd,steps-one-way,2027-01-01,psw#1204,,,,"The words ""until convergence"" with no number in the same sentence"
+work-a-small-case,Work a small case by hand,algorithms.qmd,work-a-small-case,2027-01-01,psw#1204,,,,no
+known-properties,"Say when the algorithm works, and how long it takes",algorithms.qmd,known-properties,2027-01-01,psw#1204,,,,no
+match-the-code,Match the description to the code that you ran,algorithms.qmd,match-the-code,2027-01-01,psw#1204,,,,no
 lay-out-the-response,Lay out the response,answering-reviewers.qmd,lay-out-the-response,2026-12-25,psw#954,,,,An answer in the same style as the reviewer's comment above it
 answer-each-request,Answer each request,answering-reviewers.qmd,answer-each-request,2026-12-25,psw#954,,,,A reviewer's comment with no answer under it
 decide-what-to-change,Decide what to change,answering-reviewers.qmd,decide-what-to-change,2026-12-25,psw#954,,,,no

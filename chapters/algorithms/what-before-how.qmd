@@ -1,0 +1,43 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A reader who knows what an [algorithm](@mcs:def-algorithm) is for can check each step against that purpose.
+A reader who meets the steps first has to guess the purpose.
+So give these items before the first step, in this order:
+
+1. **Name and purpose.**
+   Say in one sentence what the algorithm computes.
+   If someone else published the algorithm, cite the source.
+2. **Input.**
+   List every object that the algorithm starts from,
+   and say what kind of object each one is.
+   State each condition that the input must satisfy.
+3. **Output.**
+   Say what the algorithm returns, and how the output is related to the input.
+   If the output is an approximation, say how close it is.
+4. **Main idea.**
+   Say in one or two sentences why the steps lead to the output.
+
+The main idea is not a shorter list of the steps.
+Donald Knuth told his students that "a simple stepping through of the process" does not explain a program,
+because the explanation should give "an intuition of what is going on" [@knuth1987mathematical, p. 22].
+
+> ❌ The bisection method computes the midpoint, checks the sign of the function there,
+> and then replaces one of the two ends.
+>
+> ✅ The bisection method approximates a zero of a function, which is an input at which the function equals 0.
+>
+> - **Input:** a function $\genfn$, two numbers `low` and `high` with `low < high`, and a positive number `tol`.
+>   The function is [continuous](@mds:def-continuous-on-interval) from `low` to `high`,
+>   and its values at `low` and at `high` have opposite signs.
+> - **Output:** a number that is at most `tol` away from a zero of $\genfn$.
+> - **Main idea:** a continuous function whose sign changes between two numbers has a zero between them.
+>   The method halves the distance between the two numbers again and again,
+>   and always keeps a half in which the sign changes.
+
+The ❌ version describes three actions.
+It does not say what they are for, or which functions they work for.
+
+Say also what happens when the input breaks a condition.
+For example, the program may stop with an error,
+or it may return a number that means nothing.
+
+The same order helps in a proof, which also [opens with its main idea](theorems.qmd#state-a-proofs-main-idea-first).
