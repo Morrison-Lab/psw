@@ -37,7 +37,7 @@ Suppose that a passage explains how to estimate the [balanced accuracy](@lds:def
 the average, over the [classes](@sds:def-class), of the [probability](@pds:def-probability) that the classifier classifies a new example of that class correctly.
 
 > ❌ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of the probability that the classifier classifies a new example of that class correctly.
-> The [estimate](@lds:def-balanced-accuracy) is the average of these sample proportions.
+> The [estimate](@lds:def-balanced-accuracy) is the average of these sample proportions. <!-- check-term-links: allow: the counter-example shows the link text that the rule forbids -->
 >
 > ✅ For each class, the [sample proportion](@sds:def-sample-proportion) of that class's test examples that the classifier classifies correctly is an [estimate](@sds:def-estimate) of the probability that the classifier classifies a new example of that class correctly.
 > The [estimated balanced accuracy](@lds:def-balanced-accuracy) is the average of these sample proportions.
