@@ -1,18 +1,18 @@
 <!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
 
-To find a [percentage](@mds:def-percent), you divide one number by another.
+A [percentage](@mds:def-percent) comes from dividing one number by another.
 The second number is the [denominator](@mds:def-denominator),
 and it is often the size of a group.
 The same count gives different percentages for groups of different sizes.
-So name the group in the sentence that gives the percentage.
-When you counted the people or items yourself,
-give both counts too,
-as the SAMPL guidelines for medical papers ask [@lang2015sampl]:
-"of the 706 third-class passengers, 178 (25.2%) survived".
+So when a percentage describes part of a group,
+name the group in the sentence that gives the percentage.
+If you counted the group's members yourself,
+also give the count behind the percentage and the size of the group.
+The SAMPL guidelines for medical papers ask for both numbers [@lang2015sampl].
 
-When several percentages in a row have the same denominator,
+When several percentages in a row describe parts of the same group,
 name the group once, before the first of them.
-Name the new group as soon as the denominator changes.
+Name the new group as soon as the group changes.
 In a table, name the group in the caption or in a heading.
 
 Choose the denominator that answers your question:
@@ -21,19 +21,22 @@ Choose the denominator that answers your question:
   Divide by the size of each group.
 - **Who are the people with the outcome?**
   Divide by the number of people with the outcome.
-- **How much did a quantity change?**
-  Divide by its starting value, and say when the change started.
+- **How large is a change or a difference?**
+  Divide the change by the value that you compare with,
+  and say what that value is,
+  such as last year's enrollment or the rate in the placebo group.
   If a course grew from 50 students in 2025 to 60 in 2026,
   its enrollment rose by 20% from 2025,
   although the 10 added students are only 17% of the 2026 class.
-  If the quantity is itself a percentage,
+  If the two values are themselves percentages,
   [say whether the change is in percentage points or in percent](#percentage-points).
 
 When some values are missing,
 say whether the denominator includes them.
-Suppose that a clinic asks 200 patients a question,
-160 of them answer, and 40 say yes.
-Those 40 patients are 25% of the patients who answered
+Suppose that a clinic asks 50 patients a question.
+Of these patients, 40 answer,
+and 10 of those who answer say yes.
+Those 10 patients are 25% of the patients who answered
 and 20% of the patients who were asked.
 
 ::: {#exm-percentage-of-what}
@@ -57,9 +60,11 @@ An author wants to say whether women and girls survived more often than men and 
 The ❌ version divides both counts by the 711 survivors, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
 and does not say so.
 Its [percentage](@mds:def-percent)s describe who the survivors were,
-so they cannot show how often each group survived.
+so those percentages cannot show how often each group survived.
 The two percentages are close
-only because more than three times as many men and boys were on board.
+because two differences nearly cancel:
+women and girls survived more than three times as often,
+but more than three times as many men and boys were on board.
 The ✅ version divides each count by the size of its own group, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
 and shows that women and girls survived far more often.
 
