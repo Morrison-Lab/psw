@@ -1,0 +1,70 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+When you leave words out of a quotation,
+put an ellipsis ("...") where the words were. <!-- no-figure: the punctuation mark, not the conic -->
+A quotation tells readers that the source has these words in this order,
+with nothing between them.
+A cut with no mark makes that false,
+because it shows a sentence that the source does not contain.
+
+A mark does not make every cut fair.
+A cut may drop a part of what the source says, such as one item of a list.
+It must not change the meaning of the part that you keep.
+
+- **Keep each word that limits the claim**,
+  such as "not", "only", "may", or "in adults".
+- **Read the sentences around the quotation.**
+  When one of them limits the quoted claim,
+  quote that sentence too, or state the limit in your own words.
+- **Mark a cut at the start or end of a quotation**
+  when readers could take the quoted words for the whole sentence.
+  A phrase that you quote inside your own sentence needs no mark,
+  because readers can see that it is only a phrase.
+- **Follow your journal's style**
+  when it gives a different form for the mark or says where to leave it out.
+
+To check a quotation:
+
+1. Search the source for the quoted words.
+   When the quotation has a marked cut, search for each piece on its own.
+   Each piece must be in the source word for word,
+   and the pieces must be in the same order.
+   Rereading the quotation is not enough,
+   because a sentence with an unmarked cut can read smoothly.
+2. Read the whole passage in the source.
+   Then read only your quotation.
+   If the quotation alone could lead a reader to a claim that the passage does not make,
+   put the missing words back or [paraphrase the passage](#paraphrase-in-your-own-structure).
+
+::: {#exm-mark-each-cut}
+
+### Shortening a sentence about *P* values
+
+<!-- no-figure: the example compares the wording of quotations; it has no data or results to plot -->
+
+The American Statistical Association's statement on *P* values says:
+
+> Scientific conclusions and business or policy decisions
+> should not be based only on whether a p-value passes a specific threshold.
+> [@wasserstein2016asa, Principle 3]
+
+A writer needs only the part about scientific conclusions
+(this example leaves out the repeated citations):
+
+> ❌ "Scientific conclusions should not be based only on whether a p-value passes a specific threshold."
+>
+> ❌ "Scientific conclusions ... should not be based ... on whether a p-value passes a specific threshold."
+>
+> ✅ "Scientific conclusions ... should not be based only on whether a p-value passes a specific threshold."
+
+The first ❌ version keeps the meaning,
+but it hides the cut after "conclusions".
+The second ❌ version marks both of its cuts,
+but one of them removes the word "only".
+It tells researchers to ignore the threshold,
+while the source tells them not to rely on the threshold alone.
+The ✅ version marks its one cut,
+which drops the business and policy decisions
+and leaves the claim about scientific conclusions as the source made it.
+
+:::

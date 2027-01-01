@@ -79,6 +79,12 @@ and a shift in voice that makes the text harder to read.
 
 {{< slidebreak >}}
 
+## Mark each cut in a quotation {#mark-each-cut}
+
+{{< include quoting-and-crediting/mark-each-cut.qmd >}}
+
+{{< slidebreak >}}
+
 ## Put the content first
 
 {{< include quoting-and-crediting/put-the-content-first.qmd >}}
