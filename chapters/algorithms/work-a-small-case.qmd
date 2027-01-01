@@ -83,7 +83,11 @@ trace_table <- tibble::tibble(
   `g(mid)` = values[passes],
   `Replaced by mid` = replaced[passes]
 )
-knitr::kable(trace_table, digits = 4, align = "rrrrrl")
+knitr::kable(
+  trace_table,
+  digits = 4,
+  align = "rrrrrl"
+)
 ```
 
 Each pass of the bisection method for a zero of $\realvar^2 - 2$.
