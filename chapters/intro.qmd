@@ -41,6 +41,8 @@ Each of the other chapters covers one kind of document:
   covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
   covers press releases, web pages about research, and answers to journalists. <!-- check-term-links: allow: a later chapter defines the term --> <!-- check-forward-crossrefs: allow: a later chapter defines the term -->
+- [Writing survey questions](survey-questions.qmd) <!-- check-title-references: allow -->
+  covers the wording, the answer choices, and the testing of the questions in a survey.
 - [Writing for teaching](teaching.qmd)
   covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](note-units.qmd) <!-- check-title-references: allow -->
@@ -169,6 +171,7 @@ followed by one chapter that is in no group:
   - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
   - [Talks and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
+  - [Writing survey questions](survey-questions.qmd) <!-- check-title-references: allow -->
 - The writing process:
   - [Writing to clarify your thinking](writing-to-think.qmd)
   - [Choosing writing tools](writing-tools.qmd) <!-- check-title-references: allow -->

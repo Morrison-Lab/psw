@@ -1,0 +1,66 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Write for the respondent who reads least easily,
+not for your colleagues.
+Check five features of each question:
+
+- **Technical words.**
+  Replace each one with the words that respondents use:
+
+  > ❌ What was your age at menarche?
+  >
+  > ✅ What was your age when your menstrual periods started?
+
+  Both questions are from @choi2005catalog.
+- **Vague words.**
+  In one test, some people took "often" to mean several times a week,
+  and others took it to mean every time [@cappa2021ecdi].
+  Ask for a number,
+  or give choices that state one.
+- **Abbreviations and symbols.**
+  Write "pounds", not "lbs.",
+  and "more than", not ">".
+  In a test on six women, one did not know "lbs.",
+  and several had to stop
+  to work out which symbol meant "more" [@mahalingaiah2020cognitive, example 7].
+- **The word "not".**
+  If a person has to say "yes" to mean "no",
+  reword the question [@artino2014questionnaires, table 2].
+  Write "In an average week, how many times do you start class on time?",
+  not "In an average week, how many times are you unable to start class on time?"
+  The two questions count different classes,
+  so also ask how many classes there are
+  if you need the number that started late.
+- **Length.**
+  Almost all the mothers in one test, including those with a college education,
+  had trouble with this question [@cappa2021ecdi]:
+  "Can (name) easily switch back and forth between activities such as going back to a game
+  or playing with a toy after being interrupted?"
+
+Put each instruction and each definition before the question,
+because many people stop reading at the question mark.
+
+{{< slidebreak >}}
+
+::: {#exm-instruction-first}
+
+# Moving an instruction to the front
+
+<!-- no-figure: the example compares the wording of two questions -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+Spotting is bleeding that is much lighter than a period.
+The first draft of a question explained what to do about spotting
+after the question mark [@mahalingaiah2020cognitive, example 3]:
+
+> ❌ In the last year, when you had your period, about how many days did it usually last?
+> Please only count the days when you were bleeding, not when you were spotting.
+>
+> ✅ Now we want to know about how long your period usually lasts.
+> Counting only the days when you were bleeding and not when you were spotting,
+> in the last year about how many days did your period usually last?
+
+Several women did not notice the last sentence of the ❌ version,
+and were unsure whether to count the days of spotting.
+The researchers wrote the ✅ version in response.
+
+:::

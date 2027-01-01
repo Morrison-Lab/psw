@@ -1,0 +1,63 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+For each true answer that a respondent could have,
+there should be one choice that fits it, and only one.
+
+::: {#exm-cigarettes-per-day}
+
+# Removing an overlap from the choices
+
+<!-- no-figure: the example compares two lists of choices -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+Both versions are from @choi2005catalog:
+
+> ❌ How many cigarettes do you smoke per day?
+>
+> - None
+> - 5 or less
+> - 5-25
+> - 25 or more
+>
+> ✅ How many cigarettes do you smoke per day?
+>
+> - None
+> - 1-4
+> - 5-24
+> - 25 or more
+
+A person who smokes 5 cigarettes a day fits two of the ❌ choices,
+and so does a person who smokes 25.
+
+:::
+
+{{< slidebreak >}}
+
+Before you accept a list of choices, check five points:
+
+- **Every answer has a place.**
+  Include "none" or "never" where it can be true.
+  Parents in one test could answer only "yes" or "no"
+  when asked whether their child was ever too sick to play.
+  Some parents whose child had been ill now and then answered "no",
+  because "yes" seemed to say that the child was sickly [@cappa2021ecdi].
+  A choice such as "sometimes" would have given them a place.
+- **No gaps.**
+  The choices "once per month" and "once per week" leave no place for twice a month.
+- **Amounts are defined.**
+  Write "twice a week or more often", not "regularly" [@choi2005catalog].
+  Words such as "sometimes" will do
+  only when people cannot count,
+  as with a child's moods.
+- **People who cannot answer have a place.**
+  Offer "I don't know" for a fact,
+  "does not apply" for a question that may not fit,
+  and "no opinion" for an opinion.
+  Keep these choices apart from the middle of a scale.
+- **Several true answers are allowed for.**
+  If more than one choice can be true,
+  say "Choose all that apply".
+
+If respondents can easily give a number,
+ask for the number, not for a range.
+You can group the numbers later,
+but you cannot recover a number from a range.

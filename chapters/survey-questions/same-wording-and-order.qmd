@@ -1,0 +1,60 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+When you compare the answers of two groups, or of two years,
+a difference in the questions can look like a difference in the people.
+So give both groups the same words, the same choices, and the same order.
+
+The order matters
+because an earlier question can change the answer to a later one.
+In an experiment in Norway, 3,050 people rated proposals about assisted dying
+from 1 (strongly disagree) to 5 (strongly agree).
+The questionnaires were assigned at random.
+The mean rating of one proposal was 3.03
+when the less controversial proposals came first,
+and 3.47
+when the most controversial ones came first [@magelssen2016wording, table 4].
+Only 13.5% of the people who were invited responded,
+so the ratings may not describe all Norwegians,
+but the random assignment makes the comparison of the two orders fair.
+
+{{< slidebreak >}}
+
+::: {#exm-health-in-two-years}
+
+# Comparing health in two years
+
+<!-- no-figure: the example compares the wording of two questions -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+The US National Health Interview Survey changed a question between 1985 and 1995 [@choi2005catalog]:
+
+> **1985:** Compared to other persons your age, would you say your health is excellent, good, fair, or poor?
+>
+> **1995:** Would you say your health in general is excellent, very good, good, fair, or poor?
+
+The plans below are ours:
+
+> ❌ Compare the percentage who answered "good" in 1985 with the percentage in 1995.
+>
+> ✅ In 1995, assign each person at random to one of the two questions.
+> Compare 1985 with the people who got the 1985 question.
+
+Under the ❌ plan, the percentage could fall
+only because "very good" became a choice.
+
+:::
+
+{{< slidebreak >}}
+
+Three cases need a decision:
+
+- **You want to improve a question that others have used.**
+  Decide whether the comparison or the better question matters more to your study.
+  If you need both,
+  assign each version to part of the respondents at random.
+  Say in the Methods what you chose, and why.
+- **You want to balance the effects of order.**
+  Assign the order at random,
+  and record which order each person got.
+- **A question may embarrass or upset people.**
+  Put it near the end,
+  so that it does not affect the answers to the others [@choi2005catalog].

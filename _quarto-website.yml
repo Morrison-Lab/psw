@@ -44,6 +44,7 @@ project:
     - "!chapters/slides-posters-figures/"
     - "!chapters/software-text/"
     - "!chapters/statistical-terms/"
+    - "!chapters/survey-questions/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
@@ -145,6 +146,7 @@ website:
           - chapters/research-proposals.qmd
           - chapters/slides-posters-figures.qmd
           - chapters/public-writing.qmd
+          - chapters/survey-questions.qmd
       - section: "The writing process"
         contents:
           - chapters/writing-to-think.qmd

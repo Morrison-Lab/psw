@@ -1,0 +1,71 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+<!-- check-page-figures: allow: the definition names a kind of question, which no figure shows -->
+Two questions joined into one have two answers,
+but the respondent can give only one.
+
+::: {#def-double-barreled-question}
+
+# Double-barreled question
+
+<!-- no-figure: a kind of question, which the next example shows -->
+<!-- def-prose-ok: a kind of question, which has no mathematical form -->
+A **double-barreled question** is a question
+that asks about two or more matters
+but allows only one answer
+[@choi2005catalog; @wikipedia_double_barreled_question].
+
+:::
+
+::: {#exm-two-groups-of-staff}
+
+# Asking about two groups of staff
+
+<!-- no-figure: the example compares the wording of questions -->
+
+The guide by @artino2014questionnaires [table 2] gives this pair:
+
+> ❌ How often do you talk to your nurses and administrative staff when you have a problem?
+>
+> ✅ How often do you talk to your nurses when you have a problem?
+>
+> ✅ How often do you talk to your administrative staff when you have a problem?
+
+A person who often talks to the nurses but rarely to the administrative staff
+has no true answer to the ❌ question.
+
+:::
+
+{{< slidebreak >}}
+
+To test a question,
+try to answer one part of it "yes" and another part "no",
+or one part "often" and another part "never".
+If a real person could do that,
+split the question.
+
+The word "and" is the easiest sign to find.
+Look for three others too:
+
+- **A reason inside an opinion.**
+  The US General Social Survey asked people
+  how far they agreed that "Because of past discrimination,
+  employers should make special efforts to hire and promote qualified women" [@dykema2022agree].
+  Someone may favor the efforts for another reason.
+- **A condition inside a question.**
+  A "no" to "Is your work made more difficult because you are expecting a baby?"
+  can mean that the person is not expecting a baby,
+  or that the work is no harder [@choi2005catalog].
+  Ask about the condition first.
+  Then ask the second question only of the people whom it fits.
+- **Two time frames.**
+  One draft asked,
+  "In the past couple of years,
+  has there ever been a time when your menstrual period was NOT regular or predictable
+  for more than a 3-month window of time?"
+  Each respondent seemed to answer about one time frame or the other,
+  so the researchers removed the first one [@mahalingaiah2020cognitive, example 2].
+
+A question may still list several items
+when one answer about the whole list is all that you need.
+Say so with "any of these".
+Our example is "In the last 7 days, have you had any of these: a fever, a cough, or a sore throat?"

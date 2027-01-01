@@ -1,0 +1,62 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+To answer a question,
+a respondent has to understand it,
+recall the facts or form an opinion,
+decide what counts,
+and match the answer to one of the choices [@artino2014questionnaires, Step 6; @cappa2021ecdi].
+A question can go wrong at each of these steps.
+
+Before you word a question, check four points:
+
+- **Its use.**
+  Name the table, the figure, or the analysis that will use the answers.
+  If you cannot name one,
+  leave the question out.
+- **Its subject.**
+  Ask about what people do
+  if you study what they do,
+  and about what they think
+  if you study what they think.
+  In one survey, 96% of respondents answered "yes" to
+  "Do you think that it is a good idea to have everyone's chest regularly checked by X-ray?",
+  but 54% answered "yes" to "Have you ever had yours checked?" [@choi2005catalog].
+- **What respondents know.**
+  Ask for facts that they have already seen or learned,
+  in the units that they use.
+  In a test of questions about young children,
+  some parents answered that their child could pick up a small object with a finger and a thumb,
+  although they had never seen the child do so [@cappa2021ecdi].
+- **How far back they remember.**
+  The US National Health Interview Survey asked about injuries in the last three months.
+  For each week, people reported 8% fewer injuries from 6 to 13 weeks before the interview
+  than from the 5 weeks before it.
+  For bruises and other surface injuries, the count was 24% lower.
+  For fractures, the two counts were similar [@warner2005recall, abstract].
+  So ask about a shorter time for small events than for serious ones.
+
+{{< slidebreak >}}
+
+::: {#exm-waist-size}
+
+# Asking for a size that respondents do not know
+
+<!-- no-figure: the example shows the wording of a question -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+Researchers tested this question on six women [@mahalingaiah2020cognitive, example 10]:
+
+> ❌ What is your waist size?
+> Please select if you are responding in inches or centimeters.
+> If you are unsure please take your best guess.
+
+One woman answered it.
+The others said that they did not know their waist size,
+and offered the size of their pants instead.
+The researchers deleted the question.
+
+If a study needs this number,
+have the staff measure each person,
+or send a tape measure with instructions.
+No wording can obtain a number that the respondent does not have.
+
+:::

@@ -408,6 +408,15 @@ say-what-you-do-not-know,Say what you do not know in the main text,public-writin
 where-the-study-stands,"Say who checked the study, who paid for it, and how it compares with earlier ones",public-writing.qmd,where-the-study-stands,2026-12-29,psw#1132,,,,no
 press-release-contents,Put the facts that a journalist needs in the press release,public-writing.qmd,press-release-contents,2026-12-29,psw#1132,,,,"A press release with no link to the paper, or no contact"
 check-edited-versions,Compare every edited version with the paper,public-writing.qmd,check-edited-versions,2026-12-29,psw#1132,,,,no
+answerable-questions,Ask only what respondents can answer,survey-questions.qmd,answerable-questions,2027-01-01,psw#1209,,,,no
+one-question-at-a-time,Ask one question at a time,survey-questions.qmd,one-question-at-a-time,2027-01-01,psw#1209,,,,"The word ""and"" in a quoted survey question, for a reader to judge"
+respondents-words,Use words that every respondent knows,survey-questions.qmd,respondents-words,2027-01-01,psw#1209,,,,no
+no-suggested-answer,Do not suggest an answer,survey-questions.qmd,no-suggested-answer,2027-01-01,psw#1209,,,,"A question that opens with ""Don't you"""
+amount-not-agreement,"Ask for an amount, not for agreement",survey-questions.qmd,amount-not-agreement,2027-01-01,psw#1209,,,,"The words ""strongly agree"" in a draft survey question"
+one-place-for-each-answer,Give every answer exactly one place,survey-questions.qmd,one-place-for-each-answer,2027-01-01,psw#1209,,,,Number ranges in a list of choices that share an end point
+try-the-questions,Try the questions on people like your respondents,survey-questions.qmd,try-the-questions,2027-01-01,psw#1209,,,,no
+same-wording-and-order,Keep the wording and the order the same when you compare answers,survey-questions.qmd,same-wording-and-order,2027-01-01,psw#1209,,,,no
+report-the-questions,Report the exact questions,survey-questions.qmd,report-the-questions,2027-01-01,psw#1209,,,,no
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
 settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
 report-a-problem,Report a problem with what a reader needs to reproduce it,software-text.qmd,report-a-problem,2026-12-31,psw#1157,,,,An issue about a failure with no code block and no numbered steps
