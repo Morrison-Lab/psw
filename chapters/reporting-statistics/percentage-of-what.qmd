@@ -3,12 +3,17 @@
 To find a [percentage](@mds:def-percent), you divide one number by another.
 The second number is the [denominator](@mds:def-denominator),
 and it is often the size of a group.
-The same count gives a different percentage for each group that you could divide by.
+The same count gives different percentages for groups of different sizes.
 So name the group in the sentence that gives the percentage.
 When you counted the people or items yourself,
 give both counts too,
 as the SAMPL guidelines for medical papers ask [@lang2015sampl]:
 "of the 706 third-class passengers, 178 (25.2%) survived".
+
+When several percentages in a row have the same denominator,
+name the group once, before the first of them.
+Name the new group as soon as the denominator changes.
+In a table, name the group in the caption or in a heading.
 
 Choose the denominator that answers your question:
 
@@ -20,7 +25,7 @@ Choose the denominator that answers your question:
   Divide by its starting value, and say when the change started.
   If a course grew from 50 students in 2025 to 60 in 2026,
   its enrollment rose by 20% from 2025,
-  although the 10 added places are only 17% of the 2026 class.
+  although the 10 added students are only 17% of the 2026 class.
   If the quantity is itself a percentage,
   [say whether the change is in percentage points or in percent](#percentage-points).
 
@@ -30,11 +35,6 @@ Suppose that a clinic asks 200 patients a question,
 160 of them answer, and 40 say yes.
 Those 40 patients are 25% of the patients who answered
 and 20% of the patients who were asked.
-
-When several percentages in a row have the same denominator,
-name the group once, before the first of them.
-Name the new group as soon as the denominator changes.
-In a table, name the group in the caption or in a heading.
 
 ::: {#exm-percentage-of-what}
 
