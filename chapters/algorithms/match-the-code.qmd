@@ -12,7 +12,7 @@ If you cannot share the code, say why.
 - **Run the small case.**
   Run the code on the input that you [worked by hand](#work-a-small-case),
   and compare the two outputs.
-  For an algorithm with random draws, make the program use the draws that you used by hand.
+  For an [algorithm](@mcs:def-algorithm) with random draws, make the program use the draws that you used by hand.
 - **Use the same names.**
   Give each quantity the same name in the description and in the code,
   or list the pairs of names.
@@ -28,7 +28,7 @@ If you cannot share the code, say why.
 - **Name the software.**
   If you called a function that someone else wrote,
   give the function, its package, and the version.
-  Name the [algorithm](@mcs:def-algorithm) that its documentation names,
+  Name the algorithm that its documentation names,
   not the one that you expect it to use.
 - **Change both together.**
   When you change the code, change the description too,

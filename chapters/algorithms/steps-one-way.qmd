@@ -1,6 +1,6 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 Two readers who start from the same input should do the same actions in the same order,
-apart from the results of random draws.
+apart from the random draws themselves.
 Check the steps for each of these details:
 
 - **Names.**
