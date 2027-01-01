@@ -1,7 +1,8 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 A reader who knows what an [algorithm](@mcs:def-algorithm) is for can check each step against that purpose.
 A reader who meets the steps first has to guess the purpose.
-So give these items before the first step, in this order:
+So give these items before the first step, in this order.
+For an algorithm of one or two steps, one sentence can hold them all.
 
 1. **Name and purpose.**
    Say in one sentence what the algorithm computes.
@@ -35,8 +36,9 @@ because the reader needs "an intuition of what is going on" [@knuth1987mathemati
 >   which is the largest error that you accept.
 >   The function is [continuous](@mds:def-continuous-on-interval) from `low` to `high`,
 >   and its values at `low` and at `high` have opposite signs.
->   The method does not check these two conditions.
->   If either one fails, the output may be far from every zero.
+>   The method checks none of these conditions.
+>   If `tol` is not positive, the method may never stop.
+>   If another condition fails, the output may be far from every zero.
 > - **Output:** a number that is at most `tol` away from a zero of $\genfn$.
 > - **Main idea:** a continuous function whose sign changes between two numbers has a zero between them.
 >   The method halves the distance between the two numbers again and again,
