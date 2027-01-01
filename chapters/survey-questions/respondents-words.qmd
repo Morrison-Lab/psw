@@ -25,9 +25,9 @@ Check five features of each question:
 - **Negative wording.**
   If a person has to say "yes" to mean "no",
   reword the question [@artino2014questionnaires, table 2].
-  Our example is "Should the clinic not open on Sundays?",
-  where "yes" means that the clinic should stay closed.
-  Ask "Should the clinic open on Sundays?" instead.
+  Our example is "Did you not take your medicine yesterday?",
+  where "yes" can mean that the person did not take it.
+  Ask "Did you take your medicine yesterday?" instead.
 - **Length.**
   Almost all the mothers in one test, including those with a college education,
   had trouble with this question [@cappa2021ecdi]:

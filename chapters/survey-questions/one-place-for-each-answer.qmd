@@ -9,7 +9,8 @@ there should be one choice that fits it, and only one.
 <!-- no-figure: the example compares two lists of choices -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-Both lists of choices are from @choi2005catalog:
+The ❌ choices are from @choi2005catalog,
+and the ✅ choices are adapted from theirs:
 
 > ❌ How often do you exercise?
 >
@@ -18,9 +19,10 @@ Both lists of choices are from @choi2005catalog:
 >
 > ✅ How often do you exercise?
 >
-> - Twice a week or more often
-> - Once a week
+> - Never
 > - Less than once a week
+> - Once a week
+> - Twice a week or more often
 
 A person who exercises every Sunday could choose either of the ❌ answers.
 Only one of the ✅ answers fits that person.

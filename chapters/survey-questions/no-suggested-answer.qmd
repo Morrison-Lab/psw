@@ -45,7 +45,8 @@ Check for four ways to suggest an answer:
   If people can be for or against a plan, name both sides,
   as in our example "Do you support or oppose the new clinic hours?"
   A question about an amount needs no second side
-  when its choices start at "not at all" or "none".
+  when its choices start at "not at all", "none", or "never",
+  or when it asks for a number.
 - **Using a word that carries approval or blame.**
   In one US survey, 23% of the public said
   that the country spent too little on "welfare",
