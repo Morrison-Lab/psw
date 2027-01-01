@@ -49,9 +49,9 @@ Before you accept a list of choices, make five checks:
   only when people cannot count,
   as with a child's moods.
 - **People who cannot answer have a place.**
-  Offer "I don't know" for a fact,
-  "does not apply" for a question that may not fit,
-  and "no opinion" for an opinion.
+  Offer "I don't know" for a fact that some people may not know,
+  "does not apply" for a question that may not fit everyone,
+  and "no opinion" for a topic that some people may not have thought about.
   Keep these choices apart from the middle of a scale.
 - **Several true answers are allowed for.**
   If more than one choice can be true,
