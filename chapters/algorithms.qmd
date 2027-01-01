@@ -21,7 +21,7 @@ The reader wants to carry out the steps, to judge whether the steps work, or to 
 A description that leaves out one detail, such as when to stop, can lead two careful readers to two different answers.
 
 Some procedures make random choices, and some may never stop.
-The linked definition excludes both kinds, but every rule here applies to them too,
+The linked definition of an algorithm excludes both kinds, but every rule here applies to them too,
 so "algorithm" includes them here.
 
 The main example is the bisection method [@wikipedia_bisection_method],

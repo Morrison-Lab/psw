@@ -7,6 +7,8 @@ After the steps, answer four questions:
 
 - **Does it stop?**
   Say why the stopping rule is always met, or name the largest number of repeats.
+  If the algorithm may never stop, say so,
+  and name the inputs for which that can happen.
 - **Is the output [correct](@mcs:def-correct-algorithm)?**
   Prove that the output is correct, or cite a proof.
   If you have only tested the algorithm, say so,
