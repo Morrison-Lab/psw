@@ -11,6 +11,7 @@ Ask other people to answer it aloud.
 <!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
 <!-- no-figure: a kind of interview, which the next example shows -->
 <!-- def-prose-ok: a kind of interview, which has no mathematical form -->
+<!-- wiktionary-link: wrong-sense: cognitive interview -->
 A **cognitive interview** is an interview
 in which a person answers a draft survey question
 and tells the interviewer how they understood it

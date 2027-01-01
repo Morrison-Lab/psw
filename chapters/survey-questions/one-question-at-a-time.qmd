@@ -13,7 +13,7 @@ but the respondent can give only one.
 A **double-barreled question** is a question
 that asks about two or more matters
 but allows only one answer
-[@choi2005catalog; @wikipedia_double_barreled_question].
+[@choi2005catalog; @wikipedia_double_barreled_question; @wiktionary_double_barreled_question].
 
 :::
 

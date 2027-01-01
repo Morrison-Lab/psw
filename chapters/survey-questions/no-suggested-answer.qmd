@@ -12,7 +12,7 @@ so that a respondent cannot tell which answer you hope for.
 <!-- def-prose-ok: a kind of question, which has no mathematical form -->
 A **leading question** is a question
 whose wording suggests a particular answer
-[@choi2005catalog; @wikipedia_leading_question].
+[@choi2005catalog; @wikipedia_leading_question; @wiktionary_leading_question].
 
 :::
 
