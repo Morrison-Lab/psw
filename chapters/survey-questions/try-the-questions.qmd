@@ -13,7 +13,8 @@ Ask other people to answer it aloud.
 <!-- def-prose-ok: a kind of interview, which has no mathematical form -->
 A **cognitive interview** is an interview
 in which a person answers a draft survey question
-and tells the interviewer how they understood it and how they arrived at the answer
+and tells the interviewer how they understood it
+and how they arrived at the answer
 [@cappa2021ecdi; @wikipedia_cognitive_pretesting].
 
 :::

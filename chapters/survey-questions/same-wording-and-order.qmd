@@ -52,7 +52,8 @@ Three cases need a decision:
   Decide whether the comparison or the better question matters more to your study.
   If you need both,
   assign each version to part of the respondents at random.
-  Say in the Methods what you chose, and why.
+  Say in the Methods what you chose,
+  and why.
 - **You want to balance the effects of order.**
   Assign the order at random in every group that you compare,
   and record which order each person got.

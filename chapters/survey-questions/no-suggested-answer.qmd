@@ -42,7 +42,8 @@ Check for four ways to suggest an answer:
 - **Opening with "Don't you".**
   @choi2005catalog say that "Don't you agree that" leads people to answer "no".
 - **Naming one side.**
-  If people can be for or against a plan, name both sides,
+  If people can be for or against a plan,
+  name both sides,
   as in our example "Do you support or oppose the new clinic hours?"
   A question about an amount needs no second side
   when its choices start at "not at all", "none", or "never",

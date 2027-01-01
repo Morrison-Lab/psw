@@ -5,7 +5,8 @@ To answer a question, a respondent takes four steps
 
 1. Understand the question.
 2. Remember the facts.
-3. Decide what counts, or form an opinion.
+3. Decide what counts,
+   or form an opinion.
 4. Match the answer to one of the choices.
 
 A question can go wrong at each step.

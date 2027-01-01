@@ -61,7 +61,8 @@ Before you accept a list of choices, make six checks:
   before the question.
 
 If respondents know the number, such as how many children they have,
-ask for it, and leave out the choices.
+ask for it,
+and leave out the choices.
 You can group the numbers later,
 but you cannot recover a number from a group such as "3 or more" [@choi2005catalog].
 Offer groups

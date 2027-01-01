@@ -5,9 +5,12 @@ Give these facts in the Methods or the supplement:
 - the exact words of each question, with its introduction and its choices;
 - the order of the questions;
 - the language, the dates, and whether people answered on paper, on a screen, or to an interviewer;
-- the source of each question that you borrowed, and every change that you made to it;
-- how you tested the questions, and what you changed;
-- how many people you invited, and how many answered each question.
+- the source of each question that you borrowed,
+  and every change that you made to it;
+- how you tested the questions,
+  and what you changed;
+- how many people you invited,
+  and how many answered each question.
 
 Beside each finding, quote the question.
 Report what people said, not what you conclude about them.

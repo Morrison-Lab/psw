@@ -42,7 +42,9 @@ In three of them, answers about the amount were closer to what the question was 
 Six found no consistent difference,
 and none found that answers about agreement were closer.
 Nine experiments measured how consistent the answers were:
-five favored the amount, two favored agreement, and two found no difference.
+five favored the amount,
+two favored agreement,
+and two found no difference.
 The authors recommend asking for the amount for most purposes.
 
 Build the choices in three steps:
@@ -52,7 +54,8 @@ Build the choices in three steps:
    as in "How important is it?" with choices from "not at all important" to "extremely important".
 2. Order the choices from the least to the most,
    or from the most negative to the most positive.
-3. Use about five choices, and label each one in words.
+3. Use about five choices,
+   and label each one in words.
    Fewer than five can make the answers less consistent,
    and more than seven to nine seldom helps [@artino2014questionnaires, table 2].
 

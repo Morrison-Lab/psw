@@ -1902,7 +1902,8 @@ wherever it differs from them.
   Put every instruction and definition before the question mark.
 - [Do not suggest an answer](survey-questions.qmd#no-suggested-answer). <!-- check-title-references: allow: the entry states the rule itself -->
   Do not open with "Don't you".
-  If people can be for or against a plan, name both sides.
+  If people can be for or against a plan,
+  name both sides.
   Choose words that carry neither approval nor blame,
   or describe what the policy does.
   Give several different examples or none,
@@ -1922,7 +1923,8 @@ wherever it differs from them.
   If more than one choice can be true,
   say "Choose all that apply"
   before the question.
-  If respondents know the number and would not refuse to give it,
+  If respondents know the number
+  and would not refuse to give it,
   ask for it instead.
 - [Try the questions on people like your respondents](survey-questions.qmd#try-the-questions). <!-- check-title-references: allow: the entry states the rule itself -->
   Ask them to answer, to restate the question, and to say how they arrived at the answer.
