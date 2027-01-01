@@ -8,6 +8,7 @@ So put these items above the first step:
 - **Equipment and materials.**
   List every item, with its size or its amount.
   If another brand or model could change the outcome,
+  or if you do not know whether it could,
   give the maker and the model or catalog number too.
 - **People.**
   Say how many people the task needs,
@@ -37,14 +38,16 @@ The ❌ version lets the reader discover a condition too late:
 
 > ✅ **Purpose:** to take one blood pressure reading from a seated adult.
 > Do not use these instructions for a child,
-> or for an upper arm that is less than 22 cm or more than 52 cm around.
+> or for an upper arm that none of the monitor's cuffs fits:
+> less than [22 cm] or more than [52 cm] around.
 >
 > **You need:**
 >
 > - an automatic blood pressure monitor for the upper arm: [maker and model];
-> - the monitor's cuffs in four sizes: small adult, adult, large adult, and extra-large adult;
+> - every size of cuff for that monitor: [small adult, adult, large adult, and extra-large adult];
 > - a tape measure marked in centimeters;
 > - a chair with a back, beside a table;
+> - a folded towel;
 > - a timer;
 > - the study's blood pressure form, and a pen.
 >
@@ -55,7 +58,8 @@ The ❌ version lets the reader discover a condition too late:
 > **Before the visit:** ask the participant to avoid caffeine, exercise, and smoking
 > for at least 30 minutes before the reading.
 
-Each study fills in the brackets with the monitor that it uses.
+Each study replaces the words and numbers in brackets to match its own monitor,
+because cuff sizes can differ between makers [@muntner2019measurement, Table 3].
 
 {{< slidebreak >}}
 

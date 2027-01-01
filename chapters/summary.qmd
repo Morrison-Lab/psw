@@ -1727,41 +1727,53 @@ wherever it differs from them.
 ### Instructions {#summary-instructions}
 
 - [List what the reader needs before the first step](instructions.qmd#before-the-first-step): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  the purpose, when not to use the instructions, every item that the task uses, the people, the time,
-  and what must be done earlier.
-  Give the maker and the model of an item if another one could change the outcome.
+  - the purpose, and when not to use the instructions;
+  - every item that the task uses, with its size or amount,
+    and with its maker and model unless you know that another one would work as well;
+  - how many people the task needs, and what they must already know how to do;
+  - how long the task takes, with each long wait;
+  - what must be done earlier, and how much earlier.
+
+  Compare the list with the steps.
   Turn a condition that can only be checked during the task into a step,
   and say what to do if the condition fails.
-- [Give every detail that could change the outcome](instructions.qmd#details-that-matter): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  replace a word that hides a choice, such as "briefly".
-  Give a number with its unit,
-  the smallest and the largest value that you accept,
-  or a sign that the reader can see, hear, or feel.
+- [Give every detail that could change the outcome](instructions.qmd#details-that-matter). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Replace a word that hides a choice, such as "briefly",
+  with a number and its unit, or with a sign that the reader can see, hear, or feel.
   Leave out a detail that could not change the outcome.
-  If you do not know whether it could, say what you did,
-  and say that you have not tried anything else.
+  - If a reader may be tempted to skip a detail, give the reason for it.
+  - If you do not know whether a detail matters, say what you did,
+    and say that you have not tried anything else.
+  - If the reader may choose between two ways, say what decides the choice.
 - [Put a warning before the step that it is about](instructions.qmd#warn-before-the-step). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  Say what can go wrong, how to prevent it, and which steps the warning covers.
-  Label a warning only where ignoring it could hurt someone or spoil the work.
-  If a danger lasts for the whole task, warn above the first step too.
+  Say what can go wrong and how to prevent it.
+  If the warning covers more than the next step, say which steps it covers.
+  Label a warning only where ignoring it could hurt someone or spoil the work,
+  and give warnings of the same kind the same label.
+  If a danger lasts for the whole task, or if the reader needs protective equipment,
+  say so above the first step too.
 - [Say how the reader can tell that a step worked](instructions.qmd#signs-of-success), <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   and what to do if it did not,
   for each step that can fail without the reader noticing.
-  Name the places where the reader can stop,
-  and say how the reader knows that the task is finished.
+  List the problems that you have seen, with their causes and remedies.
+  Where the reader can stop and continue later, say how long the work can wait and how to store it.
+  At the end, say how the reader knows that the task is finished, and what to write down.
 - [Watch someone follow the instructions](instructions.qmd#watch-a-reader) <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   who has your readers' training but has never done the task.
-  Do not help, except to prevent harm.
+  Give that person the instructions and nothing else,
+  and do not help, except to prevent harm.
   If a mistake could hurt someone or waste something that you cannot replace,
   have the person talk through the steps or practice with harmless materials first.
-  Change the instructions wherever the person stops, asks, goes back, or guesses,
-  and test the new version on someone else.
-- [Give each version a number and a date](instructions.qmd#number-each-version). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Change the instructions wherever the person stops, asks, goes back, guesses,
+  or does something that you did not intend.
+  Test the new version on someone else.
+- [Give each version a number and a date](instructions.qmd#number-each-version), <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and name its author.
   Say what changed and why.
   Mark the old version as out of date.
-  Put the version number on each data form,
-  record each step that someone did differently,
-  and name the exact version in the paper.
+  Put the version number on each data form.
+  If someone does a step differently, record what they did and why.
+  In the paper, name the exact version, and say where a reader can find it.
   Credit the instructions that you adapted.
 
 {{< slidebreak >}}

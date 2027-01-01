@@ -21,7 +21,7 @@ This chapter calls all of them *instructions*.
 Good instructions let the reader finish the task correctly
 without asking you a question.
 
-Research papers often leave the reader with many questions.
+Research papers can leave a reader with many questions.
 One project planned to repeat 193 experiments from 53 papers on cancer biology.
 The project could not plan a single one of them from the paper alone:
 it had to ask the original authors for details every time [@errington2021challenges].

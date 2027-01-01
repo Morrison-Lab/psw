@@ -1,9 +1,9 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 You know the task,
-so you fill in a missing step without noticing that it is missing.
-So [test the steps on a person](algorithms.qmd#steps-one-way).
-For a task done by hand, asking that person for comments is not enough:
-watch them work.
+and you may fill in a missing step without noticing the gap.
+To find such gaps, [test the steps on a person](algorithms.qmd#steps-one-way).
+For a task done by hand, do not only ask that person for comments.
+Watch them work.
 
 1. Choose someone who has the training that your readers have,
    but who has never done this task.
@@ -26,3 +26,7 @@ or to practice with harmless materials.
 For example, suppose that the person wraps the cuff over a sleeve.
 Do not tell the person that they made a mistake.
 Add "bare" to the step that says where the cuff goes.
+
+For software that a reader installs with typed commands,
+you can run the first test yourself on a computer that has never run the project,
+as the advice on [READMEs](software-text.qmd#readme) explains.

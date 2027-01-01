@@ -23,7 +23,8 @@ Replace each such word with one of these:
 >    both feet flat on the floor,
 >    and their legs uncrossed.
 > 2. Rest the participant's arm on the table,
->    so that the middle of the cuff is level with the middle of the breastbone.
+>    so that the middle of the upper arm is level with the middle of the breastbone.
+>    If the arm is too low, put the folded towel under it.
 
 Two careful people could follow the ❌ version and get different readings.
 Crossed legs can raise the first number of a reading by 5 to 8 millimeters of mercury,
@@ -44,5 +45,6 @@ ask what would happen if the reader chose differently:
   Give what you did, and say that you have not tried anything else.
 
 If the reader may choose between two ways, say what decides the choice:
-"If the arm is 27 to 34 cm around, use the adult cuff."
+"If the arm is 27 to 34 cm around, use the adult cuff",
+for a monitor whose adult cuff fits those arms.
 The [Phrase optional steps as conditions](teaching-code.qmd#phrase-optional-steps-as-conditions) section shows how to word such a step. <!-- check-title-references: allow: the sentence names the section -->
