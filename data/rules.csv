@@ -532,3 +532,4 @@ share-one-copy,Share one copy of the draft,writing-tools.qmd,share-one-copy,2026
 start-each-sentence-on-its-own-line,Start each sentence on its own source line,writing-tools.qmd,start-each-sentence-on-its-own-line,2026-12-27,,,shared/writing/semantic-line-breaks.md,check-new-line-breaks,
 test-every-conversion-early,Test every conversion early,writing-tools.qmd,test-every-conversion-early,2026-12-23,psw#901,,,,no
 keep-references-in-a-manager,Keep references in a reference manager,writing-tools.qmd,keep-references-in-a-manager,2026-12-23,psw#901,,,,A bibliography entry with a missing field
+say-which-variables-multivariate-counts,"Say which variables ""multivariate"" counts",statistical-terms.qmd,say-which-variables-multivariate-counts,2026-12-31,mds#429,Manner,,,"""multivariate"", ""multivariable"", or ""bivariate"" before ""regression"", ""model"", or ""analysis"""
