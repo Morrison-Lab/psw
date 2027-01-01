@@ -42,7 +42,7 @@ The fraction $\text{TP} / (\text{TP} + \text{FP})$ is one test set's estimate of
 []{#name-the-estimand-in-the-estimator}
 With the estimand defined first,
 name it in the first sentence of the definition of an estimator or an estimate, with the link back to its definition.
-For example, follow the subject with "is the plug-in estimate of its [accuracy](@lds:def-accuracy-probability)".
+For example, follow the subject with "is the [plug-in estimate](@sds:def-plug-in-estimate) of its [accuracy](@lds:def-accuracy-probability)".
 Do not name the estimand in an aside between the subject and the verb,
 because the aside would [interrupt the clause](conciseness.qmd#do-not-interrupt-a-clause-with-an-aside).
 Also add no sentence that explains the hat over the symbol, in the definition or in a remark right after it.
@@ -56,7 +56,7 @@ Where the estimand is still defined later in the document, move its definition f
 > ❌ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier, an [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$,
 > is the [fraction](@mds:def-fraction) of test examples that it classifies correctly.
 >
-> ✅ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the plug-in [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$.
+> ✅ The [estimated accuracy](@lds:def-accuracy) $\Est{\mathrm{Acc}}$ of a classifier is the [plug-in](@sds:def-plug-in-estimate) [estimate](@sds:def-estimate) of its [accuracy](@lds:def-accuracy-probability) $\mathrm{Acc}$.
 > This estimate is the accuracy under the [empirical distribution](@sds:def-empirical-distribution) of the test examples.
 
 The first ❌ version explains the hat and never names the estimand in its first sentence.

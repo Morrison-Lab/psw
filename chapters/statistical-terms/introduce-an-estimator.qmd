@@ -26,12 +26,12 @@ Such a definition also shows the reader which claim needs a proof.
 
 Common estimation strategies are:
 
-- **Plug-in**: apply the estimand's definition to the [empirical distribution](@sds:def-empirical-distribution) of the sample, in place of the [population](@sds:def-population)'s [distribution](@pds:def-distribution).
-- **[Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics))**: choose the [parameter](@lds:def-parameter) values that make the model's [moments](@pds:def-moment) equal the sample's.
+- **[Plug-in](@sds:def-plug-in-estimate)**: apply the estimand's definition to the [empirical distribution](@sds:def-empirical-distribution) of the sample, in place of the [population](@sds:def-population)'s [distribution](@pds:def-distribution).
+- **[Method of moments](@sds:def-method-of-moments)**: choose the [parameter](@lds:def-parameter) values that make the model's [moments](@pds:def-moment) equal the sample's.
 - **[Maximum likelihood](@sds:def-mle)**: choose the parameter values that maximize the [likelihood](@sds:def-lik) of the data.
 - **[Least squares](@sds:def-ols)**: choose the [coefficients](@lds:def-parameter) that minimize the [sum of squared residuals](@sds:def-rss).
 - **[Bayesian](@sds:def-bayesian-paradigm)**: summarize the [posterior distribution](@sds:def-posterior), for example by its mean.
-- **Estimating equations**: choose the parameter value at which a sum of [functions](@mcs:def-function) of the data and the parameter is zero,
+- **[Estimating equations](@sds:def-estimating-equation)**: choose the parameter value at which a sum of [functions](@mcs:def-function) of the data and the parameter is zero,
   where each function has [expected value](@pds:def-expectation) zero at the true value.
 - **Weighting**: weight each observation to undo unequal chances of being sampled.
 - **A property**: choose the estimator because it has that property, such as being [unbiased](@sds:def-unbiased).
@@ -44,7 +44,7 @@ The strategy matters
 because one estimand can have several estimators.
 For example, two common estimators of a [variance](@pds:def-variance) start from the sum of squared [deviations](@pds:def-deviation) from the [sample mean](@sds:def-sample-mean).
 One divides that sum by the number of observations, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
-which gives the plug-in estimator.
+which gives the [plug-in](@sds:def-plug-in-estimate) estimator.
 It is also the maximum likelihood estimator
 when the observations are [independent and identically distributed](@pds:def-iid) with a [Gaussian distribution](@pds:def-normal).
 The other divides it by one less than that number, <!-- check-term-links: allow: "divides" means ordinary division here, not the divisibility relation that mcs defines -->
@@ -70,7 +70,7 @@ Balanced accuracy is the average, over the [classes](@sds:def-class), of the pro
 > ❌ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is an [estimate](@sds:def-estimate) of its balanced accuracy $\mathrm{BAcc}$.
 > This estimate is the average, over the classes, of the [fraction](@mds:def-fraction) of each class's test examples that the classifier classifies correctly.
 >
-> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the plug-in [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy) $\mathrm{BAcc}$.
+> ✅ **Definition**: The estimated balanced accuracy $\Est{\mathrm{BAcc}}$ of a classifier is the [plug-in](@sds:def-plug-in-estimate) [estimate](@sds:def-estimate) of its [balanced accuracy](@lds:def-balanced-accuracy) $\mathrm{BAcc}$.
 > This estimate is the balanced accuracy under the empirical distribution of the test examples.
 >
 > ✅ **Theorem**: If every class has at least one test example,
