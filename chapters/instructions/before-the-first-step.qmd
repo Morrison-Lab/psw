@@ -45,7 +45,7 @@ The ❌ version lets the reader discover a condition too late:
 > - an automatic blood pressure monitor for the upper arm: [maker and model];
 > - every size of cuff for that monitor: [small adult, adult, large adult, and extra-large adult];
 > - a tape measure marked in centimeters;
-> - a chair with a back, beside a table;
+> - a chair with a back, beside a table that is no higher than the seated participant's elbow;
 > - a folded towel;
 > - a timer;
 > - the study's blood pressure form, and a pen.

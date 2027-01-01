@@ -17,10 +17,11 @@ After each step that can fail in that way, tell the reader:
 > 4. Wrap the cuff around the bare upper arm,
 >    with its lower edge 2 to 3 cm above the crease of the elbow.
 > 5. Check the fit with your fingers at the top edge and at the bottom edge of the cuff.
->    One finger should slide in without a push, and two fingers should fit only tightly.
->    If one finger does not slide in at both edges, wrap the cuff again more loosely.
->    If two fingers slide in without a push at either edge, wrap the cuff again more tightly.
->    If the cuff still does not fit after three tries,
+>    At each edge, one finger should slide in without a push,
+>    and two fingers should fit only tightly.
+>    If an edge does not let one finger in without a push, wrap the cuff again with that edge looser.
+>    If an edge lets two fingers in without a push, wrap the cuff again with that edge tighter.
+>    If either edge still fails the check after three tries,
 >    write "no reading" on the form and stop.
 
 The ❌ version names the two mistakes,

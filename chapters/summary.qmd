@@ -1738,13 +1738,16 @@ wherever it differs from them.
   Turn a condition that can only be checked during the task into a step,
   and say what to do if the condition fails.
 - [Give every detail that could change the outcome](instructions.qmd#details-that-matter). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  Replace a word that hides a choice, such as "briefly",
-  with a number and its unit, or with a sign that the reader can see, hear, or feel.
+  Replace a word that hides a choice, such as "briefly", with one of these:
+  - a number and its unit;
+  - the smallest and the largest value that you accept;
+  - a sign that the reader can see, hear, or feel.
+
   Leave out a detail that could not change the outcome.
-  - If a reader may be tempted to skip a detail, give the reason for it.
-  - If you do not know whether a detail matters, say what you did,
-    and say that you have not tried anything else.
-  - If the reader may choose between two ways, say what decides the choice.
+  If a reader may be tempted to skip a detail, give the reason for it.
+  If you do not know whether a detail matters, say what you did,
+  and say that you have not tried anything else.
+  If the reader may choose between two ways, say what decides the choice.
 - [Put a warning before the step that it is about](instructions.qmd#warn-before-the-step). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   Say what can go wrong and how to prevent it.
   If the warning covers more than the next step, say which steps it covers.
