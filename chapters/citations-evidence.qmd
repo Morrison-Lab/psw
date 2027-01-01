@@ -175,10 +175,15 @@ about one in four references was cited for a statement that it did not fully sup
 
 To ensure relevance:
 
-- Read the papers you cite (at least the relevant sections)
+- Read the papers you cite (at least the relevant sections),
+  and [read the passage that reports a finding](#read-the-results) before you cite the finding
 - Verify that the cited work actually supports your specific claim
 - Cite the most direct source available
 - When citing for general background versus specific claims, make the distinction clear
+
+### Read the results before you cite a finding {#read-the-results}
+
+{{< include citations-evidence/read-the-results.qmd >}}
 
 ### Keep the unit that the source counted {#keep-the-sources-unit}
 
