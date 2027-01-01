@@ -1,5 +1,5 @@
 Before you write a definition, or change what an existing one requires,
-read how at least two other sources define the same [term](#def-term).
+read how at least two sources published outside your group define the same [term](#def-term).
 Read the Wikipedia article, when there is one, and at least one textbook or other reference work in the field.
 A definition can read well on its own and still leave out a condition that other sources state,
 and a second source catches a gap that the first one shares.
@@ -25,12 +25,16 @@ because a reader who looks the term up will find the other version.
 > in which each statement is one of those assumptions, an axiom, or a consequence of earlier statements.
 
 The ❌ definition never says which assumptions a proof may use.
-So a list whose only entry is the proposition itself, labeled "assumption", proves any proposition.
-Wikipedia's definition of a formal proof also allows "an assumption" without saying which [@wikipedia_formal_proof],
-so that article alone does not show the gap.
-Two textbooks show it.
-One defines a proof as a chain of deductions "from a base set of axioms" [@lehman2015mathematics],
-and the other defines every formal proof as a proof from a named set of formulas [@openlogic_derivation].
+Every proposition then has a proof: the list that holds only that proposition, labeled "assumption".
+Under the ✅ definition, that list proves the proposition only from itself,
+and the phrase "from a set of assumptions" makes the writer say so.
+
+The sentence in which Wikipedia defines a formal proof also allows "an assumption" without saying which [@wikipedia_formal_proof].
+Only a later sentence, on proofs whose set of assumptions is empty, hints at the gap.
+Two textbooks show it in the definition itself.
+One defines a proof as a chain of deductions "from a base set of axioms" [@lehman2015mathematics].
+The other calls a formal proof a "derivation", <!-- check-term-links: allow: the source uses the word for a formal proof, not in the sense this book defines -->
+and defines each one as starting from a named set of formulas [@openlogic_derivation].
 
 When no source defines the term, because you made up its name,
 search for the concept under other names first.
