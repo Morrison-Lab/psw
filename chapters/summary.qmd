@@ -1198,7 +1198,7 @@ Follow its link for the reasons and the exceptions.
   not by the number of people with the outcome.
   For a change, divide by the starting value, and say when the change started.
   When some values are missing,
-  say whether the denominator includes them.
+  say whether the [denominator](@mds:def-denominator) includes them.
   When several percentages in a row have the same denominator,
   name the group once, and name the new group as soon as the denominator changes.
 - [Give the number](reporting-statistics.qmd#probability-words) beside a word such as "likely",

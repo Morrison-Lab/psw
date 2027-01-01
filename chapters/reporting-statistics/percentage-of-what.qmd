@@ -22,7 +22,7 @@ Choose the denominator that answers your question:
   its enrollment rose by 20% from 2025,
   although the 10 added places are only 17% of the 2026 class.
   If the quantity is itself a percentage,
-  [say whether the change is in percentage points or in percent](#percentage-points). <!-- check-term-links: allow: percentage points are units, not points in a space -->
+  [say whether the change is in percentage points or in percent](#percentage-points).
 
 When some values are missing,
 say whether the denominator includes them.
@@ -48,22 +48,23 @@ The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html
 count the people on board by sex and by whether they survived.
 An author wants to say whether women and girls survived more often than men and boys.
 
-> ❌ Survival differed little by sex (women and girls, 48.4%; men and boys, 51.6%).
+> ❌ Survival differed little by sex:
+> 48.4% for women and girls, and 51.6% for men and boys. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
 >
-> ✅ Of the 470 women and girls on board, 344 (73.2%) survived.
-> Of the 1,731 men and boys, 367 (21.2%) survived.
+> ✅ Of the 470 women and girls on board, 344 (73.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
+> Of the 1,731 men and boys, 367 (21.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
 
-The ❌ version divides both counts by the 711 survivors,
+The ❌ version divides both counts by the 711 survivors, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
 and does not say so.
-Its percentages describe who the survivors were,
+Its [percentage](@mds:def-percent)s describe who the survivors were,
 so they cannot show how often each group survived.
 The two percentages are close
 only because more than three times as many men and boys were on board.
 The ✅ version divides each count by the size of its own group,
 and shows that women and girls survived far more often.
 
-The percentages in the ❌ version would suit a different question, with their denominator named:
+The percentages in the ❌ version would suit a different question, with their [denominator](@mds:def-denominator) named:
 
-> ✅ Of the 711 survivors, 344 (48.4%) were women or girls.
+> ✅ Of the 711 survivors, 344 (48.4%) were women or girls. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
 
 :::
