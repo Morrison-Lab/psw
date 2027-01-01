@@ -1,0 +1,41 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A step can fail without the reader noticing.
+After each step that can fail in that way, say two things:
+
+- what the reader should see, hear, or feel if the step worked;
+- what to do if it did not.
+
+{{< slidebreak >}}
+
+> ❌
+>
+> 4. Wrap the cuff around the arm.
+>    Make sure that it is not too tight or too loose.
+>
+> ✅
+>
+> 4. Wrap the cuff around the bare upper arm,
+>    with its lower edge 2 to 3 cm above the crease of the elbow.
+> 5. Slide one finger under the top edge of the cuff, and then under the bottom edge.
+>    One finger should fit easily at both edges, and two fingers should fit only tightly.
+>    If not, take the cuff off and go back to step 4.
+
+The ❌ version names the two mistakes,
+but it gives the reader no way to find them.
+
+{{< slidebreak >}}
+
+Three more kinds of information help a reader whose work is not going as planned:
+
+- **Problems that you have seen.**
+  List each problem, its possible causes, and what to do about each cause.
+  A table with those three columns works well for a long list [@giraldo2018guideline].
+- **Places to stop.**
+  If the reader can stop after a step and continue later,
+  say so at that step,
+  and say how long the work can wait and how to store it.
+- **The end.**
+  Say how the reader knows that the task is finished,
+  and what to write down.
+  For example:
+  "Copy both numbers from the monitor to the form. Write the time beside them."

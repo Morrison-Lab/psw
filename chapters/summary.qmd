@@ -1724,6 +1724,47 @@ wherever it differs from them.
 
 ## Other audiences
 
+### Instructions {#summary-instructions}
+
+- [List what the reader needs before the first step](instructions.qmd#before-the-first-step): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  the purpose, when not to use the instructions, the equipment and materials, the people, the time,
+  and what must be done earlier.
+  Give the maker and the model of an item if another one could change the outcome.
+  Turn a condition that can only be checked during the task into a step,
+  and say what to do if the condition fails.
+- [Give every detail that could change the outcome](instructions.qmd#details-that-matter): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  replace a word such as "briefly" or "a suitable size" with a number and its unit,
+  a range that is good enough,
+  or a sign that the reader can see, hear, or feel.
+  Leave out a detail that could not change the outcome.
+  If you do not know whether it could, say what you did,
+  and say that you have not tried anything else.
+- [Put a warning before the step that it is about](instructions.qmd#warn-before-the-step). <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  Say what can go wrong, how to prevent it, and which steps the warning covers.
+  Label a warning only where ignoring it could hurt someone or spoil the work.
+  If a hazard lasts for the whole task, warn above the first step too.
+- [Say how the reader can tell that a step worked](instructions.qmd#signs-of-success), <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  and what to do if it did not,
+  for each step that can fail without the reader noticing.
+  Name the places where the reader can stop,
+  and say how the reader knows that the task is finished.
+- [Watch someone follow the instructions](instructions.qmd#watch-a-reader) <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  who has your readers' training but has never done the task.
+  Do not help, except to prevent harm.
+  If a mistake could hurt someone or waste something that you cannot replace,
+  have the person talk through the steps or practice with harmless materials first.
+  Change the instructions wherever the person stops, asks, goes back, or guesses,
+  and test the new version on someone else.
+- [Give each version a number and a date](instructions.qmd#number-each-version), <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  list what changed and why,
+  and mark the old version as out of date.
+  Write the version number on each data form,
+  record each step that someone did differently,
+  and name the exact version in the paper.
+  Credit the instructions that you adapted.
+
+{{< slidebreak >}}
+
 ### Talks and posters
 
 - [Write a conference abstract that stands alone](slides-posters-figures.qmd#conference-abstract): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->

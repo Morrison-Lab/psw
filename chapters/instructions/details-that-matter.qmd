@@ -1,0 +1,47 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Some words hide a choice that the reader has to make:
+"briefly", "gently", "as usual", "a suitable size", or "at room temperature".
+The authors of a guideline for laboratory protocols studied 530 of them.
+They quote the instruction
+"Store the samples at room temperature until sample digestion".
+They then ask how many degrees that is, and how long the digestion takes [@giraldo2018guideline].
+
+Replace each such word with one of these:
+
+- a number with its unit, such as "5 minutes";
+- a range that is good enough, such as "2 to 3 cm above the crease of the elbow";
+- a sign that the reader can see, hear, or feel, such as "until the timer rings".
+
+{{< slidebreak >}}
+
+> ❌ Seat the participant comfortably, with the arm supported.
+>
+> ✅
+>
+> 1. Ask the participant to sit with their back against the chair,
+>    both feet flat on the floor,
+>    and their legs uncrossed.
+> 2. Rest the participant's arm on the table,
+>    so that the middle of the cuff is level with the middle of the breastbone.
+
+Two careful people could follow the ❌ version and get different readings.
+Crossed legs can raise the first number of a reading by 5 to 8 millimeters of mercury,
+and an arm that hangs down gives a reading that is too high [@muntner2019measurement, Table 4].
+
+{{< slidebreak >}}
+
+To decide whether a detail matters,
+ask what would happen if the reader chose differently:
+
+- **The outcome could change.**
+  Give the detail.
+  If a reader may be tempted to skip it, give the reason too.
+- **The outcome would stay the same.**
+  Leave the detail out.
+  A reader who is told to use "blue-cap tubes" will wonder whether tubes with another cap would work [@hollmann2020sop, rule 4].
+- **You do not know.**
+  Give what you did, and say that you have not tried anything else.
+
+If the reader may choose between two ways, say what decides the choice:
+"If the arm is 27 to 34 cm around, use the adult cuff."
+The [Phrase optional steps as conditions](teaching-code.qmd#phrase-optional-steps-as-conditions) section shows how to word such a step. <!-- check-title-references: allow: the sentence names the section -->

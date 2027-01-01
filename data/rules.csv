@@ -396,6 +396,12 @@ independent-aims,Let each aim succeed without the others,research-proposals.qmd,
 preliminary-data,Say what your earlier data imply for the plan,research-proposals.qmd,preliminary-data,2026-12-28,psw#1101,,,,A study size with no interval width or power beside it
 each-possible-answer,Say what you would conclude from each possible answer,research-proposals.qmd,each-possible-answer,2026-12-28,psw#1101,,,,no
 same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
+before-the-first-step,List what the reader needs before the first step,instructions.qmd,before-the-first-step,2027-01-01,psw#1212,,,,no
+details-that-matter,Give every detail that could change the outcome,instructions.qmd,details-that-matter,2027-01-01,psw#1212,,,,"A numbered step that says ""briefly"", ""as usual"", or ""at room temperature"""
+warn-before-the-step,Put a warning before the step that it is about,instructions.qmd,warn-before-the-step,2027-01-01,psw#1212,,,,"A paragraph after a numbered list that starts with ""Note"", ""Warning"", or ""Caution"""
+signs-of-success,Say how the reader can tell that a step worked,instructions.qmd,signs-of-success,2027-01-01,psw#1212,,,,"A numbered step that says ""make sure"" and gives no sign to look for"
+watch-a-reader,Watch someone follow the instructions,instructions.qmd,watch-a-reader,2027-01-01,psw#1212,,,,no
+number-each-version,Give each version a number and a date,instructions.qmd,number-each-version,2027-01-01,psw#1212,,,,"""a standard procedure"" or ""standard methods"" in a methods section"
 conference-abstract,Write a conference abstract that stands alone,slides-posters-figures.qmd,conference-abstract,2026-12-31,psw#1155,,,,"A conference abstract that says ""results will be discussed"" or leaves out the main number that the study has"
 plan-a-talk,Plan a talk around one message,slides-posters-figures.qmd,plan-a-talk,2026-12-31,psw#1168,,,,"A deck with more slides than minutes, or a closing slide that says only ""Questions?"""
 audience-questions,Answer the audience's questions,slides-posters-figures.qmd,audience-questions,2026-12-31,psw#1168,,,,no

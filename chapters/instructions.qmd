@@ -1,0 +1,67 @@
+---
+title: "Writing instructions"
+format:
+  html: default
+  revealjs:
+    output-file: instructions-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: instructions-handout.pdf
+  docx:
+    output-file: instructions.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of instructions, and no figure shows a wording -->
+
+A laboratory protocol, a field manual, and a guide to setting up software all tell a reader how to carry out a task.
+This chapter calls all of them *instructions*.
+Good instructions let the reader finish the task correctly
+without asking you a question.
+
+Research papers often fall short of that.
+One project planned to repeat 193 experiments from 53 papers on cancer biology.
+The project could not plan a single one of them from the paper alone:
+it had to ask the original authors for details every time [@errington2021challenges].
+
+{{< slidebreak >}}
+
+The [Describing an algorithm](algorithms.qmd) chapter gives rules for steps that a person or a computer carries out on data.
+Its rule to [write steps that a reader can follow in only one way](algorithms.qmd#steps-one-way) also holds for work done by hand:
+number the steps,
+put one action in each,
+and start each with a verb.
+This chapter adds what a task with people, equipment, or materials needs.
+It does not cover the plan of a whole clinical trial, which is also called a protocol.
+
+The examples are parts of instructions for taking one blood pressure reading in a study.
+We wrote them for this chapter,
+and took the details of the method from a statement of the American Heart Association [@muntner2019measurement]. <!-- check-term-links: allow: a published statement by an organization, not a logical statement -->
+Each example leaves out the steps that its rule is not about.
+To measure blood pressure, follow the full statement instead. <!-- check-term-links: allow: a published statement by an organization, not a logical statement -->
+
+# List what the reader needs before the first step {#before-the-first-step}
+
+{{< include instructions/before-the-first-step.qmd >}}
+
+# Give every detail that could change the outcome {#details-that-matter}
+
+{{< include instructions/details-that-matter.qmd >}}
+
+# Put a warning before the step that it is about {#warn-before-the-step}
+
+{{< include instructions/warn-before-the-step.qmd >}}
+
+# Say how the reader can tell that a step worked {#signs-of-success}
+
+{{< include instructions/signs-of-success.qmd >}}
+
+# Watch someone follow the instructions {#watch-a-reader}
+
+{{< include instructions/watch-a-reader.qmd >}}
+
+# Give each version a number and a date {#number-each-version}
+
+{{< include instructions/number-each-version.qmd >}}

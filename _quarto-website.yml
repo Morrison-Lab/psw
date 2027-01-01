@@ -27,6 +27,7 @@ project:
     - "!chapters/defining-terms/"
     - "!chapters/figures-and-tables/"
     - "!chapters/grammar/"
+    - "!chapters/instructions/"
     - "!chapters/literature-reviews/"
     - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
@@ -143,6 +144,7 @@ website:
           - chapters/answering-reviewers.qmd
           - chapters/published-corrections.qmd
           - chapters/research-proposals.qmd
+          - chapters/instructions.qmd
           - chapters/slides-posters-figures.qmd
           - chapters/public-writing.qmd
       - section: "The writing process"
