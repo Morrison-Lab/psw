@@ -241,7 +241,7 @@ Follow its link for the reasons and the exceptions.
 - [Call an exponentiated coefficient of a logistic regression model an odds multiplier](statistical-terms.qmd#call-the-exponentiated-coefficient-an-odds-multiplier),
   not an odds factor.
 - [Say which variables "multivariate" counts](statistical-terms.qmd#say-which-variables-multivariate-counts): <!-- check-title-references: allow: the entry states the rule itself -->
-  several [predictors](@pds:def-input), several [outcomes](@pds:def-outcome), or both.
+  write "with several [predictors](@pds:def-input)" or "with several [outcomes](@pds:def-outcome)" instead of the word.
 - [Keep an entrenched misnomer, and explain it at its definition](naming-terms.qmd#keep-an-entrenched-misnomer),
   in the definition div or in a remark right after it.
 - [Define and link every technical term at its first use](referring-to-terms.qmd#define-and-link-every-technical-term-at-its-first-use-in-each-div)

@@ -2,9 +2,9 @@
 *Multivariate* says that there are several variables,
 but not which ones.
 A "multivariate regression" can have several [predictors](@pds:def-input) or several [outcomes](@pds:def-outcome).
-Statisticians use the word for several outcomes,
-but health papers often use it for several predictors.
-@hidalgo2013multivariate read 30 articles that said "multivariate" in one public health journal,
+@hidalgo2013multivariate say that the word means several outcomes in statistics,
+but that health papers often use it for several predictors.
+They read 30 articles that said "multivariate" in one public health journal,
 and 25 of them had one outcome and several predictors.
 
 *Multivariable* is the usual word for several predictors,
