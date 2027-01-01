@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 <!-- check-page-figures: allow: the definition names a kind of interview, which no figure shows -->
 You know what your question means,
-so you cannot see where others misread it.
+so you can miss the places where others misread it.
 Ask other people to answer it aloud.
 
 ::: {#def-cognitive-interview}

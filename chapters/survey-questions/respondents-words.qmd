@@ -22,14 +22,12 @@ Check five features of each question:
   In a test on six women, one did not know "lbs.",
   and several had to stop
   to work out which symbol meant "more" [@mahalingaiah2020cognitive, example 7].
-- **The word "not".**
+- **Negative wording.**
   If a person has to say "yes" to mean "no",
   reword the question [@artino2014questionnaires, table 2].
-  Write "In an average week, how many times do you start class on time?",
-  not "In an average week, how many times are you unable to start class on time?"
-  The two questions count different lessons,
-  so also ask how many lessons there are
-  if you need the number that started late.
+  Our example is "Should the clinic not open on Sundays?",
+  where "yes" means that the clinic should stay closed.
+  Ask "Should the clinic open on Sundays?" instead.
 - **Length.**
   Almost all the mothers in one test, including those with a college education,
   had trouble with this question [@cappa2021ecdi]:

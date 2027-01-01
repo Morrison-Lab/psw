@@ -23,7 +23,7 @@ whose wording suggests a particular answer
 <!-- no-figure: the example compares the wording of two questions -->
 
 @choi2005catalog quote the ❌ question,
-and note that it makes people think only of cycling.
+and note that it will probably make people think only of cycling.
 The ✅ version is ours:
 
 > ❌ Do you do physical exercise, such as cycling?
@@ -39,11 +39,13 @@ The ✅ version is ours:
 
 Check for four ways to suggest an answer:
 
-- **Expecting agreement.**
-  Do not open with "Don't you agree that" [@choi2005catalog].
+- **Opening with "Don't you".**
+  @choi2005catalog say that "Don't you agree that" leads people to answer "no".
 - **Naming one side.**
-  Name both directions in the question,
+  If people can be for or against a plan, name both sides,
   as in our example "Do you support or oppose the new clinic hours?"
+  A question about an amount needs no second side
+  when its choices start at "not at all" or "none".
 - **Using a word that carries approval or blame.**
   In one US survey, 23% of the public said
   that the country spent too little on "welfare",

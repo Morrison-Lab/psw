@@ -33,6 +33,7 @@ but allows only one answer
 
 A person who often talks to the nurses but rarely to the administrative staff
 has no true answer to the ❌ question.
+Ask the ✅ questions only of people who have had a problem.
 
 :::
 
@@ -52,7 +53,7 @@ Look for three others too:
   how far they agreed that "Because of past discrimination,
   employers should make special efforts to hire and promote qualified women" [@dykema2022agree].
   Someone may favor the efforts for another reason.
-- **A condition inside a question.**
+- **A condition inside a yes-or-no question.**
   A "no" to "Is your work made more difficult because you are expecting a baby?"
   can mean that the person is not expecting a baby,
   or that the work is no harder [@choi2005catalog].

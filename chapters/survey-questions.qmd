@@ -30,7 +30,7 @@ They do not say how to choose the respondents,
 or how to build a score from several questions.
 Questions about race, ethnicity, sex, and gender have rules of their own,
 which depend on the country and the purpose of the survey.
-Look those rules up
+Ask your ethics board and your funder which rules apply
 before you write such a question.
 
 Much of the advice comes from three reviews or guides

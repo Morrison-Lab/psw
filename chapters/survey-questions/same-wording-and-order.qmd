@@ -39,7 +39,8 @@ The plans below are ours:
 > Compare 1985 with the people who got the 1985 question.
 
 Under the ❌ plan, the percentage could fall
-only because "very good" became a choice.
+even if nobody's health changed,
+because "very good" became a choice.
 
 :::
 
@@ -53,8 +54,10 @@ Three cases need a decision:
   assign each version to part of the respondents at random.
   Say in the Methods what you chose, and why.
 - **You want to balance the effects of order.**
-  Assign the order at random,
+  Assign the order at random in every group that you compare,
   and record which order each person got.
 - **A question may embarrass or upset people.**
   Put it near the end,
   so that it does not affect the answers to the others [@choi2005catalog].
+  If you must match an earlier survey,
+  keep the place that the question had there.

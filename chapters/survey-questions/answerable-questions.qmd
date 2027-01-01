@@ -25,7 +25,7 @@ Before you word a question, settle four matters:
   "Do you think that it is a good idea to have everyone's chest regularly checked by X-ray?",
   but 54% answered "yes"
   to "Have you ever had yours checked?"
-  [@choi2005catalog].
+  (as reported by @choi2005catalog).
 - **What respondents know.**
   Ask for facts that they have already seen or learned,
   in the units that they use.
@@ -37,7 +37,7 @@ Before you word a question, settle four matters:
   For each week, people reported 8% fewer injuries from 6 to 13 weeks before the interview
   than from the 5 weeks before it.
   For bruises and other surface injuries, the count was 24% lower.
-  For fractures, the two counts were similar [@warner2005recall, abstract].
+  For fractures, the two counts were similar [@warner2005recall, Abstract].
   So ask about a shorter time for small injuries than for serious ones.
 
 {{< slidebreak >}}

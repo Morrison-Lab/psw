@@ -31,7 +31,7 @@ The ✅ question gives those two people different answers.
 Questions that ask for agreement have two more faults:
 
 - Some people tend to agree with a sentence, whatever it says [@artino2014questionnaires, table 2].
-- People who have no opinion often choose "neither agree nor disagree",
+- Many people who choose "neither agree nor disagree" have no opinion,
   so that choice mixes them with people
   whose opinion lies in the middle [@dykema2022agree].
 
@@ -41,6 +41,8 @@ but it is not all on one side.
 In three of them, answers about the amount were closer to what the question was meant to measure.
 Six found no consistent difference,
 and none found that answers about agreement were closer.
+Nine experiments measured how consistent the answers were:
+five favored the amount, two favored agreement, and two found no difference.
 The authors recommend asking for the amount for most purposes.
 
 Build the choices in three steps:
@@ -48,14 +50,16 @@ Build the choices in three steps:
 1. Name the amount in the question.
    Match the choices to it,
    as in "How important is it?" with choices from "not at all important" to "extremely important".
-2. Order the choices from the least to the most.
+2. Order the choices from the least to the most,
+   or from the most negative to the most positive.
 3. Use about five choices, and label each one in words.
    Fewer than five can make the answers less consistent,
    and more than seven to nine seldom helps [@artino2014questionnaires, table 2].
 
-Ask for agreement in two cases:
+Agreement may be the better choice in two cases:
 
 - You need to compare your answers with earlier answers to the same sentence.
   The section on [keeping the wording the same](#same-wording-and-order) says how to weigh that need.
 - The sentence says what people should do.
-  Agreement may suit such a sentence [@dykema2022agree].
+  People may find agreement easier to apply to such a sentence,
+  although @dykema2022agree leave that question to future research.

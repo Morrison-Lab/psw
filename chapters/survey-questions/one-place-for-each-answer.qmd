@@ -2,37 +2,34 @@
 For each true answer that a respondent could have,
 there should be one choice that fits it, and only one.
 
-::: {#exm-cigarettes-per-day}
+::: {#exm-how-often-you-exercise}
 
-# Removing an overlap from the choices
+# Defining how often a person exercises
 
 <!-- no-figure: the example compares two lists of choices -->
 <!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
 
-Both versions are from @choi2005catalog:
+Both lists of choices are from @choi2005catalog:
 
-> ❌ How many cigarettes do you smoke per day?
+> ❌ How often do you exercise?
 >
-> - None
-> - 5 or less
-> - 5-25
-> - 25 or more
+> - Regularly
+> - Occasionally
 >
-> ✅ How many cigarettes do you smoke per day?
+> ✅ How often do you exercise?
 >
-> - None
-> - 1-4
-> - 5-24
-> - 25 or more
+> - Twice a week or more often
+> - Once a week
+> - Less than once a week
 
-A person who smokes 5 cigarettes a day fits two of the ❌ choices,
-and so does a person who smokes 25.
+A person who exercises every Sunday could choose either of the ❌ answers.
+Only one of the ✅ answers fits that person.
 
 :::
 
 {{< slidebreak >}}
 
-Before you accept a list of choices, make five checks:
+Before you accept a list of choices, make six checks:
 
 - **Every answer has a place.**
   Include "none" or "never" where it can be true.
@@ -40,11 +37,14 @@ Before you accept a list of choices, make five checks:
   when asked whether their child was ever too sick to play.
   Some parents whose child had been ill now and then answered "no",
   because "yes" seemed to say that the child was sickly [@cappa2021ecdi].
-  A choice such as "sometimes" would have given them a place.
+  A choice such as "on a few days in the last month" would have given them a place.
 - **No gaps.**
-  The choices "once per month" and "once per week" leave no place for twice a month.
+  The choices "once per month" and "once per week" leave no place for twice a month [@choi2005catalog].
+- **No overlaps.**
+  The choices "5 or less" and "5-25" both fit a person
+  who smokes 5 cigarettes a day [@choi2005catalog].
 - **Amounts are defined.**
-  Write "twice a week or more often", not "regularly" [@choi2005catalog].
+  Write "twice a week or more often", not "regularly".
   Words such as "sometimes" will do
   only when people cannot count,
   as with a child's moods.
@@ -55,9 +55,12 @@ Before you accept a list of choices, make five checks:
   Keep these choices apart from the middle of a scale.
 - **Several true answers are allowed for.**
   If more than one choice can be true,
-  say "Choose all that apply".
+  say "Choose all that apply"
+  before the question.
 
-If respondents know the number,
+If respondents know the number, such as how many children they have,
 ask for it, and leave out the choices.
 You can group the numbers later,
-but you cannot recover a number from a group such as "5-24" [@choi2005catalog].
+but you cannot recover a number from a group such as "3 or more" [@choi2005catalog].
+Offer groups
+if people might refuse to give the number, as with income.
