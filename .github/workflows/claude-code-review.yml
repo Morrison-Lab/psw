@@ -1,6 +1,7 @@
 # Thin caller for the central Morrison-Lab/gha reusable Claude code-review
-# workflow. Requires the CLAUDE_CODE_OAUTH_TOKEN repository secret (passed via
-# `secrets: inherit`). The workflow_dispatch path lets claude.yml re-dispatch a
+# workflow. Requires the CLAUDE_CODE_OAUTH_TOKEN repository secret. Secrets are
+# named one by one rather than `secrets: inherit`, so the called workflow gets
+# only the ones it uses. The workflow_dispatch path lets claude.yml re-dispatch a
 # review after an @claude run pushes commits — keep this file named
 # claude-code-review.yml so the dispatch resolves.
 name: Claude Code Review
@@ -29,7 +30,15 @@ jobs:
       actions: read
       checks: read  # required by the @v3 callee (gha#830)
     uses: Morrison-Lab/gha/.github/workflows/claude-code-review.yml@v3
-    secrets: inherit
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      # Spare tokens that the called workflow tries next; an unset one is empty.
+      CLAUDE_CODE_OAUTH_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+      CLAUDE_CODE_OAUTH_TOKEN_3: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
+      CLAUDE_CODE_OAUTH_TOKEN_4: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_4 }}
+      CLAUDE_CODE_OAUTH_TOKEN_5: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_5 }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SUBMODULES_TOKEN: ${{ secrets.SUBMODULES_TOKEN }}
     with:
       # Wires the workflow_dispatch input through so claude.yml can re-dispatch
       # a review on Claude's commits; empty (and ignored) for pull_request runs.
