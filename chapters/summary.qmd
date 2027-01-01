@@ -720,13 +720,13 @@ Follow its link for the reasons and the exceptions.
   Do not let a cut mislead readers about what the source says:
   keep each word or phrase that limits the claim, such as "not" or "only", <!-- check-term-links: allow: the everyday verb, not the limit of a function -->
   and quote or state any limit that the sentences around the quotation give. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
-  Follow your journal's style when it differs.
+  Follow your journal's style for the form of the ellipsis and for where to omit it. <!-- no-figure: the punctuation mark, not the conic -->
   Check that each piece of the quotation is in the source word for word,
   apart from changes in square brackets,
   and that the pieces are in the same order.
   Read the whole passage in the source.
   Then read only your quotation and your own sentences around the quotation.
-  If this text could mislead, restore the words that you cut, state the missing limit, or paraphrase. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
+  If this text could mislead a reader about the passage, restore the words that you cut, state the missing limit, or paraphrase. <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
 - [Put the content first](quoting-and-crediting.qmd#put-the-content-first):
   name the topic, not its author, in headings and sentences.
 - [Cite the publication where a named result first appeared](quoting-and-crediting.qmd#cite-the-original-for-named-results),

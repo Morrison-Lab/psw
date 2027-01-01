@@ -38,7 +38,7 @@ To check a quotation:
    because a sentence with an unmarked cut can read smoothly.
 2. Read the whole passage in the source.
    Then read only your quotation and your own sentences around the quotation.
-   If this text could lead a reader to a claim that the passage does not make,
+   If this text could mislead a reader about what the passage says,
    put back any words that you cut, state the missing limit, <!-- check-term-links: allow: the everyday noun, not the limit of a function -->
    or [paraphrase the passage](#paraphrase-in-your-own-structure).
 
