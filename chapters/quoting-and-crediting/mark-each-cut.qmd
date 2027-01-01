@@ -22,7 +22,7 @@ for example by dropping a harm and keeping the benefit.
   A phrase that you quote inside your own sentence needs no mark at its start or end,
   because readers can see that it is only a phrase.
 - **Follow your journal's style for the ellipsis**
-  when it gives a different form or says where to omit the ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
+  when that style gives a different form or says where to omit the ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
 
 To check a quotation:
 
