@@ -1,5 +1,5 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
-A reader who finds out at step 6 that the task needs a second person has to start again on another day.
+A reader who finds out at step 6 that the task needs a second person may have to start again on another day.
 So put these items above the first step:
 
 - **Purpose and scope.**
@@ -32,7 +32,9 @@ The ❌ version lets the reader discover a condition too late:
 > 2. Press Start.
 >
 > The participant should have had no caffeine in the last 30 minutes.
->
+
+{{< slidebreak >}}
+
 > ✅ **Purpose:** to take one blood pressure reading from a seated adult.
 > Do not use these instructions for a child,
 > or for an upper arm that is less than 22 cm or more than 52 cm around.

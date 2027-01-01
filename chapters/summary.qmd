@@ -1733,7 +1733,8 @@ wherever it differs from them.
   Turn a condition that can only be checked during the task into a step,
   and say what to do if the condition fails.
 - [Give every detail that could change the outcome](instructions.qmd#details-that-matter): <!-- check-title-references: allow: the entry states the rule itself --> <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
-  replace a word such as "briefly" or "a suitable size" with a number and its unit,
+  replace a word that hides a choice, such as "briefly".
+  Give a number with its unit,
   the smallest and the largest value that you accept,
   or a sign that the reader can see, hear, or feel.
   Leave out a detail that could not change the outcome.

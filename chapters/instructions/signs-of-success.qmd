@@ -7,12 +7,12 @@ After each step that can fail in that way, tell the reader:
 
 {{< slidebreak >}}
 
-> ❌
+> ❌ Steps:
 >
 > 4. Wrap the cuff around the arm.
 >    Make sure that it is not too tight or too loose.
 >
-> ✅
+> ✅ Steps:
 >
 > 4. Wrap the cuff around the bare upper arm,
 >    with its lower edge 2 to 3 cm above the crease of the elbow.

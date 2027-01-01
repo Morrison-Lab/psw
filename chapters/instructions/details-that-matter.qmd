@@ -17,7 +17,7 @@ Replace each such word with one of these:
 
 > ❌ Seat the participant comfortably, with the arm supported.
 >
-> ✅
+> ✅ Steps:
 >
 > 1. Ask the participant to sit with their back against the chair,
 >    both feet flat on the floor,
