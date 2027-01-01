@@ -18,4 +18,6 @@ jobs:
     uses: Morrison-Lab/gha/.github/workflows/check-format-output-files.yml@v3
     with:
       # Parts that the pages include; the render list leaves them out.
+      # The check itself skips any file or folder whose name starts with an underscore.
+      # It lists files with `git ls-files`, which does not enter the submodule latex-macros.
       paths-ignore: 'appendix-document-metadata.qmd,chapters/*/**'
