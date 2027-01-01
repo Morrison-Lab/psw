@@ -62,7 +62,7 @@ and does not say so.
 Its [percentage](@mds:def-percent)s describe who the survivors were,
 so those percentages cannot show how often each group survived.
 The two percentages are close
-because two facts nearly offset each other:
+because two facts nearly cancel each other out:
 women and girls survived more than three times as often,
 but more than three times as many men and boys were on board.
 The ✅ version divides each count by the size of its own group, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
