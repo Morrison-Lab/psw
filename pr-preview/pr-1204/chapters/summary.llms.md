@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 06:53:24 (PST)
+Last modified: 2027-01-01 07:12:26 (PST)
 
 > **NOTE:**
 >
@@ -322,6 +322,27 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [State a step that a reader could reuse as a result of its own](../chapters/theorems.llms.md#cite-each-reusable-step-as-its-own-result), and cite it instead of deriving it inside a proof or a solution.
 
 - [State a case of a standard result in that result’s words and symbols](../chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it), and cite the standard result instead of deriving it again.
+
+- [Say what an algorithm computes before you say how](../chapters/algorithms.llms.md#what-before-how): its name and purpose, its input with every condition that the input must satisfy, its output, and the main idea. For an algorithm of one or two steps, one sentence can hold them all. If the output is an approximation, say how close it is. Say what happens when the input breaks a condition. If someone else published the algorithm, cite the source.
+
+- [Choose the form that an algorithm’s steps need](../chapters/algorithms.llms.md#choose-the-form): a sentence for one or two steps, a numbered list for steps in a fixed order with at most one group that repeats, and [pseudocode](../chapters/algorithms.llms.md#def-pseudocode) for repeats inside repeats or for a condition that decides which step comes next. In pseudocode, number the lines, leave out details that only a computer needs, and explain each symbol that differs between languages. Do not print code in place of the description, unless the code is the subject. Introduce a numbered list or pseudocode with a complete sentence or with a phrase that ends with a colon. Give the steps a number or a title if you refer to them anywhere else.
+
+- [Write steps that a reader can follow in only one way](../chapters/algorithms.llms.md#steps-one-way):
+
+  - Define each name. Give it a first value before a step uses it.
+  - Put one action in each step. Start a step in a sentence or a numbered list with a verb.
+  - Say which steps repeat, and whether the stopping rule is checked before or after them.
+  - Give a stopping rule that a reader can check, never “until convergence”. If the rule might never be met, give a largest number of repeats, and say what to return there.
+  - Cover every case, including ties.
+  - For random draws, say what is drawn, from what, how many times, and whether an item can be drawn again.
+
+  Ask someone who does not know the algorithm to carry out the steps, and add each detail that the person has to ask about.
+
+- [Work a small case of an algorithm by hand](../chapters/algorithms.llms.md#work-a-small-case), and show every value in each repeat, with any random draws. Choose an input that uses every step, or add a second input for the steps that the first one misses.
+
+- [Say when an algorithm works, and how long it takes](../chapters/algorithms.llms.md#known-properties): whether it stops, whether its output is correct, its [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time), and the inputs for which it fails. Prove that the output is correct, cite a proof, or say that you only tested the algorithm and describe the tests. If the algorithm may never stop, name the inputs for which that can happen. Keep what you proved apart from what you saw in tests.
+
+- [Match the description of an algorithm to the code that you ran](../chapters/algorithms.llms.md#match-the-code): run the code on the small case, with any random draws that you used by hand, use the same names in both, report every setting, even a default, and explain each difference. If you called someone else’s function, name the function, its package, and its version, and name the algorithm that its documentation names. Share the code with its [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed), or say why you cannot and put the seed in the description. Change the code and the description together.
 
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 

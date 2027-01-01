@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 06:53:24 (PST)
+Last modified: 2027-01-01 07:12:26 (PST)
 
 > **NOTE:**
 >
@@ -24,6 +24,7 @@ Each rule is in one of three groups:
 
 | Chapter | Has a check | Could have a check | Needs a reader |
 |:---|---:|---:|---:|
+| [Describing an algorithm](chapters/algorithms.llms.md) | 0 | 1 | 5 |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | 0 | 2 | 1 |
 | [Correcting a published paper](chapters/published-corrections.llms.md) | 0 | 1 | 3 |
 | [Writing a peer review](chapters/peer-reviews.llms.md) | 0 | 4 | 4 |
@@ -63,7 +64,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **236** | **141** |
+| **All chapters** | **158** | **237** | **146** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -73,6 +74,7 @@ No check looks for violations of these rules yet. The last column says what a sc
 
 | Chapter | Rule | What a script could flag |
 |:---|:---|:---|
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Write steps that a reader can follow in only one way](chapters/algorithms.llms.md#steps-one-way) | The words “until convergence” with no number in the same sentence |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Lay out the response](chapters/answering-reviewers.llms.md#lay-out-the-response) | An answer in the same style as the reviewer’s comment above it |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Answer each request](chapters/answering-reviewers.llms.md#answer-each-request) | A reviewer’s comment with no answer under it |
 | [Correcting a published paper](chapters/published-corrections.llms.md) | [Word the notice so that a reader can replace the error](chapters/published-corrections.llms.md#word-the-notice) | A correction notice that gives no old value or no new value, or that says nothing about the conclusions |
@@ -318,6 +320,11 @@ Only a reader can judge whether a passage follows these rules.
 
 | Chapter | Rule |
 |:---|:---|
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Say what the algorithm computes before you say how](chapters/algorithms.llms.md#what-before-how) |
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Choose the form that the steps need](chapters/algorithms.llms.md#choose-the-form) |
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Work a small case by hand](chapters/algorithms.llms.md#work-a-small-case) |
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Say when the algorithm works, and how long it takes](chapters/algorithms.llms.md#known-properties) |
+| [Describing an algorithm](chapters/algorithms.llms.md) | [Match the description to the code that you ran](chapters/algorithms.llms.md#match-the-code) |
 | [Answering reviewers](chapters/answering-reviewers.llms.md) | [Decide what to change](chapters/answering-reviewers.llms.md#decide-what-to-change) |
 | [Correcting a published paper](chapters/published-corrections.llms.md) | [Tell the editor as soon as you confirm the error](chapters/published-corrections.llms.md#tell-the-editor) |
 | [Correcting a published paper](chapters/published-corrections.llms.md) | [Find everything that the error changes](chapters/published-corrections.llms.md#find-what-the-error-changes) |
