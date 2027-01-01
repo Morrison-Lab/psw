@@ -21,8 +21,8 @@ for example by dropping a harm and keeping the benefit.
   when readers could take the quoted words for the whole sentence.
   A phrase that you quote inside your own sentence needs no mark at its start or end,
   because readers can see that it is only a phrase.
-- Follow your journal's style
-  when it gives a different form for the ellipsis or says where to omit the ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
+- **Follow your journal's style for the ellipsis**
+  when it gives a different form or says where to omit the ellipsis. <!-- no-figure: the punctuation mark, not the conic -->
 
 To check a quotation:
 
@@ -56,8 +56,8 @@ from the American Statistical Association's statement on [*P* values](@sds:def-p
 > should not be based only on whether a p-value passes a specific threshold. <!-- check-term-links: allow: the line above the quotation links this term -->
 > [@wasserstein2016asa, Principle 3]
 
-The writer needs only the part about scientific conclusions <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
-(this example leaves out the repeated citations):
+The writer needs only the part about scientific conclusions. <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
+Here are three versions, without the repeated citations:
 
 > ❌ "Scientific conclusions should not be based only on whether a p-value passes a specific threshold." <!-- check-term-links: allow: a scientific conclusion, not the conclusion of an argument -->
 >
