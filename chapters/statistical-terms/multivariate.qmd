@@ -1,5 +1,6 @@
 <!-- check-sources-record: allow: an include partial with one rule, not a new page of course content -->
-*Multivariate* says that there are several variables, but not which ones.
+*Multivariate* says that there are several variables,
+but not which ones.
 A "multivariate regression" can have several [predictors](@pds:def-input) or several [outcomes](@pds:def-outcome).
 Statisticians use the word for several outcomes,
 but health papers often use it for several predictors.
@@ -23,11 +24,11 @@ Name the variables that are many instead:
 because two variables can be a predictor and an outcome, two predictors, or two outcomes.
 So do *trivariate* and the words for larger counts.
 
-> ❌ We fit a multivariate logistic regression model of coronary heart disease.
+> ❌ We fit a multivariate [logistic regression](@rme:def-logistic-regression) model of coronary heart disease.
 >
 > ✅ We fit a logistic regression model of coronary heart disease with three predictors: age, smoking, and cholesterol.
 
-> ❌ We fit a multivariate linear regression model with age as the predictor.
+> ❌ We fit a multivariate [linear regression model](@sds:def-linear-regression) with age as the predictor.
 >
 > ✅ We fit a linear regression model with age as the predictor and two outcomes: systolic and diastolic blood pressure.
 
