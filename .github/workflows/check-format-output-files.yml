@@ -1,0 +1,23 @@
+# Fails when a page lacks an `output-file` for its slides, handout, or Word file (Morrison-Lab/qwt#321).
+# Without one, Quarto names the deck `<page>.html`, the name of the page itself.
+name: Check format output files
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-format-output-files.yml@v3
+    with:
+      # Parts that the pages include; the render list leaves them out.
+      # The check itself skips any file or folder whose name starts with an underscore.
+      # It lists files with `git ls-files`, which does not enter the submodule latex-macros.
+      paths-ignore: 'appendix-document-metadata.qmd,chapters/*/**'
