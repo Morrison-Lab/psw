@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:36:08 (PST)
+Last modified: 2027-01-01 21:24:20 (PST)
 
 > **NOTE:**
 >
@@ -110,7 +110,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Put the general definition first](../chapters/defining-terms.llms.md#order-general-definition-then-examples), then one example for each special case, from the most general to the most specific, and then any remarks. Never define the general concept by listing its special cases.
 
-- [Check each definition for the common faults](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid): a term used in its own definition, vague words, no example, and a characteristic without its object, such as “the mode” with no “of the density function”.
+- [Check each definition for the common faults](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid): a term used in its own definition, definitions that lead back to each other, vague words, no example, and a characteristic without its object, such as “the mode” with no “of the density function”.
 
 - [Put each definition and each result in its Quarto div](../chapters/defining-terms.llms.md#using-theorem-environments-in-quarto), and choose the type of a result by its role. Test the names corollary, lemma, theorem, and proposition in that order, and use the first one that fits.
 

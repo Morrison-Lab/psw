@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 08:36:08 (PST)
+Last modified: 2027-01-01 21:24:20 (PST)
 
 > **NOTE:**
 >
@@ -574,6 +574,14 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
   **Correct:** “Conciseness is the quality of a text that tells its reader what they need to know, and that cannot be shortened without losing part of that information or making it harder to understand.” A later chapter gives this [definition of conciseness](../chapters/conciseness.llms.md#def-conciseness).
 
   Qualifying the term does not make the definition less circular. “A new observation relative to a training set is a new observation when …” still uses the term in its own definition. Define it directly instead: “A new observation relative to a training set is a covariate value and an outcome drawn from the same [population](#def-population) as the training observations and independent of them.”
+
+- **Loops of definitions:** Do not let two or more definitions lead back to each other. A reader who follows such a loop never reaches a definition that stands on its own.
+
+  **Incorrect:** “A covariate is a variable used to compute a predicted value.” “A predicted value is a function of the covariates.”
+
+  **Correct:** “A [prediction](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) is a value used as a guess for the value of a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable).” “A covariate is a variable used to [predict](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) the [outcome](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome).” “A predicted value is a [prediction](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) computed from the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate).”
+
+  Break the loop by changing the definitions: restate one of them using only terms defined before it, or write a definition, before both of them, of the term that they share. Do not hide the loop by removing a link, or by pointing one at a dictionary or another outside page. The definitions still depend on each other.
 
 - **Vague definitions:** Avoid definitions that rely on imprecise language.
 
