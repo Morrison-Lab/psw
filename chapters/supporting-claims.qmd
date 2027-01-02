@@ -97,6 +97,10 @@ provide a citation—over-citing is preferable to under-citing.
 
 {{< include citations-evidence/check-summaries.qmd >}}
 
+# Compare the whole group before you write a superlative {#check-superlatives}
+
+{{< include citations-evidence/check-superlatives.qmd >}}
+
 # Explain every arbitrary analysis choice {#explain-analysis-choices}
 
 An analysis choice is arbitrary
