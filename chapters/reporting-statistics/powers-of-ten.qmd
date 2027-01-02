@@ -97,7 +97,7 @@ When you write a power of ten:
   a reader cannot tell whether you have already multiplied the numbers by 1,000
   or whether the reader should.
   Write "Population (thousands)". <!-- check-term-links: allow: a table heading, not a population that a study samples -->
-  Tick labels follow the rules for [scientific figures](figures-and-tables.qmd#scientific-figures). <!-- check-term-links: allow: the text beside a tick mark, not a label in classification -->
+  Tick labels follow the rules for [scientific figures](figures-and-tables.qmd#sec-scientific-figures). <!-- check-term-links: allow: the text beside a tick mark, not a label in classification -->
 - **Use it to show which zeros are [significant digits](#def-significant-digit).**
   "1,200 m" does not say whether you measured to the nearest meter or to the nearest 100 meters [@thompson2008si, section 7.9].
   "$1.20 \times 10^3$ m" and "1.20 km" both say that you measured to the nearest 10 meters. <!-- check-hardcoded-values: allow: an example of showing significant zeros -->
