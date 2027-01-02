@@ -203,7 +203,7 @@ The ❌ sentence also never says what makes the fitting faster.
 Writers reach for a few sentence shapes by reflex,
 whether or not the content calls for them.
 
-One of these shapes is the *not just X, but Y* [antithesis](#def-antithesis).
+One of these shapes is the *not just X, but Y* [antithesis](#def-antithesis). <!-- check-avoided-words: allow: names the phrase to avoid -->
 It promises a profound contrast and usually delivers a hollow one.
 
 :::{#exm-antithesis}
