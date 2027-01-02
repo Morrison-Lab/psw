@@ -32,10 +32,10 @@ Make those match the numbers:
 <!-- check-example-placement: allow: the example illustrates the first rule of the list above it, which is not a definition or a result -->
 
 @fig-misleading-scales uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS.
-The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy
-and 2772 g for the 74 mothers who did.
+The mean birth weight was 3,056 g for the 115 mothers who did not smoke during pregnancy
+and 2,772 g for the 74 mothers who did.
 
-- ❌ The axis of the first panel starts at 2700 g,
+- ❌ The axis of the first panel starts at 2,700 g,
   so one bar stands for 356 g and the other for 72 g,
   and the first looks 5 times as large.
 - ✅ The axis of the second panel starts at 0 g,
@@ -53,16 +53,16 @@ as the second rule above says.
 #|   one. Both panels show the same two means, by whether the mother smoked
 #|   during pregnancy.
 #| fig-subcap:
-#|   - "❌ The axis starts at 2700 g."
+#|   - "❌ The axis starts at 2,700 g."
 #|   - "✅ The axis starts at 0 g."
 #| fig-alt:
 #|   - >-
-#|     Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The
+#|     Bar chart of mean birth weight on an axis from 2,700 to 3,100 grams. The
 #|     bar for mothers who did not smoke is about 5 times as tall as the bar for
 #|     mothers who smoked.
 #|   - >-
-#|     Bar chart of the same two means on an axis from 0 to 3100 grams. The two
-#|     bars are almost the same height, at 3056 and 2772 grams.
+#|     Bar chart of the same two means on an axis from 0 to 3,100 grams. The two
+#|     bars are almost the same height, at 3,056 and 2,772 grams.
 #| layout-ncol: 2
 #| fig-width: 3.5
 #| fig-height: 3
@@ -79,6 +79,7 @@ weights <- tibble::tibble(
   `Mean\nbirth\nweight\n(g)` = group_means
 )
 no_padding <- c(0, 0)
+comma_labels <- scales::label_comma()
 
 # a horizontal axis title is easier to read than a rotated one
 horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
@@ -87,7 +88,10 @@ bars <- weights |>
   ggplot2::ggplot() +
   ggplot2::aes(x = `Smoked during pregnancy`, y = `Mean\nbirth\nweight\n(g)`) +
   ggplot2::geom_col(fill = "steelblue", width = 0.6) +
-  ggplot2::scale_y_continuous(expand = no_padding) +
+  ggplot2::scale_y_continuous(
+    expand = no_padding,
+    labels = comma_labels
+  ) +
   ggplot2::theme_minimal(base_size = 13) +
   ggplot2::theme(axis.title.y = horizontal_title)
 

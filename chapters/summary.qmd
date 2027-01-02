@@ -1252,9 +1252,44 @@ Follow its link for the reasons and the exceptions.
   such as "0.82 (95% CI, 0.71 to 0.95)",
   and describe it as an estimate.
   Report an exact [*P* value](@sds:def-p-value),
-  but write "*P* < .001" for any value below .001,
+  but write "*P* < .001" for any value below .001
+  (a genome-wide association study is an exception),
   give no more decimal places than the data support,
   and generate every number with code.
+- [Give each measurement its unit](reporting-statistics.qmd#quantities-with-units),
+  with a space before the unit. <!-- check-term-links: allow: a typed space, not a vector space -->
+  Put no space before "%" or the marks for an angle. <!-- check-term-links: allow: the unit of an angle in everyday use -->
+  Give a mean, an SD, and a [slope](@mds:def-slope) their units too.
+  Use a standard symbol or a full name, and never a mix of the two,
+  except in a [rate](@mds:def-rate) over time such as "5 mg/kg per day".
+  Use the name, or define the symbol, for readers who may not know it.
+  Keep the capital letters of a symbol,
+  and use a symbol only after a number or in a label, <!-- check-term-links: allow: a table heading or an axis title, not a label in classification -->
+  where the unit goes in parentheses.
+  Divide only once in a unit.
+  Repeat the unit in a product, as in "51 mm × 25 mm",
+  but let the numbers in a list or a range share one unit. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  Describe the quantity in words, not inside the unit.
+  Keep the zero in "0.25 s", but not in a *P* value.
+- [Change the unit before you write a power of ten](reporting-statistics.qmd#powers-of-ten),
+  unless your field expects one.
+  Aim for a number between 0.1 and 1,000 in a unit that your readers know,
+  or count in thousands or millions,
+  and give all the values that you compare in one unit.
+  For an international audience, avoid "billion" and larger number words.
+  When you need a power of ten, write "$3.2 \times 10^{-5}$", not "3.2e-05",
+  use the same power for the numbers that the reader compares,
+  and keep it out of table headings and axis titles.
+  Show which zeros at the end of a large number were measured.
+- [Convert a value to another unit](reporting-statistics.qmd#convert-units) before you round it, <!-- check-title-references: allow: the entry states the rule itself -->
+  and keep the fewest digits whose rounding error is no larger than that of the original value.
+  Use your readers' units,
+  and add a second unit only if some readers need it.
+  Use the factor alone to convert a difference, an SD, <!-- check-term-links: allow: one number minus another, in the everyday sense -->
+  or the width of a [confidence interval](defining-terms.qmd#def-confidence-interval): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  a rise of 1.5 °C is a rise of 2.7 °F.
+  Square the factor for a [variance](@pds:def-variance),
+  and convert a slope with the factors for both of its units.
 - When you summarize data with a mean,
   [describe how much the data vary with the SD, not the standard error](reporting-statistics.qmd#sd-not-se),
   and write "mean (SD)", not "mean ± SD".

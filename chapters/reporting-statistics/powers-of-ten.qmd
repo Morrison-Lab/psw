@@ -1,0 +1,138 @@
+<!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
+<!-- check-page-figures: allow: the section is about how to type a number, which a figure cannot show -->
+
+::: {#def-scientific-notation}
+
+### Scientific notation
+
+A nonzero number is in **scientific notation** when it is written as the product of two numbers:
+
+- a number whose [absolute value](@mds:def-absolute-value) is at least 1 and less than 10;
+- a [power](@mds:def-power-integer) of 10 whose [exponent](@mds:def-power-exponent) is an [integer](@mcs:def-integers)
+  [@wikipedia_scientific_notation;
+  @wiktionary_scientific_notation].
+
+<!-- no-figure: a way to write a number has nothing to plot -->
+<!-- def-prose-ok: the definition describes how a number is typed, no shared macro names its two parts, and the example after it shows the form -->
+
+:::
+
+::: {#exm-scientific-notation}
+
+# Two numbers in scientific notation
+
+<!-- no-figure: a way to write a number has nothing to plot -->
+
+In [scientific notation](#def-scientific-notation), 0.000032 is $3.2 \times 10^{-5}$, and 45,600 is $4.56 \times 10^4$. <!-- check-hardcoded-values: allow: two numbers chosen to show the form -->
+The product $32 \times 10^{-6}$ also equals 0.000032,
+but it is not in scientific notation,
+because 32 is not less than 10.
+
+:::
+
+::: {#def-significant-digit}
+
+### Significant digit
+
+A digit of a written number is a **significant digit**
+when it reports something that the writer knows about the value,
+and does not only show the place of the other digits
+[@wikipedia_significant_figures;
+@wiktionary_significant_digit;
+@thompson2008si, section 7.9].
+
+<!-- no-figure: a way to read a number has nothing to plot -->
+<!-- def-prose-ok: the definition describes how a number is written, and the example after it shows the count -->
+<!-- check-informal-definitions: allow: the definition uses no other technical term -->
+
+:::
+
+::: {#exm-significant-digit}
+
+# Counting significant digits
+
+<!-- no-figure: a way to read a number has nothing to plot -->
+
+A reader finds three [significant digits](#def-significant-digit) in 0.0320: 3, 2, and the last 0. <!-- check-hardcoded-values: allow: a number chosen to show the count -->
+The writer could have left out the last 0.
+Keeping it says that the value is nearer to 0.0320 than to 0.0319 or 0.0321. <!-- check-hardcoded-values: allow: numbers chosen to show the count -->
+The zeros before the 3 only show the place of the 3.
+
+:::
+
+A reader who meets a long string of zeros has to count them.
+If your field expects a [power](@mds:def-power-integer) of ten, write one.
+Otherwise, take the first of these steps that works:
+
+1. **Change the unit to another one that your readers know.**
+   Write "9.52 mg", not "0.00952 g". <!-- check-hardcoded-values: allow: an example of changing a unit -->
+   Aim for a number between 0.1 and 1,000, as the NIST guide suggests [@thompson2008si, section 7.9].
+   When you compare several values, give them all in one unit,
+   even if some of them fall outside that range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+2. **Count in thousands or millions, or per thousand or per million.**
+   A [rate](@mds:def-rate) per 100,000 people needs no long string of zeros.
+   Write "21.2 million people" or "3.2 deaths per 100,000 people". <!-- check-hardcoded-values: allow: examples of how to type a number -->
+   In many countries, "billion" is a million million [@thompson2008si, section 7.10.3].
+   So for an international audience, write a [power](@mds:def-power-integer) of ten instead of "billion" or a larger number word.
+3. **Write a power of ten.**
+   Use [scientific notation](#def-scientific-notation) when neither step works.
+   An electron has a mass of $9.11 \times 10^{-31}$ kg [@wikipedia_scientific_notation], <!-- check-term-links: allow: the mass of an object, not a probability mass --> <!-- check-hardcoded-values: allow: a physical constant -->
+   and no everyday unit is small enough for it.
+
+When you write a power of ten:
+
+- **Write it as mathematics, not as software prints it.**
+  Write "$3.2 \times 10^{-5}$", not "3.2e-05".
+  Keep the "e" form for code.
+- **Use the same power for numbers that the reader compares,**
+  such as an [estimate](@sds:def-estimate) and the ends of its [confidence interval](defining-terms.qmd#def-confidence-interval).
+  The [probabilities](@pds:def-probability) that a fair coin lands heads 20 and 24 times in a row
+  are $9.5 \times 10^{-7}$ and $0.6 \times 10^{-7}$. <!-- check-hardcoded-values: allow: 2^-20 and 2^-24, which do not depend on data -->
+  The reader sees at once that the first is about 16 times the second,
+  which "$9.5 \times 10^{-7}$ and $6.0 \times 10^{-8}$" hides.
+  The second number is then not in scientific notation,
+  but the comparison matters more.
+- **Keep it out of table headings and axis titles.**
+  Under the heading "Population (×10³)", <!-- check-term-links: allow: a table heading, not a population that a study samples -->
+  a reader cannot tell whether you have already multiplied the numbers by 1,000
+  or whether the reader should.
+  Write "Population (thousands)". <!-- check-term-links: allow: a table heading, not a population that a study samples -->
+  Tick labels follow the rules for [scientific figures](figures-and-tables.qmd#sec-scientific-figures). <!-- check-term-links: allow: the text beside a tick mark, not a label in classification -->
+- **Use it to show which zeros are [significant digits](#def-significant-digit).**
+  "1,200 m" does not say whether you measured to the nearest meter or to the nearest 100 meters [@thompson2008si, section 7.9].
+  "$1.20 \times 10^3$ m" and "1.20 km" both say that you measured to the nearest 10 meters. <!-- check-hardcoded-values: allow: an example of showing significant zeros -->
+  You can also say so in words: "1,200 m, to the nearest 10 m".
+
+A *P* value below .001 is still "*P* < .001",
+as the [Format each number](#format-each-number) section says.
+An exception is a genome-wide association study,
+which tests so many genetic variants that its threshold is far below .001.
+Give its small *P* values as powers of ten [@cole2015digits, Table 1].
+
+::: {#exm-powers-of-ten}
+
+# Reporting a slope that is a very small number
+
+<!-- check-example-placement: allow: the example illustrates the steps above, and scientific notation is only one of them -->
+<!-- no-figure: the example compares two sentences about the same estimate -->
+<!-- From lm(`Life Exp` ~ Income, as.data.frame(state.x77)) in R: 7.433e-04 years per dollar, 95% CI 1.472e-04 to 1.340e-03. -->
+
+R's [`state.x77` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/state.html)
+give the life expectancy and the income per person of each US state around 1970.
+An author fits a [linear regression](@sds:def-linear-regression) of life expectancy on income.
+
+> ❌ We [estimated](@sds:def-estimate) that life expectancy was 7.433e-04 years longer
+> for each additional dollar of income per person
+> (95% CI, 1.472e-04 to 1.340e-03). <!-- check-hardcoded-values: allow: a fit to a fixed dataset, which the comment above derives -->
+>
+> ✅ We estimated that life expectancy was 0.74 years longer
+> for each additional \$1,000 of income per person
+> (95% CI, 0.15 to 1.34). <!-- check-hardcoded-values: allow: a fit to a fixed dataset, which the comment above derives -->
+
+The ❌ version copies the software's output.
+Its [confidence interval](defining-terms.qmd#def-confidence-interval) mixes two [powers](@mds:def-power-integer) of ten,
+so the upper end looks smaller than the [estimate](@sds:def-estimate) at first sight.
+The ✅ version counts income in thousands of dollars,
+and then needs no power of ten.
+
+:::

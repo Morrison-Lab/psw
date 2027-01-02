@@ -30,15 +30,15 @@ Four of them, with their numbers, are:
 
 The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS
 record 189 births at one hospital.
-The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195)
-and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
+The mean birth weight was 3,056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2,917 to 3,195)
+and 2,772 g for the 74 mothers who did (95% CI, 2,619 to 2,925).
 
 > ❌ The [confidence interval](defining-terms.qmd#def-confidence-interval)s overlap, so birth weight did not differ by smoking.
 >
 > ✅ Mean birth weight was 284 g lower for the mothers who smoked
 > than for the mothers who did not (95% CI, 79 to 489; Welch's *t* interval).
 
-The two intervals share the values from 2917 to 2925 g,
+The two [confidence interval](defining-terms.qmd#def-confidence-interval)s share the values from 2,917 to 2,925 g,
 but the interval for the difference excludes zero.
 The difference compares the two groups as observed,
 so it does not by itself show that smoking caused the lower weight.
