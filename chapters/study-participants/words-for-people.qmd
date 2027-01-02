@@ -39,7 +39,7 @@ Change only the word, never who is in the group.
 
 Both sentences describe the mothers in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html).
 
-> ❌ The sample included 26 Blacks and 96 Caucasians.
+> ❌ The [sample](@sds:def-sample) included 26 Blacks and 96 Caucasians.
 >
 > ✅ The sample included 26 Black mothers, 96 White mothers,
 > and 67 mothers whose race the data record as "other".

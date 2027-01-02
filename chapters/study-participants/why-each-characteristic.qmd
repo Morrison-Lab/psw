@@ -17,7 +17,7 @@ when a characteristic is not part of the study's question:
   The ICMJE says that researchers should "at a minimum provide descriptive data"
   for variables such as age, sex, and ethnicity,
   because the people who plan a study do not always know which variables will matter [@icmje2026recommendations].
-  The APA asks all authors to describe the racial and ethnic composition of their sample [@apa2023jarsrec].
+  The APA asks all authors to describe the racial and ethnic composition of their [sample](@sds:def-sample) [@apa2023jarsrec].
 - **Report it only if it is relevant.**
   The Nature Portfolio journals also recommend a full report of the study's participants.
   However, they advise against descriptors such as race, ethnicity, sex, and gender identity

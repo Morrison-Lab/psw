@@ -1375,7 +1375,7 @@ Follow its link for the reasons and the exceptions.
 - [Explain differences between groups without assuming a biological cause](study-participants.qmd#explain-group-differences). <!-- check-title-references: allow: the entry states the rule itself -->
   Name the causes that the data do not record,
   do not use race or ethnicity in place of income or ancestry,
-  and say why a group is the reference group.
+  and say why you chose the [reference group](@sds:def-reference-group).
   For sex and gender,
   say whether the data can separate biological causes from social ones.
 

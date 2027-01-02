@@ -60,7 +60,7 @@ Their documentation describes one column as "mother's race (1 = white, 2 = black
 
 > ❌ Mothers self-reported their race.
 >
-> ✅ We report each mother's race to describe the sample.
+> ✅ We report each mother's race to describe the [sample](@sds:def-sample).
 > The data put each mother in one of three groups: "black", "white", or "other".
 > The R documentation does not say who chose the group,
 > which choices the hospital's form offered,

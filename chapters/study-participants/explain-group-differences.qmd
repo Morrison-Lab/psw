@@ -15,8 +15,9 @@ When you report such a difference:
   The Nature Portfolio journals ask authors to keep race and ethnicity separate from both [@nature2026ethics].
   If the data hold only race or ethnicity,
   say so as a limitation.
-- **Say why a group is the reference group.**
-  A model compares each group with one chosen group.
+- **Say why you chose the [reference group](@sds:def-reference-group).**
+  In a comparison of groups,
+  the reference group is the one that you compare the others with.
   Give the reason for the choice, such as the size of the group.
   Do not call the reference group "normal" or "the standard".
 - **Keep causal words out of the sentence**,
@@ -47,7 +48,7 @@ These sentences report one comparison in the [`birthwt` data](https://stat.ethz.
 
 The ❌ sentence makes race itself the cause.
 The ✅ version gives the size of the difference and its uncertainty,
-says why White mothers are the reference group,
+says why White mothers are the [reference group](@sds:def-reference-group),
 and names possible causes that the data do not record.
 
 :::
