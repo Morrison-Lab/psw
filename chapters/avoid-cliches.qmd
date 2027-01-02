@@ -50,7 +50,7 @@ that readers associate with text written by an AI assistant.
 Human drafts use the same patterns,
 so this chapter is for any writer,
 including anyone editing a draft that an assistant helped write.
-It catalogs the most common clichés so you can remove them.
+It catalogs clichés so you can remove them.
 Use the catalog to fix a sentence, not to decide who wrote it.
 The description of linguist Taylor Jones's video [How to Detect AI Slop](https://www.youtube.com/watch?v=ORgKY9AlybA) says
 that sentence constructions, favorite words, and groups of three are not the best signs of text that a machine wrote.
@@ -105,7 +105,7 @@ that states a general truth or verdict.
 
 # Patterns to remove
 
-The patterns below are the most common [clichés](#def-cliche), grouped by kind.
+The patterns below are [clichés](#def-cliche), grouped by kind.
 
 ## Overused vocabulary
 
@@ -203,7 +203,7 @@ The ❌ sentence also never says what makes the fitting faster.
 Writers reach for a few sentence shapes by reflex,
 whether or not the content calls for them.
 
-The most recognizable is the *not just X, but Y* [antithesis](#def-antithesis).
+One of these shapes is the *not just X, but Y* [antithesis](#def-antithesis). <!-- check-avoided-words: allow: names the phrase to avoid -->
 It promises a profound contrast and usually delivers a hollow one.
 
 :::{#exm-antithesis}
