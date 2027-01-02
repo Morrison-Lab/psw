@@ -1,0 +1,34 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Instructions change while a study runs.
+If nobody knows which version was in use on which day,
+nobody can tell whether a change in the readings came from the participants or from the instructions.
+
+- **Label the version.**
+  Put the version number, the date, and the author's name on the first page.
+- **Say what changed.**
+  For each new version, list the changes and the reason for each one.
+- **Retire the old version.**
+  Mark it as out of date wherever people can still find it [@hollmann2020sop, rule 8].
+- **Record what was done.**
+  Put the version number on each data form.
+  If someone does a step differently, write down what they did and why.
+- **Credit the source.**
+  If you adapted someone else's instructions,
+  cite them and say what you changed.
+
+{{< slidebreak >}}
+
+In the paper, name the exact version, and say where a reader can find it.
+When the cancer biology project asked one group of authors for the details of a protocol,
+the answer was "a standard procedure was used" [@errington2021challenges].
+That answer does not say which procedure.
+
+> ❌ We measured blood pressure with a standard procedure.
+>
+> ✅ We measured blood pressure with version 3 of our instructions (September 14, 2026),
+> which is in the supplement.
+> These instructions follow the American Heart Association's statement [@muntner2019measurement], <!-- check-term-links: allow: a published statement by an organization, not a logical statement -->
+> except that we took one reading at each visit and not two or more.
+
+Naming a version does not replace the description in the paper.
+The [methods section](manuscript-submission.qmd#methods) still gives the details that a reader needs to judge the findings.

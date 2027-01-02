@@ -1,0 +1,69 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A reader who finds out at step 6 that the task needs a second person may have to start again on another day.
+So put these items above the first step:
+
+- **Purpose and scope.**
+  Say what the task produces.
+  Say also when not to use the instructions.
+- **Equipment and materials.**
+  List every item, with its size or its amount.
+  Give the maker and the model or catalog number too,
+  unless you know that another brand or model would work as well.
+- **People.**
+  Say how many people the task needs,
+  and what each of them must already know how to do.
+- **Time.**
+  Say how long the whole task takes,
+  and name each long wait.
+- **Preparation.**
+  Say what must be done earlier, and how much earlier.
+
+Then compare the list with the steps.
+Every item that a step uses belongs on the list,
+and every item on the list should appear in a step.
+
+{{< slidebreak >}}
+
+The ❌ version lets the reader discover a condition too late:
+
+> ❌ Steps:
+>
+> 1. Wrap the cuff around the participant's upper arm.
+> 2. Press Start.
+>
+> The participant should have had no caffeine in the last 30 minutes.
+
+{{< slidebreak >}}
+
+> ✅ **Purpose:** to take one blood pressure reading from a seated adult.
+> Do not use these instructions for a child,
+> or for an upper arm that none of the monitor's cuffs fits:
+> less than [22 cm] or more than [52 cm] around.
+>
+> **You need:**
+>
+> - an automatic blood pressure monitor for the upper arm: [maker and model];
+> - every size of cuff for that monitor: [small adult, adult, large adult, and extra-large adult];
+> - a tape measure marked in centimeters;
+> - a chair with a back, beside a table that is no higher than the seated participant's elbow;
+> - a folded towel;
+> - a timer;
+> - the study's blood pressure form, and a pen.
+>
+> **People:** one person who has practiced with this monitor.
+>
+> **Time:** about 15 minutes, which includes 5 minutes of rest.
+>
+> **Before the visit:** ask the participant to avoid caffeine, exercise, and smoking
+> for at least 30 minutes before the reading.
+
+Each study replaces the words and numbers in brackets to match its own monitor,
+because cuff sizes can differ between makers [@muntner2019measurement, Table 3].
+
+{{< slidebreak >}}
+
+Some conditions can only be checked during the visit,
+such as whether the participant did avoid caffeine.
+Turn such a condition into a step,
+and say what to do if it fails.
+In a list of steps, the condition goes [above the steps that depend on it](conciseness.qmd#put-lists-in-bullet-points).

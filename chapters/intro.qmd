@@ -37,6 +37,8 @@ Each of the other chapters covers one kind of document:
   when you find an error in a paper after a journal publishes it.
 - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
   covers proposals to a funder, a fellowship committee, or a thesis committee.
+- [Writing instructions](instructions.qmd) <!-- check-title-references: allow -->
+  covers laboratory protocols, field manuals, and setup guides.
 - [Talks and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
@@ -167,6 +169,7 @@ followed by one chapter that is in no group:
   - [Answering reviewers](answering-reviewers.qmd) <!-- check-title-references: allow -->
   - [Correcting a published paper](published-corrections.qmd) <!-- check-title-references: allow -->
   - [Writing a research proposal](research-proposals.qmd) <!-- check-title-references: allow -->
+  - [Writing instructions](instructions.qmd) <!-- check-title-references: allow -->
   - [Talks and posters](slides-posters-figures.qmd) <!-- check-title-references: allow -->
   - [Writing for the public](public-writing.qmd) <!-- check-title-references: allow -->
 - The writing process:
