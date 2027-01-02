@@ -106,6 +106,10 @@ These three sections cover the kinds of pronouns that most often leave the reade
 
 {{< include grammar/necessity-words.qmd >}}
 
+## Name both sides of a comparison {#name-both-sides}
+
+{{< include grammar/both-sides-of-a-comparison.qmd >}}
+
 # Verbs
 
 ## Give every clause its own verb
