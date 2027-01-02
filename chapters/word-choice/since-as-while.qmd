@@ -74,9 +74,10 @@ Keep the word
 when only one meaning fits:
 
 - "Days since birth" can only be a time.
-- "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
+- In a report on a feeding experiment,
+  "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
 
-Keep "as" also
+Also keep "as"
 when it ties one change to another,
 as in "The reaction runs faster as the temperature rises".
 In that sentence, "as" says that the speed and the temperature rise together,
