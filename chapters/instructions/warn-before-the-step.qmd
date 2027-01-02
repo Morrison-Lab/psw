@@ -1,0 +1,40 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A reader may carry out each step as soon as they have read it.
+A warning that comes after the step then reaches them too late.
+So put the warning first, and include three parts:
+
+- what can go wrong;
+- what the reader must do, or must not do, to prevent it;
+- which steps the warning covers, if it covers more than the next one.
+
+{{< slidebreak >}}
+
+> ❌ Steps:
+>
+> 6. Set the timer for 5 minutes.
+> 7. Wait until the timer rings.
+> 8. Press Start.
+>
+> Note: talking can make the reading wrong.
+>
+> ✅ **Critical for steps 7 to 9:** talking can make the reading wrong.
+> Neither you nor the participant may talk from the start of step 7 until the monitor shows the reading.
+>
+> 6. Tell the participant that you will both stay silent until the monitor shows the reading.
+> 7. Set the timer for 5 minutes.
+> 8. Wait until the timer rings.
+> 9. Press Start.
+
+{{< slidebreak >}}
+
+Give warnings of the same kind the same label.
+One guideline for laboratory protocols uses the word "CAUTION" for a danger to people,
+and "CRITICAL STEP" for a step on which the success of the procedure depends [@giraldo2018guideline].
+Use a label only where ignoring the warning could hurt someone or spoil the work.
+If every step has one,
+the reader cannot tell which steps need the most care.
+
+If a danger lasts for the whole task,
+or if the reader needs protective equipment,
+say so above the first step,
+and repeat the warning at the step where ignoring it would do the most harm.

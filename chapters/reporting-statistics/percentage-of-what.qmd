@@ -1,0 +1,75 @@
+<!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
+
+A [percentage](@mds:def-percent) comes from dividing one number by another.
+The second number is the [denominator](@mds:def-denominator),
+and it is often the size of a group.
+The same count gives different percentages for groups of different sizes.
+So when a percentage describes part of a group,
+name the group in the sentence that gives the percentage.
+If you counted the group's members yourself,
+also give the count behind the percentage and the size of the group.
+The SAMPL guidelines for medical papers ask for both numbers [@lang2015sampl].
+
+When several percentages in a row describe parts of the same group,
+name the group once, before the first of them.
+Name the new group as soon as the group changes.
+In a table, name the group in the caption or in a heading.
+
+Choose the denominator that answers your question:
+
+- **How common is an outcome in each group?**
+  Divide by the size of each group.
+- **Who are the people with the outcome?**
+  Divide by the number of people with the outcome.
+- **How large is a change or a difference?**
+  Divide the change or the difference by the value that you compare with,
+  and say what that value is,
+  such as last year's enrollment or the rate in the placebo group.
+  If a course grew from 50 students in 2025 to 60 in 2026,
+  its enrollment rose by 20% from 2025,
+  although the 10 added students are only 17% of the 2026 class.
+  If the two values are themselves percentages,
+  [say whether the change is in percentage points or in percent](#percentage-points).
+
+When some values are missing,
+say whether the denominator includes them.
+Suppose that a clinic asks 50 patients a question.
+Of these patients, 40 answer,
+and 10 of those who answer say yes.
+Those 10 patients are 25% of the patients who answered
+and 20% of the patients who were asked.
+
+::: {#exm-percentage-of-what}
+
+# Reporting who survived a shipwreck
+
+<!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
+<!-- no-figure: the example compares sentences about the same counts -->
+<!-- From margin.table(Titanic, c(2, 4)) in R: 344 of 470 female and 367 of 1,731 male people survived, 711 in all. -->
+
+The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R
+count the people on board by sex and by whether they survived.
+An author wants to say whether women and girls survived more often than men and boys.
+
+> ❌ Survival differed little by sex:
+> 48.4% for women and girls, and 51.6% for men and boys. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
+>
+> ✅ Of the 470 women and girls on board, 344 (73.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
+> Of the 1,731 men and boys, 367 (21.2%) survived. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
+
+The ❌ version divides both counts by the 711 survivors, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
+and does not say so.
+Its [percentage](@mds:def-percent)s describe who the survivors were,
+so those percentages cannot show how often each group survived.
+The two percentages are close
+because two facts nearly cancel each other out:
+women and girls survived more than three times as often,
+but more than three times as many men and boys were on board.
+The ✅ version divides each count by the size of its own group, <!-- check-term-links: allow: division of one number by another, not one integer dividing another -->
+and shows that women and girls survived far more often.
+
+The percentages in the ❌ version would suit a different question, with their [denominator](@mds:def-denominator) named:
+
+> ✅ Of the 711 survivors, 344 (48.4%) were women or girls. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives -->
+
+:::

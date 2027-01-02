@@ -1,4 +1,10 @@
 id,title,chapter,anchor,added,source,maxim,fragment,checks,possible_check
+say-what-before-how,Say what the algorithm computes before you say how,algorithms.qmd,what-before-how,2027-01-01,psw#1204,,,,no
+choose-the-form-of-an-algorithm,Choose the form that the steps need,algorithms.qmd,choose-the-form,2027-01-01,psw#1204,,,,no
+steps-one-way,Write steps that a reader can follow in only one way,algorithms.qmd,steps-one-way,2027-01-01,psw#1204,,,,"The words ""until convergence"" with no number in the same sentence"
+work-a-small-case,Work a small case by hand,algorithms.qmd,work-a-small-case,2027-01-01,psw#1204,,,,no
+known-properties,"Say when the algorithm works, and how long it takes",algorithms.qmd,known-properties,2027-01-01,psw#1204,,,,no
+match-the-code,Match the description to the code that you ran,algorithms.qmd,match-the-code,2027-01-01,psw#1204,,,,no
 lay-out-the-response,Lay out the response,answering-reviewers.qmd,lay-out-the-response,2026-12-25,psw#954,,,,An answer in the same style as the reviewer's comment above it
 answer-each-request,Answer each request,answering-reviewers.qmd,answer-each-request,2026-12-25,psw#954,,,,A reviewer's comment with no answer under it
 decide-what-to-change,Decide what to change,answering-reviewers.qmd,decide-what-to-change,2026-12-25,psw#954,,,,no
@@ -36,6 +42,7 @@ formatting-habits,Formatting habits,avoid-cliches.qmd,formatting-habits,2026-06-
 tone,Tone,avoid-cliches.qmd,tone,2026-06-21,psw#38,Quality,,check-ai-tells check-avoided-words,
 what-makes-a-citation-relevant,What makes a citation relevant,citations-evidence.qmd,what-makes-a-citation-relevant,2026-01-19,psw#15,Quality,shared/workflow/notes-pre-review-pass.md,,no
 match-the-source-to-the-claim,Match the source to the claim,citations-evidence.qmd,match-the-source-to-the-claim,2026-12-25,psw#985,Quality,,,no
+read-the-results,Read the results before you cite a finding,citations-evidence.qmd,read-the-results,2027-01-01,psw#1199,Quality,shared/writing/citations.md,,no
 keep-the-sources-unit,Keep the unit that the source counted,citations-evidence.qmd,keep-the-sources-unit,2026-12-25,psw#985,Quality,,,no
 what-makes-a-source-trustworthy,What makes a source trustworthy,citations-evidence.qmd,what-makes-a-source-trustworthy,2026-01-19,psw#15,Quality,,,no
 preprints-and-non-peer-reviewed-sources,Preprints and non-peer-reviewed sources,citations-evidence.qmd,preprints-and-non-peer-reviewed-sources,2026-01-19,psw#15,Quality,,,A cited preprint that the text does not call a preprint
@@ -379,6 +386,7 @@ use-a-deductive-connective-only-before-an-entailment,Use a deductive connective 
 format-each-number,Format each number,reporting-statistics.qmd,format-each-number,2026-12-25,psw#953,,,,"A *P* value written as 0.000, or too many decimal places"
 sd-not-se,"Describe how much the data vary with the SD, not the standard error",reporting-statistics.qmd,sd-not-se,2026-12-25,psw#950,,,,"""±"", or a standard error beside a mean of the data"
 planned-or-exploratory,Say which analyses were planned and which are exploratory,reporting-statistics.qmd,planned-or-exploratory,2026-12-25,psw#950,,,,"A document that never says ""planned"" or ""exploratory"""
+percentage-of-what,Say what each percentage is a percentage of,reporting-statistics.qmd,percentage-of-what,2027-01-01,psw#1202,,shared/writing/fact-check-prose.md,,A percentage in a sentence with no count and no group after "of"
 probability-words,"Give the number beside a word such as ""likely""",reporting-statistics.qmd,probability-words,2026-12-25,psw#977,,,,"""likely"" and similar words with no number beside them"
 words-around-numbers,Check the words around a computed number,reporting-statistics.qmd,words-around-numbers,2026-12-25,psw#1007,,,,"""fell"", ""most"", and similar words beside a computed number"
 reverse-the-interval,"Reverse the signs of a confidence interval's ends, and swap the ends",reporting-statistics.qmd,reverse-the-interval,2026-12-25,psw#1007,,,,An interval whose first end is larger than its second
@@ -395,6 +403,12 @@ independent-aims,Let each aim succeed without the others,research-proposals.qmd,
 preliminary-data,Say what your earlier data imply for the plan,research-proposals.qmd,preliminary-data,2026-12-28,psw#1101,,,,A study size with no interval width or power beside it
 each-possible-answer,Say what you would conclude from each possible answer,research-proposals.qmd,each-possible-answer,2026-12-28,psw#1101,,,,no
 same-plan-everywhere,Describe the same plan in every document,research-proposals.qmd,same-plan-everywhere,2026-12-28,psw#1101,,,,A study size that differs between two parts of an application
+before-the-first-step,List what the reader needs before the first step,instructions.qmd,before-the-first-step,2027-01-01,psw#1212,,,,no
+details-that-matter,Give every detail that could change the outcome,instructions.qmd,details-that-matter,2027-01-01,psw#1212,,,,"A numbered step that says ""briefly"", ""as usual"", or ""at room temperature"""
+warn-before-the-step,Put a warning before the step that it is about,instructions.qmd,warn-before-the-step,2027-01-01,psw#1212,,,,"A paragraph after a numbered list that starts with ""Note"", ""Warning"", or ""Caution"""
+signs-of-success,Say how the reader can tell that a step worked,instructions.qmd,signs-of-success,2027-01-01,psw#1212,,,,"A numbered step that says ""make sure"" and gives no sign to look for"
+watch-a-reader,Watch someone follow the instructions,instructions.qmd,watch-a-reader,2027-01-01,psw#1212,,,,no
+number-each-version,Give each version a number and a date,instructions.qmd,number-each-version,2027-01-01,psw#1212,,,,"""a standard procedure"" or ""standard methods"" in a methods section"
 conference-abstract,Write a conference abstract that stands alone,slides-posters-figures.qmd,conference-abstract,2026-12-31,psw#1155,,,,"A conference abstract that says ""results will be discussed"" or leaves out the main number that the study has"
 plan-a-talk,Plan a talk around one message,slides-posters-figures.qmd,plan-a-talk,2026-12-31,psw#1168,,,,"A deck with more slides than minutes, or a closing slide that says only ""Questions?"""
 audience-questions,Answer the audience's questions,slides-posters-figures.qmd,audience-questions,2026-12-31,psw#1168,,,,no
@@ -407,6 +421,15 @@ say-what-you-do-not-know,Say what you do not know in the main text,public-writin
 where-the-study-stands,"Say who checked the study, who paid for it, and how it compares with earlier ones",public-writing.qmd,where-the-study-stands,2026-12-29,psw#1132,,,,no
 press-release-contents,Put the facts that a journalist needs in the press release,public-writing.qmd,press-release-contents,2026-12-29,psw#1132,,,,"A press release with no link to the paper, or no contact"
 check-edited-versions,Compare every edited version with the paper,public-writing.qmd,check-edited-versions,2026-12-29,psw#1132,,,,no
+answerable-questions,Ask only what respondents can answer,survey-questions.qmd,answerable-questions,2027-01-01,psw#1209,,,,no
+one-question-at-a-time,Ask one question at a time,survey-questions.qmd,one-question-at-a-time,2027-01-01,psw#1209,,,,"The word ""and"" in a quoted survey question, for a reader to judge"
+respondents-words,Use words that every respondent knows,survey-questions.qmd,respondents-words,2027-01-01,psw#1209,,,,no
+no-suggested-answer,Do not suggest an answer,survey-questions.qmd,no-suggested-answer,2027-01-01,psw#1209,,,,"A question that opens with ""Don't you"""
+amount-not-agreement,"Ask for an amount, not for agreement",survey-questions.qmd,amount-not-agreement,2027-01-01,psw#1209,,,,"The words ""strongly agree"" in a draft survey question"
+one-place-for-each-answer,Give every answer exactly one place,survey-questions.qmd,one-place-for-each-answer,2027-01-01,psw#1209,,,,Number ranges in a list of choices that share an end point
+try-the-questions,Try the questions on people like your respondents,survey-questions.qmd,try-the-questions,2027-01-01,psw#1209,,,,no
+same-wording-and-order,Keep the wording and the order the same when you compare answers,survey-questions.qmd,same-wording-and-order,2027-01-01,psw#1209,,,,no
+report-the-questions,Report the exact questions,survey-questions.qmd,report-the-questions,2027-01-01,psw#1209,,,,no
 say-what-changed-and-why,Say what changed and why,software-text.qmd,say-what-changed-and-why,2026-10-15,psw#210,,,,A pull request or commit message with no body
 settle-each-question-you-raise,Settle each question you raise,software-text.qmd,settle-each-question-you-raise,2026-12-02,psw#734,,shared/writing/plain-prose.md,,"""whether"" with ""is not settled"", ""remains open"", or a similar phrase"
 report-a-problem,Report a problem with what a reader needs to reproduce it,software-text.qmd,report-a-problem,2026-12-31,psw#1157,,,,An issue about a failure with no code block and no numbered steps

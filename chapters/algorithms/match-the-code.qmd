@@ -1,0 +1,51 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+When a program produced the numbers in your document,
+the description should say what that program did.
+Share the code,
+and keep the description too.
+Code can contain mistakes [@pineau2021improving],
+and a reader who writes a new program from the description can find them.
+If you cannot share the code, say why.
+
+{{< slidebreak >}}
+
+- **Run the small case.**
+  Run the code on the input that you [worked by hand](#work-a-small-case),
+  and compare the two outputs.
+  For an [algorithm](@mcs:def-algorithm) with random draws, make the program use the draws that you used by hand.
+- **Use the same names.**
+  Give each quantity the same name in the description and in the code,
+  or list the pairs of names.
+- **Report every setting.**
+  Give the starting values, the stopping rule, the largest number of repeats, and the number of random draws,
+  even for a setting that you left at its default.
+  Put the [seed](@sds:def-seed) in the code,
+  or in the description if you cannot share the code.
+- **Report each difference.**
+  For example, a program may add [logarithm](@mcs:def-logarithm)s where the description multiplies [probabilities](@pds:def-probability).
+  Say so,
+  and say why.
+- **Name the software.**
+  If you called a function that someone else wrote,
+  give the function, its package, and the version.
+  Name the algorithm that its documentation names,
+  not the one that you expect it to use.
+- **Change both together.**
+  When you change the code, change the description too,
+  in the same commit if one repository holds both.
+
+{{< slidebreak >}}
+
+The following sentences describe the use of R's `uniroot()` function:
+
+> ❌ We found the zero by bisection.
+>
+> ✅ We found the zero of $\realvar^2 - 2$ between 1 and 2 with the `uniroot()` function in the `stats` package of R, version `r getRversion()`.
+> We set `tol`, the error that we accept, to 0.00000001,
+> and kept the default of at most 1,000 repeats.
+> The function uses a method by Richard Brent,
+> which combines bisection with interpolation [@wikipedia_brents_method].
+
+The ❌ sentence is wrong about the method.
+The [help page of `uniroot()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/uniroot.html) says that the function follows Brent's book,
+and it gives the default of every setting.

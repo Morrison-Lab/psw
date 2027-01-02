@@ -1,0 +1,63 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Knuth once asked several people to referee the same paper about an [algorithm](@mcs:def-algorithm).
+One of them wrote that the paper should contain the complete algorithm,
+"a proof or at least a convincing explanation of correctness",
+and the conditions under which the algorithm does not apply [@knuth1987mathematical, pp. 31-32].
+After the steps, answer four questions:
+
+- **Does it stop?**
+  Say why the stopping rule is always met, or name the largest number of repeats.
+  If the algorithm may never stop, say so,
+  and name the inputs for which that can happen.
+- **Is the output [correct](@mcs:def-correct-algorithm)?**
+  Prove that the output is correct, or cite a proof.
+  If you have only tested the algorithm, say so,
+  and describe the tests.
+- **How long does it take?**
+  Give the [running time](@mcs:def-running-time) or the number of repeats,
+  and show how it grows with the size of the input.
+  If you timed a program, give the size of each input.
+  Name the computer too.
+- **When does it fail?**
+  Name the inputs for which the algorithm returns a wrong output, returns no output, or takes too long.
+
+{{< slidebreak >}}
+
+Keep what you proved apart from what you saw in tests.
+"It stopped on all 500 datasets" is a fact about those datasets,
+and it does not show that the program always stops.
+
+{{< slidebreak >}}
+
+::: {#exm-bisection-properties}
+
+# Known properties of the bisection method
+
+<!-- no-figure: the example is a passage of text -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+> ❌ The bisection method is fast and reliable.
+>
+> ✅ The bisection method in @exm-bisection-pseudocode always stops,
+> because each pass halves the distance between `low` and `high`.
+> It makes at most $\ceil{\log_2 \frac{\mathtt{high} - \mathtt{low}}{2 \, \mathtt{tol}}}$ passes
+> when that number is positive, and no pass otherwise.
+>
+> The output is at most `tol` away from a zero.
+> Line 4 returns an exact zero.
+> Otherwise, $\genfn$ still has opposite signs at `low` and at `high` when the repeats end,
+> so $\genfn$ has a zero between them by the intermediate value [theorem](@mcs:def-theorem) [@wikipedia_intermediate_value_theorem].
+> Line 9 returns their midpoint,
+> and half the distance between them is then at most `tol`.
+>
+> The method finds only one zero, even when $\genfn$ has several between `low` and `high`.
+> These claims assume exact arithmetic.
+> A computer rounds each number that it stores,
+> so a program can repeat the loop forever
+> when `tol` is smaller than half the gap between the neighboring numbers that it can store near the zero.
+
+The ❌ sentence gives the reader nothing to check.
+For the input in @exm-bisection-trace, the formula in the ✅ version gives at most 4 passes,
+and @tbl-bisection-trace shows 4.
+
+:::

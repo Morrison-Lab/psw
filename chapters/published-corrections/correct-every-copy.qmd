@@ -3,7 +3,7 @@ A notice in the journal does not reach everyone who uses the paper.
 In a sample of more than 3,000 retracted papers,
 a paper received on average about five citations per year before the [retraction](#def-retraction)
 and still received about two per year after it.
-Similar papers that were not retracted went from about four per year to about five [@kuhberger2022self, Abstract].
+Similar papers that were not retracted went from about four per year to about five [@kuhberger2022self, {Results and discussion}].
 
 The journal corrects or marks its own copy.
 Correct the other copies yourself.

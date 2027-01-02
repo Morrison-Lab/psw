@@ -27,10 +27,12 @@ project:
     - "!chapters/defining-terms/"
     - "!chapters/figures-and-tables/"
     - "!chapters/grammar/"
+    - "!chapters/instructions/"
     - "!chapters/literature-reviews/"
     - "!chapters/manuscript-submission/"
     - "!chapters/mathematical-writing/"
     - "!chapters/theorems/"
+    - "!chapters/algorithms/"
     - "!chapters/notation/"
     - "!chapters/organizing-a-document/"
     - "!chapters/paper-organization/"
@@ -44,6 +46,7 @@ project:
     - "!chapters/software-text/"
     - "!chapters/statistical-terms/"
     - "!chapters/study-participants/"
+    - "!chapters/survey-questions/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
     - "!chapters/exercises/"
@@ -118,6 +121,7 @@ website:
           - chapters/derivations.qmd
           - chapters/mathematical-writing.qmd
           - chapters/theorems.qmd
+          - chapters/algorithms.qmd
       - section: "Claims and evidence"
         contents:
           - chapters/supporting-claims.qmd
@@ -143,8 +147,10 @@ website:
           - chapters/answering-reviewers.qmd
           - chapters/published-corrections.qmd
           - chapters/research-proposals.qmd
+          - chapters/instructions.qmd
           - chapters/slides-posters-figures.qmd
           - chapters/public-writing.qmd
+          - chapters/survey-questions.qmd
       - section: "The writing process"
         contents:
           - chapters/writing-to-think.qmd

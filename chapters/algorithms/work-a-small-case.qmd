@@ -1,0 +1,108 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+```{r}
+#| label: bisection-trace
+#| include: false
+low <- 1
+high <- 2
+tol <- 0.05
+pass <- 0
+lows <- numeric(10)
+highs <- numeric(10)
+mids <- numeric(10)
+values <- numeric(10)
+replaced <- character(10)
+is_too_wide <- (high - low) / 2 > tol
+while (is_too_wide) {
+  pass <- pass + 1
+  mid <- (low + high) / 2
+  value <- mid^2 - 2
+  lows[[pass]] <- low
+  highs[[pass]] <- high
+  mids[[pass]] <- mid
+  values[[pass]] <- value
+  # low^2 - 2 is always negative here, so a negative value has its sign
+  has_sign_of_low <- value < 0
+  if (has_sign_of_low) {
+    low <- mid
+    replaced[[pass]] <- "low"
+  } else {
+    high <- mid
+    replaced[[pass]] <- "high"
+  }
+  is_too_wide <- (high - low) / 2 > tol
+}
+passes <- seq_len(pass)
+answer <- (low + high) / 2
+
+# stop the build if a number that this chapter types is wrong
+distance_from_zero <- abs(answer - sqrt(2))
+halvings <- log2((2 - 1) / (2 * tol))
+most_passes <- ceiling(halvings)
+stopifnot(
+  pass == 4,
+  values[passes] != 0,
+  replaced[passes] == c("high", "low", "low", "high"),
+  answer == 1.40625,
+  round(distance_from_zero, digits = 3) == 0.008,
+  most_passes == 4
+)
+```
+
+Show the [algorithm](@mcs:def-algorithm) at work on an input that is small enough to check by hand.
+A reader can compare each step with the description,
+and you may find a mistake in the description yourself.
+
+Choose an input that uses every step at least once.
+If one input cannot do that, add a second input for the steps that the first one misses.
+Show the value of each name in each repeat, not only the output.
+For an algorithm with random draws, show also what was drawn.
+
+{{< slidebreak >}}
+
+::: {#exm-bisection-trace}
+
+# Four passes of the bisection method
+
+<!-- no-figure: the example shows a table of steps, which is the subject of the rule -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+We run the [pseudocode](#def-pseudocode) in @exm-bisection-pseudocode on the function $\genfnf{\realvar} = \realvar^2 - 2$,
+with `low` = 1, `high` = 2, and `tol` = 0.05.
+@tbl-bisection-trace shows each pass through lines 2 to 8.
+
+::: {#tbl-bisection-trace}
+
+```{r}
+#| label: bisection-table
+#| echo: false
+trace_table <- tibble::tibble(
+  Pass = passes,
+  `low` = lows[passes],
+  `high` = highs[passes],
+  `mid` = mids[passes],
+  `g(mid)` = values[passes],
+  `Replaced by mid` = replaced[passes]
+)
+knitr::kable(
+  trace_table,
+  digits = 4,
+  align = "rrrrrl"
+)
+```
+
+Each pass of the bisection method for a zero of $\realvar^2 - 2$.
+The columns `low` and `high` give the two ends at the start of the pass.
+
+:::
+
+After the fourth pass, `low` is `r low` and `high` is `r high`.
+Half the distance between them is `r (high - low) / 2`, which is not greater than `tol`.
+So line 9 returns `r answer`.
+The zero is $\sqrt{2}$, which is about `r round(sqrt(2), digits = 5)`,
+so the output is about `r round(distance_from_zero, digits = 3)` away from it.
+
+This run uses every line except line 4, which returns a midpoint that is exactly a zero.
+The function $\genfnf{\realvar} = \realvar - 1.5$ with the same `low`, `high`, and `tol` uses that line:
+its first midpoint is 1.5, and its value there is 0.
+
+:::
