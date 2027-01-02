@@ -866,7 +866,7 @@ Follow its link for the reasons and the exceptions.
   For a reason or a cause, write "because",
   and support the claim when it is causal. <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
   When you know only the order of two events, write "after". <!-- check-term-links: allow: happenings in order, not events in a sample space -->
-  For a contrast, write "but" or "although".
+  For a contrast, write "but" or "although". <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
   Keep the word when only one meaning fits, as in "days since birth",
   unless your journal keeps these words for a time.
 - [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),

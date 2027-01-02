@@ -13,7 +13,7 @@ write the meaning that you intend:
 
 - **A time:** write "after", "ever since", "during the time that", or "at the same time".
 - **A reason or a cause:** write "because".
-- **A contrast:** write "but" or "although".
+- **A contrast:** write "but" or "although". <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
 
 Write "because" for a cause only when you can support the [causal claim](manuscript-submission.qmd#causal-claims). <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
 When you know only the order of two events, <!-- check-term-links: allow: happenings in order, not events in a sample space -->
@@ -61,7 +61,7 @@ The version with "because" also needs evidence that the law, and not another cha
 > ✅ One team calibrated the scale, but the other team weighed the chicks.
 
 The first ✅ version warns the reader
-that the chicks were weighed on a scale whose calibration was not finished.
+that the chicks were weighed before the calibration was finished.
 The second ✅ version says only that the teams had different jobs.
 
 :::
@@ -76,8 +76,8 @@ Guides disagree about "since" for a reason.
 The Mayfield Handbook keeps "since" for a time,
 because "because" states a cause more clearly [@perelman1998mayfield, "because/since"].
 Google's style guide does the same, because "since" is ambiguous [@google2025style, entry "since"].
-Google's guide treats "as" in the same way,
-and it does not allow "while" for a contrast [@google2025style, entry "as"; @google2025style, entry "while"].
+Google's guide treats "as" in the same way [@google2025style, entry "as"],
+and it does not allow "while" for a contrast [@google2025style, entry "while"]. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
 Merriam-Webster accepts "since" for a reason,
 because the words around it usually show the meaning,
 and recommends "because" when you are in doubt [@merriam_since_as_because].
