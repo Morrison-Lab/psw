@@ -3,7 +3,8 @@
 Most graphs are built from layers on the same axes,
 such as dots, a line, a shaded band, or text that marks a value.
 Each layer adds something to look at and something to explain.
-So draw a layer only when it shows part of the figure's message that no other layer shows.
+So draw a layer only
+when it shows part of the figure's message that no other layer shows.
 The axes, their labels, and the key are not layers in this sense,
 because the reader needs them to read every layer.
 @rougier2014 [rule 8] call visual elements that do not improve the message "chartjunk",
@@ -148,10 +149,10 @@ results <- vapply(
   },
   result_template
 )
-exact_squared_bias <- results[1, ] # nolint
-exact_variance <- results[2, ] # nolint
-simulated_squared_bias <- results[3, ] # nolint
-simulated_variance <- results[4, ] # nolint
+exact_squared_bias <- results[1, ] # nolint: base_subset_linter. a matrix
+exact_variance <- results[2, ] # nolint: base_subset_linter. a matrix
+simulated_squared_bias <- results[3, ] # nolint: base_subset_linter. a matrix
+simulated_variance <- results[4, ] # nolint: base_subset_linter. a matrix
 
 # stop the build if a claim in the text, the caption, or the alt text is false
 bias_ratio <- simulated_squared_bias / exact_squared_bias
@@ -160,8 +161,10 @@ bias_steps <- diff(exact_squared_bias)
 variance_steps <- diff(exact_variance)
 close_ratios <- c(bias_ratio[degrees < 5], variance_ratio)
 ratio_errors <- abs(close_ratios - 1)
-first_values <- results[1:2, 1] |> signif(digits = 1) # nolint
-last_values <- results[1:2, 7] |> signif(digits = 1) # nolint
+first_values <- c(exact_squared_bias[[1]], exact_variance[[1]]) |>
+  signif(digits = 1)
+last_values <- c(exact_squared_bias[[7]], exact_variance[[7]]) |>
+  signif(digits = 1)
 stopifnot(
   bias_steps < 0,
   variance_steps > 0,

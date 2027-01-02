@@ -1183,13 +1183,15 @@ Follow its link for the reasons and the exceptions.
   - State the figure's message in one sentence.
     Then ask of each layer, such as dots, a line, or a band,
     what it shows that the reader would miss without it.
+    The axes, their labels, and the key are not layers in this sense,
+    because the reader needs them to read every layer.
   - Leave out a layer that repeats another one.
   - Leave out a layer that is about something other than the message,
     such as one that needs several caption sentences that are not about the message.
     If the reader needs that other subject, give it a figure of its own.
   - Explaining a layer in the key or the caption does not show that the figure needs it.
   - Keep data under the line of a [fitted model](@sds:def-fitted-model),
-    a confidence band that shows how precise the line is,
+    a [confidence band](https://en.wikipedia.org/wiki/Confidence_and_prediction_bands) that shows how precise the line is,
     and a second cue, such as a line type or a direct label, that repeats a color.
     Keep simulated values beside exact ones when the message is how close they are.
 - [Match the lengths, areas, and positions in a figure to the numbers](figures-and-tables.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
