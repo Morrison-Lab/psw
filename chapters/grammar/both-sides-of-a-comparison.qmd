@@ -1,3 +1,4 @@
+<!-- check-page-figures: allow: the text is about the wording of sentences, which no figure would show -->
 A comparison has two sides:
 the one that you describe, and the one that you compare it with.
 A word such as "higher", "better", or "different" is incomplete without the second side,
@@ -35,7 +36,8 @@ so it needs no second side.
 <!-- From aggregate(weight ~ feed, chickwts, mean) in R: casein 323.6, horsebean 160.2, sunflower 328.9. -->
 
 The [`chickwts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/chickwts.html) in R
-give the weights of 71 chicks, six weeks after the chicks were split at random among six feed supplements.
+give the weights of 71 chicks,
+six weeks after the chicks were randomly allocated to six feed supplements.
 
 > ❌ The chicks fed casein had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight.
 >
@@ -43,7 +45,7 @@ give the weights of 71 chicks, six weeks after the chicks were split at random a
 
 A reader of the ❌ version may assume that casein came out ahead of all five other supplements.
 Casein did not:
-the sample mean weight was 324 g with casein, 160 g with horsebean, and 329 g with sunflower seed.
+the sample mean weight was 324 g with casein, 160 g with horsebean, and 329 g with sunflower seed. <!-- check-term-links: allow: a plant's seed, not the seed of a random number generator -->
 The ✅ version claims only what the data show.
 
 :::
