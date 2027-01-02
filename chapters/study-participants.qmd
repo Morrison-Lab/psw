@@ -36,13 +36,13 @@ The advice here draws on five of them:
 
 The guides mostly agree.
 Where they disagree, the text says so.
-Follow the instructions of your journal
+Follow the instructions of your journal <!-- check-term-links: allow: rules for authors -->
 wherever they differ from this chapter,
 and read the current version,
 because these guides change often.
 
 The examples are ours.
-They use real data that R packages provide.
+They use real data that R packages provide. <!-- check-term-links: allow: everyday words, not the terms that sds and mcs define -->
 
 # Decide what to report
 

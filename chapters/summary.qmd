@@ -1240,7 +1240,7 @@ Follow its link for the reasons and the exceptions.
   and separate thousands with a comma.
   Order the rows by the numbers,
   unless the rows have an order of their own,
-  their differences could be due to chance,
+  their differences could be due to chance, <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
   or the rows are groups by race, ethnicity, sex, or gender,
   and keep one order in every table that lists the same groups.
 
@@ -1339,7 +1339,7 @@ Follow its link for the reasons and the exceptions.
   Give each group's results, <!-- check-term-links: allow: what a study found, not a mathematical result -->
   or explain your strong reason for leaving them out.
   If the study did not plan the comparison,
-  put them in the supplement and do not present a difference as a finding.
+  put them in the supplement and do not present a difference as a finding. <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
   Leave out results that could identify someone, <!-- check-term-links: allow: what a study found, not a mathematical result -->
   and say that you did.
 - [Say how each person's category was decided](study-participants.qmd#who-assigned): <!-- check-title-references: allow: the entry states the rule itself -->
@@ -1373,11 +1373,11 @@ Follow its link for the reasons and the exceptions.
   then the participants' own word,
   then one published guide.
 - [Explain differences between groups without assuming a biological cause](study-participants.qmd#explain-group-differences). <!-- check-title-references: allow: the entry states the rule itself -->
-  Name the causes that the data do not record,
+  Name the causes that the data do not record, <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
   do not use race or ethnicity in place of income or ancestry,
   and say why you chose the [reference group](@sds:def-reference-group).
   For sex and gender,
-  say whether the data can separate biological causes from social ones.
+  say whether the data can separate biological causes from social ones. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
 
 {{< slidebreak >}}
 

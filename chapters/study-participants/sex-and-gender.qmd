@@ -1,15 +1,15 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 Sex and gender are different characteristics.
 The SAGER guidelines describe sex as a set of biological attributes,
-such as chromosomes, hormone levels, and anatomy,
-and gender as the "socially constructed roles, behaviours and identities" of people [@heidari2016sager].
+such as chromosomes, hormone levels, and anatomy, <!-- check-term-links: allow: amounts of a hormone, not levels of a variable -->
+and gender as the "socially constructed roles, behaviours and identities" of people [@heidari2016sager]. <!-- check-term-links: allow: a person's identity, not an equation -->
 A person's gender can differ from the sex recorded at that person's birth,
 so one of the two does not tell you the other.
 
 Use the word that matches what the study recorded:
 
 - **Quote the question.**
-  Give its exact words and its answer choices in the Methods or the supplement.
+  Give its exact words and its answer choices in the Methods or the supplement. <!-- check-term-links: allow: the everyday word -->
 - **Match the word to the question.**
   If the question or the record was about sex, write "sex".
   If it was about gender, write "gender".
@@ -40,10 +40,10 @@ Three more rules apply to many studies:
   so that later reviews can combine them with other studies.
   The ICMJE says that such reporting "should be routine",
   unless the authors have a strong reason against it and explain that reason [@icmje2026recommendations].
-  Do not present a difference between the groups as a finding,
-  because the study may have too few people to estimate it well.
+  Do not present a difference between the groups as a finding, <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
+  because the study may have too few people to [estimate](@sds:def-estimate) it well.
   The SAGER guidelines advise against an unplanned comparison
-  that the study's design cannot support [@heidari2016sager].
+  that the study's design cannot support [@heidari2016sager]. <!-- check-term-links: allow: the everyday verb -->
 
 In each case, leave out a group's results if they could identify someone, <!-- check-term-links: allow: what a study found, not a mathematical result -->
 and say that you left them out.
@@ -52,12 +52,12 @@ The guides and the rules for official forms disagree
 about which questions to ask:
 
 - A 2022 report from the US National Academies recommends
-  that a survey collect gender by default.
+  that a survey collect gender by default. <!-- check-term-links: allow: the everyday verb -->
   Where a survey needs both, the report recommends two questions:
   the sex assigned at birth, and then the current gender [@nasem2022measuring].
 - A US executive order of January 2025 says
   that federal forms that ask for a person's sex must offer only "male" and "female",
-  and must not ask for gender identity [@eo14168].
+  and must not ask for gender identity [@eo14168]. <!-- check-term-links: allow: a person's identity, not an equation -->
 - The SAGER guidelines make no explicit recommendation about gender-diverse people [@heidari2016sager].
 
 Before you write a question,
@@ -73,8 +73,8 @@ so that a reader can tell which of these practices you followed.
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <!-- The counts are from R: table(MASS::survey$Sex, useNA = "always"): 118 Female, 118 Male, 1 NA. -->
 
-The [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS
-hold the answers of 237 statistics students at the University of Adelaide.
+The [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS <!-- check-term-links: allow: the name of an R package -->
+hold the answers of 237 statistics students at the University of Adelaide. <!-- check-term-links: allow: the field of study -->
 One column is named `Sex`, with the values "Female" and "Male".
 
 > ❌ Gender was balanced, with 118 women and 118 men.

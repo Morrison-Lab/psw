@@ -1,31 +1,31 @@
 <!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
 Race and ethnicity are social categories, not biological ones,
 and the ICMJE asks authors to interpret results about them in that context [-@icmje2026recommendations]. <!-- check-term-links: allow: what a study found, not a mathematical result -->
-A difference between racial groups shows that the groups differ.
+A difference between racial groups shows that the groups differ. <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
 It does not show why.
 
-When you report such a difference:
+When you report such a difference: <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
 
 - **Name the causes that you could not study.**
   Income, access to health care, and discrimination can all differ between groups.
-  Say which of them the data record and which they do not.
+  Say which of them the data record and which they do not. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
 - **Do not use race or ethnicity in place of another variable.**
-  For a question about income, measure income.
-  For a question about genetic ancestry, measure ancestry.
+  For a question about income, measure income. <!-- check-term-links: allow: the everyday verb -->
+  For a question about genetic ancestry, measure ancestry. <!-- check-term-links: allow: the everyday verb -->
   The Nature Portfolio journals ask authors to keep race and ethnicity separate from both [@nature2026ethics].
-  If the data hold only race or ethnicity,
+  If the data hold only race or ethnicity, <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
   say so as a limitation.
 - **Say why you chose the [reference group](@sds:def-reference-group).**
   In a comparison of groups,
   the reference group is the one that you compare the others with.
   Give the reason for the choice, such as the size of the group.
-  Do not call the reference group "normal" or "the standard".
+  Do not call the reference group "normal" or "the standard". <!-- check-term-links: allow: the everyday word, not the normal distribution -->
 - **Keep causal words out of the sentence**,
   as the [State a causal aim as causal](manuscript-submission.qmd#causal-claims) section explains.
 
 For sex and gender,
-a difference can have biological causes, social causes, or both.
-Say whether your data can separate the biological causes from the social ones.
+a difference can have biological causes, social causes, or both. <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
+Say whether your data can separate the biological causes from the social ones. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
 
 ::: {#exm-explain-group-differences}
 
@@ -44,10 +44,10 @@ These sentences report one comparison in the [`birthwt` data](https://stat.ethz.
 > than babies of mothers recorded as White,
 > the largest group in the data.
 > The data do not record the mothers' income, insurance, or experience of discrimination,
-> so we cannot say whether any of these factors explains the difference.
+> so we cannot say whether any of these factors explains the difference. <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
 
 The ❌ sentence makes race itself the cause.
-The ✅ version gives the size of the difference and its uncertainty,
+The ✅ version gives the size of the difference and its uncertainty, <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction -->
 says why White mothers are the [reference group](@sds:def-reference-group),
 and names possible causes that the data do not record.
 

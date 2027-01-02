@@ -43,7 +43,7 @@ and lets a person choose more than one [@omb2024spd15].
 and "Middle Eastern or North African" was not a category of its own.
 So give the country, the year, and the name of any standard that you used.
 
-With data that someone else collected, you may not know all of these facts.
+With data that someone else collected, you may not know all of these facts. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
 Say which ones are unknown,
 and what you cannot conclude without them.
 
@@ -54,7 +54,7 @@ and what you cannot conclude without them.
 <!-- no-figure: the example compares two sentences about one variable -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 
-The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS
+The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS <!-- check-term-links: allow: the name of an R package -->
 describe 189 births at a hospital in Springfield, Massachusetts, in 1986.
 Their documentation describes one column as "mother's race (1 = white, 2 = black, 3 = other)".
 

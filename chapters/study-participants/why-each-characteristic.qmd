@@ -14,13 +14,13 @@ Published guides disagree about how much to report
 when a characteristic is not part of the study's question:
 
 - **Report it.**
-  The ICMJE says that researchers should "at a minimum provide descriptive data"
+  The ICMJE says that researchers should "at a minimum provide descriptive data" <!-- check-term-links: allow: everyday words in a quotation -->
   for variables such as age, sex, and ethnicity,
   because the people who plan a study do not always know which variables will matter [@icmje2026recommendations].
-  The APA asks all authors to describe the racial and ethnic composition of their [sample](@sds:def-sample) [@apa2023jarsrec].
+  The APA asks all authors to describe the racial and ethnic composition of their [sample](@sds:def-sample) [@apa2023jarsrec]. <!-- check-term-links: allow: the make-up of a sample, not of two functions -->
 - **Report it only if it is relevant.**
   The Nature Portfolio journals also recommend a full report of the study's participants.
-  However, they advise against descriptors such as race, ethnicity, sex, and gender identity
+  However, they advise against descriptors such as race, ethnicity, sex, and gender identity <!-- check-term-links: allow: a person's identity, not an equation -->
   "unless they are directly relevant" to the study [@nature2026ethics].
 
 If your journal leaves the choice to you,
@@ -38,4 +38,4 @@ give the same explanation
 if a reader would expect to see them.
 
 Ask participants only for what you have a reason to use,
-because each question takes their time and adds private data that you must protect.
+because each question takes their time and adds private data that you must protect. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->

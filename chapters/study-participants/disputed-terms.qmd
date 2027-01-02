@@ -13,7 +13,7 @@ Two examples were still in dispute when this section was written, in January 202
   It says that White people generally do not share one history and culture,
   or the experience of discrimination because of skin color.
   It adds that white supremacists capitalize "white",
-  so a news agency that did the same could seem to support their beliefs [@ap2020white].
+  so a news agency that did the same could seem to support their beliefs [@ap2020white]. <!-- check-term-links: allow: the everyday verb -->
 - **"Latino", "Latina", "Latine", and "Latinx":**
   "Latinx" and "Latine" avoid the masculine and feminine endings of Spanish.
   The AMA accepts both,

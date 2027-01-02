@@ -18,7 +18,7 @@ Readers should be able to tell who is in each group that a paper counts:
   Show them as groups of their own, such as "Black and White",
   or say that the groups overlap.
   The [Defining a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes) section gives both methods.
-- **Be as specific as the data allow.**
+- **Be as specific as the data allow.** <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
   "Puerto Rican" says more than "Hispanic".
   Do not guess a specific group from a broad one.
 
@@ -32,12 +32,12 @@ because it does not rank people by the size of their group or by their results. 
 Keep ordered categories, such as age bands, in their own order.
 
 A count of one or two people can let a reader identify them.
-Follow the rules of your ethics board or your data provider for small counts.
+Follow the rules of your ethics board or your data provider for small counts. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
 If you hide a count,
 say that you hid it and why,
 so that nobody reads the gap as zero.
 Check that a reader cannot work out the hidden count
-by subtracting the other counts from the total.
+by subtracting the other counts from the total. <!-- check-term-links: allow: the everyday word -->
 If you combine small groups instead,
 name each one in a note.
 
