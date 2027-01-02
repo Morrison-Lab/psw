@@ -193,7 +193,7 @@ Follow its link for the reasons and the exceptions.
   and then any remarks.
   Never define the general concept by listing its special cases.
 - [Check each definition for the common faults](defining-terms.qmd#common-pitfalls-to-avoid):
-  a term used in its own definition, vague words, no example,
+  a term used in its own definition, definitions that lead back to each other, vague words, no example,
   and a characteristic without its object, such as "the mode" with no "of the density function".
 - [Put each definition and each result in its Quarto div](defining-terms.qmd#using-theorem-environments-in-quarto),
   and choose the type of a result by its role.
