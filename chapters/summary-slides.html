@@ -253,7 +253,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2027-01-01 22:27:32 (PST)</p>
+  <p class="date">Last modified: 2027-01-01 22:54:22 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -750,7 +750,7 @@
 <li>Lay out separate panels as Quarto subfigures by default. When <code>ggplot2</code> panels share an axis or a legend, <a href="../chapters/figures-and-tables.html#combine-several-figures-with-patchwork">combine them with <code>patchwork</code></a> and label each panel.</li>
 <li><a href="../chapters/figures-and-tables.html#sec-3d-graphs">Pair a contour or level-set plot with a 3D plot of its function</a>, <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section --> and in the 3D plot draw the plane at the level, so the reader sees the level set as a slice of the surface. <!-- no-figure: a checklist entry, and the 3D graphs section links an example --></li>
 <li><a href="../chapters/figures-and-tables.html#summary-table-by-group">Give a summary table one column per group</a>, <!-- check-title-references: allow --> and one for all the groups together, when the text compares the groups. Show the number of <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation" class="cross-site-xref">observation</a>s in each column’s heading, and give the table its own label and caption.</li>
-<li><a href="../chapters/figures-and-tables.html#comparable-numbers">Line up the numbers in a table for comparison</a>: <!-- check-title-references: allow --> align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own or their differences could be due to chance, and keep one order in every table that lists the same groups.</li>
+<li><a href="../chapters/figures-and-tables.html#comparable-numbers">Line up the numbers in a table for comparison</a>: <!-- check-title-references: allow --> align them to the right, with the same number of decimal places down a column, and separate thousands with a comma. Order the rows by the numbers, unless the rows have an order of their own, their differences could be due to chance, <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction --> or the rows are groups by race, ethnicity, sex, or gender, and keep one order in every table that lists the same groups.</li>
 </ul>
 </section>
 <section class="slide level2">
@@ -775,6 +775,33 @@ When some values are missing, say whether the denominator includes them.</li>
 <li><a href="../chapters/reporting-statistics.html#interval-misreadings">Describe a confidence interval by its method</a>, not as the probability that it holds the true value or as a list of the only possible values. Judge how much uncertainty an estimate has by the interval’s width, not by whether it includes the null value. Compare two groups with an interval for their difference, not by whether their intervals overlap.</li>
 <li><a href="../chapters/reporting-statistics.html#bayesian-analysis">Report the model, the priors, the computation, the posterior, any decision rule, and the sensitivity to the priors</a> of a Bayesian analysis, and share the code and the data. Call its interval a credible interval.</li>
 <li><a href="../chapters/reporting-statistics.html#simulation-study">Report the aims, the data-generating processes, the estimands, the methods, and the performance measures</a> of a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study" class="cross-site-xref">simulation study</a>. Say why you chose each <a href="https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-population-parameter" class="cross-site-xref">parameter</a> value, sample size, and method, and which value of each performance measure would be ideal. Give the number of <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-replication" class="cross-site-xref">replications</a> and the reason for it. Give a <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-monte-carlo-standard-error" class="cross-site-xref">Monte Carlo standard error</a> for each performance estimate, or the largest one in the caption if they would crowd a table. For each method and each process, say how many replications gave no usable answer, and what you did with those replications. Share the code and the <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-seed" class="cross-site-xref">seed</a>, and name the software and its version. Limit each conclusion to the processes that you simulated, <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication --> and report the ones where the method that you recommend did worse as well as the ones where it did better.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h4 id="summary-study-participants">Study participants</h4>
+<ul>
+<li><a href="../chapters/study-participants.html#why-each-characteristic">Say in the Methods why you report each characteristic</a> of the participants, such as race, ethnicity, sex, or gender. If you did not record race or ethnicity, say so and give the reason.</li>
+<li><a href="../chapters/study-participants.html#sex-and-gender">Write “sex” or “gender” to match what the study recorded</a>. Quote the question and its answer choices, and count every answer, missing ones included. Name the groups to match: “female” and “male” for sex, “man”, “nonbinary”, and “woman” for gender. If the question mixed the two, say that you cannot tell which one a person answered about. If the study includes only one sex or gender, say so in the title and the abstract, and give the reason. Give each group’s results, <!-- check-term-links: allow: what a study found, not a mathematical result --> or explain your strong reason for leaving them out. If the study did not plan the comparison, put them in the supplement and do not present a difference as a finding. <!-- check-term-links: allow: an observed difference between groups, not the result of one subtraction --> Leave out results that could identify someone, <!-- check-term-links: allow: what a study found, not a mathematical result --> and say that you did.</li>
+<li><a href="../chapters/study-participants.html#who-assigned">Say how each person’s category was decided</a>: <!-- check-title-references: allow: the entry states the rule itself --> who chose it, what the choices were, where the choices came from, and which groups you combined. If you do not know one of these facts, say so. In a new study, ask the participants, or someone who knows a participant who cannot answer. Do not report a category that you worked out from a name, a photograph, or a voice as the person’s own.</li>
+<li><a href="../chapters/study-participants.html#name-every-group">Name every group</a>: <!-- check-title-references: allow: the entry states the rule itself -->
+<ul>
+<li>say who is in “other”, and keep “unknown” separate from it;</li>
+<li>compare named groups, not “White” with “non-White”, unless you give a reason and list the groups that you combined;</li>
+<li>count people who chose several categories;</li>
+<li>list the groups in alphabetical order, with “other” and “unknown” last, unless the categories have an order of their own;</li>
+<li>if you hide or combine a small count that could identify someone, say so.</li>
+</ul></li>
+<li><a href="../chapters/study-participants.html#words-for-people">Use words that describe people</a>: <!-- check-title-references: allow: the entry states the rule itself -->
+<ul>
+<li>“Black patients”, not “Blacks”;</li>
+<li>“race and ethnicity”, not “race/ethnicity”;</li>
+<li>“White”, not “Caucasian”;</li>
+<li>the groups’ names, not “minorities”.</li>
+</ul>
+If a source uses a word that you would not, quote it once and say which word replaces it.</li>
+<li><a href="../chapters/study-participants.html#disputed-terms">When guides disagree about a term, state your choice</a> in the Methods. Keep the name of a recorded category, unless the guides agree to avoid it, as with “Caucasian”. For everything else, follow the journal, then the participants’ own word, then one published guide.</li>
+<li><a href="../chapters/study-participants.html#explain-group-differences">Explain differences between groups without assuming a biological cause</a>. <!-- check-title-references: allow: the entry states the rule itself --> Name the causes that the data do not record, <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set --> do not use race or ethnicity in place of income or ancestry, and say why you chose the <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-reference-group" class="cross-site-xref">reference group</a>. For sex and gender, say whether the data can separate biological causes from social ones. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set --></li>
 </ul>
 </section>
 <section class="slide level2">

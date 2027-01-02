@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:27:32 (PST)
+Last modified: 2027-01-01 22:54:22 (PST)
 
 > **NOTE:**
 >
@@ -40,6 +40,7 @@ Each rule is in one of three groups:
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | 0 | 4 | 2 |
+| [Describing study participants](chapters/study-participants.llms.md) | 0 | 5 | 2 |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | 4 | 21 | 3 |
 | [Writing mathematics in sentences](chapters/mathematical-writing.llms.md) | 3 | 17 | 4 |
 | [Naming terms](chapters/naming-terms.llms.md) | 4 | 1 | 3 |
@@ -66,7 +67,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **246** | **154** |
+| **All chapters** | **158** | **251** | **156** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -172,6 +173,11 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing a literature review](chapters/literature-reviews.llms.md) | [Organize the review by question, not by study](chapters/literature-reviews.llms.md#organize-by-question) | Several paragraphs in a row that open with an author-year citation |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | [Compare the studies’ estimates, not their significance](chapters/literature-reviews.llms.md#compare-estimates) | A count of studies beside “significant” or “found no effect” |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | [Say what the studies leave unanswered](chapters/literature-reviews.llms.md#state-the-gap) | “Little is known” or “more research is needed” |
+| [Describing study participants](chapters/study-participants.llms.md) | [Say why you report each characteristic](chapters/study-participants.llms.md#why-each-characteristic) | A table of participants whose Methods give no reason for a characteristic |
+| [Describing study participants](chapters/study-participants.llms.md) | [Report sex or gender, whichever you recorded](chapters/study-participants.llms.md#sex-and-gender) | “gender” beside “male” and “female”, for a reader to judge |
+| [Describing study participants](chapters/study-participants.llms.md) | [Name every group](chapters/study-participants.llms.md#name-every-group) | “non-White”, or an “other” row with no note |
+| [Describing study participants](chapters/study-participants.llms.md) | [Use words that describe people](chapters/study-participants.llms.md#words-for-people) | “Caucasian”, “race/ethnicity”, or “Blacks” outside a quotation |
+| [Describing study participants](chapters/study-participants.llms.md) | [Explain differences between groups without assuming a biological cause](chapters/study-participants.llms.md#explain-group-differences) | A causal verb whose subject is race, sex, or gender, for a reader to judge |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Document order](chapters/manuscript-submission.llms.md#document-order) | Manuscript sections that are out of order |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Title page](chapters/manuscript-submission.llms.md#title-page) | A title page with a missing item |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Structured abstract](chapters/manuscript-submission.llms.md#structured-abstract) | An abstract with a missing heading, or with too many words |
@@ -400,6 +406,8 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | [Test your writing with a reader](chapters/inclusive-writing.llms.md#test-your-writing-with-a-reader) |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | [Choose the kind of review that your question needs](chapters/literature-reviews.llms.md#kind-of-review) |
 | [Writing a literature review](chapters/literature-reviews.llms.md) | [Enter every study in one table](chapters/literature-reviews.llms.md#study-table) |
+| [Describing study participants](chapters/study-participants.llms.md) | [Say how each person’s category was decided](chapters/study-participants.llms.md#who-assigned) |
+| [Describing study participants](chapters/study-participants.llms.md) | [State your choice when guides disagree about a term](chapters/study-participants.llms.md#disputed-terms) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Put the results in order](chapters/manuscript-submission.llms.md#put-the-results-in-order) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Order of the Discussion](chapters/manuscript-submission.llms.md#order-of-the-discussion) |
 | [Preparing a manuscript for submission](chapters/manuscript-submission.llms.md) | [Submission checklist](chapters/manuscript-submission.llms.md#submission-checklist) |

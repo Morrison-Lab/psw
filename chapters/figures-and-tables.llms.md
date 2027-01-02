@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:27:32 (PST)
+Last modified: 2027-01-01 22:54:22 (PST)
 
 > **NOTE:**
 >
@@ -476,7 +476,7 @@ Numbers are simpler to compare in a column than in a row ([Government Statistica
 - **Give every number in a column the same number of decimal places** when the column holds one quantity. Add a trailing zero where a number needs one.
 - **Use a font whose digits all have the same width**, if the format lets you choose. In a column that follows these three rules, ones sit under ones and tens under tens, so a longer positive number is always larger than a shorter one.
 - **Separate thousands with a comma:** write “21,198”, not “21198”, unless the journal asks for another separator.
-- **Order the rows by the numbers** that the text discusses, unless the rows have an order of their own, such as age groups or doses. An alphabetical order helps only a reader who looks up one row.
+- **Order the rows by the numbers** that the text discusses, unless the rows have an order of their own, such as age groups or doses. An alphabetical order helps only a reader who looks up one row. Groups by race, ethnicity, sex, or gender are an exception: the [Name every group](../chapters/study-participants.llms.md#name-every-group) section gives their order.
 - **Keep one order of rows.** When several tables list the same groups, choose one order and keep it in all of them.
 
 A table that has [one column per group](#summary-table-by-group) follows these rules in part. Each of its rows holds a different variable, so its rows keep the order in which the text discusses the variables.
