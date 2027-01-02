@@ -1,0 +1,100 @@
+<!-- check-page-figures: allow: the text is about the wording of sentences, which no figure would show -->
+A comparison has two sides:
+the one that you describe, and the one that you compare it with.
+A word such as "higher", "better", or "faster" is incomplete without the second side,
+just as a [relational noun](#relational-nouns) is incomplete without its object.
+When the second side is missing,
+the reader has to guess what it is [@perelman1998mayfield, sec. 6.14.2].
+
+Check each comparison for three faults:
+
+- **The second side is missing.**
+  Add the second side after "than", "as", or "with".
+  A word such as "improved" can compare a group with its own past or with another group,
+  so say which one you mean.
+  A superlative needs the group that it was chosen from,
+  as in "the heaviest of the 71 chicks".
+- **The two sides are different kinds of quantity or object.**
+  Compare a weight with a weight, not with a group of chicks.
+  To fix a mismatch, repeat the noun on the second side.
+  If the noun is in the same clause, "that of" or "those of" can replace the noun.
+- **The second side has two readings.**
+  Add a short verb such as "did",
+  or repeat the words that the two sides share [@perelman1998mayfield, sec. 6.14.3].
+
+You can leave out the second side in three cases:
+
+- **The text already names the second side.**
+  The name is in the sentence that makes the comparison or in the sentence before,
+  and the reader has nothing else to choose from,
+  as in "The old method took 40 seconds, and the new method was faster."
+- **The sentence ties the comparison to a change.**
+  The second side is then the state before the change,
+  as in "The reaction runs faster as the temperature rises."
+- **The words are a fixed phrase that compares nothing.**
+  One such phrase is "higher education".
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-missing-second-side}
+
+## Naming the group that the casein group is compared with
+
+<!-- no-figure: the example compares the wording of two sentences -->
+<!-- From aggregate(weight ~ feed, chickwts, mean) in R: casein 323.6, horsebean 160.2, sunflower 328.9. -->
+
+The [`chickwts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/chickwts.html) in R
+give the weights of 71 chicks,
+six weeks after the chicks were randomly allocated to six feed supplements.
+Each group is named for its supplement.
+
+> ❌ The casein group had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight.
+>
+> ✅ The casein group had a higher sample mean weight than the horsebean group did.
+
+A reader of the ❌ version may assume that the casein group came out ahead of all five other groups.
+The casein group did not:
+the sample mean weight was 324 g in the casein group,
+160 g in the horsebean group, and 329 g in the sunflower group.
+The ✅ version claims only what the data show.
+
+:::
+
+<!-- check-example-placement: allow: the example illustrates the same writing rule as the example before it -->
+::: {#exm-unlike-sides}
+
+## Comparing a weight with a weight
+
+<!-- no-figure: the example compares the wording of two sentences -->
+
+The groups are the ones in @exm-missing-second-side.
+
+> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) weight of the casein group was higher than the horsebean group.
+>
+> ✅ The sample mean weight of the casein group was higher than that of the horsebean group.
+
+The ❌ version compares a weight with a group of chicks.
+In the ✅ version, "that of" stands for "the sample mean weight of",
+so both sides are weights.
+
+:::
+
+<!-- check-example-placement: allow: the example illustrates the same writing rule as the examples before it -->
+::: {#exm-two-readings-of-than}
+
+## Separating two readings of "than"
+
+<!-- no-figure: the example compares the wording of three sentences -->
+
+> ❌ The reviewers trusted the simulation more than the authors.
+>
+> ✅ The reviewers trusted the simulation more than the authors did.
+>
+> ✅ The reviewers trusted the simulation more than they trusted the authors.
+
+In the ❌ version,
+the authors could be people who trusted the simulation
+or people whom the reviewers trusted.
+Each ✅ version adds a verb,
+so only one reading remains.
+
+:::
