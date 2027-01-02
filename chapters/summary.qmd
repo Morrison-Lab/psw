@@ -1934,6 +1934,80 @@ wherever it differs from them.
   send the journalist the correct sentence and its source,
   and correct your own text openly.
 
+{{< slidebreak >}}
+
+### Survey questions {#summary-survey-questions}
+
+- [Ask only what respondents can answer](survey-questions.qmd#answerable-questions). <!-- check-title-references: allow: the entry states the rule itself -->
+  Name the analysis that will use each question,
+  or leave the question out.
+  Ask about what people do or what they think, whichever you study.
+  Ask for facts that they know, in the units that they use,
+  and about a shorter time for small injuries than for serious ones.
+- [Ask one question at a time](survey-questions.qmd#one-question-at-a-time). <!-- check-title-references: allow: the entry states the rule itself -->
+  Split a question
+  if a person could answer its parts differently.
+  Look for "and", a reason inside an opinion, a condition inside a yes-or-no question, and two time frames.
+  Ask about a condition first,
+  and ask the second question only of the people whom it fits.
+  A list of items may stay in one question
+  when you need only one answer about "any of these".
+- [Use words that every respondent knows](survey-questions.qmd#respondents-words). <!-- check-title-references: allow: the entry states the rule itself -->
+  Replace technical words, vague words, abbreviations, and symbols,
+  and keep the question short.
+  Reword a question in which "yes" would mean "no".
+  Put every instruction and definition before the question mark.
+- [Do not suggest an answer](survey-questions.qmd#no-suggested-answer). <!-- check-title-references: allow: the entry states the rule itself -->
+  Do not open with "Don't you".
+  If people can be for or against a plan,
+  name both sides.
+  Choose words that carry neither approval nor blame,
+  or describe what the policy does.
+  Give several different examples or none,
+  say that others count,
+  and test them.
+- [Ask for an amount, not for agreement](survey-questions.qmd#amount-not-agreement): <!-- check-title-references: allow: the entry states the rule itself -->
+  "How important is it?", not "Do you agree that it is important?"
+  Label about five choices in words,
+  from the least to the most or from the most negative to the most positive.
+  Agreement may be the better choice
+  when you compare with earlier answers to the same sentence,
+  or when the sentence says what people should do.
+- [Give every answer exactly one place among the choices](survey-questions.qmd#one-place-for-each-answer):
+  no overlaps, no gaps, and defined amounts.
+  Offer "never", "I don't know", "does not apply", or "no opinion" where one could be true,
+  and keep the last three apart from the middle of a scale.
+  If more than one choice can be true,
+  say "Choose all that apply"
+  before the question.
+  If respondents know the number
+  and would not refuse to give it,
+  ask for it instead.
+- [Try the questions on people like your respondents](survey-questions.qmd#try-the-questions). <!-- check-title-references: allow: the entry states the rule itself -->
+  Ask them to answer, to restate the question, and to say how they arrived at the answer.
+  Change or delete each question that they read differently from you,
+  and test the changed ones on new people.
+  Then try the whole survey on a small group.
+  Test borrowed and translated questions too.
+- [Keep the wording and the order the same when you compare answers](survey-questions.qmd#same-wording-and-order). <!-- check-title-references: allow: the entry states the rule itself -->
+  If a better question exists,
+  decide whether it or the comparison matters more,
+  and report your choice.
+  If you need both,
+  assign each version to some people at random.
+  To balance the effects of order,
+  assign the order at random in every group,
+  and record which order each person got.
+  Put questions that may embarrass or upset people near the end,
+  unless you must match an earlier survey.
+- [Report the exact questions](survey-questions.qmd#report-the-questions), <!-- check-title-references: allow: the entry states the rule itself -->
+  with their choices, order, language, dates, and source,
+  how people answered them,
+  what you changed in them,
+  how you tested them,
+  and how many people you invited and how many answered each one.
+  Report what people said, not what you conclude about them.
+
 # The writing process {#thinking}
 
 - [Write the question down first](writing-to-think.qmd#write-the-question-down-first): <!-- check-title-references: allow: the entry states the rule itself -->

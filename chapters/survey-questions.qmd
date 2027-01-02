@@ -1,0 +1,91 @@
+---
+title: "Writing survey questions"
+format:
+  html: default
+  revealjs:
+    output-file: survey-questions-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: survey-questions-handout.pdf
+  docx:
+    output-file: survey-questions.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of questions, which no figure shows -->
+
+A survey question asks for one fact or one opinion
+from people whom its writer will mostly never meet.
+The people who answer a survey are its respondents.
+Most respondents read or hear each question once,
+and they often have nobody to ask what it means.
+If they understand a question differently from its writer,
+their answers measure the wrong quantity,
+and no later analysis can show what they would have said to a clearer question.
+
+The rules below hold for questions on paper, on a screen, and from an interviewer.
+They do not say how to choose the respondents,
+or how to build a score from several questions.
+Questions about race, ethnicity, sex, and gender have rules of their own,
+which depend on the country and the purpose of the survey.
+Ask your ethics board and your funder which rules apply
+before you write such a question.
+
+Much of the advice comes from three reviews or guides
+and from two reports on testing draft questions with respondents:
+
+- a catalog of 48 ways in which a questionnaire can go wrong [@choi2005catalog];
+- a guide to developing questionnaires for research on medical education [@artino2014questionnaires];
+- a review of 20 experiments on questions that ask for agreement [@dykema2022agree];
+- a report on testing questions about menstrual cycles [@mahalingaiah2020cognitive];
+- a report on testing questions about child development in six countries [@cappa2021ecdi].
+
+The quoted questions come from real surveys and from these publications.
+Each one has its source beside it.
+Where a question is ours, the text says so.
+
+# Decide what to ask
+
+## Ask only what respondents can answer {#answerable-questions}
+
+{{< include survey-questions/answerable-questions.qmd >}}
+
+## Ask one question at a time {#one-question-at-a-time}
+
+{{< include survey-questions/one-question-at-a-time.qmd >}}
+
+# Word the question
+
+## Use words that every respondent knows {#respondents-words}
+
+{{< include survey-questions/respondents-words.qmd >}}
+
+## Do not suggest an answer {#no-suggested-answer}
+
+{{< include survey-questions/no-suggested-answer.qmd >}}
+
+# Write the answer choices
+
+## Ask for an amount, not for agreement {#amount-not-agreement}
+
+{{< include survey-questions/amount-not-agreement.qmd >}}
+
+## Give every answer exactly one place {#one-place-for-each-answer}
+
+{{< include survey-questions/one-place-for-each-answer.qmd >}}
+
+# Test, compare, and report the questions
+
+## Try the questions on people like your respondents {#try-the-questions}
+
+{{< include survey-questions/try-the-questions.qmd >}}
+
+## Keep the wording and the order the same when you compare answers {#same-wording-and-order}
+
+{{< include survey-questions/same-wording-and-order.qmd >}}
+
+## Report the exact questions {#report-the-questions}
+
+{{< include survey-questions/report-the-questions.qmd >}}

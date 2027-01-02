@@ -1,0 +1,40 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+A reader cannot judge an answer without the question.
+Give these facts in the Methods or the supplement:
+
+- the exact words of each question, with its introduction and its choices;
+- the order of the questions;
+- the language, the dates, and whether people answered on paper, on a screen, or to an interviewer;
+- the source of each question that you borrowed,
+  and every change that you made to it;
+- how you tested the questions,
+  and what you changed;
+- how many people you invited,
+  and how many answered each question.
+
+Beside each finding, quote the question.
+Report what people said, not what you conclude about them.
+
+::: {#exm-students-who-never-smoke}
+
+# Reporting an answer about smoking
+
+<!-- no-figure: the example compares two sentences about one table of counts -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+<!-- The counts are from R: table(MASS::survey$Smoke, useNA = "always"): 11 Heavy, 189 Never, 19 Occas, 17 Regul, 1 NA; 189/236 = 80.1%. -->
+
+The [`survey` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/survey.html) in the R package MASS
+hold the answers of 237 statistics students at the University of Adelaide.
+
+> ❌ Of the students, 80% do not smoke.
+>
+> ✅ Of the 236 students with a recorded answer about smoking, 189 (80%) are recorded as "Never".
+> The other categories are "Occas" (occasionally), "Regul" (regularly), and "Heavy".
+> The documentation does not quote the question,
+> and it does not say how much smoking each category covers.
+> One student has no recorded answer.
+
+The ❌ version turns an answer into a fact about the students.
+The ✅ version tells the reader what was recorded and what is unknown.
+
+:::

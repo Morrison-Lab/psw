@@ -1,0 +1,69 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+For each true answer that a respondent could have,
+there should be one choice that fits it, and only one.
+
+::: {#exm-how-often-you-exercise}
+
+# Defining how often a person exercises
+
+<!-- no-figure: the example compares two lists of choices -->
+<!-- check-example-placement: allow: the example illustrates the rule just above it, which is not a definition or a result -->
+
+@choi2005catalog give the ❌ choices.
+We adapted the ✅ choices from theirs:
+
+> ❌ How often do you exercise?
+>
+> - Regularly
+> - Occasionally
+>
+> ✅ How often do you exercise?
+>
+> - Never
+> - Less than once a week
+> - Once a week
+> - Twice a week or more often
+
+A person who exercises every Sunday could choose either of the ❌ answers.
+Only one of the ✅ answers fits that person.
+
+:::
+
+{{< slidebreak >}}
+
+Before you accept a list of choices, make six checks:
+
+- **Every answer has a place.**
+  Include "none" or "never" where it can be true.
+  Parents in one test could answer only "yes" or "no"
+  when asked whether their child was ever too sick to play.
+  Some parents whose child had been ill now and then answered "no",
+  because "yes" seemed to say that the child was sickly [@cappa2021ecdi].
+  A choice such as "on a few days in the last month" would have given them a place.
+- **No gaps.**
+  The choices "once per month" and "once per week" leave no place for twice a month [@choi2005catalog].
+- **No overlaps.**
+  The choices "5 or less" and "5-25" both fit a person
+  who smokes 5 cigarettes a day [@choi2005catalog].
+- **Amounts are defined.**
+  Write "twice a week or more often", not "regularly".
+  Words such as "sometimes" will do
+  only when people cannot count,
+  as with a child's moods.
+- **People who cannot answer have a place.**
+  Offer "I don't know" for a fact that some people may not know,
+  "does not apply" for a question that may not fit everyone,
+  and "no opinion" for a topic that some people may not have thought about.
+  Keep these choices apart from the middle of a scale.
+- **Several true answers are allowed for.**
+  If more than one choice can be true,
+  say "Choose all that apply"
+  before the question.
+
+If respondents know the number, such as how many children they have,
+ask for it,
+and leave out the choices.
+You can group the numbers later,
+but you cannot recover a number from a group such as "3 or more" [@choi2005catalog].
+Offer groups
+if people might refuse to give the number, as with income.

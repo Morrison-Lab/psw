@@ -1,0 +1,66 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+<!-- check-page-figures: allow: the definition names a kind of question, which no figure shows -->
+Word each question
+so that a respondent cannot tell which answer you hope for.
+
+::: {#def-leading-question}
+
+# Leading question
+
+<!-- check-informal-definitions: allow: every word in this definition is an everyday one -->
+<!-- no-figure: a kind of question, which the next example shows -->
+<!-- def-prose-ok: a kind of question, which has no mathematical form -->
+A **leading question** is a question
+whose wording suggests a particular answer
+[@choi2005catalog; @wikipedia_leading_question; @wiktionary_leading_question].
+
+:::
+
+::: {#exm-exercise-such-as-cycling}
+
+# Asking about exercise without steering the answer
+
+<!-- no-figure: the example compares the wording of two questions -->
+
+@choi2005catalog quote the ❌ question,
+and note that it will probably make people think only of cycling.
+The ✅ version is ours:
+
+> ❌ Do you do physical exercise, such as cycling?
+>
+> ✅ The next question is about physical exercise.
+> Count any activity that makes you breathe harder than usual,
+> whether you do it at work, at home, or for sport.
+> In the last 7 days, on how many days did you do physical exercise?
+
+:::
+
+{{< slidebreak >}}
+
+Check for four ways to suggest an answer:
+
+- **Opening with "Don't you".**
+  @choi2005catalog say that "Don't you agree that" leads people to answer "no".
+- **Naming one side.**
+  If people can be for or against a plan,
+  name both sides,
+  as in our example "Do you support or oppose the new clinic hours?"
+  A question about an amount needs no second side
+  when its choices start at "not at all", "none", or "never",
+  or when it asks for a number.
+- **Using a word that carries approval or blame.**
+  In one US survey, 23% of the public said
+  that the country spent too little on "welfare",
+  but 64% said
+  that it spent too little on "assistance to the poor".
+  The two names were meant to describe the same policy.
+  (We read about this survey in @magelssen2016wording, not in its own report.)
+  If no name is neutral,
+  describe what the policy does.
+- **Giving one example.**
+  One example narrows the question to that example.
+  If respondents need examples to understand a question,
+  give several that differ,
+  and say that others count.
+  Then [test them](#try-the-questions),
+  because examples that help some people can mislead others [@cappa2021ecdi].
