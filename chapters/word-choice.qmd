@@ -588,6 +588,12 @@ Keep a pronoun whose nearest noun phrase is the one you mean:
 
 {{< slidebreak >}}
 
+## Replace "since", "as", or "while" when it has two readings {#since-as-while}
+
+{{< include word-choice/since-as-while.qmd >}}
+
+{{< slidebreak >}}
+
 ## Refer to a place in the document by its label
 
 Do not use "above" or "below" for a position in a document.

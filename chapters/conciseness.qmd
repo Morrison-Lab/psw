@@ -119,6 +119,9 @@ Strunk's examples of expressions that waste words:
 - "used for fuel purposes" → "used for fuel"
 - "in a hasty manner" → "hastily"
 - "owing to the fact that" → "since"
+  (but write "because"
+  when the sentence could also state a time,
+  as the [Replace "since", "as", or "while" when it has two readings](word-choice.qmd#since-as-while) section explains)
 - "the fact that he had not succeeded" → "his failure"
 - "His brother, who is a member of the same firm" → "His brother, a member of the same firm"
 

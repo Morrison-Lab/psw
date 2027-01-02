@@ -1,0 +1,101 @@
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+
+Three common words can state a time,
+and each of them can also state a reason or a contrast: <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
+
+- **"Since"** can mean "after" or "because".
+- **"As"** can mean "during the time that" or "because".
+- **"While"** can mean "during the time that" or "although".
+
+To test a sentence, put each meaning in place of the word.
+If the reader could believe either version,
+write the meaning that you intend:
+
+- **A time:** write "after", "ever since", "during the time that", or "at the same time".
+- **A reason or a cause:** write "because".
+- **A contrast:** write "but" or "although". <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
+
+Write "because" for a cause
+only when you can support the [causal claim](manuscript-submission.qmd#causal-claims). <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
+When you know only the order of two events, <!-- check-term-links: allow: happenings in order, not events in a sample space -->
+write "after".
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-since-two-readings}
+
+### Separating the order of events from their cause
+
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+<!-- From aggregate(drivers ~ law, as.data.frame(Seatbelts), mean) in R: 1717.8 before (169 months), 1321.7 after (23 months). -->
+
+R's [`Seatbelts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UKDriverDeaths.html)
+count the car drivers killed or seriously injured in Great Britain in each month from 1969 to 1984.
+A law that made drivers wear seat belts took effect on 31 January 1983.
+The [sample mean](defining-terms.qmd#def-sample-mean) was 1,718 drivers a month in the 169 months before the law
+and 1,322 drivers a month in the 23 months after it.
+
+> ❌ Since the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
+>
+> ✅ After the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
+
+A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
+The ✅ version claims only that the fall came after the law,
+which the two numbers show.
+A writer who means a cause would write "because", <!-- check-term-links: allow: the verb "to mean", not a mean -->
+state the assumptions behind the claim,
+and give evidence that no other change explains the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
+
+:::
+
+<!-- check-example-placement: allow: the example illustrates the same writing rule as the example before it -->
+
+::: {#exm-while-two-readings}
+
+### Separating a time from a contrast
+
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+
+A lab has one scale.
+
+> ❌ While one team calibrated the scale, the other team weighed the chicks.
+>
+> ✅ One team calibrated the scale, and at the same time the other team weighed the chicks.
+>
+> ✅ One team calibrated the scale, but the other team weighed the chicks.
+
+The first ✅ version warns the reader
+that some chicks may have been weighed before the calibration was finished.
+The second ✅ version says only that the teams had different jobs.
+
+:::
+
+Keep the word
+when only one meaning fits:
+
+- "Days since birth" can only be a time.
+- In a report on a feeding experiment,
+  "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
+
+Also keep "as"
+when it ties one change to another,
+as in "The reaction runs faster as the temperature rises".
+In that sentence, "as" says that the speed and the temperature rise together,
+whether or not one change causes the other.
+
+Guides disagree about whether "since" can state a reason.
+The Mayfield Handbook keeps "since" for a time,
+because "because" states a cause more clearly [@perelman1998mayfield, "because/since"].
+Google's style guide does the same,
+because "since" is ambiguous [@google2025style, entry "since"].
+Google's guide treats "as" in the same way [@google2025style, entry "as"],
+and it does not allow "while" for a contrast [@google2025style, entry "while"]. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
+Merriam-Webster accepts both "since" and "as" for a reason,
+because the rest of the sentence usually shows which meaning is intended.
+Merriam-Webster also warns that "as" draws more criticism,
+and recommends "because"
+when you are in doubt [@merriam_since_as_because].
+For "since" and "as", this book follows Merriam-Webster:
+a sentence with only one reading needs no change.
+The book applies the same test to "while".
+If your journal keeps these words for a time, follow the journal.
