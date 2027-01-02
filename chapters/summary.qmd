@@ -931,7 +931,7 @@ Follow its link for the reasons and the exceptions.
 - [Name both sides of a comparison](grammar.qmd#name-both-sides): <!-- check-title-references: allow: the entry states the rule itself -->
   say what a word such as "higher" or "better" compares with.
   Leave out the second side only in three cases:
-  the sentence that makes the comparison, or the sentence before, names that side and no other candidate,
+  the comparison's own sentence or the one before names that side and no other candidate,
   the sentence ties the comparison to a change, as in "faster as the temperature rises",
   or the words are a fixed phrase, such as "higher education".
   For a word such as "improved",
