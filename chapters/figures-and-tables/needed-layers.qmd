@@ -1,0 +1,232 @@
+<!-- check-sources-record: allow: a section of an existing chapter, not a new page -->
+
+Most graphs are built from layers on the same axes, <!-- check-term-links: allow: plots of data, not graphs of functions -->
+such as dots, a line, a shaded band, or text that marks a value.
+Each layer adds something to look at and something to explain.
+So draw a layer only
+when it shows part of the figure's message that no other layer shows.
+The axes, their labels, and the key are not layers in this sense, <!-- check-term-links: allow: text printed on a graph, not the defined term -->
+because the reader needs them to read every layer.
+@rougier2014 [rule 8] call visual elements that do not improve the message "chartjunk", <!-- check-term-links: allow: parts of a picture, not elements of a set -->
+and Strunk compares a needless word to an unnecessary line in a drawing [@strunk1920elements, rule 13].
+
+To decide what to draw:
+
+1. State the figure's message in one sentence.
+2. For each layer, say what the reader learns from it.
+3. Compare that with the message, and with what the other layers show.
+
+Leave a layer out in two cases:
+
+- **It repeats another layer.**
+  A reader who looks for a meaningful difference between the two layers finds none. <!-- check-term-links: allow: the everyday word, not a subtraction -->
+- **It is about something else.**
+  One sign is a layer that needs several sentences of caption,
+  when none of those sentences is about the figure's message.
+  If the reader needs that other subject, give it a figure of its own.
+
+Saying what a layer means, in [the key](#key-every-encoding) or in the caption, <!-- check-term-links: allow: a verb here, not an average -->
+does not show that the figure needs the layer.
+
+Some layers look like repeats and are not:
+
+- **[Data](@sds:def-data-set) under the line of a [fitted model](@sds:def-fitted-model):** the dots [show the data](#sec-show-in-a-figure),
+  and the line shows the model's [prediction](@lds:def-predicted-value)s.
+- **A [confidence band](https://en.wikipedia.org/wiki/Confidence_and_prediction_bands) around a line:** the band shows how precise the line is.
+- **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes. <!-- check-term-links: allow: computed without simulation, not an exact confidence interval -->
+
+A line type, a shape, or a direct label that repeats what a color says is a second cue, <!-- check-term-links: allow: text printed on a graph, not the defined term -->
+not a second layer.
+Keep it,
+because it helps a reader who cannot tell the colors apart.
+
+Writers and reviewers ask the same question of each layer in the rendered figure:
+what does this layer show that the reader would miss without it?
+
+::: {#exm-needed-layers}
+
+# Exact values, with and without simulated ones
+
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+
+The message of @fig-needed-layers is that
+a [polynomial](@mds:def-polynomial) model of higher [degree](@mds:def-polynomial-degree)
+has less [squared](@mds:def-square) [bias](@lds:def-bias) and more [variance](@lds:def-variance).
+The [data](@sds:def-data-set) are simulated,
+because the bias can be computed only when the true mean of the [outcome](@pds:def-outcome) is known.
+A draft of a figure in lds had the fault that the first panel shows (lds#4556).
+
+- ❌ The first panel draws the exact values as lines, <!-- check-term-links: allow: computed without simulation, not an exact confidence interval -->
+  and [estimate](@sds:def-estimate)s from 200 simulated [training set](@lds:def-training-set)s as dots.
+  Most dots lie on or near their lines,
+  so they show nothing new.
+  Only the dots for the squared bias at degrees 5 and 6 lie far above their line.
+  The caption would need several more sentences to say why:
+  the average of 200 [fitted model](@sds:def-fitted-model)s misses the [average fit](@lds:def-average-fit) over all training sets by a [random](@pds:def-random) amount,
+  and squaring that amount adds, on average, 1/200 of the variance to the estimate of the squared bias.
+  Those sentences are about the simulation, not about the degree.
+- ✅ The second panel draws only the lines.
+  The reader sees the squared bias fall and the variance rise.
+
+```{r}
+#| label: fig-needed-layers
+#| fig-cap: >-
+#|   The lines alone show that the squared bias falls and the variance rises as
+#|   the degree of a polynomial model rises, and the dots add nothing to that
+#|   message. Each model is fitted by [least squares](@lads:def-least-squares)
+#|   to 10 [observation](@sds:def-observation)s, and each value is an average
+#|   over 61 evenly spaced [input](@pds:def-input)s. Lines are exact values, and
+#|   the dots in the first panel are estimates from 200 simulated training sets.
+#| fig-subcap:
+#|   - "❌ Exact and simulated values."
+#|   - "✅ Exact values only."
+#| fig-alt:
+#|   - >-
+#|     Line chart with a logarithmic vertical axis and degrees 0 to 6. The line
+#|     for the squared bias falls from about 0.4 to about 0.000002, and the line
+#|     for the variance rises from 0.001 to about 0.007. Dots lie on or near
+#|     both lines, except at degrees 5 and 6, where the dots for the squared
+#|     bias are far above their line, at more than 10 times its value.
+#|   - >-
+#|     Line chart of the same two lines on the same axes, with no dots.
+#| layout-ncol: 2
+#| fig-width: 4.5
+#| fig-height: 4.2
+#| echo: false
+
+# the simulated world: a wavy true mean, and normal noise around it
+noise_sd <- 0.1
+n_sets <- 200
+inputs <- seq(
+  from = 0.05,
+  to = 0.95,
+  length.out = 10
+)
+grid <- seq(
+  from = 0.05,
+  to = 0.95,
+  length.out = 61
+)
+input_means <- 0.55 - 0.9 * inputs + 0.6 * sin(6 * inputs)
+grid_means <- 0.55 - 0.9 * grid + 0.6 * sin(6 * grid)
+
+# one column of outcomes for each training set
+set.seed(1)
+n_outcomes <- length(inputs) * n_sets
+noise <- rnorm(n_outcomes, sd = noise_sd)
+noise_by_set <- matrix(noise, ncol = n_sets)
+outcomes <- input_means + noise_by_set
+
+# squared bias and variance at each degree, averaged over the grid.
+# A least-squares prediction is a weighted sum of the outcomes, so its exact
+# mean and variance follow from the weights.
+degrees <- 0:6
+result_template <- numeric(4)
+results <- vapply(
+  degrees,
+  \(degree) {
+    powers <- 0:degree
+    input_powers <- outer(inputs, powers, FUN = "^")
+    grid_powers <- outer(grid, powers, FUN = "^")
+    cross_products <- crossprod(input_powers)
+    transposed_powers <- t(input_powers)
+    coefficient_weights <- solve(cross_products, transposed_powers)
+    weights <- grid_powers %*% coefficient_weights
+    squared_weight_sums <- rowSums(weights^2)
+    average_fit <- weights %*% input_means
+    fits <- weights %*% outcomes
+    simulated_average <- rowMeans(fits)
+    exact_squared_bias <- mean((average_fit - grid_means)^2)
+    exact_variance <- noise_sd^2 * mean(squared_weight_sums)
+    simulated_squared_bias <- mean((simulated_average - grid_means)^2)
+    simulated_variance <- mean((fits - simulated_average)^2)
+    c(
+      exact_squared_bias,
+      exact_variance,
+      simulated_squared_bias,
+      simulated_variance
+    )
+  },
+  result_template
+)
+exact_squared_bias <- results[1, ] # nolint: base_subset_linter. a matrix
+exact_variance <- results[2, ] # nolint: base_subset_linter. a matrix
+simulated_squared_bias <- results[3, ] # nolint: base_subset_linter. a matrix
+simulated_variance <- results[4, ] # nolint: base_subset_linter. a matrix
+
+# stop the build if a claim in the text, the caption, or the alt text is false
+bias_ratio <- simulated_squared_bias / exact_squared_bias
+variance_ratio <- simulated_variance / exact_variance
+bias_steps <- diff(exact_squared_bias)
+variance_steps <- diff(exact_variance)
+close_ratios <- c(bias_ratio[degrees < 5], variance_ratio)
+ratio_errors <- abs(close_ratios - 1)
+first_values <- c(exact_squared_bias[[1]], exact_variance[[1]]) |>
+  signif(digits = 1)
+last_values <- c(exact_squared_bias[[7]], exact_variance[[7]]) |>
+  signif(digits = 1)
+stopifnot(
+  bias_steps < 0,
+  variance_steps > 0,
+  bias_ratio[degrees >= 5] > 10,
+  ratio_errors < 0.1,
+  first_values == c(0.4, 0.001),
+  last_values == c(0.000002, 0.007)
+)
+
+# column names that label the axes
+exact_values <- c(exact_squared_bias, exact_variance)
+simulated_values <- c(simulated_squared_bias, simulated_variance)
+repeated_degrees <- rep(degrees, times = 2)
+quantity_names <- c("Squared bias", "Variance")
+n_degrees <- length(degrees)
+repeated_names <- rep(quantity_names, each = n_degrees)
+plot_data <- tibble::tibble(
+  `Degree of the polynomial` = repeated_degrees,
+  `Average\nover the\ninputs\n(log scale)` = exact_values,
+  simulated = simulated_values,
+  Quantity = repeated_names
+)
+
+# plain numbers on the axis, and a horizontal axis title,
+# which is easier to read than a rotated one
+tick_values <- c(0.000001, 0.0001, 0.01, 1)
+tick_labels <- c("0.000001", "0.0001", "0.01", "1")
+axis_limits <- c(0.000001, 1)
+horizontal_title <- ggplot2::element_text(
+  angle = 0,
+  vjust = 0.5
+)
+
+exact_lines <- plot_data |>
+  ggplot2::ggplot() +
+  ggplot2::aes(
+    x = `Degree of the polynomial`,
+    y = `Average\nover the\ninputs\n(log scale)`,
+    color = Quantity,
+    linetype = Quantity
+  ) +
+  ggplot2::geom_line(linewidth = 0.9) +
+  ggplot2::scale_x_continuous(
+    breaks = degrees # check-unexplained-choices: allow
+  ) +
+  ggplot2::scale_y_log10(
+    breaks = tick_values, # check-unexplained-choices: allow
+    labels = tick_labels,
+    limits = axis_limits
+  ) +
+  ggplot2::scale_color_brewer(palette = "Dark2") +
+  ggplot2::theme_bw(base_size = 12) +
+  ggplot2::theme(
+    legend.position = "bottom",
+    axis.title.y = horizontal_title
+  )
+
+# the first panel adds the layer that the figure does not need
+simulated_dots <- ggplot2::aes(y = simulated)
+exact_lines + ggplot2::geom_point(simulated_dots, size = 2)
+
+exact_lines
+```
+
+:::

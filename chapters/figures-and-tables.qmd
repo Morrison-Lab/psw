@@ -38,6 +38,10 @@ and the [Preparing a manuscript for submission](manuscript-submission.qmd) chapt
 
 {{< include figures-and-tables/scientific-figures.qmd >}}
 
+## Draw only the layers that the message needs {#sec-needed-layers}
+
+{{< include figures-and-tables/needed-layers.qmd >}}
+
 ## Match sizes on the page to the numbers {#sec-misleading-scales}
 
 {{< include figures-and-tables/misleading-scales.qmd >}}
