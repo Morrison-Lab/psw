@@ -8,7 +8,9 @@
 A nonzero number is in **scientific notation** when it is written as the product of two numbers:
 
 - a number whose [absolute value](@mds:def-absolute-value) is at least 1 and less than 10;
-- a [power](@mds:def-power-integer) of 10 whose [exponent](@mds:def-power-exponent) is an [integer](@mcs:def-integers) [@wikipedia_scientific_notation].
+- a [power](@mds:def-power-integer) of 10 whose [exponent](@mds:def-power-exponent) is an [integer](@mcs:def-integers)
+  [@wikipedia_scientific_notation;
+  @wiktionary_scientific_notation].
 
 <!-- no-figure: a way to write a number has nothing to plot -->
 <!-- def-prose-ok: the definition describes how a number is typed, no shared macro names its two parts, and the example after it shows the form -->
@@ -35,7 +37,9 @@ because 32 is not less than 10.
 A digit of a written number is a **significant digit**
 when it reports something that the writer knows about the value,
 and does not only show the place of the other digits
-[@wikipedia_significant_figures; @thompson2008si, section 7.9].
+[@wikipedia_significant_figures;
+@wiktionary_significant_digit;
+@thompson2008si, section 7.9].
 
 <!-- no-figure: a way to read a number has nothing to plot -->
 <!-- def-prose-ok: the definition describes how a number is written, and the example after it shows the count -->
@@ -73,7 +77,7 @@ Otherwise, take the first of these steps that works:
 3. **Write a power of ten.**
    Use [scientific notation](#def-scientific-notation) when neither step works.
    An electron has a mass of $9.11 \times 10^{-31}$ kg [@wikipedia_scientific_notation], <!-- check-term-links: allow: the mass of an object, not a probability mass --> <!-- check-hardcoded-values: allow: a physical constant -->
-   and few readers know a unit that is small enough for it.
+   and no everyday unit is small enough for it.
 
 When you write a power of ten:
 
