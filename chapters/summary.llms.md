@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:07:12 (PST)
+Last modified: 2027-01-01 22:27:32 (PST)
 
 > **NOTE:**
 >
@@ -711,7 +711,28 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
 
 ## 4.7 Other audiences
 
-### 4.7.1 Talks and posters
+### 4.7.1 Instructions
+
+- [List what the reader needs before the first step](../chapters/instructions.llms.md#before-the-first-step):
+  - the purpose, and when not to use the instructions;
+  - every item that the task uses, with its size or amount, and with its maker and model unless you know that another one would work as well;
+  - how many people the task needs, and what they must already know how to do;
+  - how long the task takes, with each long wait;
+  - what must be done earlier, and how much earlier.
+
+  Compare the list with the steps. Turn a condition that can only be checked during the task into a step, and say what to do if the condition fails.
+- [Give every detail that could change the outcome](../chapters/instructions.llms.md#details-that-matter). Replace a word that hides a choice, such as “briefly”, with one of these:
+  - a number and its unit;
+  - the smallest and the largest value that you accept;
+  - a sign that the reader can see, hear, or feel.
+
+  Leave out a detail that could not change the outcome. If a reader may be tempted to skip a detail, give the reason for it. If you do not know whether a detail matters, say what you did, and say that you have not tried anything else. If the reader may choose between two ways, say what decides the choice.
+- [Put a warning before the step that it is about](../chapters/instructions.llms.md#warn-before-the-step). Say what can go wrong and how to prevent it. If the warning covers more than the next step, say which steps it covers. Label a warning only where ignoring it could hurt someone or spoil the work, and give warnings of the same kind the same label. If a danger lasts for the whole task, or if the reader needs protective equipment, say so above the first step too.
+- [Say how the reader can tell that a step worked](../chapters/instructions.llms.md#signs-of-success), and what to do if it did not, for each step that can fail without the reader noticing. List the problems that you have seen, with their causes and remedies. Where the reader can stop and continue later, say how long the work can wait and how to store it. At the end, say how the reader knows that the task is finished, and what to write down.
+- [Watch someone follow the instructions](../chapters/instructions.llms.md#watch-a-reader) who has your readers’ training but has never done the task. Give that person the instructions and nothing else, and do not help, except to prevent harm. If a mistake could hurt someone or waste something that you cannot replace, have the person talk through the steps or practice with harmless materials first. Change the instructions wherever the person stops, asks, goes back, guesses, or does something that you did not intend. Test the new version on someone else.
+- [Give each version a number and a date](../chapters/instructions.llms.md#number-each-version), and name its author. Say what changed and why. Mark the old version as out of date. Put the version number on each data form. If someone does a step differently, record what they did and why. In the paper, name the exact version, and say where a reader can find it. Credit the instructions that you adapted.
+
+### 4.7.2 Talks and posters
 
 - [Write a conference abstract that stands alone](../chapters/slides-posters-figures.llms.md#conference-abstract): a reader can judge it without the talk, the poster, or a paper. Read the conference’s instructions first, and follow them. Then follow the rules for a structured abstract, and for a randomized trial, the CONSORT for Abstracts checklist.
   - State the main finding, and if it has a main number, give that number with its interval. Never write “results will be discussed”.
@@ -742,7 +763,7 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the closing slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
 
-### 4.7.2 Public writing
+### 4.7.3 Public writing
 
 - [Open with the finding](../chapters/public-writing.llms.md#open-with-the-finding): what you found, then whom you studied and how, then what the finding does not show, and last why you asked. A plain-language summary opens with the question instead.
 
@@ -769,6 +790,18 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
   Hold a quotation to the same standard as the text. Ask the journal before you send anything.
 
 - [Compare every edited version with the paper](../chapters/public-writing.llms.md#check-edited-versions) before you approve it, starting with the headline. Fix each difference that changes a claim or drops a limit. In a written answer to a journalist, make each sentence true on its own, and repeat the limit beside the finding. If an error appears, send the journalist the correct sentence and its source, and correct your own text openly.
+
+### 4.7.4 Survey questions
+
+- [Ask only what respondents can answer](../chapters/survey-questions.llms.md#answerable-questions). Name the analysis that will use each question, or leave the question out. Ask about what people do or what they think, whichever you study. Ask for facts that they know, in the units that they use, and about a shorter time for small injuries than for serious ones.
+- [Ask one question at a time](../chapters/survey-questions.llms.md#one-question-at-a-time). Split a question if a person could answer its parts differently. Look for “and”, a reason inside an opinion, a condition inside a yes-or-no question, and two time frames. Ask about a condition first, and ask the second question only of the people whom it fits. A list of items may stay in one question when you need only one answer about “any of these”.
+- [Use words that every respondent knows](../chapters/survey-questions.llms.md#respondents-words). Replace technical words, vague words, abbreviations, and symbols, and keep the question short. Reword a question in which “yes” would mean “no”. Put every instruction and definition before the question mark.
+- [Do not suggest an answer](../chapters/survey-questions.llms.md#no-suggested-answer). Do not open with “Don’t you”. If people can be for or against a plan, name both sides. Choose words that carry neither approval nor blame, or describe what the policy does. Give several different examples or none, say that others count, and test them.
+- [Ask for an amount, not for agreement](../chapters/survey-questions.llms.md#amount-not-agreement): “How important is it?”, not “Do you agree that it is important?” Label about five choices in words, from the least to the most or from the most negative to the most positive. Agreement may be the better choice when you compare with earlier answers to the same sentence, or when the sentence says what people should do.
+- [Give every answer exactly one place among the choices](../chapters/survey-questions.llms.md#one-place-for-each-answer): no overlaps, no gaps, and defined amounts. Offer “never”, “I don’t know”, “does not apply”, or “no opinion” where one could be true, and keep the last three apart from the middle of a scale. If more than one choice can be true, say “Choose all that apply” before the question. If respondents know the number and would not refuse to give it, ask for it instead.
+- [Try the questions on people like your respondents](../chapters/survey-questions.llms.md#try-the-questions). Ask them to answer, to restate the question, and to say how they arrived at the answer. Change or delete each question that they read differently from you, and test the changed ones on new people. Then try the whole survey on a small group. Test borrowed and translated questions too.
+- [Keep the wording and the order the same when you compare answers](../chapters/survey-questions.llms.md#same-wording-and-order). If a better question exists, decide whether it or the comparison matters more, and report your choice. If you need both, assign each version to some people at random. To balance the effects of order, assign the order at random in every group, and record which order each person got. Put questions that may embarrass or upset people near the end, unless you must match an earlier survey.
+- [Report the exact questions](../chapters/survey-questions.llms.md#report-the-questions), with their choices, order, language, dates, and source, how people answered them, what you changed in them, how you tested them, and how many people you invited and how many answered each one. Report what people said, not what you conclude about them.
 
 # 5 The writing process
 

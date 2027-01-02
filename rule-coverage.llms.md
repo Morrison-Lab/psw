@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:07:12 (PST)
+Last modified: 2027-01-01 22:27:32 (PST)
 
 > **NOTE:**
 >
@@ -51,8 +51,10 @@ Each rule is in one of three groups:
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 13 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
+| [Writing instructions](chapters/instructions.llms.md) | 0 | 4 | 2 |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
 | [Writing for the public](chapters/public-writing.llms.md) | 0 | 4 | 3 |
+| [Writing survey questions](chapters/survey-questions.llms.md) | 0 | 4 | 5 |
 | [Writing for code review and software](chapters/software-text.llms.md) | 0 | 9 | 1 |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | 7 | 8 | 1 |
 | [Supporting claims](chapters/supporting-claims.llms.md) | 2 | 7 | 9 |
@@ -64,7 +66,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **238** | **147** |
+| **All chapters** | **158** | **246** | **154** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -251,6 +253,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Name what each aim will produce](chapters/research-proposals.llms.md#aim-products) | An aim that starts with “explore” or “investigate” |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what your earlier data imply for the plan](chapters/research-proposals.llms.md#preliminary-data) | A study size with no interval width or power beside it |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Describe the same plan in every document](chapters/research-proposals.llms.md#same-plan-everywhere) | A study size that differs between two parts of an application |
+| [Writing instructions](chapters/instructions.llms.md) | [Give every detail that could change the outcome](chapters/instructions.llms.md#details-that-matter) | A numbered step that says “briefly”, “as usual”, or “at room temperature” |
+| [Writing instructions](chapters/instructions.llms.md) | [Put a warning before the step that it is about](chapters/instructions.llms.md#warn-before-the-step) | A paragraph after a numbered list that starts with “Note”, “Warning”, or “Caution” |
+| [Writing instructions](chapters/instructions.llms.md) | [Say how the reader can tell that a step worked](chapters/instructions.llms.md#signs-of-success) | A numbered step that says “make sure” and gives no sign to look for |
+| [Writing instructions](chapters/instructions.llms.md) | [Give each version a number and a date](chapters/instructions.llms.md#number-each-version) | “a standard procedure” or “standard methods” in a methods section |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Write a conference abstract that stands alone](chapters/slides-posters-figures.llms.md#conference-abstract) | A conference abstract that says “results will be discussed” or leaves out the main number that the study has |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Plan a talk around one message](chapters/slides-posters-figures.llms.md#plan-a-talk) | A deck with more slides than minutes, or a closing slide that says only “Questions?” |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Guidelines for slide decks](chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) | A slide that holds too many words, or a deck with no slide numbers |
@@ -259,6 +265,10 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Writing for the public](chapters/public-writing.llms.md) | [Give a risk as a count of people](chapters/public-writing.llms.md#risk-as-a-count) | A percentage reduction with no count in the same paragraph |
 | [Writing for the public](chapters/public-writing.llms.md) | [Say what you do not know in the main text](chapters/public-writing.llms.md#say-what-you-do-not-know) | “More research is needed” |
 | [Writing for the public](chapters/public-writing.llms.md) | [Put the facts that a journalist needs in the press release](chapters/public-writing.llms.md#press-release-contents) | A press release with no link to the paper, or no contact |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Ask one question at a time](chapters/survey-questions.llms.md#one-question-at-a-time) | The word “and” in a quoted survey question, for a reader to judge |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Do not suggest an answer](chapters/survey-questions.llms.md#no-suggested-answer) | A question that opens with “Don’t you” |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Ask for an amount, not for agreement](chapters/survey-questions.llms.md#amount-not-agreement) | The words “strongly agree” in a draft survey question |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Give every answer exactly one place](chapters/survey-questions.llms.md#one-place-for-each-answer) | Number ranges in a list of choices that share an end point |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Say what changed and why](chapters/software-text.llms.md#say-what-changed-and-why) | A pull request or commit message with no body |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Settle each question you raise](chapters/software-text.llms.md#settle-each-question-you-raise) | “whether” with “is not settled”, “remains open”, or a similar phrase |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Report a problem with what a reader needs to reproduce it](chapters/software-text.llms.md#report-a-problem) | An issue about a failure with no code block and no numbered steps |
@@ -425,10 +435,17 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Write the one-page summary first](chapters/research-proposals.llms.md#summary-page) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Let each aim succeed without the others](chapters/research-proposals.llms.md#independent-aims) |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | [Say what you would conclude from each possible answer](chapters/research-proposals.llms.md#each-possible-answer) |
+| [Writing instructions](chapters/instructions.llms.md) | [List what the reader needs before the first step](chapters/instructions.llms.md#before-the-first-step) |
+| [Writing instructions](chapters/instructions.llms.md) | [Watch someone follow the instructions](chapters/instructions.llms.md#watch-a-reader) |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | [Answer the audience’s questions](chapters/slides-posters-figures.llms.md#audience-questions) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Keep the headline within what the study shows](chapters/public-writing.llms.md#headline-within-the-study) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Say who checked the study, who paid for it, and how it compares with earlier ones](chapters/public-writing.llms.md#where-the-study-stands) |
 | [Writing for the public](chapters/public-writing.llms.md) | [Compare every edited version with the paper](chapters/public-writing.llms.md#check-edited-versions) |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Ask only what respondents can answer](chapters/survey-questions.llms.md#answerable-questions) |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Use words that every respondent knows](chapters/survey-questions.llms.md#respondents-words) |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Try the questions on people like your respondents](chapters/survey-questions.llms.md#try-the-questions) |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Keep the wording and the order the same when you compare answers](chapters/survey-questions.llms.md#same-wording-and-order) |
+| [Writing survey questions](chapters/survey-questions.llms.md) | [Report the exact questions](chapters/survey-questions.llms.md#report-the-questions) |
 | [Writing for code review and software](chapters/software-text.llms.md) | [Decide writing style here, not by imitation](chapters/software-text.llms.md#decide-writing-style-here-not-by-imitation) |
 | [Naming statistical quantities](chapters/statistical-terms.llms.md) | [Name a quantity for what it is](chapters/statistical-terms.llms.md#name-a-quantity-for-what-it-is) |
 | [Supporting claims](chapters/supporting-claims.llms.md) | [Why claims need support](chapters/supporting-claims.llms.md#why-claims-need-support) |

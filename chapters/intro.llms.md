@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:07:12 (PST)
+Last modified: 2027-01-01 22:27:32 (PST)
 
 > **NOTE:**
 >
@@ -21,8 +21,10 @@ Most chapters give rules for every kind of technical writing, such as a paper or
 - [Answering reviewers](../chapters/answering-reviewers.llms.md) covers the response that goes with a revised paper.
 - [Correcting a published paper](../chapters/published-corrections.llms.md) covers the message and the notice that follow when you find an error in a paper after a journal publishes it.
 - [Writing a research proposal](../chapters/research-proposals.llms.md) covers proposals to a funder, a fellowship committee, or a thesis committee.
+- [Writing instructions](../chapters/instructions.llms.md) covers laboratory protocols, field manuals, and setup guides.
 - [Talks and posters](../chapters/slides-posters-figures.llms.md) covers research talks, posters, and the abstracts that conferences choose them from.
 - [Writing for the public](../chapters/public-writing.llms.md) covers press releases, web pages about research, and answers to journalists.
+- [Writing survey questions](../chapters/survey-questions.llms.md) covers the wording, the answer choices, and the testing of the questions in a survey.
 - [Writing for teaching](../chapters/teaching.llms.md) covers lecture notes, slides, and problem sets.
 - [Dividing notes into units](../chapters/note-units.llms.md) covers the definitions, [results](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result), remarks, and other blocks of lecture notes.
 - [Illustrating teaching materials](../chapters/teaching-illustrations.llms.md) covers the data, examples, and figures in teaching materials.
@@ -101,8 +103,10 @@ The sidebar lists this Introduction and the Summary under “Overview”. The ot
   - [Answering reviewers](../chapters/answering-reviewers.llms.md)
   - [Correcting a published paper](../chapters/published-corrections.llms.md)
   - [Writing a research proposal](../chapters/research-proposals.llms.md)
+  - [Writing instructions](../chapters/instructions.llms.md)
   - [Talks and posters](../chapters/slides-posters-figures.llms.md)
   - [Writing for the public](../chapters/public-writing.llms.md)
+  - [Writing survey questions](../chapters/survey-questions.llms.md)
 - The writing process:
   - [Writing to clarify your thinking](../chapters/writing-to-think.llms.md)
   - [Choosing writing tools](../chapters/writing-tools.llms.md)
