@@ -932,7 +932,7 @@ Follow its link for the reasons and the exceptions.
   say what a word such as "higher" or "better" compares with.
   Leave out the second side only in three cases:
   the same sentence or the one before names that side and no other candidate,
-  the comparison follows a change, as in "more precise as the sample size grows",
+  the sentence ties the comparison to a change, as in "faster as the temperature rises",
   or the words are a fixed phrase, such as "higher education".
   For a word such as "improved",
   say whether you compare a group with its own past or with another group.
