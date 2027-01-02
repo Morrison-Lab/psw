@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 07:59:05 (PST)
+Last modified: 2027-01-01 22:30:12 (PST)
 
 > **NOTE:**
 >
@@ -109,7 +109,7 @@ Then give the plan to a colleague. If the colleague could make a choice that you
 > >   - age in years, as a straight line;
 > >   - weight in pounds at the last menstrual period, as a straight line;
 > >   - race, in the three recorded categories.
-> > - **Check:** We will plot the [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual)s against age and against weight. If either plot shows a curve, we will report it, and add the square of that plot’s variable to the model in a secondary analysis.
+> > - **Check:** We will plot the [residual](https://morrison-lab.github.io/lds/chapters/first-regression-model.html#def-residual)s against age and against weight. If either plot shows a curve, we will report it, and add the square of that plot’s variable to the model in a secondary analysis.
 > > - **Main finding:** the smoking difference from the first model, with its usual 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). Every other analysis is secondary.
 >
 > Two people who follow the ❌ plan could choose different covariates, code them differently, and report different answers. Two people who follow the ✅ plan would report the same interval.

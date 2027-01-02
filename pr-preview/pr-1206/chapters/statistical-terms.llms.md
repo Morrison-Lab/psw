@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 07:59:05 (PST)
+Last modified: 2027-01-01 22:30:12 (PST)
 
 > **NOTE:**
 >
@@ -117,7 +117,7 @@ Every [estimator](https://morrison-lab.github.io/sds/estimation.html#def-estimat
 
 A bare “error” does not say what is measured, on which data, or whether it is a value computed from one sample or an expectation. Every use of “error” (and of “loss”) names three items:
 
-- the quantity measured, such as the [squared prediction error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-squared-prediction-error)
+- the quantity measured, such as the [squared prediction error](https://morrison-lab.github.io/lds/chapters/first-regression-model.html#def-squared-prediction-error)
 - the data that it is computed on, such as the [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set), the [validation set](https://morrison-lab.github.io/lds/chapters/generalization.html#def-validation-set), the [test set](https://morrison-lab.github.io/lds/chapters/generalization.html#def-test-set), or the [population](../chapters/defining-terms.llms.md#def-population)
 - whether it is a sample value or an expectation
 

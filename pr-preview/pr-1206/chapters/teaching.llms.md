@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 07:59:05 (PST)
+Last modified: 2027-01-01 22:30:12 (PST)
 
 > **NOTE:**
 >
@@ -303,7 +303,7 @@ Course notes that build on each other form a prerequisite sequence. Place each t
 >
 > ✅ `This is one coherent topic, and the discrete mathematics notes are the earliest site whose readers need it.`
 
-> ❌ An introductory statistics page sends readers to a regression site for the definition of a [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual).
+> ❌ An introductory statistics page sends readers to a regression site for the definition of a [residual](https://morrison-lab.github.io/lds/chapters/first-regression-model.html#def-residual).
 >
 > ✅ The introductory page defines the residual itself, and points to the regression site’s multilevel-model chapter as further reading.
 

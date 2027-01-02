@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 07:59:05 (PST)
+Last modified: 2027-01-01 22:30:12 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Say in the Methods why the paper reports each characteristic. Two reasons are co
 
 Published guides disagree about how much to report when a characteristic is not part of the study’s question:
 
-- **Report it.** The ICMJE says that researchers should “at a minimum provide descriptive data” for variables such as age, sex, and ethnicity, because the people who plan a study do not always know which variables will matter ([International Committee of Medical Journal Editors 2026](#ref-icmje2026recommendations)). The APA asks all authors to describe the racial and ethnic composition of their sample ([American Psychological Association 2023](#ref-apa2023jarsrec)).
+- **Report it.** The ICMJE says that researchers should “at a minimum provide descriptive data” for variables such as age, sex, and ethnicity, because the people who plan a study do not always know which variables will matter ([International Committee of Medical Journal Editors 2026](#ref-icmje2026recommendations)). The APA asks all authors to describe the racial and ethnic composition of their [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample) ([American Psychological Association 2023](#ref-apa2023jarsrec)).
 - **Report it only if it is relevant.** The Nature Portfolio journals also recommend a full report of the study’s participants. However, they advise against descriptors such as race, ethnicity, sex, and gender identity “unless they are directly relevant” to the study ([Nature Portfolio, n.d.](#ref-nature2026ethics)).
 
 If your journal leaves the choice to you, describe the participants by the characteristics that you recorded. Without that description, a reader cannot tell whom the study left out. Elsewhere in the paper, name a characteristic only where the sentence depends on it.
@@ -59,7 +59,7 @@ Three more rules apply to many studies:
 
 - If a study includes only one sex or gender, say so in the title and the abstract, and give the reason ([Heidari et al. 2016](#ref-heidari2016sager); [International Committee of Medical Journal Editors 2026](#ref-icmje2026recommendations)).
 - If the study planned to compare the sexes or the genders, report each group’s results, whether or not they differ.
-- If it did not plan that comparison, give each group’s results anyway, for example in the supplement, so that later reviews can combine them with other studies. The ICMJE says that such reporting “should be routine”, unless the authors have a strong reason against it and explain that reason ([International Committee of Medical Journal Editors 2026](#ref-icmje2026recommendations)). Do not present a difference between the groups as a finding, because the study may have too few people to estimate it well. The SAGER guidelines advise against an unplanned comparison that the study’s design cannot support ([Heidari et al. 2016](#ref-heidari2016sager)).
+- If it did not plan that comparison, give each group’s results anyway, for example in the supplement, so that later reviews can combine them with other studies. The ICMJE says that such reporting “should be routine”, unless the authors have a strong reason against it and explain that reason ([International Committee of Medical Journal Editors 2026](#ref-icmje2026recommendations)). Do not present a difference between the groups as a finding, because the study may have too few people to [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) it well. The SAGER guidelines advise against an unplanned comparison that the study’s design cannot support ([Heidari et al. 2016](#ref-heidari2016sager)).
 
 In each case, leave out a group’s results if they could identify someone, and say that you left them out.
 
@@ -108,7 +108,7 @@ With data that someone else collected, you may not know all of these facts. Say 
 >
 > > ❌ Mothers self-reported their race.
 > >
-> > ✅ We report each mother’s race to describe the sample. The data put each mother in one of three groups: “black”, “white”, or “other”. The R documentation does not say who chose the group, which choices the hospital’s form offered, or whether a mother could choose more than one. So we cannot say whether a group is the mother’s own answer. The data have no variable for ethnicity, and the documentation does not say why.
+> > ✅ We report each mother’s race to describe the [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample). The data put each mother in one of three groups: “black”, “white”, or “other”. The R documentation does not say who chose the group, which choices the hospital’s form offered, or whether a mother could choose more than one. So we cannot say whether a group is the mother’s own answer. The data have no variable for ethnicity, and the documentation does not say why.
 >
 > The ❌ version states a fact that the documentation does not give.
 
@@ -160,7 +160,7 @@ These rules can conflict with the words in a dataset or an older paper. If a sou
 >
 > Both sentences describe the mothers in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html).
 >
-> > ❌ The sample included 26 Blacks and 96 Caucasians.
+> > ❌ The [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample) included 26 Blacks and 96 Caucasians.
 > >
 > > ✅ The sample included 26 Black mothers, 96 White mothers, and 67 mothers whose race the data record as “other”.
 >
@@ -202,7 +202,7 @@ When you report such a difference:
 
 - **Name the causes that you could not study.** Income, access to health care, and discrimination can all differ between groups. Say which of them the data record and which they do not.
 - **Do not use race or ethnicity in place of another variable.** For a question about income, measure income. For a question about genetic ancestry, measure ancestry. The Nature Portfolio journals ask authors to keep race and ethnicity separate from both ([Nature Portfolio, n.d.](#ref-nature2026ethics)). If the data hold only race or ethnicity, say so as a limitation.
-- **Say why a group is the reference group.** A model compares each group with one chosen group. Give the reason for the choice, such as the size of the group. Do not call the reference group “normal” or “the standard”.
+- **Say why you chose the [reference group](https://morrison-lab.github.io/sds/categorical-tests.html#def-reference-group).** In a comparison of groups, the reference group is the one that you compare the others with. Give the reason for the choice, such as the size of the group. Do not call the reference group “normal” or “the standard”.
 - **Keep causal words out of the sentence**, as the [State a causal aim as causal](../chapters/manuscript-submission.llms.md#causal-claims) section explains.
 
 For sex and gender, a difference can have biological causes, social causes, or both. Say whether your data can separate the biological causes from the social ones.
@@ -217,7 +217,7 @@ For sex and gender, a difference can have biological causes, social causes, or b
 > >
 > > ✅ Babies of mothers recorded as Black weighed 383 g less on average (95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), 90 to 676) than babies of mothers recorded as White, the largest group in the data. The data do not record the mothers’ income, insurance, or experience of discrimination, so we cannot say whether any of these factors explains the difference.
 >
-> The ❌ sentence makes race itself the cause. The ✅ version gives the size of the difference and its uncertainty, says why White mothers are the reference group, and names possible causes that the data do not record.
+> The ❌ sentence makes race itself the cause. The ✅ version gives the size of the difference and its uncertainty, says why White mothers are the [reference group](https://morrison-lab.github.io/sds/categorical-tests.html#def-reference-group), and names possible causes that the data do not record.
 
 Back to top
 

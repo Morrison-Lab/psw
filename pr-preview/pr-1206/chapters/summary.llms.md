@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 07:59:05 (PST)
+Last modified: 2027-01-01 22:30:12 (PST)
 
 > **NOTE:**
 >
@@ -110,7 +110,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [Put the general definition first](../chapters/defining-terms.llms.md#order-general-definition-then-examples), then one example for each special case, from the most general to the most specific, and then any remarks. Never define the general concept by listing its special cases.
 
-- [Check each definition for the common faults](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid): a term used in its own definition, vague words, no example, and a characteristic without its object, such as “the mode” with no “of the density function”.
+- [Check each definition for the common faults](../chapters/defining-terms.llms.md#common-pitfalls-to-avoid): a term used in its own definition, definitions that lead back to each other, vague words, no example, and a characteristic without its object, such as “the mode” with no “of the density function”.
 
 - [Put each definition and each result in its Quarto div](../chapters/defining-terms.llms.md#using-theorem-environments-in-quarto), and choose the type of a result by its role. Test the names corollary, lemma, theorem, and proposition in that order, and use the first one that fits.
 
@@ -323,6 +323,27 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
 - [State a case of a standard result in that result’s words and symbols](../chapters/theorems.llms.md#frame-a-result-as-a-case-of-a-standard-result-and-cite-it), and cite the standard result instead of deriving it again.
 
+- [Say what an algorithm computes before you say how](../chapters/algorithms.llms.md#what-before-how): its name and purpose, its input with every condition that the input must satisfy, its output, and the main idea. For an algorithm of one or two steps, one sentence can hold them all. If the output is an approximation, say how close it is. Say what happens when the input breaks a condition. If someone else published the algorithm, cite the source.
+
+- [Choose the form that an algorithm’s steps need](../chapters/algorithms.llms.md#choose-the-form): a sentence for one or two steps, a numbered list for steps in a fixed order with at most one group that repeats, and [pseudocode](../chapters/algorithms.llms.md#def-pseudocode) for repeats inside repeats or for a condition that decides which step comes next. In pseudocode, number the lines, leave out details that only a computer needs, and explain each symbol that differs between languages. Do not print code in place of the description, unless the code is the subject. Introduce a numbered list or pseudocode with a complete sentence or with a phrase that ends with a colon. Give the steps a number or a title if you refer to them anywhere else.
+
+- [Write steps that a reader can follow in only one way](../chapters/algorithms.llms.md#steps-one-way):
+
+  - Define each name. Give it a first value before a step uses it.
+  - Put one action in each step. Start a step in a sentence or a numbered list with a verb.
+  - Say which steps repeat, and whether the stopping rule is checked before or after them.
+  - Give a stopping rule that a reader can check, never “until convergence”. If the rule might never be met, give a largest number of repeats, and say what to return there.
+  - Cover every case, including ties.
+  - For random draws, say what is drawn, from what, how many times, and whether an item can be drawn again.
+
+  Ask someone who does not know the algorithm to carry out the steps, and add each detail that the person has to ask about.
+
+- [Work a small case of an algorithm by hand](../chapters/algorithms.llms.md#work-a-small-case), and show every value in each repeat, with any random draws. Choose an input that uses every step, or add a second input for the steps that the first one misses.
+
+- [Say when an algorithm works, and how long it takes](../chapters/algorithms.llms.md#known-properties): whether it stops, whether its output is correct, its [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time), and the inputs for which it fails. Prove that the output is correct, cite a proof, or say that you only tested the algorithm and describe the tests. If the algorithm may never stop, name the inputs for which that can happen. Keep what you proved apart from what you saw in tests.
+
+- [Match the description of an algorithm to the code that you ran](../chapters/algorithms.llms.md#match-the-code): run the code on the small case, with any random draws that you used by hand, use the same names in both, report every setting, even a default, and explain each difference. If you called someone else’s function, name the function, its package, and its version, and name the algorithm that its documentation names. Share the code with its [seed](https://morrison-lab.github.io/sds/simulation-studies.html#def-seed), or say why you cannot and put the seed in the description. Change the code and the description together.
+
 - [Translate between a formula and a sentence by meaning](../chapters/mathematical-writing.llms.md#translate-by-meaning-not-symbol-by-symbol): name each quantity by what it measures. Apply the operations in the order that the meaning requires. Test the formula with numbers that make the sentence true. Translate the result back. Compare that translation with the original.
 
 - [Check a sentence against its formula, symbol by symbol](../chapters/mathematical-writing.llms.md#check-the-finished-pair-symbol-by-symbol): the same quantity, the same data, and the same kind of average. When you change one, change the other in the same edit.
@@ -376,6 +397,12 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
   - contrary evidence left out
   - work that shaped your ideas left uncited
 - [Claim no more than the cited source shows](../chapters/citations-evidence.llms.md#what-makes-a-citation-relevant): weaken the claim, or find a source for the stronger one.
+- [Read the passage that reports a finding](../chapters/citations-evidence.llms.md#read-the-results) before you cite a paper for the finding, not only the abstract:
+  - The passage is usually in the Results section or in a table or figure. In a paper with no such section, find the passage that supports the finding, such as a theorem with its conditions and its proof.
+  - Read the methods and the stated limitations too, and compare your sentence with what you read.
+  - For a number, find the sentence, table, or figure that gives it, and read what was counted or measured, in which group, and how uncertain the number is.
+  - For a sentence about what the paper studied, the abstract is enough.
+  - If you cannot open the full paper, look for a free copy, then ask a library, and then write to the authors. If none of these steps gets you the paper, claim no more than the abstract says, and cite it as `[@key, Abstract]`.
 - [Keep the unit that the source counted](../chapters/citations-evidence.llms.md#keep-the-sources-unit) when you restate a number: “half of the papers” is not “half of the p-values”.
 - [Open each DOI](../chapters/citations-evidence.llms.md#verify-each-bibliography-entry), and check that the title and the authors match your bibliography entry.
 - [Copy an organization’s name from its own page](../chapters/citations-evidence.llms.md#copy-organization-names-from-their-source) into a bibliography entry, instead of expanding its acronym from memory.
@@ -570,6 +597,12 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 - [Write each estimate in one consistent format](../chapters/reporting-statistics.llms.md#format-each-number), such as “0.82 (95% CI, 0.71 to 0.95)”, and describe it as an estimate. Report an exact [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value), but write “*P* \< .001” for any value below .001, give no more decimal places than the data support, and generate every number with code.
 - When you summarize data with a mean, [describe how much the data vary with the SD, not the standard error](../chapters/reporting-statistics.llms.md#sd-not-se), and write “mean (SD)”, not “mean ± SD”.
 - [Say which analyses were planned and which are exploratory](../chapters/reporting-statistics.llms.md#planned-or-exploratory), how outliers were treated, whether each test was one-sided or two-sided, and, when you can state it, the smallest effect that would matter in practice.
+- [Name the group that each percentage is a percentage of](../chapters/reporting-statistics.llms.md#percentage-of-what). If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. When several percentages in a row describe parts of the same group, name the group once, before the first of them, and name the new group as soon as the group changes. In a table, name the group in the caption or in a heading. Choose the [denominator](https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator) that answers your question:
+  - To say how common an outcome is in each group, divide by the size of each group.
+  - To say who the people with the outcome are, divide by the number of people with the outcome.
+  - To give a change or a difference, divide it by the value that you compare with, and say what that value is.
+
+  When some values are missing, say whether the denominator includes them.
 - [Give the number](../chapters/reporting-statistics.llms.md#probability-words) beside a word such as “likely”, and say what the number counts. If you are unsure of the number, give a range.
 - [Protect each typed word that depends on a computed number](../chapters/reporting-statistics.llms.md#words-around-numbers), such as “fell” or “most”. For a word that the document argues from, add a check that stops the build if the word is false. In a routine report, let code choose the word. If you replace a number by hand, reread the whole sentence.
 - [Reverse the signs of a confidence interval’s ends, and swap the ends](../chapters/reporting-statistics.llms.md#reverse-the-interval), when you report a negative estimate as a reduction.
@@ -598,7 +631,7 @@ This chapter lists every rule of the book as a checklist. Use the checklist when
 
   If a source uses a word that you would not, quote it once and say which word replaces it.
 - [When guides disagree about a term, state your choice](../chapters/study-participants.llms.md#disputed-terms) in the Methods. Keep the name of a recorded category, unless the guides agree to avoid it, as with “Caucasian”. For everything else, follow the journal, then the participants’ own word, then one published guide.
-- [Explain differences between groups without assuming a biological cause](../chapters/study-participants.llms.md#explain-group-differences). Name the causes that the data do not record, do not use race or ethnicity in place of income or ancestry, and say why a group is the reference group. For sex and gender, say whether the data can separate biological causes from social ones.
+- [Explain differences between groups without assuming a biological cause](../chapters/study-participants.llms.md#explain-group-differences). Name the causes that the data do not record, do not use race or ethnicity in place of income or ancestry, and say why you chose the [reference group](https://morrison-lab.github.io/sds/categorical-tests.html#def-reference-group). For sex and gender, say whether the data can separate biological causes from social ones.
 
 ## 4.3 Literature reviews
 
@@ -699,7 +732,28 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
 
 ## 4.7 Other audiences
 
-### 4.7.1 Talks and posters
+### 4.7.1 Instructions
+
+- [List what the reader needs before the first step](../chapters/instructions.llms.md#before-the-first-step):
+  - the purpose, and when not to use the instructions;
+  - every item that the task uses, with its size or amount, and with its maker and model unless you know that another one would work as well;
+  - how many people the task needs, and what they must already know how to do;
+  - how long the task takes, with each long wait;
+  - what must be done earlier, and how much earlier.
+
+  Compare the list with the steps. Turn a condition that can only be checked during the task into a step, and say what to do if the condition fails.
+- [Give every detail that could change the outcome](../chapters/instructions.llms.md#details-that-matter). Replace a word that hides a choice, such as “briefly”, with one of these:
+  - a number and its unit;
+  - the smallest and the largest value that you accept;
+  - a sign that the reader can see, hear, or feel.
+
+  Leave out a detail that could not change the outcome. If a reader may be tempted to skip a detail, give the reason for it. If you do not know whether a detail matters, say what you did, and say that you have not tried anything else. If the reader may choose between two ways, say what decides the choice.
+- [Put a warning before the step that it is about](../chapters/instructions.llms.md#warn-before-the-step). Say what can go wrong and how to prevent it. If the warning covers more than the next step, say which steps it covers. Label a warning only where ignoring it could hurt someone or spoil the work, and give warnings of the same kind the same label. If a danger lasts for the whole task, or if the reader needs protective equipment, say so above the first step too.
+- [Say how the reader can tell that a step worked](../chapters/instructions.llms.md#signs-of-success), and what to do if it did not, for each step that can fail without the reader noticing. List the problems that you have seen, with their causes and remedies. Where the reader can stop and continue later, say how long the work can wait and how to store it. At the end, say how the reader knows that the task is finished, and what to write down.
+- [Watch someone follow the instructions](../chapters/instructions.llms.md#watch-a-reader) who has your readers’ training but has never done the task. Give that person the instructions and nothing else, and do not help, except to prevent harm. If a mistake could hurt someone or waste something that you cannot replace, have the person talk through the steps or practice with harmless materials first. Change the instructions wherever the person stops, asks, goes back, guesses, or does something that you did not intend. Test the new version on someone else.
+- [Give each version a number and a date](../chapters/instructions.llms.md#number-each-version), and name its author. Say what changed and why. Mark the old version as out of date. Put the version number on each data form. If someone does a step differently, record what they did and why. In the paper, name the exact version, and say where a reader can find it. Credit the instructions that you adapted.
+
+### 4.7.2 Talks and posters
 
 - [Write a conference abstract that stands alone](../chapters/slides-posters-figures.llms.md#conference-abstract): a reader can judge it without the talk, the poster, or a paper. Read the conference’s instructions first, and follow them. Then follow the rules for a structured abstract, and for a randomized trial, the CONSORT for Abstracts checklist.
   - State the main finding, and if it has a main number, give that number with its interval. Never write “results will be discussed”.
@@ -730,7 +784,7 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
 - [Finish a talk on time, and post its slides](../chapters/slides-posters-figures.llms.md#sec-slide-deck-guidelines) at one short address that the closing slide shows.
 - [State a poster’s main finding in one large, plain sentence](../chapters/slides-posters-figures.llms.md#sec-poster-guidelines). Choose the content for what you want from the visitor, cut the text, show the reading order, and print an email address and a short link. Keep the methods and the limitations beside the main finding, and use no type smaller than 24 points.
 
-### 4.7.2 Public writing
+### 4.7.3 Public writing
 
 - [Open with the finding](../chapters/public-writing.llms.md#open-with-the-finding): what you found, then whom you studied and how, then what the finding does not show, and last why you asked. A plain-language summary opens with the question instead.
 
@@ -757,6 +811,18 @@ These rules cover honest errors in a paper that you wrote. Follow the journal’
   Hold a quotation to the same standard as the text. Ask the journal before you send anything.
 
 - [Compare every edited version with the paper](../chapters/public-writing.llms.md#check-edited-versions) before you approve it, starting with the headline. Fix each difference that changes a claim or drops a limit. In a written answer to a journalist, make each sentence true on its own, and repeat the limit beside the finding. If an error appears, send the journalist the correct sentence and its source, and correct your own text openly.
+
+### 4.7.4 Survey questions
+
+- [Ask only what respondents can answer](../chapters/survey-questions.llms.md#answerable-questions). Name the analysis that will use each question, or leave the question out. Ask about what people do or what they think, whichever you study. Ask for facts that they know, in the units that they use, and about a shorter time for small injuries than for serious ones.
+- [Ask one question at a time](../chapters/survey-questions.llms.md#one-question-at-a-time). Split a question if a person could answer its parts differently. Look for “and”, a reason inside an opinion, a condition inside a yes-or-no question, and two time frames. Ask about a condition first, and ask the second question only of the people whom it fits. A list of items may stay in one question when you need only one answer about “any of these”.
+- [Use words that every respondent knows](../chapters/survey-questions.llms.md#respondents-words). Replace technical words, vague words, abbreviations, and symbols, and keep the question short. Reword a question in which “yes” would mean “no”. Put every instruction and definition before the question mark.
+- [Do not suggest an answer](../chapters/survey-questions.llms.md#no-suggested-answer). Do not open with “Don’t you”. If people can be for or against a plan, name both sides. Choose words that carry neither approval nor blame, or describe what the policy does. Give several different examples or none, say that others count, and test them.
+- [Ask for an amount, not for agreement](../chapters/survey-questions.llms.md#amount-not-agreement): “How important is it?”, not “Do you agree that it is important?” Label about five choices in words, from the least to the most or from the most negative to the most positive. Agreement may be the better choice when you compare with earlier answers to the same sentence, or when the sentence says what people should do.
+- [Give every answer exactly one place among the choices](../chapters/survey-questions.llms.md#one-place-for-each-answer): no overlaps, no gaps, and defined amounts. Offer “never”, “I don’t know”, “does not apply”, or “no opinion” where one could be true, and keep the last three apart from the middle of a scale. If more than one choice can be true, say “Choose all that apply” before the question. If respondents know the number and would not refuse to give it, ask for it instead.
+- [Try the questions on people like your respondents](../chapters/survey-questions.llms.md#try-the-questions). Ask them to answer, to restate the question, and to say how they arrived at the answer. Change or delete each question that they read differently from you, and test the changed ones on new people. Then try the whole survey on a small group. Test borrowed and translated questions too.
+- [Keep the wording and the order the same when you compare answers](../chapters/survey-questions.llms.md#same-wording-and-order). If a better question exists, decide whether it or the comparison matters more, and report your choice. If you need both, assign each version to some people at random. To balance the effects of order, assign the order at random in every group, and record which order each person got. Put questions that may embarrass or upset people near the end, unless you must match an earlier survey.
+- [Report the exact questions](../chapters/survey-questions.llms.md#report-the-questions), with their choices, order, language, dates, and source, how people answered them, what you changed in them, how you tested them, and how many people you invited and how many answered each one. Report what people said, not what you conclude about them.
 
 # 5 The writing process
 
