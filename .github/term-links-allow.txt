@@ -1,0 +1,22 @@
+# Words that the term-link check leaves alone on psw, one per line.
+# mds, pds, and sds define each of them, but psw uses them in their everyday sense.
+# Each was flagged at least twice, and never in its defined sense,
+# on the lines that eight merged pull requests added (psw#1214).
+# An entry covers its singular and its plural, not a longer term that contains it:
+# "test" is left alone, and "hypothesis test" is not.
+case
+change
+column
+condition
+count
+definition of
+error
+formula
+input
+line
+list
+row
+source
+square
+step
+test

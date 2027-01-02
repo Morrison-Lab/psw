@@ -21,6 +21,10 @@ jobs:
       # `_extensions/` holds vendored Quarto extensions;
       # `latex-macros/` is the shared macros submodule.
       paths-ignore: '_extensions/**,latex-macros/**'
+      # Know the terms these sites define, too: psw's examples use many of them (psw#1214).
+      terms-from: Morrison-Lab/mds Morrison-Lab/pds Morrison-Lab/sds
+      # Words that psw uses in their everyday sense.
+      allow-file: .github/term-links-allow.txt
       # A manual run has no PR to diff against and would otherwise skip,
       # having examined nothing; make it report the whole tree instead.
       whole-tree: ${{ github.event_name == 'workflow_dispatch' }}

@@ -212,6 +212,11 @@ callouts (config + color palette live in `_quarto-website.yml`).
   answer that with `<!-- check-term-links: allow: <reason> -->` on the line, not a second link
   (psw#391, psw#392).
   The check rejects a pragma with no reason (psw#586).
+  The check also knows the terms that mds, pds, and sds define (psw#1214):
+  link such a term to its site, as in `[outcome](@pds:def-outcome)`.
+  `.github/term-links-allow.txt` lists the words it leaves alone, because psw uses them in their everyday sense.
+  Add a word there only when psw never uses it in its defined sense;
+  for a single everyday use, give the pragma instead.
   Link a plural through its singular stem, as in `[term](...)s`:
   the checker learns a plural link text as a separate term.
 - **Heading siblings**: gha's `check-heading-siblings` fails a PR that adds a heading to a page
