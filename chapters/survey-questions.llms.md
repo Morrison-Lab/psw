@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 22:54:22 (PST)
+Last modified: 2027-01-02 00:35:13 (PST)
 
 > **NOTE:**
 >
@@ -12,7 +12,7 @@ Last modified: 2027-01-01 22:54:22 (PST)
 
 A survey question asks for one fact or one opinion from people whom its writer will mostly never meet. The people who answer a survey are its respondents. Most respondents read or hear each question once, and they often have nobody to ask what it means. If they understand a question differently from its writer, their answers measure the wrong quantity, and no later analysis can show what they would have said to a clearer question.
 
-The rules below hold for questions on paper, on a screen, and from an interviewer. They do not say how to choose the respondents, or how to build a score from several questions. Questions about race, ethnicity, sex, and gender have rules of their own, which depend on the country and the purpose of the survey. Ask your ethics board and your funder which rules apply before you write such a question.
+The rules below hold for questions on paper, on a screen, and from an interviewer. They do not say how to choose the respondents, or how to build a score from several questions. Questions about race, ethnicity, sex, and gender have rules of their own, which depend on the country and the purpose of the survey. Ask your ethics board and your funder which rules apply before you write such a question. Guides and the rules for official forms disagree about [which questions to ask about sex and gender](../chapters/study-participants.llms.md#sex-and-gender). When you report answers about race, ethnicity, sex, or gender, follow the advice on [describing study participants](../chapters/study-participants.llms.md).
 
 Much of the advice comes from three reviews or guides and from two reports on testing draft questions with respondents:
 
