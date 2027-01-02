@@ -1,13 +1,13 @@
 <!-- check-sources-record: allow: a section of an existing chapter, not a new page -->
 
-Most graphs are built from layers on the same axes,
+Most graphs are built from layers on the same axes, <!-- check-term-links: allow: plots of data, not graphs of functions -->
 such as dots, a line, a shaded band, or text that marks a value.
 Each layer adds something to look at and something to explain.
 So draw a layer only
 when it shows part of the figure's message that no other layer shows.
-The axes, their labels, and the key are not layers in this sense,
+The axes, their labels, and the key are not layers in this sense, <!-- check-term-links: allow: text printed on a graph, not the defined term -->
 because the reader needs them to read every layer.
-@rougier2014 [rule 8] call visual elements that do not improve the message "chartjunk",
+@rougier2014 [rule 8] call visual elements that do not improve the message "chartjunk", <!-- check-term-links: allow: parts of a picture, not elements of a set -->
 and Strunk compares a needless word to an unnecessary line in a drawing [@strunk1920elements, rule 13].
 
 To decide what to draw:
@@ -19,23 +19,23 @@ To decide what to draw:
 Leave a layer out in two cases:
 
 - **It repeats another layer.**
-  A reader who looks for a meaningful difference between the two layers finds none.
+  A reader who looks for a meaningful difference between the two layers finds none. <!-- check-term-links: allow: the everyday word, not a subtraction -->
 - **It is about something else.**
   One sign is a layer that needs several sentences of caption,
   when none of those sentences is about the figure's message.
   If the reader needs that other subject, give it a figure of its own.
 
-Saying what a layer means, in [the key](#key-every-encoding) or in the caption,
+Saying what a layer means, in [the key](#key-every-encoding) or in the caption, <!-- check-term-links: allow: a verb here, not an average -->
 does not show that the figure needs the layer.
 
 Some layers look like repeats and are not:
 
-- **Data under the line of a [fitted model](@sds:def-fitted-model):** the dots [show the data](#sec-show-in-a-figure),
+- **[Data](@sds:def-data-set) under the line of a [fitted model](@sds:def-fitted-model):** the dots [show the data](#sec-show-in-a-figure),
   and the line shows the model's [prediction](@lds:def-predicted-value)s.
 - **A [confidence band](https://en.wikipedia.org/wiki/Confidence_and_prediction_bands) around a line:** the band shows how precise the line is.
-- **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes.
+- **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes. <!-- check-term-links: allow: computed without simulation, not an exact confidence interval -->
 
-A line type, a shape, or a direct label that repeats what a color says is a second cue,
+A line type, a shape, or a direct label that repeats what a color says is a second cue, <!-- check-term-links: allow: text printed on a graph, not the defined term -->
 not a second layer.
 Keep it,
 because it helps a reader who cannot tell the colors apart.
@@ -51,18 +51,18 @@ what does this layer show that the reader would miss without it?
 
 The message of @fig-needed-layers is that
 a [polynomial](@mds:def-polynomial) model of higher [degree](@mds:def-polynomial-degree)
-has less squared [bias](@lds:def-bias) and more [variance](@lds:def-variance).
-The data are simulated,
+has less [squared](@mds:def-square) [bias](@lds:def-bias) and more [variance](@lds:def-variance).
+The [data](@sds:def-data-set) are simulated,
 because the bias can be computed only when the true mean of the [outcome](@pds:def-outcome) is known.
 A draft of a figure in lds had the fault that the first panel shows (lds#4556).
 
-- ❌ The first panel draws the exact values as lines,
-  and estimates from 200 simulated [training set](@lds:def-training-set)s as dots.
+- ❌ The first panel draws the exact values as lines, <!-- check-term-links: allow: computed without simulation, not an exact confidence interval -->
+  and [estimate](@sds:def-estimate)s from 200 simulated [training set](@lds:def-training-set)s as dots.
   Most dots lie on or near their lines,
   so they show nothing new.
   Only the dots for the squared bias at degrees 5 and 6 lie far above their line.
   The caption would need several more sentences to say why:
-  the average of 200 [fitted model](@sds:def-fitted-model)s misses the [average fit](@lds:def-average-fit) over all training sets by a random amount,
+  the average of 200 [fitted model](@sds:def-fitted-model)s misses the [average fit](@lds:def-average-fit) over all training sets by a [random](@pds:def-random) amount,
   and squaring that amount adds, on average, 1/200 of the variance to the estimate of the squared bias.
   Those sentences are about the simulation, not about the degree.
 - ✅ The second panel draws only the lines.

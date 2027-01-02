@@ -1183,17 +1183,17 @@ Follow its link for the reasons and the exceptions.
   - State the figure's message in one sentence.
     Then ask of each layer, such as dots, a line, or a band,
     what it shows that the reader would miss without it.
-    The axes, their labels, and the key are not layers in this sense,
+    The axes, their labels, and the key are not layers in this sense, <!-- check-term-links: allow: text printed on a graph, not the defined term -->
     because the reader needs them to read every layer.
   - Leave out a layer that repeats another one.
   - Leave out a layer that is about something other than the message,
     such as one that needs several caption sentences that are not about the message.
     If the reader needs that other subject, give it a figure of its own.
   - Explaining a layer in the key or the caption does not show that the figure needs it.
-  - Keep data under the line of a [fitted model](@sds:def-fitted-model),
+  - Keep [data](@sds:def-data-set) under the line of a [fitted model](@sds:def-fitted-model),
     a [confidence band](https://en.wikipedia.org/wiki/Confidence_and_prediction_bands) that shows how precise the line is,
-    and a second cue, such as a line type or a direct label, that repeats a color.
-    Keep simulated values beside exact ones when the message is how close they are.
+    and a second cue, such as a line type or a direct label, that repeats a color. <!-- check-term-links: allow: text printed on a graph, not the defined term -->
+    Keep simulated values beside exact ones when the message is how close they are. <!-- check-term-links: allow: computed without simulation, not an exact confidence interval -->
 - [Match the lengths, areas, and positions in a figure to the numbers](figures-and-tables.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   include zero on the axis of every ratio variable, plot a small difference itself,
   give compared panels the same limits,
