@@ -931,14 +931,14 @@ Follow its link for the reasons and the exceptions.
 - [Name both sides of a comparison](grammar.qmd#name-both-sides): <!-- check-title-references: allow: the entry states the rule itself -->
   say what a word such as "higher" or "better" compares with.
   Leave out the second side only in three cases:
-  the same sentence or the one before names that side and no other candidate,
+  the sentence that makes the comparison, or the sentence before, names that side and no other candidate,
   the sentence ties the comparison to a change, as in "faster as the temperature rises",
   or the words are a fixed phrase, such as "higher education".
   For a word such as "improved",
   say whether you compare a group with its own past or with another group.
   For a superlative, name the group that it was chosen from.
   Compare quantities or objects of the same kind: a weight with a weight, not with a group of chicks.
-  Repeat the noun on the second side,
+  To fix a mismatch, repeat the noun on the second side,
   or write "that of" or "those of" when the noun is in the same clause.
   When the words after "than" have two readings,
   add a short verb such as "did", or repeat the words that the two sides share.

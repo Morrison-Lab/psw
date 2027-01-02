@@ -201,7 +201,7 @@ avoid-scope-ambiguity,Avoid scope ambiguity,grammar.qmd,avoid-scope-ambiguity,20
 put-only-next-to-what-it-limits,"Put ""only"" right before what it limits",grammar.qmd,put-only-next-to-what-it-limits,2026-12-17,psw#843,Manner,,,"""only"" right before a verb, for a reader to judge"
 relational-nouns,Name the object of a relational noun,grammar.qmd,relational-nouns,2026-10-05,psw#114,Manner,,,"A listed noun, such as ""effect"" or ""reason"", with no ""of"", ""on"", or ""for"" after it"
 state-what-a-necessity-word-is-for,State what a necessity word is for,grammar.qmd,state-what-a-necessity-word-is-for,2026-12-13,psw#815,Manner,,,"""must"" or ""should"" with no purpose or condition in the sentence"
-name-both-sides,Name both sides of a comparison,grammar.qmd,name-both-sides,2027-01-02,psw#1224,Manner,,,"A comparative such as ""higher"" or ""better"" with no ""than"" in the sentence"
+name-both-sides,Name both sides of a comparison,grammar.qmd,name-both-sides,2027-01-02,psw#1224,Manner,,,"A comparative such as ""higher"" or ""better"" with no ""than"" in the sentence, for a reader to judge"
 give-every-clause-its-own-verb,Give every clause its own verb,grammar.qmd,give-every-clause-its-own-verb,2026-11-20,psw#696,Manner,,,no
 match-each-verb-to-its-subject,Match each verb to its subject,grammar.qmd,match-each-verb-to-its-subject,2026-12-29,psw#1121,Manner,,,"A verb whose number differs from its subject's, found by a grammar parser"
 treat-data-as-plural,"Treat ""data"" as plural",grammar.qmd,treat-data-as-plural,2026-12-29,psw#1121,Manner,,,"""data is"", ""data was"", or ""this data"""
