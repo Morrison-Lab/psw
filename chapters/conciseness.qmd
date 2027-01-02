@@ -122,6 +122,10 @@ Strunk's examples of expressions that waste words:
 - "the fact that he had not succeeded" → "his failure"
 - "His brother, who is a member of the same firm" → "His brother, a member of the same firm"
 
+In place of Strunk's "since", write "because"
+when the sentence could also state a time.
+The [Replace "since", "as", or "while" when it has two readings](word-choice.qmd#since-as-while) section explains why.
+
 The same rule applies to statistical writing:
 "We conducted an analysis of the data to determine whether there is an association between smoking and lung cancer"
 becomes "We tested whether smoking is associated with lung cancer".

@@ -861,13 +861,16 @@ Follow its link for the reasons and the exceptions.
 - [Replace a pronoun with its noun](word-choice.qmd#name-the-referent-when-a-closer-noun-could-take-the-pronoun)
   when a closer noun could take the pronoun.
 - [Replace "since", "as", or "while"](word-choice.qmd#since-as-while)
-  when the reader could take it for a time or for a reason or a contrast. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
+  when the same sentence could state either a time or a reason or contrast. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
   For a time, write "after", "ever since", "during the time that", or "at the same time".
   For a reason or a cause, write "because",
   and support the claim when it is causal. <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
-  When you know only the order of two events, write "after". <!-- check-term-links: allow: happenings in order, not events in a sample space -->
+  When you know only the order of two events, <!-- check-term-links: allow: happenings in order, not events in a sample space -->
+  write "after".
   For a contrast, write "but" or "although". <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
-  Keep the word when only one meaning fits, as in "days since birth",
+  Keep the word
+  when only one meaning fits, as in "days since birth",
+  or when "as" ties one change to another, as in "faster as the temperature rises",
   unless your journal keeps these words for a time.
 - [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),
   not by its position on the page.

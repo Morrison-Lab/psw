@@ -15,7 +15,8 @@ write the meaning that you intend:
 - **A reason or a cause:** write "because".
 - **A contrast:** write "but" or "although". <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
 
-Write "because" for a cause only when you can support the [causal claim](manuscript-submission.qmd#causal-claims). <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
+Write "because" for a cause
+only when you can support the [causal claim](manuscript-submission.qmd#causal-claims). <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
 When you know only the order of two events, <!-- check-term-links: allow: happenings in order, not events in a sample space -->
 write "after".
 
@@ -37,12 +38,12 @@ and 1,322 drivers a month in the 23 months after it.
 > ❌ Since the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 >
 > ✅ After the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
->
-> ✅ Because the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 
 A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
-The two means support the version with "after". <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
-The version with "because" also needs evidence that the law, and not another change, caused the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
+The ✅ version claims only the order of events, which the two means show.
+A writer who means a cause would write "because",
+state the assumptions behind the claim,
+and give evidence that no other change explains the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
 
 :::
 
@@ -54,6 +55,8 @@ The version with "because" also needs evidence that the law, and not another cha
 
 <!-- no-figure: the example is about one word, and there is nothing to plot -->
 
+A lab has one scale.
+
 > ❌ While one team calibrated the scale, the other team weighed the chicks.
 >
 > ✅ One team calibrated the scale, and at the same time the other team weighed the chicks.
@@ -61,26 +64,35 @@ The version with "because" also needs evidence that the law, and not another cha
 > ✅ One team calibrated the scale, but the other team weighed the chicks.
 
 The first ✅ version warns the reader
-that the chicks were weighed before the calibration was finished.
+that some chicks may have been weighed before the calibration was finished.
 The second ✅ version says only that the teams had different jobs.
 
 :::
 
-Keep the word when only one meaning fits:
+Keep the word
+when only one meaning fits:
 
 - "Days since birth" can only be a time.
 - "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
-- "The reaction runs faster as the temperature rises" says that the two change together.
 
-Guides disagree about "since" for a reason.
+Keep "as" also when it ties one change to another,
+as in "The reaction runs faster as the temperature rises".
+There it says that the speed and the temperature rise together,
+whether or not one causes the other.
+
+Guides disagree about whether "since" can state a reason.
 The Mayfield Handbook keeps "since" for a time,
 because "because" states a cause more clearly [@perelman1998mayfield, "because/since"].
-Google's style guide does the same, because "since" is ambiguous [@google2025style, entry "since"].
+Google's style guide does the same,
+because "since" is ambiguous [@google2025style, entry "since"].
 Google's guide treats "as" in the same way [@google2025style, entry "as"],
 and it does not allow "while" for a contrast [@google2025style, entry "while"]. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
-Merriam-Webster accepts "since" for a reason,
-because the words around it usually show the meaning,
-and recommends "because" when you are in doubt [@merriam_since_as_because].
-This book follows Merriam-Webster:
+Merriam-Webster accepts both "since" and "as" for a reason,
+because the rest of the sentence usually shows which meaning is intended.
+It warns that "as" draws more criticism,
+and it recommends "because"
+when you are in doubt [@merriam_since_as_because].
+For "since" and "as", this book follows Merriam-Webster:
 a sentence with only one reading needs no change.
+The book applies the same test to "while".
 If your journal keeps these words for a time, follow the journal.
