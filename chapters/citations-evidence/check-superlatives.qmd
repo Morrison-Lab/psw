@@ -21,7 +21,7 @@ Before you write a superlative:
    If they are tied, say so.
    If the values come from a [sample](@sds:def-sample),
    claim the order only for that sample,
-   unless an analysis supports the same order in the [population](@sds:def-population).
+   unless an analysis supports the same order in the [population](@sds:def-population). <!-- check-term-links: allow: backing for a claim, not the support of a distribution -->
 
 If you cannot make or find the comparison, drop the superlative.
 Give the value for the one member that you know about,
