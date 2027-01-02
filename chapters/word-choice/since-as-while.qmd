@@ -40,7 +40,8 @@ and 1,322 drivers a month in the 23 months after it.
 > ✅ After the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 
 A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
-The ✅ version claims only the order of events, which the two means show.
+The ✅ version claims only that the fall came after the law,
+which the two numbers show.
 A writer who means a cause would write "because",
 state the assumptions behind the claim,
 and give evidence that no other change explains the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
@@ -77,8 +78,8 @@ when only one meaning fits:
 
 Keep "as" also when it ties one change to another,
 as in "The reaction runs faster as the temperature rises".
-There it says that the speed and the temperature rise together,
-whether or not one causes the other.
+In that sentence, "as" says that the speed and the temperature rise together,
+whether or not one change causes the other.
 
 Guides disagree about whether "since" can state a reason.
 The Mayfield Handbook keeps "since" for a time,
