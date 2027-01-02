@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-01 19:33:54 (PST)
+Last modified: 2027-01-01 21:02:45 (PST)
 
 > **NOTE:**
 >
@@ -579,7 +579,7 @@ A [term](#def-term) that names an activity, such as fitting, estimating or gener
 
   **Incorrect:** “A covariate is a variable used to compute a predicted value.” “A predicted value is a function of the covariates.”
 
-  **Correct:** “A [prediction](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) is a value used as a guess for the value of a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable).” “A covariate is a variable used to [predict](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) the outcome.” “A predicted value is a prediction computed from the covariates.”
+  **Correct:** “A [prediction](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) is a value used as a guess for the value of a [random variable](https://morrison-lab.github.io/pds/random-variables.html#def-random-variable).” “A covariate is a variable used to [predict](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) the [outcome](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome).” “A predicted value is a [prediction](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction) computed from the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate).”
 
   Break the loop by changing the definitions: restate one of them using only terms defined before it, or write a definition, before both of them, of the term that they share. Do not hide the loop by removing a link, or by pointing one at a dictionary or another outside page. The definitions still depend on each other.
 
