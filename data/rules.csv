@@ -165,6 +165,7 @@ figures-and-tables,Place each figure and table near its text,figures-and-tables.
 sec-scientific-figures,Scientific figures,figures-and-tables.qmd,sec-scientific-figures,2026-10-12,psw#167,,shared/writing/visuals-everywhere.md,check-self-contained-captions check-static-figures check-legend-position,
 plot-against-the-input,Plot a quantity that depends on another variable against that variable,figures-and-tables.qmd,plot-against-the-input,2026-12-24,psw#934,,,,no
 key-every-encoding,Key every style a figure uses,figures-and-tables.qmd,key-every-encoding,2026-12-21,psw#864,,,check-figure-keys,
+sec-needed-layers,Draw only the layers that the message needs,figures-and-tables.qmd,sec-needed-layers,2027-01-01,psw#1217,Quantity,,,no
 sec-misleading-scales,Match sizes on the page to the numbers,figures-and-tables.qmd,sec-misleading-scales,2026-12-25,psw#959,,,,A bar chart whose axis does not include zero
 sec-color-maps,Match the color map to the data,figures-and-tables.qmd,sec-color-maps,2026-12-25,psw#959,,,,A rainbow color map in the code of a figure
 label-variables-in-plain-words,Label variables in plain words,figures-and-tables.qmd,label-variables-in-plain-words,2026-10-05,psw#110,,shared/writing/axis-tick-labels.md,check-axis-titles,

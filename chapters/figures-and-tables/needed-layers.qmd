@@ -1,0 +1,201 @@
+<!-- check-sources-record: allow: a section of an existing chapter, not a new page -->
+
+Most graphs are drawn in layers on the same axes,
+such as dots, a line, a shaded band, or labels.
+Each layer adds something to look at and something to explain.
+So draw a layer only when it shows part of the figure's message that no other layer shows.
+@rougier2014 [rule 8] call visual elements that do not improve the message "chartjunk",
+and Strunk compares a needless word to an unnecessary line in a drawing [@strunk1920elements, rule 13].
+
+To decide what to draw:
+
+1. Write the figure's message in one sentence.
+2. For each layer, write what the reader learns from it.
+3. Compare that with the message, and with what the other layers show.
+
+Leave a layer out in two cases:
+
+- **It repeats another layer.**
+  The reader looks for a difference between the two layers that matters, and there is none.
+- **It is about something else.**
+  The sign is a layer that needs several sentences of caption,
+  when none of those sentences is about the figure's message.
+  If the reader needs that other subject, give it a figure of its own.
+
+Saying what a layer means, in [the key](#key-every-encoding) or in the caption,
+does not show that the figure needs the layer.
+
+Some layers look like repeats and are not:
+
+- **Data under a fitted line:** the dots [show the data](#sec-show-in-a-figure), and the line shows the model's [prediction](@sds:def-prediction)s.
+- **A band around a line:** the band shows how precise the line is.
+- **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes.
+
+A line type that repeats a color is a second cue in one layer, not a second layer.
+Keep it, because it helps a reader who cannot tell the colors apart.
+
+Writers and reviewers ask the same question of each layer in the rendered figure:
+what does this layer show that the reader would miss without it?
+
+::: {#exm-needed-layers}
+
+# Exact values, with and without simulated ones
+
+<!-- check-example-placement: allow: the example illustrates the rules above it, which are not a definition or a result -->
+
+The message of @fig-needed-layers is that
+a [polynomial](@mds:def-polynomial) model of higher [degree](@mds:def-polynomial-degree)
+has less squared [bias](@lds:def-bias) and more [variance](@lds:def-variance).
+The data are simulated,
+because the bias can be computed only when the true mean of the outcome is known.
+A draft of a figure in lds had the fault that the first panel shows (lds#4556).
+
+- ❌ The first panel draws the exact values as lines,
+  and estimates from 200 simulated [training set](@lds:def-training-set)s as dots.
+  The dots for the variance lie on their line, so they show nothing new.
+  The dots for the squared bias lie far above their line at degrees 5 and 6.
+  The caption would need several more sentences to say why:
+  the average of 200 fitted models misses the [average fit](@lds:def-average-fit) over all training sets by a random amount,
+  and squaring that amount adds, on average, 1/200 of the variance to the estimate.
+  Those sentences are about the simulation, not about the degree.
+- ✅ The second panel draws only the lines.
+  The reader sees the squared bias fall and the variance rise.
+
+```{r}
+#| label: fig-needed-layers
+#| fig-cap: >-
+#|   As the degree of a polynomial model rises, the squared bias of its
+#|   predictions falls and their variance rises. Each model is fitted by
+#|   [least squares](@lads:def-least-squares) to 10 observations, and each value
+#|   is an average over 61 evenly spaced inputs. Lines are exact values, and the
+#|   dots in the first panel are estimates from 200 simulated training sets.
+#| fig-subcap:
+#|   - "❌ Exact values and simulated estimates of them."
+#|   - "✅ Exact values only."
+#| fig-alt:
+#|   - >-
+#|     Line chart with a logarithmic vertical axis and degrees 0 to 6. The line
+#|     for the squared bias falls from about 0.4 to about 0.000002, and the line
+#|     for the variance rises from 0.001 to about 0.007. Dots lie on both lines,
+#|     except at degrees 5 and 6, where the dots for the squared bias are more
+#|     than 10 times as high as their line.
+#|   - >-
+#|     Line chart of the same two lines on the same axes, with no dots.
+#| layout-ncol: 2
+#| fig-width: 4.5
+#| fig-height: 4.2
+#| echo: false
+
+# the simulated world: a wavy true mean, and normal noise around it
+true_mean <- function(x) 0.55 - 0.9 * x + 0.6 * sin(6 * x)
+noise_sd <- 0.1
+n_sets <- 200
+inputs <- seq(from = 0.05, to = 0.95, length.out = 10)
+grid <- seq(from = 0.05, to = 0.95, length.out = 61)
+input_means <- true_mean(inputs)
+grid_means <- true_mean(grid)
+
+# one column of outcomes for each training set
+set.seed(1)
+n_outcomes <- length(inputs) * n_sets
+noise <- rnorm(n_outcomes, sd = noise_sd)
+noise_by_set <- matrix(noise, ncol = n_sets)
+outcomes <- input_means + noise_by_set
+
+# squared bias and variance at one degree, averaged over the grid.
+# A least-squares prediction is a weighted sum of the outcomes, so its exact
+# mean and variance follow from the weights.
+summarize_degree <- function(degree) {
+  powers <- seq(from = 0, to = degree)
+  input_powers <- outer(inputs, powers, FUN = "^")
+  grid_powers <- outer(grid, powers, FUN = "^")
+  cross_products <- crossprod(input_powers)
+  transposed_powers <- t(input_powers)
+  coefficient_weights <- solve(cross_products, transposed_powers)
+  weights <- grid_powers %*% coefficient_weights
+
+  average_fit <- weights %*% input_means
+  exact_bias <- mean((average_fit - grid_means)^2)
+  weight_sums <- rowSums(weights^2)
+  exact_variance <- noise_sd^2 * mean(weight_sums)
+
+  fits <- weights %*% outcomes
+  simulated_average <- rowMeans(fits)
+  simulated_bias <- mean((simulated_average - grid_means)^2)
+  simulated_variance <- mean((fits - simulated_average)^2)
+
+  exact_values <- c(exact_bias, exact_variance)
+  simulated_values <- c(simulated_bias, simulated_variance)
+  quantity_names <- c("Squared bias", "Variance")
+  tibble::tibble(
+    degree = degree,
+    quantity = quantity_names,
+    exact = exact_values,
+    simulated = simulated_values
+  )
+}
+degrees <- 0:6
+values_by_degree <- lapply(degrees, summarize_degree)
+terms <- do.call(rbind, values_by_degree)
+
+# stop the build if a claim in the text, the caption, or the alt text is false
+bias_rows <- terms$quantity == "Squared bias"
+exact_bias <- terms$exact[bias_rows]
+exact_variance <- terms$exact[!bias_rows]
+bias_ratio <- terms$simulated[bias_rows] / exact_bias
+variance_ratio <- terms$simulated[!bias_rows] / exact_variance
+bias_steps <- diff(exact_bias)
+variance_steps <- diff(exact_variance)
+close_ratios <- c(bias_ratio[degrees < 5], variance_ratio)
+ratio_errors <- abs(close_ratios - 1)
+stopifnot(
+  bias_steps < 0,
+  variance_steps > 0,
+  bias_ratio[degrees >= 5] > 10,
+  ratio_errors < 0.1
+)
+
+# column names that label the axes
+plot_data <- tibble::tibble(
+  `Degree of the polynomial` = terms$degree,
+  `Average\nover the\ninputs\n(log scale)` = terms$exact,
+  simulated = terms$simulated,
+  Quantity = terms$quantity
+)
+
+# plain numbers on the axis, and a horizontal axis title,
+# which is easier to read than a rotated one
+tick_values <- c(0.000001, 0.0001, 0.01, 1)
+tick_labels <- c("0.000001", "0.0001", "0.01", "1")
+axis_limits <- c(0.000001, 1)
+horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+
+exact_lines <- plot_data |>
+  ggplot2::ggplot() +
+  ggplot2::aes(
+    x = `Degree of the polynomial`,
+    y = `Average\nover the\ninputs\n(log scale)`,
+    color = Quantity,
+    linetype = Quantity
+  ) +
+  ggplot2::geom_line(linewidth = 0.9) +
+  ggplot2::scale_x_continuous(
+    breaks = degrees # check-unexplained-choices: allow
+  ) +
+  ggplot2::scale_y_log10(
+    breaks = tick_values, # check-unexplained-choices: allow
+    labels = tick_labels,
+    limits = axis_limits
+  ) +
+  ggplot2::scale_color_brewer(palette = "Dark2") +
+  ggplot2::theme_bw(base_size = 12) +
+  ggplot2::theme(legend.position = "bottom", axis.title.y = horizontal_title)
+
+# the first panel adds the layer that the figure does not need
+simulated_dots <- ggplot2::aes(y = simulated)
+exact_lines + ggplot2::geom_point(simulated_dots, size = 2)
+
+exact_lines
+```
+
+:::

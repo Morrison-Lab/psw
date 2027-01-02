@@ -1179,6 +1179,16 @@ Follow its link for the reasons and the exceptions.
 - [Key every style a figure uses](figures-and-tables.qmd#key-every-encoding),
   diagrams included:
   say on the figure or in its caption what each line type, color, and weight means.
+- [Draw a layer of a figure only when the figure's message needs it](figures-and-tables.qmd#sec-needed-layers): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
+  - For each layer, such as dots, a line, or a band,
+    ask what it shows that the reader would miss without it.
+  - Leave out a layer that repeats another one.
+  - Leave out a layer that needs several caption sentences,
+    when none of them is about the figure's message.
+    If the reader needs that subject, give it a figure of its own.
+  - Keep data under a fitted line, a band that shows precision,
+    and a line type that repeats a color.
+    Keep simulated values beside exact ones only when the message is how close they are.
 - [Match the lengths, areas, and positions in a figure to the numbers](figures-and-tables.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
   include zero on the axis of every ratio variable, plot a small difference itself,
   give compared panels the same limits,
