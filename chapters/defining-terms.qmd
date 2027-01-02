@@ -697,8 +697,8 @@ A line can be fitted to any data, including data that it fits badly.
 
   **Correct:**
   "A [prediction](@pds:def-prediction) is a value used as a guess for the value of a [random variable](@pds:def-random-variable)."
-  "A covariate is a variable used to [predict](@pds:def-prediction) the outcome."
-  "A predicted value is a prediction computed from the covariates."
+  "A covariate is a variable used to [predict](@pds:def-prediction) the [outcome](@pds:def-outcome)."
+  "A predicted value is a [prediction](@pds:def-prediction) computed from the [covariates](@sds:def-covariate)."
 
   Break the loop by changing the definitions:
   restate one of them using only terms defined before it,
