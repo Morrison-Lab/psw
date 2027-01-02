@@ -12,7 +12,8 @@
   A point estimate stated as a bare fact
   seems to be a known value rather than an estimate from the data.
 - Report exact *P* values to 2 or 3 decimal places
-  ("*P* = .03"), and "*P* < .001" below that.
+  ("*P* = .03"), and "*P* < .001" below that,
+  except in a [genome-wide association study](#powers-of-ten).
   AMA style uses a capital italic *P* and no leading zero.
   Never write "*P* = 0.000" or "NS".
 - Lead with estimates and intervals, not significance.
@@ -55,7 +56,8 @@
 - Spell out a number that begins a sentence,
   or rewrite the sentence.
   Use digits for measurements and statistics.
-- Put a space between a number and its unit ("5 mg").
+- Put a space between a number and its unit ("5 mg"), <!-- check-term-links: allow: a typed space, not a vector space -->
+  and follow the other rules in the [Write each quantity with its unit](#quantities-with-units) section.
   When you write for a journal, follow its conventions for units and thousands separators.
 - []{#planned-or-exploratory}Report how you did the analysis as well as its numbers [@lang2015sampl]:
   - which analyses you planned before you saw the data,

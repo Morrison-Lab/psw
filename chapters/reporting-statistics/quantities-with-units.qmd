@@ -1,0 +1,86 @@
+<!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
+
+A measurement is a number times a unit,
+so the number alone does not say how large the quantity is.
+Most of these rules follow the two standard guides to the International System of Units (SI),
+from the international bureau that maintains it [@bipm2019si, section 5]
+and from the US standards agency [@thompson2008si, chapters 6, 7, 10]:
+
+- **Give a unit with every number that has one.**
+  Such numbers include measurements and the [statistics](@sds:def-statistic) that you compute from them.
+  A mean and a [standard deviation](@pds:def-sd) have the unit of the values that they summarize.
+  The [slope](@mds:def-slope) of a regression line has the unit of the [outcome](@pds:def-outcome) per unit of the [predictor](@pds:def-input),
+  such as 3.9 feet of stopping distance for each mile per hour of speed. <!-- check-hardcoded-values: allow: coef(lm(dist ~ speed, cars)) in R, a fixed dataset --> <!-- check-term-links: allow: the length that a car needs to stop, not a distance function -->
+- **Write the standard symbol or the full name, not an abbreviation that you make up.**
+  Write "s" or "seconds", not "sec",
+  and "cm³" or "cubic centimeters", not "cc". <!-- check-term-links: allow: the name of a unit, not a cubic polynomial -->
+  A symbol takes no plural "s",
+  and it takes a period only at the end of a sentence.
+- **Keep the capital and small letters of a symbol.**
+  A milligram is 1 mg, but 1 Mg is a megagram, which is 1,000 kg.
+- **Do not mix symbols and names in one unit.**
+  Write "m/s" or "meters per second", not "meters/s".
+  One exception is a [rate](@mds:def-rate) per day, week, or other period of time:
+  this book writes "5 mg/kg per day",
+  although both guides would use symbols throughout.
+- **Use a symbol only after a number or in a label.** <!-- check-term-links: allow: a table heading or an axis title, not a label in classification -->
+  Write "we measured the time in hours", not "we measured the time in h".
+  The NIST guide prefers symbols for measured values.
+  Use the name instead when your readers may not know the symbol,
+  or define the symbol where you first use it.
+- **Put a space between the number and the symbol:** "5 mg", "25 °C". <!-- check-term-links: allow: a typed space, not a vector space -->
+  The marks for degrees, minutes, and seconds of an angle take no space, as in "30°". <!-- check-term-links: allow: the unit of an angle in everyday use -->
+- **Divide only once in a unit.**
+  "5 mg/kg/day" divides twice, <!-- check-term-links: allow: ordinary division, not divisibility of integers -->
+  and a reader has to guess the order.
+  Write "5 mg/kg per day",
+  or put everything that you divide by in parentheses, as in "5 mg/(kg·day)".
+- **Show which numbers a unit belongs to.**
+  Repeat the unit in a product: "51 mm × 25 mm", not "51 × 25 mm".
+  Numbers in one list or range can share the unit after the last one, <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+  as in "0.5 and 1 mg" or "5 to 10 mg",
+  although the NIST guide would repeat the unit or add parentheses, as in "(5 to 10) mg".
+  A [confidence interval](defining-terms.qmd#def-confidence-interval) in parentheses takes the unit of the [estimate](@sds:def-estimate) before it,
+  as in "1.26 minutes (95% CI, 0.68 to 1.84)". <!-- check-hardcoded-values: allow: an example of how to type an interval -->
+  In "25.5 (5.3) °C", the mean and the standard deviation share one unit. <!-- check-hardcoded-values: allow: an example of how to type a mean and an SD -->
+- **Describe the quantity in words, not inside the unit.**
+  Write "the lead content was 5 ng/L", not "the content was 5 ng Pb/L".
+
+In a table heading or an axis title, this book puts the unit in parentheses,
+as in "Temperature (°C)".
+Some physical sciences divide by the unit instead, as in "*t*/°C",
+which is the form that both guides show.
+
+This book departs from both guides on three more details:
+
+- no space before a percent sign, as in "12.6%"; <!-- check-hardcoded-values: allow: an example of how to type a percentage --> <!-- check-term-links: allow: the name of a typed character -->
+- a comma between thousands, as in "21,198";
+- no zero before the decimal point of a *P* value, as in "*P* = .03". <!-- check-term-links: allow: the typed character, not a point in a space -->
+
+Every other number between −1 and 1 keeps its zero, as in "0.25 s".
+
+::: {#exm-quantities-with-units}
+
+# Reporting how fast plants take up carbon dioxide
+
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example compares two ways to type a unit -->
+<!-- From aggregate(uptake ~ Type, CO2, mean) in R: 33.54 for Quebec and 20.88 for Mississippi, 42 measurements of each. -->
+
+The [`CO2` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/zCO2.html) in R
+hold 84 measurements of how fast grass plants took up carbon dioxide.
+The help page gives the unit as "umol/m^2 sec".
+
+> ❌ The mean uptake was 33.5 umol/m^2 sec for plants from Quebec <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives -->
+> and 20.9 umol/m^2 sec for plants from Mississippi. <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives -->
+>
+> ✅ The mean uptake was 33.5 µmol/(m²·s) for plants from Quebec <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives -->
+> and 20.9 µmol/(m²·s) for plants from Mississippi. <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives -->
+
+The ❌ version copies the unit from the help page.
+It does not show whether the seconds divide or multiply,
+and it uses "u" and "sec" in place of the standard symbols.
+In the ✅ version, the parentheses show
+that the uptake is an amount per square meter and per second.
+
+:::

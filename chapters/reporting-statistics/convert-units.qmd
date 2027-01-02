@@ -1,0 +1,54 @@
+<!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page -->
+
+Use the units that your readers use.
+Add the value in a second unit, in parentheses, only if some readers need it.
+When you convert:
+
+- **Convert first, and round last.**
+  If you have the [data set](@sds:def-data-set), convert its values and compute each [statistic](@sds:def-statistic) again.
+- **Do not let the conversion add digits that you did not measure.** <!-- check-term-links: allow: the everyday verb, not a measure on a set -->
+  "About 5 miles (8.04672 km)" claims to know the distance to the nearest centimeter. <!-- check-term-links: allow: a length on the ground, not a distance function --> <!-- check-hardcoded-values: allow: an exact conversion factor -->
+  Keep the fewest digits
+  whose largest possible rounding error is no larger than that of the original value.
+
+  - A route of 5 miles, rounded to the nearest mile, can be off by 0.5 miles, or 0.8 km.
+    "8 km" can be off by only 0.5 km,
+    so write "5 miles (8 km)".
+  - A length of 36 feet, rounded to the nearest foot, can be off by 0.5 feet, or 0.15 m.
+    "11 m" can be off by 0.5 m, which is too much,
+    so write "36 feet (11.0 m)". <!-- check-hardcoded-values: allow: a conversion by an exact factor -->
+    The NIST guide reaches the same answer for this length [@thompson2008si, section B.7.2].
+- **Convert a difference with the factor alone.** <!-- check-term-links: allow: one number minus another, in the everyday sense -->
+  To change a temperature from °C to °F, you multiply by 1.8 and add 32.
+  When you subtract one temperature from another, the two 32s cancel.
+  So a rise of 1.5 °C is a rise of 2.7 °F, not 34.7 °F. <!-- check-hardcoded-values: allow: a conversion by an exact factor -->
+  The same holds for a [standard deviation](@pds:def-sd) and for the width of a [confidence interval](defining-terms.qmd#def-confidence-interval).
+  A [variance](@pds:def-variance) takes the square of the factor.
+- **Convert a [slope](@mds:def-slope) with two factors.**
+  Multiply by the factor for the [outcome](@pds:def-outcome),
+  and divide by the factor for the [predictor](@pds:def-input).
+  A foot is 0.3048 m, and a mile is 1.609344 km, <!-- check-hardcoded-values: allow: exact conversion factors -->
+  so a slope of 3.9 feet for each mile per hour is $3.9 \times 0.3048 / 1.609344 \approx 0.74$ meters for each kilometer per hour. <!-- check-hardcoded-values: allow: coef(lm(dist ~ speed, cars)) in R, a fixed dataset, and two exact factors -->
+
+::: {#exm-convert-units}
+
+# Converting a mean and a standard deviation
+
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example compares two sentences about the same data -->
+<!-- From airquality$Temp in R, 153 days: mean 77.88 and SD 9.47 in degrees Fahrenheit. (77.88 - 32) / 1.8 = 25.49, 9.47 / 1.8 = 5.26, and (9.47 - 32) / 1.8 = -12.5. -->
+
+The [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) in R
+give the highest temperature of each day at LaGuardia Airport from May to September 1973.
+In degrees Fahrenheit, the mean is 77.9 and the [standard deviation](@pds:def-sd) is 9.5. <!-- check-term-links: allow: degrees of temperature, not of a polynomial --> <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives -->
+
+> ❌ The mean (SD) daily high was 25.5 (−12.5) °C. <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives -->
+>
+> ✅ The mean (SD) daily high was 25.5 (5.3) °C. <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives -->
+
+The ❌ version subtracts 32 from the standard deviation before it divides by 1.8. <!-- check-term-links: allow: ordinary division, not divisibility of integers -->
+A standard deviation cannot be negative,
+so the reader can see this mistake.
+The same mistake in a difference can go unnoticed. <!-- check-term-links: allow: one number minus another, in the everyday sense -->
+
+:::
