@@ -76,7 +76,8 @@ when only one meaning fits:
 - "Days since birth" can only be a time.
 - "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
 
-Keep "as" also when it ties one change to another,
+Keep "as" also
+when it ties one change to another,
 as in "The reaction runs faster as the temperature rises".
 In that sentence, "as" says that the speed and the temperature rise together,
 whether or not one change causes the other.
@@ -90,8 +91,8 @@ Google's guide treats "as" in the same way [@google2025style, entry "as"],
 and it does not allow "while" for a contrast [@google2025style, entry "while"]. <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
 Merriam-Webster accepts both "since" and "as" for a reason,
 because the rest of the sentence usually shows which meaning is intended.
-It warns that "as" draws more criticism,
-and it recommends "because"
+Merriam-Webster also warns that "as" draws more criticism,
+and recommends "because"
 when you are in doubt [@merriam_since_as_because].
 For "since" and "as", this book follows Merriam-Webster:
 a sentence with only one reading needs no change.
