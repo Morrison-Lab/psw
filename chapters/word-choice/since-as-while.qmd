@@ -42,7 +42,7 @@ and 1,322 drivers a month in the 23 months after it.
 A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
 The ✅ version claims only that the fall came after the law,
 which the two numbers show.
-A writer who means a cause would write "because",
+A writer who means a cause would write "because", <!-- check-term-links: allow: the verb "to mean", not a mean -->
 state the assumptions behind the claim,
 and give evidence that no other change explains the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
 
