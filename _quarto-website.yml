@@ -45,6 +45,7 @@ project:
     - "!chapters/slides-posters-figures/"
     - "!chapters/software-text/"
     - "!chapters/statistical-terms/"
+    - "!chapters/study-participants/"
     - "!chapters/survey-questions/"
     - "!chapters/teaching/"
     - "!chapters/teaching-code/"
@@ -139,6 +140,7 @@ website:
           - chapters/paper-organization.qmd
           - chapters/figures-and-tables.qmd
           - chapters/reporting-statistics.qmd
+          - chapters/study-participants.qmd
           - chapters/literature-reviews.qmd
           - chapters/manuscript-submission.qmd
           - chapters/peer-reviews.qmd

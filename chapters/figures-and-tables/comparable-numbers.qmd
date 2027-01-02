@@ -16,6 +16,8 @@ So lay out each column of numbers for that comparison:
 - **Order the rows by the numbers** that the text discusses,
   unless the rows have an order of their own, such as age groups or doses.
   An alphabetical order helps only a reader who looks up one row.
+  Groups by race, ethnicity, sex, or gender are an exception:
+  the [Name every group](study-participants.qmd#name-every-group) section gives their order.
 - **Keep one order of rows.**
   When several tables list the same groups,
   choose one order and keep it in all of them.

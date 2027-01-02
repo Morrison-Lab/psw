@@ -1,0 +1,66 @@
+<!-- check-sources-record: allow: a partial of a chapter with the lab's own guidance, not a page of course content -->
+Readers should be able to tell who is in each group that a paper counts:
+
+- **Say who is in "other".**
+  List the groups that it combines.
+  If you can, give the count of each one.
+  The AMA says that the word "other" is "uninformative and may be considered pejorative" [@flanagin2021race].
+- **Keep "unknown" separate.**
+  A person who gave no answer does not belong in "other".
+- **Compare named groups.**
+  "Non-White" puts people with little in common into one group,
+  and it defines them by what they are not.
+  The AMA advises against the word and against comparing White people with everyone else [@flanagin2021race].
+  If you have a reason to make that comparison anyway,
+  give the reason,
+  and list the groups that you combined.
+- **Count people who chose several categories.**
+  Show them as groups of their own, such as "Black and White",
+  or say that the groups overlap.
+  The [Defining a group variable from several attributes](notation.qmd#defining-a-group-variable-from-several-attributes) section gives both methods.
+- **Be as specific as the data allow.** <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
+  "Puerto Rican" says more than "Hispanic".
+  Do not guess a specific group from a broad one.
+
+The AMA asks authors to list racial and ethnic groups in alphabetical order,
+in tables and in the text [@flanagin2021race].
+Do the same for groups by sex or gender.
+Put "other" and "unknown" at the end [@jama2026inclusive].
+This order is an exception to this guide's rule
+to [order the rows of a table by its numbers](figures-and-tables.qmd#comparable-numbers),
+because it does not rank people by the size of their group or by their results. <!-- check-term-links: allow: what a study found, not a mathematical result -->
+Keep ordered categories, such as age bands, in their own order.
+
+A count of one or two people can let a reader identify them.
+Follow the rules of your ethics board or your data provider for small counts. <!-- check-term-links: allow: the records of a study, not the pairs of inputs and outcomes that sds calls a data set -->
+If you hide a count,
+say that you hid it and why,
+so that nobody reads the gap as zero.
+Check that a reader cannot work out the hidden count
+by subtracting the other counts from the total. <!-- check-term-links: allow: the everyday word -->
+If you combine small groups instead,
+name each one in a note.
+
+::: {#exm-name-every-group}
+
+# Rows for race in a table of participants
+
+<!-- no-figure: the example is about the rows of a table, so the reader compares two sets of rows -->
+<!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
+<!-- The counts are from R: table(MASS::birthwt$race): 96 white, 26 black, 67 other; 189 in all. -->
+
+These rows describe the 189 mothers in the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html).
+
+> ❌ White, 96 (51%); non-White, 93 (49%)
+>
+> ✅ Black, 26 (14%); White, 96 (51%); other, 67 (35%)
+>
+> *Table note:* Race is the category that the data record.
+> The R documentation does not say which groups "other" contains.
+
+The ❌ rows hide a group that the data name.
+The ✅ rows keep "other",
+because the data give nothing better,
+and the note says what is unknown about it.
+
+:::

@@ -1,0 +1,77 @@
+---
+title: "Describing study participants"
+format:
+  html: default
+  revealjs:
+    output-file: study-participants-slides.html
+    shift-heading-level-by: 1
+  pdf:
+    output-file: study-participants-handout.pdf
+  docx:
+    output-file: study-participants.docx
+---
+
+{{< include _claude-disclaimer.qmd >}}
+
+<!-- check-sources-record: allow: psw keeps its sources in references.bib and has no data/sources.csv -->
+<!-- check-page-figures: allow: the examples compare the wording of sentences and table rows, which no figure shows -->
+
+A reader needs to know who took part in a study
+to judge which people its findings may apply to.
+Four characteristics need special care in a report:
+race, ethnicity, sex, and gender.
+Much of the advice about them also fits other characteristics that people describe in words,
+such as religion or disability.
+
+Journals and professional societies publish guidance on these characteristics.
+The advice here draws on five of them:
+
+- the recommendations of the International Committee of Medical Journal Editors (ICMJE) [-@icmje2026recommendations];
+- the guidance on race and ethnicity from the *AMA Manual of Style* of the American Medical Association (AMA) [@flanagin2021race];
+- the Sex and Gender Equity in Research (SAGER) guidelines [@heidari2016sager];
+- the editorial policies of the Nature Portfolio journals [-@nature2026ethics];
+- two guides from the American Psychological Association (APA):
+  reporting standards for race, ethnicity, and culture [-@apa2023jarsrec],
+  plus a guide to inclusive language [-@apa2025inclusive].
+
+The guides mostly agree.
+Where they disagree, the text says so.
+Follow the instructions of your journal <!-- check-term-links: allow: rules for authors -->
+wherever they differ from this chapter,
+and read the current version,
+because these guides change often.
+
+The examples are ours.
+They use real data that R packages provide. <!-- check-term-links: allow: everyday words, not the terms that sds and mcs define -->
+
+# Decide what to report
+
+## Say why you report each characteristic {#why-each-characteristic}
+
+{{< include study-participants/why-each-characteristic.qmd >}}
+
+## Report sex or gender, whichever you recorded {#sex-and-gender}
+
+{{< include study-participants/sex-and-gender.qmd >}}
+
+## Say how each person's category was decided {#who-assigned}
+
+{{< include study-participants/who-assigned.qmd >}}
+
+# Word the description
+
+## Name every group {#name-every-group}
+
+{{< include study-participants/name-every-group.qmd >}}
+
+## Use words that describe people {#words-for-people}
+
+{{< include study-participants/words-for-people.qmd >}}
+
+## State your choice when guides disagree about a term {#disputed-terms}
+
+{{< include study-participants/disputed-terms.qmd >}}
+
+# Explain differences between groups without assuming a biological cause {#explain-group-differences}
+
+{{< include study-participants/explain-group-differences.qmd >}}
