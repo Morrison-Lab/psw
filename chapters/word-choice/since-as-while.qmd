@@ -1,7 +1,7 @@
 <!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
 
 Three common words can state a time,
-and each of them can also state a reason or a contrast:
+and each of them can also state a reason or a contrast: <!-- check-term-links: allow: an everyday opposition, not a contrast of group means -->
 
 - **"Since"** can mean "after" or "because".
 - **"As"** can mean "during the time that" or "because".
@@ -15,8 +15,8 @@ write the meaning that you intend:
 - **A reason or a cause:** write "because".
 - **A contrast:** write "but" or "although".
 
-Write "because" for a cause only when you can support the [causal claim](manuscript-submission.qmd#causal-claims).
-When you know only the order of two events,
+Write "because" for a cause only when you can support the [causal claim](manuscript-submission.qmd#causal-claims). <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
+When you know only the order of two events, <!-- check-term-links: allow: happenings in order, not events in a sample space -->
 write "after".
 
 <!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
@@ -31,18 +31,18 @@ write "after".
 R's [`Seatbelts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UKDriverDeaths.html)
 count the car drivers killed or seriously injured in Great Britain in each month from 1969 to 1984.
 A law that made drivers wear seat belts took effect on 31 January 1983.
-The average was 1,718 drivers a month before the law
-and 1,322 drivers a month after it.
+The [sample mean](defining-terms.qmd#def-sample-mean) was 1,718 drivers a month in the 169 months before the law
+and 1,322 drivers a month in the 23 months after it.
 
-> ❌ Since the law took effect, fewer drivers were killed or seriously injured each month than before.
+> ❌ Since the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 >
-> ✅ After the law took effect, fewer drivers were killed or seriously injured each month than before.
+> ✅ After the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 >
-> ✅ Because the law took effect, fewer drivers were killed or seriously injured each month than before.
+> ✅ Because the law took effect, fewer drivers a month were killed or seriously injured, on average, than before.
 
 A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
-The two averages support the version with "after".
-The version with "because" also needs evidence that the law, and not another change, caused the fall.
+The two means support the version with "after". <!-- check-term-links: allow: to give evidence for, not the support of a distribution -->
+The version with "because" also needs evidence that the law, and not another change, caused the fall. <!-- check-term-links: allow: support for a claim, not the evidence in Bayes' theorem -->
 
 :::
 
@@ -69,15 +69,15 @@ The second ✅ version says only that the teams had different jobs.
 Keep the word when only one meaning fits:
 
 - "Days since birth" can only be a time.
-- "Since 7 is odd, 7 is not divisible by 2" can only be a reason.
+- "Since each chick ate only one diet, no chick is in two groups" can only be a reason.
 - "The reaction runs faster as the temperature rises" says that the two change together.
 
 Guides disagree about "since" for a reason.
-The Mayfield Handbook and Google's style guide keep "since" for a time,
-because a reader can mistake one meaning for the other
-[@perelman1998mayfield, "because/since"; @google2025style, entry "since"].
+The Mayfield Handbook keeps "since" for a time,
+because "because" states a cause more clearly [@perelman1998mayfield, "because/since"].
+Google's style guide does the same, because "since" is ambiguous [@google2025style, entry "since"].
 Google's guide treats "as" in the same way,
-and it does not allow "while" for a contrast [@google2025style, entries "as" and "while"].
+and it does not allow "while" for a contrast [@google2025style, entry "as"; @google2025style, entry "while"].
 Merriam-Webster accepts "since" for a reason,
 because the words around it usually show the meaning,
 and recommends "because" when you are in doubt [@merriam_since_as_because].
