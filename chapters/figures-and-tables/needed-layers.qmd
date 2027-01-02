@@ -57,11 +57,9 @@ A draft of a figure in lds had the fault that the first panel shows (lds#4556).
 
 - ❌ The first panel draws the exact values as lines,
   and estimates from 200 simulated [training set](@lds:def-training-set)s as dots.
-  The dots for the variance,
-  and the dots for the squared bias up to degree 4,
-  lie on or near their lines,
+  Most dots lie on or near their lines,
   so they show nothing new.
-  The dots for the squared bias lie far above their line at degrees 5 and 6.
+  Only the dots for the squared bias at degrees 5 and 6 lie far above their line.
   The caption would need several more sentences to say why:
   the average of 200 [fitted model](@sds:def-fitted-model)s misses the [average fit](@lds:def-average-fit) over all training sets by a random amount,
   and squaring that amount adds, on average, 1/200 of the variance to the estimate of the squared bias.
@@ -79,7 +77,7 @@ A draft of a figure in lds had the fault that the first panel shows (lds#4556).
 #|   over 61 evenly spaced [input](@pds:def-input)s. Lines are exact values, and
 #|   the dots in the first panel are estimates from 200 simulated training sets.
 #| fig-subcap:
-#|   - "❌ Exact values and simulated estimates of them."
+#|   - "❌ Exact and simulated values."
 #|   - "✅ Exact values only."
 #| fig-alt:
 #|   - >-
