@@ -929,12 +929,17 @@ Follow its link for the reasons and the exceptions.
   next to a word such as "must" or "should",
   name the purpose or the condition that makes the action necessary.
 - [Name both sides of a comparison](grammar.qmd#name-both-sides): <!-- check-title-references: allow: the entry states the rule itself -->
-  say what "higher", "better", or "different" compares with,
-  unless the sentence before names it and names nothing else that the reader could choose.
+  say what a word such as "higher" or "better" compares with.
+  Leave out the second side only in three cases:
+  the same sentence or the one before names that side and no other candidate,
+  the comparison follows a change, as in "more precise as the sample size grows",
+  or the words are a fixed phrase, such as "higher education".
   For a word such as "improved",
   say whether you compare a group with its own past or with another group.
   For a superlative, name the group that it was chosen from.
-  Compare quantities or objects of the same kind: a weight with a weight, not with a chick.
+  Compare quantities or objects of the same kind: a weight with a weight, not with a group of chicks.
+  Repeat the noun on the second side,
+  or write "that of" or "those of" when the noun is in the same clause.
   When the words after "than" have two readings,
   add a short verb such as "did", or repeat the words that the two sides share.
 - [Do not join two independent clauses with only a comma](grammar.qmd#join-two-independent-clauses-with-more-than-a-comma),

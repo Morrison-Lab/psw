@@ -1,7 +1,7 @@
 <!-- check-page-figures: allow: the text is about the wording of sentences, which no figure would show -->
 A comparison has two sides:
 the one that you describe, and the one that you compare it with.
-A word such as "higher", "better", or "different" is incomplete without the second side,
+A word such as "higher", "better", or "faster" is incomplete without the second side,
 just as a [relational noun](#relational-nouns) is incomplete without its object.
 When the second side is missing,
 the reader has to guess what it is [@perelman1998mayfield, sec. 6.14.2].
@@ -9,28 +9,35 @@ the reader has to guess what it is [@perelman1998mayfield, sec. 6.14.2].
 Check each comparison for three faults:
 
 - **The second side is missing.**
-  Add it after "than", "from", "as", or "with".
+  Add the second side after "than", "as", or "with".
   A word such as "improved" can compare a group with its own past or with another group,
   so say which one you mean.
   A superlative needs the group that it was chosen from,
   as in "the heaviest of the 71 chicks".
 - **The two sides are different kinds of quantity or object.**
-  Compare a weight with a weight, not with a chick.
+  Compare a weight with a weight, not with a group of chicks.
   Repeat the noun on the second side.
-  If the noun is in the same clause, "that of" or "those of" can replace it.
+  If the noun is in the same clause, "that of" or "those of" can replace the noun.
 - **The second side has two readings.**
   Add a short verb such as "did",
   or repeat the words that the two sides share [@perelman1998mayfield, sec. 6.14.3].
 
-You can leave out the second side
-when the sentence before names it and names nothing else that the reader could choose.
-A fixed phrase such as "higher education" makes no comparison,
-so it needs no second side.
+You can leave out the second side in three cases:
+
+- **The text has just named the second side.**
+  The name is in the same sentence or the one before,
+  and the reader has nothing else to choose from,
+  as in "The old method took 40 seconds, and the new method was faster."
+- **The comparison is with an earlier point of the same change.**
+  The sentence names what changes,
+  as in "The estimate becomes more precise as the sample size grows."
+- **The words are a fixed phrase that compares nothing.**
+  One such phrase is "higher education".
 
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
 ::: {#exm-missing-second-side}
 
-## Naming the feed that casein is compared with
+## Naming the group that the casein group is compared with
 
 <!-- no-figure: the example compares the wording of two sentences -->
 <!-- From aggregate(weight ~ feed, chickwts, mean) in R: casein 323.6, horsebean 160.2, sunflower 328.9. -->
@@ -38,14 +45,16 @@ so it needs no second side.
 The [`chickwts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/chickwts.html) in R
 give the weights of 71 chicks,
 six weeks after the chicks were randomly allocated to six feed supplements.
+Each group is named for its supplement.
 
-> ❌ The chicks fed casein had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight.
+> ❌ The casein group had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight.
 >
-> ✅ The chicks fed casein had a higher sample mean weight than the chicks fed horsebean did.
+> ✅ The casein group had a higher sample mean weight than the horsebean group did.
 
-A reader of the ❌ version may assume that casein came out ahead of all five other supplements.
-Casein did not:
-the sample mean weight was 324 g with casein, 160 g with horsebean, and 329 g with sunflower seed. <!-- check-term-links: allow: a plant's seed, not the seed of a random number generator -->
+A reader of the ❌ version may assume that the casein group came out ahead of all five other groups.
+The casein group did not:
+the sample mean weight was 324 g in the casein group,
+160 g in the horsebean group, and 329 g in the sunflower group.
 The ✅ version claims only what the data show.
 
 :::
@@ -57,9 +66,11 @@ The ✅ version claims only what the data show.
 
 <!-- no-figure: the example compares the wording of two sentences -->
 
-> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) weight of the chicks fed casein was higher than the chicks fed horsebean.
+Each sentence describes the `chickwts` data.
+
+> ❌ The [sample mean](defining-terms.qmd#def-sample-mean) weight of the casein group was higher than the horsebean group.
 >
-> ✅ The sample mean weight of the chicks fed casein was higher than that of the chicks fed horsebean.
+> ✅ The sample mean weight of the casein group was higher than that of the horsebean group.
 
 The ❌ version compares a weight with a group of chicks.
 In the ✅ version, "that of" stands for "the sample mean weight of",
