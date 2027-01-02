@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-02 00:35:13 (PST)
+Last modified: 2027-01-02 00:53:34 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Each rule is in one of three groups:
 | [Defining terms clearly](chapters/defining-terms.llms.md) | 22 | 9 | 13 |
 | [Writing derivations](chapters/derivations.llms.md) | 6 | 5 | 3 |
 | [Writing exercises](chapters/exercises.llms.md) | 4 | 3 | 3 |
-| [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 4 |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | 6 | 9 | 5 |
 | [Notation for functions and variables](chapters/functions-variables.llms.md) | 1 | 7 | 1 |
 | [Grammar](chapters/grammar.llms.md) | 2 | 11 | 6 |
 | [Writing for every reader](chapters/inclusive-writing.llms.md) | 3 | 6 | 6 |
@@ -50,7 +50,7 @@ Each rule is in one of three groups:
 | [Paper organization](chapters/paper-organization.llms.md) | 0 | 1 | 5 |
 | [Quoting and crediting sources](chapters/quoting-and-crediting.llms.md) | 4 | 4 | 5 |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | 8 | 3 | 1 |
-| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 13 | 0 |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | 0 | 16 | 0 |
 | [Writing a research proposal](chapters/research-proposals.llms.md) | 0 | 3 | 4 |
 | [Writing instructions](chapters/instructions.llms.md) | 0 | 4 | 2 |
 | [Talks and posters](chapters/slides-posters-figures.llms.md) | 0 | 4 | 1 |
@@ -67,7 +67,7 @@ Each rule is in one of three groups:
 | [Word choice](chapters/word-choice.llms.md) | 9 | 7 | 2 |
 | [Writing to clarify your thinking](chapters/writing-to-think.llms.md) | 0 | 0 | 6 |
 | [Choosing writing tools](chapters/writing-tools.llms.md) | 2 | 1 | 4 |
-| **All chapters** | **158** | **251** | **156** |
+| **All chapters** | **158** | **254** | **157** |
 
 Table 1: Number of rules in each chapter, by whether a script checks them.
 
@@ -244,6 +244,9 @@ No check looks for violations of these rules yet. The last column says what a sc
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Write “the” in mathematics only for an object shown to be unique](chapters/referring-to-terms.llms.md#the-claims-uniqueness) | “the” before “minimizer” and similar words, for a reader to judge |
 | [Linking terms and making assumptions explicit](chapters/referring-to-terms.llms.md) | [Use a deductive connective only before an entailment](chapters/referring-to-terms.llms.md#use-a-deductive-connective-only-before-an-entailment) | “so” or “therefore”, for a reader to judge |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Format each number](chapters/reporting-statistics.llms.md#format-each-number) | A *P* value written as 0.000, or too many decimal places |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Write each quantity with its unit](chapters/reporting-statistics.llms.md#quantities-with-units) | A unit such as “sec”, “cc”, or “mg/kg/day”, or a number joined to its unit with no space |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Choose a readable unit before a power of ten](chapters/reporting-statistics.llms.md#powers-of-ten) | A number such as “3.2e-05” in prose, or a power of ten in a table heading |
+| [Reporting statistics](chapters/reporting-statistics.llms.md) | [Convert a value to another unit](chapters/reporting-statistics.llms.md#convert-units) | A converted value in parentheses with many more digits than the value before it |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Describe how much the data vary with the SD, not the standard error](chapters/reporting-statistics.llms.md#sd-not-se) | “±”, or a standard error beside a mean of the data |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say which analyses were planned and which are exploratory](chapters/reporting-statistics.llms.md#planned-or-exploratory) | A document that never says “planned” or “exploratory” |
 | [Reporting statistics](chapters/reporting-statistics.llms.md) | [Say what each percentage is a percentage of](chapters/reporting-statistics.llms.md#percentage-of-what) | A percentage in a sentence with no count and no group after “of” |
@@ -388,6 +391,7 @@ Only a reader can judge whether a passage follows these rules.
 | [Writing exercises](chapters/exercises.llms.md) | [Fade worked examples into exercises](chapters/exercises.llms.md#fade-worked-examples-into-exercises) |
 | [Writing exercises](chapters/exercises.llms.md) | [Revisit earlier units in later exercises](chapters/exercises.llms.md#revisit-earlier-units-in-later-exercises) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Plot a quantity that depends on another variable against that variable](chapters/figures-and-tables.llms.md#plot-against-the-input) |
+| [Figures and tables](chapters/figures-and-tables.llms.md) | [Draw only the layers that the message needs](chapters/figures-and-tables.llms.md#sec-needed-layers) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Show each variable’s role in a figure of a model](chapters/figures-and-tables.llms.md#sec-variable-roles) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Describe what the reader sees in a caption](chapters/figures-and-tables.llms.md#sec-describe-what-is-visible) |
 | [Figures and tables](chapters/figures-and-tables.llms.md) | [Combine several figures with patchwork](chapters/figures-and-tables.llms.md#combine-several-figures-with-patchwork) |

@@ -334,7 +334,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2027-01-02 00:35:13 (PST)</p>
+  <p class="date">Last modified: 2027-01-02 00:53:34 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -352,18 +352,18 @@
 <!-- check-page-figures: allow: the examples compare the wording of sentences -->
 <p>This chapter gives the rules for reporting a statistical analysis in any document, such as a paper, a report, or a talk. They cover two subjects:</p>
 <ul>
-<li>how to write a number, how to describe the analysis behind it, and how to word the text around it;</li>
+<li>how to write a number and its unit, how to describe the analysis behind it, and how to word the text around it;</li>
 <li>how to report <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a>s, ratios, <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s, <a href="https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm" class="cross-site-xref">Bayesian</a> analyses, and <a href="https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study" class="cross-site-xref">simulation studies</a>.</li>
 </ul>
 <p>The number formats follow the <em>AMA Manual of Style</em>, which most clinical and health-services journals use. When you write for a journal, its instructions override the rules in this chapter. The <a href="../chapters/manuscript-submission.html">Preparing a manuscript for submission</a> chapter adds rules for <a href="https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-regression-model" class="cross-site-xref">regression model</a>s, missing data, and causal aims.</p>
 </section><section id="statistics-and-numbers" class="slide level2" data-number="1"><h2>
-<span class="header-section-number">1</span> Statistics in the text</h2>
+<span class="header-section-number">1</span> Numbers in the text</h2>
 </section><section class="slide level2"><h3 data-number="1.1" id="format-each-number">
 <span class="header-section-number">1.1</span> Format each number</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: an include partial with rules moved from another chapter, not a new page of course content --><ul>
 <li><p>Give each estimate with its 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>, in one consistent format, such as “0.82 (95% CI, 0.71 to 0.95)”. Use “to” rather than a dash when a bound is negative.</p></li>
 <li><p>Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.</p></li>
-<li><p>Report exact <em>P</em> values to 2 or 3 decimal places (“<em>P</em> = .03”), and “<em>P</em> &lt; .001” below that. AMA style uses a capital italic <em>P</em> and no leading zero. Never write “<em>P</em> = 0.000” or “NS”.</p></li>
+<li><p>Report exact <em>P</em> values to 2 or 3 decimal places (“<em>P</em> = .03”), and “<em>P</em> &lt; .001” below that, except in a <a href="#/powers-of-ten">genome-wide association study</a>. AMA style uses a capital italic <em>P</em> and no leading zero. Never write “<em>P</em> = 0.000” or “NS”.</p></li>
 <li><p>Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.</p></li>
 <li><p>When an interval is wide, say that the estimate <strong>had more uncertainty</strong>, <!-- check-term-links: allow --> rather than calling it “less precise” or “imprecise”. An interval that crosses the null is compatible with both benefit and harm, so say that too, rather than reporting “no effect”.</p></li>
 <li><p>Summarize roughly symmetric data with the mean (SD), skewed data with the median (IQR), and categorical data with counts and percentages.</p></li>
@@ -377,7 +377,7 @@
 </li>
 <li><p>Report no more decimal places than the data support. Give percentages to one decimal place, or whole numbers when n &lt; 100, and ratios to two decimal places. Use the same precision for the same quantity everywhere, and give a point estimate and both bounds of its interval the same number of decimal places: “1.26 (95% CI, 0.68 to 1.84)”, not “1.26 (95% CI, 0.675 to 1.84)”.</p></li>
 <li><p>Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.</p></li>
-<li><p>Put a space between a number and its unit (“5 mg”). When you write for a journal, follow its conventions for units and thousands separators.</p></li>
+<li><p>Put a space between a number and its unit (“5 mg”), <!-- check-term-links: allow: a typed space, not a vector space --> and follow the other rules in the <a href="#/quantities-with-units">Write each quantity with its unit</a> section. When you write for a journal, follow its conventions for units and thousands separators.</p></li>
 <li>
 <p><span id="planned-or-exploratory"></span>Report how you did the analysis as well as its numbers <span class="citation" data-cites="lang2015sampl">(<a href="#/references" role="doc-biblioref" onclick="">Lang and Altman 2015</a>)</span>:</p>
 <ul>
@@ -390,8 +390,144 @@
 <li><p>Name the estimand and the estimator for every effect, for example “the average treatment effect on the treated, estimated with the Callaway and Sant’Anna difference-in-differences estimator”.</p></li>
 <li><p>Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.</p></li>
 </ul>
-<h3 data-number="1.2" id="percentage-of-what">
-<span class="header-section-number">1.2</span> Say what each percentage is a percentage of</h3>
+<h3 data-number="1.2" id="quantities-with-units">
+<span class="header-section-number">1.2</span> Write each quantity with its unit</h3>
+</section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>A measurement is a number times a unit, so the number alone does not say how large the quantity is. Most of these rules follow the two standard guides to the International System of Units (SI), from the international bureau that maintains it <span class="citation" data-cites="bipm2019si">(<a href="#/references" role="doc-biblioref" onclick="">Bureau International des Poids et Mesures 2019, sec. 5</a>)</span> and from the US standards agency <span class="citation" data-cites="thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, chaps. 6, 7, 10</a>)</span>:</p>
+<ul>
+<li>
+<strong>Give a unit with every number that has one.</strong> Such numbers include measurements and the <a href="https://morrison-lab.github.io/sds/sufficiency.html#def-statistic" class="cross-site-xref">statistics</a> that you compute from them. A mean and a <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-sd" class="cross-site-xref">standard deviation</a> have the unit of the values that they summarize. The <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope" class="cross-site-xref">slope</a> of a regression line has the unit of the <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-outcome" class="cross-site-xref">outcome</a> per unit of the <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-input" class="cross-site-xref">predictor</a>, such as 3.9 feet of stopping distance for each mile per hour of speed. <!-- check-hardcoded-values: allow: coef(lm(dist ~ speed, cars)) in R, a fixed dataset --> <!-- check-term-links: allow: the length that a car needs to stop, not a distance function -->
+</li>
+<li>
+<strong>Write the standard symbol or the full name, not an abbreviation that you make up.</strong> Write “s” or “seconds”, not “sec”, and “cm³” or “cubic centimeters”, not “cc”. <!-- check-term-links: allow: the name of a unit, not a cubic polynomial --> A symbol takes no plural “s”, and it takes a period only at the end of a sentence.</li>
+<li>
+<strong>Keep the capital and small letters of a symbol.</strong> A milligram is 1 mg, but 1 Mg is a megagram, which is 1,000 kg.</li>
+<li>
+<strong>Do not mix symbols and names in one unit.</strong> Write “m/s” or “meters per second”, not “meters/s”. One exception is a <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-rate" class="cross-site-xref">rate</a> per day, week, or other period of time: this book writes “5 mg/kg per day”, although both guides would use symbols throughout.</li>
+<li>
+<strong>Use a symbol only after a number or in a label.</strong> <!-- check-term-links: allow: a table heading or an axis title, not a label in classification --> Write “we measured the time in hours”, not “we measured the time in h”. The NIST guide prefers symbols for measured values. Use the name instead when your readers may not know the symbol, or define the symbol where you first use it.</li>
+<li>
+<strong>Put a space between the number and the symbol:</strong> “5 mg”, “25 °C”. <!-- check-term-links: allow: a typed space, not a vector space --> The marks for degrees, minutes, and seconds of an angle take no space, as in “30°”. <!-- check-term-links: allow: the unit of an angle in everyday use -->
+</li>
+<li>
+<strong>Divide only once in a unit.</strong> “5 mg/kg/day” divides twice, <!-- check-term-links: allow: ordinary division, not divisibility of integers --> and a reader has to guess the order. Write “5 mg/kg per day”, or put everything that you divide by in parentheses, as in “5 mg/(kg·day)”.</li>
+<li>
+<strong>Show which numbers a unit belongs to.</strong> Repeat the unit in a product: “51 mm × 25 mm”, not “51 × 25 mm”. Numbers in one list or range can share the unit after the last one, <!-- check-term-links: allow: a span of numbers, not the range of a function --> as in “0.5 and 1 mg” or “5 to 10 mg”, although the NIST guide would repeat the unit or add parentheses, as in “(5 to 10) mg”. A <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> in parentheses takes the unit of the <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> before it, as in “1.26 minutes (95% CI, 0.68 to 1.84)”. <!-- check-hardcoded-values: allow: an example of how to type an interval --> In “25.5 (5.3) °C”, the mean and the standard deviation share one unit. <!-- check-hardcoded-values: allow: an example of how to type a mean and an SD -->
+</li>
+<li>
+<strong>Describe the quantity in words, not inside the unit.</strong> Write “the lead content was 5 ng/L”, not “the content was 5 ng Pb/L”.</li>
+</ul>
+<p>In a table heading or an axis title, this book puts the unit in parentheses, as in “Temperature (°C)”. Some physical sciences divide by the unit instead, as in “<em>t</em>/°C”, which is the form that both guides show.</p>
+<p>This book departs from both guides on three more details:</p>
+<ul>
+<li>no space before a percent sign, as in “12.6%”; <!-- check-hardcoded-values: allow: an example of how to type a percentage --> <!-- check-term-links: allow: the name of a typed character -->
+</li>
+<li>a comma between thousands, as in “21,198”;</li>
+<li>no zero before the decimal point of a <em>P</em> value, as in “<em>P</em> = .03”. <!-- check-term-links: allow: the typed character, not a point in a space -->
+</li>
+</ul>
+<p>Every other number between −1 and 1 keeps its zero, as in “0.25 s”.</p>
+<div id="exm-quantities-with-units" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Reporting how fast plants take up carbon dioxide)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example compares two ways to type a unit -->
+<!-- From aggregate(uptake ~ Type, CO2, mean) in R: 33.54 for Quebec and 20.88 for Mississippi, 42 measurements of each. -->
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/zCO2.html"><code>CO2</code> data</a> in R hold 84 measurements of how fast grass plants took up carbon dioxide. The help page gives the unit as “umol/m^2 sec”.</p>
+<blockquote>
+<p>❌ The mean uptake was 33.5 umol/m^2 sec for plants from Quebec <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives --> and 20.9 umol/m^2 sec for plants from Mississippi. <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives --></p>
+<p>✅ The mean uptake was 33.5 µmol/(m²·s) for plants from Quebec <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives --> and 20.9 µmol/(m²·s) for plants from Mississippi. <!-- check-hardcoded-values: allow: means of a fixed dataset, which the comment above derives --></p>
+</blockquote>
+<p>The ❌ version copies the unit from the help page. It does not show whether the seconds divide or multiply, and it uses “u” and “sec” in place of the standard symbols. In the ✅ version, the parentheses show that the uptake is an amount per square meter and per second.</p>
+</div>
+<h3 data-number="1.3" id="powers-of-ten">
+<span class="header-section-number">1.3</span> Choose a readable unit before a power of ten</h3>
+</section><section class="slide level2 scrollable"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><!-- check-page-figures: allow: the section is about how to type a number, which a figure cannot show --><div id="def-scientific-notation" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Scientific notation)</strong></span> A nonzero number is in <strong>scientific notation</strong> when it is written as the product of two numbers:</p>
+<ul>
+<li>a number whose <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value" class="cross-site-xref">absolute value</a> is at least 1 and less than 10;</li>
+<li>a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer" class="cross-site-xref">power</a> of 10 whose <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent" class="cross-site-xref">exponent</a> is an <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers" class="cross-site-xref">integer</a> <span class="citation" data-cites="wikipedia_scientific_notation wiktionary_scientific_notation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>; <a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026a</a>)</span>.</li>
+</ul>
+<!-- no-figure: a way to write a number has nothing to plot --><!-- def-prose-ok: the definition describes how a number is typed, no shared macro names its two parts, and the example after it shows the form -->
+</div>
+<div id="exm-scientific-notation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Two numbers in scientific notation)</strong></span> &nbsp;</p>
+<!-- no-figure: a way to write a number has nothing to plot -->
+<p>In <a href="#/def-scientific-notation">scientific notation</a>, 0.000032 is <span class="math inline">\(3.2 \times 10^{-5}\)</span>, and 45,600 is <span class="math inline">\(4.56 \times 10^4\)</span>. <!-- check-hardcoded-values: allow: two numbers chosen to show the form --> The product <span class="math inline">\(32 \times 10^{-6}\)</span> also equals 0.000032, but it is not in scientific notation, because 32 is not less than 10.</p>
+</div>
+<div id="def-significant-digit" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (Significant digit)</strong></span> A digit of a written number is a <strong>significant digit</strong> when it reports something that the writer knows about the value, and does not only show the place of the other digits <span class="citation" data-cites="wikipedia_significant_figures wiktionary_significant_digit thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>; <a href="#/references" role="doc-biblioref" onclick="">Wiktionary contributors 2026b</a>; <a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, sec. 7.9</a>)</span>.</p>
+<!-- no-figure: a way to read a number has nothing to plot -->
+<!-- def-prose-ok: the definition describes how a number is written, and the example after it shows the count -->
+<!-- check-informal-definitions: allow: the definition uses no other technical term -->
+</div>
+<div id="exm-significant-digit" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Counting significant digits)</strong></span> &nbsp;</p>
+<!-- no-figure: a way to read a number has nothing to plot -->
+<p>A reader finds three <a href="#/def-significant-digit">significant digits</a> in 0.0320: 3, 2, and the last 0. <!-- check-hardcoded-values: allow: a number chosen to show the count --> The writer could have left out the last 0. Keeping it says that the value is nearer to 0.0320 than to 0.0319 or 0.0321. <!-- check-hardcoded-values: allow: numbers chosen to show the count --> The zeros before the 3 only show the place of the 3.</p>
+</div>
+<p>A reader who meets a long string of zeros has to count them. If your field expects a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer" class="cross-site-xref">power</a> of ten, write one. Otherwise, take the first of these steps that works:</p>
+<ol type="1">
+<li>
+<strong>Change the unit to another one that your readers know.</strong> Write “9.52 mg”, not “0.00952 g”. <!-- check-hardcoded-values: allow: an example of changing a unit --> Aim for a number between 0.1 and 1,000, as the NIST guide suggests <span class="citation" data-cites="thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, sec. 7.9</a>)</span>. When you compare several values, give them all in one unit, even if some of them fall outside that range. <!-- check-term-links: allow: a span of numbers, not the range of a function -->
+</li>
+<li>
+<strong>Count in thousands or millions, or per thousand or per million.</strong> A <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-rate" class="cross-site-xref">rate</a> per 100,000 people needs no long string of zeros. Write “21.2 million people” or “3.2 deaths per 100,000 people”. <!-- check-hardcoded-values: allow: examples of how to type a number --> In many countries, “billion” is a million million <span class="citation" data-cites="thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, sec. 7.10.3</a>)</span>. So for an international audience, write a <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer" class="cross-site-xref">power</a> of ten instead of “billion” or a larger number word.</li>
+<li>
+<strong>Write a power of ten.</strong> Use <a href="#/def-scientific-notation">scientific notation</a> when neither step works. An electron has a mass of <span class="math inline">\(9.11 \times 10^{-31}\)</span> kg <span class="citation" data-cites="wikipedia_scientific_notation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span>, <!-- check-term-links: allow: the mass of an object, not a probability mass --> <!-- check-hardcoded-values: allow: a physical constant --> and no everyday unit is small enough for it.</li>
+</ol>
+<p>When you write a power of ten:</p>
+<ul>
+<li>
+<strong>Write it as mathematics, not as software prints it.</strong> Write “<span class="math inline">\(3.2 \times 10^{-5}\)</span>”, not “3.2e-05”. Keep the “e” form for code.</li>
+<li>
+<strong>Use the same power for numbers that the reader compares,</strong> such as an <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> and the ends of its <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>. The <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probabilities</a> that a fair coin lands heads 20 and 24 times in a row are <span class="math inline">\(9.5 \times 10^{-7}\)</span> and <span class="math inline">\(0.6 \times 10^{-7}\)</span>. <!-- check-hardcoded-values: allow: 2^-20 and 2^-24, which do not depend on data --> The reader sees at once that the first is about 16 times the second, which “<span class="math inline">\(9.5 \times 10^{-7}\)</span> and <span class="math inline">\(6.0 \times 10^{-8}\)</span>” hides. The second number is then not in scientific notation, but the comparison matters more.</li>
+<li>
+<strong>Keep it out of table headings and axis titles.</strong> Under the heading “Population (×10³)”, <!-- check-term-links: allow: a table heading, not a population that a study samples --> a reader cannot tell whether you have already multiplied the numbers by 1,000 or whether the reader should. Write “Population (thousands)”. <!-- check-term-links: allow: a table heading, not a population that a study samples --> Tick labels follow the rules for <a href="../chapters/figures-and-tables.html#sec-scientific-figures">scientific figures</a>. <!-- check-term-links: allow: the text beside a tick mark, not a label in classification -->
+</li>
+<li>
+<strong>Use it to show which zeros are <a href="#/def-significant-digit">significant digits</a>.</strong> “1,200 m” does not say whether you measured to the nearest meter or to the nearest 100 meters <span class="citation" data-cites="thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, sec. 7.9</a>)</span>. “<span class="math inline">\(1.20 \times 10^3\)</span> m” and “1.20 km” both say that you measured to the nearest 10 meters. <!-- check-hardcoded-values: allow: an example of showing significant zeros --> You can also say so in words: “1,200 m, to the nearest 10 m”.</li>
+</ul>
+<p>A <em>P</em> value below .001 is still “<em>P</em> &lt; .001”, as the <a href="#/format-each-number">Format each number</a> section says. An exception is a genome-wide association study, which tests so many genetic variants that its threshold is far below .001. Give its small <em>P</em> values as powers of ten <span class="citation" data-cites="cole2015digits">(<a href="#/references" role="doc-biblioref" onclick="">Cole 2015</a>, Table 1)</span>.</p>
+<div id="exm-powers-of-ten" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Reporting a slope that is a very small number)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the steps above, and scientific notation is only one of them -->
+<!-- no-figure: the example compares two sentences about the same estimate -->
+<!-- From lm(`Life Exp` ~ Income, as.data.frame(state.x77)) in R: 7.433e-04 years per dollar, 95% CI 1.472e-04 to 1.340e-03. -->
+<p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/state.html"><code>state.x77</code> data</a> give the life expectancy and the income per person of each US state around 1970. An author fits a <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression" class="cross-site-xref">linear regression</a> of life expectancy on income.</p>
+<blockquote>
+<p>❌ We <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimated</a> that life expectancy was 7.433e-04 years longer for each additional dollar of income per person (95% CI, 1.472e-04 to 1.340e-03). <!-- check-hardcoded-values: allow: a fit to a fixed dataset, which the comment above derives --></p>
+<p>✅ We estimated that life expectancy was 0.74 years longer for each additional $1,000 of income per person (95% CI, 0.15 to 1.34). <!-- check-hardcoded-values: allow: a fit to a fixed dataset, which the comment above derives --></p>
+</blockquote>
+<p>The ❌ version copies the software’s output. Its <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> mixes two <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer" class="cross-site-xref">powers</a> of ten, so the upper end looks smaller than the <a href="https://morrison-lab.github.io/sds/estimation.html#def-estimate" class="cross-site-xref">estimate</a> at first sight. The ✅ version counts income in thousands of dollars, and then needs no power of ten.</p>
+</div>
+<h3 data-number="1.4" id="convert-units">
+<span class="header-section-number">1.4</span> Convert a value to another unit</h3>
+</section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>Use the units that your readers use. Add the value in a second unit, in parentheses, only if some readers need it. When you convert:</p>
+<ul>
+<li><p><strong>Convert first, and round last.</strong> If you have the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-data-set" class="cross-site-xref">data set</a>, convert its values and compute each <a href="https://morrison-lab.github.io/sds/sufficiency.html#def-statistic" class="cross-site-xref">statistic</a> again.</p></li>
+<li>
+<p><strong>Do not let the conversion add digits that you did not measure.</strong> <!-- check-term-links: allow: the everyday verb, not a measure on a set --> “About 5 miles (8.04672 km)” claims to know the distance to the nearest centimeter. <!-- check-term-links: allow: a length on the ground, not a distance function --> <!-- check-hardcoded-values: allow: an exact conversion factor --> Keep the fewest digits whose largest possible rounding error is no larger than that of the original value.</p>
+<ul>
+<li>A route of 5 miles, rounded to the nearest mile, can be off by 0.5 miles, or 0.8 km. “8 km” can be off by only 0.5 km, so write “5 miles (8 km)”.</li>
+<li>A length of 36 feet, rounded to the nearest foot, can be off by 0.5 feet, or 0.15 m. “11 m” can be off by 0.5 m, which is too much, so write “36 feet (11.0 m)”. <!-- check-hardcoded-values: allow: a conversion by an exact factor --> The NIST guide reaches the same answer for this length <span class="citation" data-cites="thompson2008si">(<a href="#/references" role="doc-biblioref" onclick="">Thompson and Taylor 2008, sec. B.7.2</a>)</span>.</li>
+</ul>
+</li>
+<li><p><strong>Convert a difference with the factor alone.</strong> <!-- check-term-links: allow: one number minus another, in the everyday sense --> To change a temperature from °C to °F, you multiply by 1.8 and add 32. When you subtract one temperature from another, the two 32s cancel. So a rise of 1.5 °C is a rise of 2.7 °F, not 34.7 °F. <!-- check-hardcoded-values: allow: a conversion by an exact factor --> The same holds for a <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-sd" class="cross-site-xref">standard deviation</a> and for the width of a <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>. A <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-variance" class="cross-site-xref">variance</a> takes the square of the factor.</p></li>
+<li><p><strong>Convert a <a href="https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope" class="cross-site-xref">slope</a> with two factors.</strong> Multiply by the factor for the <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-outcome" class="cross-site-xref">outcome</a>, and divide by the factor for the <a href="https://morrison-lab.github.io/pds/loss-risk.html#def-input" class="cross-site-xref">predictor</a>. A foot is 0.3048 m, and a mile is 1.609344 km, <!-- check-hardcoded-values: allow: exact conversion factors --> so a slope of 3.9 feet for each mile per hour is <span class="math inline">\(3.9 \times 0.3048 / 1.609344 \approx 0.74\)</span> meters for each kilometer per hour. <!-- check-hardcoded-values: allow: coef(lm(dist ~ speed, cars)) in R, a fixed dataset, and two exact factors --></p></li>
+</ul>
+<div id="exm-convert-units" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Converting a mean and a standard deviation)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: the example illustrates the rules in the list above, which are not a definition or a result -->
+<!-- no-figure: the example compares two sentences about the same data -->
+<!-- From airquality$Temp in R, 153 days: mean 77.88 and SD 9.47 in degrees Fahrenheit. (77.88 - 32) / 1.8 = 25.49, 9.47 / 1.8 = 5.26, and (9.47 - 32) / 1.8 = -12.5. -->
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html"><code>airquality</code> data</a> in R give the highest temperature of each day at LaGuardia Airport from May to September 1973. In degrees Fahrenheit, the mean is 77.9 and the <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-sd" class="cross-site-xref">standard deviation</a> is 9.5. <!-- check-term-links: allow: degrees of temperature, not of a polynomial --> <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives --></p>
+<blockquote>
+<p>❌ The mean (SD) daily high was 25.5 (−12.5) °C. <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives --></p>
+<p>✅ The mean (SD) daily high was 25.5 (5.3) °C. <!-- check-hardcoded-values: allow: statistics of a fixed dataset, which the comment above derives --></p>
+</blockquote>
+<p>The ❌ version subtracts 32 from the standard deviation before it divides by 1.8. <!-- check-term-links: allow: ordinary division, not divisibility of integers --> A standard deviation cannot be negative, so the reader can see this mistake. The same mistake in a difference can go unnoticed. <!-- check-term-links: allow: one number minus another, in the everyday sense --></p>
+</div>
+<h3 data-number="1.5" id="percentage-of-what">
+<span class="header-section-number">1.5</span> Say what each percentage is a percentage of</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>A <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-percent" class="cross-site-xref">percentage</a> comes from dividing one number by another. The second number is the <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator" class="cross-site-xref">denominator</a>, and it is often the size of a group. The same count gives different percentages for groups of different sizes. So when a percentage describes part of a group, name the group in the sentence that gives the percentage. If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. The SAMPL guidelines for medical papers ask for both numbers <span class="citation" data-cites="lang2015sampl">(<a href="#/references" role="doc-biblioref" onclick="">Lang and Altman 2015</a>)</span>.</p>
 <p>When several percentages in a row describe parts of the same group, name the group once, before the first of them. Name the new group as soon as the group changes. In a table, name the group in the caption or in a heading.</p>
 <p>Choose the denominator that answers your question:</p>
@@ -405,7 +541,7 @@
 </ul>
 <p>When some values are missing, say whether the denominator includes them. Suppose that a clinic asks 50 patients a question. Of these patients, 40 answer, and 10 of those who answer say yes. Those 10 patients are 25% of the patients who answered and 20% of the patients who were asked.</p>
 <div id="exm-percentage-of-what" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Reporting who survived a shipwreck)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Reporting who survived a shipwreck)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences about the same counts -->
 <!-- From margin.table(Titanic, c(2, 4)) in R: 344 of 470 female and 367 of 1,731 male people survived, 711 in all. -->
@@ -420,8 +556,8 @@
 <p>✅ Of the 711 survivors, 344 (48.4%) were women or girls. <!-- check-hardcoded-values: allow: a count from a fixed dataset, which the comment above derives --></p>
 </blockquote>
 </div>
-<h3 data-number="1.3" id="probability-words">
-<span class="header-section-number">1.3</span> Give the number beside a word such as “likely”</h3>
+<h3 data-number="1.6" id="probability-words">
+<span class="header-section-number">1.6</span> Give the number beside a word such as “likely”</h3>
 </section><section class="slide level2"><p>Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else <span class="citation" data-cites="willems2020variability">(<a href="#/references" role="doc-biblioref" onclick="">Willems et al. 2020</a>)</span>.</p>
 <ul>
 <li>State the number, and keep the word only beside the number. A study in 24 countries tested the probability words of the Intergovernmental Panel on Climate Change (IPCC). Readers took them to mean probabilities closer to 50% than the authors intended, and printing a range of numbers beside each word narrowed the gap <!-- check-term-links: allow: a span of numbers, not the range of a function --> <span class="citation" data-cites="budescu2014interpretation">(<a href="#/references" role="doc-biblioref" onclick="">Budescu et al. 2014</a>)</span>.</li>
@@ -431,7 +567,7 @@
 <li>Do not write that a hypothesis is “unlikely” because its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> is small. A <em>P</em> value <a href="https://morrison-lab.github.io/sds/inference.html#rem-p-value-not-posterior" class="cross-site-xref">is not the probability that the hypothesis is true</a>.</li>
 </ul>
 <!-- check-example-placement: allow: the example illustrates the writing rule stated just before it --><div id="exm-probability-words" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Replacing “unlikely” with a count)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Replacing “unlikely” with a count)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares the wording of two sentences about one count -->
 <p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html"><code>Titanic</code> data</a> in R count who survived when the ship sank.</p>
 <blockquote>
@@ -440,8 +576,8 @@
 </blockquote>
 <p>In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.</p>
 </div>
-<h3 data-number="1.4" id="words-around-numbers">
-<span class="header-section-number">1.4</span> Check the words around a computed number</h3>
+<h3 data-number="1.7" id="words-around-numbers">
+<span class="header-section-number">1.7</span> Check the words around a computed number</h3>
 </section><section class="slide level2"><!-- check-sources-record: allow: an include partial of chapters/reporting-statistics.qmd, not a page --><p>A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:</p>
 <ul>
 <li>words for a direction, such as “increase”, “reduction”, or “fell”;</li>
@@ -457,7 +593,7 @@
 <p>If you paste the numbers by hand, reread the whole sentence each time you replace a number.</p>
 <p><span id="reverse-the-interval"></span> Some direction words need a number with the opposite sign: an estimate of <span class="math inline">\(-3\)</span> reads “a reduction of 3”. Reverse the sign of each end of the <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> too, and then swap the two ends. An estimate of <span class="math inline">\(-3\)</span> with an interval from <span class="math inline">\(-5\)</span> to <span class="math inline">\(-1\)</span> becomes a reduction of 3 with an interval from 1 to 5.</p>
 <div id="exm-words-around-numbers" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Reporting the level of a lake each year)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Reporting the level of a lake each year)</strong></span> &nbsp;</p>
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <!-- no-figure: the example compares sentences, shown as quoted text -->
 <p>R’s <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html"><code>LakeHuron</code> data</a> give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:</p>
@@ -481,7 +617,7 @@
 <span class="header-section-number">2.1</span> Do not sort results by significance</h3>
 </section><section class="slide level2"><p>Report the estimate, its interval, and its <a href="https://morrison-lab.github.io/sds/inference.html#def-p-value" class="cross-site-xref"><em>P</em> value</a> if you computed one, and do not divide your findings into significant ones and nonsignificant ones. A <em>P</em> value of .04 and a <em>P</em> value of .06 give nearly the same evidence, so they should not lead to opposite sentences. A <em>P</em> value above .05 does not show that the effect is zero.</p>
 <div id="exm-significance" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Reporting an estimate with a P value above .05)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>The <a href="https://phs.bwh.harvard.edu/phs1.htm">Physicians’ Health Study</a> randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of ulcer of 1.22, with a 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a> from 0.98 to 1.53 and a <em>P</em> value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
@@ -503,7 +639,7 @@
 <span class="header-section-number">2.2</span> Give absolute effects beside relative ones</h3>
 </section><section class="slide level2"><p>For an outcome that either happens or does not, report how often it happened in each group as well as the ratio between the groups. The CONSORT guideline for randomized trials asks for both <span class="citation" data-cites="hopewell2025consort">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Hopewell et al.</span> 2025</a>, item 26)</span>. A ratio hides how common the outcome is: a <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio" class="cross-site-xref">relative risk</a> of 0.5 describes a fall from 2 in 10 to 1 in 10, and also a fall from 2 in 10,000 to 1 in 10,000.</p>
 <div id="exm-absolute-and-relative" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Reporting the rate of heart attack in each group)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two sentences about one published estimate -->
 <!-- check-example-placement: allow: the example illustrates the rule stated just above it, which is not a definition or a result -->
 <p>In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo <span class="citation" data-cites="steering1989final">(<a href="#/references" role="doc-biblioref" onclick="">Steering Committee of the Physicians’ Health Study Research Group 1989</a>)</span>.</p>
@@ -529,16 +665,16 @@
 <strong>“This interval excludes the null value and that one includes it, so this one is more precise”</strong> (misreading 23). The width of an interval shows how much uncertainty the estimate has. Whether the interval includes the null value does not.</li>
 </ul>
 <div id="exm-interval-misreadings" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Comparing two groups whose intervals overlap)</strong></span> &nbsp;</p>
 <!-- no-figure: the two intervals overlap by 8 g, too little to see on an axis that includes zero, and the example gives all three intervals in the text -->
 <!-- check-example-placement: allow: the example illustrates the misreadings listed just above it, which are not a definition or a result -->
 <!-- The values are from the birthwt data in the R package MASS: a t interval for each mean, and Welch's t.test(bwt ~ smoke) for the difference. -->
-<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).</p>
+<p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html"><code>birthwt</code> data</a> in the R package MASS record 189 births at one hospital. The mean birth weight was 3,056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2,917 to 3,195) and 2,772 g for the 74 mothers who did (95% CI, 2,619 to 2,925).</p>
 <blockquote>
 <p>❌ The <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s overlap, so birth weight did not differ by smoking.</p>
 <p>✅ Mean birth weight was 284 g lower for the mothers who smoked than for the mothers who did not (95% CI, 79 to 489; Welch’s <em>t</em> interval).</p>
 </blockquote>
-<p>The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.</p>
+<p>The two <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s share the values from 2,917 to 2,925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.</p>
 </div>
 <h3 data-number="2.4" id="bayesian-analysis">
 <span class="header-section-number">2.4</span> Report a Bayesian analysis in full</h3>
@@ -597,7 +733,7 @@
 </ul>
 <p>Limit each conclusion to the data-generating processes that you simulated. <!-- check-term-links: allow: what a study concludes, not the conclusion of a logical implication --> Report the ones where the method that you recommend did worse, as well as the ones where it did better.</p>
 <div id="exm-simulation-report" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Reporting a simulation of two confidence intervals)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 12 (Reporting a simulation of two confidence intervals)</strong></span> &nbsp;</p>
 <!-- no-figure: the example compares two versions of a report, and its table holds six estimates -->
 <!-- check-example-placement: allow: the example illustrates the rules just above it, which are not a definition or a result -->
 <p>A study compares two 95% <a href="../chapters/defining-terms.html#def-confidence-interval">confidence interval</a>s for the <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability" class="cross-site-xref">probability</a> of a “yes” answer: the <a href="https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci" class="cross-site-xref">Wald interval</a> and Wilson’s interval <span class="citation" data-cites="wilson1927probable">(<a href="#/references" role="doc-biblioref" onclick="">Wilson 1927</a>)</span>. This code runs the simulation and prints the estimated coverage of each interval, which <a href="#/tbl-simulation-coverage" class="quarto-xref">Table&nbsp;1</a> repeats as percentages:</p>
@@ -822,6 +958,12 @@ Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. <span>“The <
 <div id="ref-budescu2014interpretation" class="csl-entry" role="listitem">
 Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. <span>“The Interpretation of <span>IPCC</span> Probabilistic Statements Around the World.”</span> <em>Nature Climate Change</em> 4 (6): 508–12. <a href="https://doi.org/10.1038/nclimate2194">https://doi.org/10.1038/nclimate2194</a>.
 </div>
+<div id="ref-bipm2019si" class="csl-entry" role="listitem">
+Bureau International des Poids et Mesures. 2019. <em>The International System of Units (<span>SI</span>)</em>. 9th ed. Bureau International des Poids et Mesures. <a href="https://doi.org/10.59161/AUEZ1291">https://doi.org/10.59161/AUEZ1291</a>.
+</div>
+<div id="ref-cole2015digits" class="csl-entry" role="listitem">
+Cole, T. J. 2015. <span>“Too Many Digits: The Presentation of Numerical Data.”</span> <em>Archives of Disease in Childhood</em> 100 (7): 608–9. <a href="https://doi.org/10.1136/archdischild-2014-307149">https://doi.org/10.1136/archdischild-2014-307149</a>.
+</div>
 <div id="ref-gigerenzer2005rain" class="csl-entry" role="listitem">
 Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. <span>“<span>‘<span>A</span> 30% Chance of Rain Tomorrow’</span>: How Does the Public Understand Probabilistic Weather Forecasts?”</span> <em>Risk Analysis</em> 25 (3): 623–29. <a href="https://doi.org/10.1111/j.1539-6924.2005.00608.x">https://doi.org/10.1111/j.1539-6924.2005.00608.x</a>.
 </div>
@@ -849,11 +991,26 @@ Siepe, Björn S., František Bartoš, Tim P. Morris, Anne-Laure Boulesteix, Dani
 <div id="ref-steering1989final" class="csl-entry" role="listitem">
 Steering Committee of the Physicians’ Health Study Research Group. 1989. <span>“Final Report on the Aspirin Component of the Ongoing <span>Physicians’ Health Study</span>.”</span> <em>New England Journal of Medicine</em> 321 (3): 129–35. <a href="https://doi.org/10.1056/NEJM198907203210301">https://doi.org/10.1056/NEJM198907203210301</a>.
 </div>
+<div id="ref-thompson2008si" class="csl-entry" role="listitem">
+Thompson, Ambler, and Barry N. Taylor. 2008. <em>Guide for the Use of the International System of Units (<span>SI</span>)</em>. NIST Special Publication No. 811. National Institute of Standards; Technology. <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf">https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf</a>.
+</div>
 <div id="ref-vanderbles2020effects" class="csl-entry" role="listitem">
 <span class="nocase">van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter</span>. 2020. <span>“The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.”</span> <em>Proceedings of the National Academy of Sciences</em> 117 (14): 7672–83. <a href="https://doi.org/10.1073/pnas.1913678117">https://doi.org/10.1073/pnas.1913678117</a>.
 </div>
 <div id="ref-wasserstein2019moving" class="csl-entry" role="listitem">
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. <span>“Moving to a World Beyond <span>‘p &lt; 0.05’</span>.”</span> <em>The American Statistician</em> 73 (sup1): 1–19. <a href="https://doi.org/10.1080/00031305.2019.1583913">https://doi.org/10.1080/00031305.2019.1583913</a>.
+</div>
+<div id="ref-wikipedia_scientific_notation" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026a. <em>Scientific Notation — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Scientific_notation">https://en.wikipedia.org/wiki/Scientific_notation</a>.
+</div>
+<div id="ref-wikipedia_significant_figures" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026b. <em>Significant Figures — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Significant_figures">https://en.wikipedia.org/wiki/Significant_figures</a>.
+</div>
+<div id="ref-wiktionary_scientific_notation" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026a. <em>Scientific Notation — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/scientific_notation">https://en.wiktionary.org/wiki/scientific_notation</a>.
+</div>
+<div id="ref-wiktionary_significant_digit" class="csl-entry" role="listitem">
+Wiktionary contributors. 2026b. <em>Significant Digit — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/significant_digit">https://en.wiktionary.org/wiki/significant_digit</a>.
 </div>
 <div id="ref-willems2020variability" class="csl-entry" role="listitem">
 Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. <span>“Variability in the Interpretation of Probability Phrases Used in <span>Dutch</span> News Articles: A Risk for Miscommunication.”</span> <em>JCOM: Journal of Science Communication</em> 19 (2): A03. <a href="https://doi.org/10.22323/2.19020203">https://doi.org/10.22323/2.19020203</a>.

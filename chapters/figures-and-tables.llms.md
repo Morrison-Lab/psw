@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2027-01-02 00:35:13 (PST)
+Last modified: 2027-01-02 00:53:34 (PST)
 
 > **NOTE:**
 >
@@ -86,7 +86,7 @@ A clear figure lets a reader check a result without help from the text. Before y
 
 - Put the ticks in the original measurement scale of each variable, however the model is parametrized and the axis is spaced. If a fit uses scaled or standardized values, place the ticks at round original values and label them with those, so a horsepower axis reads 0, 100, 200, and 300, not 0 to 1. Report numbers such as an error in the response’s units too.
 
-- Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in scientific notation. A logarithmic axis is fine. Only the label format matters, so write 1, 10, 100 and 1,000, not 1e+00 through 1e+03. When the numbers are huge or tiny, rescale the units and say so in the axis title, such as “dollars (millions)”.
+- Print tick labels as plain or comma-separated numbers, such as 0.001 or 10,000, not in [scientific notation](../chapters/reporting-statistics.llms.md#def-scientific-notation). A logarithmic axis is fine. Only the label format matters, so write 1, 10, 100 and 1,000, not 1e+00 through 1e+03. When the numbers are huge or tiny, rescale the units and say so in the axis title, such as “dollars (millions)”.
 
 - Use a pseudo-log axis when the data include zero or negative values that a logarithmic axis cannot show. A pseudo-log axis is [linear](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-linear-function) near zero and logarithmic far from zero, so every real number has a position. The `transform_pseudo_log()` [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of the R package [scales](https://scales.r-lib.org/reference/transform_log.html) maps a value $x$ to $\operatorname{asinh}\paren{x / (2 \sigma)}$ divided by the natural logarithm of its `base`, and the argument $\sigma$ (`sigma`) sets the width of the linear part around zero. Pass it to a ggplot2 scale, as in `scale_y_continuous(transform = scales::transform_pseudo_log(sigma = 0.1))`. Say in the axis title or the caption that the axis is pseudo-log.
 
@@ -119,7 +119,53 @@ For more:
 - [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) by Claus Wilke - a free online book on choosing the kind of figure, the colors, and the layout for a set of data
 - [Tufte CSS](https://edwardtufte.github.io/tufte-css/) - style HTML articles like Edward Tufte’s books and handouts, with sidenotes, typography, and tight integration of graphics with text
 
-## 3.1 Match sizes on the page to the numbers
+## 3.1 Draw only the layers that the message needs
+
+Most graphs are built from layers on the same axes, such as dots, a line, a shaded band, or text that marks a value. Each layer adds something to look at and something to explain. So draw a layer only when it shows part of the figure’s message that no other layer shows. The axes, their labels, and the key are not layers in this sense, because the reader needs them to read every layer. Rougier et al. ([2014](#ref-rougier2014), rule 8) call visual elements that do not improve the message “chartjunk”, and Strunk compares a needless word to an unnecessary line in a drawing ([Strunk 1920](#ref-strunk1920elements), rule 13).
+
+To decide what to draw:
+
+1.  State the figure’s message in one sentence.
+2.  For each layer, say what the reader learns from it.
+3.  Compare that with the message, and with what the other layers show.
+
+Leave a layer out in two cases:
+
+- **It repeats another layer.** A reader who looks for a meaningful difference between the two layers finds none.
+- **It is about something else.** One sign is a layer that needs several sentences of caption, when none of those sentences is about the figure’s message. If the reader needs that other subject, give it a figure of its own.
+
+Saying what a layer means, in [the key](#key-every-encoding) or in the caption, does not show that the figure needs the layer.
+
+Some layers look like repeats and are not:
+
+- **[Data](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) under the line of a [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model):** the dots [show the data](#sec-show-in-a-figure), and the line shows the model’s [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value)s.
+- **A [confidence band](https://en.wikipedia.org/wiki/Confidence_and_prediction_bands) around a line:** the band shows how precise the line is.
+- **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes.
+
+A line type, a shape, or a direct label that repeats what a color says is a second cue, not a second layer. Keep it, because it helps a reader who cannot tell the colors apart.
+
+Writers and reviewers ask the same question of each layer in the rendered figure: what does this layer show that the reader would miss without it?
+
+> **NOTE:**
+>
+> **Example 2 (Exact values, with and without simulated ones)**  
+>
+> The message of [Figure 2](#fig-needed-layers) is that a [polynomial](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-polynomial) model of higher [degree](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-polynomial-degree) has less [squared](https://morrison-lab.github.io/mds/algebra-basics.html#def-square) [bias](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-bias) and more [variance](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-variance). The [data](https://morrison-lab.github.io/sds/model-validation.html#def-data-set) are simulated, because the bias can be computed only when the true mean of the [outcome](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome) is known. A draft of a figure in lds had the fault that the first panel shows (lds#4556).
+>
+> - ❌ The first panel draws the exact values as lines, and [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate)s from 200 simulated [training set](https://morrison-lab.github.io/lds/chapters/first-model.html#def-training-set)s as dots. Most dots lie on or near their lines, so they show nothing new. Only the dots for the squared bias at degrees 5 and 6 lie far above their line. The caption would need several more sentences to say why: the average of 200 [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model)s misses the [average fit](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-average-fit) over all training sets by a [random](https://morrison-lab.github.io/pds/notation.html#def-random) amount, and squaring that amount adds, on average, 1/200 of the variance to the estimate of the squared bias. Those sentences are about the simulation, not about the degree.
+> - ✅ The second panel draws only the lines. The reader sees the squared bias fall and the variance rise.
+>
+> [![Line chart with a logarithmic vertical axis and degrees 0 to 6. The line for the squared bias falls from about 0.4 to about 0.000002, and the line for the variance rises from 0.001 to about 0.007. Dots lie on or near both lines, except at degrees 5 and 6, where the dots for the squared bias are far above their line, at more than 10 times its value.](figures-and-tables_files/figure-html/fig-needed-layers-1.png)](figures-and-tables_files/figure-html/fig-needed-layers-1.png "Figure 2 (a): ❌ Exact and simulated values.")
+>
+> \(a\) ❌ Exact and simulated values.
+>
+> [![Line chart of the same two lines on the same axes, with no dots.](figures-and-tables_files/figure-html/fig-needed-layers-2.png)](figures-and-tables_files/figure-html/fig-needed-layers-2.png "Figure 2 (b): ✅ Exact values only.")
+>
+> \(b\) ✅ Exact values only.
+>
+> Figure 2: The lines alone show that the squared bias falls and the variance rises as the degree of a polynomial model rises, and the dots add nothing to that message. Each model is fitted by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares) to 10 [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation)s, and each value is an average over 61 evenly spaced [input](https://morrison-lab.github.io/pds/loss-risk.html#def-input)s. Lines are exact values, and the dots in the first panel are estimates from 200 simulated training sets.
+
+## 3.2 Match sizes on the page to the numbers
 
 A figure can mislead even when its title, tick marks, and labels are all correct ([Rougier et al. 2014](#ref-rougier2014), rule 7), because readers compare the lengths, areas, and positions that they see. Make those match the numbers:
 
@@ -131,26 +177,26 @@ A figure can mislead even when its title, tick marks, and labels are all correct
 
 > **NOTE:**
 >
-> **Example 2 (The same two means on two axes)**  
+> **Example 3 (The same two means on two axes)**  
 >
-> [Figure 2](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy and 2772 g for the 74 mothers who did.
+> [Figure 3](#fig-misleading-scales) uses the [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) of the R package MASS. The mean birth weight was 3,056 g for the 115 mothers who did not smoke during pregnancy and 2,772 g for the 74 mothers who did.
 >
-> - ❌ The axis of the first panel starts at 2700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
+> - ❌ The axis of the first panel starts at 2,700 g, so one bar stands for 356 g and the other for 72 g, and the first looks 5 times as large.
 > - ✅ The axis of the second panel starts at 0 g, so the first bar is 1.1 times as long as the second, which is the ratio of the two means.
 >
 > The second panel repairs only the axis. A paper should also plot the difference of 284 g with its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval), as the second rule above says.
 >
-> [![Bar chart of mean birth weight on an axis from 2700 to 3100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](figures-and-tables_files/figure-html/fig-misleading-scales-1.png)](figures-and-tables_files/figure-html/fig-misleading-scales-1.png "Figure 2 (a): ❌ The axis starts at 2700 g.")
+> [![Bar chart of mean birth weight on an axis from 2,700 to 3,100 grams. The bar for mothers who did not smoke is about 5 times as tall as the bar for mothers who smoked.](figures-and-tables_files/figure-html/fig-misleading-scales-1.png)](figures-and-tables_files/figure-html/fig-misleading-scales-1.png "Figure 3 (a): ❌ The axis starts at 2,700 g.")
 >
-> \(a\) ❌ The axis starts at 2700 g.
+> \(a\) ❌ The axis starts at 2,700 g.
 >
-> [![Bar chart of the same two means on an axis from 0 to 3100 grams. The two bars are almost the same height, at 3056 and 2772 grams.](figures-and-tables_files/figure-html/fig-misleading-scales-2.png)](figures-and-tables_files/figure-html/fig-misleading-scales-2.png "Figure 2 (b): ✅ The axis starts at 0 g.")
+> [![Bar chart of the same two means on an axis from 0 to 3,100 grams. The two bars are almost the same height, at 3,056 and 2,772 grams.](figures-and-tables_files/figure-html/fig-misleading-scales-2.png)](figures-and-tables_files/figure-html/fig-misleading-scales-2.png "Figure 3 (b): ✅ The axis starts at 0 g.")
 >
 > \(b\) ✅ The axis starts at 0 g.
 >
-> Figure 2: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
+> Figure 3: A cut axis makes a 10% difference in mean birth weight look like a fivefold one. Both panels show the same two means, by whether the mother smoked during pregnancy.
 
-## 3.2 Match the color map to the data
+## 3.3 Match the color map to the data
 
 A figure that shows data by color needs a rule that turns each value into a color. The wrong rule can hide a pattern or suggest one that the data do not have. So choose the rule by the kind of data ([Rougier et al. 2014](#ref-rougier2014), rule 6).
 
@@ -164,17 +210,17 @@ A figure that shows data by color needs a rule that turns each value into a colo
 
 > **NOTE:**
 >
-> **Example 3 (One volcano in two color maps)** [Figure 3](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
+> **Example 4 (One volcano in two color maps)** [Figure 4](#fig-sequential-map) draws the [`volcano` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/volcano.html) in R, which give the height of the ground on a grid over the Maunga Whau volcano in Auckland. In the rainbow map, the brightest colors mark ground partway up, and the highest ground is darker. In the sequential map, lighter always means higher, so the lightest area is the highest part of the crater’s rim.
 >
-> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](figures-and-tables_files/figure-html/fig-sequential-map-1.png)](figures-and-tables_files/figure-html/fig-sequential-map-1.png "Figure 3 (a): ❌ Rainbow map.")
+> [![Map of the volcano in rainbow colors. Low ground is red and orange, the sides pass through yellow, green, and light blue, and the rim is dark blue and purple, with magenta at its highest part. The crater floor is light blue-green.](figures-and-tables_files/figure-html/fig-sequential-map-1.png)](figures-and-tables_files/figure-html/fig-sequential-map-1.png "Figure 4 (a): ❌ Rainbow map.")
 >
 > \(a\) ❌ Rainbow map.
 >
-> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](figures-and-tables_files/figure-html/fig-sequential-map-2.png)](figures-and-tables_files/figure-html/fig-sequential-map-2.png "Figure 3 (b): ✅ Sequential map.")
+> [![Map of the volcano in colors from dark purple to light yellow. Lightness rises steadily from the low ground to the rim. The crater floor is darker than the rim around it.](figures-and-tables_files/figure-html/fig-sequential-map-2.png)](figures-and-tables_files/figure-html/fig-sequential-map-2.png "Figure 4 (b): ✅ Sequential map.")
 >
 > \(b\) ✅ Sequential map.
 >
-> Figure 3: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
+> Figure 4: A sequential color map shows at a glance which ground is higher, and a rainbow map makes the reader check the key. Both panels show the height of the Maunga Whau volcano on the same grid.
 
 Use a [sequential color map](#def-sequential-map) for values that run from low to high.
 
@@ -188,11 +234,11 @@ Avoid the classic rainbow map for such values. Its lightness rises and falls alo
 
 > **NOTE:**
 >
-> **Example 4 (Months warmer or colder than usual)** [Figure 4](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
+> **Example 5 (Months warmer or colder than usual)** [Figure 5](#fig-diverging-map) uses the [`nottem` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/nottem.html) in R, the average air temperature at Nottingham Castle in each month from 1920 to 1939. Each cell shows the temperature minus the 20-year mean for that month, so zero means a usual month, and zero has the neutral color.
 >
-> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](figures-and-tables_files/figure-html/fig-diverging-map-1.png)](figures-and-tables_files/figure-html/fig-diverging-map-1.png "Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
+> [![Grid with one row per month and one column per year from 1920 to 1939. Warmer months are red, colder months are blue, and months near the mean are white. February 1929 is the darkest blue cell.](figures-and-tables_files/figure-html/fig-diverging-map-1.png)](figures-and-tables_files/figure-html/fig-diverging-map-1.png "Figure 5: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.")
 >
-> Figure 4: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
+> Figure 5: A diverging color map separates the months that were warmer than usual from the months that were colder. Each cell is the temperature at Nottingham Castle minus the 1920 to 1939 mean for that month.
 
 Use a [diverging color map](#def-diverging-map) for values on both sides of a meaningful midpoint, such as gains and losses. In ggplot2, `scale_fill_gradient2(midpoint = 0)` is one. Put its neutral color at the midpoint, not halfway between the smallest and largest values.
 
@@ -202,11 +248,11 @@ Use a [diverging color map](#def-diverging-map) for values on both sides of a me
 
 > **NOTE:**
 >
-> **Example 5 (Chicks on four diets)** [Figure 5](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
+> **Example 6 (Chicks on four diets)** [Figure 6](#fig-qualitative-map) uses the [`ChickWeight` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/ChickWeight.html) in R, the weights of chicks on four diets from hatching to day 21. The diets have no order, so each has its own hue and its own line type.
 >
-> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](figures-and-tables_files/figure-html/fig-qualitative-map-1.png)](figures-and-tables_files/figure-html/fig-qualitative-map-1.png "Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
+> [![Line chart of mean chick weight in grams against days since hatching, from 0 to 21, with one line per diet. Each line has its own color and line type. All start near 40 grams. Diet 3 ends highest and diet 1 ends lowest.](figures-and-tables_files/figure-html/fig-qualitative-map-1.png)](figures-and-tables_files/figure-html/fig-qualitative-map-1.png "Figure 6: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.")
 >
-> Figure 5: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
+> Figure 6: A qualitative color map tells the four diets apart without ranking them, and line type repeats the cue. Each line is the mean weight of the chicks on one diet that were weighed that day.
 
 Use a [qualitative color map](#def-qualitative-map) for categories with no order.
 
@@ -228,7 +274,7 @@ Use the same label for a variable in every figure, table and paragraph, so a rea
 
 > **NOTE:**
 >
-> **Example 6 (Relabeling axes and a legend)**  
+> **Example 7 (Relabeling axes and a legend)**  
 >
 > > ❌ x-axis `age_yrs`, y-axis `sbp`, legend `trt_grp`: `ctrl`, `tx`
 > >
@@ -248,19 +294,19 @@ A line at a boundary and a line that marks a value of the outcome do different j
 
 > **NOTE:**
 >
-> **Example 7 (Predicting a day with high ozone)**  
+> **Example 8 (Predicting a day with high ozone)**  
 >
-> [Figure 6](#fig-variable-roles) uses R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). A day has high ozone when its ozone is above the median of the measured days. The [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts high ozone when the day’s highest temperature is above the median temperature. Panel (a) gives the two medians the same dashed line and does not say which variable predicts the other. Panel (b) labels the input and the output, draws the decision boundary as a solid line, and says what the classifier predicts on each side of it.
+> [Figure 7](#fig-variable-roles) uses R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). A day has high ozone when its ozone is above the median of the measured days. The [classifier](https://morrison-lab.github.io/sds/classification.html#def-classification-rule) predicts high ozone when the day’s highest temperature is above the median temperature. Panel (a) gives the two medians the same dashed line and does not say which variable predicts the other. Panel (b) labels the input and the output, draws the decision boundary as a solid line, and says what the classifier predicts on each side of it.
 >
-> [![Scatterplot of ozone against temperature, with ozone rising as temperature rises. A vertical and a horizontal dashed line look the same. The axis titles give only the names and the units.](figures-and-tables_files/figure-html/fig-variable-roles-1.png)](figures-and-tables_files/figure-html/fig-variable-roles-1.png "Figure 6 (a): ❌ Two dashed lines and no roles.")
+> [![Scatterplot of ozone against temperature, with ozone rising as temperature rises. A vertical and a horizontal dashed line look the same. The axis titles give only the names and the units.](figures-and-tables_files/figure-html/fig-variable-roles-1.png)](figures-and-tables_files/figure-html/fig-variable-roles-1.png "Figure 7 (a): ❌ Two dashed lines and no roles.")
 >
 > \(a\) ❌ Two dashed lines and no roles.
 >
-> [![The same scatterplot. A solid vertical line at 79 degrees has "predicts low" on its left and "predicts high" on its right. A dashed horizontal line is labeled as the median ozone. The axis titles say that temperature is the input and that ozone sets the output.](figures-and-tables_files/figure-html/fig-variable-roles-2.png)](figures-and-tables_files/figure-html/fig-variable-roles-2.png "Figure 6 (b): ✅ Roles and a labeled boundary.")
+> [![The same scatterplot. A solid vertical line at 79 degrees has "predicts low" on its left and "predicts high" on its right. A dashed horizontal line is labeled as the median ozone. The axis titles say that temperature is the input and that ozone sets the output.](figures-and-tables_files/figure-html/fig-variable-roles-2.png)](figures-and-tables_files/figure-html/fig-variable-roles-2.png "Figure 7 (b): ✅ Roles and a labeled boundary.")
 >
 > \(b\) ✅ Roles and a labeled boundary.
 >
-> Figure 6: Only panel (b) says which variable is the input, which line is the classifier’s decision boundary, and what the classifier predicts on each side. Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York.
+> Figure 7: Only panel (b) says which variable is the input, which line is the classifier’s decision boundary, and what the classifier predicts on each side. Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York.
 
 A figure of a [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model) with a numeric outcome has no decision boundary, and the first rule still applies to its axes. No check can tell which variable a model predicts from the code of a figure, so a reviewer reads the rendered figure for the roles and for the label on each side of the boundary.
 
@@ -297,17 +343,17 @@ When a figure has several panels, describe them in parallel:
 
 > **NOTE:**
 >
-> **Example 8 (Three captions for one figure)**  
+> **Example 9 (Three captions for one figure)**  
 >
-> [Figure 7](#fig-describe-what-is-visible) draws two [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model)s through the same ozone measurements, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Each caption is true:
+> [Figure 8](#fig-describe-what-is-visible) draws two [fitted model](https://morrison-lab.github.io/sds/model-validation.html#def-fitted-model)s through the same ozone measurements, from R’s [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) ([Chambers et al. 1983](#ref-chambers1983graphical)). Each caption is true:
 >
 > - ❌ “The model in panel (a) is [affine](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-affine-function) in temperature, and the model in panel (b) has a squared [term](https://morrison-lab.github.io/mds/algebra-sums.html#def-term).” The sentence says how the models are written, and the reader has to find what the squared term changes in the picture.
 > - ❌ “Panel (a) shows a straight line, and in panel (b) the points on cool days scatter around the curve.” The sentence describes the line in one panel and the points in the other, so the reader cannot compare the panels.
 > - ✅ “On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b).” The reader can find those points in both panels, and sees where the straight line fits badly.
 >
-> [![Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png)](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png "Figure 7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term.")
+> [![Two scatterplots of the same points, with ozone rising as temperature rises. In panel (a), a straight line runs below all the points at the cool end and falls below zero there. In panel (b), a curve is almost flat at the cool end, with points on both sides of it, and then rises steeply.](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png)](figures-and-tables_files/figure-html/fig-describe-what-is-visible-1.png "Figure 8: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by least squares, and the model in panel (b) has a squared term.")
 >
-> Figure 7: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares), and the model in panel (b) has a squared term.
+> Figure 8: On days at 65 degrees Fahrenheit or below, every point lies above the straight line in panel (a), and the points scatter around the curve in panel (b). Each point is one of the 116 days from May to September 1973 with an ozone measurement in New York. Both models were fitted by [least squares](https://morrison-lab.github.io/lads/linear-algebra-least-squares.html#def-least-squares), and the model in panel (b) has a squared term.
 
 # 5 Combine panels with Quarto layout or in code
 
@@ -487,7 +533,7 @@ Ranking the rows emphasizes the relative positions of the entries, even when ran
 
 > **NOTE:**
 >
-> **Example 9 (The populations of the Pacific states)**  
+> **Example 10 (The populations of the Pacific states)**  
 >
 > R’s `state.x77` data give the estimated population of each US state in 1975.
 >
@@ -536,5 +582,7 @@ Government Statistical Service. 2018. *Effective Tables and Graphs in Official S
 Remshard, Miriam, and Simon A. Queenborough. 2023. “Design of Tables for the Presentation and Communication of Data in Ecological and Evolutionary Biology.” *Ecology and Evolution* 13 (7): e10062. <https://doi.org/10.1002/ece3.10062>.
 
 Rougier, Nicolas P., Michael Droettboom, and Philip E. Bourne. 2014. “Ten Simple Rules for Better Figures.” *PLOS Computational Biology* 10 (9): e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>.
+
+Strunk, William, Jr. 1920. *The Elements of Style*. Harcourt, Brace; Howe. <https://www.gutenberg.org/ebooks/37134>.
 
 Ware, Colin, Maureen Stone, and Danielle Albers Szafir. 2023. “Rainbow Colormaps Are Not All Bad.” *IEEE Computer Graphics and Applications* 43 (3): 88–93. <https://doi.org/10.1109/MCG.2023.3246111>.

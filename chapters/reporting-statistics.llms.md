@@ -14,7 +14,7 @@ Code
 
 Published
 
-Last modified: 2027-01-02 00:35:13 (PST)
+Last modified: 2027-01-02 00:53:34 (PST)
 
 > **NOTE:**
 >
@@ -22,12 +22,12 @@ Last modified: 2027-01-02 00:35:13 (PST)
 
 This chapter gives the rules for reporting a statistical analysis in any document, such as a paper, a report, or a talk. They cover two subjects:
 
-- how to write a number, how to describe the analysis behind it, and how to word the text around it;
+- how to write a number and its unit, how to describe the analysis behind it, and how to word the text around it;
 - how to report [*P* value](https://morrison-lab.github.io/sds/inference.html#def-p-value)s, ratios, [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s, [Bayesian](https://morrison-lab.github.io/sds/bayesian-inference.html#def-bayesian-paradigm) analyses, and [simulation studies](https://morrison-lab.github.io/sds/simulation-studies.html#def-simulation-study).
 
 The number formats follow the *AMA Manual of Style*, which most clinical and health-services journals use. When you write for a journal, its instructions override the rules in this chapter. The [Preparing a manuscript for submission](../chapters/manuscript-submission.llms.md) chapter adds rules for [regression model](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-regression-model)s, missing data, and causal aims.
 
-# 1 Statistics in the text
+# 1 Numbers in the text
 
 ## 1.1 Format each number
 
@@ -35,7 +35,7 @@ The number formats follow the *AMA Manual of Style*, which most clinical and hea
 
 - Describe an estimate as an estimate, in the abstract too. Write “Under the stated difference-in-differences assumptions, we estimated that the intervention reduced time in notes by 1.26 minutes (95% CI, 0.68 to 1.84)”, not “Under the stated difference-in-differences assumptions, the intervention reduced time in notes by 1.26 minutes”. A point estimate stated as a bare fact seems to be a known value rather than an estimate from the data.
 
-- Report exact *P* values to 2 or 3 decimal places (“*P* = .03”), and “*P* \< .001” below that. AMA style uses a capital italic *P* and no leading zero. Never write “*P* = 0.000” or “NS”.
+- Report exact *P* values to 2 or 3 decimal places (“*P* = .03”), and “*P* \< .001” below that, except in a [genome-wide association study](#powers-of-ten). AMA style uses a capital italic *P* and no leading zero. Never write “*P* = 0.000” or “NS”.
 
 - Lead with estimates and intervals, not significance. Avoid “trend toward significance” and “marginally significant”. Use “significant” only in its statistical sense.
 
@@ -55,7 +55,7 @@ The number formats follow the *AMA Manual of Style*, which most clinical and hea
 
 - Spell out a number that begins a sentence, or rewrite the sentence. Use digits for measurements and statistics.
 
-- Put a space between a number and its unit (“5 mg”). When you write for a journal, follow its conventions for units and thousands separators.
+- Put a space between a number and its unit (“5 mg”), and follow the other rules in the [Write each quantity with its unit](#quantities-with-units) section. When you write for a journal, follow its conventions for units and thousands separators.
 
 - Report how you did the analysis as well as its numbers ([Lang and Altman 2015](#ref-lang2015sampl)):
 
@@ -68,7 +68,122 @@ The number formats follow the *AMA Manual of Style*, which most clinical and hea
 
 - Make the numbers in the abstract, text, tables, and figures agree. Generate every number that comes from the analysis with code, such as an inline R expression in Quarto, rather than typing it into the prose. A typed number goes stale when the data or the analysis changes, and nothing warns you that it no longer matches the tables.
 
-## 1.2 Say what each percentage is a percentage of
+## 1.2 Write each quantity with its unit
+
+A measurement is a number times a unit, so the number alone does not say how large the quantity is. Most of these rules follow the two standard guides to the International System of Units (SI), from the international bureau that maintains it ([Bureau International des Poids et Mesures 2019, sec. 5](#ref-bipm2019si)) and from the US standards agency ([Thompson and Taylor 2008, chaps. 6, 7, 10](#ref-thompson2008si)):
+
+- **Give a unit with every number that has one.** Such numbers include measurements and the [statistics](https://morrison-lab.github.io/sds/sufficiency.html#def-statistic) that you compute from them. A mean and a [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd) have the unit of the values that they summarize. The [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) of a regression line has the unit of the [outcome](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome) per unit of the [predictor](https://morrison-lab.github.io/pds/loss-risk.html#def-input), such as 3.9 feet of stopping distance for each mile per hour of speed.
+- **Write the standard symbol or the full name, not an abbreviation that you make up.** Write “s” or “seconds”, not “sec”, and “cm³” or “cubic centimeters”, not “cc”. A symbol takes no plural “s”, and it takes a period only at the end of a sentence.
+- **Keep the capital and small letters of a symbol.** A milligram is 1 mg, but 1 Mg is a megagram, which is 1,000 kg.
+- **Do not mix symbols and names in one unit.** Write “m/s” or “meters per second”, not “meters/s”. One exception is a [rate](https://morrison-lab.github.io/mds/algebra-sums.html#def-rate) per day, week, or other period of time: this book writes “5 mg/kg per day”, although both guides would use symbols throughout.
+- **Use a symbol only after a number or in a label.** Write “we measured the time in hours”, not “we measured the time in h”. The NIST guide prefers symbols for measured values. Use the name instead when your readers may not know the symbol, or define the symbol where you first use it.
+- **Put a space between the number and the symbol:** “5 mg”, “25 °C”. The marks for degrees, minutes, and seconds of an angle take no space, as in “30°”.
+- **Divide only once in a unit.** “5 mg/kg/day” divides twice, and a reader has to guess the order. Write “5 mg/kg per day”, or put everything that you divide by in parentheses, as in “5 mg/(kg·day)”.
+- **Show which numbers a unit belongs to.** Repeat the unit in a product: “51 mm × 25 mm”, not “51 × 25 mm”. Numbers in one list or range can share the unit after the last one, as in “0.5 and 1 mg” or “5 to 10 mg”, although the NIST guide would repeat the unit or add parentheses, as in “(5 to 10) mg”. A [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) in parentheses takes the unit of the [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) before it, as in “1.26 minutes (95% CI, 0.68 to 1.84)”. In “25.5 (5.3) °C”, the mean and the standard deviation share one unit.
+- **Describe the quantity in words, not inside the unit.** Write “the lead content was 5 ng/L”, not “the content was 5 ng Pb/L”.
+
+In a table heading or an axis title, this book puts the unit in parentheses, as in “Temperature (°C)”. Some physical sciences divide by the unit instead, as in “*t*/°C”, which is the form that both guides show.
+
+This book departs from both guides on three more details:
+
+- no space before a percent sign, as in “12.6%”;
+- a comma between thousands, as in “21,198”;
+- no zero before the decimal point of a *P* value, as in “*P* = .03”.
+
+Every other number between −1 and 1 keeps its zero, as in “0.25 s”.
+
+> **NOTE:**
+>
+> **Example 1 (Reporting how fast plants take up carbon dioxide)**  
+>
+> The [`CO2` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/zCO2.html) in R hold 84 measurements of how fast grass plants took up carbon dioxide. The help page gives the unit as “umol/m^2 sec”.
+>
+> > ❌ The mean uptake was 33.5 umol/m^2 sec for plants from Quebec and 20.9 umol/m^2 sec for plants from Mississippi.
+> >
+> > ✅ The mean uptake was 33.5 µmol/(m²·s) for plants from Quebec and 20.9 µmol/(m²·s) for plants from Mississippi.
+>
+> The ❌ version copies the unit from the help page. It does not show whether the seconds divide or multiply, and it uses “u” and “sec” in place of the standard symbols. In the ✅ version, the parentheses show that the uptake is an amount per square meter and per second.
+
+## 1.3 Choose a readable unit before a power of ten
+
+> **NOTE:**
+>
+> **Definition 1 (Scientific notation)** A nonzero number is in **scientific notation** when it is written as the product of two numbers:
+>
+> - a number whose [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) is at least 1 and less than 10;
+> - a [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer) of 10 whose [exponent](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent) is an [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) ([Wikipedia contributors 2026a](#ref-wikipedia_scientific_notation); [Wiktionary contributors 2026a](#ref-wiktionary_scientific_notation)).
+
+> **NOTE:**
+>
+> **Example 2 (Two numbers in scientific notation)**  
+>
+> In [scientific notation](#def-scientific-notation), 0.000032 is $3.2 \times 10^{-5}$, and 45,600 is $4.56 \times 10^4$. The product $32 \times 10^{-6}$ also equals 0.000032, but it is not in scientific notation, because 32 is not less than 10.
+
+> **NOTE:**
+>
+> **Definition 2 (Significant digit)** A digit of a written number is a **significant digit** when it reports something that the writer knows about the value, and does not only show the place of the other digits ([Wikipedia contributors 2026b](#ref-wikipedia_significant_figures); [Wiktionary contributors 2026b](#ref-wiktionary_significant_digit); [Thompson and Taylor 2008, sec. 7.9](#ref-thompson2008si)).
+
+> **NOTE:**
+>
+> **Example 3 (Counting significant digits)**  
+>
+> A reader finds three [significant digits](#def-significant-digit) in 0.0320: 3, 2, and the last 0. The writer could have left out the last 0. Keeping it says that the value is nearer to 0.0320 than to 0.0319 or 0.0321. The zeros before the 3 only show the place of the 3.
+
+A reader who meets a long string of zeros has to count them. If your field expects a [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer) of ten, write one. Otherwise, take the first of these steps that works:
+
+1.  **Change the unit to another one that your readers know.** Write “9.52 mg”, not “0.00952 g”. Aim for a number between 0.1 and 1,000, as the NIST guide suggests ([Thompson and Taylor 2008, sec. 7.9](#ref-thompson2008si)). When you compare several values, give them all in one unit, even if some of them fall outside that range.
+2.  **Count in thousands or millions, or per thousand or per million.** A [rate](https://morrison-lab.github.io/mds/algebra-sums.html#def-rate) per 100,000 people needs no long string of zeros. Write “21.2 million people” or “3.2 deaths per 100,000 people”. In many countries, “billion” is a million million ([Thompson and Taylor 2008, sec. 7.10.3](#ref-thompson2008si)). So for an international audience, write a [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer) of ten instead of “billion” or a larger number word.
+3.  **Write a power of ten.** Use [scientific notation](#def-scientific-notation) when neither step works. An electron has a mass of $9.11 \times 10^{-31}$ kg ([Wikipedia contributors 2026a](#ref-wikipedia_scientific_notation)), and no everyday unit is small enough for it.
+
+When you write a power of ten:
+
+- **Write it as mathematics, not as software prints it.** Write “$3.2 \times 10^{-5}$”, not “3.2e-05”. Keep the “e” form for code.
+- **Use the same power for numbers that the reader compares,** such as an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) and the ends of its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). The [probabilities](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that a fair coin lands heads 20 and 24 times in a row are $9.5 \times 10^{-7}$ and $0.6 \times 10^{-7}$. The reader sees at once that the first is about 16 times the second, which “$9.5 \times 10^{-7}$ and $6.0 \times 10^{-8}$” hides. The second number is then not in scientific notation, but the comparison matters more.
+- **Keep it out of table headings and axis titles.** Under the heading “Population (×10³)”, a reader cannot tell whether you have already multiplied the numbers by 1,000 or whether the reader should. Write “Population (thousands)”. Tick labels follow the rules for [scientific figures](../chapters/figures-and-tables.llms.md#sec-scientific-figures).
+- **Use it to show which zeros are [significant digits](#def-significant-digit).** “1,200 m” does not say whether you measured to the nearest meter or to the nearest 100 meters ([Thompson and Taylor 2008, sec. 7.9](#ref-thompson2008si)). “$1.20 \times 10^3$ m” and “1.20 km” both say that you measured to the nearest 10 meters. You can also say so in words: “1,200 m, to the nearest 10 m”.
+
+A *P* value below .001 is still “*P* \< .001”, as the [Format each number](#format-each-number) section says. An exception is a genome-wide association study, which tests so many genetic variants that its threshold is far below .001. Give its small *P* values as powers of ten ([Cole 2015](#ref-cole2015digits), Table 1).
+
+> **NOTE:**
+>
+> **Example 4 (Reporting a slope that is a very small number)**  
+>
+> R’s [`state.x77` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/state.html) give the life expectancy and the income per person of each US state around 1970. An author fits a [linear regression](https://morrison-lab.github.io/sds/correlation-regression.html#def-linear-regression) of life expectancy on income.
+>
+> > ❌ We [estimated](https://morrison-lab.github.io/sds/estimation.html#def-estimate) that life expectancy was 7.433e-04 years longer for each additional dollar of income per person (95% CI, 1.472e-04 to 1.340e-03).
+> >
+> > ✅ We estimated that life expectancy was 0.74 years longer for each additional \$1,000 of income per person (95% CI, 0.15 to 1.34).
+>
+> The ❌ version copies the software’s output. Its [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) mixes two [powers](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-integer) of ten, so the upper end looks smaller than the [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) at first sight. The ✅ version counts income in thousands of dollars, and then needs no power of ten.
+
+## 1.4 Convert a value to another unit
+
+Use the units that your readers use. Add the value in a second unit, in parentheses, only if some readers need it. When you convert:
+
+- **Convert first, and round last.** If you have the [data set](https://morrison-lab.github.io/sds/model-validation.html#def-data-set), convert its values and compute each [statistic](https://morrison-lab.github.io/sds/sufficiency.html#def-statistic) again.
+
+- **Do not let the conversion add digits that you did not measure.** “About 5 miles (8.04672 km)” claims to know the distance to the nearest centimeter. Keep the fewest digits whose largest possible rounding error is no larger than that of the original value.
+
+  - A route of 5 miles, rounded to the nearest mile, can be off by 0.5 miles, or 0.8 km. “8 km” can be off by only 0.5 km, so write “5 miles (8 km)”.
+  - A length of 36 feet, rounded to the nearest foot, can be off by 0.5 feet, or 0.15 m. “11 m” can be off by 0.5 m, which is too much, so write “36 feet (11.0 m)”. The NIST guide reaches the same answer for this length ([Thompson and Taylor 2008, sec. B.7.2](#ref-thompson2008si)).
+
+- **Convert a difference with the factor alone.** To change a temperature from °C to °F, you multiply by 1.8 and add 32. When you subtract one temperature from another, the two 32s cancel. So a rise of 1.5 °C is a rise of 2.7 °F, not 34.7 °F. The same holds for a [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd) and for the width of a [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval). A [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) takes the square of the factor.
+
+- **Convert a [slope](https://morrison-lab.github.io/mds/algebra-polynomials.html#def-slope) with two factors.** Multiply by the factor for the [outcome](https://morrison-lab.github.io/pds/loss-risk.html#def-outcome), and divide by the factor for the [predictor](https://morrison-lab.github.io/pds/loss-risk.html#def-input). A foot is 0.3048 m, and a mile is 1.609344 km, so a slope of 3.9 feet for each mile per hour is $3.9 \times 0.3048 / 1.609344 \approx 0.74$ meters for each kilometer per hour.
+
+> **NOTE:**
+>
+> **Example 5 (Converting a mean and a standard deviation)**  
+>
+> The [`airquality` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/airquality.html) in R give the highest temperature of each day at LaGuardia Airport from May to September 1973. In degrees Fahrenheit, the mean is 77.9 and the [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd) is 9.5.
+>
+> > ❌ The mean (SD) daily high was 25.5 (−12.5) °C.
+> >
+> > ✅ The mean (SD) daily high was 25.5 (5.3) °C.
+>
+> The ❌ version subtracts 32 from the standard deviation before it divides by 1.8. A standard deviation cannot be negative, so the reader can see this mistake. The same mistake in a difference can go unnoticed.
+
+## 1.5 Say what each percentage is a percentage of
 
 A [percentage](https://morrison-lab.github.io/mds/algebra-basics.html#def-percent) comes from dividing one number by another. The second number is the [denominator](https://morrison-lab.github.io/mds/algebra-sums.html#def-denominator), and it is often the size of a group. The same count gives different percentages for groups of different sizes. So when a percentage describes part of a group, name the group in the sentence that gives the percentage. If you counted the group’s members yourself, also give the count behind the percentage and the size of the group. The SAMPL guidelines for medical papers ask for both numbers ([Lang and Altman 2015](#ref-lang2015sampl)).
 
@@ -84,7 +199,7 @@ When some values are missing, say whether the denominator includes them. Suppose
 
 > **NOTE:**
 >
-> **Example 1 (Reporting who survived a shipwreck)**  
+> **Example 6 (Reporting who survived a shipwreck)**  
 >
 > The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count the people on board by sex and by whether they survived. An author wants to say whether women and girls survived more often than men and boys.
 >
@@ -98,7 +213,7 @@ When some values are missing, say whether the denominator includes them. Suppose
 >
 > > ✅ Of the 711 survivors, 344 (48.4%) were women or girls.
 
-## 1.3 Give the number beside a word such as “likely”
+## 1.6 Give the number beside a word such as “likely”
 
 Readers turn the same word into very different numbers. In a survey of 881 Dutch speakers, 90% of the readings of the Dutch word for “probable” fell between 41% and 86%, and statisticians varied about as much as everyone else ([Willems et al. 2020](#ref-willems2020variability)).
 
@@ -110,7 +225,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 
 > **NOTE:**
 >
-> **Example 2 (Replacing “unlikely” with a count)**  
+> **Example 7 (Replacing “unlikely” with a count)**  
 >
 > The [`Titanic` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Titanic.html) in R count who survived when the ship sank.
 >
@@ -120,7 +235,7 @@ Readers turn the same word into very different numbers. In a survey of 881 Dutch
 >
 > In the survey of Dutch speakers, the average reading of the word for “unlikely” was 16%, so a reader of the ❌ version may guess too low.
 
-## 1.4 Check the words around a computed number
+## 1.7 Check the words around a computed number
 
 A number that code writes changes with the data. The words that you type around the number do not change. Any typed word that depends on the number can become false in this way. Watch for two kinds in particular:
 
@@ -138,7 +253,7 @@ Some direction words need a number with the opposite sign: an estimate of $-3$ r
 
 > **NOTE:**
 >
-> **Example 3 (Reporting the level of a lake each year)**  
+> **Example 8 (Reporting the level of a lake each year)**  
 >
 > R’s [`LakeHuron` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/LakeHuron.html) give the level of Lake Huron, in feet, for each year from 1875 to 1972. Suppose that a yearly report has one sentence about the lake. Code writes the two years and the drop, which is the earlier level minus the later level. The author typed the word “fell”. The report for 1964 is correct:
 >
@@ -164,7 +279,7 @@ Report the estimate, its interval, and its [*P* value](https://morrison-lab.gith
 
 > **NOTE:**
 >
-> **Example 4 (Reporting an estimate with a P value above .05)**  
+> **Example 9 (Reporting an estimate with a P value above .05)**  
 >
 > The [Physicians’ Health Study](https://phs.bwh.harvard.edu/phs1.htm) randomly assigned 22,071 male physicians in the United States to aspirin or placebo. Its report gives a [relative risk](https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-ratio) of ulcer of 1.22, with a 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval) from 0.98 to 1.53 and a *P* value of .08, from 169 cases of ulcer among 11,037 men given aspirin and 138 among 11,034 given placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -187,7 +302,7 @@ For an outcome that either happens or does not, report how often it happened in 
 
 > **NOTE:**
 >
-> **Example 5 (Reporting the rate of heart attack in each group)**  
+> **Example 10 (Reporting the rate of heart attack in each group)**  
 >
 > In the Physicians’ Health Study, the rate of heart attack was 254.8 per 100,000 men per year with aspirin and 439.7 with placebo ([Steering Committee of the Physicians’ Health Study Research Group 1989](#ref-steering1989final)).
 >
@@ -212,15 +327,15 @@ Do not write a sentence that claims more than a [confidence interval](../chapter
 
 > **NOTE:**
 >
-> **Example 6 (Comparing two groups whose intervals overlap)**  
+> **Example 11 (Comparing two groups whose intervals overlap)**  
 >
-> The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2917 to 3195) and 2772 g for the 74 mothers who did (95% CI, 2619 to 2925).
+> The [`birthwt` data](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/birthwt.html) in the R package MASS record 189 births at one hospital. The mean birth weight was 3,056 g for the 115 mothers who did not smoke during pregnancy (95% CI, 2,917 to 3,195) and 2,772 g for the 74 mothers who did (95% CI, 2,619 to 2,925).
 >
 > > ❌ The [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s overlap, so birth weight did not differ by smoking.
 > >
 > > ✅ Mean birth weight was 284 g lower for the mothers who smoked than for the mothers who did not (95% CI, 79 to 489; Welch’s *t* interval).
 >
-> The two intervals share the values from 2917 to 2925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.
+> The two [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s share the values from 2,917 to 2,925 g, but the interval for the difference excludes zero. The difference compares the two groups as observed, so it does not by itself show that smoking caused the lower weight.
 
 ## 2.4 Report a Bayesian analysis in full
 
@@ -266,7 +381,7 @@ Limit each conclusion to the data-generating processes that you simulated. Repor
 
 > **NOTE:**
 >
-> **Example 7 (Reporting a simulation of two confidence intervals)**  
+> **Example 12 (Reporting a simulation of two confidence intervals)**  
 >
 > A study compares two 95% [confidence interval](../chapters/defining-terms.llms.md#def-confidence-interval)s for the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of a “yes” answer: the [Wald interval](https://morrison-lab.github.io/sds/intro-MLEs.html#def-wald-ci) and Wilson’s interval ([Wilson 1927](#ref-wilson1927probable)). This code runs the simulation and prints the estimated coverage of each interval, which [Table 1](#tbl-simulation-coverage) repeats as percentages:
 >
@@ -343,6 +458,10 @@ Benjamini, Yoav, Richard D. De Veaux, Bradley Efron, et al. 2021. “The ASA Pre
 
 Budescu, David V., Han-Hui Por, Stephen B. Broomell, and Michael Smithson. 2014. “The Interpretation of IPCC Probabilistic Statements Around the World.” *Nature Climate Change* 4 (6): 508–12. <https://doi.org/10.1038/nclimate2194>.
 
+Bureau International des Poids et Mesures. 2019. *The International System of Units (SI)*. 9th ed. Bureau International des Poids et Mesures. <https://doi.org/10.59161/AUEZ1291>.
+
+Cole, T. J. 2015. “Too Many Digits: The Presentation of Numerical Data.” *Archives of Disease in Childhood* 100 (7): 608–9. <https://doi.org/10.1136/archdischild-2014-307149>.
+
 Gigerenzer, Gerd, Ralph Hertwig, Eva van den Broek, Barbara Fasolo, and Konstantinos V. Katsikopoulos. 2005. “‘A 30% Chance of Rain Tomorrow’: How Does the Public Understand Probabilistic Weather Forecasts?” *Risk Analysis* 25 (3): 623–29. <https://doi.org/10.1111/j.1539-6924.2005.00608.x>.
 
 Greenland, Sander, Stephen J. Senn, Kenneth J. Rothman, et al. 2016. “Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations.” *European Journal of Epidemiology* 31 (4): 337–50. <https://doi.org/10.1007/s10654-016-0149-3>.
@@ -361,9 +480,19 @@ Siepe, Björn S., František Bartoš, Tim P. Morris, Anne-Laure Boulesteix, Dani
 
 Steering Committee of the Physicians’ Health Study Research Group. 1989. “Final Report on the Aspirin Component of the Ongoing Physicians’ Health Study.” *New England Journal of Medicine* 321 (3): 129–35. <https://doi.org/10.1056/NEJM198907203210301>.
 
+Thompson, Ambler, and Barry N. Taylor. 2008. *Guide for the Use of the International System of Units (SI)*. NIST Special Publication No. 811. National Institute of Standards; Technology. <https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf>.
+
 van der Bles, Anne Marthe, Sander van der Linden, Alexandra L. J. Freeman, and David J. Spiegelhalter. 2020. “The Effects of Communicating Uncertainty on Public Trust in Facts and Numbers.” *Proceedings of the National Academy of Sciences* 117 (14): 7672–83. <https://doi.org/10.1073/pnas.1913678117>.
 
 Wasserstein, Ronald L., Allen L. Schirm, and Nicole A. Lazar. 2019. “Moving to a World Beyond ‘p \< 0.05’.” *The American Statistician* 73 (sup1): 1–19. <https://doi.org/10.1080/00031305.2019.1583913>.
+
+Wikipedia contributors. 2026a. *Scientific Notation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Scientific_notation>.
+
+Wikipedia contributors. 2026b. *Significant Figures — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Significant_figures>.
+
+Wiktionary contributors. 2026a. *Scientific Notation — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/scientific_notation>.
+
+Wiktionary contributors. 2026b. *Significant Digit — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/significant_digit>.
 
 Willems, Sanne, Casper Albers, and Ionica Smeets. 2020. “Variability in the Interpretation of Probability Phrases Used in Dutch News Articles: A Risk for Miscommunication.” *JCOM: Journal of Science Communication* 19 (2): A03. <https://doi.org/10.22323/2.19020203>.
 
