@@ -687,6 +687,26 @@ A line can be fitted to any data, including data that it fits badly.
   drawn from the same [population](#def-population) as the training observations
   and independent of them."
 
+- **Loops of definitions:**
+  Do not let two or more definitions lead back to each other.
+  A reader who follows such a loop never reaches a definition that stands on its own.
+
+  **Incorrect:**
+  "A covariate is a variable used to compute a predicted value."
+  "A predicted value is a function of the covariates."
+
+  **Correct:**
+  "A [prediction](@pds:def-prediction) is a value used as a guess for the value of a [random variable](@pds:def-random-variable)."
+  "A covariate is a variable used to [predict](@pds:def-prediction) the outcome."
+  "A predicted value is a prediction computed from the covariates."
+
+  Break the loop by changing the definitions:
+  restate one of them using only terms defined before it,
+  or write a definition, before both of them, of the term that they share.
+  Do not hide the loop by removing a link,
+  or by pointing one at a dictionary or another outside page.
+  The definitions still depend on each other.
+
 - **Vague definitions:**
   Avoid definitions that rely on imprecise language.
   
