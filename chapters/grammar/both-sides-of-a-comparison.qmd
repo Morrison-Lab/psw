@@ -41,7 +41,7 @@ six weeks after the chicks were randomly allocated to six feed supplements.
 
 > ❌ The chicks fed casein had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight.
 >
-> ✅ The chicks fed casein had a higher [sample mean](defining-terms.qmd#def-sample-mean) weight than the chicks fed horsebean did.
+> ✅ The chicks fed casein had a higher sample mean weight than the chicks fed horsebean did.
 
 A reader of the ❌ version may assume that casein came out ahead of all five other supplements.
 Casein did not:
@@ -59,7 +59,7 @@ The ✅ version claims only what the data show.
 
 > ❌ The [sample mean](defining-terms.qmd#def-sample-mean) weight of the chicks fed casein was higher than the chicks fed horsebean.
 >
-> ✅ The [sample mean](defining-terms.qmd#def-sample-mean) weight of the chicks fed casein was higher than that of the chicks fed horsebean.
+> ✅ The sample mean weight of the chicks fed casein was higher than that of the chicks fed horsebean.
 
 The ❌ version compares a weight with a group of chicks.
 In the ✅ version, "that of" stands for "the sample mean weight of",
