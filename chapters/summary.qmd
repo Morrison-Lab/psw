@@ -860,6 +860,15 @@ Follow its link for the reasons and the exceptions.
   "nondeclarative sentences", not "sentences that are not".
 - [Replace a pronoun with its noun](word-choice.qmd#name-the-referent-when-a-closer-noun-could-take-the-pronoun)
   when a closer noun could take the pronoun.
+- [Replace "since", "as", or "while"](word-choice.qmd#since-as-while)
+  when the reader could take it for a time or for a reason or a contrast.
+  For a time, write "after", "ever since", "during the time that", or "at the same time".
+  For a reason or a cause, write "because",
+  and support the claim when it is causal.
+  When you know only the order of two events, write "after".
+  For a contrast, write "but" or "although".
+  Keep the word when only one meaning fits, as in "days since birth",
+  unless your journal keeps these words for a time.
 - [Refer to a result, a figure, or a section by its label](word-choice.qmd#refer-to-a-place-in-the-document-by-its-label),
   not by its position on the page.
 - [Put each value beside its name](word-choice.qmd#avoid-respectively)

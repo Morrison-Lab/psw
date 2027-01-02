@@ -1,0 +1,86 @@
+<!-- check-sources-record: allow: an include partial of the Word choice chapter, not a page (gha#2519) -->
+
+Three common words can state a time,
+and each of them can also state a reason or a contrast:
+
+- **"Since"** can mean "after" or "because".
+- **"As"** can mean "during the time that" or "because".
+- **"While"** can mean "during the time that" or "although".
+
+To test a sentence, put each meaning in place of the word.
+If the reader could believe either version,
+write the meaning that you intend:
+
+- **A time:** write "after", "ever since", "during the time that", or "at the same time".
+- **A reason or a cause:** write "because".
+- **A contrast:** write "but" or "although".
+
+Write "because" for a cause only when you can support the [causal claim](manuscript-submission.qmd#causal-claims).
+When you know only the order of two events,
+write "after".
+
+<!-- check-example-placement: allow: the example illustrates the writing rule above it, not a definition or result -->
+
+::: {#exm-since-two-readings}
+
+### Separating the order of events from their cause
+
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+<!-- From aggregate(drivers ~ law, as.data.frame(Seatbelts), mean) in R: 1717.8 before (169 months), 1321.7 after (23 months). -->
+
+R's [`Seatbelts` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UKDriverDeaths.html)
+count the car drivers killed or seriously injured in Great Britain in each month from 1969 to 1984.
+A law that made drivers wear seat belts took effect on 31 January 1983.
+The average was 1,718 drivers a month before the law
+and 1,322 drivers a month after it.
+
+> ❌ Since the law took effect, fewer drivers were killed or seriously injured each month than before.
+>
+> ✅ After the law took effect, fewer drivers were killed or seriously injured each month than before.
+>
+> ✅ Because the law took effect, fewer drivers were killed or seriously injured each month than before.
+
+A reader of the ❌ version cannot tell whether the writer claims that the law caused the fall.
+The two averages support the version with "after".
+The version with "because" also needs evidence that the law, and not another change, caused the fall.
+
+:::
+
+<!-- check-example-placement: allow: the example illustrates the same writing rule as the example before it -->
+
+::: {#exm-while-two-readings}
+
+### Separating a time from a contrast
+
+<!-- no-figure: the example is about one word, and there is nothing to plot -->
+
+> ❌ While one team calibrated the scale, the other team weighed the chicks.
+>
+> ✅ One team calibrated the scale, and at the same time the other team weighed the chicks.
+>
+> ✅ One team calibrated the scale, but the other team weighed the chicks.
+
+The first ✅ version warns the reader
+that the chicks were weighed on a scale whose calibration was not finished.
+The second ✅ version says only that the teams had different jobs.
+
+:::
+
+Keep the word when only one meaning fits:
+
+- "Days since birth" can only be a time.
+- "Since 7 is odd, 7 is not divisible by 2" can only be a reason.
+- "The reaction runs faster as the temperature rises" says that the two change together.
+
+Guides disagree about "since" for a reason.
+The Mayfield Handbook and Google's style guide keep "since" for a time,
+because a reader can mistake one meaning for the other
+[@perelman1998mayfield, "because/since"; @google2025style, entry "since"].
+Google's guide treats "as" in the same way,
+and it does not allow "while" for a contrast [@google2025style, entries "as" and "while"].
+Merriam-Webster accepts "since" for a reason,
+because the words around it usually show the meaning,
+and recommends "because" when you are in doubt [@merriam_since_as_because].
+This book follows Merriam-Webster:
+a sentence with only one reading needs no change.
+If your journal keeps these words for a time, follow the journal.
