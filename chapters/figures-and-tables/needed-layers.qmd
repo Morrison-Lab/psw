@@ -9,8 +9,8 @@ and Strunk compares a needless word to an unnecessary line in a drawing [@strunk
 
 To decide what to draw:
 
-1. Write the figure's message in one sentence.
-2. For each layer, write what the reader learns from it.
+1. State the figure's message in one sentence.
+2. For each layer, say what the reader learns from it.
 3. Compare that with the message, and with what the other layers show.
 
 Leave a layer out in two cases:
@@ -27,7 +27,7 @@ does not show that the figure needs the layer.
 
 Some layers look like repeats and are not:
 
-- **Data under a fitted line:** the dots [show the data](#sec-show-in-a-figure), and the line shows the model's [prediction](@sds:def-prediction)s.
+- **Data under the line of a [fitted model](@sds:def-fitted-model):** the dots [show the data](#sec-show-in-a-figure), and the line shows the model's [prediction](@lds:def-prediction)s.
 - **A band around a line:** the band shows how precise the line is.
 - **Simulated values beside exact ones:** both belong in a figure whose message is how close the simulation comes.
 
@@ -47,7 +47,7 @@ The message of @fig-needed-layers is that
 a [polynomial](@mds:def-polynomial) model of higher [degree](@mds:def-polynomial-degree)
 has less squared [bias](@lds:def-bias) and more [variance](@lds:def-variance).
 The data are simulated,
-because the bias can be computed only when the true mean of the outcome is known.
+because the bias can be computed only when the true mean of the [outcome](@pds:def-outcome) is known.
 A draft of a figure in lds had the fault that the first panel shows (lds#4556).
 
 - ❌ The first panel draws the exact values as lines,
@@ -55,7 +55,7 @@ A draft of a figure in lds had the fault that the first panel shows (lds#4556).
   The dots for the variance lie on their line, so they show nothing new.
   The dots for the squared bias lie far above their line at degrees 5 and 6.
   The caption would need several more sentences to say why:
-  the average of 200 fitted models misses the [average fit](@lds:def-average-fit) over all training sets by a random amount,
+  the average of 200 [fitted model](@sds:def-fitted-model)s misses the [average fit](@lds:def-average-fit) over all training sets by a random amount,
   and squaring that amount adds, on average, 1/200 of the variance to the estimate.
   Those sentences are about the simulation, not about the degree.
 - ✅ The second panel draws only the lines.
@@ -87,13 +87,20 @@ A draft of a figure in lds had the fault that the first panel shows (lds#4556).
 #| echo: false
 
 # the simulated world: a wavy true mean, and normal noise around it
-true_mean <- function(x) 0.55 - 0.9 * x + 0.6 * sin(6 * x)
 noise_sd <- 0.1
 n_sets <- 200
-inputs <- seq(from = 0.05, to = 0.95, length.out = 10)
-grid <- seq(from = 0.05, to = 0.95, length.out = 61)
-input_means <- true_mean(inputs)
-grid_means <- true_mean(grid)
+inputs <- seq(
+  from = 0.05,
+  to = 0.95,
+  length.out = 10
+)
+grid <- seq(
+  from = 0.05,
+  to = 0.95,
+  length.out = 61
+)
+input_means <- 0.55 - 0.9 * inputs + 0.6 * sin(6 * inputs)
+grid_means <- 0.55 - 0.9 * grid + 0.6 * sin(6 * grid)
 
 # one column of outcomes for each training set
 set.seed(1)
@@ -102,48 +109,41 @@ noise <- rnorm(n_outcomes, sd = noise_sd)
 noise_by_set <- matrix(noise, ncol = n_sets)
 outcomes <- input_means + noise_by_set
 
-# squared bias and variance at one degree, averaged over the grid.
+# squared bias and variance at each degree, averaged over the grid.
 # A least-squares prediction is a weighted sum of the outcomes, so its exact
 # mean and variance follow from the weights.
-summarize_degree <- function(degree) {
-  powers <- seq(from = 0, to = degree)
-  input_powers <- outer(inputs, powers, FUN = "^")
-  grid_powers <- outer(grid, powers, FUN = "^")
-  cross_products <- crossprod(input_powers)
-  transposed_powers <- t(input_powers)
-  coefficient_weights <- solve(cross_products, transposed_powers)
-  weights <- grid_powers %*% coefficient_weights
-
-  average_fit <- weights %*% input_means
-  exact_bias <- mean((average_fit - grid_means)^2)
-  weight_sums <- rowSums(weights^2)
-  exact_variance <- noise_sd^2 * mean(weight_sums)
-
-  fits <- weights %*% outcomes
-  simulated_average <- rowMeans(fits)
-  simulated_bias <- mean((simulated_average - grid_means)^2)
-  simulated_variance <- mean((fits - simulated_average)^2)
-
-  exact_values <- c(exact_bias, exact_variance)
-  simulated_values <- c(simulated_bias, simulated_variance)
-  quantity_names <- c("Squared bias", "Variance")
-  tibble::tibble(
-    degree = degree,
-    quantity = quantity_names,
-    exact = exact_values,
-    simulated = simulated_values
-  )
-}
 degrees <- 0:6
-values_by_degree <- lapply(degrees, summarize_degree)
-terms <- do.call(rbind, values_by_degree)
+result_template <- numeric(4)
+results <- vapply(
+  degrees,
+  \(degree) {
+    powers <- 0:degree
+    input_powers <- outer(inputs, powers, FUN = "^")
+    grid_powers <- outer(grid, powers, FUN = "^")
+    cross_products <- crossprod(input_powers)
+    transposed_powers <- t(input_powers)
+    coefficient_weights <- solve(cross_products, transposed_powers)
+    weights <- grid_powers %*% coefficient_weights
+    weight_sums <- rowSums(weights^2)
+    average_fit <- weights %*% input_means
+    fits <- weights %*% outcomes
+    simulated_average <- rowMeans(fits)
+    exact_bias <- mean((average_fit - grid_means)^2)
+    exact_variance <- noise_sd^2 * mean(weight_sums)
+    simulated_bias <- mean((simulated_average - grid_means)^2)
+    simulated_variance <- mean((fits - simulated_average)^2)
+    c(exact_bias, exact_variance, simulated_bias, simulated_variance)
+  },
+  result_template
+)
+exact_bias <- results[1, ] # nolint: base_subset_linter. a matrix
+exact_variance <- results[2, ] # nolint: base_subset_linter. a matrix
+simulated_bias <- results[3, ] # nolint: base_subset_linter. a matrix
+simulated_variance <- results[4, ] # nolint: base_subset_linter. a matrix
 
 # stop the build if a claim in the text, the caption, or the alt text is false
-bias_rows <- terms$quantity == "Squared bias"
-exact_bias <- terms$exact[bias_rows]
-exact_variance <- terms$exact[!bias_rows]
-bias_ratio <- terms$simulated[bias_rows] / exact_bias
-variance_ratio <- terms$simulated[!bias_rows] / exact_variance
+bias_ratio <- simulated_bias / exact_bias
+variance_ratio <- simulated_variance / exact_variance
 bias_steps <- diff(exact_bias)
 variance_steps <- diff(exact_variance)
 close_ratios <- c(bias_ratio[degrees < 5], variance_ratio)
@@ -156,11 +156,17 @@ stopifnot(
 )
 
 # column names that label the axes
+exact_values <- c(exact_bias, exact_variance)
+simulated_values <- c(simulated_bias, simulated_variance)
+repeated_degrees <- rep(degrees, times = 2)
+quantity_names <- c("Squared bias", "Variance")
+n_degrees <- length(degrees)
+repeated_names <- rep(quantity_names, each = n_degrees)
 plot_data <- tibble::tibble(
-  `Degree of the polynomial` = terms$degree,
-  `Average\nover the\ninputs\n(log scale)` = terms$exact,
-  simulated = terms$simulated,
-  Quantity = terms$quantity
+  `Degree of the polynomial` = repeated_degrees,
+  `Average\nover the\ninputs\n(log scale)` = exact_values,
+  simulated = simulated_values,
+  Quantity = repeated_names
 )
 
 # plain numbers on the axis, and a horizontal axis title,
@@ -168,7 +174,10 @@ plot_data <- tibble::tibble(
 tick_values <- c(0.000001, 0.0001, 0.01, 1)
 tick_labels <- c("0.000001", "0.0001", "0.01", "1")
 axis_limits <- c(0.000001, 1)
-horizontal_title <- ggplot2::element_text(angle = 0, vjust = 0.5)
+horizontal_title <- ggplot2::element_text(
+  angle = 0,
+  vjust = 0.5
+)
 
 exact_lines <- plot_data |>
   ggplot2::ggplot() +
@@ -189,7 +198,10 @@ exact_lines <- plot_data |>
   ) +
   ggplot2::scale_color_brewer(palette = "Dark2") +
   ggplot2::theme_bw(base_size = 12) +
-  ggplot2::theme(legend.position = "bottom", axis.title.y = horizontal_title)
+  ggplot2::theme(
+    legend.position = "bottom",
+    axis.title.y = horizontal_title
+  )
 
 # the first panel adds the layer that the figure does not need
 simulated_dots <- ggplot2::aes(y = simulated)

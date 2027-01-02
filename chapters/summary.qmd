@@ -1186,7 +1186,8 @@ Follow its link for the reasons and the exceptions.
   - Leave out a layer that needs several caption sentences,
     when none of them is about the figure's message.
     If the reader needs that subject, give it a figure of its own.
-  - Keep data under a fitted line, a band that shows precision,
+  - Keep data under the line of a [fitted model](@sds:def-fitted-model),
+    a band that shows how precise the line is,
     and a line type that repeats a color.
     Keep simulated values beside exact ones only when the message is how close they are.
 - [Match the lengths, areas, and positions in a figure to the numbers](figures-and-tables.qmd#sec-misleading-scales): <!-- check-forward-crossrefs: allow: the summary checklist links ahead to each rule's section -->
