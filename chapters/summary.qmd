@@ -594,6 +594,7 @@ Follow its link for the reasons and the exceptions.
 - [Compare every member of a group](supporting-claims.qmd#check-superlatives)
   before you call one of them "the most common", "the largest", or another superlative,
   or cite a source that compared them.
+  A choice that more than half of the people made needs no comparison.
   Name the group and the measure. <!-- check-term-links: allow: the quantity compared, not a measure on sets -->
   If the top two are close, give both values.
   If they are tied, say so.

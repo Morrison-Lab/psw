@@ -2,7 +2,7 @@
 
 A superlative puts one member of a group ahead of every other member,
 as in "the most common cause" or "the largest study".
-Facts about that one member cannot support the superlative:
+Facts about that one member are rarely enough to support the superlative: <!-- check-term-links: allow: backing for a claim, not the support of a distribution -->
 a cause can be common without being the most common.
 
 Before you write a superlative:
@@ -11,8 +11,11 @@ Before you write a superlative:
    "The largest hospital" could mean the hospital with the most beds or the one with the most patients,
    in a city or in a country.
 2. **Compare every member of the group.**
-   Count or measure each member yourself,
+   Count or measure each member yourself, <!-- check-term-links: allow: to take a measurement, not a measure on sets -->
    or cite a source that did.
+   You can skip the comparison in one case:
+   a choice that more than half of the people made is the most common one,
+   however the others chose.
 3. **Look at the member in second place.**
    If the top two are close, give both values.
    If they are tied, say so.
@@ -24,7 +27,7 @@ If you cannot make or find the comparison, drop the superlative.
 Give the value for the one member that you know about,
 or delete the claim.
 Do not fall back on "one of the most common":
-that phrase still ranks the member,
+that phrase still ranks the member, <!-- check-term-links: allow: to place in an order, not the rank of a matrix -->
 and it does not say how high.
 
 Two kinds of claim need more care:
@@ -35,7 +38,7 @@ Two kinds of claim need more care:
   When there are three or more answers,
   the most common one can have fewer than half of the students.
 - **"The first" and "the only":**
-  you cannot inspect every study that exists,
+  you cannot inspect every study that exists, <!-- check-term-links: allow: the everyday verb, not the quantifier -->
   so say what your search found.
   The [Say what the studies leave unanswered](literature-reviews.qmd#state-the-gap) section gives the wording. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
 
@@ -54,12 +57,12 @@ and cite the source that made it.
 <!-- From margin.table(HairEyeColor, 2) in R: brown 220, blue 215, hazel 93, green 64, 592 in all. -->
 
 The [`HairEyeColor` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/HairEyeColor.html) in R
-count the eye colors of 592 statistics students.
+count the eye colors of 592 statistics students. <!-- check-term-links: allow: the name of a school subject -->
 The survey took place at the University of Delaware.
 
 > ❌ Most of the students had brown eyes.
 >
-> ✅ Brown was the most common eye color among the 592 students, just ahead of blue:
+> ✅ Brown was the most common eye color among the 592 students, slightly ahead of blue:
 > 220 students (37.2%) had brown eyes, and 215 (36.3%) had blue eyes.
 
 The ❌ version is false,
