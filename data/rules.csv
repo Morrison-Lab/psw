@@ -472,6 +472,7 @@ avoid-false-dichotomies,Do not force a choice between two options,supporting-cla
 avoid-begging-the-question,Support a conclusion with something other than itself,supporting-claims.qmd,avoid-begging-the-question,2026-12-23,psw#895,Quality,,,no
 avoid-non-sequiturs,Draw only conclusions that follow,supporting-claims.qmd,avoid-non-sequiturs,2026-12-23,psw#895,Quality,,,no
 check-summaries,Check each summary against the text it summarizes,supporting-claims.qmd,check-summaries,2026-12-23,psw#921,Quality,,,A number in the abstract that the text does not hold
+check-superlatives,Compare the whole group before you write a superlative,supporting-claims.qmd,check-superlatives,2027-01-02,psw#1220,Quality,shared/writing/fact-check-prose.md,,"""the most common"", ""the largest"", or ""the first"", for a reader to judge"
 explain-analysis-choices,Explain every arbitrary analysis choice,supporting-claims.qmd,explain-analysis-choices,2026-11-13,psw#628,Quality,shared/writing/explain-analysis-choices.md,check-unexplained-choices,
 correct-the-value,Correct a wrong value instead of warning about it,supporting-claims.qmd,correct-the-value,2026-12-31,psw#1182,Quality,shared/writing/fact-check-records.md,,"""should be"" or ""is wrong"" in a note beside a table, for a reader to judge"
 do-not-substitute-flippancy-for-support,Do not substitute flippancy for support,supporting-claims.qmd,do-not-substitute-flippancy-for-support,2026-08-09,psw#42,Quality,,,"""trivial"", ""obvious"", ""clearly"", and similar words"

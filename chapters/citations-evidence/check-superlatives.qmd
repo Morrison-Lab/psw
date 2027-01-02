@@ -1,0 +1,71 @@
+<!-- check-sources-record: allow: a partial of an existing chapter, not a new page -->
+
+A superlative puts one member of a group ahead of every other member,
+as in "the most common cause" or "the largest study".
+Facts about that one member cannot support the superlative:
+a cause can be common without being the most common.
+
+Before you write a superlative:
+
+1. **Name the group and the measure.** <!-- check-term-links: allow: the quantity compared, not a measure on sets -->
+   "The largest hospital" could mean the hospital with the most beds or the one with the most patients,
+   in a city or in a country.
+2. **Compare every member of the group.**
+   Count or measure each member yourself,
+   or cite a source that did.
+3. **Look at the member in second place.**
+   If the top two are close, give both values.
+   If they are tied, say so.
+   If the values come from a [sample](@sds:def-sample),
+   claim the order only for that sample,
+   unless an analysis supports the same order in the [population](@sds:def-population).
+
+If you cannot make or find the comparison, drop the superlative.
+Give the value for the one member that you know about,
+or delete the claim.
+Do not fall back on "one of the most common":
+that phrase still ranks the member,
+and it does not say how high.
+
+Two kinds of claim need more care:
+
+- **"Most" and "most common":**
+  "Most students chose A" says that more than half of the students chose A.
+  "A was the most common choice" says only that more students chose A than chose any other answer.
+  When there are three or more answers,
+  the most common one can have fewer than half of the students.
+- **"The first" and "the only":**
+  you cannot inspect every study that exists,
+  so say what your search found.
+  The [Say what the studies leave unanswered](literature-reviews.qmd#state-the-gap) section gives the wording. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
+
+A superlative that you copy from a source becomes your own claim.
+The source may state the superlative as background, with no comparison behind it.
+Find the comparison,
+check that it covers your group and your period,
+and cite the source that made it.
+
+<!-- check-example-placement: allow: the example illustrates the writing rule stated just before it -->
+::: {#exm-check-superlatives}
+
+# Reporting the most common eye color
+
+<!-- no-figure: the example compares two sentences about four counts -->
+<!-- From margin.table(HairEyeColor, 2) in R: brown 220, blue 215, hazel 93, green 64, 592 in all. -->
+
+The [`HairEyeColor` data](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/HairEyeColor.html) in R
+count the eye colors of 592 statistics students.
+The survey took place at the University of Delaware.
+
+> ❌ Most of the students had brown eyes.
+>
+> ✅ Brown was the most common eye color among the 592 students, just ahead of blue:
+> 220 students (37.2%) had brown eyes, and 215 (36.3%) had blue eyes.
+
+The ❌ version is false,
+because 372 of the 592 students had eyes of another color.
+The ✅ version names the group and gives the count for the color in second place.
+A reader can see that brown led by only 5 students,
+so the survey gives little reason to expect the same order at another university.
+
+:::

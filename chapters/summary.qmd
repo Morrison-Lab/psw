@@ -591,6 +591,21 @@ Follow its link for the reasons and the exceptions.
   if those steps follow without the word.
 - [Back every claim that the page does not prove on the spot](supporting-claims.qmd#back-claims-with-examples)
   with an example or a linked [result](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-result).
+- [Compare every member of a group](supporting-claims.qmd#check-superlatives)
+  before you call one of them "the most common", "the largest", or another superlative,
+  or cite a source that compared them.
+  Name the group and the measure. <!-- check-term-links: allow: the quantity compared, not a measure on sets -->
+  If the top two are close, give both values.
+  If they are tied, say so.
+  Claim an order that comes from a sample only for that sample, <!-- check-term-links: allow: the section links the term -->
+  unless an analysis supports the same order in the population. <!-- check-term-links: allow: the section links the term -->
+  If you have no comparison,
+  give the value for the one member or delete the claim,
+  and do not write "one of the most common" instead.
+  Write "most" only for more than half.
+  For "the first" or "the only", say what your search found.
+  Check a superlative that you copy from a source in the same way,
+  and cite the source that made the comparison.
 - [Explain each arbitrary choice in an analysis](supporting-claims.qmd#explain-analysis-choices),
   such as a bin width or a cutoff.
   State in detail what you chose, what the alternatives were, and why you chose this one.
