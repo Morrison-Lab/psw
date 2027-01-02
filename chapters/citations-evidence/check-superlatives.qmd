@@ -14,8 +14,8 @@ Before you write a superlative:
    Count or measure each member yourself, <!-- check-term-links: allow: to take a measurement, not a measure on sets -->
    or cite a source that did.
    You can skip the comparison in one case:
-   a choice that more than half of the people made is the most common one,
-   however the others chose.
+   when each person makes only one choice,
+   a choice that more than half of the people made is the most common one.
 3. **Look at the member in second place.**
    If the top two are close, give both values.
    If they are tied, say so.
@@ -37,7 +37,7 @@ Two kinds of claim need more care:
   "A was the most common choice" says only that more students chose A than chose any other answer.
   When there are three or more answers,
   the most common one can have fewer than half of the students.
-- **"The first" and "the only":**
+- **"The first study" and "the only study":**
   you cannot inspect every study that exists, <!-- check-term-links: allow: the everyday verb, not the quantifier -->
   so say what your search found.
   The [Say what the studies leave unanswered](literature-reviews.qmd#state-the-gap) section gives the wording. <!-- check-forward-crossrefs: allow: a pointer to a related rule in a later chapter -->
